@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tie_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">鐵山2 號：《石頌》</title>
+                <title xml:lang="en">Tie 2: Stone Hymn</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tie（摩崖原石）</repository>
+                        <idno type="inventory">Tie_2</idno>
+                        <idno type="EDEp">Tie_2</idno>
+                        <idno type="jinshi">sutra-000500</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Tie 2: Stone Hymn</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="400"/>
+                                        <height quantity="1700"/>
+                                    </dimensions>
+                                </support>
+                                <condition>刻字88%保存良好，8%殘損，4%磨滅 / 88% well preserved, 8% damaged, 4% lost</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="12" writtenLines="54" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法、“U”形刻法、“凵”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="5" max="34"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0579" when-custom="宣政:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tie"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of Tie 2 on six strips of paper. Shandong Stone Carving Art Museum in Jinan; photographs taken in 2007. Collage of these rubbings cut vertically into</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14484–14485</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">469</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">136</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9253–9254</citedRange></bibl>
+                        <bibl><ref target="#Yangshoujing10"/><citedRange unit="page">418–419</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991b"/><citedRange unit="page">437–443</citedRange></bibl>
+                        <bibl><ref target="#YuLihua1991"/><citedRange unit="page">309–316</citedRange></bibl>
+                        <bibl><ref target="#SDSKYS_bwg_shisong"/><citedRange unit="page">unpaginated</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">45–48</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">296–300</citedRange></bibl>
+                        <bibl><ref target="#Aikawa2003"/><citedRange unit="page">153</citedRange></bibl>
+                        <bibl><ref target="#ZhangGuangcun2003"/><citedRange unit="page">217–219</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">112–118</citedRange></bibl>
+                        <bibl><ref target="#Harrist2008"/><citedRange unit="page">294</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Xuzhai_Mingshu_Lu"/><citedRange unit="page">4: 2073–2074</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14844a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14484b–14485b</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19873b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">469a</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14195a</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 39</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21153a</citedRange></bibl>
+                        <bibl><ref target="#Shieryanzhaijinshiguoyanlu"/><citedRange unit="page">7856b</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19552b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">136a</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9253b–9254a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">9089a</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilujiaokanji"/><citedRange unit="page">20117b</citedRange></bibl>
+                        <bibl><ref target="#Shanzuonanbeichaoshikecunmu"/><citedRange unit="page">14887b</citedRange></bibl>
+                        <bibl><ref target="#Yangshoujing10"/><citedRange unit="page">413 ff.</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">296</citedRange></bibl>
+                        <bibl><ref target="#Zouxianxinzhi"/><citedRange unit="page">747, 779–780</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">17–19</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1989"/><citedRange unit="page">41–42</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1989"/><citedRange unit="page">44–45</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">2–3</citedRange></bibl>
+                        <bibl><ref target="#QuBin1991"/><citedRange unit="page">325–331</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">248–250, 263–264</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">196–199</citedRange></bibl>
+                        <bibl><ref target="#YuLihua1991"/><citedRange unit="page">322–324</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">17–42</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991b"/><citedRange unit="page">437–443</citedRange></bibl>
+                        <bibl><ref target="#SDSKYS_bwg_shisong"/><citedRange unit="page">unpaginated</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">2</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">43–48</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">296–300</citedRange></bibl>
+                        <bibl><ref target="#Aikawa2003"/><citedRange unit="page">149–157</citedRange></bibl>
+                        <bibl><ref target="#ZhangGuangcun2003"/><citedRange unit="page">215–235</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">121–122</citedRange></bibl>
+                        <bibl><ref target="#ZhangGuangcun2006b"/><citedRange unit="page">221–224, 227</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">112–118</citedRange></bibl>
+                        <bibl><ref target="#Harrist2008"/><citedRange unit="page">164–166, 180</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Tie_2_with_stone.jpg">3D model of the rock surface of Tie 2 overlaid with rubbings from set A</ref></bibl>
+                        <bibl><ref target="Tie_2_B.jpg">Rubbing B of Tie 2</ref></bibl>
+                        <bibl><ref target="Tie_2_C.jpg">Rubbing C of Tie 2</ref></bibl>
+                        <bibl><ref target="Tie_2_r_5m_Shisong_part_G7S97737-1.jpg">Mount Tie, part of the Stone Hymn on the rock, Tie 2; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="tieshan_2_alleZeichen_01.jpg">Upper half of rubbing A of Tie 2</ref></bibl>
+                        <bibl><ref target="tieshan_2_alleZeichen_02.jpg">Lower half of rubbing A of Tie 2</ref></bibl>
+                        <bibl><ref target="Tie_r_Shisong_night_stitch.jpg">Section of Tie 2, showing columns 5–12, with characters 16–35 for columns 5–9, and characters 16–34 for columns 10–12</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tie_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<g rend="variant">石</g><g rend="variant">頌</g>
+<lb n="1"/>觀 <unclear>行</unclear><unclear>□</unclear><unclear>者</unclear><unclear>下</unclear><unclear>□下</unclear>曰：<g>沧</g><supplied reason="lost">海</supplied><unclear>永</unclear><unclear>不</unclear><unclear>水</unclear>澹，<unclear>清</unclear><unclear>□</unclear><unclear>濤</unclear>波而<unclear>難</unclear><unclear>□</unclear>守；<g rend="variant">赤</g><unclear>電</unclear><unclear>□</unclear><unclear>興</unclear><unclear>□</unclear><unclear>六</unclear>震， <unclear>朱</unclear><unclear>□</unclear><unclear>火</unclear>光而易滅。 但以四毒<unclear>纏</unclear><unclear>□</unclear>躬，<unclear>八</unclear><unclear>□</unclear><unclear>行</unclear><g>疵</g><unclear>縈</unclear><unclear>□</unclear><unclear>榮</unclear>骨，<g>穢</g><g rend="variant">納</g><g>皆</g><g rend="variant">羅</g>，<g rend="variant">孰</g> 有誰<g>无</g>？自非<g rend="variant">體</g>括三<g>乗</g>，身 苞十力，<g rend="variant">詎</g><g rend="variant">辯</g>
+<lb n="2"/><unclear>□□</unclear><g rend="variant">之</g><g rend="variant">章</g>，烏<g rend="variant">知</g>救<g rend="variant">護</g><g rend="variant">之</g>品者哉！是<g>叺</g><unclear>有信</unclear><unclear>□□</unclear><unclear>佛</unclear><unclear>□</unclear><g>弟</g><g rend="variant">子</g><persName>匡 喆</persName>，及弟<persName>顯</persName>、<persName>□</persName>、<persName>祖</persName>、<persName>珎 ，</persName><persName>漢 丞相 衡</persName><g rend="variant">之</g>苗裔<unclear>也</unclear>。秀<g rend="variant">徳</g>自天，英姿<g rend="variant">獨</g><g rend="standard">拔</g>。知<g rend="variant">宏</g><g rend="variant">綱</g>尚<g rend="variant">缺</g>，<unclear>察</unclear><unclear>□</unclear>地<g rend="variant">紐</g>方<unclear>傾</unclear>； <unclear>嘆</unclear>
+<lb n="3"/><unclear>沧</unclear><unclear>□</unclear><unclear>海</unclear><unclear>□</unclear><g rend="variant">猶</g><g rend="variant">遷</g>，<g rend="variant">嗟</g><unclear>太</unclear><unclear>大</unclear><unclear>□</unclear><g rend="variant">山</g>言落。遂棄<g rend="variant">烏</g><g rend="variant">塗</g>而在<unclear>懷，</unclear><unclear>□</unclear><unclear>收</unclear><unclear>□</unclear><g>凊</g><g>骹</g>而<unclear>□</unclear><g>府</g>。<g>扵</g>是乃與同<g>義</g>人<persName>李 桃</persName>， <unclear>湯</unclear><unclear>□</unclear><unclear>□</unclear>、<unclear>𡛏</unclear><unclear>娥</unclear><unclear>□</unclear><unclear>姣</unclear><unclear>□奴</unclear><g rend="standard">等</g>，可<g rend="variant">謂</g>門抽杞<g rend="variant">梓</g>，家<g rend="variant">握</g>芳<g rend="variant">蘭</g>，<g rend="standard">颯</g><g rend="standard">尒</g><unclear>龍騰，</unclear><unclear>□□</unclear><g rend="standard">豁</g><g>然</g>鳯
+<lb n="4"/>擧。乃<g rend="variant">率</g><g rend="variant">邑</g>人，敢欲寄<g rend="standard">泉</g> 天<g rend="variant">沼</g>，<g rend="variant">共</g>汲 <g rend="variant">無</g><g rend="variant">竭</g><g rend="variant">之</g><g rend="variant">津</g>；<unclear>歸</unclear><unclear>□</unclear><unclear>事</unclear>財法肆，同<unclear>同</unclear><unclear>伺</unclear><unclear>司</unclear><unclear>回</unclear><unclear>囗</unclear><unclear>取</unclear><unclear>□</unclear><unclear>以</unclear>永用<g rend="variant">之</g>寶。<g>仍</g><g rend="variant">割</g>家<g rend="variant">貲</g>，<g>捨</g>如<unclear>霜</unclear>葉。在皇<g rend="variant">周</g>大像元<g rend="variant">年</g>，歳大<g>淵</g><g rend="variant">獻</g>，八月<g rend="variant">庚</g>申<g rend="standard">朔</g>，十
+<lb n="5"/>七日<unclear>丙</unclear>子， <g rend="variant">瑕</g>丘東南大<g rend="variant">崗</g>山南<unclear>崗</unclear><unclear>□</unclear><g rend="variant">之</g><g rend="variant">陽</g>，前觀邾<g rend="variant">嶧</g><g rend="variant">峨</g><g>峨</g>，覩拂<unclear>漢</unclear><unclear>□</unclear><unclear>之峯 ；</unclear><unclear>□□</unclear>却<g>瞻</g><g rend="variant">岱</g><g rend="variant">巘</g><g>魏</g><g>魏</g>， <unclear>眺</unclear><unclear>□</unclear><unclear>北</unclear>排雲<g rend="variant">之</g><g rend="variant">嶽</g>。<g rend="variant">兼</g><g rend="variant">復</g>左顧昌<g rend="variant">巖</g>，右<g rend="variant">臨</g><g>傳</g><g rend="standard">馹</g>； 表<g>裏</g>山川，林
+<lb n="6"/><unclear>□</unclear><unclear>漢</unclear><unclear>茫</unclear><unclear>交</unclear><unclear>□</unclear><unclear>文</unclear><g rend="variant">暎</g>。<g>扵</g>是有<unclear>亝</unclear><persName>大 沙門 安 法師</persName>者，道<g rend="variant">鑒</g>不二，<g rend="variant">徳</g>悟一<g rend="variant">原</g>，匪直秘相咸<g rend="variant">韜</g>，書工尤 <g rend="standard">最</g>。乃請<g rend="standard">神</g><g rend="variant">豪</g><g>扵</g>四<g rend="variant">顯</g><g rend="variant">之</g>中，敬<g rend="variant">寫</g>大集<g rend="standard">經</g>穿菩提品九百
+<lb n="7"/><g rend="variant">卅</g><g>字</g>，<unclear>遺</unclear><unclear>□</unclear><unclear>道</unclear>斯<g rend="variant">勝</g>句，以<unclear>□</unclear><g rend="variant">拔</g>世。遂乃<g rend="variant">約</g>石<g>啚</g><unclear>碑，</unclear><unclear>□</unclear><g>㷬</g>炳常<g rend="variant">質</g>。六<g rend="variant">龍</g>上<g>繞</g>，口<unclear>瑩</unclear><unclear>縈</unclear><unclear>□</unclear><unclear>塋</unclear><g rend="variant">五</g>彩<unclear>□</unclear>雲；雙<g rend="variant">龜</g>下<g rend="variant">蟠</g>，甲負三<g>階</g><g rend="variant">之</g><g rend="variant">路</g>。<g rend="variant">縱</g>使<g rend="variant">崐</g><g>崘</g>玉<g rend="variant">諜</g>， <unclear>東</unclear><unclear>□</unclear>觀金<g>簡</g>； <persName>周 穆</persName>
+<lb n="8"/>記<unclear>功，</unclear><unclear>□</unclear><unclear>肋</unclear><persName>秦 皇</persName><g rend="variant">勒</g><g rend="variant">績</g>；<unclear>□</unclear><g rend="variant">今</g><g rend="variant">勝</g><unclear>□</unclear>，<g rend="variant">譬</g><g>佊</g><g rend="variant">蔑</g>如也。<persName>釋迦</persName><g rend="variant">本</g>演<g rend="variant">之</g><g rend="variant">世</g>，<unclear>于</unclear><unclear>□</unclear><unclear>工</unclear><unclear>王</unclear>時十二<g rend="variant">那</g>由他<g rend="variant">衆</g>生<g rend="standard">發</g>菩提心，一<g>万</g>六千天子得无生法<g>忍</g>。<g>况</g><g rend="variant">此</g>群英，<g rend="variant">聯</g><g rend="variant">珪</g><g rend="variant">共</g>
+<lb n="9"/>琲，同<unclear>□</unclear><g rend="variant">善</g>心；採<persName>斑</persName><persName>倕</persName><unclear>之 巧，</unclear><unclear>□□</unclear>成斯福<g rend="variant">業</g>者乎！<g rend="variant">従</g><g rend="variant">今</g><g rend="variant">鎸</g><g rend="variant">搆</g>，逢<g>刧</g>火而莫燒；<g rend="standard">神</g><unclear>□□□</unclear>，<g rend="variant">對</g><unclear>炎</unclear><unclear>災</unclear><unclear>□</unclear><unclear>風</unclear><unclear>□</unclear>而常住。<g>尓</g><g rend="variant">其</g>丹青<unclear>□</unclear><unclear>□，</unclear><unclear>雄</unclear><unclear>唯</unclear><unclear>□</unclear><g rend="variant">所</g>以<g>啚</g><unclear>其</unclear>盛法；金石長存，
+<lb n="10"/><unclear>所</unclear><unclear>□</unclear><unclear>以</unclear><unclear>□</unclear><unclear>彫</unclear><unclear>□</unclear><g rend="variant">之</g>不朽。<g>此</g><g rend="variant">巖</g>不<g rend="variant">瑑</g> ， <g rend="variant">後</g><g rend="variant">葉</g>何觀？<g rend="variant">璋</g>才同返，<g rend="variant">鶩</g>藻謝<g rend="variant">歸</g>， <g rend="variant">猶</g><g rend="variant">覽</g><g rend="variant">此</g><g rend="variant">徵</g>，誠何<g>堪</g><g>抃</g><g rend="variant">躍</g>！聊<g rend="variant">措</g><g rend="variant">寡</g><g rend="variant">豪</g>，以申短<g rend="variant">韻</g>，乃作頌<g>粤</g>：
+<lb n="11"/><unclear>茫茫</unclear><unclear>□□</unclear><unclear>世□</unclear><unclear>大</unclear><g>道</g>， <unclear>非</unclear><unclear>□</unclear><unclear>若</unclear><unclear>□□</unclear>；<unclear>空</unclear><g rend="variant">来</g><g rend="variant">寂</g><g>住</g>，“<g>住</g>”，通“往”，見。《鄒縣金石續志》第136a頁，錄“空來寂往”。<g rend="variant">能</g><g>卷</g><g rend="variant">能</g>舒。想<unclear>□□</unclear><unclear>岸，</unclear><unclear>崖</unclear><unclear>□</unclear><unclear>□</unclear>離<g rend="variant">陷</g><g>途</g>；<g rend="variant">稱</g>肌代<g rend="variant">鳥</g>，放<g rend="variant">鴿</g><g rend="variant">殘</g><g rend="variant">軀</g>。六<g rend="variant">度</g>常<g>滿</g>，三空不<g rend="variant">缺</g>；敢<g rend="variant">緝</g><g>遺</g>訓，式<g rend="variant">彰</g><g>餘</g>烈。<g rend="variant">縑</g>竹<g rend="variant">易</g><g rend="variant">銷</g>，
+<lb n="12"/>金石<g rend="variant">難</g>滅；託以<g>髙</g>山，永<g rend="standard">留</g>不<g rend="variant">絕</g>。尋<g rend="variant">師</g><g>珤</g><g rend="variant">翰</g>，區<unclear>□</unclear><unclear>縣</unclear><unclear>懸</unclear><unclear>□</unclear><unclear>獨</unclear><unclear>乃</unclear><g>髙</g>。<unclear>精</unclear><unclear>清</unclear><unclear>青</unclear><g rend="variant">跨</g><g>羲</g><persName>誕</persName>，妙<g rend="variant">越</g><persName>英</persName><persName>繇</persName>。如<g rend="variant">龍</g><g rend="variant">蟠</g>雾，似鳯騰<g rend="standard">霄</g> 。聖<unclear>人</unclear><unclear>□</unclear><g rend="variant">幽</g><g rend="variant">軌</g>，<g rend="standard">神</g><unclear>□</unclear><unclear>芝</unclear><g>秘</g>法。<g rend="variant">従</g><g rend="variant">茲</g><g>贙</g><unclear>相</unclear><unclear>□</unclear><unclear>佛</unclear> ，<g rend="standard">樹</g><g rend="variant">標</g>永<g>刧</g> 。
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="Yu Zhang">沧</lem><rdg wit="R1 R3 Shandong Yang Wang Shike An Ai LF2">泡</rdg><rdg wit="Shanzuo">池</rdg></app>
+<app><lem wit="Shanzuo Yang Yu Shike LF1 Zhang">但</lem><rdg wit="Shandong Wang Ai">俱</rdg></app>
+<app><lem wit="R1 R3 Shanzuo_2 Shandong Yang Wang Yu Shike An_2 Ai LF2">馹；</lem><rdg wit="R2 LF3">騶</rdg></app>
+<app><lem wit="R1 Wang Shike An_2 Ai Zhang_2 LF2">神</lem><rdg wit="Shanzuo_2 Yu_2 LF1">伸</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>As the Contemplation of Practice says: The great blue sea rolls forever, and the clear waves are hard to hold. The red lightening rises and quakes, and the vermillion radiance quickly perishes. And yet, the Four Poisons entangle the body, the Eight Faults wind around the bones. The net of defilements ensnares us all. Who is free of them, who is not? Those, whose frame does not encompass the Three Vehicles and whose body does not enclose the Ten Powers, cannot understand the texts that [. . .] [. . .], and have no way to know the chapters that save and protect!</p>
+                <p>Thus, there were the devout disciples of the Buddha, Kuang Zhe and his younger brothers, Xian , [. . .] , Zu , and Zhen , descendants of the Han Chief Minister [Kuang] Heng [fl. 48–32 BCE], endowed with the excellent virtue bestowed by Heaven, outstanding in their heroic bearing. Knowing that the vast hawsers of heaven have long been deficient and discerning that the earth’s pivot is near collapse, and they sighed that yet the great blue sea also changes, and bemoaned that even Mount Tai falls. Consequently, they have embraced within their hearts the renunciation of the bemired paths and they have [. . .] within their bowels the acceptance of the pure body [of Buddhism]. Thereupon, along with like-minded persons, Li Tao , Tang [. . .] , [Tang] Tou,Pronunciation unclear. The Hanyu da zidian 漢語大字典 gives the pronunication of tou 投, see 1: 1030a. and others—willows and catalpas of their lineages, fragrant orchids of their families—they, swift as dragons soaring, sudden as phoenixes taking flight, led the people of this lay society, and humbly wished to entrust their resources to the Heavenly Pond, so as to draw together from the Inexhaustible Reservoir, to dedicate their wealth to Dharma cloisters, so as to jointly lay hold of a treasure of everlasting use. Accordingly, they have cut into their family resources, casting them aside like frost-stricken leaves.</p>
+                <p>On the seventeenth day, a bingzi day, of the eighth month, which began on a gengshen day, Jupiter in Pisces, first year of the daxiang era of the August Zhou dynasty [September 23, 579]. [Here], to the southeast of Xiaqiu, on the southern slope of the Southern Gang of the Great Mount Gang. Ahead one can see Mount Zhu Yi rising majestically, and can make out its peak reaching the Milky Way. Turning around, one can look into the distance at the looming magnificence of Mount Dai and gaze toward that sacred mountain parting the clouds. Furthermore, to the left, the Chang Cliff comes into view, and, to the right, one overlooks the post road. Surrounded by mountains and streams, with groves and [. . .] resonating with each other. And there was the Great Renunciant ( śramaṇa ), Dharma Master An of the Qi [fl. 562–579], whose way has illuminated non-duality, whose virtue has awakened to the One Origin. Not only does he grasp all the mysteries—his calligraphic skill is of the very highest order. Therefore, [the donors] have requested that this Divine Brush [here] amidst the Four Eminences, inscribe with veneration the 930 characters of the “Piercing the Bodhi Chapter” of the Great Collection Sutra , to leave behind these surpassing words in order [. . .] to rescue the world.</p>
+                <p>Consequently, they then painted the rock, picturing a stele, rendering incandescent its mundane material. Six dragons encircle it above, their mouths glowing with five-colored [. . .] clouds; two tortoises crouch below, their shells supporting the path of three steps. Even the jade plaques from Mount Kunlun, the golden slips in the Eastern Pavilion [Library], the recorded merits of [King] Mu of Zhou, and the inscribed achievements of the Emperor of Qin ; [. . .] the present surpassing [carving], compared with it, they are trivial! During the age of the original preaching by Śākyamuni , at that time, twelve nayuta of beings put forth the bodhi mind, and sixteen thousand gods attained the Acceptance that dharmas are Without Birth. Is this not comparable with this group of luminaries, who have collected jewels and gathered pearls, and who, being of the same [ . . .] and of good minds, have chosen craftsmen as skilled as Ban and Chui to complete this meritorious act?</p>
+                <p>From now on, when this engraved text encounters the inferno at the end of the eon, it will not be consumed. When its divine [. . .] [. . .] [. . .] faces those scorching winds, it will forever abide. And these reds and greens [. . .] [. . .], this is why they illustrate the flourishing Dharma. Metal and stone long endure, this is why engraving upon them never decays. Were this cliff not hewn, what would later ages see? Jewel-stuff will all revert; duckweed will wither and return [to earth]. Yet, gazing upon these signs, truly, how can you not clap your hands and leap [for joy]! Reluctantly, I take up my scant-haired brush and employ short rhymes, to make a hymn, which says:</p>
+            </div>
+        </body>
+    </text>
+</TEI>

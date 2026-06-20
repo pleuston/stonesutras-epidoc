@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LGj_1.4">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">860年再立《大佛頂》石幢的題記</title>
+                <title xml:lang="en">Colophon of 860 on the Re-Erection of the Great Buddha-Corona Stone Pillar</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">LGj_1.4</idno>
+                        <idno type="EDEp">LGj_1.4</idno>
+                        <idno type="jinshi">sutra-000213</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Colophon of 860 on the Re-Erection of the Great Buddha-Corona Stone Pillar</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="TK_pillar_8_C_LGj_1_4_s.jpg">Colophon of 860 on the re-erection of the Great Buddha-Corona Stone Pillar (LGj 1.4) in section 8C of LGj 1.2; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="TK_pillar_8_C_LGj_1_4_r.jpg">Rubbing of the colophon of 860 on the re-erection of the Great Buddha-Corona Stone Pillar (LGj 1.4) in section 8C of LGj 1.2; photograph taken in 2023</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:LGj_1.4"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+第八面
+<lb n="1b"/>大中十<g>四年</g>十月十九日此段録文在上段題記之下，上下以雙框與上文隔開。刻字略小於上文，記録唐大中十四年（860）再立此幢之事，因此用<foreign xml:lang="en">b</foreign>標識。<g>楊</g><supplied reason="lost">家</supplied>村<g>西</g>社奉<g>爲。貟外</g>直□“員外直□”四字刻於“奉爲”二字左下方，刻於兩行之間。■<supplied reason="lost">懿宗</supplied>
+<lb n="2b"/>皇帝<g>再</g>立《大<g>佛頂</g>》石幢。當村老人<g>䒭</g>： 
+<lb n="3b"/><g>尊勝社</g>官<g>元</g><g rend="specialfont">𠦑</g><g rend="specialfont">𠅙</g>■■<g>録事</g><g>楊義</g>全■■王文<g>義</g>
+<lb n="4b"/>■<g>賈</g>士莒■<g>劉</g><g>従真</g>■<g>賈</g>士倫■<g>陳</g>有良。光思“光思”二字緊挨“陳有良”三字左側，刻於兩行之間。■王<g>元楚</g>
+<lb n="5b"/> ■<g>馬</g>公<g>素</g>■<g>史懷貞</g>。■■■■■次□毛氏“□毛氏”三字刻於“史懷貞”左下側，位於第五、第六行之間。
+<lb n="6b"/> 院主和尚玄<g>名</g>■都<g>判壠西</g>李惟<g>恭</g>■郎<g>顯于</g>存“郎顯于存”四字刻於“李惟恭”右下側，位於兩行之間。
+<lb n="7b"/>■■亡績紀<g>扵</g>此
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>On the nineteenth day of the tenth month of the fourteenth year of the dazhong era [May 11, 860], the West [Buddhist] Association of Yang[. . .] Village re-erected the Great Buddha-Corona stone pillar for emperor Yizong.The name of this emperor, who reigned from 859–873, appears to have been willfully destroyed, as the lower edge of this panel of the pillar was chipped off. The elders of the respective village: The official of the Glorious [Buddha Crown Buddhist] Association, Yuan Shuliang; the Recorder Yang Yiquan; Wang Wenyi; Jia Shiju; Liu Congzhen; Jia Shilun; Chen Youliang; Wang Yuanchu; Ma Gongsu; Shi Huaizhen. The Abbot, monk Xuanming. The Chief Assistant Li Weigong of Longxi.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

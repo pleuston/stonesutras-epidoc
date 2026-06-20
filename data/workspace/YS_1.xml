@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="YS_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《文殊師利所説摩訶般若波羅蜜經》九十八字節文</title>
+                <title xml:lang="en">Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>YS（摩崖原石）</repository>
+                        <idno type="inventory">YS_1</idno>
+                        <idno type="EDEp">YS_1</idno>
+                        <idno type="jinshi">sutra-000410</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                                <condition>1974年破壞殆盡 / totally destroyed in 1974</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate n="北齊" cert="low" datingMethod="#gregorian-converted">北齊</origDate>
+                            <origPlace corresp="place-yang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>no rubbing extant.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 39</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21153b</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">300</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjiuzhihuibian1986"/><citedRange unit="page">26</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">256</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">9</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">13</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">78–79</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 51</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:YS_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>
+<lb n="T08n0232_0731a15"/><supplied reason="lost">文殊師利白佛言：“</supplied><persName>世尊！</persName><supplied reason="lost">何</supplied>
+<lb n="02"/><supplied reason="lost">故名</supplied><supplied reason="lost">般若波羅蜜？”</supplied><persName>佛</persName><supplied reason="lost">言：“般</supplied>
+<lb n="03"/><supplied reason="lost">若波羅蜜，</supplied><supplied reason="lost">無邊、</supplied><supplied reason="lost">無際，</supplied><supplied reason="lost">無</supplied><supplied reason="lost">名、</supplied>
+<lb n="04"/>
+<lb n="T08n0232_0731a17"/><supplied reason="lost">無相，</supplied><supplied reason="lost">非思量、無歸依、無</supplied><supplied reason="lost">洲</supplied>
+<lb n="05"/><supplied reason="lost">渚，</supplied><supplied reason="lost">無犯、無福，無晦、無眀，</supplied><supplied reason="lost">如</supplied>
+<lb n="06"/><supplied reason="lost">法界</supplied><supplied reason="lost">無有分齊，亦無限數，</supplied>
+<lb n="07"/><supplied reason="lost">是名般若波羅蜜，亦名</supplied><supplied reason="lost">菩</supplied>
+<lb n="08"/><supplied reason="lost">薩</supplied><supplied reason="lost">摩訶薩</supplied><supplied reason="lost">行處。非</supplied><supplied reason="lost">行、</supplied><supplied reason="lost">非不</supplied>
+<lb n="09"/>
+<lb n="T08n0232_0731a20"/><supplied reason="lost">行處，悉入</supplied><supplied reason="lost">一乗，</supplied><supplied reason="lost">名非行處。</supplied>
+<lb n="10"/><supplied reason="lost">何以故？</supplied><supplied reason="lost">無念</supplied><supplied reason="lost">無作</supplied>
+<lb n="T08n0232_0731a21"/><supplied reason="lost">故。”</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Mañjuśrī addressed the Buddha, saying: “ World-Honored One , why is it named prajñāpāramitā ?” The Buddha said: “ Prajñāpāramitā is without boundary, without bourn; without name, without attributes; inconceivable, without refuge, without sandbank; without sin, without merit; without obscurity, without illumination. Like the Realm of the Law it is without demarcation and also limitless in number. This is named prajñāpāramitā . It is also named the Site of Bodhisattva-Mahāsattva Practice. Since it is neither a site of practice nor of non-practice—all [Sites of Bodhisattva-Mahāsattva Practice] belonging to the One Vehicle—it is named the Site of Non-Practice. Why is this? Because it is unthought and unconditioned.”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

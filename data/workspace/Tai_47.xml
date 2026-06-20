@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tai_47">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">趙賢《窮趣》刻銘，1578年</title>
+                <title xml:lang="en">Zhao Xian, Indulging in Emotions, 1578</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tai（摩崖原石）</repository>
+                        <idno type="inventory">Tai_47</idno>
+                        <idno type="EDEp">Tai_47</idno>
+                        <idno type="jinshi">sutra-000346</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Zhao Xian, Indulging in Emotions, 1578</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tai_47"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>玩聽泉枕
+<lb n="2"/>誰人題作聽泉枕，
+<lb n="3"/>我道還為説法臺。
+<lb n="4"/>上古老僧骨已朽，
+<lb n="5"/>空留陳跡任相猜。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Enjoying the Pillow for Listening to the Wellspring</p>
+                <p>Who was it who inscribed“Pillow for Listening to the Wellspring?”I would rather say“Platform for Preaching the Law.”Those old monks of high antiquity,Their bones have decayed.They left only these hoary traces behind,For us to guess at.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

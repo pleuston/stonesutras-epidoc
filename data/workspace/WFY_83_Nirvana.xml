@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="WFY_83_Nirvana">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">WFY_83_Nirvana</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>WFY_83（摩崖原石）</repository>
+                        <idno type="inventory">WFY_83_Nirvana</idno>
+                        <idno type="EDEp">WFY_83_Nirvana</idno>
+                        <idno type="jinshi">sutra-000390</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>WFY_83_Nirvana</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-groveoftherecliningbuddha"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="">rubbing</ref></bibl>
+                        <bibl><ref target="">stone</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:WFY_83_Nirvana"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+隸定録文Transcription《佛説大般涅槃經》The Great Parinirvāṇa Sutra83號窟<foreign xml:lang="en">d</foreign> 壁 <foreign xml:lang="en">Cave 83, wall d</foreign>
+<lb n="1"/>
+<lb n="T12n0374_0433c22"/><supplied reason="lost">《大般涅槃經•聖行品》之</supplied>二十二本録文根據窟壁上石經排印，以《大正藏》本《大般涅槃經》第十二卷（T#374，12：433c22－440a13）對勘出校。關於字形與補充文字的處理，詳見本卷“凡例”。
+<lb n="2"/>
+<lb n="T12n0374_0433c26"/><supplied reason="lost">“復次，</supplied><g>善男</g>子！菩<supplied reason="lost">薩</supplied>摩訶薩<supplied reason="lost">聖</supplied>行<supplied reason="lost">者，</supplied>觀察是<g>身</g>頭至<g>足</g>，其中唯有<g>髮</g>毛爪齒，不<g>浄</g>垢穢。<supplied reason="lost">皮肉筋骨，脾腎心肺，肝膽腸胃，生熟二藏，大小便利，涕唾目淚，肪膏腦膜，骨髓膿血，腦胲諸 脈。菩薩如是，專念觀時。誰有</supplied>
+<lb n="3"/><supplied reason="lost">是</supplied>我，我<g>為</g><supplied reason="lost">屬 誰？住在</supplied>何<g>處</g>？誰<supplied reason="lost">屬</supplied><g>扵</g>我？<g>復</g>作是念：骨是我 也，離骨是子。<g>菩薩</g><g>尒</g>時除去皮肉，唯觀<supplied reason="lost">白骨，復作是念：骨色相異，所謂青黃赤白及 以鴿色，如是骨相亦復非我。何以故？我者，亦非青黃赤白及以鴿色。菩薩繫心作是</supplied>
+<lb n="4"/>觀
+<lb n="T12n0374_0434a07"/>時，即得<g>断</g>除一<g>切</g>色欲。<supplied reason="lost">復</supplied>作是念：如是骨
+<lb n="T12n0374_0434a08"/>者，<g>從</g><g>囙</g> 緣生。依<g>囙足</g><supplied reason="lost">骨</supplied>以<supplied reason="lost">駐</supplied>踝骨，依<g>囙</g>踝 
+<lb n="T12n0374_0434a09"/>骨以<supplied reason="lost">駐膊</supplied>骨，<supplied reason="lost">依囙膊骨以駐膝骨，依囙膝 骨以駐髀骨，依囙髀骨以駐臗骨，依囙臗骨以駐腰骨，依囙腰骨以駐脊骨，依囙脊骨以駐肋骨，</supplied>
+<lb n="5"/><g>復</g><g>囙</g>脊<g>骨</g>上駐項骨，依<g>囙</g>項骨以駐頷骨，依<g>囙</g><g>頷</g>骨<supplied reason="lost">以</supplied>駐牙齒，上有髑髏，復<g></g>項骨以駐膊骨，依囙膊<supplied reason="lost">骨以駐臂骨，依囙 臂骨以駐腕骨，依囙腕骨以駐掌骨，依囙掌 骨以駐指骨。菩薩摩訶薩如是觀時，身所有 骨一切分</supplied>
+<lb n="6"/>離，<g>得</g>是<g>觀</g>已，即<g>断</g>三欲。一、形貌欲，<supplied reason="lost">二、姿</supplied>態欲，三、細觸欲。<g>菩薩</g>摩訶薩觀青骨時，
+<lb n="T12n0374_0434a19"/>見此大地，東、西、南、北，<supplied reason="lost">四維上下，悉皆青相。如青色觀，黃白鴿色，亦復如</supplied>是。菩薩摩訶薩作
+<lb n="T12n0374_0434a21"/>是觀時，<supplied reason="lost">眉間即出青黃赤白鴿等色光。是 菩薩扵是</supplied>
+<lb n="7"/>一一諸光<g>明</g>中<g>見</g>有<g>佛</g>像。<g>見</g>已<supplied reason="lost">即 問：‘</supplied>如此身者，不<g>浄囙緣</g>，和合共成。云何而<g>得</g>
+<lb n="T12n0374_0434a24"/>坐起、行住、屈申、俯仰，視瞬、喘息、悲泣、喜<supplied reason="lost">笑？此 中无主，誰使之然？’作是問已，光中諸佛忽 然不現。復作是念：或識是我，故使諸佛不為我説。復觀此識次</supplied>
+<lb n="8"/><g>第</g>生<g>滅</g>，猶如<g>流</g>水，亦<g>復</g>非
+<lb n="T12n0374_0434a28"/>我。復作是念：<g>若</g>識非我，出息入息，或<g>能</g>是我。
+<lb n="T12n0374_0434a29"/><g>復</g>作是念：是出入息，直是風也。而是風性，<supplied reason="lost">乃是四大。四大之中，何者是我？地性非我，水、火、風性亦復非我。復作是念：此身一切悉无 有我，唯有心風囙緣，和合示現。種</supplied>
+<lb n="9"/>種<g>所</g>作<g>事</g>
+<lb n="T12n0374_0434b04"/><g>業</g>，<g>譬</g>如呪力幻術<g>所</g>作。<supplied reason="lost">亦如</supplied>箜篌，<g>随</g>意出聲。
+<lb n="T12n0374_0434b05"/>是故<g>此</g>身如是不<g>浄</g>，假<g>衆囙</g>緣和合共成。而
+<lb n="T12n0374_0434b06"/><g>扵</g>何<g>處</g>生此貪欲？<supplied reason="lost">若被罵辱，復扵處而生瞋恚。而我此身三十六物，不浄臭穢，何處當有受罵辱者？若聞其罵，即便思惟：以何音聲</supplied>
+<lb n="10"/>
+<lb n="T12n0374_0434b09"/>而<g>見</g>罵也？一一音聲不能見罵，若一不<g>能</g>
+<lb n="T12n0374_0434b10"/>多亦不<g>能</g>，以是<g>義</g>故，不應生瞋。<g>若</g>他<g>来</g>打亦 
+<lb n="T12n0374_0434b11"/>應思惟。如是打者<g>從</g>何而生？<g>復</g>作<supplied reason="lost">是念：囙手刀杖及以我身故得名打。我今何緣橫瞋 扵他，乃是我身自招此咎。以我受是五陰身故，譬如囙的則有箭中。我</supplied>
+<lb n="11"/>身亦<g>尒</g>，有身有打。 
+<lb n="T12n0374_0434b15"/>我<g>若</g>不忍，心則散亂。心<g>若</g>散亂，則失正念。<g>若</g>
+<lb n="T12n0374_0434b16"/>失正念，則不<g>能</g>觀善不善<g>義</g>。<g>若</g>不<g>能</g>觀善不
+<lb n="T12n0374_0434b17"/>善<g>義</g>，則<supplied reason="lost">行</supplied>惡法。惡法<supplied reason="lost">囙緣，則墮地獄，畜生、餓鬼。</supplied>菩薩<g>尒</g>時作<supplied reason="lost">是</supplied>觀<supplied reason="lost">已，得四念處。得四念處 已，則得住扵堪忍地中。菩薩摩</supplied>
+<lb n="12"/>訶<g>薩</g>，住是地
+<lb n="T12n0374_0434b20"/>已，則<g>能</g>堪忍，<g>貪</g>欲<supplied reason="lost">恚</supplied><g>癡</g>。亦<g>能</g>堪忍，寒熱飢<g>渴</g>、
+<lb n="T12n0374_0434b21"/><g>蚊</g><g>虻蚤</g>虱、暴風<g>惡</g>觸、種種<g>疾疫</g>、惡口罵詈、撾
+<lb n="T12n0374_0434b22"/>打楚撻。身心<supplied reason="lost">苦惱，</supplied>一切<g>能</g>忍，是故名<g>為</g><supplied reason="lost">住</supplied>堪
+<lb n="T12n0374_0434b23"/>忍地。”迦葉菩薩摩訶薩白<g>佛</g>言：“<supplied reason="lost">世尊！菩薩 未得住不動地浄持戒時，頗有囙緣得破戒 不？”</supplied>
+<lb n="13"/>“<g>善男</g>子！有<g>菩薩</g>未<g>得</g>住不動地，有<g>囙</g>緣 
+<lb n="T12n0374_0434b26"/>故，可<g>得</g>破<g>戒</g>。”迦<g>葉敬</g>諾：“何者是也？”佛言：
+<lb n="T12n0374_0434b27"/>“迦葉！<g>若</g>有<g>菩薩</g>知以破<g>戒</g><g>囙</g>緣，則<g>能</g><supplied reason="lost">令人</supplied>受
+<lb n="T12n0374_0434b28"/>持<supplied reason="lost">愛樂大乘</supplied>經典，<supplied reason="lost">又</supplied>能令其讀誦通利書<g>寫</g>
+<lb n="T12n0374_0434b29"/><g>經</g>卷，廣<supplied reason="lost">為他説，不退轉扵阿耨多羅三藐三 菩提。為如是故，故</supplied>
+<lb n="14"/>得破<g>戒</g>。<g>菩薩</g><g>尒</g>時應作是
+<lb n="T12n0374_0434c02"/>念：我寧一劫，<g>若</g>减一劫，堕<g>扵</g>阿<g>鼻</g>地獄受罪。 
+<lb n="T12n0374_0434c03"/>要必當令如是之人不退轉<g>扵</g>阿<g>耨</g>多羅三藐 <supplied reason="lost">三菩</supplied>提。<supplied reason="lost">迦葉！</supplied>以是<supplied reason="lost">囙緣菩</supplied>薩摩訶薩得毀<g>浄</g>
+<lb n="T12n0374_0434c05"/><g>戒</g>。”<g>尒</g>時<supplied reason="lost">文殊</supplied>師利<g>菩薩</g><supplied reason="lost">摩訶薩</supplied>白佛言：“<supplied reason="lost">世尊！若</supplied>有菩薩攝取護持，如是
+<lb n="15"/>之人令不退<g>扵菩</g>
+<lb n="T12n0374_0434c07"/>提之心，<g>為</g>是<g>毀戒</g>，若堕阿<g>鼻</g><g>无</g>有是<g>處</g>。”尒
+<lb n="T12n0374_0434c08"/>時<g>佛</g>讚文殊<g>師</g>利：“善哉善哉！如汝<g>所説</g>。我
+<lb n="T12n0374_0434c09"/>念往昔<g>扵</g>閻浮提<supplied reason="lost">作</supplied>大國王，名曰仙<supplied reason="lost">預，愛念</supplied>敬重大乘經<g>典</g>。其心純善，<g>无</g>有<g>麁</g>惡<supplied reason="lost">嫉</supplied>
+<lb n="T12n0374_0434c11"/>妬慳<supplied reason="lost">悋。</supplied>口常宣<g>説</g>愛<supplied reason="lost">語、</supplied>善語，身常攝護貧<g>窮</g>、
+<lb n="T12n0374_0434c12"/>孤
+<lb n="16"/><g>獨</g>，布施精進，<g>无</g>有休廢，時世<g>无佛聲</g>聞、緣
+<lb n="T12n0374_0434c13"/>覺。我<g>扵</g><g>尒</g>時<g>愛</g>樂大乘方<g>等經典</g>。十二年中，
+<lb n="T12n0374_0434c14"/>事婆羅門供給<g>所</g>須。過十二年，施<supplied reason="lost">安</supplied>已訖。即
+<lb n="T12n0374_0434c15"/>作是言：‘師<supplied reason="lost">等</supplied>今應發阿<g>耨</g>多羅三<g>藐</g>三菩提
+<lb n="T12n0374_0434c16"/>心。’婆羅門言：‘大王！菩提之性是<g>无所</g>有。大
+<lb n="T12n0374_0434c17"/>乘經典亦<g>復</g>如是。大王！
+<lb n="17"/>云何乃令人物同<g>扵</g>？’<g>善男</g>子！我<g>扵</g><g>尒</g>時心重大乘，聞婆羅 
+<lb n="T12n0374_0434c19"/>門誹謗方<g>等</g>，聞已即時断其命根。<g>善男</g>子！以
+<lb n="T12n0374_0434c20"/>是<g>囙</g>緣<g>從</g>是已<supplied reason="lost">来</supplied>不堕地獄。<g>善男</g>子！<supplied reason="lost">擁</supplied>護攝
+<lb n="T12n0374_0434c21"/>持大乘<g>經典</g>，乃有如是<g>无</g>量勢力。 
+<lb n="T12n0374_0434c22"/><g>復</g>次，迦<g>葉</g>！又有聖<supplied reason="lost">行，所</supplied>謂四<supplied reason="lost">聖</supplied>諦，<g>苦</g>、集、<g>滅</g>、道
+<lb n="T12n0374_0434c23"/>是
+<lb n="18"/>名四諦。迦葉！<g>苦</g>者逼迫相，集者<g>能</g>生
+<lb n="T12n0374_0434c24"/>長相，<g>滅</g>者<g>寂滅</g>相，道者大乘相。<g>復</g>次，<g>善男</g>
+<lb n="T12n0374_0434c25"/>子！<g>苦</g>者現相，集者轉相，<g>滅</g>者除相，道者<g>能</g>
+<lb n="T12n0374_0434c26"/>除<supplied reason="lost">相。</supplied><g>復</g>次，<g>善男</g>子！<g>苦</g>者有三相：<g>苦</g><g>苦</g>相、行
+<lb n="T12n0374_0434c27"/><g>苦</g>相、壞<g>苦</g>相。集者<g>卄</g>五有，<g>滅</g>者<g>滅卄</g>五
+<lb n="T12n0374_0434c28"/>有，道者<supplied reason="lost">脩</supplied><g>戒</g>定慧。<g>復</g>次，<g>善男</g>子！有
+<lb n="19"/><g>漏</g>法者 
+<lb n="T12n0374_0434c29"/>有二種：有<g>囙</g>、有果。<g>无</g><g>漏</g>法者亦有二種：有
+<lb n="T12n0374_0435a01"/><g>囙</g>、有果。有<g>漏</g>果者，是則名<g>苦</g>。有<g>漏囙</g>者，則名
+<lb n="T12n0374_0435a02"/><g>為</g>集。<g>无</g><g>漏</g>果者，則名<g>為滅</g>。无漏<supplied reason="lost">囙</supplied>者，則名<g>為</g>
+<lb n="T12n0374_0435a03"/>道。<g>復</g>次，善<g>男</g>子！八相名<g>苦</g>，<g>所</g>謂生<g>苦</g>、老<g>苦</g>、
+<lb n="T12n0374_0435a04"/>病<g>苦</g>、死<g>苦</g>、<g>愛別離苦</g>、<g>怨</g>憎會<g>苦</g>、求不得<g>苦</g>、五<g>盛</g>
+<lb n="T12n0374_0435a05"/>陰<g>苦</g>，能生
+<lb n="20"/>The sutra was carved that far; the chapter was not completed. <supplied reason="lost">如是八苦法者，是名為囙。无有 如是八法之處，是名為滅。十力、四无所畏、三 念處、大悲，是名為道。……</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

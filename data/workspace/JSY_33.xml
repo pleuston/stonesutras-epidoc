@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_33">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪33號：程守訓《開法藏臺》刻銘，明萬曆三十一年</title>
+                <title xml:lang="en">JSY 33: Cheng Shouxun, Platform for Preaching the Canon of the Law, 1603</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_33</idno>
+                        <idno type="EDEp">JSY_33</idno>
+                        <idno type="jinshi">sutra-000175</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 33: Cheng Shouxun, Platform for Preaching the Canon of the Law, 1603</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="99"/>
+                                        <height quantity="75"/>
+                                    </dimensions>
+                                </support>
+                                <condition>基本完好 / fairly good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="6" writtenLines="2" style="writing-mode: vertical-rl">
+                                    <ab>V形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="4" max="6"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1603" n="明萬曆三十一年" when-custom="萬曆:31" period="sino:dynasty:ming" cert="high" datingMethod="#gregorian-converted">明萬曆三十一年</origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D35_r_C14_part_G7SB3053.jpg">Mount Tai, inscription JSY 33; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D35_DSC_0869.jpg">Rubbing of JSY 33; taken in 2015</ref></bibl>
+                        <bibl><ref target="Momei_Tai35_3.jpg">Upper part of column 9 of JSY 33; photograph taken in 2016</ref></bibl>
+                        <bibl><ref target="Momei_Tai35_4.jpg">Lower part of column 9 of JSY 33; photograph taken in 2016</ref></bibl>
+                        <bibl><ref target="Momei_Tai35_6.jpg">The three characters reading ai xiyou 哀西逰 in JSY 33, column 7; photograph taken in 2016 (left), rubbing taken in 2015 (right)</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_33"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>囗囗囗囗囗囗
+<lb n="2"/>囗，行□□□能
+<lb n="3"/>□□。□□流水
+<lb n="4"/>□纓□，□□乎此字中間一竪的最下端作一鈎，本録文故釋之爲“乎”。賴非第70頁，第25號；周郢和周郢第47頁釋之爲“平”字。
+<lb n="5"/>開法藏臺。貝葉□風
+<lb n="6"/>時呈逸，□□□雨□□
+<lb n="7"/>哀。西逰□□□□□，
+<lb n="8"/>箕踞<g>䧺</g>□□□□。
+<lb n="9"/>鳳池野史程守<supplied reason="lost">訓</supplied>。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>/1/ . . . /2/ . . . this excursion . . . able . . . /3/ . . . flowing water /4/ . . . tassel. . . ., alas,Due to the small hook at the end of the vertical stroke, we read the character as hu 乎. 70, no. 25, , and 47 transcribed it as ping 平. /5/ platform for preaching the canon of the Law. Palm leaves . . . wind /6/ appears untrammeled . . . rain . . . /7/ mourning. Journeying to the West . . . /8/ sitting at ease,The term jiju 箕踞 (sitting on the floor with legs outstretched) refers to a hermit’s unrestrained way of life. a hero . . .. /9/ Unappointed Scribe of the Phoenix Pond, Cheng Shouxun.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

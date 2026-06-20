@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Ziyang_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">天水山人”題款</title>
+                <title xml:lang="en">Inscription of “Mountain Man of Heavenly Water</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Ziyang（摩崖原石）</repository>
+                        <idno type="inventory">Ziyang_2</idno>
+                        <idno type="EDEp">Ziyang_2</idno>
+                        <idno type="jinshi">sutra-000431</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Inscription of “Mountain Man of Heavenly Water</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate n="六世紀下半" cert="low" datingMethod="#gregorian-converted">六世紀下半</origDate>
+                            <origPlace corresp="place-ziyang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Woodcut reproduction of a rubbing of ZYS 1.2 in Examination of Epigraphica of 1821. Reprint in 4: 788.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Jinshisuo"/><citedRange unit="page">4: 788</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21141</citedRange></bibl>
+                        <bibl><ref target="#Ziyangxianzhi_Guangxu"/><citedRange unit="page">99a</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="ZY-Jinshisuo_2.jpg">Rubbing A of ZYS 2, woodcut reproduction</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Ziyang_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<supplied reason="lost">［……］幽山［……］［……］頂［……］［……］鉅［……］。</supplied>
+<lb n="04"/>天水
+<lb n="05"/>山人
+<lb n="06"/>書。本録文根據影印本《金石索》第4册：第788頁摹刻仿拓本及其其旁短註推測而成。此短註見本頁“討論”部分。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>... tranquil mountain ... peak ... hard iron .... Written by the Mountain Man of Heavenly Water.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

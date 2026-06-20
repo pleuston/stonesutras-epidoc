@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JS_10">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">大空王佛</title>
+                <title xml:lang="en">Buddha King of Great Emptiness</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JS（摩崖原石）</repository>
+                        <idno type="inventory">JS_10</idno>
+                        <idno type="EDEp">JS_10</idno>
+                        <idno type="jinshi">sutra-000133</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:foming">
+                        <summary>Buddha King of Great Emptiness</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="188"/>
+                                        <height quantity="565"/>
+                                    </dimensions>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>“凵”形刻法和飛白刻</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="93" max="140"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0575" n="武平六年紀年" when-custom="武平:6" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">武平六年紀年</origDate>
+                            <origPlace corresp="place-jian"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of JS 10. Shandong Museum in Jinan (set C); photograph taken in 2005. Height 565 cm, width 188 cm. Published in Mount Jian: 2; Mount Jian: 2; 88; 145</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14483</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9247</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">468</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21152</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">135</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19551</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">294</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">13</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">287</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">86</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 54</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Xuzhai_Mingshu_Lu"/><citedRange unit="page">4: 2077</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14843b</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14483b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">469a</citedRange></bibl>
+                        <bibl><ref target="#Jinshisuo"/><citedRange unit="page">4: 775–776</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14194a</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 35</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21152b</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19551b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">135b</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9247b</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">294</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">32</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">204</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">253</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">15</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">4－5</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">53</citedRange></bibl>
+                        <bibl><ref target="#Lu_You2006b"/><citedRange unit="page">199</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">86</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2015a"/><citedRange unit="page">54</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="JS_10.jpg">Rubbing B of JS 10</ref></bibl>
+                        <bibl><ref target="JS_rub_JN_10_A_detail_ G7S91481.JPG">Rubbing A of JS 10</ref></bibl>
+                        <bibl><ref target="JS_10_E.jpg">Rubbing E of JS 10, woodcut reproduction</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JS_10"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/><persName>大空王佛</persName>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Buddha King of Great Emptiness</p>
+            </div>
+        </body>
+    </text>
+</TEI>

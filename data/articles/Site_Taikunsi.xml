@@ -1,0 +1,797 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Stele from Jingchuan Monastery at Taikun Monastery, Jingyang County</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shaanxi_volume3" xml:lang="en">Shaanxi Volume 3</title>
+                <title n="shaanxi_volume3" xml:lang="zh">陜西省第三卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="7"/>
+            </seriesStmt>
+
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>22.12.2023</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>File created</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Site_Taikunsi">
+        <front/>
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">涇陽縣涇川寺碑<!--（771）--></head>
+                <head type="author">温狄婭</head>
+                <p>
+                    <anchor xml:id="TaikunSi_start_zh">唐代長安薦福寺大戒律大師智舟（683－770）的紀念碑現藏於涇陽縣太壼寺。該碑額題爲“唐上都薦福寺臨壇大戒德律師之碑”，可知智舟的諡號爲“德律師”。智舟除了在京城長安主持受戒儀式，還負責修建位於其故里涇陽縣的涇川寺。涇川寺有大型彌勒造像一尊，坐落於近渭河的山丘上。智舟圓寂後，爲從其遺願，其舍利從長安移至涇川寺，其紀念碑也立於此處。時隔許久方移入現今藏所涇陽縣太壼寺。此碑碑陽刻銘是唐隸名篇，碑陰和碑側刻有佛經三篇、遺誡一篇，均爲智舟圓寂前不久所作。
+                    </anchor>
+                </p>
+
+                <div>
+                    <head>涇川寺碑之由來</head>
+                    <p>“大戒德律師”智舟碑今立於涇陽縣縣城中心太壼寺院内。其原基座已佚，現原石直接固定在地上，有凉亭保護。當地政府爲保護此碑，新近在其四周加建了玻璃。碑通高230厘米，寬84厘米，其圓首飾有盤龍。碑首似蛇的神獸圍繞碑陽題額及碑陰造像龕，龕内雕彌勒佛坐像和二脅侍菩薩。石碑最底部佚失一部分，呈楔狀，長70厘米，高32厘米左右。石碑四面均有刻銘。</p>
+
+                    <p>尚無確鑿依據證明此碑曾立於智舟晚年所居之所涇川寺，但這一可能性極高。據石碑西側（<ptr target="Taikun-Si_stele_linke-Seite.jpg"/>）所刻智舟撰《和上遺誡》<!--（下文簡稱《遺誡》）-->一文，唐大曆二年（767）前後，唐代宗（762－779年在位）賜名“涇川佛寺”。此外，碑陰列有“涇川寺”僧人法號（<ptr target="Taikun-Si_stele_Rueckseite_DSC3562_00019.jpg"/>）。此皆表明石碑起初意在標識智舟遺願得藏其舍利之所。</p>
+                    <p>《和上遺誡》言及涇川佛寺近秦代<!--（前221－前206）-->望夷宫，“南望渭川，北瞻荊岳”。據此，涇川佛寺原址應當位於涇河南岸，咸陽市涇陽縣高莊鎮余家堡村北。<note>葛天和張萍<ref type="biblio" target="Ge_Zhang2022">第20頁</ref>。</note>此碑或許爲清<!--（1644－1911）-->末出土於該寺廢墟，後移至現今藏所。<note>葛天和張萍<ref type="biblio" target="Ge_Zhang2022">第21頁</ref>，此據《涇陽縣志》<ref type="biblio" target="Jingyangxianzhi1911">卷1，第171－172頁</ref>。1990年訪太壼寺的鎌田茂雄稱，1958年，該碑從涇陽縣東南的蔣劉村佛寺移至太壼寺，鎌田茂雄<ref type="biblio" target="Kamata1991">第27－28頁</ref>。</note>
+                    </p>
+                    <p>據金石文獻記載，起初或有兩通碑，一通爲涇陽縣智舟所建之寺，另一通在都城長安。最早提及薦福寺律師碑的金石文獻是南宋<!--（1127－1279）-->陳思（活動於1225－1264）所編《寶刻叢編》，涵括各地碑刻，按地區編目，現存本子有缺失部分。此碑入編“陜西永興軍路”轄“京兆府”部分。北宋時涇陽縣和長安縣均爲京兆府所轄，陳思所記石碑無法確定立於長安還是涇陽。<note>此外，與涇陽縣境内碑刻及其他七個縣相關内容已佚失，見《寶刻叢編》<ref type="biblio" target="Baokecongbian2012">卷2，第664－665頁</ref>。</note>
+                    </p>
+                    <p>另一處提及薦福寺德律師碑的是元代<!--（1279－1368）-->駱天驤（活動於1223－1300年）編《類編長安志》，<note>《類編長安志》在《長安志》基礎之上編撰而成。《長安志》的可靠性備受争議，其編者宋敏求（1019－1079）或許從未踏足長安。</note>載此碑立於長安仁王院，即薦福寺下院。仁王院在景風街北，通往景風門，即皇城東墻南門。駱氏生於長安，撰寫《類編長安志》的材料經大量實地考察所得，因此其記録真實可靠。</p>
+                    <p>而元代仁王院立碑不太可能是太壼寺碑。<note>曹旅寧<ref type="biblio" target="caolvning2007">第35－36頁</ref>認同這一可能性，但未留意碑側《和上遺誡》及碑上所刻涇川寺僧人法號，二者均將其原址指向涇陽縣。</note>太壼寺碑表明與涇川佛寺碑關係密切。因此仁王院碑可能是涇陽碑的翻刻本。<note>西安碑林博物館藏唐咸亨四年（673）刊立《集王聖教序碑》<!--（唐咸亨四年〈673〉）-->也有多次翻刻，見本卷<ptr type="infra" target="shengjiaoxu_start_zh"/>。</note>除碑陽外，因碑陰和碑側的對涇陽縣當地寺廟有意義，所以其他文本可能未被仁王院碑複製。早期金石文獻提及的仁王院翻刻本今已佚失。</p>
+                    <p>唐代薦福寺遺址位於今小雁塔，此塔爲薦福寺僅有的建築遺存。目前，智舟紀念碑的現代水泥複製品（<ptr target="TaikunSi_copy_XiaoyanTa_DSC3234_00256.jpg"/>）聳立於小雁塔旁的花園，與一座立陀羅尼經幢相伴。<note>西安博物院藏四十餘通和薦福寺相關唐代至清代碑刻，見王樂慶<ref type="biblio" target="Wangleqing2016"/>。</note>
+                    </p>
+
+                </div>
+                <div>
+                    <head>題銘</head>
+                    <p>智舟大師紀念碑有兩則刻銘，均與智舟的遺願相關。第一則在碑陽，記録建碑時間，即唐大曆六年七月十五日（771年8月29日）。智舟圓寂於唐大曆四年，一年半後立此碑。其内容爲正式紀念性碑文，以行狀開篇，偈頌結尾。另一則是刻在石碑西側的《和上遺誡》，爲智舟彌留之際所撰。這兩則刻銘提供的資料應當足以構成智舟的生平繫年。</p>
+                    <p>智舟圓寂時虚歲87歲，據此推測，應生於唐永淳二年（683）。<note>智舟圓寂於唐大曆四年最後數日，即公元770年1月22－30日之間。唐大曆四年幾乎對應公元769年。769年减86年（智舟的週歲）等於683年。</note>唐神龍元年（705）入僧團，年僅22嵗，一年後受具足戒。《遺誡》自稱著僧衣63年，其中爲僧團戒師30載。據此記載，他應於唐開元二十七年（739）升戒壇爲戒師，時年56嵗。<note>葛天和張萍<ref type="biblio" target="Ge_Zhang2022">第19－20頁</ref>。</note>
+                    </p>
+                    <p>智舟到達作爲僧團長老的職業頂峰後，其弟子開始爲其四處尋葬所。<note>《和上遺誡》載此事發生於唐“開元<!--［713－741］-->末載”，與其唐開元二十七年（739）“升戒壇”一致。</note>他們最終在智舟故里涇陽附近覓得良地，智舟决定趁自己在世時於此地建寺。他起初準備在山脚雕造一尊大型彌勒像。《和上遺誡》對此語焉不詳，可以確定的是，唐天寶九載九月十九日（750年10月23日）應爲啓動造像工程之日，或者是天降神异之日。因安史之亂爆發，營造工程於最後階段受阻，直至唐大曆二年（767）方纔竣工。不久，新寺得唐代宗賜名“涇川佛寺”，智舟時年至少83歲。</p>
+                    <p>智舟晚年最關心的莫過於涇陽新寺的香火。有充足的證據表明，他在長安期間掌管着新寺的大部分事宜。根據碑文，唐大曆四年一月智舟在長安染病，在卧榻上撰寫或口授《和上遺誡》，紀年爲唐大曆四年十二月二十九日（770年1月30日），正是其圓寂之日。智舟在遺願中囑咐其弟子將其舍利安放於涇陽寺。</p>
+                    <p>該碑碑陽的正式紀念碑文無獨立標題，置於全碑篆文額題下方，額題爲“上都薦福寺臨壇大戒德律師之碑”。</p>
+                    <p>碑文開篇引文部分界定佛法傳至中國六百年後智舟所處的時空，讚揚智舟“服專經律”、“爲人之師”。但碑文重點在智舟以第一人稱自述的遺願。他先聯繫夢境，吿知弟子自己即將圓寂。他借大海的隱喻，稱自己五陰不净，當身體消亡時，五陰便得净。接着他將筆墨轉至其父母之鄉涇陽，即他立塔、竪像并建立涇河佛寺之處。他“願歸于斯，莞葦單車，不在藻飾，勿擇時日”。</p>
+                    <p>智舟雖給出了簡葬的指示，但實際上其葬禮可用盛大形容。碑文的下一段因此反復澄清二者之間的明顯差异。葬禮過程中天宫仙人送來禮物，且全程由朝廷安排。葬禮充滿吉兆，前來吊唁的人絡繹不絶。</p>
+                    <p>主持修造此紀念碑者乃比丘尼德超，應爲智舟女弟子之一。她此舉的緣由是“佩荷訓義，詳具業行”，再次暗示智舟葬禮與其遺願有出入。緊接其後的頌辭稱讚智舟“秉醇含輝。正己全德，爲人宗師。於惟碩僧”。</p>
+                    <p>時至今日，該碑碑陽刻銘仍譽爲8世紀復興的八分書傑作。碑文書家韓擇木（約698－772年）<note>韓擇木生平考略，見熊飛<ref type="biblio" target="Xiongfei1996">第59－62頁</ref>。《唐上都薦福寺臨壇大戒德律師之碑》或許是韓擇木的收官之作，熊飛於文中未提及該碑。</note>及碑額書家史惟則（活動於8世紀上半葉）躋身唐代隸書四大家。韓擇木經歷唐玄宗（712－756年在位）、唐肅宗（756－762年在位）和唐代宗（762－779年在位）三朝。韓氏與同時代傑出書法家多有往來，顔真卿（709－785）是其中之一。<note>顓孫恩揚<ref type="biblio" target="Zhuansun2018">第3－4頁</ref>。韓擇木生平考略，見熊飛<ref type="biblio" target="Xiongfei1996">第59－62頁</ref>。</note>紀念碑刻文是韓氏晚期作品，其拓本作爲書法範本出版。<note>《唐上都薦福寺臨壇大戒德律師碑》<ref type="biblio" target="TangShangduJianfusiLintanDajiedelvshi_bei2018"/>。</note>
+                    </p>
+                    <p>智舟《和上遺誡》刊刻於該碑一側，其書法不同尋常，刻字大都是楷體，許多字却偏草書，偶用簡寫字，而非正字。碑文或者由智舟撰寫，或者因其身體虚弱而無法書寫，口述代筆而成。</p>
+                    <p>碑文爲智舟的行狀，以第一人稱叙事。智舟提及他入僧團、受戒及立彌勒大佛像的年份；他感概准確理解傳世戒律的難度之大，衹能望洋興嘆，行文的個人色彩顯著；他著力描述未來墓地的優美風景及建寺初衷。建造大佛像工程受安史之亂之擾，智舟的惆悵之情溢於言表，而大佛即將落成且得天子受賜寺名，其欣喜之情躍然紙上。</p>
+                    <p>智舟講述完上述事件後，開始描述涇川寺。此寺大致分上下二院，上院爲寶塔所立之處，下院爲寺僧的生活區，彌勒造像在山丘近下院。智舟詳述寺廟各院現在和將來的管理方案，界定田産的所有者和不同的用處，畫出一個區域用作受戒僧人和在家人的墓園。</p>
+                    <p>至此，智舟的《和上遺誡》變成了具有約束力的文書。文中使用少見梵語音譯詞以顯其權威性，如墓園（<hi rend="italic">
+                            <foreign xml:lang="sa">śītavana</foreign>
+                        </hi>；尸陁林）和寺院（*<hi rend="italic">
+                            <foreign xml:lang="sa">cāturdeśika</foreign>
+                        </hi>；招提）。智舟還規劃了寺廟的資産，如常用讀物、法器、供品和佛經，嚴令禁止院内經書離寺。智舟的管理條例顯然意在維持寺院現狀，保護寺産。</p>
+                    <p>《和上遺誡》的最後一部分與厚葬有關。智舟引某種戒經，强烈反對中國傳統葬習。傳統葬禮經術士確定日期，儀式上燒紙，供奉絲旛、鮮花，哀悼人數衆多。他强調“古之高士”尚簡葬，就此表明對葬禮這個中國備受争議的活動的態度。</p>
+                    <p>智舟文末號召“大德綱維”簽名，使此文具有法律約束力，署上日期“大曆四年十二月廿□日”（770年1月22－30日）。</p>
+                    <p>寺内元老遵從智舟的要求，但并未簽名。而在《佛説彌勒成佛經》經題下署名“門人涇川寺寳林、都維那廣齊、僧見海、僧慧海、僧法建、僧用真。”經文標題下方的僧人與正文末尾增加的信士（俗弟子）相呼應：“俗弟子田瓊琳、方景順、焦仙童、張濯、倪閏、張澄、聶言。” 這一刻經工程很可能是由這些僧人和信士共同出資完成，以此共植功德。</p>
+
+                </div>
+                <div>
+                    <head>經本</head>
+                    <p>智舟碑碑陰刻《佛説彌勒成佛經》，布滿碑面，凡39行。該經同《大正藏》本《佛説彌勒下生成佛經》T#454，14：423c5－425c23（*<hi rend="italic">
+                            <foreign xml:lang="sa">Maitreyavyākaraṇa</foreign>
+                        </hi>。下文簡稱T#454），傳爲鳩摩羅什（350－409/411？）所譯。</p>
+                    <p>碑陰刻字規整，正楷，間有行草。書家款署“前試大理評事歐陽价書”，<note>葛天和張萍<ref type="biblio" target="Ge_Zhang2022">第21－22頁</ref>過録書家名爲“歐陽何”，并稱此人未見載録。</note>
+                        刻在經題臨行涇川寺長老法號後。</p>
+                    <p>智舟在《和上遺誡》和遺願中都没有要求刊刻佛經。刊刻佛經，尤其是刊刻《佛説彌勒成佛經》，定是智舟圓寂後纔展開的紀念性項目，以敬其建寺、立佛之功。</p>
+                    <p>涇川寺長老所選刊刻經本屬於和彌勒相關的一組經本，歷來認爲互有關聯。<note>樂吉茉<ref type="biblio" target="Legittimo2010"/>年從語言學角度探討了阿彌陀經經組，重點檢驗譯者署名爲竺法護（*<foreign xml:lang="sa">Dharmarakṣa</foreign>，266－306/308）的兩部經，即《彌勒菩薩所問本願經》（T#349）和《彌勒下生經》（T#453）。譯署均有誤，《彌勒下生經》同《增一阿含經》（*<foreign xml:lang="sa">Ekottarikāgama</foreign>，T#125）48.3，《增一阿含經》的傳統譯署爲僧伽提婆（*<foreign xml:lang="sa">Saṅghadeva</foreign>；活動於約383－398年），但幾乎可確定該經真正的譯者是竺佛念（活動於約365－5世紀早期）。</note>該組有五個經本（T#453－T#457）和彌勒於未來最後一世時將成佛有關。<note>林屋友次郎<ref type="biblio" target="Hayashiya1945">第141－215頁</ref>羅列了T#453、T#454、T#456和T#457四個版本中有關彌勒轉世的不同細節。感謝<foreign xml:lang="en">Atsushi Iseki</foreign>提供這條資料，并公布於何書群（<foreign xml:lang="en">Michael Radich</foreign>）和極彌·諾理士（<foreign xml:lang="en">Jamie Norrish</foreign>）共同開發的網站“漢文佛典歸屬資料庫”（<foreign xml:lang="en">Chinese Buddhist Canonical Attributions
+                                data，https://dazangthings.nz/cbc/</foreign>）。</note>第六個經本（T#452）是一部觀經，描述彌勒“上生兜率天”之象。兜率天是彌勒等待最後一次轉世的居所。</p>
+                    <p>和彌勒下生相關的五部經的經題常被混淆。五個經題極其相似，難以通過經題確認具體經本。《大正藏》本T#454（譯者署名鳩摩羅什）和T#455（譯者署名義净，635－713）的標題相同，均爲《彌勒下生成佛經》，但曾經也有不同經題。爲避免混淆，下文僅稱智舟碑本T#454爲《佛説彌勒成佛經》。</p>
+
+                    <p>《佛説彌勒成佛經》開篇介紹彌勒將轉生并成佛的人間國土（即南瞻部洲）如仙境般的景象。屆時，該地“人壽八萬四千歲……安隱快樂。唯有三病：一者、便利，二者、飲食，三者、衰老”。這部經主要講述彌勒的生涯。彌勒將生於蠰佉王所治理國家的都城翅頭末城，父母爲婆羅門。彌勒因見妙臺“須臾無常，知一切法，皆亦磨滅”，遂出家學道，於龍華樹下得正等覺。彌勒成佛後，蠰佉王及其王后和所有大臣均出家入僧團。隨後，彌勒在三個法會上向衆生講法。在經文末尾，他前往耆闍崛山山頂見摩訶迦葉。摩訶迦葉已入禪定三昧，已待彌勒成佛無數劫，傳與釋迦牟尼佛的衣缽，以示正統。</p>
+                    <figure xml:id="Taikun-Si_stele_Schraegansicht_vorn-rechts.jpg" rend="center">
+                        <head>Front side of the stele from Jingchuan Monastery; photograph taken in
+                            2018</head>
+                        <head xml:lang="zh">涇川寺碑碑陽。2018年拍攝</head>
+                        <graphic height="27cm" url="Taikun-Si_stele_Schraegansicht_vorn-rechts.jpg"/>
+                    </figure>
+                    <figure xml:id="Taikun-Si_stele_Rueckseite_DSC3562_00019.jpg" rend="center">
+                        <head>Rear side of the stele from Jingchuan Monastery; photograph taken in
+                            2018</head>
+                        <head xml:lang="zh">涇川寺碑碑陰。2018年拍攝</head>
+                        <graphic height="27cm" url="Taikun-Si_stele_Rueckseite_DSC3562_00019.jpg"/>
+                    </figure>
+                    <p>現存最早的T#454石刻本見於兩處。一是北響堂山（古稱鼓山）南洞，北齊時期，高官唐邕（？－約581年）於天統四年至武平三年（568－572）在此洞内外刊刻四部大乘經典，其中一部便是該經。<note>馬忠理<ref type="biblio" target="MaZhongli2006b">第44頁</ref>。</note>二是河北省曲陽縣八會寺，遺存的方形巨石曾是中心柱窟，其上四面鑿有方型龕，龕内正、側面陰刻佛經，約刊刻於隋開皇十三年至十八年間（593－598），北面方形龕内所刻經同T#454。<note>録文見趙洲<ref type="biblio" target="ZhaoZhou2010a">第44－46頁</ref>。</note>有趣的是，北響堂山本和八會寺本T#454與智舟碑本的經题相同，即“佛説彌勒成佛經”。</p>
+                    <p>其他彌勒下生經經組的石刻本見於房山石經山，其中三部爲T#454，與太壼寺唐大曆六年碑同期或更早。<note>三部均出自第8窟，其中兩部刊刻於唐長壽三年（694），拓本見《房山石經》
+                                <ref type="biblio" target="FS_SJ2000">第二册，第407、第408頁</ref>，一部無紀年，刻於隋代至唐代之間，其拓本見《房山石經》 <ref type="biblio" target="FS_SJ2000">第一册，第129－131頁</ref>。</note>可見，現存石刻本《佛説彌勒成佛經》的數量足以證明這部特定版本的經本（*<hi rend="italic">
+                            <foreign xml:lang="sa">Maitreyavyākaraṇa</foreign>
+                        </hi>）流行度之高，可解釋涇川寺僧人爲何選擇此經。</p>
+                    <p>此外，這部特殊的彌勒下生經强調彌勒身形巨大，不禁讓人推測這是促使古人建造大型彌勒像的關鍵因素。<note>《佛説彌勒下生成佛經》T#454，彌勒的金身被誇張地形容爲“身長千尺”，并且“身體具足，端正無比，成就相好，如鑄金像。”T#454，14：424b11－18。宫治昭<ref type="biblio" target="Miyaji1988"/>接受T#454的譯者爲鳩摩羅什，因此論證思路顯得模糊不清。</note>中國現存的大型佛像大都是彌勒像，以善跏趺坐於須彌座。現存最爲著名的大佛是四川樂山大佛，高62米，與已佚涇川寺大佛大約同期。樂山大佛竣工於唐貞元十九年（803），建造期間共更换三位負責人，纔籌够資金，移除崖面岩石，雕鑿佛像，最終共移岩石67.872立方米。<note>近期有關樂山大佛營造的深入研究見李琛妍<ref type="biblio" target="LeeSonyaS2021">第25－28頁</ref>。</note>較之樂山大佛，涇川寺大佛的規模肯定小得多，即便如此仍歷時17年纔“素容粗畢”。</p>
+                    <p>除爲紀念智舟而刊刻的《佛説彌勒成佛經》，涇川寺長老還在石碑東側刊刻兩部短篇佛經（<ptr target="Taikun-Si_stele_rechte-Seite.jpg"/>）。這兩部都是陀羅尼經，譯署均爲玄奘（600/602－664）。居上者是《般若波羅蜜多心經》T#251（下文簡稱《心經》），居下者爲《佛説六門陀羅尼經》（<hi rend="italic">
+                            <foreign xml:lang="sa">Ṣaṇmukhī-dhāraṇī</foreign>
+                        </hi>，T#1360）。</p>
+                    <p>本文認爲《心經》應看作陀羅尼文本，理由詳見本卷撰文《彬縣大佛寺中心柱刻經》，<Note>見<ptr type="infra" target="HeartSutra_start_zh HeartSutra_end_zh"/>。</Note>此文還概述了現存石刻本《心經》的基本情况。《心經》也見於8世紀上半葉的青龍寺造像龕。<Note>見<ptr type="infra" target="QLStexts_start_zh QLStexts_end_zh"/>。</Note>
+                    </p>
+                    <p>唐代宗大曆年間（766－779），多個由皇家出資的佛教項目工程順利完工，<note>其中一個重要項目是重建嵩山會善寺戒壇，原爲一行（683－727）所建，後毁於安史之亂期間。索柯珞<ref type="biblio" target="Sokolova2020"/>認爲該戒壇得以重建是不空金剛（705－774）長期在朝廷推行密宗并大獲成功的結果。</note>密宗大師和密教經典的影響力日益增大，《心經》《佛説六門陀羅尼經》應是在此背景之下選刻於智舟碑。事實上，兩部經文在玄奘名下成書後不久就鎸刻於石，并非始於8世紀下半葉。</p>
+                    <p>石刻本《心經》常和其他陀羅尼文本組合刊刻，其中也有《佛説六門陀羅尼經》。兩部經文的組合見龍門石窟擂鼓臺中洞，此處刻經完成於唐武瞾時期（690－705）。<note>拓本發表於《龍門石窟考古報告》<ref type="biblio" target="Longmen_shiku_kaogu_baogao2018">第5册，第251頁</ref>。</note>房山亦有三個石刻本《佛説六門陀羅尼經》，最早的刻於唐長壽三年（694），<note>房山第0050號。《房山石經》<ref type="biblio" target="FS_SJ2000">第二册，第407頁</ref>。</note>其次見於四川省安岳縣卧佛院第33窟e壁，爲該窟六部刻經中的一部。<note>
+                                卧佛院第33號窟無紀年，但中心C區最早的題記暗示其開鑿於唐開元年間，見雷德侯<ref type="biblio" target="Ledderose2016">第35－37頁</ref>。</note>智舟碑上的《佛説六門陀羅尼經》爲此經盛行於8世紀的唐帝國再添新證。</p>
+                    <p>經題中的“六門”指居士爲成爲菩薩而發的六個願。六個願先是以翻譯形式呈現，後與梵語陀羅尼的漢字轉寫。在經文篇尾，佛陀建議信衆每日六次誦讀六門陀羅尼，可滅一切業障，“疾悟阿耨多羅三藐三菩提”。因此，《佛説六門陀羅尼經》可算作表演性文本，明顯面向俗家弟子而編纂。<note>王平國和温狄婭<ref type="biblio" target="Sassmann_Wenzel2014"/>總結了此經内容和流傳史。</note>就此而言，此經在信衆中的流行堪比《心經》，因此兩經同刻堪稱天作之合。<anchor xml:id="TaikunSi_end_zh"/>
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div xml:lang="en">
+                <head type="subtitle">Stele from Jingchuan Monastery, Jingyang County<!-- (771)--></head>
+                <head type="author">Claudia Wenzel</head>
+                <p>
+                    <anchor xml:id="TaikunSi_start"/>Present-day Taikun Monastery (Taikun Si <foreign xml:lang="zh">太壼寺</foreign>), located in the county town of Jingyang
+                        <foreign xml:lang="zh">涇陽</foreign>, is home to a memorial stele for the
+                    Vinaya Master Zhi­zhou <foreign xml:lang="zh">智舟</foreign> (683–770) of Jianfu
+                    Monastery <foreign xml:lang="zh">薦福寺</foreign> in the Tang capital Chang’an. The
+                    stele title gives Zhi­zhou’s posthumous title, Vinaya Master De <foreign xml:lang="zh">德律師</foreign>. Besides his obligations as preceptor in
+                    ordination rituals at the capital, Zhi­zhou oversaw the construction of
+                    Jingchuan Monastery <foreign xml:lang="zh">涇川寺</foreign>, which had a giant
+                    Maitreya statue on a hill close to the Wei River <foreign xml:lang="zh">渭河</foreign> in present Jing­yang County, Zhi­zhou’s old home. In
+                    fulfillment of his last will, Zhi­zhou’s remains were transferred from the
+                    capital to the monastery he founded, where his memorial stele was erected. Much
+                    later, the memorial stele was moved to its present location at Taikun Monastery.
+                    The inscription on the front side of the stele gained fame as a masterpiece of
+                    Tang dynasty clerical script. The texts inscribed on the rear and the sides of
+                    the stele consist of three sutra texts and admonishments for posterity composed
+                    by Zhi­zhou himself shortly before his death. </p>
+                <div>
+                    <head>Origin of the Stele</head>
+                    <p>The stele for Zhizhou, who was posthumously named “Fully Ordained Vinaya
+                        Master De <foreign xml:lang="zh">大戒德律師</foreign>,” is located in the
+                        courtyard of present-day Taikun Monastery in the center of Jingyang. It is
+                        set directly into the floor, as the original base is lost. A pavilion now
+                        protects the stele, which was recently enclosed in glass by the local
+                        authorities to protect it further. The stele measures 230 cm in height and
+                        84 cm in width. The round stele head is decorated with intertwined dragons.
+                        On the front side, the beasts’ snake-like bodies coil around the stele title
+                        plaque; on the rear, they surround an image niche with a seated Buddha
+                        Maitreya and two <!--accompanying-->bodhisattvas. At the bottom of the
+                        stele, a wedge-shaped piece of stone, measuring about 70 cm in length and up
+                        to 32 cm in height, is missing. All four sides of the stele have been carved
+                        with texts.</p>
+                    <p>Although it is not certain, it is highly plausible that the stele once stood
+                        close to Zhi­zhou’s final resting place in the monastery founded by him
+                        during his lifetime. We know from Zhi­zhou’s last will, <hi rend="italic">The Preceptor’s Admonitions to Posterity</hi> (<hi rend="italic">Heshang yijie </hi>
+                        <foreign xml:lang="zh">和上遺誡</foreign>; hereafter:
+                            <hi rend="italic">Admonitions</hi>), carved on the west side of the
+                        stele (fig. <ptr target="Taikun-Si_stele_linke-Seite.jpg"/>), that Emperor
+                        Daizong <foreign xml:lang="zh">代宗</foreign> (r. 762–779) bestowed the name
+                        “Jing River Buddha Monastery” (Jingchuan Fo Si <foreign xml:lang="zh">涇川佛寺</foreign>) on this place in or shortly after 767. In addition,
+                        names of clerics from “Jing River Monastery” (Jingchuan Si <foreign xml:lang="zh">涇川寺</foreign>) are listed on the rear side of the stele
+                        (fig. <ptr target="Taikun-Si_stele_Rueckseite_DSC3562_00019.jpg"/>). This
+                        evidence suggests that the stele was originally intended to mark the site of
+                        the monastery to which Zhi­zhou’s remains were transferred in fulfilment of
+                        his last will.</p>
+
+                    <p>In the text of the <hi rend="italic">Admonitions</hi>, the location of Jing
+                        River Buddha Monastery is described as being close to Wangyi Palace <foreign xml:lang="zh">秦望夷宫</foreign> of the Qin dynasty (221–206 BCE), at a
+                        place where the River Wei <foreign xml:lang="zh">渭川</foreign> can be seen to
+                        the south and Mount Jing <foreign xml:lang="zh">荊岳</foreign> to the north.
+                        <!--Archaeological excavations have shown that Wangyi Palace was located within the precincts of Jiangliu Village (Jiangliu Xiang <foreign xml:lang="zh">蔣劉鄉</foreign>), which became part of the neighboring Gaozhuang Community (Gaozhuang Zhen <foreign xml:lang="zh">高莊鎮</foreign>) in 2001.<note><ref type="biblio" target="Ge_Zhang2022">21</ref>.</note>  When the Revised Jingyang County Gazetteer of  1911 mentioned the stele, it gave the location Jiangliu Village 姜劉村 in Nanyuan 南原 region. According to the geographic section of the gazetteer, Nanyuan  was another name for Shi’anyuan 石安原, or Biyuan 畢原,  bordered by  醴泉縣 Liquan County in the west and Gaoling 高陵in the east, in between the Jing and Wei Rivers. Jiangliu Village does not appear in any other historical sources and may have been mistakenly rendered as Jiangliu Town in the gazetteer.  -->
+                        According to this description, the original site of the monastery could be
+                        identified as a spot <!--located -->on the southern bank of the River Jing,
+                        north of Yujiabao Village (Yujiabao Cun <foreign xml:lang="zh">余家堡村</foreign>) of Gaozhuang Community (Gaozhuang Zhen <foreign xml:lang="zh">高莊鎮</foreign>) in Jing­yang County (Jing­yang Xian
+                            <foreign xml:lang="zh">涇陽縣</foreign>), Xian­yang Municipality (Xian­yang
+                        Shi <foreign xml:lang="zh">咸陽市</foreign>).<note>
+                            <ref type="biblio" target="Ge_Zhang2022">20</ref>.</note> Probably during the late Qing
+                        dynasty (1644–1911), the stele must have been unearthed from the monastery
+                        ruins and then moved to its present location.<note>
+                            <ref type="biblio" target="Ge_Zhang2022">21</ref>, on the basis of <ref type="biblio" target="Jingyangxianzhi1911">1: 171–172</ref>. Kamata Shigeo
+                                <foreign xml:lang="zh">鎌田茂雄</foreign>, who visited Taikun Monastery
+                            in 1990, reports the stele was moved to Taikun Monastery from a Buddhist
+                            monastery at Jiangliu Village <foreign xml:lang="zh">蔣劉村</foreign>,
+                            south-east of Jingyang County, in 1958; see <ref type="biblio" target="Kamata1991">27–28</ref>.</note>
+                    </p>
+                    <figure xml:id="TaikunSi_copy_XiaoyanTa_DSC3234_00256.jpg" rend="left">
+                        <head>Modern concrete replica of the <hi rend="italic">Stele of the
+                                Preceptor, the Fully Ordained Vinaya Master De of Jianfu Monastery
+                                in the Upper Capital of the Tang</hi> at the Small Wild Goose
+                            Pagoda; photograph taken in 2018</head>
+                        <head xml:lang="zh">《<!--唐上都薦福寺臨壇-->大戒德律師之碑》現代水泥複製品，立於小雁塔。2018年拍攝</head>
+                        <graphic url="TaikunSi_copy_XiaoyanTa_DSC3234_00256.jpg"/>
+                    </figure>
+
+                    <p>A survey of the available epigraphic sources gives reason to assume that
+                        there were originally two steles, one in Zhi­zhou’s monastery in Jingyang,
+                        and another one in the capital Chang’an. The earliest epigraphic source that
+                        mentions a stele for a <hi rend="italic">vinaya</hi> master from Jianfu
+                        Monastery is the <hi rend="italic">Compilation of Precious Engravings</hi>
+                            (<hi rend="italic">Baoke congbian </hi>
+                        <foreign xml:lang="zh">寶刻叢編</foreign>) by Chen Si <foreign xml:lang="zh">陳思</foreign> (fl.
+                        1225–1264) of the late Southern Song <foreign xml:lang="zh">南宋</foreign>
+                        dynasty (1127–1279). This epigraphic catalog, which survived only in parts,
+                        records inscriptions in all of China, ordered by region. The stele for the
+                        late <hi rend="italic">vinaya</hi> master is listed in the section of the
+                        Shaanxi Yongxingjun Circuit <foreign xml:lang="zh">永興軍路</foreign> under
+                        Jingzhao Prefecture <foreign xml:lang="zh">京兆府</foreign>. Because both
+                        Jingyang County and Chang’an County belonged to the latter under the Song
+                        dynasty, it is unclear whether the stele mentioned by Chen Si stood in the
+                        capital or in Jingyang.<note>In addition, the text of the subsections on
+                            inscriptions in Jingyang and seven other counties are lost, see <ref type="biblio" target="Baokecongbian2012">2: 664–665</ref>.</note>
+                    </p>
+                    <p>The next epigraphic source to mention a stele for a Vinaya Master De from
+                        Jianfu Monastery is the <hi rend="italic">Gazetteer of Chang’an Arranged
+                            According to Subject Matter</hi> (<hi rend="italic">Leibian Chang’an zhi
+                            </hi>
+                        <foreign xml:lang="zh">類編長安志</foreign>) by Luo Tianxiang <foreign xml:lang="zh">駱天驤</foreign> (fl. ca 1223–1300) of the Yuan <foreign xml:lang="zh">元</foreign> dynasty (1279–1368).<note>This work is a
+                            supplement to the notoriously faulty <hi rend="italic">Gazetteer of
+                                Chang’an</hi> (<hi rend="italic">Chang’an zhi </hi>
+                            <foreign xml:lang="zh">長安志</foreign>) compiled by Song Minqiu <foreign xml:lang="zh">宋敏求</foreign> (1019–1079), who possibly had never been
+                            to Chang’an.</note> This gazetteer
+                        <!--<hi rend="italic">Gazetteer of Chang’an Arranged According to Subject Matter</hi> -->clearly
+                        states that the stele stood in the capital, namely in Renwang Cloister
+                        (Renwang Yuan <foreign xml:lang="zh">仁王院</foreign>), the lower cloister (<hi rend="italic">xiayuan </hi>
+                        <foreign xml:lang="zh">下院</foreign>) of Jianfu Monastery. The exact location
+                        of Renwang Cloister is given as north of Jingfeng Road <foreign xml:lang="zh">景風街</foreign>, which led to Jingfeng Gate <foreign xml:lang="zh">景風門</foreign>, the southernmost gate in the eastern wall
+                        of the Imperial City (<hi rend="italic">huangcheng </hi>
+                        <foreign xml:lang="zh">皇城</foreign>). There is no reason to doubt Luo Tianxiang’s
+                        record of this stele, as he himself hailed from Chang’an and did extensive
+                        fieldwork when he compiled his gazetteer. </p>
+
+                    <p>However,<!-- because these two monasteries lie 20 km apart from each other,-->
+                        it is highly unlikely that the stele in the Yuan dynasty Renwang Cloister is
+                        identical with the one now at Taikun Monastery.<note>This possibility was
+                            espoused by <ref type="biblio" target="caolvning2007">35–36</ref>; yet
+                            Cao Lüning was unaware of the existence of the text of <hi rend="italic">The Preceptor’s Admonitions to Posterity</hi> on the stele’s narrow
+                            side, and also unaware of the signatures of the monks from Jing River
+                            Buddha Monastery, which both speak in favor of Jingyang as the original
+                            place of erection.</note> The texts carved on the latter betray an
+                        intimate relation of the stele with the former Jing River Buddha Monastery.
+                        Therefore, the Renwang Cloister stele probably was a copy of the Jingyang
+                            stele.<note>Another example of a stele that existed in several copies is
+                            the stele dated 673 in the Forest of Steles Museum in Xi’an, on which
+                            the <hi rend="italic">Preface to the Sacred Teachings in Wang</hi> [<hi rend="italic">Xizhi’s</hi>] <hi rend="italic">Collated</hi> [<hi rend="italic">Characters</hi>] (<hi rend="italic">Ji Wang shengjiao
+                                xu </hi>
+                            <foreign xml:lang="zh">集王聖教序</foreign>) was carved; see p.
+                                <ptr type="infra" target="shengjiaoxu_start"/> in the present
+                            volume.</note>
+                    </p>
+
+                    <p>Moreover, it is questionable whether any more than just the main inscription
+                        on the front side was copied for the capital, as the supplementary texts on
+                        the rear and the sides were of interest only for the local monastery in
+                        Jingyang. The copy at the capital attested in the early epigraphical
+                        source(s) was then lost at some point in time.</p>
+
+                    <p>Jianfu Monastery of the Tang was located at the site of Small Wild Goose
+                        Pagoda (Xiaoyan Ta <foreign xml:lang="zh">小雁塔</foreign>), the only building
+                        of the former monastery that has survived. A recent concrete replica of
+                        Zhi­zhou’s memorial stele (fig. <ptr target="TaikunSi_copy_XiaoyanTa_DSC3234_00256.jpg"/>) stands now in a
+                        flower garden next to the pagoda, together with a <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> pillar.<note>The Xi’an Museum
+                            (Xi’an bowuyuan <foreign xml:lang="zh">西安博物院</foreign>) holds more than
+                            40 stone tablets with inscriptions related to the historical Jianfu
+                            Monastery from the Tang (618–907) to the Qing (1644–1911) dynasty; see
+                                <ref type="biblio" target="Wangleqing2016"/>.</note>
+                    </p>
+
+
+
+
+                    <p/>
+                </div>
+
+
+                <div>
+                    <head>Historical Inscriptions</head>
+
+                    <p>The memorial stele for Master Zhizhou bears two historical inscriptions,
+                        which are both much concerned with his last will. The first inscription, on
+                        the front side, records the erection of the stele on the fifteenth day of
+                        the seventh month of the sixth year of the <hi rend="italic">dali </hi>
+                        <foreign xml:lang="zh">大曆 </foreign>era (August 29, 771), one and a half
+                        years after Zhi­zhou’s death on the last days of the twelfth month of the
+                        fourth year of the <hi rend="italic">dali</hi> era (January 22－30, 770). It
+                        is a formal memorial inscription, which includes an account of conduct (<hi rend="italic">xingzhuang </hi>
+                        <foreign xml:lang="zh">行狀</foreign>) and ends with a eulogy in verses. The
+                        second historical inscription, carved on the narrow west side of the stele,
+                        are the <hi rend="italic">Admonitions</hi>, which were composed by Zhi­zhou
+                        himself on his deathbed. By combining the information provided in both
+                        inscriptions, it is possible to arrive at a fairly reliable chronology of
+                        Zhi­zhou’s life.</p>
+                    <p>According to Chinese counting, Zhi­zhou lived to be eighty-seven. Thus his
+                        year of birth should have been 683.<note>Zhizhou died on one of the last
+                            days of the fourth year of the <hi rend="italic">dali </hi>
+                            <foreign xml:lang="zh">大曆</foreign> era. This corresponds to January 22–30,
+                            770, according to the Western calendar. The major part of the fourth
+                            year of the <hi rend="italic">dali </hi> era, however, corresponds to
+                            769. Subtracting 86 years (his lifespan by the Western reckoning) from
+                            the year 769, we arrive at 683.</note> In 705, the first year of the <hi rend="italic">shenlong </hi>
+                        <foreign xml:lang="zh">神龍</foreign> era, he entered the Buddhist <hi rend="italic">
+                            <foreign xml:lang="sa">saṃgha</foreign>
+                        </hi> at the age of
+                        22. Only one year later, he received the full set of precepts and became an
+                        ordained monk. He writes in his <hi rend="italic">Admonitions</hi> that he
+                        wore monastic robes for a total of 63 years, thirty of which he served as a
+                        preceptor in ordination ceremonies. According to this account, he should
+                        have been promoted to become a preceptor in 739 at the age of 56.<note>
+                            <ref type="biblio" target="Ge_Zhang2022">19–20</ref>.</note>
+                    </p>
+                    <p>Having thus reached the climax of his career as a senior monk, Zhizhou’s
+                        disciples decided to secure a future burial ground for him.<note>The <hi rend="italic">Admonitions</hi> record that this happened “at the end
+                            of the <hi rend="italic">kaiyuan</hi> era [713–741],” which fits well
+                            with his promotion in 739.</note> They found a lovely spot close to the
+                        master’s native town of Jing­yang, and Zhi­zhou decided to found a monastery
+                        there while still alive. At first, he set out to carve a giant Maitreya
+                        statue at the foot of the hill. The text of the <hi rend="italic">Admonitions</hi> remains opaque, but on October 23, 750, the nineteenth
+                        day of the ninth month of the ninth year of the <hi rend="italic">tianbao</hi> era, work on the statue was either begun, or it was well
+                        enough advanced to connect it with reports about wondrous events. The final
+                        completion of the statue, however, was hampered by the turmoils of the An
+                        Lushan Rebellion (755–763). Only in 767, the second year of the <hi rend="italic">dali</hi> era, could the construction be completed. Soon
+                        afterward, Emperor Daizong bestowed the name “Jing River Buddha Monastery”
+                        on the new monastery. By this time, Zhi­zhou was at least 83.</p>
+                    <p>During the last years of his life, the success of his monastery at his old
+                        home in Jingyang must have been his primary concern. We may safely assume
+                        that he managed most of the affairs of his new monastery while staying at
+                        the capital, where he fell ill in January 770 according to his memorial
+                        inscription. At the capital, he finally wrote or dictated the <hi rend="italic">Admonitions</hi>, which are dated to January 22–30. In his
+                        last will, Zhi­zhou instructs his disciples that he wishes to be laid to
+                        rest at his monastery in Jing­yang.</p>
+
+                </div>
+                <div rend="figure-block-aligned">
+                    <figure xml:id="JCh-1_3_rubbing_gesamt_bearb.jpg" rend="left" n="figure">&gt;
+                            <head>Rubbing of the rear side of the stele from Jingchuan Monastery
+                            with JCh 1.3; photograph taken in 2023</head>
+                        <head xml:lang="zh">涇川寺碑碑陰（涇川寺 1.3號）拓片。2023年拍攝</head>
+                        <graphic url="JCh-1_3_rubbing_gesamt_bearb.jpg"/>
+                    </figure>
+                    <figure xml:id="JCh-1_1_rubbing_gesamt.jpg" rend="left" n="figure">
+                        <head>Rubbing of the front side of the stele from Jingchuan Monastery with
+                            JCh 1.1; photograph taken in 2023</head>
+                        <head xml:lang="zh">涇川寺碑碑陽《大戒德律師之碑》（涇川寺 1.1號）拓片。2023年拍攝</head>
+                        <graphic url="JCh-1_1_rubbing_gesamt.jpg"/>
+                    </figure>
+                </div>
+                <div rend="figure-block-aligned-float-bottom">
+                    <figure xml:id="Trubbing_li-Seite_DSC8682_bearb.jpg" rend="left">
+                        <head>Rubbing of the west side of the stele from Jingchuan Monastery with
+                                <hi rend="italic">The Preceptor</hi>’<hi rend="italic">s Admonitions
+                                to Posterity</hi> (JCh 1.2); photograph taken in 2023</head>
+                        <head xml:lang="zh">涇川寺碑碑西側《和上遺誡》（涇川寺 1.2號）拓片。2023年拍攝</head>
+                        <graphic url="rubbing_li-Seite_DSC8682_bearb.jpg"/>
+                    </figure>
+                    <figure xml:id="JCh-1_4-5_rubbing.jpg" rend="left">
+                        <head>Rubbing of the east side of the stele from Jingchuan Monastery with
+                            the <hi rend="italic">Heart Sutra</hi> (JCh 1.4) above and the <hi rend="italic">Dhāranī Sutra on the Six Gates</hi> (JCh 1.5) below;
+                            photograph taken in 2023</head>
+                        <head xml:lang="zh">涇川寺碑碑東側上方的《心經》（涇川寺 1.4號）和下方的《六門陀羅尼經》（涇川寺
+                            1.5號）拓片。2023年拍攝</head>
+                        <graphic url="JCh-1_4-5_rubbing.jpg"/>
+                    </figure>
+                </div>
+                <div>
+                    <p>The formal memorial inscription on the front side of the stele has no
+                        separate title. It is placed directly underneath the seal script title for
+                        the entire stele, which reads <hi rend="italic">Stele of the Preceptor, the
+                            Fully Ordained Vinaya Master De of Jianfu Monastery in the Upper Capital
+                            of the Tang</hi> (<hi rend="italic">Shangdu Jianfu Si lintan dajie De
+                            lüshi zhi bei </hi>
+                        <foreign xml:lang="zh">上都薦福寺臨壇大戒德律師之碑</foreign>). </p>
+
+
+
+                    <p>The brief introductory section defines Master Zhi­zhou’s time and place in
+                        the Buddhist transmission as six hundred years after the Dharma had spread
+                        to China. Zhi­zhou is praised for his strict adherence to the rules of the
+                        monastic <hi rend="italic">vinaya</hi>, and honored as a teacher of the
+                        Buddhist community. The main focus of the inscription, however, is on his
+                        last will. In direct speech, Zhi­zhou first relates a dream, to notify his
+                        disciples about his impending death. Availing himself of the allegory of the
+                        great ocean, which is nothing but an accumulation of water, Zhi­zhou refers
+                        to his person as an accumulation of impure aggregates, of which he will soon
+                        be cleansed when his present form is extinguished. Then he refers to
+                        Jing­yang, the home of his parents, where he built a pagoda and a statue to
+                        establish the Jing River Buddha Monastery. It is his last wish “to return
+                        there, on a straw mat in a simple carriage, without any embellishments, and
+                        without choosing a [special] hour or day.”</p>
+                    <p>The following paragraph of the inscription takes pains to explain away the
+                        obvious discrepancy between Zhi­zhou’s clear instructions for frugality and
+                        the abundance of his funeral. Creatures from heavenly paradises are said to
+                        have provided rare gifts, and the more formal arrangements for the funeral
+                        rites were all taken care of by the court. An extraordinarily large crowd
+                        attended Zhi­zhou’s funeral under auspicious signs.</p>
+                    <p>The nun Dechao <foreign xml:lang="zh">德超</foreign>, possibly one of
+                        Zhi­zhou’s female disciples, initiated the carving of the memorial stele.
+                        Her reason for doing so was that she “assumed responsibility for [realizing]
+                        the intent of the admonitions,” another hint at the fact that Zhi­zhou’s
+                        funeral did not really reflect his last will. In the eulogy that follows,
+                        Zhi­zhou is praised solely for his maintenance of purity and his high
+                        standards of monastic conduct, which illuminate the way for his
+                        disciples.</p>
+                    <p>To this very day, the memorial inscription on the front side of the stele is
+                        cherished as a master piece of the symmetrical clerical script (<hi rend="italic">bafen shu </hi>
+                        <foreign xml:lang="zh">八分書</foreign>),
+                        which enjoyed a revival in the eighth century. The calligrapher of the text,
+                        Han Zemu <foreign xml:lang="zh">韓擇木</foreign> (ca. 698–ca. 772),<note>For
+                            the dates of Han Zemu see <ref type="biblio" target="Xiongfei1996">59–62</ref>. The <hi rend="italic">Stele of the Preceptor, the
+                                Fully Ordained Vinaya Master De of Jianfu Monastery in the Upper
+                                Capital of the Tang</hi>, unknown to Xiong Fei <foreign xml:lang="zh">熊飛</foreign>, may have been the last work written by
+                            Han Zemu.</note> and the calligrapher of the stele title in seal script,
+                        Shi Weize <foreign xml:lang="zh">史惟則</foreign> (active first half of the
+                        eighth century), were both counted among the four most important Tang
+                        masters of clerical script. Han Zemu served under three Tang emperors:
+                        Xuanzong <foreign xml:lang="zh">玄宗</foreign> (r. 712–756), Suzong <foreign xml:lang="zh">肅宗</foreign> (r. 756–762) and Daizong <foreign xml:lang="zh">代宗</foreign> (r. 762–779). He further kept company with
+                        the leading calligraphers of his time, among them the illustrious Yan
+                        Zhen­qing <foreign xml:lang="zh">顔真卿</foreign> (709–785).<note>
+                            <ref type="biblio" target="Zhuansun2018">3–4</ref>. For an overview over
+                            the life and career of Han Zemu; see <ref type="biblio" target="Xiongfei1996">59–62</ref>.</note> The memorial inscription
+                        for Zhi­zhou is now regarded as representative of his late work, and
+                        rubbings taken from the stele have been published as a calligraphy
+                                model.<note>
+                            <ref type="biblio" target="TangShangduJianfusiLintanDajiedelvshi_bei2018"/>.</note>
+                    </p>
+                    <!--<p>after his death, the emperor conferred upon him the posthumous title
+                        “Vinaya Master De, who received the full set of precepts” (Dajie De lüshi
+                            <foreign xml:lang="zh">大戒德律師</foreign>).</p>-->
+                    <p>Zhizhou’s <hi rend="italic">Admonitions</hi>, carried on one of the stele’s
+                        narrow sides, are a different piece of writing. Although the text is written
+                        mostly in standard script, many characters heavily incline towards cursive
+                        script, and sometimes abbreviated characters are preferred over their
+                        regular form. The general impression is that the text either preserves
+                        Zhi­zhou’s own hand-writing, or that it was dictated by him and written by a
+                        scribe, because Zhi­zhou was already too weak to write himself. </p>
+                    <p>The <hi rend="italic">Admonitions</hi> are an account of Zhi­zhou’s life,
+                        related throughout from a first-person perspective. Zhi­zhou provides dates
+                        for his entry into the <hi rend="italic">
+                            <foreign xml:lang="sa">saṃgha</foreign>
+                        </hi>, for his ordination, and for the milestones
+                        of the construction of the giant Maitreya statue. His remarks on the
+                        difficulties of correctly understanding the transmitted precepts and his own
+                        related shortcomings lend the text a personal note. He gives a lengthy
+                        description of the scenic beauty of the site of his future burial place, and
+                        his intention to found a monastery there. His readers share his frustration
+                        when the construction work of the statue was hampered by political
+                        intricacies, and we feel his relief when the statue was roughly finished,
+                        and the emperor showed his grace by bestowing a name plaque on the
+                        monastery.</p>
+                    <p>After this account of events, a description of the monastery follows. It was
+                        roughly divided into two precincts, an upper cloister, where the pagoda
+                        stood, and a lower cloister, where the living quarters for the monks were
+                        located. The slope with the great Mai­treya statue was close to the lower
+                        cloister. Then Zhi­zhou specifies how the distinct courts of the monastery
+                        are to be administered at present and in the future. He defines ownership
+                        and use of the farmlands that provide for various needs of the monastery. A
+                        certain area is marked out for use as a cemetery for the ordained and the
+                        lay.</p>
+                    <!--<figure xml:id="Taikun-Si_stele_Vorderseite_Aufsatz_2023.jpg" rend="left">
+                        <head>Title of the <hi rend="italic">Stele of the Preceptor, the Fully Ordained Vinaya
+                            Master De of Jianfu Monastery in the Upper Capital of the Tang</hi> at the front
+                            side of Taikun Monastery stele; photograph taken in 2023</head>
+                        <head xml:lang="zh">《上都薦福寺臨壇大戒德律師之碑》的碑額；2023年拍攝</head>
+                        <graphic url="Taikun-Si_stele_Vorderseite_Aufsatz_2023.jpg"/>
+                    </figure>-->
+
+
+                    <p>At this point, Zhi­zhou’s <hi rend="italic">Admonitions</hi> have turned into
+                        a legally binding document. Its authoritative function is underlined by the
+                        use of rare transliterated Sanskrit words for cemetery
+                            (<!--<hi rend="italic"><foreign xml:lang="sa">śmaśāna</foreign></hi>-->
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">śītavana</foreign>
+                        </hi>; <hi rend="italic">shituolin</hi>
+                        <foreign xml:lang="zh">尸陁林</foreign>) and the monastic precincts (*<hi rend="italic">
+                            <foreign xml:lang="sa">cātur­deśika</foreign>
+                        </hi>; <hi rend="italic">zhaoti </hi>
+                        <foreign xml:lang="zh">招提</foreign>). Zhi­zhou
+                        also regulates assets of the monastery, such as articles for daily use, but
+                        also ritual utensils, offerings, and Buddhist scriptures. He strictly
+                        forbids that any book in the library leave the monastery. Obviously,
+                        Zhi­zhou’s regulations aimed at safeguarding the <hi rend="italic">status
+                            quo</hi> of the monastery and all its possessions.</p>
+                    <p>The final part of the <hi rend="italic">Admonitions</hi> concerns improper,
+                        that is, lavish, mourning and burial rites. With reference to an
+                        indeterminate “scripture on the monastic precepts” (<hi rend="italic">jiejing </hi>
+                        <foreign xml:lang="zh">戒經</foreign>), Zhi­zhou fervently
+                        speaks up against traditional Chinese burials, for which an adequate day was
+                        determined by soothsaying, and which were accompanied by paper and silk
+                        offerings of banners and flowers, and large crowds of mourners. He even
+                        refers to “exalted scholars of ancient times” (<hi rend="italic">gu zhi
+                            gaoshi </hi>
+                        <foreign xml:lang="zh">古之高士</foreign>), who preferred frugal
+                        burials, and thus takes a stance in one of the most debated cultural matters
+                        in China.</p>
+
+                    <p>Finally, Zhi­zhou calls on “the <hi rend="italic">bhadanta</hi>s and senior
+                        monks [of this monastery]” (<hi rend="italic">dade gangwei </hi>
+                        <foreign xml:lang="zh">大德綱維</foreign>) to sign his text, in order to bestow a
+                        legally binding status upon it, and then dates his <hi rend="italic">Admonitions</hi> to the twenty-[. . .] day of the twelfth month of the
+                        fourth year of the <hi rend="italic">dali</hi> era (<foreign xml:lang="zh">大曆四年十二月廿□日</foreign>), which corresponds to January 22–30, 770.</p>
+                    <p>Although the leading authorities in the monastery followed Zhi­zhou’s
+                        request, they did not add their signatures below the <hi rend="italic">Admonitions</hi>, but below the title of the <hi rend="italic">Sutra
+                            Spoken by the Buddha on Maitreya Accomplishing Buddhahood</hi> (<hi rend="italic">Fo shuo Mile cheng Fo jing </hi>
+                        <foreign xml:lang="zh">佛説彌勒成佛經</foreign>) on the north side of the stele. Here, we read:
+                        “Disciples Baolin of Jing River Monastery, Monastery Controller Guangqi,
+                        Monk Jianhai, Monk Huihai, Monk Fajian, and Monk Yong­zhen <foreign xml:lang="zh">門人涇川寺寳林、都維那廣齊、僧見海、僧慧海、僧法建、僧用真</foreign>.” This name list
+                        of clerics below the sutra title is complemented by a name list of lay
+                        followers that was added at the end of the sutra text. It reads: “The lay
+                        followers Tian Qionglin, Fang Jingshun, Jiao Xiantong, Zhang Zhuo, Ni Run,
+                        Zhang Cheng, Nie Yan <foreign xml:lang="zh">俗弟子田<g>瓊</g>琳■方<g>景</g>順■焦仙童■張濯■倪閏■張澄■聶言</foreign>.” The carving
+                        project was probably financed by these clerics and lay people together, all
+                        sharing in the merit thus achieved.</p>
+
+                </div>
+                <div>
+                    <head>Sutra Texts</head>
+                    <p>On the rear side of Zhi­zhou’s stele, a sutra titled <hi rend="italic">Sutra
+                            Spoken by the Buddha on Maitreya Accomplishing Buddhahood</hi> was
+                        carved in 39 columns that reach all the way from the top to the bottom of
+                        the stele. The carved text corresponds to a Chinese version of the *<hi rend="italic">
+                            <foreign xml:lang="sa">Maitreyavyākaraṇa</foreign>
+                        </hi>
+                        that was attributed to <foreign xml:lang="sa">Kumārajīva</foreign>
+                        (350–409/411?) and is now preserved in the <hi rend="italic">
+                            <foreign xml:lang="sa">Taishō</foreign>
+                        </hi> canon as T#454, 14: 423c5–425c23
+                        under the slightly expanded title <hi rend="italic">Sutra Spoken by the
+                            Buddha on Maitreya’s Rebirth Below and Accomplishing Buddhahood</hi>
+                            (<hi rend="italic">Fo shuo Mile xiasheng chengfo jing </hi>
+                        <foreign xml:lang="zh">佛説彌勒下生成佛經</foreign>).</p>
+                    <p>The sutra on the rear of the stele is neatly written in a standard script
+                        that occasionally inclines towards cursive script. To the name list of
+                        honorable monks of Jing River Monastery that follow the sutra title, the
+                        name of the calligrapher of the sutra was added with the words: “The former
+                        probationary Case Reviewer <!--評事-->at the Court of Judicial Review, Ouyang
+                        Jia, wrote the calligraphy <foreign xml:lang="zh"><!--□-->前試大理評<!--經-->事歐陽<g>价</g>書</foreign>.”<note>
+                            <ref type="biblio" target="Ge_Zhang2022">21–22</ref>, transcribe the name
+                            of the calligrapher as Quyang He <foreign xml:lang="zh">歐陽何</foreign>
+                            and note that he is not found in any historical sources.</note>
+                    </p>
+                    <p>Neither in his <hi rend="italic">Admonitions</hi> nor in his last will
+                        communicated by speech did Zhi­zhou request the carving of sutra texts. The
+                        carving of sutra texts, the Maitreya sutra in particular, must have been a
+                        project initiated after Zhi­zhou’s death to honor his main accomplishment
+                        for the monastery, the construction of a giant Maitreya statue.</p>
+                    <p>The text chosen by the senior monks of Jing River Monastery belongs to a
+                        group of texts on Maitreya that are traditionally considered related to each
+                                other.<note>
+                            <ref type="biblio" target="Legittimo2010"/> examines the
+                            group of Maitreya sutras from a linguistic perspective, with a focus on
+                            two texts ascribed to <foreign xml:lang="sa">Dharmarakṣa</foreign> (Zhu
+                            Fahu <foreign xml:lang="zh">竺法護</foreign>; flourished
+                            266–306/308<!-- ca. 265–308-->), namely, T#349 and T#453. These
+                            ascriptions are wrong; the text of T#453 is a doublet of <hi rend="italic">
+                                <foreign xml:lang="sa">Ekottarikāgama</foreign>
+                            </hi>
+                            48.3, traditionally ascribed to <foreign xml:lang="sa">Saṅghadeva</foreign> (Sengqietipo <foreign xml:lang="zh">僧伽提婆</foreign>; fl. 383–398), but almost certainly by Zhu Fonian
+                                <foreign xml:lang="zh">竺佛念</foreign> (fl. ca. 365–early
+                            400s).</note> Five texts in this group (corresponding to T#453–T#457)
+                        are concerned with Maitreya’s future Buddhahood, which will be attained
+                        during his final rebirth on earth in a very distant future.<note>
+                            <ref type="biblio" target="Hayashiya1945">141–215</ref>, lists detailed
+                            differences between the various versions of the text on Maitreya’s
+                            rebirth below, viz. T#453, T#454, T#456, and T#457. My thanks go to
+                            Atsushi Iseki, writing in Michael Radich and Jamie Norrish’s <hi rend="italic">Chinese Buddhist Canonical Attributions database</hi>
+                            (https://dazangthings.nz/cbc/), for providing this information.</note>
+                        The sixth text (corresponding to T#452), is a visualization text and
+                        presents a vision of Maitreya’s “rebirth above in <foreign xml:lang="sa">Tuṣita</foreign> Heaven” (<hi rend="italic">shangsheng Doushuai Tian
+                            </hi>
+                        <foreign xml:lang="zh">上生兜率天</foreign>), the place where he dwells
+                        at present in anticipation of his final rebirth.</p>
+                    <p>The titles of the five Chinese texts on Maitreya’s rebirth below are a
+                        constant source of trouble. They are all extremely similar, and
+                        consequently, are ill-suited for identifying a particular translation. T#454
+                        (ascribed to <foreign xml:lang="sa">Kumārajīva</foreign>) and T#455
+                        (ascribed to Yijing <foreign xml:lang="zh">義净</foreign>, 635–713) now share
+                        the same title, yet historically, they also had variant titles. In what
+                        follows, in order to avoid confusion, only the text carved on Zhi­zhou’s
+                        stele, a version of T#454, will be referred to as <hi rend="italic">Sutra on
+                            Maitreya Accomplishing Buddhahood</hi>. </p>
+
+                    <p>The <hi rend="italic">Sutra on Maitreya Accomplishing Buddhahood</hi> begins
+                        by relating in detail the paradisiacal conditions that will obtain in
+                            <foreign xml:lang="sa">Jambudvīpa</foreign> (Yanfuti <foreign xml:lang="zh">閻浮提</foreign>), the domain of ordinary human rebirth, in
+                        the future age when Maitreya will be reborn there to attain full
+                            awakening.<note>For an English translation of the sutra; see <ref type="biblio" target="Iida_Goldstone2016"/>.</note> At that time,
+                        people will enjoy an extraordinary long life-span (84.000 years), and life
+                        will be carefree and pleasant. The only lingering troubles will be that
+                        people will still have to eat and drink, will still have to empty their
+                        bowels, and will still get old and eventually die, although in the most
+                        tranquil way. The main plot of the sutra narrates the career of Maitreya,
+                        who will be born to a Brahman family in the capital of <foreign xml:lang="sa">Ketumatī</foreign>, which will be ruled by the
+                        wheel-turning king <foreign xml:lang="sa">Śaṅkha</foreign>. Upon seeing a
+                        marvelous jeweled pillar being dismantled
+                        <!--out of greed for worldly belongings-->in next to no time, Maitreya will
+                        realize the impermanence of all phenomena. He will then practice meditation
+                        and attain awakening under his dragon-flower tree. In the aftermath of his
+                        becoming a Buddha, the king, the queen, and all members of the court will
+                        leave secular life to join the Buddhist <hi rend="italic">
+                            <foreign xml:lang="sa">saṃgha</foreign>
+                        </hi>. Maitreya will then preach to
+                        all beings in three large Dharma assemblies. Towards the end of the sutra,
+                        Maitreya utters a wish to encounter <foreign xml:lang="sa">Mahākāśyapa</foreign>
+                        <foreign xml:lang="zh">摩訶迦葉</foreign>, who awaits him inside a cave. Sunken
+                        deep in meditation, <foreign xml:lang="sa">Mahākāśyapa</foreign> waited for
+                        countless eons for Maitreya to become a Buddha, just in order to present to
+                        him with <foreign xml:lang="sa">Śākyamuni</foreign>’s robe and bowl as
+                        insignia corroborating his righteous succession. </p>
+
+
+                    <p>The earliest surviving stone cut versions of the text corresponding to T#454
+                        appear at two cave temple sites in the second half of the sixth century. The
+                        first site is the southern cave at Northern Mount Xiangtang <foreign xml:lang="zh">北響堂山</foreign> (the ancient Mount Gu <foreign xml:lang="zh">鼓山</foreign>), where the powerful politician Tang Yong
+                            <foreign xml:lang="zh">唐邕</foreign> (?–ca. 581) realized his sutra
+                        carving project under the Northern Qi <foreign xml:lang="zh">北齊</foreign>
+                        dynasty (550–577) during the years 568–572, when Tang covered the walls
+                        inside and outside the cave with four Mahayana sutras, among them the
+                        Maitreya sutra.<note>
+                            <ref type="biblio" target="MaZhongli2006b">44</ref>.</note> The second site is Bahui Monastery (Bahui Si <foreign xml:lang="zh">八會寺</foreign>) in Quyang County <foreign xml:lang="zh">曲陽縣</foreign>, Hebei, where a rectangular stone shaft remains that once
+                        took the form of a cave with a central pillar. The shaft has altar-like
+                        openings on each of the four sides, and sutra texts were carved in and next
+                        to these openings around 593–598. The north side opening of the stone shaft
+                        accommodates the text which now corresponds to T#454.<note>Transcription of
+                            the text in <ref type="biblio" target="ZhaoZhou2010a">44–46</ref>.</note>
+                    </p>
+                </div>
+
+                <div rend="figure-block-aligned-float-top">
+                    <figure xml:id="Taikun-Si_stele_rechte-Seite.jpg" rend="left">
+                        <head>East side of the stele from Jingchuan Monastery with the <hi rend="italic">Heart Sutra</hi> (JCh 1.4) above and the <hi rend="italic">Dhāranī Sutra on the Six Gates</hi> (JCh 1.5) below;
+                            photograph taken in 2018</head>
+                        <head xml:lang="zh">涇川寺碑碑東側的上方《心經》（涇川寺 1.4號）和下方《六門陀羅尼經》（涇川寺
+                            1.5號）。2018年拍攝</head>
+                        <graphic height="24cm" url="Taikun-Si_stele_rechte-Seite.jpg"/>
+                    </figure>
+                    <figure xml:id="Taikun-Si_stele_linke-Seite.jpg" rend="left">
+                        <head>West side of the stele from Jingchuan Monastery with <hi rend="italic">The Preceptor</hi>’<hi rend="italic">s Admonitions to
+                                Posterity</hi> (JCh 1.2); photograph taken in 2018</head>
+                        <head xml:lang="zh">涇川寺碑碑西側《和上遺誡》（涇川寺 1.2號）。2018年拍攝</head>
+                        <graphic height="24cm" url="Taikun-Si_stele_linke-Seite.jpg"/>
+                    </figure>
+                </div>
+                <div>
+                    <p>Interestingly, both the Mount Xiangtang and the Bahui Monastery texts of what
+                        is now T#454 bear the same title found on Zhi­zhou’s stele, namely, <hi rend="italic">Sutra on Maitreya Accomplishing Buddhahood</hi>.</p>
+
+
+                    <p>More stone versions of the sutra group concerned with Maitreya’s rebirth
+                        below are found among the text corpus cut in stone on Stone Sutra Mountain
+                            <foreign xml:lang="zh">石經山</foreign> in Fangshan <foreign xml:lang="zh">房山</foreign>. Among these, three represent the translation ascribed to
+                            <foreign xml:lang="sa">Kumārajīva</foreign>, T#454, and they are
+                        contemporaneous with or even predate the text of 771 on the stele at Taikun
+                            Monastery.<note>All three versions are from cave 8; two of them date to
+                            the same year, 694 (third year of the <hi rend="italic">changshou
+                                </hi>
+                            <foreign xml:lang="zh">長壽</foreign> era). See <ref type="biblio" target="FS_SJ2000">1: 129–131</ref>, for rubbings of
+                            the undated stone text of the Sui or Tang, and <ref type="biblio" target="FS_SJ2000">2: 407, 408</ref>, for rubbings of the texts both
+                            dated to 694.</note> The number of surviving stone texts of the <hi rend="italic">Sutra on Maitreya Accomplishing Buddhahood</hi> thus
+                        provides evidence for the popularity of this particular version of the *<hi rend="italic">
+                            <foreign xml:lang="sa">Maitreya­vyā­karaṇa</foreign>
+                        </hi>,
+                        which helps to explain the choice made by the monks from Jing River
+                        Monastery.</p>
+                    <p>Moreover, this particular sutra has given rise to the assumption that it may
+                        have played a seminal role in the construction of colossal Maitreya statues,
+                        as the sutra text stresses Maitreya’s enormous size.<note>In T#454, the
+                            golden body of Maitreya is exorbitantly described as “one thousand feet
+                            tall.” Moreover, . . . “his body will be flawless and incomparably
+                            perfectly arranged. . . . he will resemble a golden statue.” T#454,14:
+                            424b11–18; translation from <ref type="biblio" target="Iida_Goldstone2016">18</ref>. See also <ref type="biblio" target="Miyaji1988"/>, whose line of argument is blurred by the fact
+                            that he takes <foreign xml:lang="sa">Kumārajīva</foreign>’s authorship
+                            of the text T#454 at face value.</note> Most of the surviving colossal
+                        Buddha images in China are Maitreya Buddhas, depicting him seated in a
+                        “western” pose on a throne with legs pending (<hi rend="italic">
+                            <foreign xml:lang="sa">bhadrāsana</foreign>
+                        </hi>). The most famous surviving
+                        statue, roughly contemporaneous with the lost Buddha of Jing River
+                        Monastery, is the Leshan <foreign xml:lang="zh">樂山</foreign> Buddha in
+                        Sichuan, which measures 62 m in height. It was finally completed in 803, but
+                        three attempts by three different men were necessary to raise enough funds
+                        to remove a total of 67.872 cubic meter of rock and thereby give shape to
+                        the statue in front of the cliff.<note>The construction of the Leshan Buddha
+                            was recently discussed at length in <ref type="biblio" target="LeeSonyaS2021">25–58</ref>.</note> Zhi­zhou’s Jing River
+                        Buddha must have been much more modest in size, but it still took him 17
+                        years to “roughly finish” it.</p>
+                    <p>Apart from the <hi rend="italic">Sutra on Maitreya Accomplishing
+                            Buddhahood</hi>, carved to commemorate Zhi­zhou’s vow and subsequent
+                        construction of the rock image, the elders of Jing River Monastery had two
+                        more shorter sutras carved on the stele’s narrow east side (fig. <ptr target="Taikun-Si_stele_rechte-Seite.jpg"/>). These are two sutras of
+                        the class of <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>
+                        scriptures, both traditionally considered to be translations by Xuanzang
+                            <foreign xml:lang="zh">玄奘</foreign> (600/602–664): Above was carved the
+                            <hi rend="italic">Heart of the Perfection of Wisdom Sutra</hi> (<hi rend="italic">Boruo boluomiduo xin­jing</hi>, <foreign xml:lang="zh">般若波羅蜜多心經</foreign>; T#251; hereafter: <hi rend="italic">Heart
+                            Sutra</hi>); below, the <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates Spoken by the Buddha</hi>
+                            (<hi rend="italic">
+                            <foreign xml:lang="sa">Ṣaṇmukhī-dhāraṇī</foreign>
+                        </hi>; <hi rend="italic">Fo shuo liu men
+                            tuoluoni jing </hi>
+                        <foreign xml:lang="zh">佛説六門陀羅尼經</foreign>; T#1360;
+                        hereafter: <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra
+                            of the Six Gates</hi>).</p>
+
+
+
+                    <p>That the <hi rend="italic">Heart Sutra</hi> has to be counted among the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> scriptures
+                        is explained in the present volume (pp. <ptr type="infra" target="HeartSutra_start HeartSutra_end"/>) in the section on the
+                        central pillar sutra texts at Great Buddha Monastery (Dafo Si <foreign xml:lang="zh">大佛寺</foreign>) in Bin County (Bin Xian <foreign xml:lang="zh">彬縣</foreign>), where we also give an overview of surviving
+                        stone versions of the <hi rend="italic">Heart Sutra</hi>. We also find the
+                        same sutra on the shrine from Azure Dragon Monastery (Qinglong Si <foreign xml:lang="zh">青龍寺</foreign>) from the first half of the eighth
+                            century.<note>See pp. <ptr type="infra" target="QLStexts_start QLStexts_end"/> in the present
+                        volume.</note>
+                    </p>
+                    <p>The choice of the <hi rend="italic">Heart Sutra</hi> and the <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six
+                            Gates</hi> for Zhi­zhou’s stele may be seen against the background of
+                        the ever-growing influence of Esoteric masters and the scriptures they
+                        valued during the <hi rend="italic">dali</hi> era (766–779) of Daizong’s
+                        reign, which saw the realization of many Buddhist projects with imperial
+                            support.<note>One important project was the reconstruction of the
+                            ordination platform in Huishan Monastery (Huishan Si <foreign xml:lang="zh">會善寺</foreign>) on Mount Song (Song Shan <foreign xml:lang="zh">嵩山</foreign>), once established by Yixing <foreign xml:lang="zh">一行</foreign> (683–727), but destroyed during the
+                            unrest of the An Lushan rebellion. <ref type="biblio" target="Sokolova2020"/> argues that its re-establishment was the
+                            outcome of Amoghavajra’s (Bukongjingang <foreign xml:lang="zh">不空金剛</foreign>; 705–774) constant and successful efforts to promote
+                            Esoteric Buddhism at the imperial court.</note> However, the two
+                        scriptures already had a tradition of being carved in stone nearly until the
+                        time of their presumptive original production under Xuanzang, and are not
+                        particular for the second half of the eighth century.</p>
+                    <p>Stone cut versions of the <hi rend="italic">Heart Sutra</hi> were often
+                        combined with other <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> texts, among them the <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six
+                            Gates</hi>. We find this combination at Leigu Terrace Central Cave
+                            <foreign xml:lang="zh">擂鼓臺中洞</foreign> at Longmen <foreign xml:lang="zh">龍門</foreign>, where sutras were inscribed during the reign of Emperor
+                        Wu Zhao <foreign xml:lang="zh">武曌</foreign> (690–705).<note>Rubbings
+                            published in <ref type="biblio" target="Longmen_shiku_kaogu_baogao2018">5: 251</ref>.</note> The earliest among the three stone versions of
+                        the <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the
+                            Six Gates</hi> preserved in the Fangshan canon is dated to the year 694,
+                        the third year of the <hi rend="italic">changshou </hi>
+                        <foreign xml:lang="zh">長壽</foreign> era.<note>Fangshan no. 0050. <ref type="biblio" target="FS_SJ2000">2: 407</ref>.</note> Afterwards, we
+                        find the same text on wall e inside cave 33 at the Grove of the Reclining
+                        Buddha (Wofo Yuan <foreign xml:lang="zh">卧佛院</foreign>) in Anyue County
+                            <foreign xml:lang="zh">安岳縣</foreign>, Sichuan, where a total of six
+                        sutra texts were carved.<note>Although cave 33 at the Grove of the Reclining
+                            Buddha is not dated, the earliest colophons found in the central section
+                            C of this precinct hint at a construction date during the <hi rend="italic">kaiyuan </hi>
+                            <foreign xml:lang="zh">開元</foreign> era (713–741); see <ref type="biblio" target="Ledderose2016">35–37</ref>.</note> The
+                        appearance of the <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign>
+                            Sutra of the Six Gates</hi> on the stele for Zhi­zhou expands the body
+                        of evidence for the popularity of this scripture in the eight century
+                        everywhere in the empire.</p>
+                    <p>The Six Gates mentioned in the title refer to six vows to be taken by lay
+                        people who aspire to become bodhisattvas. The wording of these vows is given
+                        first. Then the words of the actual <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> in transliterated Sanskrit follow. At the
+                        end of the sutra, the Buddha recommends reciting the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> six times a day and
+                        promises purification from karmic obstacles and swift awakening to those who
+                        do so.<note>The <hi rend="italic">
+                                <foreign xml:lang="sa">Dhāraṇī</foreign>
+                                Sutra of the Six Gates</hi> is translated into English in <ref type="biblio" target="Sichuan_2">42–44</ref>.</note> The <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six
+                            Gates</hi> is thus a performative text, with a clear orientation towards
+                        lay followers.<note>See <ref type="biblio" target="Sassmann_Wenzel2014"/>,
+                            where an outline of the sutra’s content and transmission history is
+                            given.</note> In this respect, it matches well with the <hi rend="italic">Heart Sutra</hi>, which was equally popular among the
+                        laity. <anchor xml:id="TaikunSi_end"/>
+                    </p>
+
+                </div>
+            </div>
+
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Map · Stone Sutras</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js"></script>
+  <style>
+    /* page-specific: keep the popup links on-brand and the fallback rows tidy */
+    .leaflet-popup-content a { color: var(--bss-maroon); font-weight: 600; }
+    .map-fallback .site-meta { color: var(--bss-muted); font-size: .9rem; }
+    .map-fallback .site-meta .badge { margin-left: .35rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1 id="page-h"></h1>
+    <div id="map-notice"></div>
+    <div id="map"></div>
+    <div class="map-fallback"><div class="spinner">…</div></div>
+  </main>
+
+  <script>
+  SS.ready(async () => {
+    const { el, T, esc } = SS;
+
+    // 1) load data — fail soft into a notice, never throw
+    let places = {}, meta = [];
+    try {
+      [places, meta] = await Promise.all([SS.loadPlaces(), SS.fetchJSON(SS.DATA + '/search/meta.json')]);
+    } catch (e) {
+      console.error(e);
+      const fb = document.querySelector('.map-fallback');
+      fb.innerHTML = '';
+      fb.appendChild(el('p', { class: 'notice', text: T('Could not load the site register.', '無法載入遺址資料。') }));
+      return;
+    }
+
+    // inscription count per site id (site === place id)
+    const counts = {};
+    for (const r of meta) { const s = r.site || ''; if (!s) continue; counts[s] = (counts[s] || 0) + 1; }
+
+    // sites that exist as places, sorted by region then label (region values are Chinese province names)
+    const ids = Object.keys(places).sort((a, b) => {
+      const pa = places[a], pb = places[b];
+      const ra = pa.region || '￿', rb = pb.region || '￿';
+      if (ra !== rb) return ra.localeCompare(rb, 'zh');
+      return SS.siteLabel(a, places).localeCompare(SS.siteLabel(b, places));
+    });
+    const geoIds = ids.filter(id => isFinite(places[id].lat) && isFinite(places[id].lon)
+      && places[id].lat != null && places[id].lon != null);
+
+    // 2) Leaflet load — defensive; the preview may be offline. NEVER throw.
+    const ok = await new Promise(res => {
+      const link = document.createElement('link'); link.rel = 'stylesheet';
+      link.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css'; document.head.appendChild(link);
+      const s = document.createElement('script'); s.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+      s.onload = () => res(true); s.onerror = () => res(false); document.head.appendChild(s);
+      setTimeout(() => res(!!window.L), 4500);
+    });
+
+    let map = null;
+
+    function initMap() {
+      const mapDiv = document.getElementById('map');
+      const noticeBox = document.getElementById('map-notice');
+      noticeBox.innerHTML = '';
+
+      if (!ok || !window.L) {
+        mapDiv.classList.add('hidden');
+        noticeBox.appendChild(el('p', { class: 'notice',
+          text: T('Interactive map unavailable offline — site list below.', '離線時無法載入互動地圖，下方為遺址列表。') }));
+        return;
+      }
+      mapDiv.classList.remove('hidden');
+      try {
+        // tear down any prior instance (e.g. on language re-render)
+        if (map) { map.remove(); map = null; }
+        mapDiv.innerHTML = '';
+        map = L.map('map').setView([34, 108], 4);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+          { attribution: '© OpenStreetMap', maxZoom: 18 }).addTo(map);
+
+        const latlngs = [];
+        for (const id of geoIds) {
+          const p = places[id];
+          const n = counts[id] || 0;
+          const label = SS.siteLabel(id, places);
+          const popup = el('div', null,
+            el('strong', { class: 'cjk', text: label }),
+            p.region ? el('div', { class: 'small cjk', text: p.region }) : null,
+            el('div', { class: 'small',
+              text: T(n + (n === 1 ? ' inscription' : ' inscriptions'), n + ' 條刻經') }),
+            el('a', { href: 'browse.html?site=' + encodeURIComponent(id),
+              text: T('View inscriptions →', '查看刻經 →') }));
+          const m = L.marker([p.lat, p.lon]).addTo(map).bindPopup(popup);
+          latlngs.push([p.lat, p.lon]);
+        }
+        // Recompute the map's pixel size from the container, then fit. Guarded on a real
+        // width so a deferred-layout container (0-width at init) never fits to a stale/tiny
+        // box and paints tiles in a band — a ResizeObserver refits once the width arrives.
+        const refit = () => {
+          if (!map || mapDiv.clientWidth === 0) return;
+          map.invalidateSize();
+          if (latlngs.length) map.fitBounds(latlngs, { padding: [30, 30], maxZoom: 9 });
+        };
+        refit();
+        setTimeout(refit, 300);
+        if (window.ResizeObserver) { const ro = new ResizeObserver(() => refit()); ro.observe(mapDiv); }
+      } catch (e) {
+        // a tile/runtime error must never break the page — fall back to the list
+        console.warn('Leaflet init failed, using fallback list', e);
+        mapDiv.classList.add('hidden');
+        if (!noticeBox.querySelector('.notice')) {
+          noticeBox.appendChild(el('p', { class: 'notice',
+            text: T('Interactive map unavailable — site list below.', '互動地圖無法載入，下方為遺址列表。') }));
+        }
+      }
+    }
+
+    // The fallback list ALWAYS renders — offline fallback + useful index.
+    function renderList() {
+      const fb = document.querySelector('.map-fallback');
+      fb.innerHTML = '';
+      fb.appendChild(el('h2', { class: 'group-h', text: T('Carving sites', '刻經址一覽') }));
+      fb.appendChild(el('p', { class: 'muted small',
+        text: T(geoIds.length + ' of ' + ids.length + ' sites are geolocated.',
+                '共 ' + ids.length + ' 處遺址，其中 ' + geoIds.length + ' 處有座標。') }));
+
+      const list = el('ul', { class: 'list' });
+      let shown = 0;
+      for (const id of ids) {
+        if (shown >= 300) break;
+        shown++;
+        const p = places[id];
+        const n = counts[id] || 0;
+        const label = SS.siteLabel(id, places);
+        const coords = (isFinite(p.lat) && p.lat != null && isFinite(p.lon) && p.lon != null)
+          ? p.lat.toFixed(4) + ', ' + p.lon.toFixed(4)
+          : T('no coordinates', '無座標');
+        list.appendChild(el('li', null,
+          el('a', { href: 'browse.html?site=' + encodeURIComponent(id), class: 'cjk', text: label }),
+          el('span', { class: 'site-meta' },
+            p.region ? el('span', { class: 'badge gold cjk', text: p.region }) : null,
+            el('span', { class: 'badge', text: coords }),
+            el('span', { class: 'badge maroon',
+              text: T(n + (n === 1 ? ' inscription' : ' inscriptions'), n + ' 條刻經') }))));
+      }
+      fb.appendChild(list);
+      if (ids.length > 300) {
+        fb.appendChild(el('p', { class: 'muted small',
+          text: T('Showing ' + shown + ' of ' + ids.length + ' sites.',
+                  '顯示 ' + shown + ' / ' + ids.length + ' 處遺址。') }));
+      }
+    }
+
+    function render() {
+      document.getElementById('page-h').textContent = T('Map of sites', '刻經址地圖');
+      initMap();
+      renderList();
+    }
+
+    // 3) bilingual: render now + on every language toggle
+    SS.onLang(render);
+  });
+  </script>
+</body>
+</html>

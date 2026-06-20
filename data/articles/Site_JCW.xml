@@ -1,0 +1,1713 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shaanxi_volume1" xml:lang="en">Shaanxi Volume 1</title>
+                <title n="shaanxi_volume1" xml:lang="zh">陜西省第一卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="4"/>
+            </seriesStmt>
+            
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date/>
+                <respStmt>
+                    <name/>
+                </respStmt>
+                <item/>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Site_JCW">
+        <body>
+            <div type="cave" xml:lang="zh">
+                <head type="subtitle">金川灣石窟東壁</head>
+                <head type="author">張<space n="1"/>少<space n="1"/>華</head>
+                <div>
+                    <head>描述</head>
+                    <div>
+                        <head>石窟概述</head>
+                        <p>金川灣石窟位於陜西省淳化縣。窟形簡單，平面呈外收内敞的梯形。正壁（南壁）造像，兩側壁刻經。窟内刊刻了兩條書丹人的題記，以及兩條分别爲宋大觀（1107－1110）與政和（1111－1117）年間的游人題刻。</p>
+                        <p>石窟内的東西兩壁（除西壁第一層外）按卷分層，滿刻佛經。<!--兩壁共刻八部佛經，每壁各四部，其中東壁四部佛經分11層刊刻，西壁四部分8層，-->層高46－89厘米不等，刻字總數約16萬字。特别引人注意的是，東壁署名信行撰經的三部刻經，<note>關於刻經的分布與内容，詳見本卷張總的文章《珍稀石刻<space n="1"/>佛典窟像<hi rend="dash">──</hi>陜西省淳化縣金川灣三階教石窟》“銘刻”及“銘文總覽”部分，<ptr type="infra" target="ZZcarvedtextszh_start"/>和<ptr type="infra" target="ZZengravedtextszh_start"/>。</note>由此不僅表明了該窟的三階教屬性，其中兩部更是除此窟外别無所存的孤本。</p>
+                        <!-- <p>兩壁刻鑿的八部佛經分别爲：</p>-->
+                        <!--<p>東壁四部佛經從下至上分别爲：</p>
+                        <list type="ordered">
+                            <item>《明諸經中對根淺深發菩提心法》，一層。</item>
+                            <item>《明諸大乘出世間内世間兩階人發菩提心同異法》，一層。</item>
+                            <item>《大集月藏分經略抄出》，一層。</item>
+                            <item>《大方廣十輪經》，八卷，每卷一層，共八層。</item>
+                        </list>
+                        <p>西壁四部佛經從下至上分别爲：</p>
+                        <list type="ordered">
+                            <item>《七階佛名經》，一層北端。</item>
+                            <item>《金剛般若波羅蜜經》，一層中段。</item>
+                            <item>《如來示教勝軍王經》，一層南端。</item>
+                            <item>《妙法蓮華經》，七卷，每卷一層，第二至第八層，共七層。</item>
+                        </list>-->
+                    </div>
+                    <div>
+                        <head>位置</head>
+                        <list>
+                            <item>金川灣石窟位於淳化縣石橋鄉金川灣村西，冶峪河南岸，毗鄰211國道，是仲山南崖之上唯一的一座石窟。地理坐標爲北緯34° 44′ 57″ ，東經108° 41′ 00″ ，海拔高度666米。</item>
+                            <item>方向：窟口朝北。</item>
+                        </list>
+                    </div>
+                    <div>
+                        <head>形制</head>
+                        <p>現存平面爲外收内敞的梯形，面寬1020厘米，高750厘米，現進深672厘米。窟頂爲平頂。地面爲原始唐代踩踏面，較平整，兩邊略高於中央。在地面的中軸綫上，有從南壁佛像底座鋪石起，通向窟口方向的排水道，與彬縣大佛寺主佛座前設排水道的做法相似（<ptr target="Jinchuanwan_map_2018.tif"/>）。<note>這樣的排水道常見於當時的石窟。在大佛寺石窟1996年的考古發掘中，發現了兩條沿兩側壁的環形排水道，從窟後部直至窟外。
+                                見秦建明、楊政和梁曉青 <ref type="biblio" target="Qin_Yang_Liang1998">第342－343頁</ref>，以及温狄婭 <ref type="biblio" target="Wenzel2006">第93頁</ref>。</note>
+                        </p>
+                    </div>
+                    <div>
+                        <head>尺寸</head>
+                        <list>
+                            <item> 東壁：高719厘米，殘寬550厘米。</item>
+                            <item> 西壁：高698厘米，殘寬536厘米。</item>
+                            <item> 正壁：高730厘米，寬1017厘米。</item>
+                            <item>現存兩側壁北端距離930厘米。</item>
+                        </list>
+                    </div>
+                    <!-- <div>
+                        <head>改造</head>
+                        <p>很可能由於早期山洪暴發的衝擊以及山體的不穩定性，石窟的原始入口已損毁殆盡；東西兩壁的北端也殘泐，根據刻經的内容推測，最初兩壁至少應向北再延伸1.5米。</p>
+                        <p>初建窟門何時毁壞以及歷史上的修葺情况不詳。二十世紀八十年代發現，在距南壁640厘米處，曾修砌過一道護墻和門。由於倒塌，祗留下石塊所砌長950厘米、厚30－60厘米、高20－50厘米的基礎。1986年，淳化縣文化館修建了青磚墻和鐵門。北墻部分利用了之前石塊所砌的基礎，長950厘米、寬100厘米、高500厘米。墻上以青磚砌兩根支撑窟頂的方柱。北墻和東西兩壁之間的空間，亦用青磚砌實。北墻在距東墻400厘米、西墻370厘米處留出寬180厘米的空間安裝鐡柵門。門左右兩側各開一鐡柵窗。2012年陜西省文物保護研究院拆除磚墻，修建仿唐式木質窟前保護建築。<note>詳情見本卷韓建武、閻敏、王永進和張剛“《陜西金川灣石窟的勘測與保護》”一文。</note>
+                        </p>
+                    </div>-->
+                </div>
+                <div xml:id="Site_JCW_Eastwall-zh">
+                    <head>東壁</head>
+                    <div>
+                        <head>布局</head>
+                        <!--<list>
+                            <item>打磨面距現地面約57厘米、高674厘米，殘寬540厘米。</item>
+                            <item>刻經面：刻經分11層。經文無邊框、無界格，但横排整齊。</item>
+                        </list>-->
+                        <p>
+                            圍繞刻字面的打磨區始於地面以上57厘米處，殘高628厘米，寬540厘米。刻文區南緣至打磨區南緣的距離爲14至32厘米不等。打磨區的左邊緣及北端至少有1.5米的壁面，因石窟入口的坍塌已損毁不存。</p>
+                        <p>
+                            刻字面從下至上分作11層，每層略呈梯形。梯型的右下角，即朝内壁方向下傾。刻字面没有邊框，亦無界格。每層之間的距離爲2至3厘米不等。第11層風化嚴重，不存可辨刻字。這一層的刻文的行格由《大正藏》版經文，并參考下層刻經的長度推測而得。</p>
+                        <p> 第九層經文開端以南10厘米的打磨區刻有“六向下”三字。這一不同尋常的標識記録了《大方廣十輪經》第六卷的起始位置。</p>
+                        <p>
+                            壁面每一層都完整刊刻了一卷經文。每一層刻經從右至左，滿層刻出。每層的刻經行數從264（第7層）至285（第1層）不等。然而，行數的差異不足以抵消每卷經文長度的區别。因此，刊刻者們還改變了每層的高度，即行字數。第1、2和3層信行撰經的每行刻經最長，分别達79厘米、89厘米和64－64.5厘米，這三層的每行刻經字數也最多，分别爲38、43和31字。</p>
+                        <p>
+                            每一層内的刻經的各行雖有細微差别，但基本保持同一高度。各行都始於每一層的上緣，但有些行没有完全到達層的底緣。因此，各層的下緣不完全齊整。譬如第1層的標准行字數爲38字，但有3行作39字。當然還有刻字行因爲内容是經題（或品名）而未刻滿。</p>
+                        <p>
+                            每行的寬度也大致相同。第1層十行刻文均值最窄，爲18.8厘米；第5層最寬的十行刻文達21厘米。但刻文的行間距則取决於刻字的結體和大小。一些刻字的略誇張的長横或者撇捺筆畫常會伸至鄰行。在這種情况下，我們把行距記作0。 </p>
+                        <p>
+                            刻經的設計者小心謹慎地規劃安置每一層、每一行的刻文，幾乎每個刻字的位置甚至字號都作了安排，這是他們追求的主要目標。信行撰經中“上人語，下經文”這一術語，即使作爲一種插入語而字形縮小，但仍占據了六個整字的位置。唯一的例外是第2層第154行開端的“人語，下經文”小字僅占了四格位置。</p>
+                        <!--figure rend="center" n="figure" xml:id="JCW_east_JAC0826.jpg">
+                            <head xml:lang="zh">金川灣石窟東壁；2017年拍攝</head>
+                            <head xml:lang="en">East wall of the Jinchuanwan Cave; photograph taken in 2017</head>
+                            <graphic url="JCW_east_JAC0826.jpg"/>
+                        </figure-->
+                    </div>
+                    <!--<div>
+                            <head>第<!-\-8－-\->11行</head>
+                            <p>第<!-\-8－-\->11行風化嚴重，無可辨刻字。<!-\-法測量確切的行、字數據。第8－10層殘寬約345厘米，第11層-\->現存殘壁面寬約430厘米。</p>
+                        </div>-->
+                    <div>
+                        <head>保存狀况</head>
+                        <p>壁面較平整，下半部保存較好，頂部風化嚴重。4條侵蝕嚴重的水平條帶狀夾層横貫壁面（見東壁全景照片，<ptr target="JCWe_images_overview" type="infra"/>）。第一條距地面約175厘米，在東壁北端寬28厘米，向南延伸逐漸减細直至南端。第二條距地面418厘米，從東壁現存北緣至東壁南端逐漸加寬，到南壁的拐角處增至70厘米寬。第三條距地面488厘米，第四條距地面500厘米，這兩條夾層均從北緣開始，在距南壁75厘米處合爲一條。</p>
+                        <p>東壁還有因上覆壓力形成的9條縱向裂隙。這些裂隙皆産生於刻經之後，導致部分刻經錯簡或損失。第一條距東壁北緣89厘米，始於距地面193厘米處，向下延伸至地面。第二條距北緣132厘米，呈拉長的“<foreign xml:lang="en">Z</foreign>”形貫穿全壁。第三條距東壁北緣228厘米，從窟頂向下延伸至距地面約417厘米處。第四條距北緣約275厘米，曲折貫穿全壁。第五條裂隙距東壁北緣325厘米，從距地面406厘米處開始，延伸到距地面304厘米處。第六條從窟頂向下垂直延伸至距地面195厘米處，距北緣427厘米。第七條裂隙位於第六條南15厘米處，從距地面399厘米處開始，延伸到距地面40厘米處。第八條距北緣472厘米，從窟頂延伸至距地面440厘米處。第九條距東壁北緣475厘米，始於距地面251厘米處，向下延伸至地面。</p>
+                        <p>壁上另有十一處塊狀剥落。第一處距南壁36厘米，距地面289厘米，高7.5厘米、寬13厘米。第二處距南壁43厘米，距地面188厘米，高77.5厘米、寬39厘米。第三處距南壁75厘米，距地面143厘米，高11厘米、寬15厘米。第四處距南壁170厘米，距地面72.5厘米，高24厘米、寬13.5厘米。第五處距南壁206厘米，距地面103厘米，高38厘米、寬21.5厘米。第六處距南壁228厘米，距地面102厘米，高21厘米、寬12.5厘米。第七處距南壁254厘米，距地面65厘米，高24厘米、寬18厘米。第八處距南壁251厘米，距地面199厘米，高20厘米、寬26厘米。第九處距南壁287厘米，距地面108厘米，高32厘米、寬34厘米。第十處距南壁316厘米，距地面152厘米，高33厘米、寬21厘米。第十一處距南壁344厘米，距地面119厘米，高16厘米、寬26厘米。</p>
+                        <!-- <p>上半部風化嚴重的刻經區有數塊岩石剥落，其中三塊仍保留在窟内，根據刻字可以判斷兩塊出自第八層，一塊出自第九層。</p>-->
+                        <p>比較2000年製作的拓片和2010年完成的掃描圖，刻經壁風化程度的惡化顯而易見，例如19<foreign xml:lang="en">b</foreign>－21<foreign xml:lang="en">b</foreign>區第102－110行的下半部分，幸而拓片保存了這些未風化時的資料（<ptr target="JCW_e_2_19b_s JCW_e_2_21b_r" type="infra"/><!--和<ptr target="JCW_e_2_21b_r" type="infra"/>-->）。此外，東壁的第二條縱向裂隙的寬度也顯著增長。2012年，陜西省文物保護研究院和德國慕尼黑工業大學合作，針對東壁的表面酥粉、起翹、空鼓問題，作了表面加固防護處理。<note>詳情見本卷韓建武、閻敏、王永進和張剛《中德合作保護金川灣石窟》一文。</note>在加固保護項目中，填充這條裂隙。在2017年拍攝的刻經壁照片中，填充的裂隙明顯寬於拓片上的裂隙，顯示出保護前壁面加速風化的程度。本卷圖示，第三層的局部47<foreign xml:lang="en">b</foreign>、48<foreign xml:lang="en">a</foreign>和<foreign xml:lang="en">b</foreign>，以及49<foreign xml:lang="en">a</foreign>和<foreign xml:lang="en">b</foreign>（<ptr target="JCW_e_3_47b_s JCW_e_3_49b_r" type="infra"/><!--和<ptr target="JCW_e_3_49b_r" type="infra"/>-->）并列展示了2000年製作的拓片和2017年刻經壁的照片，直觀地反映出這一變化。第三層的局部圖示48<foreign xml:lang="en">a</foreign>和<foreign xml:lang="en">b</foreign>，以及49<foreign xml:lang="en">a</foreign>（<ptr target="JCW_e_3_48a_s JCW_e_3_49a_r" type="infra"/><!--和<ptr target="JCW_e_3_49a_r" type="infra"/>-->）展示出第182行之後，裂縫下方的刻經左移而産生的錯位。造成刻經壁加速開裂的原因之一是2008年四川的大地震，當時的震感甚至遠達北京。</p>
+                        <p>在壁面上部，風化嚴重的區域有數塊岩壁脱落。在東壁分區圖示（<ptr target="JCWe_images_segments" type="infra"/>），我們復原了六塊刻字可辨的岩石碎塊的位置。</p>
+                        <list type="ordered">
+                            <item>殘塊<foreign xml:lang="en">A</foreign>，刻經區高34.5厘米，寬69厘米。刻經内容爲第7層第159－170行的起首和第8層第157－188行的下半部分。</item>
+                            <item>殘塊<foreign xml:lang="en">B</foreign>，刻經區高24.5厘米，寬33.5厘米。刻經内容爲第8層第146－156行的起首和第9層第142－157行的下半部分。</item>
+                            <item>殘塊<foreign xml:lang="en">C</foreign>，刻經區高17厘米，寬27厘米。刻經内容爲第8層第145－157行的中間部分。</item>
+                            <item>殘塊<foreign xml:lang="en">D</foreign>（原石佚，僅存拓片），刻經區高10.5厘米，寬18厘米。刻經内容爲第8層第192－201行的中間部分。</item>
+                            <item>殘塊<foreign xml:lang="en">E</foreign>，刻經區高13.5厘米，寬10厘米。刻經内容爲第9層第177－181行的中間部分。</item>
+                            <item>殘塊<foreign xml:lang="en">F</foreign>（原石佚，僅存拓片），刻經區高14.5厘米，寬19.5厘米。刻經内容爲第9層第180－189行的中間部分。</item>
+                        </list>
+                        <figure rend="center" n="figure" xml:id="Jinchuanwan_map_2018.tif">
+                            <head xml:lang="zh">金川灣石窟平面圖。馬本漢2018年繪製</head>
+                            <head xml:lang="en">Ground plan of Jinchuanwan Cave; drawn by Martin
+                                Bemmann in 2018</head>
+                            <graphic url="Jinchuanwan_map_2018.tif"/>
+                        </figure>
+                    </div>
+                    <?pb?>
+                    <div>
+                        <head>佛經標識</head>
+                        <table rend="textmarker">
+                            <row>
+                                <cell>第一層<lb/>第1行</cell>
+                                <cell>明諸經中對根淺深發菩提心法一卷；標識《明諸經中對根淺深發菩提心法》的開始。</cell>
+                            </row>
+                            <row>
+                                <cell>第一層<lb/>第1行</cell>
+                                <cell>信行禪師撰；標識佛經的編撰者。</cell>
+                            </row>
+                            <row>
+                                <cell>第一層<lb/>第239行</cell>
+                                <cell>……行諸……多羅……；標識《明諸經中對根淺深發菩提心法》經文現存最末刻字。</cell>
+                            </row>
+                            <row>
+                                <cell>第二層<lb/>第1行</cell>
+                                <cell>明諸大乘修多羅内世間出世間兩階人發菩提心同異法一卷；標識《明諸大乘修多羅内世間出世間兩階人發菩提心同異法》的開始。</cell>
+                            </row>
+                            <row>
+                                <cell>第二層<lb/>第1行</cell>
+                                <cell>信行禪師撰；標識佛經的編撰者。</cell>
+                            </row>
+                            <row>
+                                <cell>第二層<lb/>第221行</cell>
+                                <cell>……入無……；標識《明諸大乘修多羅内世間出世間兩階人發菩提心同異法》經文現存最末刻字。</cell>
+                            </row>
+                            <row>
+                                <cell>第三層<lb/>第1行</cell>
+                                <cell>大集月藏分經略抄出一卷；標識《〈大集月藏分經〉略抄出》的開始。</cell>
+                            </row>
+                            <row>
+                                <cell>第三層<lb/>第1行</cell>
+                                <cell>信行禪師撰；標識佛經的編撰者。</cell>
+                            </row>
+                            <row>
+                                <cell>第三層<lb/>第215行</cell>
+                                <cell>……我於十二年，戰鬥大；標識《〈大集月藏分經〉略抄出》經文現存最末刻字。</cell>
+                            </row>
+                            <row>
+                                <cell>第四層<lb/>第1行</cell>
+                                <cell>佛说大方廣十輪經序品第一；標識《大方廣十輪經》第一卷的開始。</cell>
+                            </row>
+                            <row>
+                                <cell>第四層<lb/>第220行</cell>
+                                <cell>薩諸法之母……；標識《大方廣十輪經》第一卷現存經文最末刻字。</cell>
+                            </row>
+                            <row>
+                                <cell>第五層<lb/>第2行</cell>
+                                <cell>……羅耶山六 ；標識《大方廣十輪經》第二卷現存經文的開始。</cell>
+                            </row>
+                            <row>
+                                <cell>第五層<lb/>第222行</cell>
+                                <cell>……利大王……；標識《大方廣十輪經》第二卷現存經文最末刻字。</cell>
+                            </row>
+                            <row>
+                                <cell>第六層<lb/>第5行</cell>
+                                <cell>世尊及……；標識《大方廣十輪經》第三卷現存經文的開始。</cell>
+                            </row>
+                            <row>
+                                <cell>第六層<lb/>第191行</cell>
+                                <cell>閉……；標識《大方廣十輪經》第三卷現存經文最末刻字。</cell>
+                            </row>
+                            <row>
+                                <cell>第七層<lb/>第4行</cell>
+                                <cell>……爲財利……；標識《大方廣十輪經》第四卷現存經文的開始。</cell>
+                            </row>
+                            <row>
+                                <cell>第七層<lb/>第54行</cell>
+                                <cell>……等罪；標識《大方廣十輪經》第四卷現存經文最末刻字。</cell>
+                            </row>
+                            <row>
+                                <cell>第八層<lb/>第1行</cell>
+                                <cell>佛说大方廣十輪經衆善相品……；標識《大方廣十輪經》第五卷經文的開始。</cell>
+                            </row>
+                            <row>
+                                <cell>第八層<lb/>第40行</cell>
+                                <cell>……儀……；標識《大方廣十輪經》第五卷現存經文最末刻字。</cell>
+                            </row>
+                            <row>
+                                <cell>第九層<lb/>第［0］行</cell>
+                                <cell>六向下；標識《大方廣十輪經》第六卷經文在壁面上的位置，即這一卷的起始高度。</cell>
+                            </row>
+                            <row>
+                                <cell>第九層<lb/>第1行</cell>
+                                <cell>佛说大方廣十輪經依止輪品第八 卷第六<!--……-->；標識《大方廣十輪經》第六卷經文的開始。</cell>
+                            </row>
+                            <row>
+                                <cell>第九層<lb/>第148行</cell>
+                                <cell>……我今……；標識《大方廣十輪經》第六卷現存經文最末刻字。</cell>
+                            </row>
+                            <row>
+                                <cell>第十層<lb/>第9行</cell>
+                                <cell>……者則……；標識《大方廣十輪經》第七卷現存經文的開始。</cell>
+                            </row>
+                            <row>
+                                <cell>第十層<lb/>第148行</cell>
+                                <cell>……語……；標識《大方廣十輪經》第七卷現存經文最末刻字。</cell>
+                            </row>
+                        </table>
+                    </div>
+                    <div>
+                        <table rend="boxspanall">
+                            <row n="1">
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">層</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">1</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">2</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">3</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">4</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">5</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="1">
+                                <cell n="1">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">刻字面</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="2">
+                                <cell n="2">高（厘米）</cell>
+                                <cell n="2">79</cell>
+                                <cell n="2">89</cell>
+                                <cell n="2">64－64.5</cell>
+                                <cell n="2">46－47.5</cell>
+                                <cell n="2">42－43.5</cell>
+                            </row>
+                            <row n="3">
+                                <cell n="3">殘寬（厘米）</cell>
+                                <cell n="3">525</cell>
+                                <cell n="3">488</cell>
+                                <cell n="3">509</cell>
+                                <cell n="3">470</cell>
+                                <cell n="3">470</cell>
+                            </row>
+                            <row n="4">
+                                <cell n="4">至上層間距（厘米）</cell>
+                                <cell n="4">2.3－2.5</cell>
+                                <cell n="4">2.0－2.3</cell>
+                                <cell n="4">2.5</cell>
+                                <cell n="4">2.2</cell>
+                                <cell n="4">3.0</cell>
+                            </row>
+                            <row n="5">
+                                <cell n="5">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">行</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="6">
+                                <cell n="6">復原後的總行數</cell>
+                                <cell n="6">*285</cell>
+                                <cell n="6">?</cell>
+                                <cell n="6">*281</cell>
+                                <cell n="6">*274</cell>
+                                <cell n="6">*278</cell>
+                            </row>
+                            <row n="7">
+                                <cell n="7">現存最末行</cell>
+                                <cell n="7">239行</cell>
+                                <cell n="7">221行</cell>
+                                <cell n="7">215行</cell>
+                                <cell n="7">221行</cell>
+                                <cell n="7">222行</cell>
+                            </row>
+                            <!-- <row n="8">
+                                <cell n="8">十行寬度（厘米）</cell>
+                                <cell n="8">18.8</cell>
+                                <cell n="8">20.8－21</cell>
+                                <cell n="8">20－20.5</cell>
+                                <cell n="8">20.7</cell>
+                                <cell n="8">20.5－21</cell>
+                            </row>-->
+                            <!--<row n="9">
+                                <cell n="9">行間距（厘米）</cell>
+                                <cell n="9">0.2－0.3</cell>
+                                <cell n="9">0.1－0.8</cell>
+                                <cell n="9">0.3</cell>
+                                <cell n="9">0.1－0.4</cell>
+                                <cell n="9">0.3－0.6</cell>
+                            </row>-->
+                            <!--<row n="10">
+                                <cell n="10">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">文字</hi>
+                                    </hi>
+                                </cell>
+                            </row>-->
+                            <row n="11">
+                                <cell n="11">每行字數</cell>
+                                <cell n="11">38</cell>
+                                <cell n="11">43</cell>
+                                <cell n="11">31</cell>
+                                <cell n="11">23</cell>
+                                <cell n="11">21</cell>
+                            </row>
+                            <!-- <row n="12">
+                                <cell n="12">十字高度（厘米）</cell>
+                                <cell n="12">20</cell>
+                                <cell n="12">21</cell>
+                                <cell n="12">20</cell>
+                                <cell n="12">21</cell>
+                                <cell n="12">21</cell>
+                            </row>-->
+                            <!--<row n="13">
+                                <cell n="13">字距（厘米）</cell>
+                                <cell n="13">0.5</cell>
+                                <cell n="13">0.2</cell>
+                                <cell n="13">0.5</cell>
+                                <cell n="13">0.6</cell>
+                                <cell n="13">0.3－0.5</cell>
+                            </row>-->
+                            <row n="14">
+                                <cell n="14">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">舉例一</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="15">
+                                <cell n="15">刻字</cell>
+                                <cell n="15"> 眀<foreign xml:lang="en">ming</foreign>
+                                </cell>
+                                <cell n="15"> 眀<foreign xml:lang="en">ming</foreign>
+                                </cell>
+                                <cell n="15"> 國<foreign xml:lang="en">guo</foreign>
+                                </cell>
+                                <cell n="15"> 畏<foreign xml:lang="en">wei</foreign>
+                                </cell>
+                                <cell n="15"> 若<foreign xml:lang="en">ruo</foreign>
+                                </cell>
+                            </row>
+                            <row n="16">
+                                <cell n="16">行/字</cell>
+                                <cell n="16">1/1</cell>
+                                <cell n="16">1/1</cell>
+                                <cell n="16">203/1</cell>
+                                <cell n="16">152/17</cell>
+                                <cell n="16">14/18</cell>
+                            </row>
+                            <row n="17">
+                                <cell n="17">高 x 寬 （厘米）</cell>
+                                <cell n="17">1.5 x 2.0</cell>
+                                <cell n="17">1.7 x 1.7</cell>
+                                <cell n="17">1.3 x 1.6</cell>
+                                <cell n="17">1.4 x 1.9</cell>
+                                <cell n="17">1.8 x 1.7</cell>
+                            </row>
+                            <row n="18">
+                                <cell n="18">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">舉例二</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="19">
+                                <cell n="19">刻字</cell>
+                                <cell n="19"> 者<foreign xml:lang="en">zhe</foreign>
+                                </cell>
+                                <cell n="19"> 善<foreign xml:lang="en">shan</foreign>
+                                </cell>
+                                <cell n="19"> 復<foreign xml:lang="en">fu</foreign>
+                                </cell>
+                                <cell n="19"> 時<foreign xml:lang="en">shi</foreign>
+                                </cell>
+                                <cell n="19"> 切<foreign xml:lang="en">qie</foreign>
+                                </cell>
+                            </row>
+                            <row n="20">
+                                <cell n="20">行/字</cell>
+                                <cell n="20">17/10</cell>
+                                <cell n="20">162/15</cell>
+                                <cell n="20">149/8</cell>
+                                <cell n="20">197/1</cell>
+                                <cell n="20">160/1</cell>
+                            </row>
+                            <row n="21">
+                                <cell n="21">高 x 寬（厘米）</cell>
+                                <cell n="21">2.2 x 2.2</cell>
+                                <cell n="21">1.6 x 1.7</cell>
+                                <cell n="21">1.7 x 1.9</cell>
+                                <cell n="21">1.7 x 1.4</cell>
+                                <cell n="21">1.6 x 1.9</cell>
+                            </row>
+                            <!--<row n="22">
+                                <cell n="22">表格製作：張少華</cell>
+                            </row>-->
+                        </table>
+                    </div>
+                    <div>
+                        <table rend="boxspanall">
+                            <row n="1">
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">層</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">6</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">7</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">8</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">9</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">10</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">11</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="1">
+                                <cell n="1">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">刻字面</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="2">
+                                <cell n="2">高（厘米）</cell>
+                                <cell n="2">57.5</cell>
+                                <cell n="2">39.5</cell>
+                                <cell n="2">*35</cell>
+                                <cell n="2">47－48</cell>
+                                <cell n="2">48－49</cell>
+                                <cell n="2">？</cell>
+                            </row>
+                            <row n="3">
+                                <cell n="3">殘寬（厘米）</cell>
+                                <cell n="3">475</cell>
+                                <cell n="3">345</cell>
+                                <cell n="3">270</cell>
+                                <cell n="3">308</cell>
+                                <cell n="3">325</cell>
+                                <cell n="3">430</cell>
+                            </row>
+                            <row n="4">
+                                <cell n="4">至上層間距（厘米）</cell>
+                                <cell n="4">2.7</cell>
+                                <cell n="4">？</cell>
+                                <cell n="4">2.0</cell>
+                                <cell n="4">2.0</cell>
+                                <cell n="4">？</cell>
+                                <cell n="4">－</cell>
+                            </row>
+                            <row n="5">
+                                <cell n="5">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">行</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="6">
+                                <cell n="6">復原後的總行數</cell>
+                                <cell n="6">*274</cell>
+                                <cell n="6">*264</cell>
+                                <cell n="6">*267</cell>
+                                <cell n="6">*266</cell>
+                                <cell n="6">*266</cell>
+                                <cell n="6">*262</cell>
+                            </row>
+                            <row n="7">
+                                <cell n="7">現存最末行</cell>
+                                <cell n="7">189行</cell>
+                                <cell n="7"><!--54+159－-->169行</cell>
+                                <cell n="7"><!--42+142－189+193－-->201行</cell>
+                                <cell n="7"><!--148+142－157+177－-->189行</cell>
+                                <cell n="7">147行</cell>
+                                <cell n="7">－</cell>
+                            </row>
+                            <!-- <row n="8">
+                                <cell n="8">十行寬度（厘米）</cell>
+                                <cell n="8">20</cell>
+                                <cell n="8">20.3</cell>
+                                <cell n="8">20.5</cell>
+                                <cell n="8">20</cell>
+                                <cell n="8">20</cell>
+                                <cell n="8">？</cell>
+                            </row>-->
+                            <!--<row n="9">
+                                <cell n="9">行間距（厘米）</cell>
+                                <cell n="9">0.6</cell>
+                                <cell n="9">0.6</cell>
+                                <cell n="9">0.6</cell>
+                                <cell n="9">0.6</cell>
+                                <cell n="9">？</cell>
+                                <cell n="9">？</cell>
+                            </row>-->
+                            <!--<row n="10">
+                                <cell n="10">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">文字</hi>
+                                    </hi>
+                                </cell>
+                            </row>-->
+                            <row n="11">
+                                <cell n="11">每行字數</cell>
+                                <cell n="11">28</cell>
+                                <cell n="11">27</cell>
+                                <cell n="11">17</cell>
+                                <cell n="11">23</cell>
+                                <cell n="11">23</cell>
+                                <cell n="11">*20</cell>
+                            </row>
+                            <!--<row n="12">
+                                <cell n="12">十字高度（厘米）</cell>
+                                <cell n="12">20</cell>
+                                <cell n="12">？</cell>
+                                <cell n="12">20.5</cell>
+                                <cell n="12">21</cell>
+                                <cell n="12">20</cell>
+                                <cell n="12">？</cell>
+                            </row>-->
+                            <!-- <row n="13">
+                                <cell n="13">字距（厘米）</cell>
+                                <cell n="13">0.4－0.6</cell>
+                                <cell n="13">0.6</cell>
+                                <cell n="13">0.5</cell>
+                                <cell n="13">0.6</cell>
+                                <cell n="13">0.4</cell>
+                                <cell n="13">？</cell>
+                            </row>-->
+                            <row n="14">
+                                <cell n="14">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">舉例一</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="15">
+                                <cell n="15">刻字</cell>
+                                <cell n="15"> 世<foreign xml:lang="en">shi</foreign>
+                                </cell>
+                                <cell n="15"> 輪<foreign xml:lang="en">lun</foreign>
+                                </cell>
+                                <cell n="15"> 大<foreign xml:lang="en">da</foreign>
+                                </cell>
+                                <cell n="15"> 利<foreign xml:lang="en">li</foreign>
+                                </cell>
+                                <cell n="15"> 塵<foreign xml:lang="en">chen</foreign>
+                                </cell>
+                            </row>
+                            <row n="16">
+                                <cell n="16">行/字</cell>
+                                <cell n="16">5/1</cell>
+                                <cell n="16">19/27</cell>
+                                <cell n="16">1/3</cell>
+                                <cell n="16">3/15</cell>
+                                <cell n="16">29/13</cell>
+                            </row>
+                            <row n="17">
+                                <cell n="17">高 x 寬 （厘米）</cell>
+                                <cell n="17">0.9 x 1.8</cell>
+                                <cell n="17">1.7 x 2.0</cell>
+                                <cell n="17">1.4 x 1.3</cell>
+                                <cell n="17">1.8 x 1.5</cell>
+                                <cell n="17">2.0 x 1.3</cell>
+                            </row>
+                            <row n="18">
+                                <cell n="18">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">舉例二</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="19">
+                                <cell n="19">刻字</cell>
+                                <cell n="19"> 地<foreign xml:lang="en">di</foreign>
+                                </cell>
+                                <cell n="19"> 民<foreign xml:lang="en">min</foreign>
+                                </cell>
+                                <cell n="19"> 重<foreign xml:lang="en">zhong</foreign>
+                                </cell>
+                                <cell n="19"> 不<foreign xml:lang="en">bu</foreign>
+                                </cell>
+                                <cell n="19"> 常<foreign xml:lang="en">chang</foreign>
+                                </cell>
+                            </row>
+                            <row n="20">
+                                <cell n="20">行/字</cell>
+                                <cell n="20">141/27</cell>
+                                <cell n="20">49/26</cell>
+                                <cell n="20">8/8</cell>
+                                <cell n="20">20/10</cell>
+                                <cell n="20">10/23</cell>
+                            </row>
+                            <row n="21">
+                                <cell n="21">高 x 寬（厘米）</cell>
+                                <cell n="21">1.2 x 1.7</cell>
+                                <cell n="21">1.5 x 1.3</cell>
+                                <cell n="21">1.8 x 1.2</cell>
+                                <cell n="21">1.1 x 1.3</cell>
+                                <cell n="21">1.5 x 1.5</cell>
+                            </row>
+                            <row n="22">
+                                <cell>星號（*）表示復原推測值。 </cell>
+                            </row>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div type="cave" xml:lang="en">
+                <head type="subtitle">East Wall of Jinchuanwan Cave</head>
+                <head type="author">Shaohua Grasmück-Zhang</head>
+                <div>
+                    <head>Description</head>
+                    <div>
+                        <head>Overview of the Cave</head>
+                        <p>Jinchuanwan Cave <foreign xml:lang="zh">金川灣石窟</foreign> is situated in
+                            Chunhua County <foreign xml:lang="zh">淳化縣</foreign>, Shaanxi Province
+                                <foreign xml:lang="zh">陜西省</foreign>. It is a simple cave with a
+                            trapezoidal ground
+                            plan<!-- that narrows toward the outside and widens toward the interior-->.
+                            Against the rear wall, that is to say, the south wall, is a statue of
+                            the seated Buddha, and on the side walls are carved sutra texts. Inside
+                            the cave, there are two colophons by donors; and in addition two
+                            inscriptions by visitors, one dated to the <hi rend="italic">da­guan
+                                </hi>
+                            <foreign xml:lang="zh">大觀</foreign> (1107–1110) era and the
+                            other dated to the <hi rend="italic">zheng­he </hi>
+                            <foreign xml:lang="zh">政和</foreign> (1111–1117) era, both of the Northern
+                            Song <foreign xml:lang="zh">北宋</foreign> dynasty (960–1127). </p>
+                        <p>Inside the cave, the east and the west walls are entirely covered with
+                            sutra texts, arranged in horizontal registers.
+                            <!--Each register contains exactly one scroll of text—with the exception of the first register of the west wall, where three complete sutras are aligned in the same register. In total, eight sutra texts have been carved on both walls, four on each wall; the four sutra texts on the east wall are distributed over eleven, and those on the west wall over eight registers.-->
+                            They vary in height between 46–89 cm, and the total number of carved
+                            characters approaches 160,000. Three texts on the east wall that were
+                            compiled by the monk Xinxing <foreign xml:lang="zh">信行</foreign>
+                            (540–594) are exceptional.<note>For details of the texts, see the
+                                sections “Carved Texts” and “Engraved Texts, Inventory,” in the
+                                article entitled “The Jinchuanwan Cave” by Zhang Zong in the present
+                                volume, p. <ptr type="infra" target="ZZcarvedtexts_start"/> and p.
+                                    <ptr type="infra" target="ZZengravedtexts_start"/>.</note> They
+                            provide evidence for the affiliation of this cave with the Three Levels
+                            Teaching (<hi rend="italic">sanjiejiao </hi>
+                            <foreign xml:lang="zh">三階教</foreign>).</p>
+                        <!--<p>From bottom to top, the following four texts have been carved on the east wall:</p>
+                        <list type="ordered">
+                            <item>
+                                <hi rend="italic">Elucidation of the Shallow and Profound Teachings, Matched to Faculties, on Conceiving an Aspiration for Bodhi</hi> [<hi rend="italic">as found</hi>] <hi rend="italic">in the Scriptures</hi> (<hi rend="italic">Ming zhu jing zhong dui gen qian shen fa putixin fa </hi>
+                                <foreign xml:lang="zh">明諸經中對根淺深發菩提心法</foreign>; hereafter: <hi rend="italic">Bodhi Matched to Faculties</hi>), in one register</item>
+                            <item>
+                                <hi rend="italic">Elucidation of the Differences in the Teachings on Conceiving an Aspiration for Bodhi</hi> [<hi rend="italic">with regard to</hi>] <hi rend="italic">Two Levels of People, the Mundane and the Transmundane</hi>, [<hi rend="italic">as found in</hi>] <hi rend="italic">the Sutras of the Great Vehicle</hi> (<hi rend="italic">Ming zhu da sheng xiuduoluo nei shijian chu shijian liang jie ren fa putixin tongyi fa </hi>
+                                <foreign xml:lang="zh">明諸大乘修多羅内世間出世間兩階人發菩提心同異法</foreign>; hereafter: <hi rend="italic">Bodhi for the Mundane and Transmundane</hi>), in one register</item>
+                            <item>
+                                <hi rend="italic">Brief Excerpts from the Moon-store Section Sutra of the Great Collection</hi> (<hi rend="italic">Da ji yuezang fen jing lue chao chu </hi>
+                                <foreign xml:lang="zh">大集月藏分經略抄出</foreign>; hereafter: <hi rend="italic">Excerpts from the Moon-store Section</hi> or simply <hi rend="italic">Excerpts</hi>), in one register</item>
+                            <item>
+                                <hi rend="italic">Great Expansive Sutra of the Ten Wheels</hi> (<hi rend="italic">Da fangguang shi lun jing </hi>
+                                <foreign xml:lang="zh">大方廣十輪經</foreign>), in eight scrolls, each scroll in one register, in a total of eight registers</item>
+                        </list>
+                        <p>From bottom to top, the following four texts have been carved on the west wall:</p>
+                        <list type="ordered">
+                            <item>
+                                <hi rend="italic">Sutra on the Seven Roster Buddha Names</hi> (<hi rend="italic">Qijie foming jing </hi>
+                                <foreign xml:lang="zh">七階佛名經</foreign>) on the northern end of register 1</item>
+                            <item>
+                                <hi rend="italic">Diamond Perfection of Wisdom Sutra</hi> (<hi rend="italic">Jingang bore boluomi jing </hi>
+                                <foreign xml:lang="zh">金剛般若波羅蜜經</foreign>) in the middle of register 1</item>
+                            <item>
+                                <hi rend="italic">Sutra on the <foreign xml:lang="sa">Tathāgata</foreign> Teaching King Prasenajit</hi> (<hi rend="italic">Rulai shijiao Shengjun Wang jing </hi>
+                                <foreign xml:lang="zh">如來示教勝軍王經</foreign>) on the southern end of register 1</item>
+                            <item>
+                                <hi rend="italic">Sutra of the Lotus of the Wonderful Law</hi> (<hi rend="italic">Miaofa lianhua jing </hi>
+                                <foreign xml:lang="zh">妙法蓮華經</foreign>), in seven scrolls, each scroll in one register, spanning from registers 2–8, a total of seven registers</item>
+                        </list>-->
+                    </div>
+                    <div>
+                        <head>Location</head>
+                        <p> Jinchuanwan Cave lies to the west of Jinchuanwan Village <foreign xml:lang="zh">金川灣村</foreign> in Shiqiao District <foreign xml:lang="zh">石橋鄉</foreign>, Chunhua County, on the southern bank of
+                            the Yeyu River <foreign xml:lang="zh">冶峪河</foreign>, adjoining highway
+                            211. It is the only cave on the southern slope of Mount Zhong <foreign xml:lang="zh">仲山</foreign>. Geographically, the cave is situated at
+                            34° 44′57″north and 108° 41′00″east, at a height of 666 m above sea
+                            level. The cave entrance faces north. </p>
+                    </div>
+                    <div>
+                        <head>Shape</head>
+                        <p> The trapezoidal ground plan widens towards the interior (fig. <ptr target="Jinchuanwan_map_2018_en.tif"/>). The cave’s ceiling is flat.
+                            The original floor, of stamped earth, dates to the Tang
+                            <!--<foreign xml:lang="zh">唐</foreign> -->dynasty; the present floor is
+                            almost level, but becomes slightly higher at the sides. A water drain
+                            leads from the statue in the middle of the south wall, at the rear,
+                            straight out of the cave at the front. Its shape is similar to the water
+                            drain in the large Dafo Monastery Cave <foreign xml:lang="zh">大佛寺石窟</foreign> at Binxian <foreign xml:lang="zh">彬縣</foreign>, a
+                            cave that is roughly contemporary in date.<note>Such drains were common.
+                                In the Dafo Monastery Cave a double drain was excavated in 1996,
+                                leading water from the rear wall along the two sides of the cave to
+                                the front. See the excavation report, <ref type="biblio" target="Qin_Yang_Liang1998"/>; and <ref type="biblio" target="Wenzel2006">93</ref>.</note>
+                        </p>
+                    </div>
+                    <div>
+                        <head>Measurements</head>
+                        <list>
+                            <item>East wall: height 710 cm, remaining width 550 cm.</item>
+                            <item>West wall: height 670 cm, remaining width 536 cm.</item>
+                            <item>South wall: height 730 cm, width 1017 cm.</item>
+                            <item>Width of opening between the damaged northern ends of the side
+                                walls: 930 cm.</item>
+                        </list>
+                        <!--<figure rend="left" n="figure" xml:id="Jinchuanwan_map_2018_01_prov_en.jpg">
+                            <head xml:lang="zh">金川灣石窟平面圖。馬本漢2018年繪製</head>
+                            <head xml:lang="en">Ground plan of Jinchuanwan Cave; drawn by Martin Bemmann in 2018</head>
+                            <graphic url="Jinchuanwan_map_2018_01_prov.jpg"/>
+                        </figure>-->
+                        <figure rend="center" n="figure" xml:id="Jinchuanwan_map_2018_en.tif">
+                            <head xml:lang="zh">金川灣石窟平面圖。馬本漢2018年繪製</head>
+                            <head xml:lang="en">Ground plan of Jinchuanwan Cave; drawn by Martin
+                                Bemmann in 2018</head>
+                            <graphic url="Jinchuanwan_map_2018.tif"/>
+                        </figure>
+                    </div>
+                    <!--<div>
+                        <head>Changes</head>
+                        <p>Probably because of rock instabilities and former flood waters, the original entrance wall of the cave has collapsed, also damaging the northern ends of the east and west walls. A reconstruction of the original length of the engraved texts implies that both walls must have extended at least an additional 1.5 m to the north.</p>
+                        <p>When exactly the original cave entrance collapsed and if historical renovations were undertaken is not known. In the 1980s, a protective brick wall with an entrance opening, located at a distance of 640 cm from the rear wall, was discovered. It had collapsed, with only its foundation remaining, which measured 950 cm in length, 30–60 cm in width, and 20–50 cm in height. In 1986, the Cultural Bureau of Chunhua County built a new north wall out of bricks, measuring 950 cm in length, 100 cm in width, and 500 cm in height, for which the stones of the foundation of the former brick wall were partially reused. On top of this wall, two square pillars of dark bricks served as support for the ceiling of the cave. The spaces between the north wall in front and the side walls to the east and west were walled up. A steel grill was installed in the 180 cm wide opening, located at a distance of 400 cm from the east wall, and 370 cm from the west wall. Two additional steel grills for windows were inserted to the left and right of this entrance. In 2012, the Shaanxi Provincial Institute of Cultural Relics Protection <foreign xml:lang="zh">陜西省文物保護研究院 </foreign> removed the brick wall, and erected a protective wooden structure in the style of the Tang dynasty in front of the cave. <note>For more details, see the article “German-Chinese Cooperation in Conservation” by Han Jianwu, Yan Min, Wang Yongjin and Zhang Gang in the present volume.</note>
+                        </p>
+                    </div>-->
+                </div>
+                <div xml:id="Site_JCW_Eastwall-en">
+                    <head>East Wall</head>
+                    <div>
+                        <head>Layout</head>
+                        <p> The field of script is surrounded by a polished area that begins 57 cm
+                            above the floor; it measures 6.28 m in height, and 5.40 m in width. The
+                            polished border to the right of the registers varies between 14 and 32
+                            cm; the left-hand border, together with a portion of the registers,
+                            disappeared when the entrance to the cave collapsed. </p>
+                        <p>The field of script is divided into eleven registers of slightly
+                            trapezoidal shape; they slant down somewhat towards the right, that is
+                            to say, towards the interior or southern side of the cave. They have
+                            neither frames nor grid, and are placed one on top of the other. The
+                            distance between the registers varies between 2 and 3 cm. The eleventh
+                            register is so severely weathered that not a single character has been
+                            preserved. The number and length of its columns are inferred from the
+                            text that is known to have been engraved there.</p>
+                        <p>Engraved about 10 cm to the right of the beginning of the ninth register
+                            are the characters <foreign xml:lang="zh">六向下</foreign> “scroll 6 from
+                            here.” This unusual and unique mark indicates the position of the
+                            beginning of the sixth scroll of the <hi rend="italic">Sutra of the Ten
+                                Wheels</hi>. </p>
+                        <p>Each register contains one scroll of text. It fills the entire register
+                            from right to left, with variations in the number of columns, from 264
+                            (register 7) to 285 (register 1). Yet the differing number of columns
+                            are not enough to accommodate the varying lengths of the text. Hence the
+                            carvers changed the heights of the registers, and consequently the
+                            number of characters per column. Registers 1, 2, and 3 with Xinxing’s
+                            texts, have the longest columns. They are, respectively, 79 cm, 89 cm,
+                            and 64–64.5 cm high, and their columns contain the largest number of
+                            characters, 38, 43, and 31.</p>
+                        <p>The columns in a given register are thus more or less of even length,
+                            although there are var­iations. All start at the upper edge of the
+                            register, but some do not descend all the way to the bottom. The lower
+                            horizontal edge of the text is therefore somewhat uneven. In register 1,
+                            for example, the number of characters in one column varies be­tween 38
+                            and 39. Some columns, however, have a reduced number of characters
+                            because they contain titles.</p>
+                        <p>The width of the columns is also more or less even. The width of ten
+                            columns measures 18.8 cm in register 1, and 21 cm in register 5. The
+                            space between the columns, however, depends on the shape of particular
+                            characters. Characters with elongated horizontal or diagonal strokes
+                            often impinge on the neighboring column. In this case we give the
+                            distance between columns as 0 cm. </p>
+                        <p>Because the designers spaced registers and columns so deliberately, the
+                            characters are neatly arranged and even in size. This was the designer's
+                            principal goal. Even the formula “above are human words, below is
+                            scriptural text <foreign xml:lang="zh">上人語，下經文,</foreign>” which is
+                            written in smaller characters in register 3, still occupies the space of
+                            six normal characters, because the vertical distances between the
+                            characters have been increased. There is only one special case: in
+                            register 2, line 154, the length of five characters “<foreign xml:lang="zh">人語，下經文</foreign>” corresponds to the length of four
+                            characters of normal text.</p>
+                    </div>
+                    <div>
+                        <head>State of Preservation</head>
+                        <p>The wall surface is relatively smooth; the lower half is fairly well
+                            preserved, but the upper half is severely eroded.
+                            <!--Four rock strata forming horizontal bands of severe erosion traverse the wall surface. The first is located about 175 cm above the floor; at the northern end of the east wall, it measures 28 cm in height, yet it becomes gradually thinner as it stretches toward the south wall. The second strata is located 418 cm above the floor; it widens gradually as it runs from the northern to the southern edge of the east wall. When it arrives at the adjoining south wall, it has grown to a height of 70 cm. The third strata is located 488 cm above the floor, and the fourth 500 cm above the floor; they both start at the northern edge of the wall, and coalesce into one strata at a distance of 75 cm from the south wall.(fig.<ptr target="JCW_east_JAC0826.jpg"/>)-->
+                            Four horizontal bands of erosion traverse the wall surface. The first,
+                            about 1.75 m above the floor, is 28 cm wide at the left-hand, or
+                            northern, end of the east wall, and becomes gradually thinner as it
+                            develops towards the other end. The second band, 4.18 m above the floor,
+                            widens gradually as it runs from left to right. By the time it reaches
+                            the south wall on the right, it has grown to a height of 70 cm. The
+                            third band is located 4.88 m and the fourth band 5.00 m above the floor;
+                            both start at the left-hand edge of the wall and coalesce into one band
+                            at a distance of 75 cm from wall’s right-hand edge (see figure of the
+                            entire wall, p. <ptr target="JCWe_images_overview" type="infra"/>).</p>
+                        <p>The vertical pressure from the mountain above has caused nine vertical
+                            cracks in the <!--east -->wall that developed after the carving of the
+                            texts, causing damage to and loss of characters, as well as displacement
+                            of vertical columns. The first crack, at a distance of 89 cm from the
+                            left-hand edge of the wall emerges at a height of 1.93 m above the
+                            floor, and runs to the bottom. The second, much wider crack at a
+                            distance of 1.32 m from the left-hand edge extends from top to bottom;
+                            it has been filled with cement. The third, very thin crack at a distance
+                            of 2.28 m from the left-hand edge extends from the ceiling downward to a
+                            height of 4.17 m above the floor, ending at the uppermost of the
+                            horizontal bands of erosion. The fourth crack at a distance of 2.75 m
+                            from the left-hand edge also starts from the ceiling and after crossing
+                            the horizontal bands joins the fifth crack 3.04 m above the floor. The
+                            fifth crack at a distance of 3.25 m from the left-hand edge emerges 4.06
+                            m above the floor from the lowest of the large horizontal bands of
+                            erosion, and runs downward <!--all the way -->to the bottom of the wall
+                            in a zigzag fashion. The sixth crack at a distance of 4.27 m from the
+                            left-hand edge, runs down vertically from the ceiling to a height of
+                            1.95 m above the floor. Parallel to the sixth crack, at a distance of 15
+                            cm, is the seventh crack. It emerges 3.99 m above the floor from the
+                            lowest of the large horizontal bands and runs down to a height of 40 cm
+                            above the floor. The eighth crack at a distance of 4.72 m from the
+                            left-hand edge extends from the ceiling down to <!--a height of -->4.40
+                            m above the floor, ending at the uppermost of the large horizontal
+                            bands. The short ninth crack at a distance of 4.75 m from the left-hand
+                            edge of the wall emerges at a height of 2.51 m above the floor, and runs
+                            down to the bottom.</p>
+                        <p>There are also eleven flaking areas on the
+                            wall,<!--eleven areas on the wall that are flaking, and--> which have
+                            developed cavities. The first area is situated 36 cm from the right-hand
+                            wall and 2.89 m above the floor, measuring 7.5 cm in height and 13 cm in
+                            width. The second area is situated 43 cm from the right-hand wall and
+                            1.88 m above the floor, measuring 77.5 cm in height, and 39 cm in width.
+                            The third area is situated 75 cm from the right-hand wall and 1.43 m
+                            above the floor, measuring 11 cm in height and 15 cm in width. The
+                            fourth area is situated 1.70 m from the right-hand wall and 72.5 cm
+                            above the floor, measuring 24 cm in height and 13.5 cm in width. The
+                            fifth area is situated 2.06 m from the right-hand wall and 1.03 m above
+                            the floor, measuring 38 cm in height and 21.5 cm in width. The sixth
+                            area is situated 2.28 m from the right-hand wall and 1.02 m above the
+                            floor, measuring 21 cm in height and 12.5 cm in width. The seventh area
+                            is situated 2.54 m from the right-hand wall and 65 cm above the floor,
+                            measuring 24 cm in height and 18 cm in width. The eighth area is
+                            situated 2.51 m from the right-hand wall and 1.99 m above the floor,
+                            measuring 20 cm in height and 26 cm in width. The ninth area is situated
+                            2.87 m from the right-hand wall and 108 cm above the floor, measuring 32
+                            cm in height and 34 cm in width. The tenth area is situated 3.16 m from
+                            the right-hand wall and 1.52 m above the floor, measuring 33 cm in
+                            height and 21 cm in width. The eleventh area is situated 3.44 m from the
+                            right-hand wall and 1.19 m above the floor, measuring 16 cm in height,
+                            and 26 cm in width.</p>
+                        <p>When one compares the rubbings made in 2000 to the scans completed in
+                            2010 there is obvious deterioration. <!--For example, m-->Many
+                            characters have disappeared from the lower half of columns 102–110 in
+                            sections 19b–21b of the second register. The rubbings document the
+                            preserved characters before this erosion (figures pp. <ptr target="JCW_e_2_19b_s JCW_e_2_21b_r" type="infra"/><!-- and P. <ptr target="JCW_e_2_21b_r" type="infra"/>-->). <!--</p>
+                            <p>-->In addition, the <!--east -->wall’s
+                            second vertical crack appears to have grown in width. It was filled with
+                            cement during the cooperation project of the Shaanxi Provincial
+                            Institute of Cultural Relics Protection and the Technische Universität
+                            München in 2012. This project attended to the cavities, warps, and
+                            sanding of the surface of the <!--east -->wall by protective stone
+                            consolidation measures.<note>See the article “Chinese-German Cooperation
+                                in Conservation” by Han Jianwu, Yan Min, Wang Yongjin, and Zhang
+                                Gang in the present volume.</note> In the photographs taken in 2017,
+                            the cementfilled crack is <!--clearly -->wider than the same crack shown
+                            in the earlier rubbings. The photographs thus reveal the accelerated
+                            degree of erosion before the consolidation of the wall. The present
+                            volume documents this growth in the illustrations of register 3,
+                            segments 47b, 48a and b, and 49a and b (figures pp. <ptr target="JCW_e_3_47b_s JCW_e_3_49b_r" type="infra"/><!--and P. <ptr target="JCW_e_3_49b_r" type="infra"/>-->), which
+                            juxtapose the rubbings made in 2000 and the photographs taken in 2017.
+                            Furthermore, segments 48a and b, as well as segment 49a of register 3
+                            (figures pp. <ptr target="JCW_e_3_48a_s JCW_e_3_49a_r" type="infra"/><!--and P. <ptr target="JCW_e_3_49a_r" type="infra"/>-->), show the
+                            resulting dislocation of columns. The columns below the crack, following
+                            column 182, have shifted to the left. One reason for the rapid
+                            destabilization of the wall may be the great Sichuan earthquake of 2008,
+                            which was felt as far away as Beijing. </p>
+                        <p>In the severely eroded upper half of the wall are numerous areas where
+                            fragments have fallen off. The original position of six such fragments,
+                            with engraved characters, are indicated on the photograph of the east
+                            wall (figure p. <ptr target="JCWe_images_segments" type="infra"/>),
+                            where the various registers are shown. These are:</p>
+                        <list type="ordered">
+                            <item>Fragment A: parts of columns 157–170 in register 7, and columns
+                                157–188 in register 8. The field of script measures 34.5 cm in
+                                height and 69 cm in width.</item>
+                            <item>Fragment B: parts of columns 146–156 in register 8, and columns
+                                142–157 in register 9. The field of script measures 24.5 cm in
+                                height and 33.5 cm in width.</item>
+                            <item>Fragment C: parts of columns 145–157 in register 8. The field of
+                                script measures 17 cm in height and 27 cm in width.</item>
+                            <item>Fragment D (rubbing only): parts of columns 192–201 in register 8.
+                                The field of script measures 10.5 cm in height and 18 cm in
+                                width.</item>
+                            <item>Fragment E: parts of columns 177–181 in register 9. The field of
+                                script measures 13.5 cm in height and 10 cm in width.</item>
+                            <item>Fragment F (rubbing only): parts of columns 180–189 in register 9.
+                                The field of script measures 14.5 cm in height and 19.5 cm in
+                                width.</item>
+                        </list>
+                        <!--From characters that could be read on three of these fragments that were lying on the ground, two had fallen from register 8 and the other from register 9.-->
+                    </div>
+                    <div>
+                        <table rend="boxspanall">
+                            <row n="1">
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">Register</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">1</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">2</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">3</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">4</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">5</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="1">
+                                <cell n="1">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">Field of Script</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="2">
+                                <cell n="2">Height</cell>
+                                <cell n="2">79 cm</cell>
+                                <cell n="2">89 cm</cell>
+                                <cell n="2">64–64.5 cm</cell>
+                                <cell n="2">46–47.5 cm</cell>
+                                <cell n="2">42–43.5 cm</cell>
+                                <!--<cell n="2">57.5 cm</cell>
+                            <cell n="2">39.5 cm</cell>
+                            <cell n="2">xx cm</cell>
+                            <cell n="2">xx cm</cell>
+                            <cell n="2">xx cm</cell>
+                            <cell n="2">xx cm</cell>-->
+                            </row>
+                            <row n="3">
+                                <cell n="3">Width (remaining)</cell>
+                                <cell n="3">5.25 m</cell>
+                                <cell n="3">4.88 m</cell>
+                                <cell n="3">5.09 m</cell>
+                                <cell n="3">4.70 m</cell>
+                                <cell n="3">4.70 m</cell>
+                                <!-- <cell n="3">475 cm</cell>
+                            <cell n="3">345 cm</cell>
+                            <cell n="3">xx cm</cell>
+                            <cell n="3">xx cm</cell>
+                            <cell n="3">xx cm</cell>
+                            <cell n="3">none</cell>-->
+                            </row>
+                            <row n="4">
+                                <cell n="4">Distance to register above</cell>
+                                <cell n="4">2.3–2.5 cm</cell>
+                                <cell n="4">2.0–2.3 cm</cell>
+                                <cell n="4">2.5 cm</cell>
+                                <cell n="4">2.2 cm</cell>
+                                <cell n="4">3.0 cm</cell>
+                                <!-- <cell n="4">2.7 cm</cell>
+                            <cell n="4">unclear</cell>
+                            <cell n="4">xx cm</cell>
+                            <cell n="4">xx cm</cell>
+                            <cell n="4">xx cm</cell>
+                            <cell n="4">xx cm</cell>-->
+                            </row>
+                            <row n="5">
+                                <cell n="5">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">Columns</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="6">
+                                <cell n="6">Total no. of columns <!--(reconstructed)--></cell>
+                                <cell n="6">*285</cell>
+                                <cell n="6">?</cell>
+                                <cell n="6">*281</cell>
+                                <cell n="6">*274</cell>
+                                <cell n="6">*278</cell>
+                            </row>
+                            <row n="7">
+                                <cell n="7">Last remaining column</cell>
+                                <cell n="7">239</cell>
+                                <cell n="7">221</cell>
+                                <cell n="7">215</cell>
+                                <cell n="7">221</cell>
+                                <cell n="7">222</cell>
+                                <!-- <cell n="6">191</cell>
+                            <cell n="6">54</cell>
+                            <cell n="6">xx</cell>
+                            <cell n="6">xx</cell>
+                            <cell n="6">xx</cell>
+                            <cell n="6">none</cell>-->
+                            </row>
+                            <row n="11">
+                                <cell n="11">Characters per column</cell>
+                                <cell n="11">38</cell>
+                                <cell n="11">43</cell>
+                                <cell n="11">31</cell>
+                                <cell n="11">23</cell>
+                                <cell n="11">21</cell>
+                            </row>
+                            <row n="14">
+                                <cell n="14">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">Character Sample 1</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="15">
+                                <cell n="15">Character</cell>
+                                <cell n="15">
+                                    <foreign xml:lang="zh">眀</foreign>ming</cell>
+                                <cell n="15">
+                                    <foreign xml:lang="zh">眀</foreign>ming</cell>
+                                <cell n="15">
+                                    <foreign xml:lang="zh">國</foreign>guo</cell>
+                                <cell n="15">
+                                    <foreign xml:lang="zh">畏</foreign>wei</cell>
+                                <cell n="15">
+                                    <foreign xml:lang="zh">若</foreign>ruo</cell>
+                                <!--<cell n="14"><foreign xml:lang="zh">世</foreign>shi</cell>
+                            <cell n="14"><foreign xml:lang="zh">輪</foreign>lun</cell>-->
+                            </row>
+                            <row n="16">
+                                <cell n="16">Column/No.</cell>
+                                <cell n="16">1/1</cell>
+                                <cell n="16">1/1</cell>
+                                <cell n="16">203/1</cell>
+                                <cell n="16">152/17</cell>
+                                <cell n="16">14/18</cell>
+                                <!--<cell n="15">5/1</cell>
+                            <cell n="15">19/27</cell>-->
+                            </row>
+                            <row n="17">
+                                <cell n="17">Height x Width (cm)</cell>
+                                <cell n="17">1.5 x 2.0</cell>
+                                <cell n="17">1.7 x 1.7</cell>
+                                <cell n="17">1.3 x 1.6</cell>
+                                <cell n="17">1.4 x 1.9</cell>
+                                <cell n="17">1.8 x 1.7</cell>
+                                <!--<cell n="16">1.2 x 1.7</cell>
+                            <cell n="16">1.7 x 2</cell>-->
+                            </row>
+                            <row n="18">
+                                <cell n="18">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">Character Sample 2</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="19">
+                                <cell n="19">Character</cell>
+                                <cell n="19">
+                                    <foreign xml:lang="zh">者</foreign>zhe</cell>
+                                <cell n="19">
+                                    <foreign xml:lang="zh">善</foreign>shan</cell>
+                                <cell n="19">
+                                    <foreign xml:lang="zh">復</foreign>fu</cell>
+                                <cell n="19">
+                                    <foreign xml:lang="zh">時</foreign>shi</cell>
+                                <cell n="19">
+                                    <foreign xml:lang="zh">切</foreign>qie</cell>
+                                <!-- <cell n="17"><foreign xml:lang="zh">地</foreign>di</cell>
+                            <cell n="17"><foreign xml:lang="zh">民</foreign>min</cell>-->
+                            </row>
+                            <row n="20">
+                                <cell n="20">Column/No.</cell>
+                                <cell n="20">17/10</cell>
+                                <cell n="20">162/15</cell>
+                                <cell n="20">149/8</cell>
+                                <cell n="20">197/1</cell>
+                                <cell n="20">160/1</cell>
+                                <!--<cell n="18">141/26</cell>
+                            <cell n="18">49/26</cell>-->
+                            </row>
+                            <row n="21">
+                                <cell n="21">Height x Width (cm)</cell>
+                                <cell n="21">2.2 x 2.2</cell>
+                                <cell n="21">1.6 x 1.7</cell>
+                                <cell n="21">1.7 x 1.9</cell>
+                                <cell n="21">1.7 x 1.4</cell>
+                                <cell n="21">1.6 x 1.9</cell>
+                                <!--<cell n="19">1.2 x 1.7</cell>
+                            <cell n="19">1.5 x 1.3</cell>-->
+                            </row>
+                            <!--<row n="22">
+                                <cell n="22">Table by Shaohua Grasmück-Zhang</cell>
+                            </row>-->
+                        </table>
+                        <table rend="boxspanall">
+                            <row n="1">
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">Register</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <!--<cell n="1"><hi rend="larger"><hi rend="bold"><hi rend="color-headings">1</hi></hi></hi></cell>
+                            <cell n="1"><hi rend="larger"><hi rend="bold"><hi rend="color-headings">2</hi></hi></hi></cell>
+                            <cell n="1"><hi rend="larger"><hi rend="bold"><hi rend="color-headings">3</hi></hi></hi></cell>
+                            <cell n="1"><hi rend="larger"><hi rend="bold"><hi rend="color-headings">4</hi></hi></hi></cell>
+                            <cell n="1"><hi rend="larger"><hi rend="bold"><hi rend="color-headings">5</hi></hi></hi></cell>-->
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">6</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">7</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">8</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">9</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">10</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                                <cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">11</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="1">
+                                <cell n="1">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">Field of Script</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="2">
+                                <cell n="2">Height</cell>
+                                <!-- <cell n="2">79 cm</cell>
+                            <cell n="2">89 cm</cell>
+                            <cell n="2">64–64.5 cm</cell>
+                            <cell n="2">46–47 cm</cell>
+                            <cell n="2">43.5 cm</cell>-->
+                                <cell n="2">57.5 cm</cell>
+                                <cell n="2">39.5 cm</cell>
+                                <cell n="2">*35</cell>
+                                <cell n="2">47–48 cm</cell>
+                                <cell n="2">48–49 cm</cell>
+                                <cell n="2">?</cell>
+                            </row>
+                            <row n="3">
+                                <cell n="3">Width (remaining)</cell>
+                                <!--<cell n="3">525 cm</cell>
+                            <cell n="3">488 cm</cell>
+                            <cell n="3">509 cm</cell>
+                            <cell n="3">490 cm</cell>
+                            <cell n="3">490 cm</cell>-->
+                                <cell n="3">4.75 m</cell>
+                                <cell n="3">3.45 m</cell>
+                                <cell n="3">2.7 m</cell>
+                                <cell n="3">3.08 m</cell>
+                                <cell n="3">3.25 m</cell>
+                                <cell n="3">4.3 m</cell>
+                            </row>
+                            <row n="4">
+                                <cell n="4">Distance to register above</cell>
+                                <!--<cell n="4">2.3–2.5 cm</cell>
+                            <cell n="4">2–2.3 cm</cell>
+                            <cell n="4">2.5 cm</cell>
+                            <cell n="4">2.2 cm</cell>
+                            <cell n="4">3 cm</cell>-->
+                                <cell n="4">2.7 cm</cell>
+                                <cell n="4">?</cell>
+                                <cell n="4">2.0 cm</cell>
+                                <cell n="4">2.0 cm</cell>
+                                <cell n="4">?</cell>
+                                <cell n="4">－</cell>
+                            </row>
+                            <row n="5">
+                                <cell n="5">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">Columns</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="6">
+                                <cell n="6">Total no. of columns<!-- (reconstructed)--></cell>
+                                <cell n="6">*274</cell>
+                                <cell n="6">*264</cell>
+                                <cell n="6">*267</cell>
+                                <cell n="6">*266</cell>
+                                <cell n="6">*266</cell>
+                                <cell n="6">*262</cell>
+                            </row>
+                            <row n="7">
+                                <cell n="7">Last remaining column</cell>
+                                <!--<cell n="6">239</cell>
+                            <cell n="6">222</cell>
+                            <cell n="6">215</cell>
+                            <cell n="6">220</cell>
+                            <cell n="6">222</cell>-->
+                                <cell n="7">189</cell>
+                                <cell n="7"><!--54+159-\-->169</cell>
+                                <cell n="7"><!--42+142-189+193-\-->201</cell>
+                                <cell n="7"><!--148+142-157+177-\-->189</cell>
+                                <cell n="7">147</cell>
+                                <cell n="7">－</cell>
+                            </row>
+                            <!--<row n="8">
+                                <cell n="8">Width of ten columns</cell><cell n="7">18.8 cm</cell>
+                            <cell n="7">20.8–21 cm</cell>
+                            <cell n="7">20 cm</cell>
+                            <cell n="7">20.7 cm</cell>
+                            <cell n="7">20.5–21 cm</cell>
+                                <cell n="8">20 cm</cell>
+                                <cell n="8">20.3 cm</cell>
+                                <cell n="8">20.5 cm</cell>
+                                <cell n="8">21 cm</cell>
+                                <cell n="8">20 cm</cell>
+                                <cell n="8">?</cell>
+                            </row>-->
+                            <!-- <row n="9">
+                                <cell n="9">Space between columns</cell><cell n="8">0.2–0.3 cm</cell>
+                            <cell n="8">0.3 cm</cell>
+                            <cell n="8">0.3 cm</cell>
+                            <cell n="8">0.4 cm</cell>
+                            <cell n="8">0.3–0.6 cm</cell>
+                                <cell n="9">0.6 cm</cell>
+                                <cell n="9">0.6 cm</cell>
+                                <cell n="9">0.6 cm</cell>
+                                <cell n="9">0.6 cm</cell>
+                                <cell n="9">?</cell>
+                                <cell n="9">?</cell>
+                            </row>-->
+                            <!-- <row n="10">
+                                <cell n="10">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">Characters</hi>
+                                    </hi>
+                                </cell>
+                            </row>-->
+                            <row n="11">
+                                <cell n="11">Characters per column</cell>
+                                <!-- <cell n="10">38</cell>
+                            <cell n="10">43</cell>
+                            <cell n="10">31</cell>
+                            <cell n="10">23</cell>
+                            <cell n="10">21</cell>-->
+                                <cell n="11">28</cell>
+                                <cell n="11">27</cell>
+                                <cell n="11">17</cell>
+                                <cell n="11">23</cell>
+                                <cell n="11">23</cell>
+                                <cell n="11">20*</cell>
+                            </row>
+                            <!--<row n="12"><cell n="11">20 cm</cell>
+                            <cell n="11">21 cm</cell>
+                            <cell n="11">20 cm</cell>
+                            <cell n="11">21 cm</cell>
+                            <cell n="11">21 cm</cell>
+                                <cell n="12">Height of ten characters</cell>
+                                <cell n="12">20 cm</cell>
+                                <cell n="12">?</cell>
+                                <cell n="12">20.5 cm</cell>
+                                <cell n="12">21 cm</cell>
+                                <cell n="12">20 cm</cell>
+                                <cell n="12">?</cell>
+                            </row>-->
+                            <!--<row n="13"> <cell n="12">0.5 cm</cell>
+                            <cell n="12">0.2 cm</cell>
+                            <cell n="12">0.5 cm</cell>
+                            <cell n="12">0.6 cm</cell>
+                            <cell n="12">0.3–0.5 cm</cell>
+                                <cell n="13">Space between characters</cell>
+                                <cell n="13">0.4–0.6 cm</cell>
+                                <cell n="13">0.6 cm</cell>
+                                <cell n="13">0.5 cm</cell>
+                                <cell n="13">0.6 cm</cell>
+                                <cell n="13">0.4 cm</cell>
+                                <cell n="13">?</cell>
+                            </row>-->
+                            <row n="14">
+                                <cell n="14">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">Character Sample 1</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="15">
+                                <cell n="15">Character</cell>
+                                <!-- <cell n="14"><foreign xml:lang="zh">眀</foreign>ming</cell>
+                            <cell n="14"><foreign xml:lang="zh">眀</foreign>ming</cell>
+                            <cell n="14"><foreign xml:lang="zh">國</foreign>guo</cell>
+                            <cell n="14"><foreign xml:lang="zh">畏</foreign>wei</cell>
+                            <cell n="14"><foreign xml:lang="zh">若</foreign>ruo</cell>-->
+                                <cell n="15">
+                                    <foreign xml:lang="zh">世</foreign>shi</cell>
+                                <cell n="15">
+                                    <foreign xml:lang="zh">輪</foreign>lun</cell>
+                                <cell n="15"> 大<foreign xml:lang="en">da</foreign>
+                                </cell>
+                                <cell n="15"> 利<foreign xml:lang="en">li</foreign>
+                                </cell>
+                                <cell n="15"> 塵<foreign xml:lang="en">chen</foreign>
+                                </cell>
+                            </row>
+                            <row n="16">
+                                <cell n="16">Column/No.</cell>
+                                <!-- <cell n="15">1/1</cell>
+                            <cell n="15">1/1</cell>
+                            <cell n="15">203/1</cell>
+                            <cell n="15">152/7</cell>
+                            <cell n="15">14/18</cell>-->
+                                <cell n="16">5/1</cell>
+                                <cell n="16">19/27</cell>
+                                <cell n="16">1/3</cell>
+                                <cell n="16">3/15</cell>
+                                <cell n="16">29/13</cell>
+                            </row>
+                            <row n="17">
+                                <cell n="17">Height x Width (cm)</cell>
+                                <!-- <cell n="16">1.5 x 2</cell>
+                            <cell n="16">1.7 x 1.7</cell>
+                            <cell n="16">1.3 x 1.6</cell>
+                            <cell n="16">1.4 x1.9</cell>
+                            <cell n="16">1.8 x 1.7</cell>-->
+                                <cell n="17">0.9 x 1.8</cell>
+                                <cell n="17">1.7 x 2.0</cell>
+                                <cell n="17">1.4 x 1.3</cell>
+                                <cell n="17">1.8 x 1.5</cell>
+                                <cell n="17">2.0 x 1.3</cell>
+                            </row>
+                            <row n="18">
+                                <cell n="18">
+                                    <hi rend="bold">
+                                        <hi rend="color-g">Character Sample 2</hi>
+                                    </hi>
+                                </cell>
+                            </row>
+                            <row n="19">
+                                <cell n="19">Character</cell>
+                                <!-- <cell n="17"><foreign xml:lang="zh">者</foreign>zhe</cell>
+                            <cell n="17"><foreign xml:lang="zh">善</foreign>shan</cell>
+                            <cell n="17"><foreign xml:lang="zh">復</foreign>fu</cell>
+                            <cell n="17"><foreign xml:lang="zh">時</foreign>shi</cell>
+                            <cell n="17"><foreign xml:lang="zh">切</foreign>qie</cell>-->
+                                <cell n="19">
+                                    <foreign xml:lang="zh">地</foreign>di</cell>
+                                <cell n="19">
+                                    <foreign xml:lang="zh">民</foreign>min</cell>
+                                <cell n="19"> 重<foreign xml:lang="en">zhong</foreign>
+                                </cell>
+                                <cell n="19"> 不<foreign xml:lang="en">bu</foreign>
+                                </cell>
+                                <cell n="19"> 常<foreign xml:lang="en">chang</foreign>
+                                </cell>
+                            </row>
+                            <row n="20">
+                                <cell n="20">Column/No.</cell>
+                                <!--<cell n="18">17/8</cell>
+                            <cell n="18">162/15</cell>
+                            <cell n="18">149/8</cell>
+                            <cell n="18">197/1</cell>
+                            <cell n="18">160/1</cell>-->
+                                <cell n="20">141/27</cell>
+                                <cell n="20">49/26</cell>
+                                <cell n="20">8/8</cell>
+                                <cell n="20">20/10</cell>
+                                <cell n="20">10/23</cell>
+                            </row>
+                            <row n="21">
+                                <cell n="21">Height x Width (cm)</cell>
+                                <!-- <cell n="19">2.2 x 2.2</cell>
+                            <cell n="19">1.6 x 1.7</cell>
+                            <cell n="19">1.7 x 1.9</cell>
+                            <cell n="19">1.7 x 1.4</cell>
+                            <cell n="19">1.6 x 1.9</cell>-->
+                                <cell n="21">1.2 x 1.7</cell>
+                                <cell n="21">1.5 x 1.3</cell>
+                                <cell n="21">1.8 x 1.2</cell>
+                                <cell n="21">1.1 x 1.3</cell>
+                                <cell n="21">1.5 x 1.5</cell>
+                            </row>
+                            <row n="22">
+                                <cell>An asterisk (*) indicates reconstruction.</cell>
+                            </row>
+                        </table>
+                    </div>
+                    <div>
+                        <head>Text Markers</head>
+                        <table rend="textmarker">
+                            <row>
+                                <cell>Register 1,<lb/>Column 1</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">明諸經中對根淺深發菩提心法一卷</foreign>: refers to
+                                    the beginning of <hi rend="italic">Bodhi Matched to
+                                        Faculties</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 1,<lb/>Column 1</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">信行禪師撰</foreign>: refers to Xinxing, the
+                                    author of <hi rend="italic">Bodhi Matched to
+                                    Faculties</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 1,<lb/>Column 239</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">……行諸……多羅……</foreign>: refers to the
+                                    last surviving characters of <hi rend="italic">Bodhi Matched to
+                                        Faculties</hi>. </cell>
+                            </row>
+                            <row>
+                                <cell>Register 2,<lb/>Column 1</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">明諸大乘修多羅内世間出世間兩階人發菩提心同異法一卷</foreign>:
+                                    refers to the beginning of <hi rend="italic">Bodhi for the
+                                        Mundane and Transmundane</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 2,<lb/>Column 1</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">信行禪師撰</foreign>: refers to Xinxing, the
+                                    author of <hi rend="italic">Bodhi for the Mundane and
+                                        Transmundane</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 2,<lb/>Column 221</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">……入無……</foreign>: refers to the last
+                                    surviving characters of <hi rend="italic">Bodhi for the Mundane
+                                        and Transmundane</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 3,<lb/>Column 1</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">大集月藏分經略抄出一卷</foreign>: refers to the
+                                    beginning of <hi rend="italic">Excerpts from the Moon-store
+                                        Section</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 3,<lb/>Column 1</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">信行禪師撰</foreign>: refers to Xinxing, the
+                                    author of <hi rend="italic">Excerpts from the Moon-store
+                                        Section</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 3,<lb/>Column 215</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">……我於十二年，戰鬥大</foreign>: refers to the
+                                    last surviving characters of <hi rend="italic">Excerpts from the
+                                        Moon-store Section</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 4,<lb/>Column 1</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">佛说大方廣十輪經序品第一</foreign>: refers to the
+                                    beginning of scroll 1 of the <hi rend="italic">Great Expansive
+                                        Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 4,<lb/>Column 220</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">薩諸法之母……</foreign>: refers to the last
+                                    surviving characters of scroll 1 of the <hi rend="italic">Great
+                                        Expansive Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 5,<lb/>Column 2</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">……羅耶山六</foreign>: refers to the first
+                                    surviving characters of scroll 2 of the <hi rend="italic">Great
+                                        Expansive Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 5,<lb/>Column 222</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">……利大王……</foreign>: refers to the last
+                                    surviving characters of scroll 2 of the <hi rend="italic">Great
+                                        Expansive Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 6,<lb/>Column 5</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">世尊及……</foreign>: refers to the first
+                                    surviving characters of scroll 3 of the <hi rend="italic">Great
+                                        Expansive Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 6,<lb/>Column 191</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">閉……</foreign>: refers to the last
+                                    surviving character of scroll 3 of the <hi rend="italic">Great
+                                        Expansive Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 7,<lb/>Column 4</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">……爲財利……</foreign>: refers to the first
+                                    surviving characters of scroll 4 of the <hi rend="italic">Great
+                                        Expansive Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 7,<lb/>Column 54</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">……等罪</foreign>: refers to the last
+                                    surviving characters of scroll 4 of the <hi rend="italic">Great
+                                        Expansive Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 8,<lb/>Column 1</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">佛说大方廣十輪經衆善相品……</foreign>: refers to the
+                                    beginning of scroll 5 of the <hi rend="italic">Great Expansive
+                                        Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 8,<lb/>Column 40</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">……儀……</foreign>: refers to the last
+                                    surviving character of scroll 5 of the <hi rend="italic">Great
+                                        Expansive Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 9,<lb/>Column [0]</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">六向下</foreign>: “scroll 6 from here”
+                                    refers to the position on the wall of scroll 6 of the <hi rend="italic">Great Expansive Sutra of the Ten
+                                    Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 9,<lb/>Column 1</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">佛说大方廣十輪經依止輪品第八 卷第六……</foreign>: refers
+                                    to the beginning of scroll 6 of the <hi rend="italic">Great
+                                        Expansive Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 9,<lb/>Column 148</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">……我今……</foreign>: refers to the last
+                                    surviving characters of scroll 6 of the <hi rend="italic">Great
+                                        Expansive Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 10,<lb/>Column 9</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">……者則……</foreign>: refers to the first
+                                    surviving characters of scroll 7 of the <hi rend="italic">Great
+                                        Expansive Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                            <row>
+                                <cell>Register 10,<lb/>Column 148</cell>
+                                <cell>
+                                    <foreign xml:lang="zh">……語……</foreign>: refers to the last
+                                    surviving character of scroll 7 of the <hi rend="italic">Great
+                                        Expansive Sutra of the Ten Wheels</hi>.</cell>
+                            </row>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

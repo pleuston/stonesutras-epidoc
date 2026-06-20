@@ -1,0 +1,1231 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://sutras-srv.adw.uni-heidelberg.de:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shandong_volume4" xml:lang="en">Shandong Volume 4</title>
+                <title n="shandong_volume4" xml:lang="zh">山東省第四卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="6"/>
+            </seriesStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>April, 04 2016</date>
+                <respStmt>
+                    <name/>
+                </respStmt>
+                <item>file created</item>
+            </change>
+            <change>
+                <date>October, 26 2020</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>Start der Einarbeitung der "Korrekturen" von Harrist</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="ZhouYing_Taishandaxuekao">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">經石峪明人鎸刻《大學》考</head>
+                <head type="author">周<!--<space n="1"/>-->郢</head>
+                <div>
+                    <quote>
+                        <lg>
+                            <l>捫厓剔蘚股代肱，</l>
+                            <l>《大學》《般頌》<note>高亨（1900－1986）《詩經今注》<ref type="biblio" target="Gaoheng1980">第508頁</ref>：“《般》是《大武》舞曲的第四章，叙寫武王平服南國後大一統的景象。”參見經石峪<hi rend="bold">9</hi>號<!--英譯見高本漢<ref type="biblio" target="Karlgren1974">第253頁，第二九六</ref>-->。</note>紛疑騰。</l>
+                        </lg>
+                    </quote>
+                    <p>
+                        <space n="2"/>魏源（1794－1857）《岱山經石峪歌》<note>《魏源集》<ref type="biblio" target="Weiyuan_ji">第732頁</ref>。</note>
+                    </p>
+                    <p><!--<hi rend="dash">──</hi>-->明人於泰山經石峪《金剛經》摩崖附近鎸刻《大學》。其所據之版本、鎸刻時代及鎸刻之人，泰山史志皆付之闕如，今對此試作考證。</p>
+                </div>
+                <div>
+                    <head>經石峪所鎸《大學》應爲“今本”</head>
+                    <p>《大學》有古本、今本之分。宋儒朱熹（1130－1200）析《禮記》之《大學》章，并移文補傳，將之分解爲“經”與“傳”，是爲“今本”。明中葉王守仁（號陽明，1472－1529）質疑朱熹之解法，謂其誤解經意，倡復《禮記》原文，稱爲“古本”。自此終明之世，《大學》之版本争議不休，成一大經學公案。</p>
+                    <p>緣此，經石峪所刻《大學》屬於何種系統，便成爲探究刻石背後學派思想一大關鍵。山東省石刻藝術博物館與德國海德堡科學院聯合撰寫的《山東泰山經石峪摩崖刻經及周邊題刻的考察》<!--<note>《經石峪摩崖刻經考察》<ref type="biblio" target="SDSKYS_HAW2009"/>。</note>-->最早提出這一問題：“《大學》刻文成於嘉靖年間的可能性較高，若是如此，則刻文又會涉及到版本的問題。究竟刻文是朱熹的《今本大學》，還是王陽明的《古本大學》，仍待考。”<note>《經石峪摩崖刻經考察》<ref type="biblio" target="SDSKYS_HAW2009">第49頁</ref>。</note>
+                    </p>
+                    <p>
+                        <anchor xml:id="ZhouYing_TangHuanZH"/>清人唐焕（號石嶺，1710－1789）《游泰山記是》中的相關著録解决了這一問題。唐氏記云：</p>
+                    <quote>
+                        <space n="2"/>歸途紆道經石峪，石坪夷曠，泉瀑敷流。石刻北齊分書《金剛經》，字大如斗，上有明人刻《大學》百九十六言。仲冕（1753－1827）素業古本《大學》，進而問曰：“《大學》節邪？抑殘缺邪？”余慨然曰：“此宋儒所謂經也，格致補傳，與古本專責誠意者异。”夫物有軌範，知當擴充。誠意者，格致之内功。格致者，誠意之實踐……<!--即如余年六十有四，一日之間登岱四十里，往返後石塢亦三十里，而筋力不憊者，游興暢洽故也，誠意也；周覽椒麓，則格致也。不寧惟是，山亦有然，其起伏向背者，格致之情狀；其扶輿清淑、磅礴鬱積者，誠意之端倪。故曰不誠無物，此小子所宜沉潛。-->偶於登山焉發之，因書之以爲記。<note><!--《陶山文録》<ref type="biblio" target="Taoshanwenlu">第357頁</ref>。-->《岱覽校點集注》<ref type="biblio" target="Dailan_Jiaodianjizhu2007">下篇：卷32，第844頁</ref>。 </note>
+                    </quote>
+                    <p><!-- 此段文字，見於唐仲冕《陶山文録》卷四《岱覽自序》引述。 -->根據唐焕這一著録，可以明確獲知：泰山經石峪所刻《大學》，其版本係宋人朱熹訂本，而且所刻衹是“經”的部分。唐焕爲古本《大學》崇信者，竇光鼐（號東皋，1720－1795）於唐焕之子仲冕《〈大學〉論》文後跋語稱：</p>
+                    <quote>
+                        <space n="2"/>唐石嶺先生宗古本《大學》，不改易字句，作爲詮注，以誠意爲主，深得一貫之指。<note>《陶山文録》<ref type="biblio" target="Taoshanwenlu">葉341b</ref>。</note>
+                    </quote>
+                    <p>故唐仲冕少年所“素業”之《大學》爲古本，當其過經石峪，見所鎸之文與向讀不同，爲之疑惑不解：“《大學》節邪？抑殘缺邪？”從而引發唐焕對於今古本之异及“格致”“誠意”的一段議論。唐焕係經學專家，嘗“注今文《尚書》、古本《大學》”，<note>《岱覽校點集注》<ref type="biblio" target="Dailan_Jiaodianjizhu2007">下篇：卷32，第844頁</ref>。</note>其對於《大學》摩崖版本的認定，應該是相當可信的。</p>
+                    <p>唐焕這一記述，還可在明人的著録中得到印證。王在晋（1567－1592）《東巡登泰山記》云：<quote>
+                            <space n="2"/>有鎸聖經首章，與《金剛經》并列者。<note>《東巡登泰山記》 <ref type="biblio" target="Dongxundengtaishanji">第420頁</ref>。 </note>
+                        </quote>明確指出所鎸爲“聖經首章”，與唐説鎸字爲《大學》之“經”不謀而合。又張岱（1597－1679）《岱志》云：<quote>
+                            <space n="2"/>傍有儒者刻《大學》聖經一章敵之。<note>《岱志》<ref type="biblio" target="Daizhi">第406頁</ref>。</note>
+                        </quote>亦言所鎸係“一章”而非“全璧”。有此三證，經石峪所鎸《大學》版本爲“今本”，足可定讞。</p>
+                    <p>
+                        <anchor xml:id="numbers_start_zh"/>不過此讞尚留一點小疑問，即《大學》摩崖字數問題。唐焕稱“明人刻《大學》百九十六言”，而今傳宋刻朱熹《四書章句》本《大學》“右經一章……凡二百零五字”，<note>《四書章句集注》<ref type="biblio" target="Sishuzhangjujizhu_1989">第4頁</ref>。</note>有九字之差。不知是所見摩刻已有殘佚，還是另有版本依據，抑或鎸者有所節略，尚待再考。<note>根據劉勇<ref type="biblio" target="LiuYong2016">第156頁</ref>，豐坊（1492－1563）《大學》石經本含281字之多。此本與經石峪本之間仍缺關鍵鏈條，尚難作出進一步推論。有關豐坊本緣起，見王汎森<ref type="biblio" target="Wangfansen1995"/>；阮思德<ref type="biblio" target="Rusk2006"/>；劉勇<ref type="biblio" target="LiuYong2016">第113－116頁</ref>。</note>
+                    </p>
+                </div>
+                <div>
+                    <head>鎸刻《大學》者疑爲汪坦</head>
+                    <p>考定鎸刻《大學》之人，應先明確此石刻之出現時間。嘉靖二十三年（1544）編撰、三十四年（1555）付刊的《泰山志》，記述經石峪刻經十分詳盡，<note>汪子卿撰、周郢校證《泰山志校證》<ref type="biblio" target="Taishanzhi_jz">第642頁</ref>。</note>但隻字未提鎸刻《大學》之事。而到了隆慶六年（1572）萬恭（1515－1591）所鎸《高山流水亭石壁記》中，已明確寫道：“近有好奇者，則刻《大學》於上端以勝之。”
+                        則《大學》鎸刻時代，應在嘉靖（1522－1566）末年，至遲不過隆慶（1567－1572）初年。因此，鎸刻《大學》之人，應符合以下幾條件：</p>
+                    <div>
+                        <list type="ordered">
+                            <item>其在泰山活動時代應在嘉靖後期或隆慶之初。</item>
+                            <item>刻“百九十六言”之大型摩崖，非尋常片斷題名可比，其人應具有相當之身份或勢力。</item>
+                            <item>《大學》摩崖在經石峪出現，其人或與經石峪有頗多關聯。</item>
+                        </list>
+                    </div>
+                    <p>前人對於《大學》鎸者或推定爲李邦珍（1515－1593）。蔣叔南（1885－1934）於1919年撰《泰山游記》稱：</p>
+                    <quote>［經石峪］北向之石沿上刻“經正”二字，大可二尺，旁書跋六行，曰：“……萬曆六年（1578）三月李邦珍。”萬恭所謂刻《大學》聖經者，或即李氏……<note>蔣叔南<ref type="biblio" target="JiangShunan_youji">第190－191頁</ref>。</note>
+                    </quote>
+                    <p>如以上列三點爲參照，李邦珍爲本地（鄉貫肥城）名宦，固有相當勢力，惟其嘉靖、隆慶之際任職於外<hi rend="dash">──</hi>嘉靖四十二年（1563）巡按福建，<note>《明世宗實録》<ref type="biblio" target="Mingshizongshilu_xia">卷521，第9613頁</ref>。</note>四十五年（1566）任江西布政使；<note>《明世宗實録》<ref type="biblio" target="Mingshizongshilu_xia">卷556，第9716頁</ref>。</note>隆慶元年（1567）官太僕少卿，<note>《明穆宗實録》<ref type="biblio" target="Mingmuzongshilu">卷3，第9780頁</ref>。</note>升南京通政使司右通政，<note>《明穆宗實録》<ref type="biblio" target="Mingmuzongshilu">卷6，第9802頁</ref>。</note>改大理寺左少卿，<note>《明穆宗實録》<ref type="biblio" target="Mingmuzongshilu">卷14，第9855頁</ref>。</note>二年（1568）巡撫河南，<note>《明穆宗實録》<ref type="biblio" target="Mingmuzongshilu">卷18，第9890頁</ref>。</note>四年（1570）升南京右副都御史，<note>《明穆宗實録》<ref type="biblio" target="Mingmuzongshilu">卷50，第10071頁</ref>。</note>旋被劾回籍。<note>《明穆宗實録》<ref type="biblio" target="Mingmuzongshilu">卷51，第10078頁</ref>。</note>在隆慶五年（1571）之前，李邦珍未在泰山，其“經正”之鎸，已是萬曆七年（1578），與《大學》鎸年相去已遠。故李邦珍鎸刻《大學》的可能性不大。</p>
+                    <p>今試舉出一人，即嘉靖後期山東布政司官員浙江鄞縣人汪坦（1508－1576）。其證有三。</p>
+                    <p>一、汪坦與泰山關係密切。關於汪坦生平，<!-- 清代修《桃源鄉志》卷三《列傳》稱： -->聞性道（活動於17世紀中葉）編纂、康熙二十五年（1685）付梓的《鄞縣志》稱：</p>
+                    <quote>
+                        <space n="2"/>（汪）坦，字仲安，結髮嗜學。婦翁聞莊簡公（聞淵，1480－1563）在天曹，坦以國子生謁選，深自引避，未嘗輕踐其門。莊簡貽之竿牘，報書率言國家休戚大計，無一語及兒女寒暄，其端介如此。讀書多研究，中年任憲端，<note>“端”字疑爲“幕”字之訛。參見<ptr type="infrafootnote_zh" target="jingli_zh"/>。</note><!--  官衛經歷，-->奔走南北，雖簿書鞅掌，未嘗一日廢書，故所蓄益深，所發益肆，晚於大雷山<note>今浙江省寧波市鄞州區横街鎮大雷村。</note>半結爲書屋，日夕吟諷其中，以自取適焉。<note>《〔康熙〕鄞縣志》<ref type="biblio" target="Kangxi_yinxianzhi">卷16，葉27a</ref>。類似記叙見《桃源鄉志》<ref type="biblio" target="Taoyuan_Xiangzhi">第130頁</ref>。錢維喬（1739－1806）修《〔乾隆〕鄞縣志》<ref type="biblio" target="Qianlong_Yinxianzhi">卷16，葉14a</ref><!--  （清乾隆五十三年刻本）-->，云：“汪坦，字仲安，玉之子也。以太學生至京師，婦翁聞淵方掌吏部，足迹不輕踐其庭。以門資歷官藩幕，未嘗一日廢書。”</note>
+                    </quote>
+                    <p>嘉靖三十八年（1559）前後，汪坦之官山東，任山東布政司經歷。<note xml:id="jingli_zh">汪坦“經歷”題銜見《泰山搜玉集》<ref type="biblio" target="Taishansouyuji">第262頁</ref>，以及《岱史校注》<ref type="biblio" target="Daishijiaozhu">第318頁</ref>。</note>四十年（1561）山東巡撫朱衡（1512－1584）重修泰安東嶽廟（今岱廟），委汪坦經理其工。汪坦《亡室聞氏墓志銘》云：“歲壬戌（嘉靖四十一年，1562），余自濟南來泰安，監葺岱祠。”<note>《石盂集》<ref type="biblio" target="Shiyuji">第155頁</ref>。</note>自此駐節泰安近五年之久。《别泰山擬唐李太白六首》序云：“余留泰山，前後幾五載。”詩云： </p>
+                    <quote>
+                            <lg>
+                                <l>自我來泰山，於今忽五年。</l>
+                                <l>每登日觀峰，并坐肩吾軒。<note>《石盂集》<ref type="biblio" target="Shiyuji">第101頁</ref>。</note><!--<note>同上。</note>-->
+                                </l>
+                                <note>《石盂集》<ref type="biblio" target="Shiyuji">第101頁</ref>。日觀峰在岱頂東。肩吾軒在岱頂天街，傳泰山之神名曰“肩吾”（出《莊子》），故以此名軒。久圮。</note>
+                            </lg>
+                        </quote> 
+                    <p>其間汪坦遍歷泰山，詩文甚富。<note>汪坦泰山詩文見於其著作<!--（《四庫全書存目叢書補編》第54册）-->者約十六篇：《石盂集》<ref type="biblio" target="Shiyuji">葉101－102、125a－b、132a、133a、136a、142a、146a、190b－191a</ref><!--《别泰山擬唐李太白六首》（卷五）、《泰山俯仰亭》、《夜登泰山》、《肥城道中》、《五道嶺》（卷七）、《泰安州七里鋪獨坐聞蟬》、《岱頂夜坐對月》、《壬戌九日岱祠城樓》、《顔張途中言懷》、《邀脱二守、陸判官岱麓小酌》、《九日登泰山》、《四月朔日早登泰山》（卷八）、《回馬嶺》（卷十）、《登岱記》（卷十一）、《泰山五松耆［耆有草字頭］格》（十七）-->。</note>
+                        無論時間、精力，還是地位、權力，都有條件完成《大學》之鎸刻。</p>
+                    <p>
+                        <anchor xml:id="WangTan_start_zh"/>二、汪坦有改刻泰山石刻之設想。據所作“登岱記”云：</p>
+                    <quote>
+                        <p>
+                            <anchor xml:id="WangTanColophon_zh"/>余以己未歲八月二十一日（1559年9月22日）至泰安州，九月九日登岱，……得律詩一十二首，鎸石置會真宫。<note xml:id="HuizhenTemple_zh">會真宫在泰安舊城東南隅。古稱奉高宫，宋真宗（997－1022年在位）封禪駐此，易名會真宫。元代名道張志純（活動於13世紀中葉）住持此宫。明萬曆間（1573－1620）毁於火。汪坦七律詩刻久佚。</note>奉左方伯鎮山朱公（朱衡）命，觀新鎸“朝陽洞”大字。<note>圖版見袁明英<ref type="biblio" target="Yuanmingying2007">第3册，第976頁</ref>。</note>余乃書“岱宗”二大字，不敢自居，假鎮山公，鎸東嶽廟（上廟）後石崖，以岱顛宜有此二字。</p>
+                        <p>其崖壁立若屏障，左爲唐玄宗（712－756年在位）鎸《紀泰山銘》，盍磨去，以《禹貢》一篇大書深鎸之。右鎸唐蘇頲（670－727）<note>720年，蘇頲由中書侍郎擢升爲禮部尚書。《舊唐書》<ref type="biblio" target="Jiutangshu1975">卷8，第181頁</ref>。</note>文，近爲林焞（16世紀上半葉）磨去，鎸“忠孝廉節”四大字，當亟磨去，鎸《易大傳》，《易》有“太極”一章，與《禹貢》奎聯璧映，<note>“璧”，通“壁”。“壁”“奎”爲二十八宿中主文章之星。</note>而天生巨崖於岱顛，爲不虚矣。顛有巨碑無文，相傳爲秦始皇立，盍大書“孔子小天下”<note xml:id="Mengzi_tianxia_zh">出自《孟子·盡心上》：“孔子登東山而小魯，登太山而小天下。”《十三經注疏》<ref type="biblio" target="ShisanjingZhushu2003">下册：第2768頁</ref>。<!--英譯采自理雅各<ref type="biblio" target="Legge1895">第463頁</ref>。英譯亦見萬百安<ref type="biblio" target="vanNorden2009">第81頁</ref>。《四書章句集注》<ref type="biblio" target="Sishuzhangjujizhu_1989">第356頁</ref>。-->
+                            </note>五字鎸之？<note>《石盂集》<ref type="biblio" target="Shiyuji">葉146b</ref>。</note>
+                        </p>
+                    </quote>
+                    <p>清葉昌熾（1849－1917）《語石》嘗論明人改刻舊碑云：</p>
+                    <quote>
+                        <space n="2"/>大抵皆科目中人，空腹高心，以衛道自命，遇二氏（指佛道二教）之碑輒毁之，此又碑之一小厄也。<note>《語石》<ref type="biblio" target="Yushi">葉12019a</ref>。</note>
+                    </quote>
+                    <p>其實汪坦改刻的範圍，已不限於“二氏”，連歷代帝王的封禪巨製，也盡括其内，以期使泰山石刻完全儒學化。</p>
+                    <p>汪坦不僅有計劃，而且有行動，鏟磨宋真宗（趙恒，968－1022。997－1022年在位）摩崖即爲一證。聶鈫（約1715－1796）《泰山道里記》云：</p>
+                    <quote>
+                        <space n="2"/>唐磨崖東爲宋磨崖碑，真宗《述功德銘》<!--［<ptr target="SongZhenzong_JAC7169_DxO.jpg"/>］-->磨勒於上……明嘉靖間鄞人汪坦大書東安邵鳴岐（活動於16世紀中葉）等題名一則……鑱蓋於上。<note>《泰山道里記》<ref type="biblio" target="Taishandaoliji">第83－84頁</ref><!--<ref type="biblio" target="Taishandaoliji_b">第50頁</ref>-->。《述功德銘》見<ptr target="SongZhenzong_JAC7169_DxO.jpg"/>。</note>
+                    </quote>
+                    <p>孫星衍（1753－1818）著録汪坦題名全文云： <quote>
+                            <space n="2"/>東安邵鳴岐、昌黎齊宗文（16世紀中葉）、鄞汪坦同登泰山絶頂。明嘉靖壬戌陽月哉生日（1562年10月30日）。<note>《泰山石刻記》<ref type="biblio" target="Taishanshikeji">第14頁</ref>。</note>
+                        </quote> 《泰山石刻記》衹著録開頭諸名及結尾年月，將題記變成了題名。</p>
+                    <p>經實地考察，該處岩壁并無相同字數的刻石，倒是在“德星巖”三大字東側，有一段共9行、行15字左右的長篇題記，其文辨識如下：</p>
+                    <p>
+                        <quote>
+                            <space n="2"/>東安邵鳴岐、昌黎齊宗文、［鄞汪］坦同登/泰山絶頂。□□□□□□□□□□壽□/□□天□□，相與論“無方無體”，□□□乃/□□此之上實有一等□□□□之□。/若夷之清、尹之任、惠之和，□□□□□/也。又相與誦“登東山小魯”之章，歌“於皇/時周”之詩，啜茗振衣，飄飄而來下。□□/者，不以爲仙吏人邪！茲惟勝游，不可以/爲無紀。明嘉靖壬戌陽月哉生日。</quote>
+                    </p>
+                    <p>將此殘刻與文獻相比勘，可以肯定即汪坦題記。殘文雖漫漶難讀，但留存文字十分關鍵。短短百字題記，分别援引《周易》“無方無體”，<note>語出《易經·繫辭上》：“故神無方而易無體。”《十三經注疏》<ref type="biblio" target="ShisanjingZhushu2003">上册：第77頁</ref>。<!--本卷英譯修飾自衛禮賢與貝恩斯<ref type="biblio" target="Wilhelm_Baynes1989">第296頁</ref>。英譯亦參見理雅各<ref type="biblio" target="Legge1963">第39頁</ref>。-->
+                        </note>《孟子》對於伯夷、伊尹、柳下惠的評論（《孟子·萬章下》：“伯夷，聖之清者也；伊尹，聖之任者也；柳下惠，聖之和者也…… ”），<note>《十三經注疏》<ref type="biblio" target="ShisanjingZhushu2003">下册：第2740－2741頁</ref>。英譯采自理雅各<ref type="biblio" target="Legge1895">第371－372頁</ref>。英譯亦見萬百安<ref type="biblio" target="vanNorden2009">第64頁</ref><!--艾文賀和萬百安<ref type="biblio" target="IvenhoeVanNorden2001">NICHT ENTHALTEN</ref>-->。</note>標舉“孔子登東山而小魯”之典故<note>出《孟子·盡心上》。《十三經注疏》<ref type="biblio" target="ShisanjingZhushu2003">下册：第2768頁</ref>。<!--英譯采自理雅各<ref type="biblio" target="Legge1895">第463頁</ref>。英譯亦見萬百安<ref type="biblio" target="vanNorden2009">第81頁</ref>。-->
+                        </note>及《詩經·周頌·般》“於皇時周”之詩句。其意旨均爲彰顯泰山儒學色彩。經石峪有“壬戌之秋”《詩經·周頌·般》石刻，無書刻人名氏，歷來史志均推定爲汪坦所鎸，今印證德星巖汪記此語，這一推考足可定讞。</p>
+                    <p>又題記中之邵鳴岐，字子鳳，北直東安（今河北東安）人。嘉靖庚子（1540）舉人，時官東昌府通判（見岱頂“首出萬山”題銜）。<note>圖版見袁明英<ref type="biblio" target="Yuanmingying2007">第5册，第1319頁</ref>。</note>齊宗文，北直昌黎（今河北昌黎）人。歲貢，嘉靖四十一至四十三年（1562－1564）官泰安知州。<note>《〔康熙〕泰安州志》<ref type="biblio" target="Taianzhouzhi1671">卷2，葉14b</ref>。</note>皆汪坦之同僚，三人於嘉靖四十一年十月三日（1562年10月30日）偕游岱頂，留題於斯。 </p>
+                    <p>在上述思想指引下，汪坦鎸刻《大學》於石峪佛經之上欲“以勝之”，是完全有此可能的。<anchor xml:id="WangTan_end_zh"/>
+                    </p>
+                    <p>汪坦之子汪禮約（活動於16世紀下半葉）工於書法，“以詩與字名世”。<note>南京圖書館藏清抄本《桃源鄉志》<ref type="biblio" target="Taoyuan_Xiangzhi1">第227頁</ref>。</note>著有《松風館集》《香雨齋集》。<note>僅見著録於《千頃堂書目》<ref type="biblio" target="Qianqingtang_Shumu">第658頁</ref>。</note>《桃源鄉志·特藝志》： <quote>
+                            <space n="2"/>汪禮約，字長文，玉之孫也。博洽能詩，善楷、篆、八分書，草書尤精。踵求者殆無虚日，一僕人專司買辦，以供賓客，名動一時。杜璋吉（活動於1688－1692年）曰：“余檢書牘，適有長文先生字，細玩其書法，真直兼右軍。今置之明窗静几，見墨光掩映，足爲案頭生色。”<note>《桃源鄉志》<ref type="biblio" target="Taoyuan_Xiangzhi">第377頁</ref>。</note>
+                        </quote> 此時其正侍父泰安。<note>汪坦《九章》：“歲在癸亥（1563）斗柄指孟陬月既望，余子禮約始生子在泰山之陽，汶水之上。”《石盂集》<ref type="biblio" target="Shiyuji">葉80a</ref>。</note>《大學》可能由汪禮約書丹或摹勒上石。</p>
+                    <p>三、汪坦且爲明人中較早關注經石峪者。今峪中除保存有所鎸《和中翰立庵崔公》草書摩崖<note><!--關於汪坦《和中翰立庵崔公》詩刻，《山東泰山經石峪摩崖刻經及周邊題刻的考察》稱“不見於金石著録”。按民國-->李東辰《丙戌游記》<ref type="biblio" target="LiDongchen1946">葉22b</ref>，首次著録此石刻。<!--：“汪坦和立庵崔公詩，係大字草書，分寫六行。全詩高一百五十五公分，寬九十五公分，茲録於後：聞道金剛傳，深鎸岱嶽垠。女媧留片石，蒼頡有遺文。天上螭頭重，人間鳥迹新。清水來萬壑，舉手向絲綸。識環汪坦。”其識録多處與《考察》不同。崔中翰之名，見於《朱鎮山先生集》（明萬曆嶺南陳宗愈婺源刊本），卷六七言律詩《崔中翰使齊兼得省覲賦贈》，當即其人。此人或爲崔桐。崔桐字來鳳，號東州，直隸海門（今江蘇省海門縣）人，正德十二年（1517）一甲第三名進士，授翰林院編修。疏諫正德皇帝（1491－1521；1505－1521年在位）南巡，受杖奪俸。嘉靖十年以翰林侍讀出爲湖廣布政使右參議，升國子監祭酒，禮部右侍郎，有《東州集》。-->
+                        </note>
+                        及“嘉靖壬戌（1562）歲仲秋朔日”所書其父汪玉（1481－1529）之《文論》外，《詩經·周頌·般》摩崖亦可認定出自汪坦之手。黄鈐（活動於18世紀下半葉）修《〔乾隆〕泰安縣志·金石》載：</p>
+                    <quote>
+                        <space n="2"/>
+                        <anchor xml:id="Gazetteer1782"/>《般頌》詩刻……按明萬恭記：“近人刻《大學》聖經於經石峪上。”今已漫滅無存。其佛經左有周詩《般頌》一章，較佛經字略小，跋末“壬戌之秋七月既望”，别無朝代、名氏，或亦與佛經并垂，故不書名之意。然汪玉《文論》爲子坦書，題識“嘉靖壬戌仲秋朔勒”，前後相距數日，且二刻俱楷書，端嚴如出一手。傳《般頌》亦爲坦書，想當然矣。<note>《〔乾隆〕泰安縣志》<ref type="biblio" target="Taian_Xianzhi1782_BJ">卷11，葉42a－b</ref>。</note>
+                    </quote>
+                    <p>汪坦於經石峪一地青目有加，故於此一刻再刻三刻。且無論《文論》還是《詩經·周頌·般》，都是以尊儒崇經爲職志，出於同一考慮，其在《金剛經》之首加刻《大學》，與内典争勝，實亦順理成章。</p>
+                    <p>另外推測《大學》爲汪坦所鎸，還有書體上的證據。據趙國麟（1673－1751）《經石峪坐高山流水亭酌山泉》詩注：“余二十時游此，見楷書《大學》，字徑三寸餘……”<note>《岱覽校點集注》<ref type="biblio" target="Dailan_Jiaodianjizhu2007">上篇：卷11，第368頁</ref>。趙國麟此處稱“余二十時游此，見楷書《大學》，字徑三寸餘，尚可讀，今（康熙末）無一畫矣！”與前引唐焕記乾隆初猶見其刻相矛盾。但泰山石刻初湮於土石後又重現者甚多。如《泰山石刻記》中云：“《金剛經》……石經峪八分書，字大如斗，……今漫漶莫辨。”《泰山石刻記》<ref type="biblio" target="Taishanshikeji">第6頁</ref>。實則今存字逾千。故不排除《大學》殘字康熙末湮於土石，至乾隆初又因流水衝擊而重現之情况。</note>與今見《文論》刻石字體、尺寸十分接近（後者亦楷書，字徑三寸）。</p>
+                    <p>如果《大學》確爲汪坦所鎸，何則其名不爲時人道及？不僅萬恭提及此刻經時僅言“近有好奇者”，<note>萬恭其人與《大學》文本頗有因緣。明萬曆十五年（1587）前後恭稱自“深山藏中得”後唐明宗長興二年（931）刻本《大學》，其事詳記於所撰《格物致知原傳説》中。《洞陽子集》<ref type="biblio" target="Dongyangziji">無頁碼</ref><!-- IMG_1843 -->。（有關《格物致知原傳説》在《洞陽子集》中的頁碼問題，見劉勇<ref type="biblio" target="LiuYong2016">第117頁，注1</ref>。）關於萬恭此事經緯，參見劉勇<ref type="biblio" target="LiuYong2016">第116－118頁</ref>。萬恭此處雖未涉及經石峪《大學》刻石，但其文一再强調長興古刻本《大學》之特异：“余故長興本表而出之，以尊朱也，亦定今新説者之紛紛也。”而《高山流水亭石壁記》中對峪刻《大學》特點無一語道及，足見此處所刻“大學聖經”僅爲一習見版本（“今本”），如係“古本”或“别本”，萬恭不可能不别加關注。</note>萬曆間文翔鳳（1577－1625）與崇禎間張岱（1597－1679）分别記述時也衹説“或以《大學》覆之”，<note>《南極篇·登泰山記》<ref type="biblio" target="Nanjipian">卷11，葉542a</ref>。
+                                </note>“儒者刻《大學》聖經一章”。<note>張岱，《岱志》<ref type="biblio" target="Daizhi">第406頁</ref>。</note>我對此的推測是，摩崖原文即未標明書者、鎸者，正如黄鈐修《〔乾隆〕泰安縣志》所謂“或亦與佛經并垂，故不書名”。至於汪坦《石盂集》未記此事，則緣斯集并非汪坦著述之全輯，見於經石峪之《和中翰立庵崔公》及見於《〔道光〕泰安縣志》著録的《三陽庵詩》，
+                                <note>《〔道光〕泰安縣志·金石補遺》<ref type="biblio" target="Taian_Xianzhi1828_BJ_NLC"><!--第10册，-->卷11，葉24a－b</ref>。<!--  ：“汪坦詩刻：草書，在岱廟。文曰：攜兒禮約過三陽庵，松下雙鶴立，道人爲余彈琴，輒成一章，命兒書之石上。中二聯即景以寓琴韻，如唐人之咏錦瑟者。嘉靖壬戌之歲八月十日。最愛蓬元别有天，洞門深鎖薜蘿煙。雲間樹色鳴雙鶴，竹裡泉聲響一蟬。暝坐東巖留夕照，出門新月在青天。呼兒記取騰蛟石，曾過扶桑第九仙。天下第九山人識環汪坦仲父。”-->
+                        </note>均不載於此集，即是一例。</p>
+                    <p>總之，明代鎸刻《大學》之人，從目前所掌握的史料看，還提不出比汪坦更具可能性的人選。<note xml:id="WangyanLinqing_zh">將刊刻《大學》之人指爲汪坦者，首見於清人完顔麟慶（1791－1846）《鴻雪因緣圖記》，其《石峪搨經》云：“石上有前明汪姓所刻《大學》聖經一章，字既不佳，義更無取，真不免爲山靈所笑耳。”《鴻雪因緣圖記》<ref type="biblio" target="hongxueyinyuantuji">第1集：無頁碼</ref>。惟麟慶登岱已遲至嘉慶之末，其父廷璐（1772－1820）任泰安知府時，《大學》刻石早已漫滅，如何辨識爲“前明汪”所鎸，不得而知。是否因《汪玉文論》刻石而誤認，則待考。此後如王猩酋（1876－1948）《曲阜泰山濟南游記》：“明人汪某刻《大學》聖經一章於其上，意在壓制之……”王猩酋<ref type="biblio" target="WangXingqiu1937">第24頁</ref>。蔣叔南《泰山游記》除提出李邦珍外，也疑聖經即是汪坦所鎸刻銘：“是則刻經之説，或當即汪坦之刻《詩·般》與刻文也（指汪玉《文論》）。”蔣叔南<ref type="biblio" target="JiangShunan_youji">第191頁</ref>。但以上諸説均爲臆測，無所舉證。</note>
+                    </p>
+                </div>
+                <div>
+                    <head>《大學》底本與泰山石刻中的朱王學派紛争</head>
+                    <p>明人在經石峪鎸刻《大學》之用意，傳統的説法是“辟佛尊儒”。<note>《岱志》<ref type="biblio" target="Daizhi">第406頁</ref>。</note>所謂“睹《大學》之篇，而磨崖石經失其文”。<note>李邦奇（活動於16世紀下半葉）《紅門驗單亭題名記碑》（1574），今立孔子登臨處牌坊東側。</note>而《山東泰山經石峪摩崖刻經及周邊題刻的考察》一文首次將《大學》之鎸與明代哲學思潮相聯繫，并作了深度思考：“‘汪玉題二典三謨之文’刻文，由汪玉撰文，其子汪坦所書，其孫禮約摹勒上石。此文與一般游山題刻大异其趣，是一篇承接宋明理學傳統，論‘文’、‘道’與‘文氣’的文章，類似今日的文學批評。但將這樣一篇具有批評性質的文章鎸刻於經石峪，用意何在？汪玉在嘉靖年間任山東提刑按察司，在宸濠之亂期間，任湖廣兵備按察司副使，爲王陽明下屬。在《書汪汝成〈格物卷〉》中有王陽明與汪玉論辯朱熹‘格物致知’之説的記述，汪玉對陽明學説，先驚後疑，一疑再疑，終至豁然。汪玉是否至終服膺陽明學説，没有進一步的證據。但值得注意的是，《金剛經》周邊幾處明代早期的題刻似乎與汪玉刻文的關係密切。《大學》一文爲朱、王學説論辯的重點，經石峪的《大學》刻文似乎不是偶然之作。其爲何人所刊？刻文是朱熹的《今本大學》，還是王陽明的《古本大學》？……《金剛經》周邊幾處題刻與明朝中晚期這一政治風波、哲學思潮的關係如何？以上諸問均是日後研究泰山經石峪題刻的參照點。”<note>《經石峪摩崖刻經考察》<ref type="biblio" target="SDSKYS_HAW2009">第54－55頁</ref>。此段執筆者爲高育民博士。</note>
+                    </p>
+                    <p>這一問題，我以爲可聯繫汪坦家學傳承來探索。汪坦之父汪玉，字汝成，號雷峰，一號默休，浙江鄞縣人。正德（1505－1521）間進士。由刑部主事累官右僉都御史，巡撫順天。致仕後興築書院，聚生徒講學。汪玉不僅爲王守仁僚屬，且爲學友。守仁《書汪汝成〈格物卷〉》曰：</p>
+                    <quote>
+                        <p>予於汝成“格物致知”之説、“博文約禮”之説、“博學篤行”之説、“一貫忠恕”之説，蓋不獨一論再論，五六論、數十論不止矣。汝成於吾言，始而駭以拂，既而疑焉，又既而大疑焉，又既而稍釋焉，而稍喜焉，而又疑焉。最後與予游於玉泉，蓋論之連日夜，而始快然以釋，油然以喜，冥然以契。不知予言之非汝成也？不知汝成之言非予言也？於戲！若汝成，可謂不苟同於予，亦非苟异於予者矣。</p>
+                        <p>卷首汝成之請，蓋其時尚有疑於予。今既釋然，予可以無言也已。叙其所以而歸之。<note>《王陽明全集》<ref type="biblio" target="Wangyangming1992">第1册：第269頁</ref>。</note>
+                        </p>
+                    </quote>
+                    <p>王陽明與汪玉論之連晝及夜，雖使之“快然以釋”，但實際上汪玉最終仍“對王陽明學説，頗有疑問”。<note>俞樟華<ref type="biblio" target="Yuzhanghua2010">第225頁</ref>。</note>張邦奇（1484－1544）《都察院右僉都御史汪公玉墓志銘》云： <quote>
+                            <space n="2"/>公與故王公伯安友，意不能盡同，王百方説之，卒不應，其自信不移如此。<note><!--張邦奇《都察院右僉都御史汪公玉墓志銘》，見焦竑-->《國朝獻徵録》<ref type="biblio" target="Guochaoxianzhenglu">第112册：卷63，第210頁</ref>。</note>
+                        </quote>
+                        故其所撰《四書粹義》一仍朱子文本，<note>汪玉先祖汪大猷（1120－1200）爲朱熹摯友，曾請朱爲撰汪氏行第。汪玉宗朱，或與此家世有關。</note>不苟同於王陽明。汪坦這一家學淵源，當對鎸刻《大學》底本選取有所影響。</p>
+                    <p>如通觀此一時期之泰山石刻，依稀感到其中多方含有朱王學派之争的痕迹。明代嘉、隆、萬三朝，泰山幾乎是陽明學一統天下。嘉靖四十五年（1566）泰州學派重要傳人王棟［1509－1581，師事陽明門人王艮（1483－1541）］任泰安州學訓導，講學泰山仰德堂，自此心學開始在泰山傳播。<note>《一庵王先生遺集》<ref type="biblio" target="YiAnWangxianshengyiji"><!--卷上《年譜紀略》-->第49頁</ref><!--，《四庫全書存目叢書子部》<ref type="biblio" target="SKQS_Cunmu">第10册</ref>-->。《明儒學案·泰州學案》<ref type="biblio" target="Mingruxuean">第三册，卷32，第1頁</ref>。明李汝桂（1514－1600）《徂徠先生遺文序》《北崖先生父子遺文》。《泰安李氏族譜》<ref type="biblio" target="Taianlishizupu1936">卷12，葉8a</ref>。</note>隆慶三年（1569）陽明學傳人鄒東廓（1491－1562）之子鄒善（1521－1600）爲山東提學，重修仰德堂，并於長清縣王遇嶺建願學書院，延王學名家張後覺（1503－1580）等講學其中，促成陽明學派在泰山大興。<note>鄒善《泰安儒學闢路建坊記》，《〔乾隆〕泰安府志》<ref type="biblio" target="Taianfuzhi">第64册：卷26，葉35a－37a</ref>。鄒善《長清縣願學書院碑記》，《〔康熙〕長清縣志》<ref type="biblio" target="ChangqingXianzhi_Kangxi">卷12，葉101b－103b</ref>。</note>萬曆間泰安名儒李汝桂（1514－1600）設育英書院，<anchor xml:id="LiRugui_zh"/>宣講心學，時尊爲“海岱儒宗”。<note>宋燾（1572－1614）《泰山紀事》<ref type="biblio" target="Taishanjishi">第321頁</ref>。參見《〔康熙〕泰安州志·人物志·鄉賢》<ref type="biblio" target="Taianzhouzhi1671">卷3，葉11a－b</ref>。詳情本卷泰山<hi rend="bold">48</hi>號<ptr type="infra" target="LiRugui_ZhongHuamin_zh"/>。</note>
+                    </p>
+                    <p>隆慶前後曾於泰安數刻陽明詩碑。黄鈐《〔乾隆〕泰安縣志·金石》載：<quote>
+                            <space n="2"/>王守仁“泰山高”詩碑：宏治（弘治，1488－1505）時正書，隆慶二年（1568）王簡（16世紀中葉；青州同知，權知泰安州事）重刻，在文廟明倫堂中。<note>《〔乾隆〕泰安縣志》<ref type="biblio" target="Taian_Xianzhi1782_BJ">卷11，葉44a</ref>。</note>
+                        </quote>又及 <quote>
+                            <lg>
+                                <l>王守仁“題御帳坪”<note>御帳坪在中天門以北，雲步橋上，傳爲宋真宗駐蹕處，故名。</note>詩刻：</l>
+                                <l>危搆雲烟上，憑高一望空。</l>
+                                <l>斷碑存漢字，老樹襲秦封。</l>
+                                <l>路入天衢畔，身當宇宙中。</l>
+                                <l>短詩殊草草，聊以紀吾踪。</l>
+                                <l>正書。石在環咏亭東壁。無年號。<note>見《〔乾隆〕泰安縣志》<ref type="biblio" target="Taian_Xianzhi1782_BJ">卷12，葉27b</ref>。及《〔民國〕重修〈泰安縣志〉》<ref type="biblio" target="Taian_Xianzhi_Minguochongxiu">卷14，葉48b</ref>。</note>
+                                </l>
+                            </lg>
+                        </quote>諸碑正是“心學”之幟高揭泰山的標志。</p>
+                    <p>王學大熾之時，也不乏程朱派學者通過重樹朱熹歷史地位，對心學加以抵制。反映在泰山石刻上則有《朱夫子格言》之刻。《〔乾隆〕泰安縣志·金石》亦載：</p>
+                    <quote>
+                        <lg>
+                            <l>宋《朱夫子格言》文曰：</l>
+                            <l>脱去凡近，以游高明。</l>
+                            <l>勿爲嬰兒之態，而有大人之志。</l>
+                            <l>勿爲終身之謀，而有天下之慮。</l>
+                            <l>勿求人知，而求天知。</l>
+                            <l>勿求同俗，而求同理。</l>
+                        </lg>晦翁於銓部堂，張天祚（16世紀下半葉）刻石。嵌文廟明倫堂壁間。<note>《〔乾隆〕泰安縣志》<ref type="biblio" target="Taian_Xianzhi1782_BJ">卷11，葉44b</ref>。</note>
+                    </quote>
+                    <p>此前兩條分别爲《張天祚詩碑》與《建立三陽庵記》，前者爲“萬曆元年（1573）勒岱巔青帝宫中”，後者爲“蕭大亨（1532－1612）撰，張天祚書，萬曆元年勒岱麓三陽庵前”，則可推知《朱夫子格言》亦當鎸刻於萬曆元年。</p>
+                    <p>另外，岱頂大觀峰上的“忠孝廉節”摩崖也與朱熹學派有關。據正德、嘉靖間陳沂（1469－1538）《泰山考》云：<quote>
+                            <space n="2"/>斷崖數丈，唐開元（713－741）《紀泰山銘》，隸書，大四寸。乾封年（666－668）《登封文》在其右，字寸許，類《聖教序》集右軍書。爲近時閩人蓋以“忠孝節義”<note>“節義”當作“廉節”。</note>四大書，盡鑱毁，見者痛惜！<note>陳沂《游名山録》<ref type="biblio" target="Youmingshanlu">葉35b</ref>。</note>
+                        </quote> 《〔嘉靖〕泰山志》卷二《遺迹·帝王》：<quote>
+                            <space n="2"/>磨崖碑：有三，……一在崖右，刻唐蘇頲撰《東封朝覲頌》，字徑寸餘，書法類晋。近閩人林焞以“忠孝廉節”四大字覆刻其上，鑱毁殆盡。<note><!--明汪子卿撰、周郢校證-->《泰山志校證》<ref type="biblio" target="Taishanzhi_jz">第178頁</ref>。</note>
+                        </quote>即云“近”，則其鎸刻時代離著録之時不遠，約在正德、嘉靖之際。此四字最早係朱熹爲嶽麓書院所題格言。“朱熹自閩專程來訪，與張栻（1133－1180）論學，并在（嶽麓）書院講學。朱還手書‘忠孝廉節’四大字於講堂，……成了書院道統源流的象徵。”<note>高令印<ref type="biblio" target="Gaolingyin1987">第243頁</ref>。</note>閩人林焞將朱子此銘高揭岱頂，當有倡導朱學的成份。</p>
+                    <p>離奇的是，泰山孔子崖竟然出現了僞造的朱熹題刻。蕭協中（卒於1644年）《泰山小史》載：<quote>
+                            <space n="2"/>孔子崖廟……有朱晦翁石迹。<note>《新刻〈泰山小史〉》<ref type="biblio" target="xinketaishanxiaoshi">第79頁</ref>。</note>
+                        </quote>孫星衍（1753－1818）《泰山石刻記》稱此刻爲“朱子題名”。<note>《泰山石刻記》<ref type="biblio" target="Taishanshikeji">第7頁</ref>。</note>當朱熹之世，宋金對峙，泰山屬女真之土，宋人斷不能深入敵境游岱題名。此石爲明人托名鎸刻無疑。其用意則是借泰山孔子崖這一聖區，彰示朱熹在儒學道統中的崇高地位。出現在這一時段的《大學》石刻，其文本選擇，必與此文化背景相關聯。其後藴藏的學術傾向與學派紛争，尚待發覆揭橥。</p>
+                    <figure xml:id="SongZhenzong_JAC7169_DxO.jpg" rend="page">
+                        <head>
+                            <hi rend="italic">Inscription on Meritorious Virtue</hi> by Song Zhenzong in
+                            golden characters, with overlays of later inscriptions; photograph taken in
+                            2016</head>
+                        <head xml:lang="zh">宋真宗《述功德銘》（上方填金部分）,以及後世添加的題刻。2016年拍攝</head>
+                        <graphic url="SongZhenzong_JAC7169_DxO.jpg"/>
+                    </figure>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle"> A Lost Inscription at Sutra Stone Valley</head>
+                <head type="author">Zhou Ying</head>
+                <div>
+                    <p>
+                        <quote>
+                            <anchor xml:id="ZhouYing_start"/>
+                            <hi rend="italic">Grasping the cliff, scraping the moss, my thighs as arms, with
+                                doubts on the relentless debate on the Great Learning
+                                <!--(<hi rend="italic">Daxue </hi>
+                        <foreign xml:lang="zh">大學</foreign>) -->and the ode
+                                Pan<!-- (<hi rend="italic">Pan song </hi>
+                        <foreign xml:lang="zh">般頌</foreign>)--> from the Book
+                                of Odes</hi>.<note> In his <hi rend="italic">Modern Commentary on the Book of
+                                    Odes</hi>, Gao Heng <foreign xml:lang="zh">高亨</foreign> (1900–1986) claims
+                                that the ode <hi rend="italic">Pan</hi> (<hi rend="italic">Pan song </hi>
+                                <foreign xml:lang="zh">般頌</foreign>) is the fourth section of the dance melody
+                                of the <hi rend="italic">Great Warrior </hi>
+                                <foreign xml:lang="zh">大武</foreign>, describing the scene of the Great
+                                Unification after King Wu pacified the Southern Kingdom. <ref type="biblio" target="Gaoheng1980">508</ref>. For a translation, see <ref type="biblio" target="Karlgren1974">253, no. 296</ref>. See also <hi rend="bold">JSY
+                                    9</hi>.</note>
+                            <foreign xml:lang="zh"> 捫厓剔蘚股代肱，《大學》《般頌》紛疑騰。</foreign>
+                        </quote>
+                    </p>
+                    <p>From Wei Yuan <foreign xml:lang="zh">魏源</foreign> (1794–1857), <hi rend="italic">Song
+                            about Sutra Stone Valley on Mount Dai</hi> (<hi rend="italic">Dai Shan Jing­shi Yu
+                            ge </hi>
+                        <foreign xml:lang="zh">岱山經石峪歌</foreign>).<note>
+                            <ref type="biblio" target="Weiyuan_ji">732</ref>. </note>
+                    </p>
+                    <p> </p>
+                    <p> No trace remains of the <hi rend="italic">Great Learning</hi> carved during the Ming
+                        dynasty (1368–1644) in Mount Tai’s Sutra Stone Valley near the vast <hi rend="italic">Diamond Sutra</hi>. Neither its precise date nor the patron of the inscription
+                        are recorded. Nevertheless, as this essay will show, a variety of literary sources
+                        make it possible to date the lost inscription to the middle of the sixteenth century
+                        and to identify the patron, who was a strong advocate of Confucian teachings deeply
+                        engaged in intellectual debates of his day. It is also possible to identify the
+                        version of the <hi rend="italic">Great Learning</hi> that he had carved in the hope
+                        that it would be preserved for all time—a hope that the disappearance of the
+                        inscription proved futile. </p>
+                </div>
+                <div>
+                    <head><!--Is <hi rend="italic">The Great Learning</hi> engraved at Sutra Stone Valley-->
+                        The “new Text Version (<hi rend="italic">jinben </hi>
+                        <foreign xml:lang="zh">今本</foreign>)”?</head>
+                    <p>There are two major versions of the <hi rend="italic">Great Learning</hi>, the “ancient
+                        text (<hi rend="italic">guben </hi>
+                        <foreign xml:lang="zh">古本</foreign>)” and the “new text (<hi rend="italic">jinben </hi>
+                        <foreign xml:lang="zh">今本</foreign>).” In his edition of the <hi rend="italic">Great
+                            Learning</hi> chapter from the <hi rend="italic">Book of Rites</hi> (<hi rend="italic">Liji </hi>
+                        <foreign xml:lang="zh">禮記</foreign>), the Song dynasty Confucian scholar Zhu Xi
+                            <foreign xml:lang="zh">朱熹</foreign> (1130–1200) rearranged portions of the text.
+                        Furthermore, he divided it into two sections, namely the “Classic (<hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">經</foreign>),” which refers to the tightly structured first
+                        part of the text, and the remainder, called the “Commentary (<hi rend="italic">zhuan </hi>
+                        <foreign xml:lang="zh">傳</foreign>),” further divided into ten subsections. Zhu Xi’s
+                        edition became known as the “new text” version. During the Ming dynasty, Wang Yangming
+                            <foreign xml:lang="zh">王陽明</foreign> (1472–1529) cast doubt on Zhu Xi’s editorial
+                        intervention and declared that Zhu misinterpreted the meaning of the text. Wang urged
+                        a return to the original version found in the <hi rend="italic">Book of Rites</hi>,
+                        calling it the “ancient text” version. Which versions of the <hi rend="italic">Great
+                            Learning</hi> should be considered canonical was a topic of debate among scholars
+                        of the Confucian classics throughout the Ming dynasty.</p>
+                    <p>Against this background, it is necessary to identify which version of the <hi rend="italic">Great Learning</hi> was carved in Sutra Stone Valley in order to
+                        understand the intellectual goals of the patron. An article by the Shandong Stone
+                        Carving Art Museum and the Heidelberger Akademie der Wissenschaften—“An Investigation
+                        of the Sutra Engraved on Polished Cliffs and the Colophons Engraved around it in Sutra
+                        Stone Valley at Mount Tai, Shandong”—adresses this for the first time. This article
+                        concludes that “the <hi rend="italic">Great Learning</hi> was most likely carved
+                        during the Jia­jing <foreign xml:lang="zh">嘉靖</foreign> reign (1522–1566). If so, the
+                        following question should be asked: Was Zhu Xi’s ‘new text’ carved or Wang Yangming’s
+                        ‘ancient text’? Further investigation is required.”<note>
+                            <ref type="biblio" target="SDSKYS_HAW2009">49</ref>.</note>
+                    </p>
+                    <p>
+                        <anchor xml:id="ZhouYing_TangHuanEN"/>In fact, the answer can be found in the <hi rend="italic">Record of a Journey to Mount Tai</hi> (<hi rend="italic">You Tai
+                            Shan ji </hi>
+                        <foreign xml:lang="zh">游泰山記</foreign>) by the Qing dynasty scholar Tang Huan <foreign xml:lang="zh">唐焕</foreign> (sobriquet: Shiling <foreign xml:lang="zh">石嶺</foreign>; 1710–1789), which reads:</p>
+                    <quote>On the way back, I took a detour through Sutra Stone Valley. The rocky ground is
+                        flat and wide, with springs spreading and a waterfall flowing over it. In the Northern
+                        Qi dynasty (550–577) the <hi rend="italic">Diamond Sutra</hi> was engraved on the rock
+                        in symmetrical clerical script, its characters large as a peck. Above it, someone of
+                        the Ming dynasty engraved the <hi rend="italic">Great Learning</hi> in 196 characters.
+                        [My son, Tang] Zhongmian <foreign xml:lang="zh">[唐]仲冕</foreign> (1753–1827), who has
+                        always studied the “ancient text” version of the <hi rend="italic">Great
+                        Learning</hi>, stepped forward and asked: “[Is this] an excerpt from the <hi rend="italic">Great Learning</hi>? Or is it a fragment?” With regret, I answered:
+                        “This is the ‘Classic (<hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">經</foreign>)’ [section], so named by the Song dynasty Confucian
+                        scholar [Zhu Xi]. He emphasizes a search for truth (<hi rend="italic">gezhi </hi>
+                        <foreign xml:lang="zh">格致</foreign>) in it, supplementing it with a ‘Commentary (<hi rend="italic">zhuan </hi>
+                        <foreign xml:lang="zh">傳</foreign>)’ [section]. This text differs from the ‘ancient
+                        text’ version that focuses specifically on sincere intent (<hi rend="italic">chengyi </hi>
+                        <foreign xml:lang="zh">誠意</foreign>). Now, as things have tracks and rules, you should
+                        know how to expand them. Sincere intent is the inner cultivation of the search for
+                        truth, while the latter is the realization of the former . . ..” On the spur of the
+                        moment, I came to realize this as I was climbing the mountain. I thus wrote it down to
+                        make a record of it. <foreign xml:lang="zh">歸途紆道經石峪，石坪夷曠，泉瀑敷流。石刻北齊分書《金剛經》，字大如斗，上有明人刻《大學》百九十六言。仲冕［1753－1827］素業古本《大學》，進而問曰：“《大學》節邪？抑殘缺邪？”余慨然曰：“此宋儒所謂經也，格致補傳，與古本專責誠意者异。夫物有軌範，知當擴充。誠意者，格致之内功。格致者，誠意之實踐。……<!--即如余年六十有四，一日之間登岱四十里，往返後石塢亦三十里，而筋力不憊者，游興暢洽故也，誠意也；周覽椒麓，則格致也。不寧惟是，山亦有然，其起伏向背者，格致之情狀；其扶輿清淑、磅礴鬱積者，誠意之端倪。故曰不誠無物，此小子所宜沉潛。-->”偶於登山焉發之，因書之以爲記。</foreign>
+                        <note>
+                            <ref type="biblio" target="Dailan_Jiaodianjizhu2007">2: <hi rend="italic">juan</hi> 32: 844</ref>.</note>
+                    </quote>
+                    <p>
+                        <anchor xml:id="ZY_GreatLearning_start"/>Tang Huan’s account makes it clear that the
+                            <hi rend="italic">Great Learning</hi> engraved at Sutra Stone Valley followed the
+                        version edited by Zhu Xi, as only the “Classic (<hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">經</foreign>)” section was carved. </p>
+                    <p>Tang Huan was an adherent of the “ancient text” tradition of the <hi rend="italic">Great Learning</hi>. Dou Guang­nai <foreign xml:lang="zh">竇光鼐</foreign>
+                        (sobriquet: Donggao <foreign xml:lang="zh">東皋</foreign>; 1720–1795) writes in his
+                        postscript to <hi rend="italic">Discourse on the Great Learning</hi> (<hi rend="italic">Daxue lun </hi>
+                        <foreign xml:lang="zh">大學論</foreign>) by Tang Zhongmian, the son of Tang Huan:</p>
+                    <quote>Mister Tang Shiling <foreign xml:lang="zh">唐石嶺</foreign> [Tang Huan] is an adherent
+                        of the “ancient text” tradition of the <hi rend="italic">Great Learning</hi> and did
+                        not make any changes to the characters and sentences, but he has made annotations and
+                        commentaries. With sincere intent (<hi rend="italic">chengyi </hi>
+                        <foreign xml:lang="zh">誠意</foreign>) as the main principle, he achieved profound
+                        understanding of the gist of its unifying thread. <foreign xml:lang="zh">唐石嶺先生宗古本《大學》，不改易字句，作爲詮注，以誠意爲主，深得一貫之指。</foreign>
+                        <note>
+                            <ref type="biblio" target="Taoshanwenlu">341b</ref>.</note>
+                    </quote>
+                    <p>Thus, we learn that Tang Zhongmian had always studied the “ancient text” version of the
+                            <hi rend="italic">Great Learning</hi>. As he passed through Sutra Stone Valley,
+                        Tang noticed that the inscription was different from the version with which he was
+                        familiar. He was puzzled and asked himself: “[Is this] an excerpt from the <hi rend="italic">Great Learning</hi>? Or is it a fragment?” The incident inspired his
+                        father, Tang Huan, to discuss the difference between the two versions and the related
+                        philosophical issues such as the “search for truth (<hi rend="italic">gezhi </hi>
+                        <foreign xml:lang="zh">格致</foreign>)” and “sincere intent (<hi rend="italic">chengyi </hi>
+                        <foreign xml:lang="zh">誠意</foreign>).” As Tang Huan remarks, the sentences that deal
+                        with “sincere intent” occupy a more prominent position in the “old text.” Hereby, he
+                        refers to Zhu Xi’s main intervention, which was to take out these sentences and insert
+                        them further below into the “Commentary.” In this way, Zhu Xi strengthened the
+                        integrity of the commentary so that it better adheres to the sequence of the argument
+                        in the “Classic” section.</p>
+                    <p>Tang Huan’s assessment of the version of the <hi rend="italic">Great Learning</hi>
+                        inscribed at Sutra Stone Valley is credible, as he was an expert in the transmission
+                        of the Confucian classics and had himself annotated the “new text (<hi rend="italic">jinwen </hi>
+                        <foreign xml:lang="zh">今文</foreign>)” version of the <hi rend="italic">Book of
+                            Documents</hi> (<hi rend="italic">Shu­jing </hi>
+                        <foreign xml:lang="zh">書經</foreign>, also known as <hi rend="italic">Shang­shu </hi>
+                        <foreign xml:lang="zh">尚書</foreign>) and the “ancient text” version of the <hi rend="italic">Great Learning</hi>.<note>
+                            <ref type="biblio" target="Dailan_Jiaodianjizhu2007">2: <hi rend="italic">juan</hi> 32: 844</ref>.</note>
+                    </p>
+                    <p>Tang Huan’s account agrees with others of the Ming dynasty. Wang Zai­jin <foreign xml:lang="zh">王在晋</foreign> (1567–1643) writes in his <hi rend="italic">Itinerary
+                            of Climbing Mount Tai when Inspecting the East</hi> (<hi rend="italic">Dong­xun
+                            deng Tai Shan ji </hi>
+                        <foreign xml:lang="zh">東巡登泰山記</foreign>): “<hi rend="italic">The Classic of the Sage,
+                            the First Chapter</hi> is engraved alongside the <hi rend="italic">Diamond
+                            Sutra</hi>. <foreign xml:lang="zh">有鎸聖經首章，與《金剛經》并列者。</foreign>”<note>
+                            <ref type="biblio" target="Dongxundengtaishanji">420</ref>.</note><!--<hi rend="italic">The Classic of the Sage, the First Chapter</hi> was the engraved the <hi rend="italic">Great Learning</hi>. -->
+                        Thus, Wang Zaijin was of the opinion that the version carved was the Classic (<hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">經</foreign>) section of the <hi rend="italic">Great
+                            Learning</hi>, in agreement with Tang Huan. Zhang Dai <foreign xml:lang="zh">張岱</foreign> (1597–1679) writes, in his <hi rend="italic">Gazetteer of Dai</hi>
+                            (<hi rend="italic">Daizhi </hi>
+                        <foreign xml:lang="zh">岱志</foreign>): “Next to [the <hi rend="italic">Diamond
+                            Sutra</hi>], a Confucian scholar carved the chapter <hi rend="italic">Classic of
+                            the Sage, the Great Learning</hi> to rival it <foreign xml:lang="zh">傍有儒者刻《大學》聖經一章敵之</foreign>,”<note xml:id="daizhi406">
+                            <ref type="biblio" target="Daizhi">406</ref>.</note> thereby implying that only
+                        the “Classic” section was carved, <hi rend="nb">rather</hi> than the whole text with
+                        “Commentary.” These three records all confirm that the <hi rend="italic">Great
+                            Learning</hi> carved at Sutra Stone Valley was the “new text” version. </p>
+                    <p>
+                        <anchor xml:id="numbers_start"/>However, a minor question remains concerning the
+                        number of characters in the inscription. According to Tang Huan, “someone of the Ming
+                        dynasty engraved the <hi rend="italic">Great Learning</hi> in 196 characters <foreign xml:lang="zh">明人刻《大學》百九十六言</foreign>” whereas the extant Song dynasty woodcut
+                        edition of Zhu Xi’s <hi rend="italic">Chapters and Sentences of the Four Books</hi>
+                            (<hi rend="italic">Si shu zhangju </hi>
+                        <foreign xml:lang="zh">四書章句</foreign>) claims that “the preceding <hi rend="italic">Classic in one Chapter</hi> has a total of 205 characters. <foreign xml:lang="zh">右經一章，……凡二百零五字</foreign>”<note>
+                            <ref type="biblio" target="Sishuzhangjujizhu_1989">4</ref>.</note> There is thus a
+                        discrepancy of nine characters. It remains uncertain whether this means the
+                        inscription on the rock was partially destroyed, whether it had been based on another
+                        version, or whether the engraver abbreviated the text.<note xml:id="FengFang">According to <ref type="biblio" target="LiuYong2016">156</ref>, the stone edition
+                            of the <hi rend="italic">Great Learning</hi> by Feng Fang <foreign xml:lang="zh">豐坊</foreign> (1492–1563) contains 281 characters. There is no evidence of a
+                            connection between Feng Fang’s edition and the version carved at Sutra Stone
+                            Valley. At present, further analysis is not yet possible. On the origin of Feng’s
+                            edition, see <ref type="biblio" target="Wangfansen1995"/>; <ref type="biblio" target="Rusk2006"/>; <ref type="biblio" target="LiuYong2016">113–116</ref>.</note>
+                        <anchor xml:id="numbers_end"/>
+                    </p>
+                </div>
+                <div>
+                    <head><!--Was the <hi rend="italic">Great Learning</hi>-->Carved by Wang Tan <foreign xml:lang="zh">汪坦</foreign>?</head>
+                    <p>In order to identify the
+                        patron<!--(N.B.  Here we face the recurring problem of distinguishing between "carver" and "patron.")-->
+                        of the <hi rend="italic">Great Learning</hi>, it is first necessary to establish when
+                        the inscription appeared. The <hi rend="italic">Gazetteer of Mount Tai</hi> (<hi rend="italic">Tai Shan zhi </hi>
+                        <foreign xml:lang="zh">泰山志</foreign>) compiled in 1544 and printed in 1555 documents
+                        the inscriptions at Sutra Stone Valley in great detail,<note>
+                            <ref type="biblio" target="Taishanzhi_jz">642</ref>.</note> but it does not
+                        mention the carving of the <hi rend="italic">Great Learning</hi>. However, the <hi rend="italic">Lofty Mountain Flowing Water Pavilion Stone Wall Account</hi> (<hi rend="italic">Gao­shan liushui ting shibi ji </hi>
+                        <foreign xml:lang="zh">高山流水亭石壁記</foreign>; <hi rend="bold">JSY 15</hi>) by Wan Gong
+                            <foreign xml:lang="zh">萬恭</foreign> (1515–1591), written in 1572, states:
+                        “Recently someone fond of the extraordinary carved the Sacred Scripture of the <hi rend="italic">Great Learning</hi> above [the Buddhist sutra] in order to gain
+                        supremacy over it <foreign xml:lang="zh">近有好奇者，則刻《大學》聖經於上端以勝之</foreign>.” Judging from
+                        this comment, the <hi rend="italic">Great Learning</hi> was carved before 1572,
+                        probably in the 1560s. The patron must therefore fit the following description:</p>
+                    <div>
+                        <list type="ordered">
+                            <item>He was active in the Mount Tai region during the later years of the Jia­jing
+                                    <foreign xml:lang="zh">嘉靖</foreign> reign (1522–1566) or the beginning
+                                years of the Longqing <foreign xml:lang="zh">隆慶</foreign> reign (1567–1572). </item>
+                            <item>He was of high social status and possessed considerable power and sufficent
+                                funds to sponsor the carving of 196 characters on a large rock surface.</item>
+                            <item>He had close links with Sutra Stone Valley. </item>
+                        </list>
+                    </div>
+                    <p>Previous visitors to Mount Tai have speculated that the carver was Li Bangzhen <foreign xml:lang="zh">李邦珍</foreign> (1515–1593). Jiang Shunan <foreign xml:lang="zh">蔣叔南</foreign> (1885–1934), for example, writes in his <hi rend="italic">Travel
+                            Record of Mount Tai</hi> (<hi rend="italic">Tai Shan youji </hi>
+                        <foreign xml:lang="zh">泰山游記</foreign>) of 1919:</p>
+                    <quote>The northern face of a rock [in Sutra Stone Valley] is engraved with the two
+                        characters <hi rend="italic">Standard Rectified</hi> (<hi rend="italic">jingzheng </hi>
+                        <foreign xml:lang="zh">經正</foreign>; <hi rend="bold">JSY 22</hi>). They measure a good
+                        two feet in size. The colophon in six columns reads: “. . . in the third month of the
+                        sixth year of the Wanli <foreign xml:lang="zh">萬曆</foreign> reign [1578], Li
+                        Bangzhen.” The engraver of the <hi rend="italic">Great Learning</hi>, the <hi rend="italic">Classic of the Sage</hi>, mentioned by Wan Gong, was perhaps this
+                        Mister Li . . .. <foreign xml:lang="zh">［經石峪］北向之石沿上刻“經正”二字，大可二尺，旁書跋六行，曰：“……萬曆六年（1578）三月李邦珍。”萬恭所謂刻《大學》聖經者，或即李氏……</foreign>
+                        <note>
+                            <ref type="biblio" target="JiangShunan_youji">190–191</ref>.</note>
+                    </quote>
+                    <p>Matching one of the three criteria listed above for identifying the patron, Li Bangzhen
+                        was a famous and relatively powerful local official from Fei­cheng <foreign xml:lang="zh">肥城</foreign>, Shandong. He was, however, stationed elsewhere during
+                        the period in which the text was carved. He served in Fujian, Henan, and Nanjing and
+                        returned to Shandong only after he was impeached in 1570.<note>For his biography, see
+                                <hi rend="bold">JSY
+                        22</hi>.</note><!--In 1563, he became Regional Inspector (Xun’an <foreign xml:lang="zh">巡按</foreign>) of Fujian.<note>
+                            <ref type="biblio" target="Mingshizongshilu_xia">
+                                <hi rend="italic">juan</hi> 521: 9613a</ref>.</note> In 1566, he became Provincial Administration Commissioner (Buzheng shi si <foreign xml:lang="zh">布政使</foreign>) of Jiangxi.<note>
+                            <ref type="biblio" target="Mingshizongshilu_xia">
+                                <hi rend="italic">juan</hi> 556: 9716a</ref>.</note> He obtained the position of Chamberlain Vice Minister (Taipu shaoqing <foreign xml:lang="zh">太僕少卿</foreign>) in 1567,<note>
+                            <ref type="biblio" target="Mingmuzongshilu">
+                                <hi rend="italic">juan</hi> 3: 9780b</ref>.</note> and was later promoted to Vice Commissioner of the Right for Warrants in the Office of Transmission (Tongzheng shi si you tongzheng <foreign xml:lang="zh">通政使司右通政</foreign>) in Nanjing.<note>
+                            <ref type="biblio" target="Mingmuzongshilu">
+                                <hi rend="italic">juan</hi> 6: 9802b</ref>.</note> He was then transferred from this position, and became the Left Vice Minister of the Court of Judicial Review (Dalisi zuoshaoqing <foreign xml:lang="zh">大理寺左少卿</foreign>).<note>
+                            <ref type="biblio" target="Mingmuzongshilu">
+                                <hi rend="italic">juan</hi> 14: 9855a</ref>.</note> In 1568, he became Grand Coordinator (Xunfu <foreign xml:lang="zh">巡撫</foreign>) of Henan.<note>
+                            <ref type="biblio" target="Mingmuzongshilu">
+                                <hi rend="italic">juan</hi> 18: 9890b</ref>.</note> In 1570, he was promoted to be the Right Vice Censor-in-Chief (You fudu yushi <foreign xml:lang="zh">右副都御史</foreign>) in Nanjing,<note>
+                            <ref type="biblio" target="Mingmuzongshilu">
+                                <hi rend="italic">juan</hi> 50: 10071b</ref>.</note> but was immediately impeached and sent home.<note>
+                            <ref type="biblio" target="Mingmuzongshilu">51: 10078b</ref>.</note> Thus, Li Bangzhen was not at Mount Tai before 1571.-->
+                        Furthermore, his engraving of the two characters <hi rend="italic">Standard
+                            Rectified</hi> is dated to 1578, well after the <hi rend="italic">Great
+                            Learning</hi> was carved. Therefore, Li Bang­zhen is unlikely to have been the
+                        patron of the <hi rend="italic">Great Learning</hi>.</p>
+                    <p> I suggest Wang Tan <foreign xml:lang="zh">汪坦</foreign> (1508–1576) from Yin County
+                            <foreign xml:lang="zh">鄞縣</foreign>, Zhejiang as a possible patron. He was an
+                        official of the Provincial Administration <foreign xml:lang="zh">布政司</foreign> in
+                        Shandong during the later period of the Jia­jing reign. There are three strands of
+                        supporting evidence for this identification.</p>
+                    <p/>
+                    <p> First, Wang Tan was closely associated with Mount Tai. Wen Xingdao <foreign xml:lang="zh">聞性道</foreign> (active in mid seventeenth century), in the <hi rend="italic">Gazetteer of Yin County</hi> (<hi rend="italic">Yin xianzhi</hi>
+                        <foreign xml:lang="zh">鄞縣志</foreign>) published in 1685, writes: </p>
+                    <quote> [Wang] Tan, courtesy name, Zhong­an <foreign xml:lang="zh">仲安</foreign>, was fond
+                        of learning since adolescence. When his father-in-law, Wen Zhuang­jian <foreign xml:lang="zh">聞莊簡</foreign> (Wen Yuan <foreign xml:lang="zh">聞淵</foreign>;
+                        1480–1563), was Minister of Personnel, [Wang] Tan, while waiting for official
+                        selection as a graduate of the Imperial Academy, secluded himself and never casually
+                        entered Wen Zhuangjian’s house. So upright was he, that when Wen Zhuangjian wrote
+                        letters to him, Wang Tan in reply always wrote only about crucial policies for the
+                        good of the country, without a word of personal greeting. He spent much time on his
+                        studies and investigations. In middle-age, he served in the administration and rushed
+                        all over the place.<note>We take <hi rend="italic">duan </hi>
+                            <foreign xml:lang="zh">端</foreign> to be an error for <hi rend="italic">mu </hi>
+                            <foreign xml:lang="zh">幕</foreign>, “member of the administration.” See also <ptr type="infrafootnote" target="jingli"/> below.</note> Although he was
+                        constrained by administrative paperwork, he never for a day abandoned his books. Thus,
+                        his knowledge became ever more deep and his writing ever more rich. Late in his life,
+                        he remained in his study at Mount Dalei <foreign xml:lang="zh">大雷山</foreign>,<note>Modern-day Dalei Village <foreign xml:lang="zh">大雷村</foreign>, Hengjie Town <foreign xml:lang="zh">横街鎮</foreign>, Yinzhou
+                            District <foreign xml:lang="zh">鄞州區</foreign> of Ningbo <foreign xml:lang="zh">寧波</foreign> in Zhejiang.</note> reciting poetry day and night for his own
+                        enjoyment. <foreign xml:lang="zh">［汪］坦，字仲安，結髮嗜學。婦翁聞莊簡公（聞淵，1480－1563）在天曹，坦以國子生謁選，深自引避，未嘗輕踐其門。莊簡貽之竿牘，報書率言國家休戚大計，無一語及兒女寒暄，其端介如此。讀書多研究，中年任憲端，<!--<note>“端”字疑爲“幕”字之訛。</note> 官衛經歷，-->奔走南北，雖簿書鞅掌，未嘗一日廢書，故所蓄益深，所發益肆，晚於大雷山半結爲書屋，日夕吟諷其中，以自取適焉。</foreign>
+                        <note>
+                            <ref type="biblio" target="Kangxi_yinxianzhi">
+                                <hi rend="italic">juan</hi> 16, 27a</ref>. A similar record is found in <ref type="biblio" target="Taoyuan_Xiangzhi">130</ref>. <ref type="biblio" target="Qianlong_Yinxianzhi">
+                                <hi rend="italic">juan</hi> 16, 14a</ref>, compiled by Qian Weiqiao <foreign xml:lang="zh">錢維喬</foreign> (1739–1806), includes the following concise entry:
+                            “Wang Tan, courtesy name Zhong’an, was the son of [Wang] Yu. He became a student
+                            in the Directorate of Education, and went to the capital. During this time his
+                            father-in-law,
+                            <!-- W--><!--en Zhuangjian <foreign xml:lang="zh">聞莊簡</foreign> [-->Wen
+                            Yuan<!-- <foreign xml:lang="zh">聞淵</foreign>; 1480–1563]-->, was Minister of
+                            Personnel. Wang Tan never casually entered his house. On account of his family’s
+                            status, he gained office in the administration. On no day did he go without his
+                            books. <foreign xml:lang="zh">汪坦字仲安，玉之子也。以太學生至京師，婦翁聞淵方掌吏部，足迹不輕踐其庭。以門資歷官藩幕，未嘗一日廢書。</foreign>”</note>
+                    </quote>
+                    <p>Around 1559, Wang Tan became the Registrar (<hi rend="italic">jingli</hi>
+                        <foreign xml:lang="zh">經歷</foreign>) of the Provincial Administration Commission of
+                            Shandong.<note xml:id="jingli">Wang Tan’s title “Registrar” is found in <ref type="biblio" target="Taishansouyuji">262</ref>; <ref type="biblio" target="Daishijiaozhu">318</ref>.</note> In 1561, the Grand Coordinator of
+                        Shandong, Zhu Heng <foreign xml:lang="zh">朱衡</foreign> (1512–1584), refurbished the
+                        Dongyue Temple <foreign xml:lang="zh">東嶽廟</foreign> (the present-day Dai Temple
+                            <foreign xml:lang="zh">岱廟</foreign>) in Tai’an <foreign xml:lang="zh">泰安</foreign>, and entrusted its management to Wang Tan. In the <hi rend="italic">Tomb
+                            inscription for his late wife, née Wen</hi> (<hi rend="italic">Wangshi Wen shi
+                            muzhi ming </hi>
+                        <foreign xml:lang="zh">亡室聞氏墓志銘</foreign>), Wang Tan writes: “In the <hi rend="italic">renxu</hi> year (1562), I came from Jinan <foreign xml:lang="zh">濟南</foreign> to
+                        Tai’an, to monitor the refurbishing of the Dai Shrine. <foreign xml:lang="zh">歲壬戌（嘉靖四十一年，1562），余自濟南來泰安，監葺岱祠。</foreign>”<note>
+                            <ref type="biblio" target="Shiyuji">155</ref>.</note> He was stationed in Tai’an
+                        for five years. In the <hi rend="italic">Preface to Six Poems to Say Farewell to Mount
+                            Tai in the Style of Li Taibai
+                        </hi><!--(N.B. Is the reading "Taibai" considered the "industry standard" rather that "Taibo," as I learned it?  -->[Li
+                        Bai; 701–762] <hi rend="italic">of the Tang dynasty</hi> (<hi rend="italic">Bie Tai
+                            Shan ni Tang Li Taibai liu shou xu </hi>
+                        <foreign xml:lang="zh">别泰山擬唐李太白六首序</foreign>), Wang Tan writes that he stayed at Mount
+                        Tai, for more or less five years. The poem reads:</p>
+                    <quote>
+                        <lg>
+                            <l>Since I came to Mount Tai,</l>
+                            <l>It has been about five years.</l>
+                            <l>Often I climbed Sun Viewing Peak,</l>
+                            <l>And we sat together in the Jianwu
+                                chamber<!-- <foreign xml:lang="zh">肩吾軒</foreign>-->.</l>
+                        </lg>
+                        <lg>
+                            <l>
+                                <foreign xml:lang="zh">自我來泰山，於今忽五年。</foreign>
+                            </l>
+                            <l>
+                                <foreign xml:lang="zh">每登日觀峰，并坐肩吾軒。</foreign>
+                                <note>
+                                    <ref type="biblio" target="Shiyuji">101</ref>.</note>
+                            </l>
+                        </lg>
+                    </quote>
+                    <p>During these years Wang Tan travelled throughout Mount Tai enthusiastically writing
+                        poems and essays.<note>In Wang Tan’s work, the <hi rend="italic">Stone Basin’s
+                                Collected Works</hi>, about 16 poems address Mount Tai. <ref type="biblio" target="Shiyuji">101–102, 125a–b, 132a, 133a, 136a, 142a, 146a,
+                                190b–191a</ref>.</note> He thus fulfills all three criteria mentioned above
+                        for identifying the patron of the <hi rend="italic">Great Learning</hi>. He was active
+                        during the appropriate period, lived in the vicinity of Sutra Stone Valley, and
+                        possessed the requisite social contacts and status.</p>
+                    <p/>
+                    <p>
+                        <anchor xml:id="WangTan_start"/> A second strand of evidence is based on Wang Tan’s
+                        plan to reorganize the stone inscriptions at Mount Tai. He writes in his <hi rend="italic">Account on Climbing Dai</hi> (<hi rend="italic">Deng Dai ji </hi>
+                        <foreign xml:lang="zh">登岱記</foreign>):</p>
+                    <quote>
+                        
+                        <anchor xml:id="WangTanColophon"/>I arrived at Tai’an on the twenty-first day of
+                        the eighth month of the <hi rend="italic">jiwei</hi> year [September 22, 1559],
+                        climbed Dai <foreign xml:lang="zh">岱</foreign> on the ninth day of the ninth
+                        month, . . . composed twelve poems of regulated verses (<hi rend="italic">lüshi </hi>
+                        <foreign xml:lang="zh">律詩</foreign>), engraved them onto stone and installed [the
+                        stones] in the Hui­zhen Temple <foreign xml:lang="zh">會真宫</foreign>.<note xml:id="HuizhenTemple">The Huizhen Temple is located at the southeastern
+                            corner of the old town of Tai’an. It was once called Fenggao Temple <foreign xml:lang="zh">奉高宫</foreign>. When Emperor Zhenzong <foreign xml:lang="zh">真宗</foreign> (r. 997–1022) offered sacrifices to Heaven and resided here,
+                            he changed the Temple’s name to Huizhen. The famous Daoist priest, Zhang
+                            Zhichun <foreign xml:lang="zh">張志純</foreign> (mid-thirteenth century), was for
+                            a time the abbot of the Temple. It burnt down in the Wanli period (1573–1620).
+                            The engravings of Wang Tan’s poems of seven character regulated verses have
+                            been lost.</note> Following the order of the Regional Earl (Provincial
+                        Administration Commissioner) to the Left, the Honorable Zhu of Zhenshan [Zhu Heng
+                        <foreign xml:lang="zh">朱衡</foreign>; 1512–1584], I viewed his newly carved
+                        large characters <hi rend="italic">Sun-Facing Cave</hi> (<hi rend="italic">Chaoyang Dong </hi>
+                        <foreign xml:lang="zh">朝陽洞</foreign>).<note>For an illustration of the engraving,
+                            see <ref type="biblio" target="Yuanmingying2007">3: 976</ref>.</note> I then
+                        wrote two large characters <hi rend="italic">Ancestor Dai</hi> (<hi rend="italic">Dai zong </hi>
+                        <foreign xml:lang="zh">岱宗</foreign>). However, I did not dare to claim
+                        [authorship] myself, but [signed] the name of the Honorable Zhenshan and had it
+                        engraved on the rock cliff behind the Dong Yue Temple (the Upper Temple, Shang
+                        Miao <foreign xml:lang="zh">上廟</foreign>). It is appropriate that the peak of Dai
+                        has these two characters. <foreign xml:lang="zh">余以己未歲八月二十一日（1559年9月22日）至泰安州，九月九日登岱，……得律詩一十二首，鎸石置會真宫。奉左方伯鎮山朱公（朱衡）命，觀新鎸“朝陽洞”大字。余乃書“岱宗”二大字，不敢自居，假鎮山公，鎸東嶽廟（上廟）後石崖，以岱顛宜有此二字。</foreign>
+                    </quote>
+                    <quote>The cliff wall is upright like a screen. On the left is the <hi rend="italic">Inscription for the Record of Mount Tai</hi> (<hi rend="italic">Ji Tai Shan
+                        ming </hi>
+                        <foreign xml:lang="zh">紀泰山銘</foreign>) commissioned by the Tang Emperor Xuanzong
+                        <foreign xml:lang="zh">唐玄宗</foreign> [r. 712–756]. Why not grind it off and
+                        replace it with the chapter <hi rend="italic">Tribute of Yu </hi>
+                        <foreign xml:lang="zh">禹貢</foreign> [from the <hi rend="italic">Book of
+                            Documents</hi>], and carve it deeply into the rock in large characters?
+                        Engraved on the right is the writing of Su Ting <foreign xml:lang="zh">蘇頲</foreign> [670–727].<note>In 720, Su Ting was promoted from Deputy
+                            Minister of the Secretariat (Zhongshu shilang <foreign xml:lang="zh">中書侍郎</foreign>) to Minister of Rites (Libu shangshu <foreign xml:lang="zh">禮部尚書</foreign>). <ref type="biblio" target="Jiutangshu1975">
+                                <hi rend="italic">juan</hi> 8, 181</ref>.</note> It was recently removed
+                        by Lin Tun <foreign xml:lang="zh">林焞</foreign> (first half sixteenth century), who
+                        carved in its place the four large characters “loyal, filial, incorruptible, and
+                        upright (<hi rend="italic">zhong</hi>, <hi rend="italic">xiao</hi>, <hi rend="italic">lian</hi>, <hi rend="italic">jie </hi>
+                        <foreign xml:lang="zh">忠</foreign>、<foreign xml:lang="zh">孝</foreign>、<foreign xml:lang="zh">廉</foreign>、<foreign xml:lang="zh">節</foreign>).” [These four
+                        characters] should be scraped off at once and replaced by the <hi rend="italic">Great Commentary to the Book of Change</hi> (<hi rend="italic">Yi da zhuan </hi>
+                        <foreign xml:lang="zh">易大傳</foreign>). The chapter <hi rend="italic">The Supreme
+                            Ultimate</hi> (<hi rend="italic">Taiji </hi>
+                        <foreign xml:lang="zh">太極</foreign>) contained therein and the <hi rend="italic">Tribute of Yu</hi> would shine brilliantly in each other’s company like the
+                        stars of literature, Kui <foreign xml:lang="zh">奎</foreign> and Bi <foreign xml:lang="zh">璧</foreign>.<note>Two of the Twenty-Eight Mansions (<hi rend="italic">ershiba xiu</hi> 二十八宿). <hi rend="italic">Bi </hi>
+                            <foreign xml:lang="zh">璧</foreign> for <hi rend="italic">bi </hi>
+                            <foreign xml:lang="zh">壁</foreign>.</note> Only thus would it not be in vain
+                        that Heaven created the enormous cliff at the peak of Dai. At the summit there is
+                        a large stele with no inscription; legend has it that it was erected by the First
+                        August Emperor of Qin <foreign xml:lang="zh">秦始皇</foreign> [r. 221–210 BCE]. Why
+                        not engrave on it in large script the five characters “[from Mount Tai] Confucius
+                        perceived all beneath Heaven as small (<hi rend="italic">kongzi xiao tianxia </hi>
+                        <foreign xml:lang="zh">孔子小天下</foreign>)”?<note xml:id="Mengzi_tianxia_en">The
+                            quotation is taken from <hi rend="italic">Mengzi </hi>
+                            <foreign xml:lang="zh">孟子</foreign>, chapter <hi rend="italic">Exploring the
+                                Mind, first part</hi>
+                            <foreign xml:lang="zh">盡心·上</foreign>, <ref type="biblio" target="ShisanjingZhushu2003">2: 2768c</ref>. The full quotation reads:
+                            “When Confucius ascended the Eastern Hill, Lu appeared to him small. When he
+                            ascended Mount Tai, all beneath heaven appeared to him small. <foreign xml:lang="zh">孔子登東山而小魯，登太山而小天下。</foreign>” <ref type="biblio" target="ShisanjingZhushu2003">2768c</ref>. For an English translation, see
+                            <ref type="biblio" target="Legge1895">463</ref>. See also the translation
+                            in <ref type="biblio" target="vanNorden2009">81</ref>.</note>
+                        <foreign xml:lang="zh">其崖壁立若屏障，左爲唐玄宗（712－756年在位）鎸《紀泰山銘》，盍磨去，以《禹貢》一篇大書深鎸之。右鎸唐蘇頲<!--［670－727］-->文，近爲林焞（16世紀上半葉）磨去，鎸“忠孝廉節”四大字，當亟磨去，鎸《易大傳》，《易》有“太極”一章，與《禹貢》奎聯璧映，而天生巨崖於岱顛，爲不虚矣。顛有巨碑無文，相傳爲秦始皇立，盍大書“孔子小天下”五字鎸之？</foreign>
+                        <note>
+                            <ref type="biblio" target="Shiyuji">146b</ref>.</note>
+                    </quote>
+                    <p>In his <hi rend="italic">Speaking about Stones</hi> (<hi rend="italic">Yu shi </hi>
+                        <foreign xml:lang="zh">語石</foreign>), Ye Changchi<foreign xml:lang="zh"> 葉昌熾</foreign>
+                        (1849–1917) discusses the destruction of ancient steles in the Ming dynasty:</p>
+                    <quote>In general, individuals who had passed the official exams, high-minded, but empty
+                        inside, calling themselves defenders of the Way, when encountering steles of the two
+                        clans [the Buddha and Laozi], they destroyed them. This was somewhat of another
+                        misfortune for the steles. <foreign xml:lang="zh">大抵皆科目中人，空腹高心，以衛道自命，遇二氏［指佛道二教］之碑輒毁之，此又碑之一小厄也。</foreign>
+                        <note>
+                            <ref type="biblio" target="Yushi">12019a</ref>.</note>
+                    </quote>
+                    <p>In fact, Wang Tan not only intended to re-carve (replace) the works of the “two clans”
+                        but also the colossal inscriptions from the imperial <hi rend="italic">feng </hi>
+                        <foreign xml:lang="zh">封</foreign> and <hi rend="italic">shan </hi>
+                        <foreign xml:lang="zh">禪</foreign>
+                        sacrifices.<!--(N.B. Although its meaning is perfectly clear, and I don't have an alternative handy, I'm not sure this is a word.)-->
+                        His idea was to purge Mount Tai of inscriptions that tainted his image of a purely
+                        Confucian mountain, dedicated to the master himself and the original texts he had
+                        allegedly authored, compiled, or endorsed.</p>
+                    <p>Wang Tan acted on his plans. One example of his enterprise was his removal of an
+                        inscription by Emperor Zhenzong <foreign xml:lang="zh">宋真宗</foreign> (Zhao Heng
+                            <foreign xml:lang="zh">趙恒</foreign>, 968–1022; r. 997–1022), recorded by Nie Qin
+                            <foreign xml:lang="zh">聶鈫</foreign> (ca. 1715–1796) in his <hi rend="italic">Itinerary of Mount Tai</hi> (<hi rend="italic">Tai Shan dao­li ji </hi>
+                        <foreign xml:lang="zh">泰山道里記</foreign>):</p>
+                    <quote>To the east of the Tang dynasty polished cliff carving is the Song dynasty polished
+                        cliff stele on which Emperor Zhenzong engraved the <hi rend="italic">Inscription on
+                            Meritorious Virtue</hi> (<hi rend="italic">Shu gongde ming </hi>
+                        <foreign xml:lang="zh">述功德銘</foreign>; fig. <ptr target="SongZhenzong_JAC7169_DxO.jpg"/>) . . .. During the Jia­jing reign, Wang Tan from Yin County wrote a colophon in
+                        large characters with the names of Shao Mingqi <foreign xml:lang="zh">邵鳴岐</foreign>
+                        [active in mid-sixteenth century] from Dong’an <foreign xml:lang="zh">東安</foreign> and
+                        others, cutting over [the Song dynasty engraving]. <foreign xml:lang="zh">唐摩崖東爲宋摩崖碑，真宗《述功德銘》摩勒於上。……明嘉靖間鄞人汪坦大書東安邵鳴岐（活動於16世紀中葉）等題名一則，……鑱蓋於上。</foreign>
+                        <note>
+                            <ref type="biblio" target="Taishandaoliji">83–84</ref><!--<ref type="biblio" target="Taishandaoliji_b">50</ref>-->.</note>
+                    </quote>
+                    <p>Sun Xingyan <foreign xml:lang="zh">孫星衍</foreign> (1753–1818) also records a visit by
+                        Wang Tan and his friends leading to the production of the newly inscribed names:</p>
+                    <quote>Shao Mingqi from Dong’an, Qi Zongwen [mid-sixteenth century] from Changli, and Wang
+                        Tan from Yin [County] together ascended to the summit of Mount Tai. On the third day
+                        of new moon of the tenth month in the <hi rend="italic">renxu</hi> year of the
+                        Jia­jing reign [October 30, 1562]. <foreign xml:lang="zh">東安邵鳴岐、昌黎齊宗文（16世紀中葉）、鄞汪坦同登泰山絶頂。明嘉靖壬戌陽月哉生日。</foreign>
+                        <note>
+                            <ref type="biblio" target="Taishanshikeji">14b</ref>.</note>
+                    </quote>
+                    <p>Sun Xingyan, however, records only the names at the beginning and the date at the
+                        end.</p>
+                    <p>It is apparent from investigation of the site itself that more text was carved on the
+                        stone between the names of the Ming dynasty visitors and the date of the inscription.
+                        To the east of the three large characters “De xing yan <foreign xml:lang="zh">德星巖</foreign>” (Cliff of Virtuous Stars) is a long inscription of nine columns,
+                        each with about 15 characters, which read as follows:</p>
+                    <quote>Shao Mingqi from Dong’an, Qi Zongwen from Changli, and [Wang] Tan from [Yin County]
+                        together ascended to the summit of Mount Tai . . . long life . . . heaven . . .
+                        Together we discussed “No place, no form” . . . and . . . above this, there indeed is
+                        . . . of first class. Like the purity of Yi, the office of Yin, the accommodation of
+                        Hui . . . is so. We further together intoned the stanza “When you ascend the Eastern
+                        Mountain, the State of Lu becomes small,” and we sang the ode “How august are we
+                        Zhou!” [<hi rend="bold">JSY 9</hi>] . . . tasted tea and shook [the dust from] our
+                        garments, and hovering we came down. Were we . . . not immortal officials? Such a
+                        spectacular procession cannot go unrecorded. On the day of the new moon (the third
+                        day) of the tenth month in the <hi rend="italic">renxu</hi> year of the Jia­jing reign
+                        [October 30, 1562]. <foreign xml:lang="zh">東安邵鳴岐、昌黎齊宗文、［鄞汪］坦同登/泰山絶頂。□□□□□□□□□□壽□/□□天□□，相與論‘無方無體’，□□□乃/□□此之上實有一等□□□□之□。/若夷之清，尹之任、惠之和，□□□□□/也。又相與誦‘登東山小魯’之章，歌‘於皇/時周’之詩，啜茗振衣，飄飄而來下。□□/者，不以爲仙吏人邪！茲惟勝游，不可以/爲無紀。明嘉靖壬戌陽月哉生日。</foreign>
+                    </quote>
+                    <p>If we compare this fragmentary engraving with the other records, we can be sure that it
+                        was written by Wang Tan. Although the engraving is damaged and difficult to read, the
+                        remaining characters hold the key to the authorship of the text. In this short
+                        inscription of about a hundred characters one can identify the words “No place, no
+                        form <foreign xml:lang="zh">無方無體</foreign>” as a quotation from the <hi rend="italic">Book of Changes</hi>: “Therefore the spirit is bound to no one place, nor the
+                        changes to any one form. <foreign xml:lang="zh">故神無方而易無體。</foreign>”<note>
+                            <ref type="biblio" target="ShisanjingZhushu2003">1: 77c</ref>. Translation after
+                                <ref type="biblio" target="Wilhelm_Baynes1989">296</ref> (modified). See also
+                            the translation in <ref type="biblio" target="Legge1963">39</ref>.</note> The <hi rend="italic">Mengzi</hi> says about Bo Yi <foreign xml:lang="zh">伯夷</foreign>, Yi
+                        Yin <foreign xml:lang="zh">伊尹</foreign> and Liuxia Hui <foreign xml:lang="zh">柳下惠</foreign>: “Po-i (Bo Yi) among the sages was the pure one; I Yin (Yi Yin) was
+                        the one most inclined to take office; Hui of Liû-hsia (Liuxia) was the accommodating
+                        one. <foreign xml:lang="zh">伯夷，聖之清者也；伊尹，聖之任者也；柳下惠，聖之和者也。</foreign>”<note>
+                            <ref type="biblio" target="ShisanjingZhushu2003">2: 2740c–2741a</ref>. Translation
+                            in <ref type="biblio" target="Legge1895">371–372</ref>. See also the translation
+                            in <ref type="biblio" target="vanNorden2009">64</ref>.</note> The inscription also
+                        highlights a saying from the <hi rend="italic">Mengzi</hi>: “When Confucius ascended
+                        the Eastern Mountain, Lu appeared to him small <foreign xml:lang="zh">孔子登東山而小魯</foreign>,”<note>
+                            <ref type="biblio" target="ShisanjingZhushu2003">2: 2768c</ref>. Translation in
+                                <ref type="biblio" target="Legge1895">463</ref>. See also the translation in
+                                <ref type="biblio" target="vanNorden2009">81</ref><!-- when Confucius ascended the Eastern Hill, he made the State of Lu appear small -->.</note>
+                        as well as “How august are we Zhou <foreign xml:lang="zh">於皇時周</foreign>!” from the
+                        ode <hi rend="italic">Pan </hi>
+                        <foreign xml:lang="zh">般</foreign> of the <hi rend="italic">Book of Odes</hi>.</p>
+                  <figure xml:id="Tai_r_08_part_a1.jpg" rend="right">
+                    <head>Detail of <hi rend="italic">Pan</hi> from the <hi rend="italic">Book of
+                      Odes</hi> (<hi rend="bold">JSY 9</hi>). Calligraphy of 1562 attributed to Wang
+                      Tan; photograph taken in 2006</head>
+                    <head xml:lang="zh">傳爲汪坦書於明嘉靖四十一年（1562）《詩經·周頌·般》的局部。2006年拍攝</head>
+                    <graphic url="Tai_r_08_part_a1.jpg"/>
+                  </figure>
+                    <p>These passages interject a strongly Confucian tone among the inscriptions on Mount Tai.
+                        The ode <hi rend="italic">Pan</hi>, engraved in the fall of 1562 in Sutra Stone
+                        Valley, is not signed, but it has long been assumed that this is the work of Wang Tan.
+                        This assumption can be verified by the existence of Wang Tan’s engraving next to the
+                        Cliff of Virtuous Stars.</p>
+                    <p>Shao Mingqi, named in the engraving, courtesy name Zifeng <foreign xml:lang="zh">子鳳</foreign>, came from Dong’an <foreign xml:lang="zh">東安</foreign> in North
+                        Zhili <foreign xml:lang="zh">直隸</foreign> (present Dong’an, Hebei). A Provincial
+                        Graduate of 1540, he was at the time Assistant Prefect (Tongpan <foreign xml:lang="zh">通判</foreign>) in Dongchang Prefecture <foreign xml:lang="zh">東昌府</foreign>.<note>This title is seen in the inscription on the top of the
+                            mountain <hi rend="italic">The Peak surpasses Ten Thousand Mountains </hi>
+                            <foreign xml:lang="zh">首出萬山</foreign>. See <ref type="biblio" target="Yuanmingying2007">5: 1319</ref>.</note>
+                    </p>
+                    <p>Qi Zongwen came from Changli <foreign xml:lang="zh">昌黎</foreign> in North Zhili
+                        (present Changli, Hebei). He was a Tribute Student <foreign xml:lang="zh">歲貢</foreign>
+                        and from 1562 to 1564 acted as Subprefectural Magistrate <foreign xml:lang="zh">知州</foreign> in Tai’an.<note>See <ref type="biblio" target="Taianzhouzhi1671">
+                                <hi rend="italic">juan </hi>2, 14b</ref>.</note> Both were Wang Tan’s
+                        colleagues. The three men ascended Mount Tai together on October 30, 1562, and had the
+                        inscription carved. </p>
+                    <p>Given his advocacy of Confucian precepts, it is likely that Wang Tan carved the <hi rend="italic">Great Learning</hi> above the Buddhist sutra in order to “gain
+                        supremacy over it <foreign xml:lang="zh">以勝之</foreign>.” <anchor xml:id="WangTan_end"/>The identity of the calligrapher also can be deduced from what is known of the son
+                        of Wang Tan, Wang Liyue <foreign xml:lang="zh">汪禮約</foreign> (fl. second half of the
+                        sixteenth century), who was “famous for his poetry and calligraphy <foreign xml:lang="zh">以詩與字名世。</foreign>”<note>
+                            <ref type="biblio" target="Taoyuan_Xiangzhi1">227</ref>.<!--(LL:mention somewhere: his teacher was Feng Fang, who forged the Daxue)-->
+                        </note> His works include the <hi rend="italic">Collection from the Pine Tree Wind
+                            Hall</hi> (<hi rend="italic">Songfeng guan ji </hi>
+                        <foreign xml:lang="zh">松風館集</foreign>) and the <hi rend="italic">Collection from the
+                            Fragrant Rain Studio</hi> (<hi rend="italic">Xiang­yu zhai ji </hi>
+                        <foreign xml:lang="zh">香雨齋集</foreign>).<note>Recorded in <ref type="biblio" target="Qianqingtang_Shumu">658</ref>.</note> According to the <hi rend="italic">Gazetteer of Peach Spring Neighborhood</hi> (<hi rend="italic">Taoyuan Xiangzhi </hi>
+                        <foreign xml:lang="zh">桃源鄉志</foreign>):</p>
+                    <quote>Wang Liyue <foreign xml:lang="zh">汪禮約</foreign>, courtesy name Changwen <foreign xml:lang="zh">長文</foreign>, is the grandson of [Wang] Yu <foreign xml:lang="zh">汪玉</foreign> [1481–1529]. He is well-educated, writes poems, is accomplished in
+                        regular script, seal script, symmetrical clerical script, and is particularly
+                        excellent in cursive script. A day never passes without admirers queuing to visit him.
+                        A servant was in charge as sales agent to sell [his calligraphy] to the guests. He was
+                        famous in his time. Du Zhangji <foreign xml:lang="zh">杜璋吉</foreign> [active 1688–1692]
+                        says: “As I was examining books and documents, I fell upon Mister Changwen’s
+                        characters. I enjoyed his calligraphy in every detail; it is, indeed, equal to that of
+                        the General to the Right (Wang Xizhi <foreign xml:lang="zh">王羲之</foreign>). Now I
+                        place it on my quiet table at the bright window, and I see how the ink shines and
+                        brings color to the desk. <foreign xml:lang="zh">汪禮約，字長文，玉之孫也。博洽能詩，善楷、篆、八分書，草書尤精。踵求者殆無虚日，一僕人專司買辦，以供賓客，名動一時。杜璋吉（活動於1688－1692年）曰：“余檢書牘，適有長文先生字，細玩其書法，真直兼右軍。今置之明窗静几，見墨光掩映，足爲案頭生色。”</foreign>
+                        <note>
+                            <ref type="biblio" target="Taoyuan_Xiangzhi">377</ref>.</note>
+                    </quote>
+                    <p>During the period when the <hi rend="italic">Great Learning</hi> was carved, Wang Liyue
+                        was assisting his father at Tai’an.<note>In the preface to his <hi rend="italic">Nine
+                                Elegies</hi> (<hi rend="italic">Jiu zhang</hi>
+                            <foreign xml:lang="zh">《九章》</foreign>), Wang Tan says: “In the <hi rend="italic">guihai</hi> Year [1563], when the handle of the Dipper pointed at <hi rend="italic">jiwang </hi>
+                            <foreign xml:lang="zh">既望</foreign> (the sixteenth day) of the <hi rend="italic">mengzou</hi>
+                            <foreign xml:lang="zh">孟陬</foreign> (first month of the lunar calendar), the first
+                            son of my son [Wang] Liyue <foreign xml:lang="zh">禮約</foreign> was born to the
+                            south of Mount Tai and to the north of River Wen. <foreign xml:lang="zh">歲在癸亥（1563）斗柄指孟陬月既望，余子禮約始生子在泰山之陽，汶水之上。</foreign>” <ref type="biblio" target="Shiyuji">80a</ref>.</note> The calligraphy almost surely was
+                        written<!--N.B.  Do we really think Wang Liyue wielded hammer and chisels himself?  Here is the recurring probably of making clear what we mean by stating that some one “carved” and inscription.)-->
+                        by him on the rock or on sheets of papers traced by craftsmen and carved on the rock. </p>
+                    <p> A third and final strand of evidence for identifying Wang Tan as the patron of the <hi rend="italic">Great Learning</hi> comes from the fact that he was among the
+                        earliest Ming dynasty scholars to pay attention to Sutra Stone Valley. In the Valley,
+                        two inscriptions are signed by him—the [<hi rend="italic">Poem</hi>] <hi rend="italic">Using the Rhymes of the Secretary in the Grand Secretariat the Honorable Cui
+                            Li’an </hi>
+                        <foreign xml:lang="zh">和中翰立庵崔公</foreign> (<hi rend="bold">JSY 7</hi>),<!--<note><!-\-
+                            <foreign xml:lang="zh">李東辰《丙戌游記》</foreign> -\->
+                            <ref type="biblio" target="LiDongchen1946">22b</ref>, was the first to record and transcribe the inscription.</note>-->
+                        and the <hi rend="italic">Discourse on Literature </hi><!--<hi rend="italic">Wen lun </hi>-->
+                        <foreign xml:lang="zh">文論</foreign> (<hi rend="bold">JSY 10</hi>) composed by his
+                        father Wang Yu. In addition, it is generally thought that Wang Tan commissioned the
+                        carving of the ode <hi rend="italic">Pan</hi> from the <hi rend="italic">Book of Odes </hi>
+                        <foreign xml:lang="zh">《詩經·周頌·般》</foreign>. <anchor xml:id="Qianlong_Taianxianzhi"/><!--Chapter 11, entitled <hi rend="italic">Epigraphy: Ming dynasty</hi> (<hi rend="italic">Jinshi: Ming </hi>
+                        <foreign xml:lang="zh">金石·明</foreign>), in--> The <hi rend="italic">Gazetteer of Tai’an
+                        County</hi><!--(<hi rend="italic">Tai’an xianzhi </hi>
+                        <foreign xml:lang="zh">泰安縣志</foreign>),--> revised by Huang
+                        Qian <foreign xml:lang="zh">黄鈐</foreign><!--(active in the second half of the eighteenth century) -->during the
+                        Qianlong <foreign xml:lang="zh">乾隆</foreign> (1735–1796) reign, states: </p>
+                    <quote>
+                        <anchor xml:id="quotedby"/>Concerning the carving of the ode <hi rend="italic">Pan</hi> from the <hi rend="italic">Book of Odes</hi> . . . in the Ming dynasty
+                        Wan Gong noted: “Recently, someone carved the ‘<hi rend="italic">Great Learning</hi>,
+                        the Scripture of the Sage’ at Stone Sutra Valley” (<hi rend="bold">JSY 15</hi>). It is
+                        now effaced and no longer exists. To the left of the sutra is the entire ode <hi rend="italic">Pan</hi> from the <hi rend="italic">Book of Odes</hi>, in characters
+                        smaller than those of the [<hi rend="italic">Diamond</hi>] sutra. The colophon at the
+                        end reads, “on the sixteenth day of the seventh month in the autumn of the <hi rend="italic">renxu</hi> year [August 15, 1562],” with no indication of the
+                        dynasty nor of a name. Perhaps it was meant to be handed down together with the sutra,
+                        and therefore there is intentionally no calligrapher’s name. However, the <hi rend="italic">Discourse on Literature</hi> by Wang Yu was transcribed by his son
+                        [Wang] Tan, with the colophon “Carved on the first day of the second month of autumn,
+                            <hi rend="italic">renxu</hi> year of the Jia­jing reign [August 30, 1562].” These
+                        two inscriptions were carved within a few days of one another. Both are in regular
+                        script, balanced and solemn as if written by the same person. Certainly, the ode <hi rend="italic">Pan</hi> was also written by [Wang] Tan. <foreign xml:lang="zh">《般頌》詩刻：……按明萬恭記：“近人刻《大學》聖經於經石峪上。”今已漫滅無存。其佛經左有周詩《般頌》一章，較佛經字略小，跋末“壬戌之秋七月既望”，别無朝代名氏，或亦與佛經并垂，故不書名之意。然汪玉文論爲子坦書，題識“嘉靖壬戌仲秋朔勒”，前後相距數日，且二刻俱楷書，端嚴如出一手，傳《般頌》亦爲坦書，想當然矣。</foreign>
+                        <note>
+                            <ref type="biblio" target="Taian_Xianzhi1782_BJ">
+                                <hi rend="italic">juan</hi> 11, 42a–b</ref>.</note>
+                    </quote>
+                    <p>Whatever his reservations about the Buddhist texts carved there, Wang Tan clearly was
+                        fascinated by Sutra Stone Valley. Both the <hi rend="italic">Discourse on
+                            Literature</hi> and the ode <hi rend="italic">Pan</hi> from the <hi rend="italic">Book of Odes</hi> (<hi rend="bold">JSY 9</hi>; fig. <ptr target="Tai_r_08_part_a1.jpg"/>), advanced his goal of asserting the importance of
+                        Confucianism and honoring the Classics. There can be little doubt that he also had the
+                            <hi rend="italic">Great Learning</hi> engraved above the <hi rend="italic">Diamond
+                            Sutra</hi>, in an attempt to outshine the Buddhist text.</p>
+                    
+                    <p>Furthermore, features of the calligraphy support my suggestion that Wang Tan carved the
+                            <hi rend="italic">Great Learning</hi>. Zhao Guolin’s <foreign xml:lang="zh">趙國麟</foreign> (1673–1751) commentary to the poem <hi rend="italic">Sitting in the
+                            Lofty Mountain Flowing Water Pavilion in Sutra Stone Valley and Drinking from the
+                            Mountain Spring</hi> (<hi rend="italic">Jingshi Yu zuo gao­shan liu­shui ting zhuo
+                            shan­quan</hi>
+                        <foreign xml:lang="zh">經石峪坐高山流水亭酌山泉</foreign>) states:</p>
+                    <quote>When, at the age of twenty, I travelled there, I saw the <hi rend="italic">Great
+                            Learning</hi> in regular script; the characters were more than three inches in
+                        size . . .. <foreign xml:lang="zh">余二十時游此，見楷書《大學》，字徑三寸餘……</foreign>
+                        <note>
+                            <ref type="biblio" target="Dailan_Jiaodianjizhu2007">1: <hi rend="italic">juan</hi> 11: 368</ref>.<!--
+                            <foreign xml:lang="zh">《雲月硯軒詩稿》，《泰山叢書》本，曲阜師大圖書館1991年影印本。</foreign>--><!--Here Zhao Guolin states: “When, at the age of twenty, I traveled there, I saw the <hi rend="italic">Great Learning</hi> in regular script; the characters were more than three inches in size and were still legible. Now [at the end of the Kangxi <foreign xml:lang="zh">康熙</foreign> reign (1661–1722), no stroke at all exists! <foreign xml:lang="zh">余二十時游此，見楷書《大學》，字徑三寸餘，尚可讀，今（康熙末）無一畫矣！</foreign>”-->
+                            This contradicts Tang Huan (mentioned above) who claimed to have seen the
+                            engraving during the Qianlong reign. Yet a large number of engravings on Mount Tai
+                            were once covered by earth or stone only to be rediscovered later.
+                            <!--For instance, Sun Xingyan <foreign xml:lang="zh">孫星衍</foreign> (1753–1818) writes in his <hi rend="italic">Record of Stone Inscriptions at Mount Tai</hi> (<hi rend="italic">Tai Shan shike ji </hi>
+                                <foreign xml:lang="zh">泰山石刻記)</foreign>: “The <hi rend="italic">Diamond Sutra</hi> . . . is [located in] Stone Sutra Valley and written in symmetrical clerical script, with each character as large as one peck. . . Today, it is blurred and illegible. <foreign xml:lang="zh">《金剛經》……石經峪八分書，字大如斗，……今漫漶莫辨。</foreign>” <ref type="biblio" target="Taishanshikeji">6</ref>. In fact, today, there still exist more than 1000 characters at the site. -->Thus,
+                            it is possible that the <hi rend="italic">Great Learning</hi> was not visible at
+                            the end of the Kangxi reign but reappeared at the beginning of the Qianlong reign,
+                            owing to the effects of rain and floods. </note>
+                    </quote>
+                    <p>The calligraphy of the <hi rend="italic">Discourse on Literature</hi> is also in
+                        regular script and the size of the characters is three inches each.</p>
+                    <p>If the <hi rend="italic">Great Learning</hi> was sponsored by Wang Tan, why was his
+                        name not appended in a colophon or mentioned by his contemporaries? When Wan Gong
+                        refers to the <hi rend="italic">Great Learning</hi> in his colophon, <hi rend="bold">JSY 15</hi>, he mentions only “someone fond of the extraordinary.”<note>Wan Gong
+                            had a specific link to the text of the <hi rend="italic">Great Learning</hi>. He
+                            said that around 1587 he “recovered from a collection deep in the mountains
+                                <foreign xml:lang="zh">深山藏中得</foreign>” a woodcut print of the <hi rend="italic">Great Learning</hi> of the Later Tang <foreign xml:lang="zh">後唐</foreign> (923–937), dated to
+                            931<!--, the second year of the <hi rend="italic">changxing</hi>
+                            <foreign xml:lang="zh">長興</foreign> era of the Later Tang <foreign xml:lang="zh">後唐</foreign> (923–937)-->.
+                            He recorded this fact in detail in his treatise <hi rend="italic">On the Original
+                                Transmission of the Investigation of Things and Extension of Knowledge </hi>
+                            <foreign xml:lang="zh">格物致知原傳説</foreign>, <ref type="biblio" target="Dongyangziji">no pagination</ref>,
+                            <!--(For an account of the pagination of this article, see <ref type="biblio" target="LiuYong2016">117, note 1</ref>.) For a report about Wan Gong’s example of the <hi rend="italic">Great Learning</hi>, -->see
+                                <ref type="biblio" target="LiuYong2016">116–118</ref>. Although Wan Gong does
+                            not comment on the <hi rend="italic">Great Learning</hi> engraved in the Sutra
+                            Stone Valley, in this text he repeatedly emphasizes the special characteristics of
+                            this version of 931: “Therefore I revealed the <hi rend="italic">changxing</hi>
+                            era version and made it known to honor Zhu [Xi], and to settle the confusions of
+                            the new discourse. <foreign xml:lang="zh">余故長興本表而出之，以尊朱也，亦定今新説者之紛紛也。</foreign>” In
+                            his <hi rend="italic">Lofty Mountain Flowing Water Pavilion Stone Wall
+                                Account</hi> (<hi rend="bold">JSY 15</hi>) of 1572, Wan Gong does not mince
+                            words about the special features of the <hi rend="italic">Great Learning</hi> in
+                            the Valley, but we can assume that the “Sacred Scripture of the <hi rend="italic">Great Learning</hi>” was the version most frequently encountered, and that
+                            was the modern version. It is inconceivable that Wan Gong would not have noticed
+                            if the carving had been the ancient version or another version.</note> Wen
+                        Xiangfeng <foreign xml:lang="zh">文翔鳳</foreign> (1577–1642) writes that “someone wrote
+                        the <hi rend="italic">Great Learning</hi> to subdue [the sutra] <foreign xml:lang="zh">或以《大學》覆之</foreign>.”<note>See <hi rend="bold">JSY 35</hi>.
+                            <!--<ref type="biblio" target="Dengtaishanji">196b</ref>.-->
+                        </note> Zhang Dai<!--<foreign xml:lang="zh">張岱</foreign> (1597–1679) --> only mentions
+                        “a Confucian scholar <foreign xml:lang="zh">儒者</foreign>.”<note>See above, note <ptr type="footnote" target="daizhi406"/>.</note> As the <hi rend="italic">Gazetteer of Tai’an County</hi> by Huang Qian states:</p>
+                    <quote>Perhaps [the <hi rend="italic">Great Learning</hi>] was meant to be handed down
+                        together with the sutra, therefore, there is intentionally no name written. <foreign xml:lang="zh">或亦與佛經并垂，故不書名。</foreign>
+                        <note>
+                            <ref type="biblio" target="Taian_Xianzhi1782_BJ">
+                                <hi rend="italic">juan</hi> 11, 42b</ref>.</note>
+                    </quote>
+                  
+                    <p>According to the logic of this statement, just as the unsigned <hi rend="italic">Diamond Sutra</hi> clearly was intended to endure through the ages, the Confucian
+                        text Wang Tan sponsored, of greater value than any Buddhist scripture and also carved
+                        to endure forever, had no need of a signature or colophon of any kind. Some may point
+                        out that Wang Tan does not mention the carving in his <hi rend="italic">Stone Basin’s
+                            Collected Works</hi>, but this anthology is not in fact a complete collection of
+                        his writings. For example, neither [<hi rend="italic">Poem</hi>] <hi rend="italic">Using the Rhymes of the Secretary in the Grand Secretariat the Honorable Cui
+                            Li’an</hi>, (<hi rend="bold">JSY 7</hi>) in Sutra Stone Valley nor <hi rend="italic">Poems from the Sanyang Retreat</hi> (<hi rend="italic">Sanyang An
+                            shi </hi>
+                        <foreign xml:lang="zh">三陽庵詩</foreign>) recorded in the Daoguang <foreign xml:lang="zh">道光</foreign> reign (1821–1850) edition of the <hi rend="italic">Gazetteer of
+                            Tai’an County</hi>
+                        <note>
+                            <ref type="biblio" target="Taian_Xianzhi1828_BJ_NLC">
+                                <hi rend="italic">juan </hi>11, 24a–b</ref>.</note> are included in this
+                        collection.<!--<?cb?>-->
+                    </p>
+
+
+                    <p>In conclusion, once we consider all available evidence, it is reasonable to conclude
+                        that Wang Tan was the patron of the <hi rend="italic">Great Learning</hi>.<note xml:id="WangyanLinqing">Wanyan Linqing <foreign xml:lang="zh">完顔麟慶</foreign>
+                            (1791–1846) was the first to suggest Wang Tan as the carver of the <hi rend="italic">Great Learning</hi>. In “Rubbing of the Sutra from the Stone
+                            Valley <foreign xml:lang="zh">石峪搨經</foreign>” contained within <hi rend="italic">A
+                                Swan on the Snow: An Illustrated Record of my Preordained Life</hi>
+                            <foreign xml:lang="zh"> 鴻雪因緣圖記</foreign>, he writes: “On the stone is carved the
+                            chapter <hi rend="italic">Classic of the Sage, the Great Learning</hi> by a man
+                            surnamed Wang of the former Ming dynasty. The calligraphy is not good and the
+                            meaning is nothing worthwhile. It runs the real risk of being laughed at by the
+                            mountain spirits. <foreign xml:lang="zh">石上有前明汪姓所刻《大學》聖經一章，字既不佳，義更無取，真不免爲山靈所笑耳。</foreign>” See <ref type="biblio" target="hongxueyinyuantuji"> 1: unpaginated</ref>. Nevertheless, Linqing
+                            ascended to Mount Tai at the end of the Jia­qing reign, while his father Wan­yan
+                            Ting­lu <foreign xml:lang="zh">完顔廷璐</foreign> (1772–1820) was the Prefect of
+                            Tai’an. By this time, the engraving of the <hi rend="italic">Great Learning</hi>
+                            had already disappeard. Thus it was a mystery how he was able to identify Wang Tan
+                            as the carver. Perhaps he confused it with the engraving of the <hi rend="italic">Discourse on Literature</hi> by Wang Yu. Later, Wang Xingqiu <foreign xml:lang="zh">王猩酋</foreign> (1876–1948) reports: “A certain Wang carved the
+                            chapter <hi rend="italic">Classic of the Sage, the Great Learning</hi> above (the
+                                <hi rend="italic">Diamond Sutra</hi>) in order to overshadow it. <foreign xml:lang="zh">明人汪某刻《大學》聖經一章於其上，意在壓制之……</foreign>” <ref type="biblio" target="WangXingqiu1937"> 24</ref>. Jiang Shunan not only suggests that Li
+                            Bang­zhen carved it, but doubts that it was an engraving by Wang Tan: “As for the
+                            engraving of the Classic, it was possibly either the ode <hi rend="italic">Pan</hi> of the <hi rend="italic">Book of Odes</hi> or the engraving of (the
+                          <hi rend="italic">Discourse on Literature</hi> by Wang Yu). <foreign xml:lang="zh">是則刻經之説，或當即汪坦之刻《詩·般》與刻文也（指汪玉《文論》）。</foreign>” <ref type="biblio" target="JiangShunan_youji"> 191</ref>. These are all speculations without
+                            evidence.</note>
+                    </p>
+                  
+                </div>
+                <div>
+                    <head><!--The model for <hi rend="italic">The Great Learning</hi> version engraved at Mount Tai, and-->Debates
+                        of the Zhu and Wang Schools</head>
+                    <p>It has often been suggested that Ming Dynasty intellectuals engraved the <hi rend="italic">Great Learning</hi> in Sutra Stone Valley above the <hi rend="italic">Diamond Sutra</hi> to diminish the importance of Buddhism and
+                        promote Confucianism.<note>
+                            <ref type="biblio" target="Daizhi">406</ref>.</note> In 1574 Li Bangqi <foreign xml:lang="zh">李邦奇</foreign> said: “When looking at the chapter <hi rend="italic">Great Learning</hi>, the text of the stone sutra on the polished cliff is devoid
+                        of literary refinement.<foreign xml:lang="zh"> 睹《大學》之篇，而磨崖石經失其文。</foreign>”<note><!--
+                            <hi rend="italic">Record of the List of Names at the Hongmen Check Point Pavilion</hi> (<hi rend="italic">Hongmen Yandanting timing ji </hi><foreign xml:lang="zh">紅門驗單亭題名記</foreign>) dated 1574 by Li Bangqi <foreign xml:lang="zh">李邦奇</foreign> (active in second half of the sixteenth century). Today the stele is located on the eastern side of the monumental gateway, where Confucius supposedly began his ascent of Mount Tai.-->See
+                                <hi rend="bold">JSY 18</hi>.</note> But was the <hi rend="italic">Great
+                            Learning</hi> engraved in Sutra Stone Valley Zhu Xi’s modern or Wang Yangming’s
+                        ancient text? The article by the Shandong Stone Carving Art Museum and the
+                        Heidelberger Akademie der Wissenschaften mentioned above, was the first to discuss in
+                        depth the carving of the <hi rend="italic">Great Learning</hi> in relation to
+                        philosophical movements of the Ming dynasty.<note>
+                            <ref type="biblio" target="SDSKYS_HAW2009">54–55</ref>. This part of the article
+                            was contributed by Dr. Kao Yumin <foreign xml:lang="zh">高育民</foreign>.</note> A
+                        section of the article focuses on the <hi rend="italic">Discourse on Literature</hi>
+                        by Wang Yu<!--(Wang Rucheng, 1481–1529)-->, transcribed by his son Wang Tan and carved
+                        in 1562 at Sutra Stone Valley (<hi rend="bold">JSY 10</hi>). Wang Yu’s text is a
+                        celebration of works of philosophy and literature based on Confucian teachings. The
+                        presence of the inscribed <hi rend="italic">Discourse</hi> is significant, as Wang Yu,
+                        its author, was an adherent of the Zhu Xi school but also a close friend of Wang
+                        Yangming, with whom he debated principles of Neo-Confucianism.</p>
+                    <p>The nature of their debates, which paralleled much wider discussions among Ming Dynasty
+                        intellectuals, is vividly reflected in a colophon written by Wang Yangming describing
+                        his conversations with Wang Yu about Zhu Xi’s theory of the “investigation of things
+                        and extension of knowledge (<hi rend="italic">ge­wu zhi­zhi </hi>
+                        <foreign xml:lang="zh">格物致知</foreign>).” This idea was an essential component in what
+                        became later known as the Learning of Principle (<hi rend="italic">li­xue </hi>
+                        <foreign xml:lang="zh">理學</foreign>) with Zhu Xi as its advocate. Wang Yu adhered
+                        basically to Zhu Xi’s quest to understand the underlying structural principles (<hi rend="italic">li </hi>
+                        <foreign xml:lang="zh">理</foreign>) of the outer world and also to provide guidelines
+                        for proper conduct. This approach contrasted with Wang Yangming’s inward turn towards
+                        the mind (<hi rend="italic">xin </hi>
+                        <foreign xml:lang="zh">心</foreign>) for moral guidance. Wang contended that an
+                        understanding of good and evil can only be attained by means of innate knowledge (<hi rend="italic">liang­zhi </hi>
+                        <foreign xml:lang="zh">良知</foreign>). Wang Yangming explains in his <hi rend="italic">Written for the ‘Scroll on the Investigation of Things’ by Wang Rucheng</hi> (<hi rend="italic">Shu Wang Rucheng ‘Ge­wu­juan’ </hi>
+                        <foreign xml:lang="zh">書汪汝成《格物卷》</foreign>):</p>
+                    <!--<quote>
+                        <p>-->
+                    <!--The colophon [<hi rend="bold">JSY 10</hi>] takes on the tradition of the Neo-Confucian “School of Universal Principles (Li­xue <foreign xml:lang="zh">理學</foreign>)”, popular in the Song and Ming dynasties. It discusses “literature (<hi rend="italic">wen </hi>
+                            <foreign xml:lang="zh">文</foreign>),” the “way (<hi rend="italic">dao </hi>
+                            <foreign xml:lang="zh">道</foreign>),” and the “power of expression (<hi rend="italic">qi </hi>
+                            <foreign xml:lang="zh">氣</foreign>)” in the style of a modern literary critique.</p>-->
+                    <!--<p>However, what was the purpose of carving such literary criticism in Sutra Stone Valley? Wang Yangming, in his opening to <hi rend="italic">Written for the ‘Scroll on the Investigation of Things’ by Wang Rucheng</hi> (<hi rend="italic">Shu Wang Rucheng ‘Gewu juan’ </hi>
+                            <foreign xml:lang="zh">書汪汝成‘格物卷’</foreign>), records a debate he had with Wang Yu on Zhu Xi’s theory of the “investigation of things and extension of knowledge (<hi rend="italic">gewu zhi­zhi </hi>
+                            <foreign xml:lang="zh">格物致知</foreign>).”<note>
+                                <ref type="biblio" target="SDSKYS_HAW2009">54–55</ref>. This part of the article was contributed by Dr. Kao Yumin <foreign xml:lang="zh">高育民</foreign>.
+                            </note>
+                        </p>
+                    </quote>-->
+                    <!--<p>
+                        Wang Yangming writes:</p>-->
+                    <quote>
+                        <anchor xml:id="WangYangming_WangYu_start"/>Concerning Rucheng’s [Wang Yu’s] theories
+                        on the investigation of things and extension of knowledge (<hi rend="italic">ge­wu
+                            zhi­zhi </hi>
+                        <foreign xml:lang="zh">格物致知</foreign>), on broadening culture and essentializing rites
+                            (<hi rend="italic">bo­wen yue­li </hi>
+                        <foreign xml:lang="zh">博文約禮</foreign>), broad learning and earnest practice (<hi rend="italic">bo­xue du­xing </hi>
+                        <foreign xml:lang="zh">博學篤行</foreign>), consistency, loyalty and reciprocity (<hi rend="italic">yi­guan zhong­shu </hi>
+                        <foreign xml:lang="zh">一貫忠恕</foreign>), I discussed them not only once, but again and
+                        again, five or six times, more than several dozens of times. In response to my words,
+                        Rucheng was at first shocked, rejecting them. Then he doubted them, and then doubted
+                        them even more. Later he understood them a
+                        bit,<!--(N.B.  I'm not quite clear on what this translation of 釋 means.) --> rejoiced
+                        a bit in them, but then doubted them again. Finally, when he visited Jade Spring
+                        (Yuquan <foreign xml:lang="zh">玉泉</foreign>) with me, and we discussed the theories
+                        unceasingly day and night, only then he joyously understood, spontaneously delighted
+                        in and profoundly agreed with [my words]. We no longer knew whether my words were not
+                        Rucheng’s or Rucheng’s words were not mine. Hurrah! It can only be said that Rucheng’s
+                        thoughts are neither identical with nor different from mine. [To write at] the opening
+                        of the scroll was a request by Rucheng, but at that time he still doubted me. Now that
+                        all is understood, I have no more comments. I thus report on what happened and
+                        responded to [his request]. <foreign xml:lang="zh">予於汝成“格物致知”之説、“博文約禮”之説、“博學篤行”之説、“一貫忠恕”之説，蓋不獨一論再論，五六論、數十論不止矣。汝成於吾言，始而駭以拂，既而疑焉，又既而大疑焉，又既而稍釋焉，而稍喜焉，而又疑焉。最後與予游於玉泉，蓋論之連日夜，而始快然以釋，油然以喜，冥然以契。不知予言之非汝成也？不知汝成之言非予言也？於戲！若汝成，可謂不苟同於予，亦非苟异於予者矣。卷首汝成之請，蓋其時尚有疑於予。今既釋然，予可以無言也已。叙其所以而歸之。</foreign>
+                        <note>
+                            <ref type="biblio" target="Wangyangming1992">1: 269</ref>.</note>
+                    </quote>
+                    <p>Although Wang Yangming and Wang Yu “discussed unceasingly day and night,” and Wang Yu
+                        understood Wang Yangming’s ideas during this discussion, he remained doubtful about
+                        Wang Yangming’s arguments.”<note>
+                            <ref type="biblio" target="Yuzhanghua2010">225</ref>.</note> The <hi rend="italic">Epitaph of the Right Assistant Censor-in-chief of the Censorate, the Honorable
+                            Wang Yu</hi> (<hi rend="italic">Du­cha­yuan you qian­du yu­shi Wang gongyu
+                            muzhi</hi>
+                        <foreign xml:lang="zh">都察院右僉都御史汪公玉墓志</foreign>) by Zhang Bang­qi <foreign xml:lang="zh">張邦奇</foreign> (1484–1544) states the following:</p>
+                    <quote>The Honorable [Wang Yu] was a friend of the late Honorable Wang Bo’an [Wang
+                        Yangming]. They were not always of the same mind. The latter tried to persuade the
+                        former by all possible means. But in the end, Wang Yu did not concede. His
+                        self-confidence was unshakable! <foreign xml:lang="zh">公與故王公伯安友，意不能盡同，王百方説之，卒不應，其自信不移如此。</foreign>
+                        <note>
+                            <ref type="biblio" target="Guochaoxianzhenglu">112: 210</ref>.</note>
+                    </quote>
+                    <!--(N.B.  It seems something is missing here  Can some connective issue be added?)-->
+                    <p>In contrast to Wang Yangming’s own account, the <hi rend="italic">Epitaph</hi> presents
+                        Wang Yu as more confident of his own philosophical point of view. Not only did Wang Yu
+                        adhere to Zhu Xi’s teachings, his ancestor, Wang Dayou <foreign xml:lang="zh">汪大猷</foreign> (1120–1200), was a good friend of Zhu Xi and once asked the master
+                        to compose the family record for the Wang family. This family tradition is probably
+                        another reason why Wang Yu was a follower of Zhu Xi’s doctrine.<anchor xml:id="WangYangming_WangYu_end"/>
+                    </p>
+                    <!--(N.B.  I find it a little frustrating not to have a concise summary of what, exactly, were the points of contentions between the Zhu Xi and Wang Yangming school, or between Wang Yangming and Wang Yu. Can this be clarified?  Personally, I've always avoided anything to do with Neo-Confuciamism, having never been able to understand anything about it.)-->
+                    <p>If we examine the inscriptions on Mount Tai carved during this period, we can discern
+                        echoes of the debate between the Zhu and Wang Schools. During the Jia­jing <foreign xml:lang="zh">嘉靖</foreign>, Longqing <foreign xml:lang="zh">隆慶</foreign> and
+                        Wan­li <foreign xml:lang="zh">萬曆</foreign> reigns (1521–1620), the Mount Tai region
+                        was dominated by the teaching of Wang Yangming. In 1566, Wang Dong <foreign xml:lang="zh">王棟</foreign>, a significant follower of Wang Yangming’s so-called
+                        Scholarly Lineage of Taizhou <foreign xml:lang="zh">泰州學派</foreign>, named after its
+                        geographical origins, and a disciple of Wang Yangming’s follower, Wang Gen <foreign xml:lang="zh">王艮</foreign> (1483–1541), became Assistant Instructor <foreign xml:lang="zh">訓導</foreign> of the Prefectural Academy of Tai’an <foreign xml:lang="zh">泰安州學</foreign> and taught at Yang­de Hall <foreign xml:lang="zh">仰德堂</foreign> at Mount Tai. The main innovation of this branch of learning was to
+                        develop Wang Yangming’s metaphysical concept of innate knowledge (<hi rend="italic">liang­zhi </hi>
+                        <foreign xml:lang="zh">良知</foreign>) into a emotive concept (<hi rend="italic">liang­xin </hi>
+                        <foreign xml:lang="zh">良心</foreign>) that is less intellectually loaded and thus more
+                        easily internalized by a larger group of people beyond a small circle of high-minded
+                        scholars. From then on, <hi rend="italic">Learning of the Mind</hi> (<hi rend="italic">xin­xue </hi>
+                        <foreign xml:lang="zh">心學</foreign>) spread throughout the Mount Tai region.<note>
+                            <ref type="biblio" target="YiAnWangxianshengyiji">49a, 107a</ref>; <ref type="biblio" target="Mingruxuean">3: <hi rend="italic">juan</hi> 32, 1</ref>;
+                                <ref type="biblio" target="Taianlishizupu1936">
+                                <hi rend="italic">juan</hi> 12, 8a</ref>.</note> In 1569, Zou Shan <foreign xml:lang="zh">鄒善</foreign> (1521–1600), the son of Zou Dongkuo <foreign xml:lang="zh">鄒東廓</foreign> (1491–1552), a follower of the Wang Yangming School,
+                        became Superintendent of Training <foreign xml:lang="zh">提學</foreign> in Shandong and
+                        refurbished the Yangde Hall. He also built the Yuanxue Academy <foreign xml:lang="zh">願學書院</foreign> at Wang­yu­ling <foreign xml:lang="zh">王遇嶺</foreign> in Changqing
+                        County <foreign xml:lang="zh">長清縣</foreign>. Famous scholars such as Zhang Hou­jue
+                            <foreign xml:lang="zh">張後覺 </foreign>(1503–1580), who continued the school of Wang
+                        Yang­ming, were among the lecturers, and this School prospered in the Mount Tai region.<note>
+                            <ref type="biblio" target="Taianfuzhi">64: <hi rend="italic">juan </hi>26,
+                                35a–37a</ref>; <ref type="biblio" target="ChangqingXianzhi_Kangxi">
+                                <hi rend="italic">juan </hi>12, 101b-103b</ref>.</note> During the Wanli
+                        reign, the famous Confucian scholar of Tai’an, Li Rugui <foreign xml:lang="zh">李汝桂</foreign> (1514–1600),<anchor xml:id="LiRugui"/> established the Yuying
+                        Academy <foreign xml:lang="zh">育英書院</foreign> to promote <hi rend="italic">Learning of
+                            the Mind</hi>. During this time, people honored him as the “leader of Confucianism
+                        between the Bohai Sea and Mount Tai <foreign xml:lang="zh">海岱儒宗</foreign>.”<note>
+                            <ref type="biblio" target="Taishanjishi">321</ref>.
+                            <!--參見《〔康熙〕泰安州志<!-\-·人物志·鄉賢-\->》-->See
+                            also <ref type="biblio" target="Taianzhouzhi1671">
+                                <hi rend="italic">juan </hi>3, 11a–b</ref>. For more information, see <hi rend="bold">JSY
+                            26</hi><!--, p.  <ptr type="infra" target="LiRugui_ZhongHuamin"/>-->.</note><!--(N.B. Again, I ask, which school was which?  I am firmly convinced that very, very few sinologists understand anything about the difference between the two competing schools of Neo-Confucianism.)-->
+                    </p>
+                    <p>In the 1560s, several poems by Wang Yang­ming were commissioned to be carved on steles
+                        in Tai’an, as recorded in the <hi rend="italic">Gazetteer of Tai’an County</hi>: </p>
+                    <quote> Stele with the poem <hi rend="italic">Lofty Mount Tai</hi> (<hi rend="italic">Tai
+                            Shan gao </hi>
+                        <foreign xml:lang="zh">泰山高</foreign>) by Wang Shouren <foreign xml:lang="zh">王守仁</foreign> (Wang Yangming): Written in standard script in the Hongzhi <foreign xml:lang="zh">弘治</foreign> reign (1488–1505), re-carved by Wang Jian <foreign xml:lang="zh">王簡</foreign> [mid-sixteenth century; Associate Administrator of
+                        Qingzhou <!--(Qingzhou tongzhi -->
+                        <foreign xml:lang="zh">青州同知</foreign>, Administrative Commander-in-chief of Tai’an <!--(Quanzhi Tai’an zhoushi -->
+                        <foreign xml:lang="zh">權知泰安州事</foreign> in 1568]. [Now] installed in the Ming­lun Hall
+                            <foreign xml:lang="zh">明倫堂</foreign> of the Confucius Temple. <foreign xml:lang="zh">王守仁“泰山高”詩碑：宏治（弘治，1488－1505）時正書，隆慶二年（1568）王簡（16世紀中葉；青州同知，權知泰安州事）重刻，在文廟明倫堂中。</foreign>
+                        <note>
+                            <ref type="biblio" target="Taian_Xianzhi1782_BJ">
+                                <hi rend="italic">juan </hi>11, 44a</ref>.</note>
+                    </quote>
+                    <p rend="left">The <hi rend="italic">Gazetteer</hi> continues by recording one of the
+                        poems:</p>
+                    <quote>
+                        <p rend="left">The engraved poem <hi rend="italic">Inscribed for the Imperial
+                                Tent-Pitching Ground </hi><!--(<hi rend="italic">Ti yuzhang ping</hi>-->
+                            <foreign xml:lang="zh">題御帳坪</foreign>”<note>The Imperial Tent-Pitching Ground was
+                                north of the Middle Heavenly Gate (Zhongtian Men <foreign xml:lang="zh">中天門</foreign>), above the Bridge of Walking Atop Clouds (Yunbu Qiao
+                                    <foreign xml:lang="zh">雲步橋</foreign>). According to tradition this was the
+                                place where Emperor Zhenzong rested his horse. Hence the name. </note> by Wang
+                            Shouren [Wang Yangming]:</p>
+                        <lg>
+                            <l>Perilously grasping up to clouds and mists, I stand high, gazing into the void. </l>
+                            <l>Broken steles preserve characters from the Han dynasty, old trees infringe the
+                                offerings of the Qin. </l>
+                            <l>The path leads to the border of heaven, placing me within the universe. </l>
+                            <l>My short poem is very sketchy, it just records my traces. </l>
+                        </lg>
+                        <p rend="left">Written in standard script. The stone is at the eastern wall of the
+                            Pavilion of Encircling Verses (Huanyong Ting <foreign xml:lang="zh">環咏亭</foreign>). No date.</p>
+                        <p> </p>
+                        <p>
+                            <foreign xml:lang="zh">王守仁“題御帳坪”詩刻：</foreign>
+                        </p>
+                        <lg>
+                            <l>
+                                <foreign xml:lang="zh">危搆雲烟上，憑高一望空。</foreign>
+                            </l>
+                            <l>
+                                <foreign xml:lang="zh">斷碑存漢字，老樹襲秦封。</foreign>
+                            </l>
+                            <l>
+                                <foreign xml:lang="zh">路入天衢畔，身當宇宙中。</foreign>
+                            </l>
+                            <l>
+                                <foreign xml:lang="zh">短詩殊草草，聊以紀吾踪。</foreign>
+                            </l>
+
+                        </lg>
+                        <p>
+                            <foreign>正書。石在環咏亭東壁。無年號。</foreign>
+                            <note>
+                                <ref type="biblio" target="Taian_Xianzhi1782_BJ">
+                                    <hi rend="italic">juan </hi>12, 27b</ref>. <ref type="biblio" target="Taian_Xianzhi_Minguochongxiu">
+                                    <hi rend="italic">juan </hi>14, 48b</ref>.</note>
+                        </p>
+                    </quote>
+
+                    <p>During the time that the Wang Yangming School prospered in the Mount Tai area, leading
+                        to the carving of the steles introduced above, scholars from the Cheng Brothers and
+                        Zhu Xi schools were resisting Wang’s more introspective turn towards a Learning of the
+                        Mind. They attempted to re-establish the primacy of Zhu Xi’s Learning of Principles.
+                        The engraving of the <hi rend="italic">Maxim of Master Zhu</hi> (<hi rend="italic">Zhu
+                            fu­zi ge­yan </hi>
+                        <foreign xml:lang="zh">朱夫子格言</foreign>) in the Minglun Hall in the Confucius Temple,
+                        lost now, but recorded in the same edition of the <hi rend="italic">Gazetteer of
+                            Tai’an County</hi> documenting the carving of poems by Wang Yangming, is evidence
+                        of this movement, as it culminates in the “quest for a common principle <foreign xml:lang="zh">求同理</foreign>”: </p>
+                    <quote>The <hi rend="italic">Maxim of Master Zhu</hi> from the Song dynasty reads: <lg>
+                            <l>Get rid of all the ordinary and the shallow, but wander within the high and
+                                bright. </l>
+                            <l>Do not behave like a child, but take on the ideals of a great man. </l>
+                            <l>Do not arrange for your own life, but worry about the world. </l>
+                            <l>Do not seek to be known to men, but to be known by heaven. </l>
+                            <l>Do not seek to conform to the same customs, but to conform to the same
+                                principles. </l>
+                        </lg>
+                        <p rend="left">[Written by] Huiweng [Zhu Xi] in the Quanbu
+                            Hall<!--<foreign xml:lang="zh">銓部堂</foreign>-->. Engraved by Zhang Tian­zuo
+                            <!--<foreign xml:lang="zh">張天祚</foreign>--> [second half sixteenth century].
+                            Inserted into the wall of the Ming­lun Hall in the Confucius Temple.</p>
+                        <p> </p>
+                        <p>
+                            <foreign xml:lang="zh">宋《朱夫子格言》文曰： </foreign>
+                        </p>
+                        <lg>
+                            <l>
+                                <foreign xml:lang="zh">脱去凡近，以游高明。 </foreign>
+                            </l>
+                            <l>
+                                <foreign xml:lang="zh">勿爲嬰兒之態，而有大人之志。 </foreign>
+                            </l>
+                            <l>
+                                <foreign xml:lang="zh">勿爲終身之謀，而有天下之慮。 </foreign>
+                            </l>
+                            <l>
+                                <foreign xml:lang="zh">勿求人知，而求天知。 </foreign>
+                            </l>
+                            <l>
+                                <foreign xml:lang="zh">勿求同俗，而求同理。 </foreign>
+                            </l>
+                        </lg>
+                        <p>
+                            <foreign>晦翁於銓部堂，張天祚<!--（活動於16世紀下半葉）-->刻石。嵌文廟明倫堂壁間。</foreign>
+                            <note>
+                                <ref type="biblio" target="Taian_Xianzhi1782_BJ">
+                                    <hi rend="italic">juan </hi>11, 44b</ref>.</note>
+                        </p>
+                    </quote>
+                    <p>In the gazetteer, this poem is preceded by the <hi rend="italic">Stele with a Poem by
+                            Zhang Tianzuo</hi> (<hi rend="italic">Zhang Tianzuo shibei </hi>
+                        <foreign xml:lang="zh">張天祚詩碑</foreign>) and the <hi rend="italic">Record of Setting up
+                            the Sanyang Retreat</hi> (<hi rend="italic">Jianli Sanyang An ji </hi>
+                        <foreign xml:lang="zh">建立三陽庵記</foreign>). The former reads: “In the first year of the
+                        Wanli reign (1573), carved in the Palace of the Green Emperor <foreign xml:lang="zh">青帝宫</foreign> at the peak of Dai (Mount Tai). <foreign xml:lang="zh">萬曆元年（1573）勒岱巔青帝宫中。</foreign>” The latter reads: “Composed by Xiao Daheng <foreign xml:lang="zh">蕭大亨</foreign> (1532–1612), written by Zhang Tianzuo <foreign xml:lang="zh">張天祚</foreign>, in the first year of the Wanli reign, carved in front
+                        of the Sanyang Retreat <foreign xml:lang="zh">三陽庵</foreign> at the foot of Dai (Mount
+                        Tai). <foreign xml:lang="zh">蕭大亨撰，張天祚書，萬曆元年勒岱麓三陽庵前。</foreign>” Therefore, the <hi rend="italic">Maxim of Master Zhu</hi> was carved in the first year of the Wanli
+                        reign. </p>
+                    <p>The inscription “loyal, filial, incorruptible, and upright (<hi rend="italic">zhong</hi>, <hi rend="italic">xiao</hi>, <hi rend="italic">lian</hi>, <hi rend="italic">jie </hi>
+                        <foreign xml:lang="zh">忠</foreign>、<foreign xml:lang="zh">孝</foreign>、<foreign xml:lang="zh">廉</foreign>、<foreign xml:lang="zh">節</foreign>)” on Daguan Peak
+                            <foreign xml:lang="zh">大觀峰</foreign> of Mount Tai, is also related to Zhu Xi’s
+                        School. The <hi rend="italic">Investigation of Mount Tai</hi> (<hi rend="italic">Tai
+                            Shan kao </hi>
+                        <foreign xml:lang="zh">泰山考</foreign>) by Chen Yi <foreign xml:lang="zh">陳沂</foreign>
+                        (1469–1538) reads:</p>
+                    <quote>On a sharply cut cliff, several dozen feet, is the <hi rend="italic">Inscription
+                            for the Record of Mount Tai</hi> from the <hi rend="italic">kaiyuan </hi>
+                        <foreign xml:lang="zh">開元</foreign> era [713–741] of the Tang dynasty [618–907], in
+                        clerical script (<hi rend="italic">lishu </hi>
+                        <foreign xml:lang="zh">隸書</foreign>), four inches in size. The <hi rend="italic">Text
+                            on Ascending (Mount Tai) and Sacrificing to Heaven</hi> (<hi rend="italic">Dengfeng wen </hi>
+                        <foreign xml:lang="zh">登封文</foreign>) from the <hi rend="italic">qian­feng </hi>
+                        <foreign xml:lang="zh">乾封</foreign> era [666–668] was to its right, the characters are
+                        slightly larger than one inch, resembling the <hi rend="italic">Preface to the
+                            Teaching of the Sage</hi> (<hi rend="italic">Shengjiao xu</hi>
+                        <foreign xml:lang="zh">聖教序</foreign>), which was composed in the calligraphy of the
+                        General to the Right [Wang Xizhi]. Recently, a person from Min <foreign xml:lang="zh">閩</foreign> [modern-day Fujian] overwrote it with the four large characters
+                        “loyal, filial, upright, and righteous (<hi rend="italic">zhong</hi>, <hi rend="italic">xiao</hi>, <hi rend="italic">jie</hi>, <hi rend="italic">yi </hi>
+                        <foreign xml:lang="zh">忠</foreign>、<foreign xml:lang="zh">孝</foreign>、<foreign xml:lang="zh">節</foreign>、<foreign xml:lang="zh">義</foreign>),”<note>The original
+                            text reads “incorruptible and upright,” instead of “upright and righteous.”</note>
+                        thereby destroying [it] completely. Whoever sees this feels deeply sad! <foreign xml:lang="zh">斷崖數丈，唐開元（713－741）《紀泰山銘》，隸書，大四寸。乾封年（666－668）《登封文》在其右，字寸許，類《聖教序》集右軍書。爲近時閩人蓋以“忠孝節義”四大書，盡鑱毁，見者痛惜！</foreign>
+                        <note>
+                            <ref type="biblio" target="Youmingshanlu">35b</ref>.</note>
+                    </quote>
+                    <p>The <hi rend="italic">Gazetteer of Mount Tai</hi> of the Jia­jing reign states:</p>
+                    <quote>There are three rock-carvings . . . the first is on the right side of the cliff and
+                        was once engraved with the <hi rend="italic">Hymn on the Sacrifice in the East and
+                            Paying Audience to Heaven</hi> (<hi rend="italic">Dongfeng chaojin song </hi>
+                        <foreign xml:lang="zh">東封朝覲頌</foreign>) composed by Su Ting<!-- [670–727]-->. Each
+                        character was slightly wider than one inch. The calligraphy resembled that of the Jin
+                        dynasty (266–420). Recently, Lin Tun from Min overwrote the text. He destroyed and
+                        ruined it completely by carving four large characters: “loyal, filial, incorruptible,
+                        and upright (<hi rend="italic">zhong</hi>, <hi rend="italic">xiao</hi>, <hi rend="italic">lian</hi>, <hi rend="italic">jie </hi>
+                        <foreign xml:lang="zh">忠</foreign>、<foreign xml:lang="zh">孝</foreign>、<foreign xml:lang="zh">廉</foreign>、<foreign xml:lang="zh">節</foreign>).” <foreign xml:lang="zh">磨崖碑：有三，……一在崖右，刻唐蘇頲撰《東封朝覲頌》，字徑寸餘，書法類晋（266－420）。近閩人林焞以“忠孝廉節”四大字覆刻其上，鑱毁殆盡。</foreign>
+                        <note>
+                            <ref type="biblio" target="Taishanzhi_jz">178</ref>.</note>
+                    </quote>
+                    <p>The word “<hi rend="italic">jin </hi>
+                        <foreign xml:lang="zh">近</foreign> (recently)” demonstrates that the engraving was
+                        made around the time the <hi rend="italic">Gazetteer</hi> was composed; that is, in
+                        the Zhengde <foreign xml:lang="zh">正德</foreign> (1505–1521) or Jia­jing <foreign xml:lang="zh">嘉靖</foreign> (1522–1566) reigns. The four characters—loyal (<hi rend="italic">zhong </hi>
+                        <foreign xml:lang="zh">忠</foreign>), filial (<hi rend="italic">xiao </hi>
+                        <foreign xml:lang="zh">孝</foreign>), incorruptible (<hi rend="italic">lian </hi>
+                        <foreign xml:lang="zh">廉</foreign>), and upright (<hi rend="italic">jie </hi>
+                        <foreign xml:lang="zh">節</foreign>)—appear first in the colophon by Zhu Xi for the
+                        Yuelu Academy <foreign xml:lang="zh">岳麓書院</foreign>:</p>
+                    <quote>Zhu Xi visited from Min. During his visit, he discussed scholarly matters with
+                        Zhang Shi <foreign xml:lang="zh">張栻</foreign> [1133–1180] and lectured at the Yuelu
+                        Academy. Zhu wrote the four large characters “loyal, filial, incorruptible, and
+                        upright” at the lecture hall with his own hand, . . . [the characters] became the
+                        symbol for the origin of Confucian orthodoxy at the Academies. <foreign xml:lang="zh">朱熹自閩專程來訪，與張栻（1133－1180）論學，并在（嶽麓）書院講學。朱還手書“忠孝廉節”四大字於講堂，……成了書院道統源流的象徵。</foreign>
+                        <note>
+                            <ref type="biblio" target="Gaolingyin1987">243</ref>.</note>
+                    </quote>
+                    <p>Lin Tun from Min placed the inscription by Zhu at the peak of Mount Tai, certainly with
+                        the intent to promote the Zhu School. </p>
+                    <p>What was even more peculiar was that a colophon forging Zhu Xi’s writing appeared on
+                        the Confucius Cliff (Kongzi Ya <foreign xml:lang="zh">孔子崖</foreign>) of Mount Tai. The
+                            <hi rend="italic">Short History of Mount
+                        Tai</hi><!--(<hi rend="italic">Tai Shan xiaoshi </hi>
+                        <foreign xml:lang="zh">泰山小史</foreign>--> by Xiao Xie­zhong
+                            <foreign xml:lang="zh">蕭協中 </foreign> (died 1644) records that:</p>
+                    <quote>At the Confucius Cliff Temple <!--(Kongzi Ya Miao -->
+                        <foreign xml:lang="zh">孔子崖廟</foreign> . . . are traces of Zhu Huiweng <foreign xml:lang="zh">朱晦翁</foreign> [Zhu Xi] on the rock.<note>
+                            <ref type="biblio" target="xinketaishanxiaoshi">79</ref>.</note>
+                    </quote>
+                    <p>Sun Xingyan <foreign xml:lang="zh">孫星衍</foreign> (1753–1818), in his <hi rend="italic">Record of Stone Inscriptions at Mount
+                        Tai</hi><!--(<hi rend="italic">Tai Shan shike ji </hi><foreign xml:lang="zh">泰山石刻記)</foreign>-->
+                        refers to this carving as the “colophon by Master Zhu <foreign xml:lang="zh">朱子題名</foreign>.”<note>
+                            <ref type="biblio" target="Taishanshikeji">7</ref>.</note> During the lifetime of
+                        Zhu Xi, the Song <foreign xml:lang="zh">宋</foreign> and the Jurchen Jin <foreign xml:lang="zh">金</foreign> were pitted against one another. The region of Mount Tai
+                        was controlled by the Jurchen, hence Zhu certainly could not have penetrated the
+                        enemy’s territory and engraved the colophon. Therefore, the colophon must be a forgery
+                        created during the Ming dynasty, which utilized the sacred region of Confucius Cliff
+                        on Mount Tai to demonstrate the high status of Zhu Xi in the Confucian tradition. The
+                        selection of the version of the <hi rend="italic">Great Learning</hi> to be carved in
+                        Sutra Stone Valley must have been one result of the debate between the two Schools.
+                        The complexities of these interactions merit further study. <anchor xml:id="ZY_GreatLearning_end"/>
+                    </p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

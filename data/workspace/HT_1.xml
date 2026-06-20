@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HT_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">海檀寺碑陽《觀世音經》</title>
+                <title xml:lang="en">Sutra on the Perceiver of the World’s Sounds on the Front Side of the Haitan Monastery Stele</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>HT（摩崖原石）</repository>
+                        <idno type="inventory">HT_1</idno>
+                        <idno type="EDEp">HT_1</idno>
+                        <idno type="jinshi">sutra-000491</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Sutra on the Perceiver of the World’s Sounds on the Front Side of the Haitan Monastery Stele</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="90"/>
+                                        <height quantity="140"/>
+                                    </dimensions>
+                                </support>
+                                <condition>差 / poor</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0560" when-custom="武成:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-haitanmonasterystele"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>Rubbing of HT 1 in the Shandong Stone Carving Art Museum in Jinan; photograph taken in 2007.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">174-175</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">161</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">1-28-21218</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">1-26-19549</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">2-12-9340</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">179, 182</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4, 11, 35</citedRange></bibl>
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">174-176, 178</citedRange></bibl>
+                        <bibl><ref target="#ZhongChonglin2006"/><citedRange unit="page">298</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">160-162, 191</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="HT_1_rub_JN_GS_total_DSC3951.JPG">Rubbing of HT 1</ref></bibl>
+                        <bibl><ref target="HT_r_1_DSC_0049.JPG">Front side of the Haitan Monastery stele. Photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HT_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>
+<lb n="T09n0262_0056c03"/><supplied reason="lost">尒</supplied>時，<persName>无盡意菩薩</persName>即從座起，偏袒右肩，合
+<lb n="T09n0262_0056c04"/>掌<supplied reason="lost">向</supplied><persName>佛</persName>，<supplied reason="lost">而</supplied>作<supplied reason="lost">是言：“ 世尊 ！觀世音菩薩，以何</supplied>
+<lb n="T09n0262_0056c05"/>因<supplied reason="lost">緣名觀</supplied>世音？” <persName>佛</persName>告<persName>无盡意菩薩</persName>：“<supplied reason="lost">善</supplied>男<supplied reason="lost">子！若有无</supplied>
+<lb n="2"/><supplied reason="lost">量百</supplied>千万億<g rend="variant">衆</g>生受諸苦<g rend="variant">惱</g>，聞是
+<lb n="T09n0262_0056c07"/><persName>觀世音菩薩</persName>，一心稱名，<supplied reason="lost">觀世音菩薩 即時觀其音</supplied>聲，皆淂解<supplied reason="lost">脫</supplied>。若有持是<persName>觀世音菩薩</persName>
+<lb n="T09n0262_0056c09"/><supplied reason="lost">名者，設</supplied>入
+<lb n="3"/><supplied reason="lost">大火，火不</supplied><g rend="variant">能</g>燒，由是菩<g rend="variant">薩</g>威神
+<lb n="T09n0262_0056c10"/>力故。若為大水<g>所</g>漂，稱其名号，<supplied reason="lost">即淂淺處。若有百</supplied>千万億<g rend="variant">衆</g>生，<supplied reason="lost">為</supplied>求<supplied reason="lost">金</supplied>、銀、<supplied reason="lost">琉</supplied>離、車
+<lb n="T09n0262_0056c12"/>磲、馬 <supplied reason="lost">瑙、珊瑚、虎</supplied>珀、<supplied reason="lost">真</supplied>
+<lb n="4"/><supplied reason="lost">珠等寶，入</supplied>扵大<supplied reason="lost">海，假使</supplied>黑風吹其<supplied reason="lost">船</supplied>舫，<supplied reason="lost">飄</supplied>堕羅剎鬼國，其中若
+<lb n="T09n0262_0056c14"/>有乃<supplied reason="lost">至一人，稱</supplied><persName>觀世 音 菩 薩</persName>名者，是諸人
+<lb n="T09n0262_0056c15"/><supplied reason="lost">等皆淂</supplied>解<supplied reason="lost">脫羅剎之難。以是因</supplied>
+<lb n="5"/><supplied reason="lost">緣，名觀</supplied>世
+<lb n="T09n0262_0056c16"/>音。若<supplied reason="lost">復</supplied>有人<supplied reason="lost">臨當</supplied>被害，稱<persName>觀世音菩薩</persName>
+<lb n="T09n0262_0056c17"/>名者，佊<supplied reason="lost">所執刀杖，</supplied>尋段段壞，而淂解脫。<supplied reason="lost">若</supplied>
+<lb n="T09n0262_0056c18"/>三千<supplied reason="lost">大千</supplied>國<supplied reason="lost">圡，</supplied>滿中<supplied reason="lost">夜</supplied>叉、羅<supplied reason="lost">剎</supplied>，欲<supplied reason="lost">來惱</supplied>
+<lb n="6"/><supplied reason="lost">人</supplied>，
+<lb n="T09n0262_0056c19"/>聞<supplied reason="lost">其稱</supplied><persName>觀世音菩薩</persName>名者，<supplied reason="lost">是諸</supplied>惡<supplied reason="lost">鬼，尚不</supplied>
+<lb n="T09n0262_0056c20"/><g rend="variant">能</g>以惡眼視<supplied reason="lost">之，況</supplied><g rend="standard">復</g><supplied reason="lost">加</supplied>害。<supplied reason="lost">設</supplied><g rend="standard">復</g>有人，
+<lb n="T09n0262_0056c21"/>若<supplied reason="lost">有</supplied>罪、若无罪，<supplied reason="lost">杻械、</supplied>枷 <supplied reason="lost">鎖檢繫其身，稱 觀世音菩 薩名</supplied>者，皆悉<supplied reason="lost">斷壞，即淂</supplied>解脫。<supplied reason="lost">若三千</supplied>大千國圡，滿中<unclear>怨</unclear><unclear>冤</unclear>賊，有一商<supplied reason="lost">主，將諸商人，齎</supplied>持重寶經<supplied reason="lost">過嶮</supplied>路，<supplied reason="lost">其中一人作是唱言：‘諸善男子！勿</supplied>
+<lb n="8"/>淂<supplied reason="lost">恐怖，汝</supplied>等<supplied reason="lost">應當一心稱</supplied>
+<lb n="T09n0262_0056c26"/><persName>觀世音菩薩</persName><supplied reason="lost">名号。是</supplied>菩<g rend="variant">薩</g><g rend="variant">能</g>以无畏施<supplied reason="lost">扵衆</supplied>生，<supplied reason="lost">汝</supplied>等若稱名<supplied reason="lost">者，扵此</supplied><unclear>怨</unclear><unclear>冤</unclear>賊<supplied reason="lost">當淂解脫。’衆商人聞，俱發聲言：</supplied><supplied reason="lost">‘南</supplied>
+<lb n="9"/>无<persName>觀世音菩薩</persName>。’
+<lb n="T09n0262_0056c29"/>稱其名<supplied reason="lost">故，即淂解脫。</supplied><persName>无盡意</persName>！<persName>觀世音菩薩 摩訶薩</persName>，威<supplied reason="lost">神</supplied>之力，巍巍<supplied reason="lost">如是</supplied>。若<supplied reason="lost">有</supplied><g rend="variant">衆</g>生<supplied reason="lost">多扵婬</supplied>欲，常念<supplied reason="lost">恭敬觀世音菩薩</supplied>，
+<lb n="10"/><supplied reason="lost">便</supplied>淂<supplied reason="lost">離欲。若多瞋恚，常念恭敬觀世音菩薩，便淂離瞋。若多愚癡，</supplied>常<supplied reason="lost">念</supplied>恭<supplied reason="lost">敬</supplied><persName>觀世音菩薩</persName>，<supplied reason="lost">便淂離癡</supplied>。<persName>无盡意</persName>！<supplied reason="lost">觀世音菩薩 有</supplied>如<supplied reason="lost">是等</supplied>
+<lb n="T09n0262_0057a06"/>大
+<lb n="11"/><supplied reason="lost">威神力，多所饒益，是故衆生常應</supplied>心念。
+<lb n="T09n0262_0057a07"/>若有女人，設欲求男，礼拜供養<persName>觀世音菩 薩</persName>，便生福<supplied reason="lost">德智</supplied>慧<supplied reason="lost">之男，設欲</supplied>求女，<supplied reason="lost">便生端正</supplied>有相
+<lb n="12"/><supplied reason="lost">之女，宿 殖 植 德本，衆人愛敬。无盡意！ 觀世音菩薩</supplied>有如是力，若有<g rend="variant">衆</g>生，恭敬
+<lb n="T09n0262_0057a11"/>礼拜<persName>觀世音菩薩</persName>，<supplied reason="lost">福不唐</supplied>捐，<supplied reason="lost">是故衆生皆應受</supplied>持<persName>觀世音菩 薩</persName>名号。<supplied reason="lost">无盡意！若有人受持六十二億</supplied>恒河沙<supplied reason="lost">菩</supplied><g rend="variant">薩</g>名字，<g rend="standard">復</g><supplied reason="lost">盡形供</supplied>
+<lb n="T09n0262_0057a14"/>養飲食、<supplied reason="lost">衣</supplied>服、臥具、<supplied reason="lost">醫藥，扵</supplied>汝意<supplied reason="lost">云何</supplied>？是
+<lb n="T09n0262_0057a15"/>善男子、<supplied reason="lost">善女</supplied>人，<supplied reason="lost">功德多</supplied>不？”
+<lb n="14"/><persName>无盡意</persName><supplied reason="lost">言：“甚多</supplied>，<persName>世尊</persName>！”<persName>佛</persName>言：“<supplied reason="lost">若</supplied><supplied reason="lost">有人受持</supplied><persName>觀世音菩薩</persName>名号，
+<lb n="T09n0262_0057a17"/>乃至<supplied reason="lost">一時礼</supplied>拜、供養，是二人福，<supplied reason="lost">正等无異，</supplied>。扵
+<lb n="T09n0262_0057a18"/>百千万<supplied reason="lost">億劫不可窮盡。无盡意！受</supplied>持<persName>觀世音菩薩</persName><supplied reason="lost">名</supplied>号，<supplied reason="lost">淂如</supplied>是<supplied reason="lost">无量无邊</supplied>福<supplied reason="lost">德</supplied>之利。”
+<lb n="T09n0262_0057a20"/><supplied reason="lost">无盡意菩薩白佛</supplied>言：“<persName>世尊</persName>！<persName>觀世音菩薩</persName>，云
+<lb n="T09n0262_0057a21"/>何逰<supplied reason="lost">此</supplied><supplied reason="lost">娑</supplied>婆世<supplied reason="lost">界</supplied>？云何而<supplied reason="lost">為衆生說</supplied>法？
+<lb n="16"/>方
+<lb n="T09n0262_0057a22"/>便之力，其事云何？”<persName>佛</persName><supplied reason="lost">告</supplied><persName>无盡意菩薩</persName>：“善男
+<lb n="T09n0262_0057a23"/>子！若有國<supplied reason="lost">圡衆</supplied>生，<supplied reason="lost">應以</supplied>佛身淂度者，<persName>觀世音菩薩</persName><supplied reason="lost">即現</supplied>佛<supplied reason="lost">身</supplied>而<supplied reason="lost">為說法；應以</supplied><persName>辟支佛</persName>
+<lb n="T09n0262_0057a25"/>身淂
+<lb n="17"/><supplied reason="lost">度</supplied>者，即現辟<supplied reason="lost">支佛身</supplied>而為說法；<supplied reason="lost">應以聲</supplied>聞身淂度者，即<supplied reason="lost">現聲聞身而為說</supplied>法；
+<lb n="T09n0262_0057a27"/><supplied reason="lost">應以</supplied><supplied reason="lost">梵</supplied>王身淂度者，<supplied reason="lost">即</supplied>現<supplied reason="lost">梵</supplied>王身<supplied reason="lost">而為</supplied>說
+<lb n="T09n0262_0057a28"/>法；應<supplied reason="lost">以</supplied><persName>帝釋</persName>身
+<lb n="18"/>淂度者，即現<supplied reason="lost">帝釋</supplied>身而
+<lb n="T09n0262_0057a29"/>為<supplied reason="lost">說法；應以</supplied>自在<g rend="variant">天</g>身淂<supplied reason="lost">度者，即現自在天身而</supplied>為說法；應以大<supplied reason="lost">自</supplied>在天身<supplied reason="lost">淂度</supplied>
+<lb n="T09n0262_0057b02"/>者，<supplied reason="lost">即</supplied>現大<supplied reason="lost">自在</supplied>天身而為說
+<lb n="19"/><supplied reason="lost">法；應以</supplied>天大
+<lb n="T09n0262_0057b03"/>將軍身<supplied reason="lost">淂度者，即現</supplied>天大<supplied reason="lost">將</supplied>軍身而<supplied reason="lost">為說法；應以 毘沙門</supplied>身<supplied reason="lost">淂</supplied>度者，即現<persName>毘沙門</persName>
+<lb n="T09n0262_0057b05"/>身而<supplied reason="lost">為說</supplied>法；<supplied reason="lost">應以</supplied><supplied reason="lost">小</supplied>王身<supplied reason="lost">淂度</supplied>者，即現
+<lb n="20"/><supplied reason="lost">小</supplied>
+<lb n="T09n0262_0057b06"/>王<supplied reason="lost">身</supplied>而<supplied reason="lost">為說</supplied>法；<supplied reason="lost">應以</supplied>長者身<supplied reason="lost">淂度</supplied>者，即
+<lb n="T09n0262_0057b07"/>現<supplied reason="lost">長者身而為說法；應以居士身</supplied>淂度者，
+<lb n="T09n0262_0057b08"/><supplied reason="lost">即現</supplied>居士身而<supplied reason="lost">為說</supplied>法；<supplied reason="lost">應以宰</supplied>官身<supplied reason="lost">淂度</supplied>
+<lb n="T09n0262_0057b09"/>者，即現
+<lb n="21"/><supplied reason="lost">宰官</supplied>身而為<supplied reason="lost">說</supplied>法；<supplied reason="lost">應以婆羅門</supplied>身
+<lb n="T09n0262_0057b10"/><supplied reason="lost">淂</supplied>度者，<supplied reason="lost">即</supplied>現<supplied reason="lost">婆羅門身而為說法；應以比丘、比</supplied>丘尼、優婆塞、優<supplied reason="lost">婆夷身淂度者，即</supplied>現<supplied reason="lost">比丘、比丘尼</supplied>、優
+<lb n="22"/><supplied reason="lost">婆塞、優婆夷</supplied>身<supplied reason="lost">而為說法；應以長者、居士、宰官、婆羅門婦女身淂度者，即現</supplied>婦女身而<supplied reason="lost">為說法；應以</supplied>童男、 <supplied reason="lost">童</supplied>女身淂
+<lb n="T09n0262_0057b15"/>度<supplied reason="lost">者</supplied>，即<supplied reason="lost">現童男、童</supplied>
+<lb n="23"/><supplied reason="lost">女身而為說</supplied>法；<supplied reason="lost">應以 天、龍、夜叉、乾闥婆、阿修羅、迦樓羅、緊那羅、摩睺羅伽、</supplied><supplied reason="lost">人、</supplied>非人<supplied reason="lost">等身淂</supplied>度者，<supplied reason="lost">即皆現之而為說</supplied>
+<lb n="T09n0262_0057b18"/>法；<supplied reason="lost">應以 執金剛 身 神 淂</supplied>
+<lb n="24"/><supplied reason="lost">度者</supplied>，即<supplied reason="lost">現 執金剛 身 神 而為說法。无盡意！是觀世 音 菩薩成就如是功德，以種種</supplied>形逰諸<supplied reason="lost">國</supplied>圡，<supplied reason="lost">度脫衆</supplied>
+<lb n="T09n0262_0057b21"/>生，<supplied reason="lost">是故汝等，應當一心供養</supplied><persName>觀世音 菩 薩</persName>。
+<lb n="T09n0262_0057b22"/>是<persName>觀世音菩薩摩訶薩，</persName><supplied reason="lost">扵怖畏急難之中能施无畏</supplied>，是<supplied reason="lost">故</supplied>此<supplied reason="lost">娑婆世</supplied>界，皆号之<supplied reason="lost">為 施无畏者</supplied>。”尒時<persName>无盡意菩薩</persName>白<supplied reason="lost">佛言</supplied>：“<persName>世尊</persName>！我<supplied reason="lost">今</supplied>
+<lb n="26"/>供
+<lb n="T09n0262_0057b25"/><supplied reason="lost">養</supplied><persName>觀世音菩 薩</persName>。”<supplied reason="lost">即</supplied>解<supplied reason="lost">頸衆</supplied>寶<supplied reason="lost">珠</supplied>、瓔珞，<supplied reason="lost">價直</supplied>
+<lb n="T09n0262_0057b26"/>百<supplied reason="lost">千兩</supplied>金，<supplied reason="lost">而以</supplied>與之，<supplied reason="lost">作是言：</supplied>「“<supplied reason="lost">仁</supplied>者！<supplied reason="lost">受此</supplied>
+<lb n="T09n0262_0057b27"/>法<supplied reason="lost">施珍寶瓔</supplied>珞。”時<persName>觀世音菩薩</persName><supplied reason="lost">不肯受之。</supplied><persName>无 盡意</persName>
+<lb n="27"/><g rend="standard">復</g><supplied reason="lost">白</supplied><persName>觀世音菩薩</persName><supplied reason="lost">言</supplied>：“<persName>仁者</persName>！愍<supplied reason="lost">我等</supplied>故，
+<lb n="T09n0262_0057b29"/>受此<supplied reason="lost">瓔</supplied>珞。”
+<lb n="T09n0262_0057c01"/><supplied reason="lost">尒</supplied>時，<persName>佛</persName><supplied reason="lost">告</supplied><persName>觀世音菩薩</persName>：<supplied reason="lost">“當愍此</supplied><persName>无盡意菩薩</persName>
+<lb n="T09n0262_0057c02"/><supplied reason="lost">及四衆，天、龍、夜叉、乾闥婆、阿修羅、迦樓羅</supplied>、
+<lb n="28"/><supplied reason="lost">緊那羅、摩</supplied>睺<supplied reason="lost">羅伽</supplied>、人、<supplied reason="lost">非</supplied>人<supplied reason="lost">等故，受是</supplied>瓔<supplied reason="lost">珞。”即</supplied>時<persName>觀 世音菩薩</persName><supplied reason="lost">愍</supplied>諸<supplied reason="lost">四衆，及</supplied>扵天、龍、人、非<supplied reason="lost">人等</supplied>，受
+<lb n="T09n0262_0057c05"/><supplied reason="lost">其瓔珞，分作二分，一分奉 釋迦牟尼佛</supplied>，
+<lb n="29"/><supplied reason="lost">一分奉多寶佛塔。</supplied>“<persName>无盡意</persName>！<persName>觀世音菩薩</persName><supplied reason="lost">有如是自在</supplied>神<supplied reason="lost">力</supplied>，逰於娑<supplied reason="lost">婆世界</supplied>。”
+<lb n="T09n0262_0058b03"/>尒時，<supplied reason="lost">持地菩薩</supplied>即<supplied reason="lost">從座起，前白佛言：“ 世尊 ！若有衆生，聞是</supplied>
+<lb n="30"/><supplied reason="lost">〈觀世音菩</supplied><g rend="variant">薩</g>品〉自在<supplied reason="lost">之業</supplied>，普
+<lb n="T09n0262_0058b05"/>門示現<supplied reason="lost">神通力</supplied>者，<supplied reason="lost">當知是人</supplied>功德不<supplied reason="lost">少。”佛 說是</supplied>〈普門<supplied reason="lost">品〉時，衆中八萬四千衆生，皆發 无等等 阿耨多羅三藐三菩提心</supplied>。
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="R1 LF"/><rdg wit="T_Taisho">復</rdg></app>
+<app><lem wit="R1 LF">尒時</lem><rdg wit="T_Taisho"/></app>
+<app><lem/><rdg wit="T_Taisho">當</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>At that time the bodhisattva Inexhaustible Intent immediately rose from his seat, bared his right shoulder, pressed his palms together and, facing the Buddha, spoke these words: &quot;World Honored One, this Bodhisattva Perceiver of the World’s Sounds— why is he called Perceiver of the World’s Sounds?&quot;</p>
+                <p>The Buddha said to Bodhisattva Inexhaustible Intent: &quot;Good man, suppose there are immeasurable hundreds, thousands, ten thousands, millions of living beings who are undergoing various trials and suffering. If they hear of this Bodhisattva Perceiver of the World’s Sounds and single-mindedly call his name, then at once he will perceive the sound of their voices and they will all gain deliverance from their trials.</p>
+                <p>If someone, holding fast to the name of bodhisattva perceiver of the world’s sounds, should enter a great fire, the fire could not burn him. This would come about because of this bodhisattva’s authority and supernatural power. If one were washed away by a great flood and call upon his name, one would immediately find himself in a shallow place.</p>
+                <p>&quot;Suppose there were a hundred, a thousand, ten thousand, a million living beings who, seeking for gold, silver, lapis lazuli, seashell, agate, coral, amber, pearls, and other treasures, set out on the great sea. and suppose a fierce wind should blow their ship off course and it drifted to the land of rakshasas demons. If among those people there is even just one who calls the name of Bodhisattva Perceiver of the World’s sounds, then all those people will be delivered from their troubles with the rakshasas. This is why he is called Perceiver of the World’s Sounds.</p>
+                <p>&quot;If a person who faces imminent threat of attack should call the name of Bodhisattva Perceiver of the World’s sounds, then the swords and staves wielded by his attackers would instantly shatter into so many pieces and he would be delivered. Thought enough yakshas and rakshasas to fill all the thousand-million-fold world should try to come and torment a person, if they hear him calling the name of Bodhisattva Perceiver of the World’s Sounds, then these evil demons will not even be able to look at him with their evil eyes, much less do him harm.</p>
+                <p>&quot;Suppose, in a place filled with all the evil-hearted bandits of the thousand-million-fold world, there is a merchant leader who is guiding a band of merchants carrying valuable treasures over a steep and dangerous road, and that one man shouts out these words: ‘Good men, do not be afraid! You must single-mindedly call on the name of Bodhisattva Perceiver of the World’s Sounds. This bodhisattva can grant fearlessness to living beings. If you call his name, you will be delivered from these evil-hearted bandits!’</p>
+                <p>When the band if merchants hear this, they all together raise their voices, saying, ‘Hail to the Bodhisattva Perceiver of the World’s Sounds!’ And because they call his name, they are at once able to gain deliverance. Inexhaustible Intent, the authority and supernatural power of the Bodhisattva and mahasattva Perceiver of the World’s Sounds are as mighty as this!</p>
+                <p>&quot;If there should be living beings beset by numerous lusts and cravings, let them think with constant reverence of Bodhisattva Perceiver of the World’s Sounds and then they can shed their desires. If they have great wrath and ire, let them think with constant reverence of Bodhisattva Perceiver of the World’s Sounds and then they can shed their ire. If they have great ignorance and stupidity, let them think with constant reverence of Bodhisattva Perceiver of the World’s Sounds and they can rid themselves of stupidity.</p>
+                <p>&quot;Inexhaustible Intent, the Bodhisattva Perceiver of the World’s Sounds possesses great authority and supernatural powers, as I have described, and can confer many benefits. For this reason, living beings should constantly keep the thought of him in mind. &quot;If a woman wishes to give birth to a male child, she should offer obeisance and alms to Bodhisattva Perceiver of the World’s Sounds and then she will bear a son blessed with merit, virtue, and wisdom. And if she wishes to bear a daughter, she will bear one with all the marks of comeliness, one who in the past planted the roots of virtue and is loved and respected by many persons.</p>
+                <p>&quot;Inexhaustible Intent, the Bodhisattva Perceiver of the World’s Sounds has power to do all this. If there are living beings who pay respect and obeisance to Bodhisattva Perceiver of the World’s Sounds, their good fortune will not be fleeting or vain. Therefore living beings should all accept and uphold the name of Bodhisattva Perceiver of the World’s Sounds. &quot;Inexhaustible Intent, suppose there is a person who accepts and upholds the names of as many bodhisattvas as there are sands in sixty-two million Ganges, and for as long as his present body lasts, he offers them alms in the form of food and drink, clothing, bedding and medicines. What is your opinion? Would this good man or good woman gain many benefits or would he not?&quot; Inexhaustible Intent replied, &quot;They would be very many, World-Honored One.&quot;</p>
+                <p>The Buddha said: &quot;Suppose also that there is a person who accepts and upholds the name of Bodhisattva Perceiver of the World’s Sounds and even just once offers him obeisance and alms. The good fortune pained by these two persons would be exactly equal and without difference. For a hundred, a thousand, ten thousand, a million kalpas it would never be exhausted or run out. Inexhaustible Intent, if one accepts and upholds the name of Bodhisattva Perceiver of the World’s Sounds, he will gain the benefit of merit and virtue that is as immeasurable and boundless as this!&quot; Bodhisattva Inexhaustible Intent said to the Buddha, &quot;World-Honored One, Bodhisattva Perceiver of the World’s Sounds -- how does he come and go in this saha world? How does he preach the Law for the sake of living beings? How does the power of expedient means apply in this case?&quot;</p>
+                <p>The Buddha said to Bodhisattva Inexhaustible Intent: &quot;Good man, if there are living beings in the land who need someone in the body of a Buddha in order to be saved, Bodhisattva Perceiver of the World’s Sounds immediately manifests himself in a Buddha body and preaches the Law for them. If they need someone in a pratyekabuddha’s body in order to be saved, immediately he manifests a pratyekabuddha’s body and preaches the Law to them. If the need a voice-hearer to be saved, immediately he becomes a voice-hearer and preaches the Law for them. I f they need King Brahma to be saved, immediately he becomes King Brahma and preaches the Law for them. If they need the lord Shakra to be saved, immediately he becomes the lord Shakra and preaches the Law for them. If they need the heavenly being Freedom to be saved, immediately he becomes the heavenly being Freedom and preaches the Law for them.</p>
+                <p>If they need the great heavenly being Freedom to be saved, immediately he becomes the great heavenly being Freedom and preaches the Law for them. If they need a great general of heaven to be saved, immediately he becomes a great general of heaven and preaches the Law for them. If they need Vaishravana to be saved, immediately he becomes Vaishravana and preaches the Law for them. If they need a petty king to be saved, immediately he becomes a petty king and preaches the law for them. If they need a rich man to be saved, immediately he becomes a rich man and preaches the Law for them. If they need a householder to be saved, immediately he becomes a householder and preaches the Law for them. If they need a chief minister to be saved, immediately he becomes a chief minister and preaches the Law for them.</p>
+                <p>If they need a Brahman to be saved, immediately he becomes a Brahman and preaches the Law for them. If they need a monk, a nun, a layman believer, or a laywoman believer and preaches the Law for them. If they need the wife of a rich man, of a householder, a chief minister, or a Brahman to be saved, immediately he becomes those wives and preaches the Law for them. If they need a young boy or a young girl to be saved, immediately he becomes a young boy or a young girl and preaches the Law for them. If they need a heavenly being, a dragon, a yaksha, a gandharva, an asura, a garuda, a kimnara, a mahoraga, a human or a nonhuman being to be saved, immediately he becomes all of these and preaches the Law for them. If they need a vajra-bearing god to be saved, immediately he becomes a vajra-bearing god and preaches the Law for them.</p>
+                <p>&quot;Inexhaustible Intent, this Bodhisattva Perceiver of the World’s Sounds has succeeded in acquiring benefits such as these and. Taking on a variety of different forms, goes about among the lands saving living beings. For this reason you and the others should single-mindedly offer alms to Bodhisattva Perceiver of the World’s Sounds can bestow fearlessness on those who are in fearful, pressing or difficult circumstances. That is why in this saha world everyone calls him Bestower of Fearlessness.&quot;</p>
+                <p>&quot;Bodhisattva Inexhaustible Intent said to the Buddha, &quot;World-Honored One, now I must offer alms to Bodhisattva Perceiver of the World’s Sounds.&quot; Then he took from his neck a necklace adorned with numerous precious gems, worth a hundred or a thousand taels of gold, and presented it to [the bodhisattva], saying, &quot;Sir, please accept this necklace of precious gems as a gift in the Dharma.&quot; At that time Bodhisattva Perceiver of the World’s Sounds was unwilling to accept the gift. Inexhaustible Intent spoke once more to Bodhisattva Perceiver of the World’s Sounds, saying, &quot;Sir, out of compassion for us, please accept this necklace.&quot;</p>
+                <p>Then the Buddha said to Bodhisattva Perceiver of the World’s Sounds, &quot;Out of compassion for this Bodhisattva Inexhaustible Intent and for the four kinds of believers, the heavenly kings, dragons, yakshas, gandharvas, asuras, garudas, kimnaras, mahoragas, human and nonhuman beings, you should accept this necklace.&quot; Thereupon Bodhisattva Perceiver of the World’s Sounds, having compassion for the four kinds of believers and the heavenly beings, dragons, human and nonhuman beings and the others, accepted the necklace and, dividing it into two parts, presented one part to Shakyamuni Buddha and presented the other to the tower of the Buddha Many Treasures. [The Buddha said,] &quot;Inexhaustible Intent, these are the kinds of freely exercised supernatural powers that Bodhisattva Perceiver of the World’s Sounds displays in his comings and goings in the saha world.&quot;</p>
+                <p>At that time the Bodhisattva Earth Holder immediately rose from his seat, advanced, and said to the Buddha, &quot;World-Honored One, if there are living beings who hear this chapter on Bodhisattva Perceiver of the World’s Sounds, on the freedom of his actions, his manifestation of a universal gateway, and his transcendental powers, it should be known that the benefits these persons gain are not few!&quot;</p>
+                <p>When the Buddha preached this chapter on the Universal Gateway, a multitude of eighty-four thousand persons in the assembly all conceived a determination to attain the unparalleled state of anuttara-samyak-sambodhi.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

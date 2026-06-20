@@ -1,0 +1,120 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Stone Sutras</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>25.03.2009</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>Name of the museum changed into "Shandong Museum of the Art of Stone
+                    Carving"</item>
+            </change>
+            <change>
+                <date>20.09.2012</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>Name of the museum changed into "Shandong Stone Carving Art Museum"</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Site_Intro">
+        <body>
+            <div lang="zh"/>
+            <div lang="en">
+                <div type="sidebar">
+                    <p>
+                        <ref rend="inscription-thumb" target="#tab:main:map:">
+                            <graphic rend="image" url="images/StartThumb.jpg"/>
+                        </ref>
+                    </p>
+                    <p>
+                        <ref rend="inscription-link" target="#tab:main:map:">To the inscription
+                            sites</ref>
+                    </p>
+                </div>
+                <div>
+                    <head type="provincetitle">Buddhist Stone Scriptures in China</head>
+                    <head type="subtitle">Buddhist Stone Scriptures of Shandong Province</head>
+                    <p rend="institutions">A project by the Shandong Stone Carving Art Museum<lb/>
+                        and the<lb/> Heidelberg Academy of Sciences and Humanities</p>
+                </div>
+                <div xml:id="about" xml:lang="en">
+                    <head type="toc">About Us</head>
+                    <head>About us</head>
+                    <figure rend="right">
+                        <graphic url="photos/DSC_0125_small_1.jpg"/>
+                    </figure>
+                    <p>The project Buddhist Stone Scriptures of Shandong Province was launched in
+                        2005 by the Shandong Stone Carving Art Museum, located in Shandong’s capital
+                        Ji’nan, and the Heidelberg Academy of Sciences and Humanities. It aims at
+                        the documentation, interpretation and presentation of Buddhist stone
+                        inscriptions that were chiseled into the rocks and cliffs of roughly twenty
+                        inscription sites in Shandong province during the second half of the sixth
+                        century.</p>
+                    <p>For the documentation and interpretation, the project relies on international
+                        cooperation, notably with Chinese scholars displaying a new and heightened
+                        interest in religious history issues over the past few years. In addition,
+                        close contacts with Japanese scholars upholding the outstanding
+                        Buddhological traditions of their country have been established.</p>
+                    <p>For the presentation, the project is supported on an interdisciplinary level
+                        by researchers from the Geo-Information Department of the University of
+                        Applied Sciences in Karlsruhe. They are devising not only location overviews
+                        for all the inscriptions but also 3-D models of the each inscription site,
+                        which are being integrated into the project’s database, facilitating the
+                        viewing and reading of the monuments on the computer.</p>
+                    <p rend="center-big">
+                        <ref target="#tab:main:map:" xml:id="map-link">To the inscription
+                            sites</ref>
+                    </p>
+                    <p>The <hi rend="bold">International Balzan Prize Foundation</hi> generously
+                        supports the presentation of the project’s research results.</p>
+                </div>
+                <div xml:id="documentation">
+                    <head>Documentation</head>
+                    <p>Documentation work of the Shandong Stone Scriptures is done on the basis of
+                        yearly field-campaigns during which all inscriptions as cut into the stone
+                        are photographed and measured. Furthermore, a reliable transcript of the
+                        inscriptions is obtained by means of comparing the characters preserved in
+                        stone with earlier transcriptions and other text versions. In some cases,
+                        new reconstructions of the engraved texts have to be made.</p>
+                    <p>Most inscription sites are preserved until today, but some have only been
+                        discovered in recent years. Their excluded location prevented them from
+                        being known by late Qing scholars who were the first to publish epigraphic
+                        studies. Due to an increasing demand for high quality granite, not a few
+                        sites have suffered damages during the last century. Two sites were
+                        altogether lost (Mount Jian and Mount Yang); their inscriptions can only be
+                        reconstructed with the help of old rubbings that were taken while the stone
+                        was still intact.</p>
+                    <p>Apart from the stone itself, rubbings of the inscriptions are also
+                        documented. Various museums in Shandong province and in Beijing hold sets of
+                        rubbings of our inscription sites, but the Shandong Stone Carving Art Museum
+                        in Ji’nan owns the largest collection. Within the project’s database,
+                        rubbings are considered as text witnesses of the original stone
+                        inscriptions, since the significance of a rubbing does not only depend on
+                        the condition of the stone when it was taken, but also on the skills and
+                        knowledge of the artisan who took it.</p>
+                    <p>Documentation of the Shandong Stone Scriptures is completed in Karlsruhe and
+                        Heidelberg, where the collected surveying data, photographs and transcripts
+                        are processed and fed into an xml database. All inscriptions are furthermore
+                        being translated and edited.</p>
+                </div>
+                <div>
+                    <head>Acknowledgements</head>
+                    <p/>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,389 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://sutras-srv.adw.uni-heidelberg.de:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Fragments from the Jinkou Embankment at Yanzhou</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>30.07.2013</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>file established</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Stele_JKB">
+        <body>
+            <div xml:lang="zh">
+                <head><!-- 兗州金口壩殘石 -->兗州金口壩三塊殘件</head>
+                <div rend="onecolumn">
+                    <head>概述</head>
+                </div>
+                        <div rend="twocolumn">
+                            <p>
+                        <anchor xml:id="Jinkouba_start"/>早在大魏延昌三年（514），有一口壩就建在泗河的金口壩，距離今兗州諸天寺村東北方向八百米處。鑒於前兩年水患嚴重，此壩之修築勢在必行。（<ptr target="Jinkou_map_tianditu.jpg"/>）。<note>《魏書》<ref type="biblio" target="Weishu1974">第8頁，第212頁和第213頁。</ref> 該水壩後續沿革見王大中<ref type="biblio" target="Wangdazhong2016">第11－14頁</ref>；
+                                王大中<ref type="biblio" target="Wangdazhong2017">第142－159頁</ref>。</note>此壩在後續的幾個世紀屢經修繕。大量刻經殘塊即發現於1992年的徹底重建。據估計，殘件數量約落於五百至六百之間。<note>王大中<ref type="biblio" target="Wangdazhong2016">第14頁</ref>；
+                                    王大中<ref type="biblio" target="Wangdazhong2017">第158頁</ref>。</note>有學者稱曾親見拓本逾二百件。<note>徐可然<ref type="biblio" target="xukeran2012">第1頁</ref>。</note>鑒於該批殘件之時序難以斷定，故將其置於其餘條目之後再行論述。現存石塊無一完整，推測於數世紀前即已損毀，並被轉充作建築材料之用。發現後的其中三件殘片，隨後轉運至兗州市博物館保存。其中兩塊是出自《文殊師利所説摩訶般若波羅蜜經》中98字片段，另一塊是同一部經中關於正法的節文（<ptr target="JKB_1-3.tif"/>）。然而，大部殘件已遭當地民眾撿拾並散佚各處。</p>
+                        </div>
+                
+                    <!--<p>這些石碑出土於同一地點，此處發現了“<foreign xml:lang="en">Eastern Shaqiu Nunnery Sculpture
+                            Inscription</foreign>”，見尤麗和魯大東<ref type="biblio" target="Jung_Lu2006_07">第281頁</ref>。金口垻位於諸天寺村東北部約800米處，這裏是泗河堤岸發現石碑的地方。尤麗沙和魯大東對刻經碑進行了録文和翻譯。他們注意到與其它山東刻經碑内容的相似性，對“般若”智慧這一觀念極爲重視。他們認爲，此碑之刻經是僧安道壹小字書法或其書風的範本。他們還提到北響堂山南洞（第3窟）外的唐邕刻經碑，並考證唐邕曾命人用“銀鈎之跡
+                        ”書寫佛經。</p>
+                    <p>這會不會是對“僧安道壹書風”的一種稱謂？尤麗沙、魯大東把重點放在僧安道壹身上，而忽略了山東刻經碑的內容，特別是九十八字節文殘片內容與沙丘庵寺的密切關係。此庵不僅是著名的僧安道壹曾經造訪並留下書法墨寶之地，可能是整個山東宗教刻經運動的中心，居住在那裡的比丘尼屬於當地豪族成員，參與了刻經工程，這類似泰山羊氏家族。問題是，羊氏家族捐建的尼姑庵，在史料中稱爲兗州尼寺。出土於諸天寺村的石碑記載尼姑庵位於沙丘東城之內。兩者是同一個庵寺嗎？</p>-->
+               
+
+                <div>
+                    <div rend="onecolumn">
+                        <head>寺院</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <p>兗州府曾爲佛教文化中心及刻經重鎮。據史料記載，其境內曾建有六座規模各異的寺院，且高僧輩出。<note>王大中<ref type="biblio" target="Wangdazhong2016">第3－7頁</ref>； 賴非<ref type="biblio" target="LaiFei2017">第116頁</ref>。</note>普東寺最負盛名，曾於隋仁壽三年（603）迎請隋文帝頒賜之舍利。該寺後毀於唐武宗會昌年間（841－844）的滅佛運動。距此僅約兩公里處的金口壩地區諸多刻經石或系出自該寺。<note>賴非<ref type="biblio" target="LaiFei2017">第114頁</ref>。</note>諸多古寺中，有一處或有金石證據可資考證。1993年於金口壩發現的石刻殘件中，《沙丘東城尼寺造像記》之紀年爲北齊河清三年（564）。該文刻於該尼寺一座寬約1.5公尺的阿彌陀三尊像基座之上。<note>此碑座存於兗州市博物館，見尤麗和魯大東<ref type="biblio" target="Jung_Lu2006_07">第270頁，圖版1</ref>； 早期文獻見尤麗和魯大東<ref type="biblio" target="Jung_Lu2006_07">第289頁，注3</ref>列表。徐可然<ref type="biblio" target="xukeran2012">第30頁，圖版25</ref>；王大中<ref type="biblio" target="Wangdazhong2016">第2－3頁</ref>； 清晰圖片見王大中<ref type="biblio" target="Wangdazhong2017">第151－153頁</ref>。</note>該寺極可能即爲顯赫的泰山羊氏家族，於北魏太和年間（477－499）爲其族中未育子嗣的遺孀所營建之沙丘尼寺。<note>尤麗和魯大東<ref type="biblio" target="Jung_Lu2006_07">第275頁</ref>。</note>
+                        </p>
+
+                    </div>
+                </div>
+                <div>
+                    <div rend="onecolumn">
+                        <head>殘碑</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <p>金口壩殘石中存有造像殘片、功德碑、經幢，以及包含供養人發願、銘文、寺廟和佛塔營建紀録在內的各類文本。<note>王大中<ref type="biblio" target="Wangdazhong2016">第14頁</ref>。</note>賴非根據刻文的書法風格將這些殘碑分爲兩期。<note>賴非<ref type="biblio" target="LaiFei2017">第111－114頁</ref>。</note>第一期（6世紀至7世紀初）跨越北魏至隋代，以隸楷融合的書體爲主要特徵。一件該時期願文的年代是北齊天保八年（577），<note>賴非<ref type="biblio" target="LaiFei2017">第115頁</ref>。</note>一件皇家供養的碑記紀年爲“大齊武平三年”（572）。<note>賴非<ref type="biblio" target="LaiFei2017">第112頁</ref>。圖片見徐可然<ref type="biblio" target="xukeran2012">第46頁，圖版44</ref>。</note>第二階段橫跨整個唐代。此時期的石刻展現出成熟的唐代書風，以楷書爲主，兼有行書，甚至包含兩件罕見的篆書遺存。一件殘塊的紀年爲“維大唐開元十四
+                            ［年］”（716），<note>徐可然<ref type="biblio" target="xukeran2012">第55頁，圖版55</ref>。</note>另一件爲“大唐開元十一年”（723），<note>賴非<ref type="biblio" target="LaiFei2017">第111頁，第10號</ref>。</note>第三件是“［唐開元 ］$$$ 九年”（731）。<note>賴非<ref type="biblio" target="LaiFei2017">第138頁</ref>。詳細數據見王大中<ref type="biblio" target="Wangdazhong2016">第14頁</ref>。</note>另有部分殘件的年代可追溯至宋代。
+                        </p>
+                        <p>約50個殘件上刻有經文。已有有幾位學者整合了這些經文的目録。<note>張總<ref type="biblio" target="ZhangZong2004">第210－211頁</ref>；徐可然<ref type="biblio" target="xukeran2012">第7－69頁</ref>；賴非<ref type="biblio" target="LaiFei2013"/>；氣賀澤保規<ref type="biblio" target="Kegasawa2013"/>；王大中<ref type="biblio" target="Wangdazhong2016">第40－358頁</ref>；王大中<ref type="biblio" target="Wangdazhong2017"/>；賴非<ref type="biblio" target="LaiFei2017"/>。</note>最早可追溯至 2004 年由張總提供的首份資料。隨後，賴非於2009年第54屆國際東京東方學會論壇發表相關報告，該報告由氣賀澤保規於2013年出版，並於2017年推出中文版。期間於2012年，徐可然在其碩士論文中曾編纂過一份詳盡目録。2016年，王大中在賴非的基礎上進一步擴充。本目録即依據王大中2016年的版本整理而成<!--2004年，張總提供了第一份資料。2012年，徐可然在其碩士論文中編纂了一份詳盡的目録。2009年，賴非在第54屆國際東京東方學會論壇上作出了關於這些殘塊的報告。2013年，氣賀澤保規出版了該報告。2017年，它以中文出版。在前一年，王大中擴展了賴非的目録。以下目録是基於王大中2016版-->：</p>
+                        <list>
+                            <item>《文殊師利所説摩訶般若波羅蜜經》（<foreign xml:lang="sa">
+                                    <hi rend="italic">Saptaśatikāprajñāpāramitā-sūtra</hi>
+                                </foreign>），T#232，8：731a15－21 和 T#233，8：738a19－24，共七件。</item>
+                            
+                            <item>《摩訶般若波羅蜜經》（<foreign xml:lang="sa">
+                                    <hi rend="italic">Pañcaviṃśatisāhasrikāprajñāpāramitā</hi>
+                                </foreign>），鳩摩儸什譯，T#223（8），共兩件。</item>
+                            
+                            <item>《佛頂尊勝陀羅尼經》（<hi rend="italic">
+                                    <foreign xml:lang="sa">Dhāraṇī</foreign>
+                                </hi>），佛陀波利譯（活動於676－683），T#967，共十二件。</item>
+                            
+                            <item>《佛説阿彌陀經》（<hi rend="italic">
+                                    <foreign xml:lang="sa">Amitābha</foreign>
+                                </hi>），T#366，鳩摩儸什譯，共兩件。</item>
+                            
+                            <item>《佛在金棺上囑累造經像經》（僞經），共兩件。</item>
+                            
+                            <item>《大方廣佛華嚴經初發心功德品》，共一件。</item>
+                            
+                            <item>《佛説父母恩重經》，共一件。</item>
+                            
+                            <item>《佛説罪福報應經》，T#747，共一件。</item>
+                            
+                            <item>《高王觀世音經》，T#2898，共一件。</item>
+                            
+                            <item>《妙法蓮華經觀世音菩薩薩們品》，T#262，共一件。</item>
+                            
+                            <item>《佛説罪業應報教化地獄經》，T#724，共一件。</item>
+                            
+                            <item>《摩訶般若波羅蜜大明咒經》（<foreign xml:lang="sa">*Mahāprajñā-pāramitā-hṛdaya-sūtra</foreign>），T#250，共一件。</item>
+                            
+                            <item>《般若波羅蜜多心經》，共十八件。</item>
+                            
+                            <item>三件標題不詳。</item>
+                        </list>
+                        <p>此外，在2012年，徐可然列出：</p>
+                        <list>
+                            <item>《佛说佛頂尊勝陀羅尼經》，義淨 (635－713) 譯，共一件。</item>
+                            
+                            <item>《闞峰佛頂尊勝陀羅尼經幢並序》，共一件。</item>
+                        </list>
+                        <p>除了知名的佛經，如《心經》，《妙法蓮華經》，或《佛説父母恩重經》，還有一些罕見的經文。可惜的是，僅有小部分經文的殘塊留存下來。</p>
+                        <ab>
+                            <abbr>雷德侯</abbr>
+                        </ab>
+
+                    </div>
+                </div>
+                <figure xml:id="_sc_JKB_total_G7SB7191.JPG" rend="center" n="figure">
+                    <head>A corner of Jinkou Embankment; photograph taken in 2007</head>
+                    <head xml:lang="zh">金口壩一角。2007年拍攝</head>
+                    <graphic url="_sc_JKB_total_G7SB7191.JPG"/>
+                </figure>
+                <!-- <figure xml:id="Jinkou_map.jpg" rend="center" n="figure">
+                    <head>Location of Jinkou Embankment; provided by Google™ Earth</head>
+                    <head xml:lang="zh">金口壩所在位置</head>
+                    <graphic url="Jinkou_map.jpg"/>
+                </figure> -->
+                <figure xml:id="Jinkou_map_tianditu.jpg" rend="center" n="figure">
+                    <head>Location of Jinkou Embankment; provided by map.tianditu.gov.cn</head>
+                    <head xml:lang="zh">金口壩所在位置。采自國家地理資訊公共服務平台天地圖map.tianditu.gov.cn</head>
+                    <graphic url="Jinkou_map_tianditu.jpg"/>
+                </figure>
+            </div>
+
+            <div xml:lang="en">
+                <head>Fragments of Three Steles from the Jinkou Embankment at Yanzhou</head>
+                <div rend="onecolumn">
+                    <head>Overview</head>
+                    <p>A dam at the Jinkou Embankment <foreign xml:lang="zh">金口壩</foreign> of the Si
+                        River <foreign xml:lang="zh">泗河</foreign>, about 800 m to the northeast of
+                        present Zhutiansi Village <foreign xml:lang="zh">諸天寺村</foreign> in Yanzhou
+                            <foreign xml:lang="zh">兗州</foreign> was built as early as 514 (<foreign xml:lang="zh">大魏延昌三年</foreign>), made necessary after floods in the two
+                        preceding years <!-- (map
+                        fig. <ptr target="Jinkou_map.jpg"/>)-->(map fig.
+                            <ptr target="Jinkou_map_tianditu.jpg"/>).<note>
+                            <ref type="biblio" target="Weishu1974">8, 212 and 213</ref>. For the subsequent history
+                            of the dam see <ref type="biblio" target="Wangdazhong2016">11–14</ref>;
+                                <ref type="biblio" target="Wangdazhong2017">142–159</ref>.</note>
+                        The dam was often renewed during the following centuries, and when it was
+                        completely rebuilt in 1992, numerous fragments of engraved stones came to
+                        light. It has been estimated that they numbered between five and six
+                                hundred.<note>
+                            <ref type="biblio" target="Wangdazhong2016">14</ref>;
+                                <ref type="biblio" target="Wangdazhong2017">158</ref>.</note> One
+                        scholar reported seeing more than two hundred rubbings.<note>
+                            <ref type="biblio" target="xukeran2012">1</ref>.</note> As it is not
+                        possible to pinpoint the fragments chronologically, we discuss them here
+                        after all the other entries.$$$ None of the stones is intact. They had all been
+                        smashed, most probably already hundreds of years ago, and had been used as
+                        convenient building blocks. After their discovery, three fragments were
+                        transferred to the Municipal Museum of Yanzhou <foreign xml:lang="zh">兗州市博物館</foreign> for safe-keeping, two from the Passage of 98
+                        Characters in the <hi rend="italic">Sutra on the Great Perfection of Wisdom
+                            Spoken by <foreign xml:lang="sa">Mañjuśrī</foreign>
+                        </hi> and one on the
+                        Correct Law in the same sutra (fig. <ptr target="JKB_1-3.tif"/>). Most
+                        fragments, however, were picked up by people from the area and
+                        dispersed.</p>
+
+                </div>
+
+                <div>
+                    <div rend="onecolumn">
+                        <head>The Monasteries</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <p>Yanzhou Prefecture was a Buddhist hub and focal point for engraving sutra
+                            texts. Half a dozen larger and smaller monasteries and many eminent
+                            monks are mentioned in ancient sources.<note>See <ref type="biblio" target="Wangdazhong2016">3–7</ref>; <ref type="biblio" target="LaiFei2017">116</ref>.</note> Pre-eminent was the Pudong
+                            Monastery <foreign xml:lang="zh">普東寺</foreign>. This venerable
+                            institution received relics during Sui Emperor Wen’s <hi rend="italic">renshou</hi>
+                            <foreign xml:lang="zh">仁壽</foreign> era relic distribution campaign in
+                            603. It was probably destroyed in the years 841–844 during the
+                            persecution of the <hi rend="italic">huichang</hi>
+                            <foreign xml:lang="zh">會昌</foreign> era. Many of the engraved stones in
+                            the Jinkou Embankment, which is only about two kilometers away, may have
+                            come from its site.<note>
+                                <ref type="biblio" target="LaiFei2017">114</ref>.</note>
+                        </p>
+                        <p>For one of the old monasteries epigraphic evidence may exist.$$$ Among the
+                            fragments that came to light in 1993 was the <hi rend="italic">Eastern
+                                Shaqiu Nunnery Votive Inscription</hi>
+                            <foreign xml:lang="zh">沙丘東城尼寺造像記</foreign> with a date of 564. The text
+                            is engraved on a ca. 1.5 m wide base for an Amitabha triad in that
+                                nunnery.<note>The stone is held in the Municipal Museum of Yanzhou
+                                    <foreign xml:lang="zh">兗州市博物館</foreign>. Cf. <ref type="biblio" target="Jung_Lu2006_07">270, fig. 1</ref>; earlier literature
+                                listed there, 289, note 3. See also <ref type="biblio" target="xukeran2012">30, fig. 25</ref>; <ref type="biblio" target="Wangdazhong2016">2–3</ref>; good illustrations in <ref type="biblio" target="Wangdazhong2017">151–153</ref>.</note> It
+                            may well have been the very Shaqiu Nunnery <foreign xml:lang="zh">沙丘尼寺</foreign> that was built during the <hi rend="italic">taihe</hi> era of the Wei dynasty (477–499) by the powerful Mount
+                            Tai Yang clan <foreign xml:lang="zh">泰山羊氏</foreign> for its widows who
+                            had no sons.<note>
+                                <ref type="biblio" target="Jung_Lu2006_07">275</ref>.</note>
+                        </p>
+                    </div>
+                </div>
+
+                <div rend="onecolumn">
+                    <figure xml:id="_sc_JKB_total_G7SB7180.JPG" rend="left" n="figure">
+                        <head>Jinkou Embankment; photograph taken in 2007</head>
+                        <head xml:lang="zh">金口壩。2007年拍攝</head>
+                        <graphic url="_sc_JKB_total_G7SB7180.JPG"/>
+                    </figure>
+                </div>
+
+                <div>
+                    <div rend="onecolumn">
+                        <head>The Fragments</head>
+                    </div>
+
+                    <div rend="twocolumn">
+                        <p>Among the fragments were parts of figures, votive steles, sutra pillars,
+                            various texts with donors’ vows and inscriptions, and records of
+                            erecting monasteries and pagodas.<note>
+                                <ref type="biblio" target="Wangdazhong2016">14</ref>.</note> Based on the
+                            calligraphic style of the engravings, the fragments have been divided by
+                            Lai Fei <foreign xml:lang="zh">賴非</foreign> into two periods.<note>
+                                <ref type="biblio" target="LaiFei2017">111–114</ref>.</note> The
+                            first is the sixth and early seventh century (from Northern Wei to the
+                            Sui dynasty), when a blend of clerical (<hi rend="italic">lishu</hi> <foreign xml:lang="zh">隸書</foreign>) and regular script (<hi rend="italic">kaishu</hi> <foreign xml:lang="zh">楷書</foreign>) prevails. A
+                            votive inscription in this period has a date of 557 (<foreign xml:lang="zh">北齊天保八年</foreign>)<note>
+                                <ref type="biblio" target="LaiFei2017">115</ref>.</note> and an imperial donation
+                            of a votive stele was made in 572 (<foreign xml:lang="zh">大齊武平三年<!--七月四日--></foreign>).<note>
+                                <ref type="biblio" target="LaiFei2017">112</ref>. Illustration in <ref type="biblio" target="xukeran2012">46, fig. 44</ref>.</note> The second period
+                            comprises the entire Tang period. Here we find the mature Tang style,
+                            predominantly regular script, but also running script (<hi rend="italic">xingshu</hi> <foreign xml:lang="zh">行書</foreign>), and even
+                            two unusual specimens in seal script (<hi rend="italic">zhuanshu</hi> <foreign xml:lang="zh">篆書</foreign>). One fragment has a
+                            date of 716 (<foreign xml:lang="zh">維大唐開元十四［年］</foreign><!--. . . <foreign xml:lang="zh">十一月戊午朔十</foreign>. . .-->),<note>
+                                <ref type="biblio" target="xukeran2012">55, fig. 55</ref>.</note> another one of
+                            723 (<foreign xml:lang="zh">大唐開元十一年</foreign>),<note>
+                                <ref type="biblio" target="LaiFei2017">111, no. 10</ref>.</note> and a third one of
+                            731$$$ (<foreign xml:lang="zh">［唐開元］九年</foreign><!--<foreign xml:lang="zh">歲次辛未</foreign>-->).<note>
+                                <ref type="biblio" target="LaiFei2017">138</ref>. More dates in <ref type="biblio" target="Wangdazhong2016">14</ref>.</note> Some pieces date from
+                            the Song dynasty.</p>
+                    </div>
+                    <div rend="figure-block-aligned-float-top">
+                        <figure xml:id="w_YM-Wpic_total_2755.jpg" rend="left" n="figure">
+                            <head>Engraved stone of 1998 commemorating the rebuilding of the Jinkou
+                                Embankment; photograph taken in 2007</head>
+                            <head xml:lang="zh">1998年金口壩重建紀念碑。2007年拍攝</head>
+                            <graphic url="w_YM-Wpic_total_2755.jpg"/>
+                        </figure>
+                        <figure xml:id="sc_JKB_total_2764.jpg" rend="left" n="figure">
+                            <head>Engraved stone of 1998 with drawing of the Jinkou Embankment dated
+                                2002; photograph taken in 2007</head>
+                            <head xml:lang="zh">1998年金口壩重建紀念碑及2002年金口壩綫刻。2007年拍攝</head>
+                            <graphic url="sc_JKB_total_2764.jpg"/>
+                        </figure>
+                    </div>
+                    <div>
+                        <p>Sutra texts were engraved on ca. fifty fragments. Several scholars have
+                            made lists of the titles.<note>
+                                <ref type="biblio" target="ZhangZong2004">210–211</ref>, <ref type="biblio" target="xukeran2012">7–69</ref>; <ref type="biblio" target="LaiFei2013"/>; <ref type="biblio" target="Kegasawa2013"/>; <ref type="biblio" target="Wangdazhong2016">40–358</ref>; <ref type="biblio" target="Wangdazhong2017"/>; <ref type="biblio" target="LaiFei2017"/>. </note> Zhang Zong <foreign xml:lang="zh">張總</foreign> provided the first information in 2004. In 2012 Xu
+                            Keran <foreign xml:lang="zh">徐可然</foreign> compiled an extensive list in
+                            his master’s thesis. In 2009 Lai Fei gave a presentation on the
+                            fragments at the 54th international <foreign xml:lang="ja">Tōhō
+                                gakkai</foreign>
+                            <foreign xml:lang="zh">東方學會</foreign> conference in Tokyo, which
+                            Kegasawa Yasunori <foreign xml:lang="zh">氣賀澤保規</foreign> published in
+                            2013. It appeared in Chinese in 2017. In the preceding year Wang Dazhong
+                                <foreign xml:lang="zh">王大中</foreign> had expanded Lai Fei’s list.
+                            The following list is based on <ref type="biblio" target="Wangdazhong2016"/>: </p>
+
+                        <list>
+                            <item>
+                                <hi rend="italic">Wenshushili suo shuo mohe banre boluomi
+                                    jing</hi>
+                                <foreign xml:lang="zh">《文殊師利所説摩訶般若波羅蜜經》</foreign>, <foreign xml:lang="sa">
+                                    <hi rend="italic">Saptaśatikāprajñāpāramitā-sūtra</hi>
+                                </foreign>, <hi rend="italic">Sutra on the Great Perfection of Wisdom Spoken by
+                                        <foreign xml:lang="sa">Mañjuśrī</foreign>
+                                </hi>, T#232, 8:
+                                731a15–21 and T#233, 8: 738a19–24, seven pieces</item>
+
+                            <item>
+                                <hi rend="italic">Mohe banre boluomi jing</hi>
+                                <foreign xml:lang="zh">《摩訶般若波羅蜜經》</foreign>, <foreign xml:lang="sa">
+                                    <hi rend="italic">Pañcaviṃśatisāhasrikāprajñāpāramitā</hi>
+                                </foreign>, <hi rend="italic">Great Perfection of Wisdom Sutra</hi>, translated
+                                by <foreign xml:lang="sa">Kumārajīva</foreign>, T#223 (8), two
+                                pieces</item>
+
+                            <item>
+                                <hi rend="italic">Foding zunsheng tuoluoni jing</hi>
+                                <foreign xml:lang="zh">《佛頂尊勝陀羅尼經》</foreign>, <hi rend="italic">
+                                    <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the
+                                    Buddha’s Jubilant Corona</hi>, translated by <foreign xml:lang="sa">Buddhapālita</foreign> (Fotuopoli <foreign xml:lang="zh">佛陀波利</foreign>; fl. 676–683), T#967, twelve
+                                pieces</item>
+
+                            <item>
+                                <hi rend="italic">Foshuo Amituo fo jing</hi>
+                                <foreign xml:lang="zh">《佛説阿彌陀經》</foreign>, <hi rend="italic">Sutra
+                                    Spoken by the Buddha on <foreign xml:lang="sa">Amitābha</foreign>
+                                </hi>, T#366, translated by <foreign xml:lang="sa">Kumārajīva</foreign>, two pieces</item>
+
+                            <item>
+                                <hi rend="italic">Fo zai jinguanshang zhulei zaojingxiang
+                                    jing</hi>
+                                <foreign xml:lang="zh">《佛在金棺上囑累造經像經》</foreign>, <hi rend="italic">Sutra on Making Sutras and Images Entrusted by the Thus Come
+                                    one from the Golden Coffin</hi> (apocryphal), two pieces</item>
+
+                            <item>
+                                <hi rend="italic">Da fangguang Fo huayan jing, Chu faxin gongde
+                                    pin</hi>
+                                <foreign xml:lang="zh">《大方廣佛華嚴經 初發心功德品》</foreign>, <hi rend="italic">The Great Expansive Buddha’s Flower Garland Sutra</hi>. <hi rend="italic">Chapter on the Merit of the Initial Conceiving of
+                                    an Aspiration</hi> [<hi rend="italic">for Bodhi</hi>], one
+                                piece</item>
+
+                            <item>
+                                <hi rend="italic">Foshuo fumu enzhongjing</hi>
+                                <foreign xml:lang="zh">《佛説父母恩重經》</foreign>, <hi rend="italic">Sutra
+                                    Spoken by the Buddha on the Profound Kindness of Parents</hi>,
+                                one piece</item>
+
+                            <item>
+                                <hi rend="italic">Foshuo zuifu baoying jing</hi>
+                                <foreign xml:lang="zh">《佛説罪福報應經》</foreign>, <hi rend="italic">Sutra
+                                    Spoken by the Buddha on the Retribution of Transgressions and
+                                    Merits</hi>, T#747, one piece</item>
+
+                            <item>
+                                <hi rend="italic">Gao wang Guanshiyin jing</hi>
+                                <foreign xml:lang="zh">《高王觀世音經》</foreign>, <hi rend="italic">Sutra
+                                    on the Great King Perceiver of the World’s Sounds</hi>, T#2898,
+                                one piece</item>
+
+                            <item>
+                                <hi rend="italic">Miaofa lianhua jing</hi>
+                                <foreign xml:lang="zh">《妙法蓮華經 觀世音菩薩薩們品》</foreign>, <hi rend="italic">Sutra of the Lotus of the Wonderful Law</hi>, T#262, one
+                                piece</item>
+
+                            <item>
+                                <hi rend="italic">Foshuo zuiye yingbao jiaohua diyu jing</hi>
+                                <foreign xml:lang="zh">《佛説罪業應報教化地獄經》</foreign>, <hi rend="italic">Sutra Spoken by the Buddha on the Retribution of Transgressions
+                                    in Order to Teach</hi> [<hi rend="italic">all Beings</hi>] <hi rend="italic">in Hell</hi>, T#724, one piece</item>
+
+                            <item>
+                                <hi rend="italic">Mohe banre boluomi daming zhou jing, <foreign xml:lang="sa">*Mahāprajñā-pāramitā-hṛdaya-sūtra</foreign>
+                                </hi>
+                                <foreign xml:lang="zh">《摩訶般若波羅蜜大明咒經》</foreign>, <hi rend="italic">Sutra on the Great Illuminating Spell of the Great Perfection
+                                    of Wisdom</hi>, T#250, one piece</item>
+
+                            <item>
+                                <hi rend="italic">Banre boluomiduo xin jing</hi>
+                                <foreign xml:lang="zh">《般若波羅蜜多心經》</foreign>, <hi rend="italic">Heart
+                                    of the Perfection of Wisdom Sutra,</hi> eighteen pieces</item>
+
+                            <item>Three pieces not identified</item>
+
+                        </list>
+                        <figure xml:id="JKB_1-3.tif" rend="float-top" n="figure">
+                            <head>
+                                <hi rend="bold">JKB 1–3</hi>; photographs taken in 2000</head>
+                            <head xml:lang="zh">金口壩碑1–3號。2000年拍攝</head>
+                            <graphic url="JKB_1-3.tif"/>
+                        </figure>
+                        <p>In addition, <ref type="biblio" target="xukeran2012"/> lists:</p>
+
+                        <list>
+                            <item>
+                                <hi rend="italic">Foshuo foding zunsheng tuoluoni jing</hi>
+                                <foreign xml:lang="zh">《佛说佛頂尊勝陀羅尼經》</foreign>, <hi rend="italic">Sutra of the Superlative <foreign xml:lang="sa">Dhāraṇī</foreign> of the Buddha’s Crown Spoken by the
+                                    Buddha</hi>, translated by Yijing <foreign xml:lang="zh">義淨</foreign> (635–713), one piece</item>
+
+                            <item>
+                                <hi rend="italic">Kanfeng Foding zunsheng tuoluoni jing zhuang
+                                    bingxu</hi>
+                                <foreign xml:lang="zh">闞峰佛頂尊勝陀羅尼經幢並序</foreign>, <hi rend="italic">Kan Peak Sutra Pillar of the Superlative <foreign xml:lang="sa">Dhāraṇī</foreign> of the Buddha’s Crown with Preface</hi>,
+                                one piece</item>
+                        </list>
+
+                        <p>Apart from well-known sutras such as the <hi rend="italic">Heart
+                                Sutra</hi>, the <hi rend="italic">Lotus Sutra</hi>, or the <hi rend="italic">Sutra Spoken by the Buddha on the Profound Kindness of
+                                Parents</hi>, there are also a few rare texts. It is regrettable
+                            that only small fragments exist of them.</p>
+                        <ab>
+                            <abbr>LL</abbr>
+                        </ab>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </body>
+    </text>
+</TEI>

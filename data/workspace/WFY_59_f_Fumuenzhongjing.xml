@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="WFY_59_f_Fumuenzhongjing">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">WFY_59_f_Fumuenzhongjing</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>WFY_59（摩崖原石）</repository>
+                        <idno type="inventory">WFY_59_f_Fumuenzhongjing</idno>
+                        <idno type="EDEp">WFY_59_f_Fumuenzhongjing</idno>
+                        <idno type="jinshi">sutra-000383</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>WFY_59_f_Fumuenzhongjing</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-groveoftherecliningbuddha"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="WFY_59_a_Fumuenzhongjing">translation</ref></bibl>
+                        <bibl><ref target="">rubbing</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:WFY_59_f_Fumuenzhongjing"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《佛説報父母恩重經》TheSutra Spoken by the Buddha on Repaying the Profound Kindness of Parents59號窟<foreign xml:lang="en">f</foreign> 壁 <foreign xml:lang="en">Cave 59, wall f</foreign>
+<lb n="105"/>《<g>佛說</g><g>報</g>父母<g>恩</g>重經》石刻本經題作“佛說報父母恩重經”，《大正藏》本作“佛說父母恩重經”。本録文根據窟壁上石經轉録，以本窟<foreign xml:lang="en">a</foreign> 壁同經石刻本以及《大正藏》本《佛說父母恩重經》（T#2887, 85: 1403b20－1404a23）對勘出校。關於字形與補充文字的處理，詳見本卷卷首“凡例”。本録文亦參考了新井慧誉的復原本，但不依此出校。。佛光大學佛教學系研究所碩士班研究生陳惠琪爲本録文的句讀提供了寶貴的意見，謹此致謝。
+<lb n="T85n2887_1403b23"/>如是我聞：一時有關“如是我聞一時”梵文語法的斷句問題，見船山徹。佛在王舍城耆闍崛山中，與
+<lb n="T85n2887_1403b24"/>大菩<g>薩</g>摩訶薩                       <supplied reason="lost">亦與比丘、比丘尼、優婆塞、優婆夷。一切諸天、人民及天龍鬼神，皆來集會。一心聽佛說法，瞻仰尊</supplied>
+<lb n="106"/><supplied reason="lost">顏，目不</supplied>
+<lb n="T85n2887_1403b27"/>暫<g>捨</g>。佛言：“人生在世，父母為親。非父不生，
+<lb n="T85n2887_1403b28"/>非母不養。是以<g>寄</g>託母胎，<g>懷</g>身十月。<g>歲滿</g>
+<lb n="T85n2887_1403b29"/>月充，母子俱<g>顯</g>，生<g>堕</g>草上。父母養育，卧則蘭
+<lb n="T85n2887_1403c01"/>車。父母<g>懷</g>抱，<supplied reason="lost">含笑</supplied>未<supplied reason="lost">語</supplied>，和<supplied reason="lost">和咔</supplied>聲。飢時須
+<lb n="T85n2887_1403c02"/>食本窟<foreign xml:lang="en">a</foreign>壁與《大正藏》本此處有“非母不”字。<supplied reason="lost">哺，</supplied>渴時須飲，<supplied reason="lost">非母不乳。母中飢時，吞苦吐甘，推乾就濕。</supplied><supplied reason="lost">非母不養，</supplied>此處據本窟<foreign xml:lang="en">a</foreign>壁補充，作“非母不養”字，《大正藏》本作“非義不親”字。<supplied reason="lost">非母不親此處據本窟a壁補充，作“親”字，《大正藏》本作“養”字。。</supplied>
+<lb n="T85n2887_1403c04"/><supplied reason="lost">慈母養兒，去離蘭車。十指甲中，食子不净。</supplied><supplied reason="lost">子飲母乳</supplied>
+<lb n="107"/><supplied reason="lost">八斛</supplied>四<g>升</g>此處據本窟<foreign xml:lang="en">a</foreign>壁補充，作“子飲母乳八斛四升”字，《大正藏》本作“應各有八斛四㪷”字。。計論母<g>恩</g>，昊天<g>罔</g><g>極</g>。<g>烏</g>呼慈
+<lb n="T85n2887_1403c06"/>母，云何可<g>報</g>？阿<g>難</g>白佛言：“世<g>尊</g>，父母之<g>恩</g>，云何可<g>報</g>？唯<g>願說</g>之。”
+<lb n="T85n2887_1403c08"/><g>佛</g>告阿<g>難</g>：“汝好諦<g>聽</g>，<g>善</g><supplied reason="lost">思念</supplied>之！吾當為汝<supplied reason="lost">分别解說。</supplied>父母之恩，昊天罔<supplied reason="lost">極。</supplied><supplied reason="lost">若有慈孝之子此處據本窟a壁補充，石刻本作“若有慈孝之子”字，《大正藏》本作“云何若有孝順慈孝之子”字。，能為父母此處據本窟a壁補充，《大正藏》本此處有“作福造經或以”字。七月十四此處據本窟a壁補充，《大正藏》本作“五”字。 日能造此處據本窟a壁補充，《大正藏》本此處有“佛槃”字。盂蘭盆，獻佛及僧，得果无量，能 報父母此處據本窟a壁補充，《大正藏》本此處有“之”字。恩。若此處據本窟a壁補充，《大正藏》本此處有“復”字。有人書寫此經此處據本窟a壁補充，《大正藏》本在此處有 “流布世人”字。，受持讀誦，當</supplied>
+<lb n="108"/><supplied reason="lost">知是此處據本窟a壁補充，作“是”字，《大正藏》本作“此”字。人</supplied><g>報</g>父母<g>恩</g>。父母云何可
+<lb n="T85n2887_1403c14"/><g>報</g>？但父母至<g>扵</g>行<g>来</g>，東西隣里，井<g>竈</g>碓磨。時不<g>還</g>家，母即心驚，兩乳汁出，即知我<g>兒</g>憶我，即<g>来</g><supplied reason="lost">還家。其兒遥見母此處據本窟a壁補充，作“母”字，《大正藏》本作“我”字。來，或在蘭車，搖頭弄腦；或復曳腹 随行，嗚呼向母。母為其子曲身下，就長舒兩手，拂拭塵土；嗚和其口，開懷出乳，以乳乳此處據本窟a壁補充，作“乳”字，《大正藏》本作“與”字。 之。母見兒歡，兒見母喜。二情恩悲，親愛自此處據本窟a壁補充，作“自”字，《大正藏》本作“慈”字。 重，</supplied>
+<lb n="109"/>莫此字今已風化，但於20世紀八十年代製作的拓片可辨釋下方兩撇筆畫。不本窟<foreign xml:lang="en">a</foreign> 壁與《大正藏》本此處無“不”字。此字今已風化，但於20世紀八十年代製作的拓片清晰可辨。<g>復</g><g>過</g>是石刻本作“莫不復過是”字，本窟<foreign xml:lang="en">a</foreign>壁作“莫復過是”字。《大正藏》原本大英博物館藏本<foreign xml:lang="en">S. 2084</foreign>作“莫復”字，《大正藏》校勘大英博物館藏本<foreign xml:lang="en">S. 1907</foreign>作“莫復過此”字，《大正藏》校勘中村不折藏本作“莫復過”字。二<g>歲</g>、三<g>歲</g>，<g>弄</g>意<supplied reason="lost">始行。於</supplied>其食時，非母
+<lb n="T85n2887_1403c21"/>不知。父母行<g>来</g>，值他座<g>席</g>。<g>或</g>得<g>餅</g>肉，不<g>噉</g><supplied reason="lost">啜此處據本窟a壁補充，作“啜”字，《大正藏》本作“輟”字。 味，</supplied><supplied reason="lost">懷</supplied><g>協</g>而<g>歸</g>。□□子，十<g>来</g>九得，恒<supplied reason="lost">常歡喜。一過不得，</supplied><supplied reason="lost">嬌此處據本窟a壁補充，作“嬌”字，《大正藏》本作“憍”字。聲楊此處據本窟a壁補充，作“楊”字，《大正藏》本作“佯”字。</supplied><supplied reason="lost">哭。</supplied><supplied reason="lost">嬌此處據本窟a壁補充，作“嬌”字，《大正藏》本作“憍”字。</supplied><supplied reason="lost">子不孝，必有五㰅。孝子不</supplied><supplied reason="lost">嬌&gt;此處據本窟a壁補充，作“嬌”字，《大正藏》本作“懷”字。，</supplied><supplied reason="lost">，必有慈順。遂至長大，朋友相隨。梳頭摩髮，欲得好衣，覆蓋身體。弊衣破故，父母自著。新好綿帛，先與其子。至於行來，官私</supplied>
+<lb n="110"/><supplied reason="lost">急</supplied>疾。傾心<supplied reason="lost">南</supplied>北，逐<supplied reason="lost">子</supplied>東西。子<supplied reason="lost">亦長大</supplied>，為子索妻。<g>得</g>他子女，父母<g>轉踈</g>。私房室内，共相娛<supplied reason="lost">樂。父母</supplied>年高，<supplied reason="lost">氣力衰老。終</supplied>朝至<supplied reason="lost">暮，不來借問。</supplied><supplied reason="lost">或</supplied>此處據本窟<foreign xml:lang="en">a</foreign>壁補充，作“或”字，《大正藏》本作“惑”字。<supplied reason="lost">復，父孤母寡，獨守空房。猶如客 人，寄止他舍，常無恩愛。復</supplied><supplied reason="lost">无襦</supplied>此處據本窟<foreign xml:lang="en">a</foreign>壁補充，作“襦”字，《大正藏》本作“濡”字。                            <supplied reason="lost">被，寒冷</supplied>此處據本窟<foreign xml:lang="en">a</foreign>壁補充，作“冷”字，《大正藏》本此處無字。                            <supplied reason="lost">苦辛，厄難遭之。甚也！年老色衰，</supplied><supplied reason="lost">多饒蟣虱，夙夜不卧，長</supplied> <supplied reason="lost">令</supplied>此處據本窟<foreign xml:lang="en">a</foreign>壁補充，《大正藏》本作“呼”字。<supplied reason="lost">歎息：‘何罪宿愆，生此不孝之子？’或時唤 呼，</supplied>
+<lb n="111"/>瞋目驚怒。盡<supplied reason="lost">不</supplied><g>從</g>順，罵詈<supplied reason="lost">瞋恚：</supplied><supplied reason="lost">‘何</supplied>不
+<lb n="T85n2887_1404a08"/>早死此處據本窟<foreign xml:lang="en">a</foreign>壁補充“何”字，全句作“何不早死”，《大正藏》本作“不如早死”字。，強在地上？’父母聞之，悲哭懊<g>悩</g>，<g>流</g><supplied reason="lost">淚雙下，啼哭目</supplied>腫：‘<supplied reason="lost">汝初小時，非吾不長，但吾生汝，不如本</supplied><supplied reason="lost">无。’”</supplied><supplied reason="lost">佛告阿難：“若</supplied><supplied reason="lost">有</supplied>此處據本窟<foreign xml:lang="en">a</foreign>壁補充，《大正藏》本無此字。<supplied reason="lost">善男子、善女人，能為父母受持、讀誦、書寫《父母恩重大乘摩訶般若波羅蜜經》，一句一偈，一逕耳目者，所有五逆重罪，</supplied><supplied reason="lost">皆此處據本窟a壁補充，作“皆”字，《大正藏》本作“悉”字。得消滅此處據本窟a壁補充，《大正藏》本此處有“永盡無餘。常得見佛聞法，速得”字。解脱。”</supplied><supplied reason="lost">阿難從座而起，偏</supplied>
+<lb n="112"/><g>袒</g>右<supplied reason="lost">肩，長</supplied>跪
+<lb n="T85n2887_1404a15"/>合掌，前<supplied reason="lost">白佛言：“世</supplied>尊，<g>此</g>經當本窟<foreign xml:lang="en">a</foreign>壁此處亦作“當”字，《大正藏》本作“云”字。何名之，云何奉
+<lb n="T85n2887_1404a16"/>持？” 
+<lb n="T85n2887_1404a17"/>佛<supplied reason="lost">告阿難：“此經名《報父母恩重經》。</supplied>《大正藏》本作“《父母恩重經》”，此處根據石刻本經名補“報”字。<supplied reason="lost">若有一切眾生，能為父母作福，造經燒香，請佛禮拜，供養三寶，或飲食眾僧，當知是人能報父母</supplied>此處據本窟<foreign xml:lang="en">a</foreign>壁補充，《大正藏》本此處有“其”字。<supplied reason="lost">恩。” 帝釋梵王，諸天、人民，一切眾生，聞經歡喜，</supplied><supplied reason="lost">發菩提心。號</supplied><supplied reason="lost">哭動地，淚下如雨，信受</supplied>
+<lb n="T85n2887_1404a22"/><supplied reason="lost">頂礼</supplied><supplied reason="lost">佛足，歡喜奉行。 《報父母恩重經》</supplied>經名漶漫，此處根據本窟<foreign xml:lang="en">a</foreign>壁補充。
+<lb n="113"/>……年六月<g>卄</g>六日清信女滿□此字尚存零星筆劃，但其下端及右半部風化嚴重。項目組雖然多次現場觀察，仍無法確定其字。學者或讀“月”，或“仴”，或“相”。此字的不同釋讀，詳見上文“討論”部分。供<supplied reason="lost">養。</supplied>經文校對：項目研究組；復原校記：蔡穗玲
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

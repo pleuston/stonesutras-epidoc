@@ -1,0 +1,830 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>The Sutra as Stupa</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Tsai Suey-Ling</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shandong_volume4" xml:lang="en">Shandong Volume 4</title>
+                <title n="shandong_volume4" xml:lang="zh">山東省第四卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="3"/>
+            </seriesStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>Februar 15–17, 2021</date>
+                <respStmt>
+                    <name>Jan</name>
+                </respStmt>
+                <item>file created </item>
+            </change>
+            <change>
+                <date>March 15, 2021</date>
+                <respStmt>
+                    <name>Jan</name>
+                </respStmt>
+                <item>revised work </item>
+            </change>
+            <change>
+                <date>March 17, 2021</date>
+                <respStmt>
+                    <name>Jan</name>
+                </respStmt>
+                <item>revised work </item>
+            </change>
+            <change>
+                <date>March 31, 2021</date>
+                <respStmt>
+                    <name>Jan</name>
+                </respStmt>
+                <item>revised work </item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="SL_stupa">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">此經是塔 </head>
+                <head type="author">蔡穗玲<space n="2"/><!--宗世强-->
+                </head>
+                <quote>須菩提，在在處處，若有此經，一切世間天、人、阿修羅所應供養。當知此處，即爲是塔，皆應恭敬作禮圍繞，以諸華香而散其處。</quote>
+                <p>
+                    <anchor xml:id="Sueyling_start_zh"/>以上引文即本卷<ptr type="infra" target="JSY_1.svg"/>和本卷上下册封三經石峪刊刻《金剛經》原狀録文復原圖中最後一行（第45行）經文。此句出自鳩摩羅什（<foreign xml:lang="sa">Kumārajīva</foreign>；343－413）譯本，是理解經石峪刻經的意義及儀式功能的關鍵。經石峪《金剛經》自刊刻已降，其儀式用途未見載籍，本文通過細緻考察刻經的内容及其布局設計，推測該址最初被構想爲一座佛塔，以供信衆繞行禮拜。<note>感謝韓文彬（<foreign xml:lang="en">Robert E. Harrist Jr</foreign>）、何書群（<foreign xml:lang="en">Michael
+                            Radich</foreign>）、周郢、宗世强、王平國（<foreign xml:lang="en">Manuel
+                            Sassmann</foreign>）、陳婷婷、馬本漢（<foreign xml:lang="en">Martin
+                            Bemmann</foreign>）、傅智慧（<foreign xml:lang="en">Sophie
+                            Florence</foreign>）、中山耶（<foreign xml:lang="en">Jan
+                            Mühlenbernd</foreign>）、何佳麗和蔣天任針對本文提供灼見。感謝惟昇法師授允刊布<ptr target="Prajna_circumambulation_IMG_0098.JPG"/>。</note>
+                </p>
+
+
+
+                <div>
+                    <head>經石峪刊刻《金剛經》末段</head>
+                    <p>經石峪刊刻《金剛經》以上文所引經文作結，這段文字清晰闡明了作爲大乘經典的《金剛經》所具有的宏大功德。抄經、受持、誦讀、講經的功德超越了任何形式的供養，甚至包括捨弃性命。相比而言，修行小乘或“小法”的信徒則永遠無法獲得最終的證悟。如刻經第42行以下的段落:<note xml:id="Zhaoming32fen_zh">此段落爲《金剛經》三十二分的第十五分。《金剛經》三十二分法相傳爲梁武帝（464－549）長子昭明太子蕭統（501－531）所作。不過，經石峪本《金剛經》無此分法。<!--通常把此段作爲第15分。相傳梁武帝（464－549）長子昭明太子蕭統（501－531）將《金剛經》分爲三十二分。經石峪本《金剛經》無此分法，三十二分法的石刻《金剛經》僅始於9世紀。--></note>
+                    </p>
+                    <quote>
+                        <anchor xml:id="Sutra_firstPassage_zh"/>
+                        <hi rend="color-headings">/42/</hi>……“須菩提，若有善男子、善女人，初日分以洹河沙等身布施，中日分復以洹河沙等身布施，後日分亦以洹<hi rend="color-headings">/43/</hi>河沙等身布施，如是无量百千万億劫以身布施；若復有人，聞此經典，信心不逆，其福勝佊，何况書寫、受持、讀誦、爲人解説。若有人能受持<hi rend="color-headings">/44/</hi>讀誦，廣爲人説，如來悉知是人，悉見是人，皆得成就不可量、不可稱、无有邊、不可思議功德，如是人等，即爲荷擔如來阿耨多羅三藐三菩提。何以故？須菩提，若樂小法者，着我見、人見、衆生見、壽者見，則扵此經，不能聽受讀誦、爲人解説。<hi rend="color-headings">/45/</hi>須菩提，在在處處，若有此經，一切世間天、人、阿修羅所應供養。當知此處，即爲是塔，皆應恭敬作禮圍繞，以諸華香而散其處。<note>《金剛般若波羅蜜經》T#235，8：750c20－23。英譯由項目研究組根據何離巽<ref type="biblio" target="Harrison2006">第150－151頁</ref>以及孔慈（孔澤）<ref type="biblio" target="Conze1957">第79－80頁</ref>修訂。</note>
+                    </quote>
+
+                    <p>
+                        <anchor xml:id="ShengguoSi_Stele_SD4_zh"/>此段經文亦刊刻於紀年爲东魏天平四年（537）<note>題記作：“大魏天平四年正月（537年1月27日至2月24日）敬造。”</note>的傳出自曲阜勝果寺的造像碑碑陰（<ptr target="SG_1_P1000088_seitlich-beschnitten.jpg"/>，以及<ptr target="SG_1_P1000125_seitlich-beschnitten.jpg"/>）。<note>此造像刻經碑於1907年入藏日本，現存東京大學文學部。《中國佛教石經·山東省第五卷》將詳細討論此碑。</note>這意味着，6世紀山東的佛教僧團已將《金剛經》的這段經文視作關捩。因此，經石峪刻經以此段作結，且無意續刻，合乎邏輯。<note>根據姜豐榮的調查，經石峪刻經亦以此段作結，即第十五分經文作結。姜豐榮<ref type="biblio" target="JiangFengrong1989">第82頁</ref>。賴非則認爲，刻經原本還有一段文字，以第十六分經文作結。賴非<ref type="biblio" target="LaiFei2007">第65頁</ref>；<ref type="biblio" target="LaiFei2019">第218頁</ref>。</note>雖未刊刻經文全文，但其教義内容仍可構成完整的獨立篇章。</p>
+                    <p>刻經始於經題及開卷語，繼之闡述菩薩“應無所住而生其心”這一核心教義，且以不斷重複的節奏闡發“無相”<note>關於鳩摩羅什譯本中“相”字用法的深度解析，見左冠明<ref type="biblio" target="Zacchetti2015a"/>。</note>與“無住”的概念。<note>刻經更爲詳盡的内容，見本卷<ptr type="infra" target="Sutra_Content_start_zh Sutra_Content_end_zh"/>。</note>
+                        上引最後一段經文作爲刻經結語，巧妙地將經本與刻經址結合，且暗示了此刻經址之儀式用途。</p>
+
+                </div>
+                <div>
+                    <head>是塔？如塔？</head>
+                    <p>受鳩摩羅什《金剛經》譯本影響，漢文譯者大都將本文開篇所引經句作如下理解：《金剛經》將其所在之處轉化成爲一座佛塔。换句話説，《金剛經》相當於一座存放佛陀舍利的佛塔（圖例見<ptr target="Zwalf_PlateXI-299-2.jpg"/>）。如鳩摩羅什譯本所言：“當知此處，即爲是塔。”“即”“爲”“是”三字明確表明了三重肯定，而其要旨爲後世譯者接受。<note>鳩摩羅什《金剛經》譯本的各後出漢文譯本的源流，見何離巽<ref type="biblio" target="Harrison2010a"/>。 </note>菩提流支/菩提留支（<foreign xml:lang="en">Bodhiruci</foreign>，活動於508－535年）譯此句爲：“當知此處，則爲是塔。”<note>《金剛般若波羅蜜經》T#236a，8：755a13。</note>而真諦（<foreign xml:lang="sa">Paramārtha</foreign>；499－569）譯爲：“當知此處於世間中即成支提（<foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">*Caitya</hi></foreign>）。”<note>“<foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">*Caitya</hi></foreign>
+                            <foreign xml:lang="zh">”</foreign>（支提）指神聖之所，此處代指佛塔。《大正藏》本將《金剛般若波羅蜜經》T#236b歸爲菩提流支的重譯本，實際譯者是真諦。有關此問題，見方廣錩<ref type="biblio" target="Fangguangchang1995a">第73頁，以及《漢文佛典譯者辨正資料庫》<foreign xml:id="en">CBC@database
+                                (https://dazangthings.nz/cbc/text/4691/</foreign>，檢索於2021年2月2日）</ref>。</note>笈多（卒於619年）譯本則將“<foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">*Caitya</hi></foreign>”音譯作“支帝”，其語法近乎印度語原文：“禮右繞作彼地分有當，支帝彼地分有當。”<note>《金剛能斷般若波羅蜜經》T#238，8：769b25－26。智昇（活動於730年前後）早已指出，笈多的翻譯僅是“未及練覆”的草稿。有關笈多譯經的重要研究，見左冠明<ref type="biblio" target="Zacchetti1996"/>。正如左冠明（<foreign xml:lang="en">Stefano
+                                Zacchetti</foreign>）所言，笈多所譯與其説是翻譯，不如説是“梵文本的平行文”（第142頁），一種“未完成的翻譯”（第144頁）。譯文中的漢語語素嚴格遵循梵文單詞順序，完全違背漢語語法。因而，若不參考梵文本，其譯文難以理解。例如，在此種漢語的語義轉借之下，梵文詞尾甚至在某些情况下機械性地出現在漢文裏。
+                        </note>
+                            義净（635－713）將“<foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">*Caitya</hi></foreign>”譯爲“制底”：“<!--所在之處，若有此經，-->當知此處，則是制底。”<note><!--《佛説能斷金剛般若波羅蜜多經》卷1. CBETA, T08, no. 239, p. 773, c28.-->《佛説能斷金剛般若波羅蜜多經》T#239，8：773c27－28。</note>
+                    </p>
+                    <p> 最早的《金剛經》注本傳爲鳩摩羅什的學生及其翻譯團隊的成員僧肇（384－414）所作，他對此句作如下注釋：“地是無知，法處故貴。”<note><!--
+                                    《金剛經注》卷1. CBETA, X24, no. 454, p. 401, a18 // Z 1:38, p. 214, c8 // R38, p. 428, a8-->《金剛經注》R38：428a8。</note>
+                            生活在經石峪《金剛經》刊刻年代的高僧智顗（538－597）所著《金剛般若經疏》轉引此注且明示《金剛經》所刻之處即是佛塔：“人皆宗重，天人供養，此處是塔。”<note>《金剛般若經疏》T#1698，33：81a18－21：“在在處處下。地是無知，法處故貴。雖復廢言息義，此處常有天龍圍遶。如帝王所居之處，人皆宗重。天人供養，此處是塔，恭敬作禮，香花而散也。”</note>
+                    </p>
+
+                    <p>唯有玄奘（602－664）譯本獨樹一幟，謂開講經文之處所“如佛靈廟”：“若地方所開此經典，此地方所當爲世間諸天及人、阿素洛等之所供養、禮敬、右繞如佛靈廟。”<note>《大般若波羅蜜多經》T#220，7：983b5－7。<!--: 
+                                “復次，善現！若地方所開此經典，此地方所當爲世間諸天及人、阿素洛等之所供養、禮敬、右遶如佛靈廟。-->”英譯參考孔慈（孔澤）<ref type="biblio" target="Conze1957">第80頁</ref>。</note>該本與上述提及的其他譯本大相徑庭。有鑒於此，何離巽（<foreign xml:lang="en">Paul
+                            Harrison</foreign>）將《金剛經》各個梵文寫本及漢文譯本作了細緻比對，就梵漢文本之間的關係得出以下精闢結論：鳩摩羅什譯本確實代表了一個早期的，且篇幅較短的《金剛經》版本。菩提流支和真諦譯本大量保留鳩摩羅什譯本的用語，但是他們所持梵本不同。儘管笈多譯本文句近似印度語言原文，但亦無法基於此復原其所用梵本的原貌。玄奘譯本譯自新版印度語言《金剛經》，爲新譯。義净本不是譯自印度語言譯本，而是結合鳩摩羅什譯本和玄奘譯本的漢文修訂本。<note>何離巽<ref type="biblio" target="Harrison2010a"/>，尤其第218、243頁。<!-- p. 218: that Kumārajīva’s text may indeed
+                                represent more accurately an earlier — and considerably shorter
+                                — recension of the Vaj, even allowing for the distortions arising
+                                from his “methods.” p. 240: In the Vaj,
+for which we have abundant manuscript evidence, we see a continuing
+development of the Sanskrit text. The trend is generally in
+the direction of enlargement and addition.-->
+                        </note> 以上所引義净本經文顯示，義净在此處完全遵從鳩摩羅什譯本。儘管玄奘是一位令人尊崇的取經學僧，但是其《金剛經》譯本却從没有被廣泛接受。<note>羅慕君<ref type="biblio" target="Luomujun2018">第3頁</ref>，統計了敦煌文獻中保存完整的及殘損的《金剛經》，其中3459號爲鳩摩羅什譯本，而玄奘譯本僅存7件。</note>
+                    </p>
+                    <p> 不過，玄奘對《金剛經》的闡釋影響了後世的注疏者。例如，基於玄奘的翻譯，知恩（活動於9世紀）<note>有關知恩活動年代之考證，見蕭文真<ref type="biblio" target="Hsiao2013">第212－255頁</ref>和蕭文真<ref type="biblio" target="Hsiao2015"/>。</note>注釋道：“爲顯説經處開示法身如塔廟故。”<note>《金剛經義記》T#2736，85：117c17。</note>
+                            著名的禪宗僧人慧能（638－713）爲鳩摩羅什所譯此段作注時，援引了般若修行者的例子，却根據玄奘的理解對此句闡釋如下：“若人口誦般若，心行般若，在在處處，常行無爲無相之行。此人所在之處，如有佛塔。”<note>《金剛經解義》R38：679b17－18。</note>
+                    </p>
+
+
+                    <p>
+                                晚期注疏大都沿襲“此處即佛塔”一説。反對天主教的著名高僧蕅益智旭（1599－1655）寫道：“在處有經，即爲是塔。法身舍利，具足在故。”<note>《金剛經破空論》R39：285a5－6。有關蕅益智旭的佛教活動，見<ref type="biblio" target="McGuire2014"/>。其中，他刺血書寫《金剛經》一事，見<ref type="biblio" target="McGuire2014">第184－185頁，注51</ref>。</note>
+                            居士、行醫者石成金（1659?－1736?）對此心有戚戚：“當知此處，便是如來真身舍利寶塔。”<note>《金剛經石注》R
+                                40：191a8。有關石成金注解的社會背景，見<ref type="biblio" target="Brokaw2007">第422頁</ref>。有關如來真身舍利，見沈雪曼<ref type="biblio" target="ShenHsuehman2001"/>、汪悦進<ref type="biblio" target="WangEugene2005a"/>、何書群<ref type="biblio" target="Radich2007">第460－462頁和注952</ref>，更多參考文獻見何書群此文此注。</note>
+                                最早在美國教授禪宗的釋宗演（1860－1919）對此表達了同樣的觀念：“此處即如來眞身舍利塔。”<note>釋宗演<ref type="biblio" target="Shaku1900">第67－68頁</ref>。有關釋宗演促進禪宗在西方傳播所做的貢獻，見夏富<ref type="biblio" target="Sharf1993">第7－12頁、第7頁，注10</ref>。</note>
+                                當代極具影響力的經講修道者星雲大師，對此予以簡潔明了的闡釋：“此經所在之處，即是塔廟。”<note>星雲<ref type="biblio" target="Xingyun2017">第272頁</ref>。星雲大師的傳記，見符芝瑛<ref type="biblio" target="Fuzhiying2006"/> 以及此書英文版，符芝瑛<ref type="biblio" target="Fuzhiying2008"/>。</note>
+                    </p>
+
+
+                    <p>
+                            上引各漢文譯句均出自梵文本“<foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">sa pṛthivīpradeśaś caityabhūto bhavet</hi></foreign>”，其文義模棱兩可。正如蕭平（<foreign xml:lang="en">Gregory
+                                Schopen</foreign>）指出，此句既可理解爲經文所在之處“是塔”，亦可理解爲“如塔”。<note>蕭平<ref type="biblio" target="Schopen1975">第150頁</ref>。</note>鳩摩羅什譯本在本文開篇引文處給予“是塔”的三重肯定，而《金剛經》此前段落則僅强調有此經處應“如佛塔廟”給予供養：</p>
+                    <quote>須菩提！隨説是經，乃至四句偈等，當知此處，一切世間天、人、阿修羅皆應供養，如佛塔廟，何况有人盡能受持讀誦。<!--須菩提！當知是人成就最上第一希有之法，若是經典所在之處，則爲有佛，若尊重弟子。-->
+                        <note>《金剛般若波羅蜜經》T#235，8:
+                        750a6－8。</note><!--<note>引文全文見<ptr type="infra" target="likeStupa_zh"/>。</note>-->
+                    </quote>
+
+                    <p> 西方學界一度熱衷於討論這一話題。德國佛教研究學者傅維勒（<foreign xml:lang="en">Friedrich
+                                Weller</foreign>）贊同的看法是，經文所在之處“已然成爲聖地”。<note>傅維勒<ref type="biblio" target="Weller1965">第159頁，第160段</ref>。德文原文作“<foreign xml:lang="en">ein
+                                Heiligtum geworden</foreign>
+                            <foreign xml:lang="zh"/>”。</note>
+                            蕭平<!--（<foreign xml:lang="en">Gregory Schopen</foreign>）-->進而提出：與《金剛經》有關的經書崇拜（<foreign xml:lang="en">cult of the
+                                book</foreign>）使此地“成爲一個真正的、真實的、正規的聖地”<!--（<foreign xml:lang="en">becomes a true, a real, a proper sacred place</foreign>）-->，與之相對的是“普通聖地”<!--（<foreign xml:lang="en">an ordinary sacred place</foreign>）-->，即一座瘗藏舍利的佛塔。<note>蕭平<ref type="biblio" target="Schopen1975">第178頁</ref>。蕭平强調大乘佛教的經書崇拜重於佛塔崇拜，并論述由口述傳統至書面傳統的轉變。</note>
+                                何離巽<!--（<foreign xml:lang="en"> Paul Harrison</foreign>）-->支持争論句子的雙重意義性，但稍稍削弱了蕭平觀點的主觀性。<note>何離巽<ref type="biblio" target="Harrison2006">第148頁，注57。</ref>
+                        </note>德魯斯（<foreign xml:lang="en">David
+                        Drewes</foreign>）則徹底挑戰蕭平的觀點，而將這段文字如此解讀：“凡牢記、背誦、解説般若波羅蜜多之處，將安然不受侵害，因爲般若波羅蜜多使此地成爲如聖壇一般的地方” <!--（<foreign xml:lang="en">Wherever one memorizes, recites, and/or teaches the <foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">Prajñā­pāra­mitā</hi></foreign> will be safe from harm because the <foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">Prajñā­pāra­mitā</hi></foreign> will make that place caityabhūta [<hi rend="italic">like</hi> a shrine].</foreign>）-->
+                        <note>德魯斯<ref type="biblio" target="Drewes2007">第121頁</ref>。 </note>
+                    </p>
+                    <figure rend="left" xml:id="P2168_BnF.jpg">
+                        <head xml:lang="en">The <hi rend="italic">Heart Sutra</hi> in the shape of a pagoda.
+                            Hanging scroll, ink and colors on paper, 74 × 30 cm, Dunhuang, ninth century;<lb/>
+                            Bibliothèque nationale de France, Paris (Pelliot chinois P. 2168); source:
+                            gallica.bnf.fr</head>
+                        <head xml:lang="zh"> 塔狀《心經》。掛軸，水墨彩繪，紙本，74厘米×30厘米。敦煌出土，9世紀。<foreign xml:lang="en">P.
+                                2168</foreign>，巴黎法國國家圖書館藏<!--采自：<foreign xml:lang="en">gallica.bnf.fr</foreign>-->
+                        </head>
+                        <graphic url="P2168_BnF.jpg" height="165mm"/>
+                    </figure>
+
+                    <p>
+                        如上所述，傅維勒和蕭平的看法可以得到漢文主流譯本的佐證。不僅鳩摩羅什譯《金剛經》這句經文措辭明確，《妙法蓮華經》亦是如此，宣稱佛經即佛陀之法身，因此，可以用佛經取代供奉於佛塔中的佛陀舍利。《妙法蓮華經》曰：
+                            <quote>
+                                在在處處，若説、若讀、若誦、若書，若經卷所住處，皆應起七寶塔，極令高廣嚴飾，不須復安舍利。所以者何？此中已有如來全身。<note>《妙法蓮華經》T#262，9:
+                                    31b26－29。英譯據郝理庵<ref type="biblio" target="Hurvitz1976">第178頁稍加潤飾</ref>。此經梵文本，見崴德亞<ref type="biblio" target="Vaidya1960">第231.1－7段</ref>。克爾恩<ref type="biblio" target="Kern1884">第220頁</ref>，將此段經文從梵文譯成英文，傳達了相同的教義：“藥王菩薩（<foreign xml:lang="sa">Bhaishagyarāga</foreign>），當該法經（<foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">Dharmaparyāya</hi></foreign>）在地球上的任何一處講解、説法、書寫、研習或以唱合形式念誦時，在該地即應建起一座宏偉、飾以寶物、高大寬敞的如來塔廟（<foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">tathāgatacaitya</hi></foreign>）；因爲如來佛之身已總集於該地，而不必於塔廟之内存奉如來佛的舍利。”
+                            </note>
+                        </quote>
+                    </p>
+                    <p> 上文所引蕅益智旭、石成金、釋宗演及蕭平所言“如來全身”，正反映了此段經文。</p>
+
+                    <p> 佛塔可以在二維平面上“營建”。紙張、絹或石<!--料-->上的經文往往組合成從窣堵坡演變而來的中國式佛塔的形狀（<ptr target="DiamondSutraStupa_Yuan_PM_Taibei.jpg"/>及<ptr target="P2168_BnF.jpg"/>）。<note>如朗宓榭<ref type="biblio" target="Lackner1990"/>所説，對於“圖”的安排是古代中國將文本視覺化的常見形式。例如，《金剛經》塔狀刻石拓片，見陸耀華<ref type="biblio" target="Luyaohua1982">第38頁，圖4</ref>。關於塔狀《金剛經》的研究，見陽寶頤<ref type="biblio" target="Yangbaoyi2014"/>、陳亞建<ref type="biblio" target="Chenyajian2017"/>以及歐旎兒<ref type="biblio" target="ONeal2018"/>。</note>
+                            石峪刻經的擘畫者一方面充分利用了花崗石坪的地貌，既不浪費任何花崗岩的表面，也未占用大量人力去清理其邊緣的礫石和泥土；另一方面，刻經最後一句經文可能啟发了擘畫者，將經文排列成近似佛塔的形狀。刻經面首先從石坪的東側節節上升（<ptr target="Layout_JSY_1_Tokyo.jpg"/>）。石坪表面的中間部分微微鼓起，清順治十八年（1661）的一則刻銘將其比喻爲便腹（經石峪<hi rend="bold">43</hi>號刻銘“石能暴腹也傳經”）。到達石坪最高點之後，因石坪向下傾斜，刻經左半部分每行首字漸次下降。再往左側，有一則供養人題刻（經石峪<hi rend="bold">2</hi>號刻銘），其位置類同鄒城鐵山17米高的《石頌》刻銘（鐵山<hi rend="bold">2</hi>號），皆位於刻經的左側。鐵山刻經呈碑狀（<ptr target="Tie_baoping_schema.jpg"/>）。<note>《中國佛教石經·山東省第二卷》<ref type="biblio" target="Shandong_2">第149－174頁</ref>。</note>經石峪刻經西側的供養人題記則使石坪上整個 刻經面的布局近乎對稱，如同是一座佛塔的輪廓。</p>
+                    <p>
+                        一則晚期的非佛教材料，也出乎意料地佐證了以上觀點。可能受經文内容或刻經布局的啟發，清朝高官蘇廷玉（1783－1853）將其有關經石峪的七言律詩題名作“石經塔”，而非“經石峪”。<note>《亦佳室詩文鈔》<ref type="biblio" target="Yijiashishiwenchao2016">第175頁</ref>。此書的木刻本《亦佳室詩文鈔》<ref type="biblio" target="Yijiashishiwenchao2012">目録，第141頁</ref>，確認“塔”非“峪”的手民之誤。</note>雖然蘇廷玉身爲懷疑論者，“千秋疑信都參半”，但他確實掌握了經石峪中的佛法精髓：“梵音佛法真無地”。<note>蘇廷玉《石經塔》全詩，參見本卷“文獻輯録”部分<ptr type="infra" target="SuTingyuDiscussion"/>，“蘇廷玉”條。</note>蘇廷玉爲經石峪之中美景所吸引的同時，又如多數傳統金石學家一樣，提出了刻經書法的作者問題。<note>關於這一金石學傳統，見本卷上册《經石峪刻經研究史》一文。</note>然而，蘇詩中“石經塔”一詞的使用可證，即使一位對佛教半信半疑之人，也能在刻經中看見佛塔之形。 </p>
+
+                    <p>泰山巨大之石坪上，經石峪刻經厚重的體量實實在在地表明，《金剛經》刻經是一座具有如來之身的佛塔。 </p>
+                </div>
+
+
+                <div>
+
+                    <head xml:lang="zh">旋繞儀式</head>
+                    <p>
+                        <anchor xml:id="circumambulation_start_zh"/>
+                            佛陀涅槃之後，尊崇佛塔及佛經可以確保佛陀教誨得以延續。正如經石峪《金剛經》最後一句經文所宣示，尊崇禮拜應以旋繞（梵文<foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">pradakṣiṇā</hi></foreign>）儀式施行。以此爲主題的圖像在印度比比皆是。<ptr target="Zwalf_PlateXI-299-2.jpg"/>所示犍陀羅浮雕即爲一例。左側兩位僧人及右側一對居士夫婦皆以右肩朝向佛塔，以順時針方向繞行。男居士右手持香爐，其他禮拜者則以虔誠敬拜的姿態合掌。浮雕後排，佛塔左右兩側各有背光下手持蓮花的菩薩。<note>茲瓦孚<ref type="biblio" target="Zwalf1996">第1册：第133頁，圖版XI；第2册：第178頁</ref>。</note>
+                        香爐與蓮花正是上引經文所云兩種用於旋繞儀式的供養品。繞塔儀式可旋繞一匝、三匝、七匝甚至千百匝以上。 </p>
+                    <p>
+                                梵文“<foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">pradakṣiṇā</hi></foreign>”一詞有多種漢文翻譯。有的譯法接近原義，如“旋繞”“右繞”“繞右”“圍繞”等，鳩摩羅什采用“圍繞”一詞。另一種漢化的譯法則是“行道”，此詞不僅涵蓋繞行禮拜之意，亦指在迴廊或庭院中，或在兩點之間，恭謹來回行走，而與梵文“<foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">caṅkrama</hi></foreign>”（經行）一詞有所關聯。<note>艾澤頓<ref type="biblio" target="Edgerton1970">第221－222頁</ref>。《佛光大辭典》<ref type="biblio" target="foguang_cidian1988">第2563<!--c-->－2564<!--c-->頁</ref>。 </note>
+                    </p>
+                    <figure place="float" rend="left" n="figure" xml:id="Tie_baoping_schema.jpg">
+                        <head xml:lang="zh">鐵山刻經址航拍正視圖，展現鐵山刻經<hi rend="bold">1－4</hi>號的位置，其中，鐵山<hi rend="bold">4</hi>號爲推測位置。2005年拍攝</head>
+                        <head xml:lang="en">Rectified aerial view of the inscription site on Mount Tie,
+                            showing the positions of <hi rend="bold">Tie 1–4</hi> (<hi rend="bold">Tie 4</hi>
+                            hypothetical); photograph taken in 2005</head>
+                        <graphic url="Tie_baoping_schema.jpg" height="170mm"/>
+                    </figure>
+
+                    <p>
+                            旋繞儀式在中國至今依然喜聞樂見。不但印度經典如《金剛經》宣揚其重要性，而且一些中土撰述經典同樣如此。作於460年至464年的《提謂波利經》以在家信徒爲受衆，相傳由曇靖（活動於5世紀中葉）所撰。此書宣稱：“旋塔有五福德，一後世得端正好色，二得聲音好，三得生天上，四得生王侯家，五得泥洹道。”<note>
+                                英譯見沈丹森<ref type="biblio" target="Sen2003">第61頁</ref>。另參見黎惠倫<ref type="biblio" target="Laiwhalen1987">第26頁</ref>。有關此經的深入研究，見牧田諦亮<ref type="biblio" target="Makita1976">第148－212頁</ref>，以及新田優<ref type="biblio" target="Shinden2016"/>。 </note> 劉淑芬以有力的碑銘證據指出，5、6世紀中國北方的鄉村民衆亦舉行旋繞禮拜儀式，這些信衆“設像行道”。<note> 劉淑芬<ref type="biblio" target="LiuShufen1993">第508頁</ref>。劉淑芬<ref type="biblio" target="LiuShufen1995">第39頁</ref>。</note>
+                                “行道主”將其名字刊刻於供養碑上，宣告他們施予僧侣嚫資，以供養僧侣指導并執行旋繞禮拜儀式。<note>劉淑芬<ref type="biblio" target="LiuShufen1993">第525頁</ref>。劉淑芬<ref type="biblio" target="LiuShufen1995">第40頁</ref>。</note>
+                    </p>
+
+                    <p>刻於东魏天平四年（537）的勝果寺石造像刻經碑高僅46.5厘米，便於挪動。佛教徒可以將其置於寺廟大堂内外，以遵從碑陰所刻《金剛經》末句的指示，以此爲中心舉行繞行儀式；也可以同時尊崇三寶，碑陽的本尊及侍從雕像可以呈現佛寶和僧寶（<ptr target="SG_1_P1000125_seitlich-beschnitten.jpg"/>），法寶則體現於碑陰的經文（<ptr target="SG_1_P1000088_seitlich-beschnitten.jpg"/>）。此碑上有代表如來法身的經文，因此也可視作佛塔。而在形式上，碑陰佛像背光的圓轉凸起面使刻於其上的經文甚至宛如經石峪刻經，呈現類似佛塔的形狀（<ptr target="Layout_JSY_1_Tokyo.jpg"/>）。 </p>
+
+
+                    <p>勝果寺小型碑刻這個例子説明旋繞行道是一種閲讀神聖文本的方式，正如尤班克斯（<foreign xml:lang="en">Charlotte Eubanks</foreign>）所言：“旋繞儀式是佛教廣泛傳播過程中的一種具體表現，‘閲讀’經本無需逐字釋讀經文的意義，這是廣泛傳布的佛教觀念的特定體現。”<!--（<foreign xml:lang="en">Circumambulatory reading is a specific manifestation of pervasive Buddhist notions that ‘reading’ need not necessarily involve a word-for-word parsing of meaning.</foreign>）-->
+                        <note>尤班克斯<ref type="biblio" target="Eubanks2010">第3頁</ref>。
+                                相比於不可旋轉的石經，尤班克斯更關注可旋轉的物體，例如轉輪藏、卷軸，甚至DVD光盤等。然而，許多轉輪藏自身并不能移動，需信徒圍其繞行。北山大足石刻第136窟是轉輪藏被雕造於石窟的一例，見張總<ref type="biblio" target="ZhangZong2015b">第848頁</ref>。全面討論轉輪藏的英文著作，參見傅路德<ref type="biblio" target="Goodrich1942"/>。</note>尤其是她確認了“一種不斷出現的大乘佛教對閲讀的觀念，即閲讀作爲一種與旋繞儀式相關聯的空間化的禮拜活動。” <!--（<foreign xml:lang="en">a recurrent <foreign xml:lang="sa">Mahāyāna</foreign> notion of reading as a spatialized ritual activity linked to circumambulation.</foreign>）-->
+                        <note> 尤班克斯<ref type="biblio" target="Eubanks2010">第2頁</ref>。</note>
+                                而旋繞儀式是“壓縮式、象徵性或代表性的多種閲讀方式”之一<!--（<foreign xml:lang="en">a variety of techniques for compressed, emblematic, or representative reading</foreign>）-->。<note>尤班克斯<ref type="biblio" target="Eubanks2010">第3頁</ref>。尤班克斯更爲詳盡的觀察及觀點詳見<ref type="biblio" target="Eubanks2011"/>。</note>
+                    </p>
+                    <p>
+                            經石峪刻經也體現了“旋繞儀式性閲讀”的觀念。歷代默默無聞的佛教信徒曾來參訪經石峪，在此吟誦或撒播鮮花，舉行旋繞行道轉經儀式。可想而知，無論經文刊刻未竟時，還是刊刻完成之後，6世紀虔誠的僧侣和信徒曾在經石峪莊嚴地圍着刻經旋繞。正如韓文彬（<foreign xml:lang="en">Robert E. Harrist Jr.</foreign>）敏鋭體察到：“可以想見的是，禮拜者沿着刻經斜坡上的 ‘甬道’上下行走，以此爲一種儀式性之動作。”<!--（<foreign xml:lang="en">It is [also] possible to envision worshipers walking up and down the ‘aisles’ of the carved slope as a form of ritual movement.</foreign>）-->
+                        <note>韓文彬<ref type="biblio" target="Harrist2008">第189頁</ref>。</note>
+                        所謂刻經斜坡上的“甬道”即第10行、第18行及第24行刻經東側的空白行（見本卷<ptr type="infra" target="JSY_1.svg"/>和本卷上下册封三原狀録文），信徒可在不踩踏神聖文字的情况下於經文間行走。<note>韓文彬<ref type="biblio" target="Harrist2008">第174－175頁</ref>。</note>
+                        確實，“行道”這一出現在6世紀中國北方佛教造像碑上的名相術語，暗示在經石峪旋繞儀式可能變作其他形式。就修行求道而言，書丹及刊刻本身甚或也是“行道”的一種方式。因此，我們可以合理地假設，在花崗岩石坪之製作刻經的書丹者及刻工在此“行道”。 </p>
+                    <figure rend="center" xml:id="Zwalf_PlateXI-299-2.jpg">
+                        <head xml:lang="en">Panel showing a stupa worshipped by monks and a lay couple. 15 ×
+                            19.3 × 5 cm, approximately first century, Swat, Pakistan; British
+                            Museum<!-- (OA 1902.10-2.29)-->, London; after <ref type="biblio" target="Zwalf1996"/> 1: pl. XI, no. 299</head>
+                        <head xml:lang="zh">僧俗繞塔浮雕。約1世紀<!--左右-->，斯瓦特，巴基斯坦，15厘米×19.3厘米×5厘米，英國大英博物館藏。采自茲瓦孚<ref type="biblio" target="Zwalf1996">第1册：圖版XI，299號</ref>
+                        </head>
+                        <graphic url="Zwalf_PlateXI-299-2.jpg"/>
+                    </figure>
+                    <p>近年来，據我們作爲參與者觀察當地活動所見，泰山經石峪恢復了繞行儀式。2018年，泰安般若寺（即紅廟寺）住持惟昇法師（生於1973年）引領一衆信徒前往經石峪舉行旋繞禮拜儀式（<ptr target="Prajna_circumambulation_IMG_0098.JPG"/>）。禮拜團以三步一跪、五體投地的方式虔誠前行，在新建於20世紀的維護刻經的圍欄旁繞行石刻《金剛經》。<note>蔡穗玲和宗世强<ref type="biblio" target="Tsai_Zong2019">第41－42頁</ref>。</note>
+                    </p>
+
+                    <p>倘若鎸刻巨幅《金剛經》的佛教僧團目睹這場跨越千年的繞行儀式，必千古同慨，瞬領其意。如此莊嚴肅穆的儀式，如同刻經一樣幸存下來，吸引着無數信徒前來泰山經石峪。<note>史帝文森<ref type="biblio" target="Stevenson2008">第139頁</ref>，敏鋭觀察到5世紀至8世紀的中國“見證了具有强大凝聚力的佛教儀規和經文傳統”<!--（<foreign xml:lang="en">witnessed the emergence of powerfully cohesive traditions of Buddhist ritual norm and discourse</foreign>）-->，而“事實證明這一傳統非常穩定……<!--（<foreign xml:lang="en">proved remarkably stable</foreign>）。史帝文森的論述證實了我們對經石峪所作文化人類學的“參與觀察法”（<foreign xml:lang="en">participant observation</foreign>）是合理的：“-->儀式實踐的新過程和模式通常參照大量的儀規文獻和存世經文而産生，而這些禮儀實踐則經常自覺地以南北朝晚期、隋朝及初唐爲範例。”<!--（<foreign xml:lang="en">As new programs and modes of ritual performance took shape, they typically did so with reference to a body of ritual literatures and living discourses of ritual performance that harked—often consciously—to exemplars of the late North-South Dynasties, Sui, and early Tang.</foreign>）
+                            -->
+                        </note>
+                        <anchor xml:id="Sueyling_end_zh"/>
+                    </p>
+                    
+                </div>
+<div>
+  <p>  </p>
+  <figure rend="center" xml:id="Prajna_circumambulation_IMG_0098.JPG">
+    <head xml:lang="en">Ritual of circumambulation in 2018, led by Venerable Weisheng of
+      the Banre Monastery, Tai’an; reproduced with permission from Venerable Weisheng </head>
+    <head xml:lang="zh">泰安般若寺惟昇法師於2018年主持經石峪繞經禮拜儀式。惟昇法師授權刊布 </head>
+    <graphic url="Prajna_circumambulation_IMG_0098.JPG"/>
+  </figure>
+</div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The Sutra as Stupa</head>
+                <head type="author">Tsai Suey-Ling</head>
+                <quote>
+                    <hi rend="italic">
+                        <foreign xml:lang="sa">Subhūti</foreign>, at whatever site this sutra is present, such
+                        a site should be venerated by the whole world including celestials, humans, and
+                        asuras. You should know that such sites shall indeed become stupas, which all need to
+                        be venerated by ritual circumambulation and by scattering flowers and </hi>[<hi rend="italic">burning</hi>]<hi rend="italic"> incense all over this site. </hi>
+                    <!-- <foreign xml:lang="zh">須菩提，在在處處，若有此經，一切世間天、人、阿修羅所應供養。當知此處，即爲是塔，皆應恭敬作禮圍繞，以諸華香而散其處。</foreign>
+                -->
+                </quote>
+                <p>
+                    <anchor xml:id="Sueyling_start"/> The final column 45 of the carved text of the <hi rend="italic">Diamond Sutra </hi>in Sutra Stone Valley <foreign xml:lang="zh">經石峪</foreign> ends with the above sentence, as shown in our reconstruction (layout
+                    text on p. <ptr type="infra" target="JSY_1.svg"/>). This sentence from the Chinese
+                    translation of the sutra by <foreign xml:lang="sa">Kumārajīva</foreign> (343–413) provides
+                    the key to understanding the significance and ritual function of the site. Although we
+                    have no records on the ritual use of the site from the time when the sutra was carved,
+                    this essay will argue that both the text itself and its configuration on the granite slope
+                    were conceived as a stupa to be venerated through prayerful circumambulation.<note>I am
+                        deeply grateful to Robert E. Harrist Jr., Michael Radich, Ying Zhou <foreign xml:lang="zh">周郢</foreign>, Shiqiang Zong <foreign xml:lang="zh">宗世强</foreign>,
+                        Manuel Sassmann, Tingting Chen <foreign xml:lang="zh">陳婷婷</foreign>, Martin Bemmann,
+                        Sophie Florence, Jan Mühlenbernd, Jiali He <foreign xml:lang="zh">何佳麗</foreign> and
+                        Tianren Jiang <foreign xml:lang="zh">蔣天任</foreign> for their insightful inputs to this
+                        essay. In addition, we are grateful to Venerable Weisheng <foreign xml:lang="zh">惟昇法師</foreign> for his generous permission to publish the image fig. <ptr target="Prajna_circumambulation_IMG_0098.JPG"/>.</note>
+                </p>
+                <div>
+                    <head>The Final Passage</head>
+                    <p> The passage of the <hi rend="italic">Diamond Sutra</hi> that culminates in the
+                        sentence cited above spells out the overwhelming merits of this Mahayana or Greater
+                        Vehicle (<hi rend="italic">da­sheng</hi>
+                        <foreign xml:lang="zh">大乘</foreign>) scripture. Copying, upholding, reciting, and
+                        expounding the sutra surpass any conceivable offerings, including even the offering of
+                        one’s own life. By contrast, practitioners of the “lesser Dharma (<hi rend="italic">xiao­fa</hi>
+                        <foreign xml:lang="zh">小法</foreign>),” or Small Vehicle (<hi rend="italic">xiao­sheng</hi>
+                        <foreign xml:lang="zh">小乘</foreign>), of “Hinayana” Buddhism will never attain final
+                        enlightenment. Beginning from column 42, the passage reads:<note xml:id="Zhaoming32fen">The passage is the fifteenth of the 32 sections (<hi rend="italic">fen </hi>
+                            <foreign xml:lang="zh">分</foreign>) in the <hi rend="italic">Diamond Sutra</hi>.
+                            This division of the text was allegedly made by Xiao Tong <foreign xml:lang="zh">蕭統</foreign> (501–531), crown-prince Zhaoming <foreign xml:lang="zh">昭明太子</foreign>, the oldest son of Emperor Wu of Liang <foreign xml:lang="zh">梁武帝</foreign> (464–549). In Sutra Stone Valley, however, there is no such
+                            division.
+                            <!--Traditionally this passage is marked as §15 of the sutra, tracing back to the division of thirty-two sections (<hi rend="italic">fen </hi>
+                            <foreign xml:lang="zh">分</foreign>) of the <hi rend="italic">Diamond Sutra</hi> credited to Xiao Tong <foreign xml:lang="zh">蕭統</foreign> (501–531), crown-prince Zhaoming <foreign xml:lang="zh">昭明太子</foreign>, the oldest son of Emperor Wu of Liang <foreign xml:lang="zh">梁武帝</foreign> (464–549). In Sutra Stone Valley, there is no such division. In stone sutras, the division appears only in the ninth century.-->
+                        </note>
+                    </p>
+                    <quote>
+                        <anchor xml:id="Sutra_firstPassage"/>
+                        <p>
+                            <foreign xml:lang="sa">Subhūti</foreign>, if there were a man or a woman of good
+                            family who were to donate their bodies (i.e. give up their lives) in the first
+                            portion of the day as many times as there are grains of sand in the Ganges, and
+                            likewise donate their bodies in the middle portion of the day as many times as
+                            there are grains of sand in the Ganges, and donate their bodies in the latter
+                            portion of the day as many times as there are grains of sand in the Ganges, and
+                            donate their bodies in this manner for immeasurable hundreds, thousands, or
+                            myriads of billions of kalpas; and if there were another who were to listen to
+                            this sutra with a faithful heart free of transgression, the merit of the latter
+                            would exceed that of the former. How much more so the merit of those who copy,
+                            [up]hold and keep, recite from memory and chant [the sutra], and expound it to
+                            others! <foreign xml:lang="zh">
+                                <hi rend="color-headings">/42/</hi>……須菩提，若有善男子、善女人，初日分以洹河沙等身布施，中日分復以洹河沙等身布施，後日分亦以洹<hi rend="color-headings">/43/</hi>河沙等身布施，如是无量百千万億劫以身布施；若復有人，聞此經典，信心不逆，其福勝佊，何况書寫、受持、讀誦、爲人解説。</foreign>
+                        </p>
+
+
+                        <p>
+                            <foreign xml:lang="sa">Subhūti</foreign>, to summarize, there is in this sutra
+                            inconceivable, immeasurable, and boundless merit. The <foreign xml:lang="sa">Tathāgata</foreign> has preached it for those who have set out in the Great
+                            Vehicle, he has preached it for those who have set out in the Highest Vehicle.
+                                <foreign xml:lang="zh">須菩提，以要言之，是經有不可思議、不可稱量、无邊功德。如來爲發大乘者説，爲發最上乘者説。</foreign>
+                        </p>
+                        <p> If there were those who could (up)hold and keep, recite from memory and chant, and
+                            expound it to others at length, the <foreign xml:lang="sa">Tathāgata</foreign>
+                            will know them all, he will see them all, and each would achieve immeasurable,
+                            incomparable, boundless, and inconceivable merit. All such persons then carry the
+                                <foreign xml:lang="sa">Tathāgata</foreign>’s <foreign xml:lang="sa">
+                                <hi rend="italic">anuttarā-samyak-saṃbodhi</hi>
+                            </foreign> (supreme perfect enlightenment) on their shoulders. Why? <foreign xml:lang="zh">若有人能受持<hi rend="color-headings">/44/</hi>讀誦，廣爲人説，如來悉知是人，悉見是人，皆得成就不可量、不可稱、无有邊、不可思議功德，如是人等，即爲荷擔如來阿耨多羅三藐三菩提。何以故？</foreign>
+                        </p>
+                        <p>
+                            <foreign xml:lang="sa">Subhūti</foreign>, those who delight in the Lesser
+                            Doctrines are attached to the (false) views (*<hi rend="italic">
+                                <foreign xml:lang="sa">dr̥ṣṭi</foreign>
+                            </hi>)<note>The asterisk * indicates that the Sanskrit term is a reconstruction
+                                from the Chinese text. We cannot know with certainty whether the
+                                reconstruction accurately represents the source text of <foreign xml:lang="sa">Kumārajīva’s</foreign>
+                                <hi rend="italic">Diamond Sutra</hi>.</note> of self, person (*<hi rend="italic">
+                                <foreign xml:lang="sa">pudgala</foreign>
+                            </hi>), sentient being (*<hi rend="italic">
+                                <foreign xml:lang="sa">sattva</foreign>
+                            </hi>), and lifespan (*<hi rend="italic">
+                                <foreign xml:lang="sa">jīva</foreign>
+                            </hi>). They are unable to hear and keep, recite from memory and chant this sutra,
+                            nor expound it to others. <foreign xml:lang="zh">須菩提，若樂小法者，着我見、人見、衆生見、壽者見，則扵此經，不能聽受讀誦、爲人解説。</foreign>
+                        </p>
+
+
+
+
+
+                        <p>
+                            <foreign xml:lang="sa">Subhūti</foreign>, at whatever site this sutra is present,
+                            such a site should be venerated by all the deities, humans, and asuras in all
+                            worlds. You should know that such sites shall indeed become stupas, which all
+                            should be venerated by ritual circumambulation and by scattering flowers and
+                            [burning] incense all over this site. <foreign xml:lang="zh">
+                                <hi rend="color-headings">/45/</hi>須菩提，在在處處，若有此經，一切世間天、人、阿修羅所應供養。當知此處，即爲是塔，皆應恭敬作禮圍繞，以諸華香而散其處。</foreign>
+                            <note>T#235，8: 750c20–23. Translation by the research group based on <ref type="biblio" target="Harrison2006">150–151</ref> and <ref type="biblio" target="Conze1957">79–80</ref>.</note>
+                        </p>
+                    </quote>
+                    <figure rend="left" xml:id="DiamondSutraStupa_Yuan_PM_Taibei.jpg">
+                        <head>The <hi rend="italic">Diamond Sutra</hi> in the shape of a pagoda. Hanging
+                            scroll, ink and colors on paper, 185.6 × 60.7 cm, Yuan dynasty; Palace Museum,
+                            Taibei; after <ref type="biblio" target="Yangbaoyi2014">79, fig. 7</ref>
+                        </head>
+                        <head xml:lang="zh">書《金剛經》塔。挂軸，紙本，185.6厘米×60.7厘米，元。臺北故宫博物院藏。采自<ref type="biblio" target="Yangbaoyi2014">第79頁，圖7</ref>
+                        </head>
+                        <graphic height="200mm" url="DiamondSutraStupa_Yuan_PM_Taibei.jpg"/>
+                    </figure>
+
+
+
+
+
+                    <p>
+                        <anchor xml:id="ShengguoSi_Stele_SD4_en"/>The same passage is carved on the back of a
+                        stele dated 537,<note>The colophon reads: “Respectfully made in the first month of the
+                            fourth year of the <hi rend="italic">tianping</hi> era of the Great Wei dynasty
+                                <foreign xml:lang="zh">大魏天平四年正月敬造</foreign> (January 27 to February 24,
+                            537).”</note> which is believed to have come from Sheng­guo Monastery <foreign xml:lang="zh">勝果寺</foreign> in Qu­fu <foreign xml:lang="zh">曲阜</foreign> (figs.
+                            <ptr target="SG_1_P1000088_seitlich-beschnitten.jpg"/> and <ptr target="SG_1_P1000125_seitlich-beschnitten.jpg"/>).<note>The stele was taken to
+                            Japan in 1907 and is now kept in in the Museum of the Faculty of Philosophy of
+                                <foreign xml:lang="ja">Tōkyō</foreign> University <foreign xml:lang="zh">東京大學文學部</foreign>. It will be discussed in Shandong 5.</note> This strongly
+                        suggests that the Buddhist community in sixth century Shandong recognized this passage
+                        in the <hi rend="italic">Diamond Sutra</hi> as pivotal. This supports our claim that
+                        the text in Sutra Stone Valley indeed ended with this stunning assertion and was not
+                        meant to continue further.<note>According to Jiang Fengrong’s <foreign xml:lang="zh">姜豐榮</foreign> investigation, too, the text in Sutra Stone Valley ended with the passage, the so-called fifteenth section. <ref type="biblio" target="JiangFengrong1989">86</ref>. However, Lai Fei has suggested that the carved text originally
+                            contained one more passage and ended with the so-called sixteenth section. <ref type="biblio" target="LaiFei2007">65</ref>; <ref type="biblio" target="LaiFei2019">218</ref>.</note> Even though the sutra was not
+                        transcribed in its entirety, the carved text can be considered a pericope in its own
+                        right. </p>
+
+                    <p> The carving begins with the sutra title and the opening narrative frame; it continues
+                        with complete passages expounding the central doctrine that bo­dhi­sattvas “should not
+                        abide anywhere when they bring forth their mind <foreign xml:lang="zh">應無所住而生其心</foreign>.” The concepts of “no-attributes” (<hi rend="italic">wu­xiang</hi>
+                        <foreign xml:lang="zh">無相</foreign>)<note>For an insightful analysis on the usage of
+                            the term <hi rend="italic">xiang </hi>
+                            <foreign xml:lang="zh">相</foreign> in <foreign xml:lang="sa">Kumārajīva</foreign>’s translation, see <ref type="biblio" target="Zacchetti2015a"/>.</note> and “no-abiding” (<hi rend="italic">wu­zhu</hi>
+                        <foreign xml:lang="zh">無住</foreign>) are then elucidated in a repetitive, rhythmic
+                            discourse.<note>For more details, see <hi rend="italic">Sutra Text</hi> in the
+                            present volume, part 1, pp. <ptr type="infra" target="Sutra_Content_start Sutra_Content_end"/>.</note> The final passage
+                        quoted above serves as a conclusion that vividly links the text to the site where it
+                        appears, and indicates the ritual function of this site. </p>
+                </div>
+                <div>
+                    <head>A Stupa or <hi rend="italic">Like</hi> a Stupa?</head>
+                    <p> Following <foreign xml:lang="sa">Kumārajīva</foreign>, most Chinese translators and
+                        exegetes have understood the sentence quoted at the beginning of this essay to mean
+                        that the <hi rend="italic">Diamond Sutra</hi> transforms any site at which it appears
+                        into a stupa. That is, the <hi rend="italic">Sutra</hi> is the equivalent of a stupa—a
+                        structure housing a relic of the Buddha (for instance, fig. <ptr target="Zwalf_PlateXI-299-2.jpg"/>). The phrase “you should know that such sites
+                        shall indeed become stupas <foreign xml:lang="zh">當知此處，即爲是塔</foreign>” in <foreign xml:lang="sa">Kumā­ra­jīva</foreign>’s translation from Sanskrit is unambiguous in
+                        its triple affirmations through the words <hi rend="italic">ji </hi>
+                        <foreign xml:lang="zh">即</foreign>, <hi rend="italic">wei </hi>
+                        <foreign xml:lang="zh">爲</foreign>, and <hi rend="italic">shi </hi>
+                        <foreign xml:lang="zh">是</foreign>, and its fundamental meaning was accepted by later
+                            translators.<note>For the relations between successive versions of the <hi rend="italic">Diamond Sutra</hi> in Chinese, see <ref type="biblio" target="Harrison2010a"/>.</note> The translation of the same passage by
+                        Bodhiruci <foreign xml:lang="zh">菩提流支/菩提留支</foreign> (fl. 508–535) reads: “You should
+                        know that such sites thus become stupas <foreign xml:lang="zh">當知此處,則爲是塔</foreign>.”<note>
+                            <foreign xml:lang="zh">《金剛般若波羅蜜經》卷</foreign>1.
+                            <!--CBETA, T08, no. 236a, p. 755, a13.--> T#236a, 8: 755a13.</note> In the words
+                        of <foreign xml:lang="sa">Paramārtha </foreign>
+                        <foreign xml:lang="zh">真諦</foreign> (499–569): “You should know that this site thus
+                        becomes a <hi rend="italic">*caitya</hi>
+                        <note>
+                            <hi rend="italic">Caitya</hi>, a sacred place, is here a functional equivalent of
+                            stupa.</note> in the world <foreign xml:lang="zh">當知此處於世間中即成支提</foreign>.”<note>T236b is presented in the <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi> as the second translation of Bodhiruci, but is in fact <foreign xml:lang="sa">Paramārtha</foreign>’s translation. For this problematic issue,
+                            see <ref type="biblio" target="Fangguangchang1995a">73</ref>, and the CBC@
+                            database (https://dazangthings.nz/cbc/text/4691/, entry established February 2,
+                            2021).</note> Dharmagupta <foreign xml:lang="zh">笈多</foreign> (died 619) follows
+                        the original Sanskrit syntax and transliterates <hi rend="italic">*caitya </hi>as <hi rend="italic">zhidi </hi>
+                        <foreign xml:lang="zh">支帝</foreign>: “you shall venerate and circumambulate clockwise
+                        that site, that site of a <hi rend="italic">*caitya </hi>
+                        <foreign xml:lang="zh">禮右繞作彼地分有當，支帝彼地分有當</foreign>.”<note><!--
+                                <foreign xml:lang="zh">《金剛能斷般若波羅蜜經》卷</foreign>1. CBETA, T08, no. 238, p. 769, b25–26.-->
+                            T#238, 8: 769b25–26. Zhisheng <foreign xml:lang="zh">智昇</foreign> (fl. c. 730
+                            C.E.) points out that Dharmagupta’s translation is a raw, unpolished draft, “not
+                            yet refined and revised <foreign xml:lang="zh">未及練覆</foreign>.”<!--<foreign xml:lang="zh">《開元釋教録》卷</foreign>7 -->
+                            (<!--CBETA, T55, no. 2154, p. 552, b27 -->T#2154, 55: 552b27). For a profound
+                            study of Dharmagupta’s translation, see <ref type="biblio" target="Zacchetti1996"/>. As Zacchetti shows, this version is less a translation than an “interlinear
+                            version of the Sanskrit text” (142), an “unfinished translation” (144), in which
+                            Chinese morphemes slavishly follow Sanskrit word order, in the process violating
+                            Chinese syntax and yielding a text that is incomprehensible without reference to
+                            the Sanskrit; even word endings for such features as case are mechanically
+                            reproduced in this Chinese calque.</note> Yijing <foreign xml:lang="zh">義净</foreign> (635–713) transliterates <hi rend="italic">*caitya</hi> as <hi rend="italic">zhidi </hi>
+                        <foreign xml:lang="zh">制底</foreign>: “you should know that this site is thus a <hi rend="italic">*caitya </hi>
+                        <foreign xml:lang="zh">當知此處則是制底</foreign>.”<note><!--
+                                <foreign xml:lang="zh">《佛説能斷金剛般若波羅蜜多經》卷</foreign>1. CBETA, T08, no. 239, p. 773, c28.-->T#239,
+                            8: 773c28.</note> The earliest Chinese commentary on the <hi rend="italic">Diamond
+                            Sutra</hi> is attributed to Sengzhao <foreign xml:lang="zh">僧肇</foreign>
+                        (384–414), who was a disciple of <foreign xml:lang="sa">Kumārajīva</foreign> and a
+                        member of his translation team. Sengzhao remarks: “The ground is (primal) ignorance
+                            (*<hi rend="italic">
+                            <foreign xml:lang="sa">avidyā</foreign>
+                        </hi>). Being a site of Dharma, it is thus noble. <foreign xml:lang="zh">地是無知，法處故貴。</foreign>”<note><!--
+                                <foreign xml:lang="zh">《金剛經注》卷</foreign>1. CBETA, X24, no. 454, p. 401, a18 // Z 1:38, p. 214, c8 // R38, p. 428, a8-->R
+                            38: 428a8.</note> The eminent Zhi­yi <foreign xml:lang="zh">智顗</foreign>
+                        (538–597), living at the time the sutra was carved on Mount Tai, cites Sengzhao’s
+                        commentary and lucidly equates the presence of any written sutra with that of a stupa:
+                        “All humans worship [the place of its presence] and deities venerate it, [because]
+                        this place is a stupa. <foreign xml:lang="zh">人皆宗重，天人供養，此處是塔。</foreign>”<note>T#1698,
+                            33: 81a18–21: <!--
+                                《金剛般若經疏》卷1. ：-->
+                            <foreign xml:lang="zh">“在在處處下。地是無知，法處故貴。雖復廢言息義，此處常有天龍圍遶。如帝王所居之處，人皆宗重。天人供養，此處是塔，恭敬作禮，香花而散也。”</foreign>
+                            <!--CBETA, T33, no. 1698, p. 81, a18–21.-->
+                        </note>
+                    </p>
+                    
+                    <p>Only Xuanzang’s <foreign xml:lang="zh">玄奘</foreign> (602–664) translation is
+                        completely different from all other translations and claims that the site of preaching
+                        the sutra is “<hi rend="italic">like</hi> Buddha’s tomb shrine <foreign xml:lang="zh">如佛靈廟</foreign>”:</p>
+                    
+                    <quote>The spot of earth where this Sutra will be revealed, that spot of earth will be
+                        worthy of worship by the whole world with its Gods, men and Asuras, that spot of earth
+                        will be worthy of being saluted respectfully, worthy of being honored by
+                        circumambulation—like Buddha’s tomb shrine<!-- will be that spot of earth-->. <foreign xml:lang="zh"><!--《大般若波羅蜜多經(第401卷-第600卷)》卷577：-->若地方所開此經典，此地方所當爲世間諸天及人、阿素洛等之所供養、禮敬、右遶如佛靈廟。</foreign>
+                        <note>T#220, 7: 983b5–7. Translation (from the Sanskrit text) after <ref type="biblio" target="Conze1957">80</ref> (modified).
+                            <!--CBETA, T07, no. 220, p. 983, b5–7.-->
+                        </note>
+                    </quote>
+                    
+                    <p>The text is largely different from the other translations mentioned above.
+                        <!--In this regard, -->Paul Harrison makes a detailed comparison of various Sanskrit
+                        manuscripts and the Chinese translations of the <hi rend="italic">Diamond Sutra</hi>,
+                        and then presents an insightful argument concerning the relationship between the
+                        Sanskrit manuscripts and the Chinese texts: <foreign xml:lang="sa">Kumārajīva</foreign>’s translation may indeed accurately represent an earlier and
+                        shorter version of the <hi rend="italic">Diamond Sutra</hi>. Likewise, the
+                        translations by Bodhiruci and <foreign xml:lang="sa">Paramārtha </foreign> largely
+                        maintain the phraseology of <foreign xml:lang="sa">Kumārajīva</foreign>’s version, but
+                        each of these two translations has its own corresponding Sanskrit text. In addition,
+                        although the wording of Dharmagupta’s translation is similar to the original scripture
+                        in an Indic language, it still cannot completely restore the Sanskrit text. As for
+                        Xuanzang’s version, it is a brand-new translation based upon a new version of text in
+                        an Indic language. Yijing’s version is not directly translated from an Indic language,
+                        but a polished Chinese text combining the translations of <foreign xml:lang="sa">Kumārajīva</foreign> and Xuanzang.<note>
+                            <ref type="biblio" target="Harrison2010a"/>, especially pp. 218 and 243.</note>
+                        The text by Yijing cited above indicates that, in semantic terms, he follows <foreign xml:lang="sa">Kumārajīva</foreign>’s translation completely. Although he is
+                        well-known as a charismatic pilgrim and scholar, Xuanzang’s translation of the sutra
+                        never enjoyed wide acceptance.<note><!--<foreign xml:lang="zh">羅慕君</foreign> -->
+                            <ref type="biblio" target="Luomujun2018">3</ref>, counts among the Dunhuang
+                            Manuscripts 3,459 units and fragments of the <hi rend="italic">Diamond Sutra</hi>
+                            in <foreign xml:lang="sa">Kumārajīva</foreign>’s translation, while only seven in
+                            Xuanzang’s.</note> Nevertheless, his interpretation influenced some later
+                        commentaries. For instance, Zhi’en <foreign xml:lang="zh">知恩</foreign> (ninth
+                            century)<note>For the identification of Zhi’en of the ninth century as the author
+                            in concern, see <ref type="biblio" target="Hsiao2013">212–255</ref> and <ref type="biblio" target="Hsiao2015"/>.</note> bases his commentary on Xuanzang’s
+                        translation:</p>
+                    
+                    <quote>[The purpose of this phrase] is to show that the site where the sutra is expounded
+                        reveals the Dharma-body, and is thus <hi rend="italic">like</hi> a stupa. <foreign xml:lang="zh">爲顯説經處開示法身如塔廟故。</foreign>
+                        <note><!--
+                                <foreign xml:lang="zh">《金剛般若經依天親菩薩論贊略釋秦本義記卷上》卷</foreign>1：CBETA, T85, no. 2736, p. 117, c17.-->
+                            T#2736, 85: 117c17.</note>
+                    </quote>
+                    
+                    
+                    <p>Interestingly, the celebrated Chan patriarch Hui­neng <foreign xml:lang="zh">慧能</foreign> (638–713), referring to practitioners of <hi rend="italic">
+                            <foreign xml:lang="sa">prajñā</foreign>
+                        </hi>, on <foreign xml:lang="sa">Kumārajīva</foreign>’s translation, interprets the
+                        phrase according to Xuan­zang’s understanding:</p>
+
+                    <quote>If his mouth intones <hi rend="italic">
+                            <foreign xml:lang="sa">prajñā</foreign>
+                        </hi>, if his heart practices <hi rend="italic">
+                            <foreign xml:lang="sa">prajñā</foreign>
+                        </hi>, and, if at whatever site, he constantly practices the practice of the
+                        unconditioned and no-attributes, then at whatever site he is situated, it is <hi rend="italic">as if</hi> there is a stupa. <foreign xml:lang="zh">若人口誦般若，心行般若，在在處處，常行無爲無相之行。此人所在之處，如有佛塔。</foreign>”<note>R 38: 679b17－18. <!--
+                                <foreign xml:lang="zh">《金剛經解義》卷2：“若人口誦般若。心行般若。在在處處。常行無爲無相之行。此人所在之處。如有佛塔。”</foreign> (CBETA, X24, no. 459, p. 527, a12–13 // Z 1:38, p. 340, b17–18 // R38, p. 679, b17–18-->
+                        </note>
+                    </quote>
+                    
+
+                    <p> The majority of later commentaries adopt the reading “the site <hi rend="italic">is</hi> the stupa.” The renowned anti-Jesuit master Ouyi Zhixu <foreign xml:lang="zh">蕅益智旭</foreign> (1599–1655) writes: “The site where there is this
+                        sutra indeed becomes a stupa. This is because it is fully <hi rend="nb">equipped</hi>
+                        with the *<hi rend="italic">
+                            <foreign xml:lang="sa">śarīra</foreign>
+                        </hi> (relics) of the Dharma-body. <foreign xml:lang="zh">在處有經，即爲是塔。法身舍利，具足在故。</foreign>”<note><!--
+                                <foreign xml:lang="zh">《金剛經破空論》卷</foreign>1：CBETA, X25, no. 479, p. 143, a11–12 // Z 1:39, p. 143, a5–6 // R39, p. 285, a5–6.-->R
+                            39: 285a5–6. For Ouyi Zhixu’s Buddhist practices, see <ref type="biblio" target="McGuire2014"/>. Among others, he practiced blood writing of the <hi rend="italic">Diamond Sutra</hi> (184–185, note 51). </note> The layman and
+                        physician Shi Cheng­jin <foreign xml:lang="zh">石成金</foreign> (1659?–1736?) takes this
+                        for granted and writes: “You should know that this site is thus the jeweled stupa with
+                        the *<hi rend="italic">
+                            <foreign xml:lang="sa">śarīra</foreign>
+                        </hi><!--(relics)--> of the Thus Come One’s true body. <foreign xml:lang="zh">當知此處，便是如來真身舍利寶塔。</foreign>”<note><!--<foreign xml:lang="zh">《金剛經石注》卷</foreign>1：CBETA, X25, no. 497, p. 598, a5 // Z 1:40, p. 96, a8 // R40, p. 191, a8.-->R
+                            40: 191a8. For the social framing of the commentary by Shi Chengjin, see <ref type="biblio" target="Brokaw2007">422</ref>. On relics as true body (<hi rend="italic">zhen­shen </hi>
+                            <foreign xml:lang="zh">真身</foreign>) of the Buddha, see <ref type="biblio" target="ShenHsuehman2001"/>; <ref type="biblio" target="WangEugene2005a"/>;
+                                <ref type="biblio" target="Radich2007">460–462 and note 952</ref>, and further
+                            references cited in that note.</note> The Venerable Shaku <foreign xml:lang="ja">Sōen </foreign>
+                        <foreign xml:lang="zh">釋宗演</foreign> (1860–1919) who taught Zen Buddhism in the United
+                        States expounds the same idea: “This site is namely the stupa with the *<hi rend="italic">
+                            <foreign xml:lang="sa">śarīra</foreign>
+                        </hi><!--(relics)--> of the Thus Come One’s true body. <foreign xml:lang="zh">此の處便ち是れ如來の眞身舍利塔なるを。</foreign>”<note>
+                            <ref type="biblio" target="Shaku1900">67–68</ref>. For Shaku <foreign xml:lang="ja">Sōen</foreign>’s contribution for the spread of Zen in the West,
+                            see <ref type="biblio" target="Sharf1993">7–12 and 7, note 10</ref>.</note> The
+                        influential contemporary commentator on the sutra, Venerable Xing­yun <foreign xml:lang="zh">星雲</foreign>, gives a concise and straightforward interpretation: “A
+                        site with this sutra is a stupa temple. <foreign xml:lang="zh">此經所在之處，即是塔廟。</foreign>”<note>
+                            <ref type="biblio" target="Xingyun2017">272</ref>. For a biography of Venerable
+                            Xingyun, see <ref type="biblio" target="Fuzhiying2006"/> and in English: <ref type="biblio" target="Fuzhiying2008"/>.</note>
+                    </p>
+
+                    <p> The various Chinese translations are based on the Sanskrit phrase, <hi rend="italic">
+                            <foreign xml:lang="sa">sa pṛthivīpradeśaś caityabhūto bhavet</foreign>
+                        </hi>, the meaning of which is ambiguous. As Gregory Schopen points out, the phrase
+                        can mean that the site where a sutra is located “<hi rend="italic">is</hi> a stupa” or
+                        “is <hi rend="italic">like</hi> a stupa.”<note>
+                            <ref type="biblio" target="Schopen1975">150</ref>.</note> Although <foreign xml:lang="sa">Kumārajīva</foreign>’s translation is unambiguous in its triple
+                        affirmations in the passage cited in the beginning, another passage in the former part
+                        of the <hi rend="italic">Diamond Sutra</hi> emphasizes the site with the sutra or its
+                        verse shall be venerated “<hi rend="italic">like</hi> a stupa <foreign xml:lang="zh">如佛塔廟</foreign>”:</p>
+
+                    <!--<note>For the entire passage see <ptr type="infra" target="likeStupa"/>。</note>-->
+                    <quote>
+                        <foreign xml:lang="sa">Subhūti</foreign>, whenever this sutra is preached, even if it
+                        is just one stanza of four lines,
+                        <!--anywhere one preaches this sutra, or even just one stanza of four lines [of this sutra], -->you
+                        should know that this spot of earth shall be venerated, like a stupa, by all beings in
+                        the world including gods, humans, or <hi rend="italic">asura</hi>s. How much more for
+                        those who keep and recite [this sutra] in its entirety? <!--that spot of earth where one has taken from this discourse on dharma but one stanza of four lines, taught it or illuminated it, that spot of earth would be like a shrine for the whole world with its Gods, men and Asuras. What then should we say of those who will bear in mind this discourse on dharma in its entirety, who will recite, study, and illuminate it in full detail or others? -->
+                        <foreign xml:lang="zh">須菩提！隨説是經，乃至四句偈等，當知此處，一切世間天、人、阿修羅皆應供養，如佛塔廟，何况有人盡能受持讀誦。</foreign>
+                        <note><!--CBETA, T08, no. 235, p. 750, a6–10-->T#235, 8: 750a6–8. Revised translation
+                            after the translation (from the Sanskrit text) by <ref type="biblio" target="Conze1957">74</ref>.</note>
+                    </quote>
+                    <figure rend="left" xml:id="SG_1_P1000088_seitlich-beschnitten.jpg">
+                        <head>Rear side of the stele from Shengguo Monastery in Qufu. Faculty of Letters,
+                            Tōkyō University; photograph taken in 2015 </head>
+                        <head xml:lang="zh">曲阜勝果寺碑陰，現藏日本東京大學文學部。2015年拍攝</head>
+                        <graphic url="SG_1_P1000088_seitlich-beschnitten.jpg"/>
+                    </figure>
+                    
+                    <p>This issue has been hotly debated in Western scholarship. Friedrich Weller opted for
+                        the reading that the site of a sutra “has become a sanctuary.”<note>
+                            <ref type="biblio" target="Weller1965">159, para. 160</ref>: “ein Heiligtum
+                            geworden.” </note> Gregory Schopen went further to assert that a place where the
+                        “cult of the book” is practiced in relation to the <hi rend="italic">Diamond
+                            Sutra</hi> “becomes a true, a real, a proper sacred place” as opposed to “an
+                        ordinary sacred place,” a mere stupa with a relic.<note>
+                            <ref type="biblio" target="Schopen1975">178</ref>. Schopen argues that in Mahayana
+                            Buddhism the cult of the book is more important than the cult of the stupa. He
+                            also describes a shift from an oral tradition to a written
+                            tradition.<!--Schopen emphasizes the cult of the book in Mahayana Buddhism as being superior to the cult of the stupa and describes a shift from an oral tradition to a written tradition. Sophie's edition: Schopen argues that in Mahayana Buddhism the cult of the book is superior to the cult of the stupa. He also describes a shift from an oral tradition to a written tradition. Sophie's suggestion: Schopen argues against Akira Hirakawa’s stupa cult, and proposes instead a cult of the book at the heart of early Mahayana. SL?: Schopen proposes a cult of the book at the heart of early Mahayana.-->
+                        </note> Paul Harrison emphasizes the hyperbolic character to the above quoted phrase
+                        and softens Schopen’s interpretation.<note>
+                            <ref type="biblio" target="Harrison2006">148, note 57</ref>.</note> David Drewes
+                        also challenges Schopen and reads the phrase simply as “Wherever one memorizes,
+                        recites, and/or teaches the
+                        <foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">Prajñā­pāra­mitā</hi></foreign>
+                        will be safe from harm because the
+                        <foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">Prajñā­pāra­mitā</hi></foreign>
+                        will make that place
+                        <foreign xml:space="preserve" xml:lang="sa"><hi rend="italic">caityabhūta</hi></foreign>
+                            [<hi rend="italic">like</hi> a shrine].”<note>
+                            <ref type="biblio" target="Drewes2007">121</ref>. </note>
+                    </p>
+                    
+                    <p> As is evident from the quotes above, the mainstream Chinese translations support
+                        Weller’s and Schopen’s understanding. Not only is the wording of the <hi rend="italic">Diamond Sutra</hi> passage in the translation by <foreign xml:lang="sa">Kumārajīva</foreign> unambiguous, the <hi rend="italic">Lotus Sutra</hi> also
+                        supports this interpretation. It teaches that the <hi rend="nb">relics</hi> in a stupa
+                        of the Buddha’s body can be replaced by a sutra, understood to be the Buddha’s
+                        Dharma-body. Referring to itself, the <hi rend="italic">Lotus Sutra</hi>
+                        stipulates:</p>
+
+                    <quote>Wherever [this sutra] may be preached, or read aloud, or recited, or written, or
+                        whatever place a scroll of this scripture may occupy, in all those places one is to
+                        erect a stupa of the seven jewels, building it high and wide and with impressive
+                        decoration. There is no need even to establish a *<hi rend="italic">
+                            <foreign xml:lang="sa">śarīra</foreign>
+                        </hi><!--(relics)--> in it. What is the reason? Within it there is already a whole
+                        body of the Thus Come One. <foreign xml:lang="zh">在在處處，若説、若讀、若誦、若書，若經卷所住處，皆應起七寶塔，極令高廣嚴飾，不須復安舍利。所以者何？此中已有如來全身。</foreign>
+                        <note>T#262, 9: 31b26–29. Translation after <ref type="biblio" target="Hurvitz1976">178</ref> (modified). For the text in Sanskrit, see <ref type="biblio" target="Vaidya1960">231.1–7</ref>. <ref type="biblio" target="Kern1884">220</ref>, translates the passage from Sanskrit, conveying the same teaching:
+                            “On any spot of the earth where this <foreign xml:lang="sa">Dharmaparyāya</foreign> is expounded, preached, written, studied, or recited
+                            in chorus, on that spot, <foreign xml:lang="sa">Bhaishagyarāga</foreign>, one
+                            should build a <foreign xml:lang="sa">Tathāgata</foreign>-shrine (<hi rend="italic">
+                                <foreign xml:lang="sa">tathāgatacaitya</foreign>
+                            </hi>), magnificent, consisting of precious substances, high, and spacious; but it
+                            is not necessary to depose in it relics of the <foreign xml:lang="sa">Tathāgata</foreign>. For the body of <foreign xml:lang="sa">Tathāgata</foreign> is, so to say, collectively deposited there.”</note>
+                    </quote>
+                    
+
+                    <p>This is precisely the reasoning of the above quoted authors Ouyi Zhixu, Shi Chengjin,
+                        Shaku <foreign xml:lang="ja">Sōen</foreign>, and Schopen who observe in the <hi rend="italic">Diamond Sutra</hi> “a whole body of the Thus Come One.” </p>
+                    <figure rend="left" xml:id="SG_1_P1000125_seitlich-beschnitten.jpg">
+                        <head>Front side of the stele from Shengguo Monastery in Qufu. Faculty of Letters,
+                            Tōkyō University; photograph taken in 2015 </head>
+                        <head xml:lang="zh">曲阜勝果寺碑陽，現藏日本東京大學文學部。2015年拍攝 </head>
+                        <graphic url="SG_1_P1000125_seitlich-beschnitten.jpg"/>
+                    </figure>
+                    <p>A stupa can be “erected” in a two-dimensional space. Sutra texts written on paper or
+                        silk or stone are often arranged in the shape of a pagoda, the building type into
+                        which the stupa evolved in China (fig. <ptr target="DiamondSutraStupa_Yuan_PM_Taibei.jpg"/>; fig. <ptr target="P2168_BnF.jpg"/>).<note>As <ref type="biblio" target="Lackner1990"/> points out, arrangements in
+                            diagrams (<hi rend="italic">tu </hi>
+                            <foreign xml:lang="zh">圖</foreign>) are a common form of visualizing texts in
+                            imperial China. For a rubbing of a <hi rend="italic">Diamond Sutra </hi> carved in
+                            stone in the shape of a pagoda, see <ref type="biblio" target="Luyaohua1982">38,
+                                fig. 4</ref>. For research on the topic, see, for instance, <ref type="biblio" target="Yangbaoyi2014"/>, <ref type="biblio" target="Chenyajian2017"/>, and <ref type="biblio" target="ONeal2018"/>.</note>
+                        The designers of the carving project in the Valley made, on one hand, the best use of
+                        the topography of the granite slope. They neither wasted any free space of the granite
+                        surface nor much labor to clear the rocks and the earth on the edges of the slope. On
+                        the other hand, the final sentence of the text may have inspired the designers to
+                        arrange the columns of the text to resemble the shape of a stupa. The field of script
+                        rises up from the right (fig. <ptr target="Layout_JSY_1_Tokyo.jpg"/>). The middle part
+                        of the rock surface is slightly convex. A colophon writer of 1661 likened it to a
+                        belly: “The rock can sun its belly, but also transmit a sutra.” (<foreign xml:lang="zh">石能暴腹也傳經</foreign>, <hi rend="bold">JSY 43</hi>). After reaching the
+                        highest point, the left part of the text on the convex rock steps down through the
+                        columns. Further to the left, a donor colophon was carved (<hi rend="bold">JSY
+                        2</hi>). It occupied a similar position to that of the 17 meters high colophon called
+                            <hi rend="italic">Stone Hymn</hi> (<hi rend="italic">Shisong </hi>
+                        <foreign xml:lang="zh">石頌</foreign>, <hi rend="bold">Tie 2</hi>) on Mount Tie,
+                        Zoucheng <foreign xml:lang="zh">鄒城</foreign>, to the left of the sutra text. There,
+                        the sutra text has been given the shape of a giant stele (fig. <ptr target="Tie_baoping_schema.jpg"/>).<note>
+                            <ref type="biblio" target="Shandong_2">149–174</ref>.</note> In Sutra Stone
+                        Valley, the donor colophon to the lower left of the sutra makes the layout of the
+                        field of script somewhat symmetrical, roughly giving it the contour of a pagoda. </p>
+                  
+                    <p>A late source, and, remarkably, a secular one, brings additional confirmation. Either
+                        inspired by the sutra text or by the layout of the carved text, the literatus official
+                        Su Ting­yu <foreign xml:lang="zh">蘇廷玉</foreign> (1783–1853), titles his poem about the
+                        carving site <hi rend="italic">Stone Sutra Stupa </hi>
+                        <foreign xml:lang="zh">石經塔</foreign>, rather than <hi rend="italic">Sutra Stone
+                            Valley</hi>
+                        <foreign xml:lang="zh">經石峪</foreign>.<note>
+                            <ref type="biblio" target="Yijiashishiwenchao2016">175</ref>. The woodblock
+                            edition of the poem, <ref type="biblio" target="Yijiashishiwenchao2012">141</ref>,
+                            confirms that <hi rend="italic">ta </hi>
+                            <foreign xml:lang="zh">塔</foreign> is not a misprint for <hi rend="italic">yu </hi>
+                            <foreign xml:lang="zh">峪</foreign>.</note> He professes being a sceptic: “For a
+                        thousand years doubt and faith have hung in the balance <foreign xml:lang="zh">千秋疑信都參半</foreign>,” but he acknowledged the Buddhist essence of the valley: “With
+                        a voice of <foreign xml:lang="sa">Brahmā</foreign> and Buddha’s Law, this is a terrain
+                        of true nothingness <foreign xml:lang="zh">梵音佛法真無地</foreign>.”<note>For the entire
+                            poem, see Sources, Su Ting­yu, p. <ptr type="infra" target="SuTingyuDiscussion"/>.</note> He is charmed by the beautiful scenery, and like many traditional
+                        epigraphers, questions the attribution of the calligraphy.<note>For the epigraphic
+                            tradition, see <hi rend="italic">The Historiography of Sutra Stone Valley</hi> in
+                            the present volume, part 1.</note> Nevertheless, his use of the term “Stone Sutra
+                        Stupa” confirms that even a Buddhist sceptic saw a stupa in the carved sutra text. </p>
+                    <p>On Mount Tai, the overwhelming physical reality of the carved sutra leaves no doubt:
+                        this sutra <hi rend="italic">is </hi>a stupa with the whole Dharma-body of the Thus
+                        Come One. </p>
+                    
+                </div>
+                <div>
+                    <head>Circumambulation</head>
+                    <p>
+                        <anchor xml:id="circumambulation_start"/> The veneration of stupas and sutras by all
+                        beings ensures the continuation of the Buddha’s teaching after he has entered nirvana.
+                        As the final sentence from the <hi rend="italic">Diamond Sutra</hi> on Mount Tai
+                        explains, this veneration was to be enacted by ritual circumambulation (Sanskrit: <hi rend="italic">
+                            <foreign xml:lang="sa">pradakṣiṇā</foreign>
+                        </hi>). It is a frequent iconographic topic in India. An example is the relief from
+                            <foreign xml:lang="sa">Gandhāra</foreign> shown in fig. <ptr target="Zwalf_PlateXI-299-2.jpg"/>. Two monks on the left and a lay couple on the
+                        right are walking clockwise around a stupa, with their right shoulders toward it. The
+                        layman holds an incense burner with his right hand. The others fold their palms in a
+                        gesture of devotion and worship. In the background, two haloed bodhisattvas
+                        immediately to the right and left of the stupa hold lotus flowers.<note>
+                            <ref type="biblio" target="Zwalf1996">1: 133, pl. XI; 2: 178</ref>.</note> Incense
+                        and flowers are precisely the two kinds of offerings in the circumambulation ritual
+                        that the sutra text warrants. Circumambulations can be done once, three, seven and up
+                        to hundreds or thousands of times. </p>
+                    <p> The Sanskrit word <hi rend="italic">
+                            <foreign xml:lang="sa">pradakṣiṇā</foreign>
+                        </hi> has found diverse translations in Chinese. Some are close to the original
+                        Sanskrit wording: <hi rend="italic">xuan­rao </hi>
+                        <foreign xml:lang="zh">旋繞</foreign> (circling), <hi rend="italic">you­rao </hi>
+                        <foreign xml:lang="zh">右繞</foreign> (circling to the right, i.e. clockwise), <hi rend="italic">rao­you </hi>
+                        <foreign xml:lang="zh">繞右</foreign> (circling the right side) and <hi rend="italic">wei­rao </hi>
+                        <foreign xml:lang="zh">圍繞</foreign> (encircling), the latter of which <foreign xml:lang="sa">Kumārajīva</foreign> used in his translation. A sinicized version of
+                        the Sanskrit term is <hi rend="italic">xing­dao</hi>
+                        <foreign xml:lang="zh">行道</foreign>, “walking the Path.” This term includes not only
+                        ritual circling but also walking mindfully in corridor halls or in courtyards or to
+                        and fro between two points, associated with the term <hi rend="italic">Walking
+                            Meditation</hi> (<hi rend="italic">
+                            <foreign xml:lang="sa">caṅkrama</foreign>
+                        </hi>; <hi rend="italic">jing­xing</hi>
+                        <foreign xml:lang="zh">經行</foreign>).<note>
+                            <ref type="biblio" target="Edgerton1970">221–222</ref>. <ref type="biblio" target="foguang_cidian1988">2563c–2564c</ref>. </note>
+                    </p>
+                    <p> In China, the circumambulation ritual was and still is practiced widely. Not only do
+                        sutras of Indian origin such as the <hi rend="italic">Diamond Sutra</hi> preach its
+                        importance; apocryphal texts also emphasize its significance. The <hi rend="italic">Sutra of</hi> [<hi rend="italic">the Merchants</hi>] <hi rend="italic">
+                            <foreign xml:lang="sa">Trapuṣa</foreign> and Bhallika</hi> (<hi rend="italic">Tiwei Boli jing </hi>
+                        <foreign xml:lang="zh">提謂波利經</foreign>), written ca. 460–464 for laymen and attributed
+                        to Tanjing <foreign xml:lang="zh">曇靖</foreign> (mid-fifth century), proclaims that
+                        circumambulating stupas can produce five kinds of merits: (1) a good complexion in the
+                        next life, (2) a fine voice, (3) rebirth in heaven, (4) rebirth in a wealthy or noble
+                        family, and (5) a path leading to nirvana.<note>“<foreign xml:lang="zh">旋塔有五福德，一後世得端正好色，二得聲音好，三得生天上，四得生王侯家，五得泥洹道。</foreign>” Translation by <ref type="biblio" target="Sen2003">61</ref>. See also <ref type="biblio" target="Laiwhalen1987">26</ref>. For in-depth research on the <hi rend="italic">Sutra of </hi>[<hi rend="italic">the Merchants</hi>] <hi rend="italic">
+                                <foreign xml:lang="sa">Trapuṣa</foreign> and Bhallika</hi>, see <ref type="biblio" target="Makita1976">148–212</ref>; <ref type="biblio" target="Shinden2016"/>.</note> Liu Shufen has adduced evidence that villagers
+                        in North China also practiced the ritual during the fifth and sixth centuries. On the
+                        basis of inscriptions on steles, she shows that these villagers “set up Buddha statues
+                        (or statuary steles) and performed circumambulation” (<hi rend="italic">she­xiang
+                            xing­dao</hi>
+                        <foreign xml:lang="zh">設像行道</foreign>).<note>
+                            <ref type="biblio" target="LiuShufen1993">508</ref>; <ref type="biblio" target="LiuShufen1995">39</ref>.</note>
+                        <hi rend="italic">Donors of the Circumambulation Ritual</hi> (<hi rend="italic">xing­dao zhu </hi>
+                        <foreign xml:lang="zh">行道主</foreign>), whose names were carved on votive steles, gave
+                        honoraria to monks to perform and guide the ritual.<note>
+                            <ref type="biblio" target="LiuShufen1993">525</ref>; <ref type="biblio" target="LiuShufen1995">40</ref>.</note>
+                    </p>
+                    <p> The stone stele from Shengguo Monastery of 537 measures 46.5 cm in height. The compact
+                        size of the stele makes it portable. Devotees could therefore place it either in a
+                        monastery hall or outdoors and, following the instruction of the final sentence from
+                        the <hi rend="italic">Diamond Sutra</hi> engraved on its back, could use it in the
+                        ritual of circumambulation. In so doing, they simultaneously worshipped all three
+                        Jewels (<hi rend="italic">triratna, san bao </hi>
+                        <foreign xml:lang="zh">三寶</foreign>), the Buddha, the Dharma (the teaching), and the
+                            <foreign xml:lang="sa">Saṅgha</foreign> (the monastic community). While the Buddha
+                        and the <foreign xml:lang="sa">Saṅgha</foreign> are represented by the figures on the
+                        front of the stele (fig. <ptr target="SG_1_P1000125_seitlich-beschnitten.jpg"/>), the
+                        Dharma is embodied in the sutra text on the back (fig. <ptr target="SG_1_P1000088_seitlich-beschnitten.jpg"/>). Because the stele carries the
+                        sutra text, the Dharma-body, it can also be regarded as a stupa. In this case, the
+                        convex back of the aureole of the Buddha image with its slightly rounded field of
+                        script engraved on it, as in the Valley, recalls the shape of a stupa (fig. <ptr target="Layout_JSY_1_Tokyo.jpg"/>). </p>
+                    <p> The small stele can also serve as an example showing that circumambulation is a form
+                        of reading a sacred text, as noted by Charlotte Eubanks: “Circumambulatory reading is
+                        a specific manifestation of pervasive Buddhist notions that ‘reading’ need not
+                        necessarily involve a word-for-word parsing of meaning.”<note>
+                            <ref type="biblio" target="Eubanks2010">3</ref>. By contrast to the immovable rock
+                            sutra, Eubanks deals with rotary objects such as revolving sutra libraries,
+                            scrolls, and even DVD optical disks. Many revolving sutra libraries do not move;
+                            instead, believers circumambulate them. Cave 136 in Bei Shan <foreign xml:lang="zh">北山</foreign>, Dazu <foreign xml:lang="zh">大足</foreign>, is one
+                            example of a rotary sutra library sculpted in a rock cave, see <ref type="biblio" target="ZhangZong2015b">848</ref>. For a thorough account of revolving sutra
+                            libraries in English see <ref type="biblio" target="Goodrich1942"/>.</note> In
+                        particular, she identified “a recurrent <foreign xml:lang="sa">Mahāyāna</foreign>
+                        notion of reading as a spatialized ritual activity linked to circumambulation.”<note>
+                            <ref type="biblio" target="Eubanks2010">2</ref>.</note> Circumambulation is one of
+                        “a variety of techniques for compressed, emblematic, or representative reading.”<note>
+                            <ref type="biblio" target="Eubanks2010">3</ref>. Her observations and arguments
+                            are further expanded in <ref type="biblio" target="Eubanks2011"/>.</note>
+                    </p>
+                    <p> Sutra Stone Valley also exemplifies this notion. Throughout history, unknown Buddhist
+                        followers have visited the site and, chanting, reciting or scattering flowers,
+                        performed circumambulatory readings. We can envision monks and pious believers in the
+                        sixth century solemnly walking around the sutra in the Valley, both while it was being
+                        carved and after the work had been completed. Yet, as Robert E. Harrist Jr. has
+                        astutely observed, “It is [also] possible to envision worshipers walking up and down
+                        the ‘aisles’ of the carved slope as a form of ritual movement.”<note>
+                            <ref type="biblio" target="Harrist2008">189</ref>.</note> The “aisles” are those
+                        empty spaces next to columns 10, 18, and 24 (see layout text on p. <ptr type="infra" target="JSY_1.svg"/> and back endpapers of the present volume, part 1 and part 2), which allowed one to walk through the text without stepping
+                        on the sacred words.<note>
+                            <ref type="biblio" target="Harrist2008">174–175</ref>.</note> Indeed, the term <hi rend="italic">walking the Path</hi><!-- (<hi rend="italic">xingdao </hi>
+                        <foreign xml:lang="zh">行道</foreign>)-->, which is evident
+                        on votive steles in the sixth century North-China, provides indications for possible
+                        variations of circumambulation in the valley. Even the writing and carving could be a
+                        practice of “walking the Path” in the sense of pursuing Buddhahood. It is thus
+                        reasonable to assume that the calligrapher(s) and stone masons who created the sutra
+                        on the granite slope were “walking the Path” in these aisles.</p>
+                    <p> Recently, the tradition of circumambulation has been revived in Sutra Stone Valley, as
+                        we witnessed as participant observers. In 2018 the Venerable Weisheng <foreign xml:lang="zh">惟昇法師</foreign> (born 1973) of the Banre Monastery <foreign xml:lang="zh">般若寺</foreign> (Hongmiao Monastery <foreign xml:lang="zh">紅廟寺</foreign>) in Tai’an <foreign xml:lang="zh">泰安</foreign> led a group of
+                        Buddhists to Sutra Stone Valley (fig. <ptr target="Prajna_circumambulation_IMG_0098.JPG"/>). Together they circumambulated
+                        the sutra on the embankments built around it in the twentieth century, moving slowly
+                        in the repetitive three-steps-one-prostration <foreign xml:lang="zh">三步一跪</foreign>
+                        rhythm, every three steps kneeling and bowing low enough to touch head, arms, and feet
+                        to the ground (<hi rend="italic">wu ti tou­di </hi>
+                        <foreign xml:lang="zh">五體投地</foreign>).<note>
+                            <ref type="biblio" target="Tsai_Zong2019">41–42</ref>.</note> Had members of the
+                        sixth-century Buddhist community that created the vast <hi rend="italic">Diamond
+                            Sutra</hi> been able to witness this event, they surely would have recognized the
+                        significance of the acts performed by their modern counterparts, the <hi rend="nh">solemn</hi> ritual having survived just like the carved words that continue to
+                        draw believers to Sutra Stone Valley.
+                        
+                        <note>
+                            <ref type="biblio" target="Stevenson2008">139</ref>, observes that the period from
+                            the fifth through the eighth century in China “witnessed the emergence of
+                            powerfully cohesive traditions of Buddhist ritual norm and discourse,” which
+                            “proved remarkably stable . . .. As new programs and modes of ritual performance
+                            took shape, they typically did so with reference to a body of ritual literatures
+                            and living discourses of ritual performance that harked—often consciously—to
+                            exemplars of the late North-South Dynasties, Sui, and early Tang.” <anchor xml:id="Sueyling_end"/>
+                        </note>
+                       
+                    </p>
+                  <p>
+                        <figure rend="center" xml:id="Layout_JSY_1_Tokyo.jpg">
+                    <head>Layouts of the texts of the Shengguo Monastery <foreign xml:lang="zh">勝果寺</foreign>
+                      stele of 537 (left) and the carving in Sutra Stone Valley (right), the part
+                      marked in grey indicates the position of <hi rend="bold">JSY 2</hi>
+                    </head>
+                    <head xml:lang="zh">勝果寺碑刻經（左）和經石峪刻經（右）的原狀録文示意圖，灰色部分爲經石峪<hi rend="bold">2</hi>號的位置示意 </head>
+                    <graphic url="Layout_JSY_1_Tokyo.jpg"/>
+                  </figure>
+                    </p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

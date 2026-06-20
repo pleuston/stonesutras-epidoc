@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JS_15">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">韋子［深］等題記</title>
+                <title xml:lang="en">Colophon by Wei Zi[shen] and Others</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JS（摩崖原石）</repository>
+                        <idno type="inventory">JS_15</idno>
+                        <idno type="EDEp">JS_15</idno>
+                        <idno type="jinshi">sutra-000138</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Colophon by Wei Zi[shen] and Others</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="128"/>
+                                        <height quantity="175"/>
+                                    </dimensions>
+                                </support>
+                                <condition>佚失 / stone lost</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="7" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法和“U”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="12" max="36"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0575" n="武平六年紀年" when-custom="武平:6" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">武平六年紀年</origDate>
+                            <origPlace corresp="place-jian"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of JS 15 on a single sheet of paper. Location unknown. Published in 29. Characters against a light background, hard to discern, nevertheless, three c</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14483</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9247</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">254</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">89</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 55</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14844a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14483a</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 35</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21152b</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9246</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">32</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">205</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">254</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">89</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2015a"/><citedRange unit="page">55</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="JS_15.jpg">Reconstruction of JS 15, composed of rubbing D to the right and rubbing B to the left</ref></bibl>
+                        <bibl><ref target="JS_15_C.jpg">Rubbing C of JS 15</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JS_15"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/><persName>經主驃騎大將軍……</persName>
+<lb n="02"/><persName>經主輕車將軍……</persName>
+<lb n="03"/><persName>都 維 那經主 韋 子深</persName>。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Donor of Sutras, Cavalry Great [General] .... Donor of Sutras, [General] of Light Chariots .... Chief Overseer, Donor of Sutras, Wei Zi[shen].</p>
+            </div>
+        </body>
+    </text>
+</TEI>

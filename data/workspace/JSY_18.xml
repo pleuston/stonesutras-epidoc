@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_18">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪18號：白宗哲《鼓琴深趣》刻銘，明隆慶六年至萬曆二年</title>
+                <title xml:lang="en">JSY 18: Bai Zongzhe, Profound Delight in Strumming the Zither, between 1572 and 1574</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_18</idno>
+                        <idno type="EDEp">JSY_18</idno>
+                        <idno type="jinshi">sutra-000160</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 18: Bai Zongzhe, Profound Delight in Strumming the Zither, between 1572 and 1574</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="198"/>
+                                        <height quantity="92"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="6" writtenLines="5" style="writing-mode: vertical-rl">
+                                    <ab>U 形和V 形</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="5" max="40"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notBefore="1572" notAfter="1574" n="明隆慶六年至萬曆二年" period="sino:dynasty:ming" cert="low" datingMethod="#gregorian-converted">明隆慶六年至萬曆二年</origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D30_r_24_total_G7S99845_cut.jpg">Mount Tai, inscription JSY 18; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D30_r_C23_25_28_ov_886.jpg">Location of JSY 18 on the southern part of the escarpment west of the sutra field; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_18"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><supplied reason="lost">……</supplied>
+<lb n="2"/>鼓
+<lb n="3"/>琴
+<lb n="4"/>深
+<lb n="5"/>趣
+<lb n="6"/><g>關</g>中愚齋<persName>白生</persName>書
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>. . . (date?)</p>
+                <p>PROFOUND DELIGHT IN STRUMMING THE ZITHER</p>
+                <p>Written by Fool’s Studio, Student Bai, from within the Pass.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

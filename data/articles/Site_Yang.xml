@@ -1,0 +1,386 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Introduction to the site of Mount Yang</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shandong_volume3" xml:lang="en">Shandong Volume 3</title>
+                <title n="shandong_volume3" xml:lang="zh">山東省第三卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="4"/>
+            </seriesStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>25.03.2009</date>
+                <respStmt>
+                    <name>JMP</name>
+                </respStmt>
+                <item>Aktualisierung Gliederung</item>
+            </change>
+            <change>
+                <date>03.04.2009</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>Abschnitt Location überarbeitet gemäß Markette</item>
+            </change>
+            <change>
+                <date>01.10.2009</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>"Research History", "Topography and Spatial Grouping", and "Inscription"
+                    added</item>
+            </change>
+            <change>
+                <date>09.01.2013</date>
+                <respStmt>CW</respStmt>
+                <item>Korrekturen von LL in englischen Text eingearbeitet</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Site_Yang">
+        <body>
+            <div xml:lang="zh">
+                <head>陽<space n="2"/>山</head>
+                <figure rend="full" n="figure" xml:id="YS_sc_Ost.jpg">
+                    <head xml:lang="zh">陽山東面全景。2005年拍攝</head>
+                    <head>Panorama view of Mount Yang from the east; photograph taken in 2005</head>
+                    <graphic url="YS_sc_Ost.jpg"/>
+                </figure>
+                <p>陽山爲鄒城刻經六山之一。此處刻經與尖山刻經一樣，亦已佚失。陽山刻經研究不多見，以吴式芬（1796－1856）所作著録爲最早，僅載録一則刻銘，即山東境内多次出現的《文殊師利所説摩訶般若波羅蜜經》九十八字節文。</p>
+                <ab>
+                    <abbr>雷德侯</abbr>
+                </ab>
+                <div>
+                    <head>空間</head>
+                    <div>
+                        <head>地理位置</head>
+                        <p>鄒城市東南方有六個獨立山崗成列分佈，依次由陽山向嶧山延伸。黄河沖積平原將此列山崗與魯中丘陵地區分隔開來（地圖，<ptr target="Zoucheng_2013_02_21e.jpg"/>）。
+                            陽山由東北至西南走向延伸0.8公里，東南至西北方向寬0.4公里。峰頂海拔高度爲200米，山脚海拔爲140米。<!--位於WGS84-->其地理位置是東經116.9935度，北緯35.3900度。
+                            相當於UTM坐標系統第50S帶，東行499410，北行3916290。20世紀70年代開採花崗岩時，位於陽山東側的刻經址遭嚴重破壞。</p>
+                        <p>鄒城刻經分佈於六座山，陽山位居中央。由此山可望見其他五座山<!--，但無法看見其刻經址-->。鐵山上南向的宏偉刻經碑位於陽山西北4公里處。<!-- 鐵山處於陽山的遠眺視線範圍之内， -->
+                            由於陽山銘刻於1974年下半年完全毀損，所以不能確定這兩座山上的銘文是否彼此相向。尖山大佛嶺位於陽山東北偏北6公里處，其上已毀銘文<!--很可能-->原面北，因此，可能無法從陽山望見尖山刻銘。
+                            <!--因此，從大佛嶺刻經處有可能看到陽山刻經原址。-->位於陽山東南偏南7.4公里處的是嶧山。不過嶧山兩處刻經均位於南麓，所以不在陽山的遠眺視綫之内。</p>
+                        <ab>
+                            <abbr>史英</abbr>
+                        </ab>
+                    </div>
+                    <div>
+                        <head>地形與空間構成</head>
+                        <p>據當地居民王仰岱介紹，刻經在一石棚的後壁。這處石洞由天然岩石構成，叫作“大淋棚”，大約深5至6米，寬6至7米，高4米。石棚曾爲當地人使用，最多可容納20人。後壁的刻經既無紀年，也無供養人題記。<note>賴非
+                                    <ref type="biblio" target="LaiFei2007">第78－79頁</ref>。</note>
+                        </p>
+                        <ab>
+                            <abbr>温狄婭</abbr>
+                        </ab>
+                    </div>
+                    <div>
+                        <head>地名</head>
+                        <p>陽山，又名護駕山。清婁一均（活動於1709－1711年）修清康熙五十四年（1715）刻本《鄒縣誌》載：</p>
+                        <quote>陽山：縣東，距城三里，山之側有五龍潭焉。<note>《鄒縣舊誌彙編》<ref type="biblio" target="Zouxianjiuzhihuibian1986">第25頁</ref>。</note>
+                        </quote>
+                        <p>胡煒（活動於20世紀初）修清光緒三十三年（1907年）石印本《鄒縣鄉土誌》載：</p>
+                        <quote>一名護駕山。山麓有樂陵恭惠王［1427－1461年在位］墓、新蔡昭和王［1550－1570年在位］墓。<note>
+                                    《鄒縣舊誌彙編》<ref type="biblio" target="Zouxianjiuzhihuibian1986">第26頁</ref>。</note>
+                        </quote>
+                        <ab>
+                            <abbr>賴非</abbr>
+                        </ab>
+                    </div>
+                </div>
+                <div>
+                    <head>時間</head>
+                    <div>
+                        <head>相關寺院</head>
+                        <p>寺院情况不明。</p>
+                        <ab>
+                            <abbr>賴非</abbr>
+                        </ab>
+                    </div>
+                    <div>
+                        <head>相關人物</head>
+                        <p>與陽山刻經相關的人物失載。</p>
+                        <ab>
+                            <abbr>賴非</abbr>
+                        </ab>
+                    </div>
+                    <div>
+                        <head>斷代</head>
+                        <p>陽山刻經很可能刊刻於北齊時期。其佈局可能與洪頂山16.2號<note>《中國佛教石經·山東省》第一卷<ref type="biblio" target="Shandong_1">第255－261頁</ref>。</note>以及嶧山1號（紀年564年）相同。<note>《中國佛教石經·山東省》第二卷 <ref type="biblio" target="Shandong_2">第63－68頁</ref>。</note><!--根據金石學記録，經文同紀年在572年之前的嶧山妖精洞刻經相似。<note>《金石彚目分編》<ref target="Jinshihuimufenbian" type="biblio">第21153頁</ref>;《語石異同評》<ref target="Yushiyitongping" type="biblio">第300頁</ref>。</note>-->
+                        </p>
+                        <ab>
+                            <abbr>温狄婭</abbr>
+                        </ab>
+                    </div>
+                    <div>
+                        <head>研究史</head>
+                        <p>吴式芬（1796－1856）的《金石彙目分編》最早記録陽山，<note>《金石彙目分編》 <ref type="biblio" target="Jinshihuimufenbian"><!--1, 28: -->第21153頁</ref>。</note>他記録刻經共十行，與嶧山的刻經節文相同，只是陽山缺頭兩個字“文殊”。此後，柯昌泗（1899－1952）在增補葉昌熾（1847－1917）的《語石》時，重復了吴式芬所説的内容。<note>《語石》<ref target="Yushi" type="biblio"/>。《語石異同評》<ref target="Yushiyitongping" type="biblio">第300頁</ref>。</note>
+                        </p>
+                        <p>當地文史教育工作者張丕矩（1877－1965）在其1917年編纂的《鄒縣地理誌》提及陽山刻經。他指出此刻經址的所處位置，將刻經時代定爲北周，並認爲其書法風格與尖山刻經以及嶧山3號大致相同。<note>《鄒縣舊誌彙編》<ref type="biblio" target="Zouxianjiuzhihuibian1986">第26頁</ref>。</note>
+                        </p>
+                        <p>陽山刻經研究尚未深入展開，就遭到破壞。一位名叫王軒的文物工作者在破壞前一年（1973）拍攝的照片亦已無從查訪。胡新立撰寫了一篇關於鄒城刻經的論文，其中提及陽山，收録在山東石刻藝術博物館1991年出版的《北朝摩崖刻經研究》。<note>胡新立
+                                    <ref type="biblio" target="HuXinli1991">第256頁</ref>。</note>
+                        </p>
+                        <p>2007年，賴非整理出通過查訪當地居民而收集的關於陽山刻經的所有資料。<note>賴非 <ref type="biblio" target="LaiFei2007">第78－79頁</ref>。</note>
+                        </p>
+                        <ab>
+                            <abbr>温狄婭  蔡穗玲</abbr>
+                        </ab>
+                    </div>
+                </div>
+                <div>
+                    <head>刻銘</head>
+                    <div>
+                        <head>總目</head>
+                        <p>陽山僅知刊刻一則佛經節文（陽山1號）。</p>
+                    </div>
+                    <div>
+                        <head>佛經</head>
+                        <div>
+                            <head>陽山1號</head>
+                            <p>根據吴式芬的記録，被破壞的陽山刻經大致可以定名爲《文殊師利所説摩訶般若波羅蜜經》<note>《文殊師利所説摩訶般若波羅蜜經》T#232，8：726a－732c。</note>九十八字節文。
+                                        <note>《金石彙目分編》<ref type="biblio" target="Jinshihuimufenbian">第21153頁</ref>。</note>
+                                        這篇佛經節文在山東摩崖凡八見。<note>山東省境内刻有這段佛經節文的刻經址列表，見本卷<ptr type="infra" target="JS_6_intro_zh"/>和<ptr type="infrafootnote_zh" target="list98characters_zh"/>。</note>
+                            </p>
+                            <ab>
+                                <abbr>温狄婭</abbr>
+                            </ab>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head>Mount Yang</head>
+                <p>Mount Yang <foreign xml:lang="zh">陽山</foreign> is one of the six mountains around
+                    Zoucheng City <foreign xml:lang="zh">鄒城市</foreign>. Its engravings, like those
+                    on Mount Jian <foreign xml:lang="zh">尖山</foreign>, have been lost. It has been
+                    little studied. Research only began with comments by Wu Shifen <foreign xml:lang="zh">吴式芬</foreign> (1796–1856). Just one inscription is recorded,
+                    the passage of 98 characters from the <hi rend="italic">Sutra on the Great
+                        Perfection of Wisdom Spoken by <foreign xml:lang="sa">Mañjuśrī</foreign>
+                    </hi>, which appears repeatedly on mountains and stelae
+                    in Shandong.</p>
+                <ab>
+                    <abbr>LL</abbr>
+                </ab>
+                <div>
+                    <head>Space</head>
+                    <div>
+                        <head>Location</head>
+                        <p>Mount Yang is the first in a row of half a dozen small, separate
+                            outcrops, southeast of Zoucheng City, which culminates in Mount Yi
+                                <foreign xml:lang="zh">嶧山</foreign>. Deposits of alluvium from the
+                            Yellow River <foreign xml:lang="zh">黄河</foreign> have separated them
+                            from the central range of Shandong province (map, fig. <ptr target="Zoucheng_2013_02_21e.jpg"/>). Mount Yang has a
+                            northeast-southwest extension of 0.8 km, and a southeast-northwest
+                            extension of 0.4 km. The peak is located at an altitude of 200 m, and
+                            the foot at 140 m above sea level. Geographically, Mount Yang is
+                            situated 116.9935° east and 35.3900° north, WGS84. This equals 499410 E
+                            (easting) and 3916290 N (northing), UTM zone 50S. The east side of the
+                            mountain, where the inscription was originally sited, was fundamentally
+                            altered when its granite was quarried in the 1970s.</p>
+                        <p>Mount Yang stands at the center of the six mountains around Zoucheng. All
+                            mountains can be seen from here. The south-facing giant stele on Mount
+                            Tie <foreign xml:lang="zh">鐵山</foreign> lies 4 km to the northwest of
+                            Mount Yang. But since the inscriptions of Mount Yang were completely
+                            destroyed in the second half of 1974, it can no longer be determined
+                            whether Mount Yang and Mount Tie’s inscriptions faced one another. The
+                            lost inscriptions of Mount Jian’s Great Buddha Ridge <foreign xml:lang="zh">尖山大佛嶺</foreign> were situated 6 km to the
+                            north-northeast of Mount Yang. Those faced north; they could not be seen
+                            from Mount Yang.<!--  It is
+                            likely that these faced north, so that a direct line of sight
+                            from Great Buddha Ridge to the original inscription of Mount Yang might have been
+                            possible.--> South-southeast of Mount Yang,
+                            at a distance of 7.4 km, towers the peak of Mount Yi. The two
+                            inscription sites of Mount Yi cannot have been within the line of sight
+                            from Mount Yang either, as they lie on the far side of Mount Yi’s
+                            summit.</p>
+                        <ab>
+                            <abbr>TS</abbr>
+                        </ab>
+                    </div>
+                    <div>
+                        <head>Topography and Spatial Grouping</head>
+                        <p>According to the account of a local inhabitant, Wang Yangdai <foreign xml:lang="zh">王仰岱</foreign>, the inscription was located on the rear
+                            wall of a shelter, called “<hi rend="italic">Dalinpeng</hi>
+                            <foreign xml:lang="zh">大淋棚</foreign>”, formed of natural rock, about 5–6
+                            meters deep, 6–7 meters wide, and 4 meters high. The rock shelter was
+                            used by locals, and could accommodate up to 20 people. The inscription
+                            on the rear wall had neither a date nor a donor’s colophon.<note>
+                                <ref type="biblio" target="LaiFei2007">78–79</ref>. </note>
+                        </p>
+                        <ab>
+                            <abbr>CW</abbr>
+                        </ab>
+                        <figure rend="center" n="figure" xml:id="YS_sc_G7S99274.jpg">
+                            <head xml:lang="zh">陽山刻經原址。2005年拍攝</head>
+                            <head>The location of the engraving site at Mount Yang; photograph taken
+                                in 2005</head>
+                            <graphic url="YS_sc_G7S99274.jpg" height="100mm"/>
+                        </figure>
+                        <!--<figure rend="center" n="figure" xml:id="YS_w_8003_01.jpg">
+                            <head xml:lang="zh">獲取陽山GPS定位；2005年拍攝</head>
+                            <head>Taking GPS data of Mount Yang’s exact location; photograph taken in 2005</head>
+                            <graphic url="YS_w_8002_01.jpg"/>
+                        </figure>-->
+                    </div>
+                    <div>
+                        <head>Place Name</head>
+                        <p>Mount Yang is also called Mount Escorting the Emperor (Hujia Shan
+                                <foreign xml:lang="zh">護駕山</foreign>). The <title>
+                                <hi rend="italic">Gazetteer of Zou County</hi> (<hi rend="italic">Zou Xian
+                                    zhi</hi>
+                                <foreign xml:lang="zh">鄒縣誌</foreign>)</title>, revised
+                            by Lou Yijun <foreign xml:lang="zh">婁一均</foreign> in the fiftieth year
+                            of the Kangxi era <foreign xml:lang="zh">康熙</foreign> (1715),
+                            states:</p>
+                        <quote> Mount Yang is situated in the eastern part of the county, three
+                            miles from the county seat. At the side of the mountain is Five Dragons’
+                                    Pond.<note>
+                                <ref type="biblio" target="Zouxianjiuzhihuibian1986">25</ref>.</note>
+                        </quote>
+                        <p>The <title>
+                                <hi rend="italic">Gazetteer of the Native Soil of Zou
+                                    County</hi> (<hi rend="italic">Zou Xian xiangtu zhi
+                                    </hi>
+                                <foreign xml:lang="zh">鄒縣鄉土誌</foreign>)</title>, revised by
+                            Hu Wei <foreign xml:lang="zh">胡煒</foreign> (active in the beginning of
+                            the twentieth century) in the thirty-third year of the Guangxu era
+                                <foreign xml:lang="zh">光緒</foreign> (1907), states:</p>
+                        <quote>Another name [for Mount Yang] is Mount Escorting the Emperor. At the
+                            foot of the mountain is the tomb of King Gonghui of Laoling <foreign xml:lang="zh">樂陵恭惠王</foreign> (r. 1427–1461) and the tomb of King
+                            Zhaohe of Xincai <foreign xml:lang="zh">新蔡昭和王</foreign> (r.
+                                    1550–1570).<note>
+                                <ref type="biblio" target="Zouxianjiuzhihuibian1986">26</ref>.</note>
+                        </quote>
+                        <ab>
+                            <abbr>LF</abbr>
+                        </ab>
+                    </div>
+                </div>
+                <div>
+                    <head>Time</head>
+                    <div>
+                        <head>Related Monasteries</head>
+                        <p>There is no information on related monasteries.</p>
+                        <ab>
+                            <abbr>LF</abbr>
+                        </ab>
+                    </div>
+                    <div>
+                        <head>Related Persons</head>
+                        <p>No persons connected with Mount Yang are known.</p>
+                        <ab>
+                            <abbr>LF</abbr>
+                        </ab>
+                    </div>
+                    <div>
+                        <head>Dating</head>
+                        <p>The sutra passage at Mount Yang is likely to have been carved in the
+                            Northern Qi dynasty. The layout of the text may have been identical with
+                            that of inscriptions HDS 16.2 at Mount Hongding <foreign xml:lang="zh">洪頂山 </foreign>
+                            <note>
+                                <ref type="biblio" target="Shandong_1">255–261</ref>.</note> and Yi 1 at Mount Yi, dated to
+                                    564.<note>
+                                <ref type="biblio" target="Shandong_2">63–68</ref>.</note><!--According to epigraphic records, the text was similar to the one
+                            carved at the Cave of the Bewitching Fairy at Mount Yi,<note>
+                                <ref target="Jinshihuimufenbian" type="biblio"><!-\-1, 28: -\->21153</ref>, and
+                                <ref target="Yushiyitongping" type="biblio">300</ref>.</note> which dates to before 572.-->
+                        </p>
+                        <ab>
+                            <abbr>CW</abbr>
+                        </ab>
+                    </div>
+                    <div>
+                        <head>Research History</head>
+                        <p>The earliest source for the inscription at Mount Yang is the <title>
+                                <hi rend="italic">Categorized Edition of an Assembled Catalog of
+                                    Epigraphica</hi> (<hi rend="italic">Jinshi huimu
+                                    fenbian</hi>
+                                <foreign xml:lang="zh">金石彙目分編</foreign>
+                            </title>) by
+                            Wu Shifen (1796–1856).<note>
+                                <ref type="biblio" target="Jinshihuimufenbian"><!--1, 28: -->21153</ref>.</note> He
+                            counted ten columns in all and said that the text was the same as the
+                            sutra passage carved at Mount Yi, with the exception of the first two
+                            characters reading Wenshu <foreign xml:lang="zh">文殊</foreign>, which
+                            were missing at Mount Yang. Later, Ke Changsi <foreign xml:lang="zh">柯昌泗</foreign> (1899–1952) repeated Wu Shifen’s information in his
+                            addendum to Ye Changchi’s <foreign xml:lang="zh">葉昌熾</foreign>
+                            (1847–1917) <title>
+                                <hi rend="italic">Speaking About Stones</hi> (<hi rend="italic">Yu shi</hi>
+                                <foreign xml:lang="zh">語石</foreign>
+                            </title>).<note>
+                                <ref target="Yushi" type="biblio"/>.
+                                    <ref target="Yushiyitongping" type="biblio">300</ref>.</note>
+                        </p>
+                        <p>In his <hi rend="italic">Geographic Records of Zou Xian</hi>
+                            <foreign xml:lang="zh">鄒縣地理誌</foreign> of 1917, the native chronicler and
+                            pedagogue, Zhang Piju <foreign xml:lang="zh">張丕矩</foreign> mentioned a
+                            sutra passage carved at Mount Yang. He gave information about the
+                            location of the site, dated it to the Northern Zhou dynasty, and found
+                            its calligraphic style similar to that of the sutra passages at Mount
+                            Jian and at Mount Yi (Yi 3).<note>
+                                <ref type="biblio" target="Zouxianjiuzhihuibian1986">26</ref>.</note>
+                        </p>
+                        <p>Before more research on Mount Yang could be done, the inscription was
+                            destroyed. A photograph that was taken a year earlier, in 1973, by a
+                            certain Wang Xuan <foreign xml:lang="zh">王軒</foreign> has also been
+                            lost. A short report on Mount Yang by Hu Xinli <foreign xml:lang="zh">胡新立 </foreign>appeared in the first volume on <title>
+                                <hi rend="italic">Research on the Sutras Engraved on Polished Cliffs
+                                    of the Northern Dynasties</hi> (<hi rend="italic">Beichao moya
+                                    kejing yanjiu</hi>
+                                <foreign xml:lang="zh">北朝摩崖刻經研究</foreign>)</title> published by the Shandong Stone Carving
+                            Art Museum in 1991.<note>
+                                <ref type="biblio" target="HuXinli1991">256</ref>.</note>
+                        </p>
+                        <p>In 2007, Lai Fei <foreign xml:lang="zh">賴非</foreign> summarized all the
+                            information on the site that he had collected by way of
+                                    interviews.<note>
+                                <ref type="biblio" target="LaiFei2007">78–79</ref>.</note>
+                        </p>
+                        <ab>
+                            <abbr>CW, TSL</abbr>
+                        </ab>
+                    </div>
+                </div>
+                <div>
+                    <head>Inscription</head>
+                    <div>
+                        <head>Inventory</head>
+                        <p>At Mount Yang, one sutra passage (YS 1) was carved.</p>
+                    </div>
+                    <div>
+                        <head>Sutra Passage</head>
+                        <div>
+                            <head>YS 1</head>
+                            <p>On the basis of Wu Shifen’s record the lost carving has been
+                                identified with some certainty as the passage in 98 characters of
+                                the <title>
+                                    <hi rend="italic">Sutra on the Great Perfection of Wisdom
+                                        Spoken by <foreign xml:lang="sa">Mañjuśrī</foreign>
+                                    </hi>
+                                </title>.<note>
+                                    <ref type="biblio" target="Jinshihuimufenbian"><!--1, 28: -->21153</ref>.</note> This passage was carved eight
+                                times on mountains in Shandong.<note>For a list of this passage
+                                    engraved in Shandong see the present volume, pp. <ptr type="infra" target="JS_6_intro_start JS_6_intro_end"/> and
+                                        <ptr type="infrafootnote" target="list98characters"/>.</note>
+                            </p>
+                            <ab>
+                                <abbr>CW</abbr>
+                            </ab>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ChS_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">陳睢□鎸經碑1號：《佛說父母恩重經》</title>
+                <title xml:lang="en">ChS 1: Sutra on the Profound Kindness of Parents Spoken by the Buddha</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">ChS_1</idno>
+                        <idno type="EDEp">ChS_1</idno>
+                        <idno type="jinshi">sutra-000029</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>ChS 1: Sutra on the Profound Kindness of Parents Spoken by the Buddha</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="4" writtenLines="2" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="2" max="2"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Arai2002cID"/><citedRange unit="page">113–117</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="CW_1.jpg">The fragmented stele ChS of 811, scattered with flour by local scholars to read the characters better; photograph taken in 2007</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:ChS_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><supplied reason="lost">《佛說父母恩重經》</supplied>。<supplied reason="lost">如是我聞：一時，佛在王舍城</supplied><g>祇</g>闍山中，<g>與</g>大<g>菩薩</g>、摩訶<g>薩</g>及<g>聲</g>聞眷屬<supplied reason="lost">俱，</supplied>
+<lb n="2"/><supplied reason="lost">亦與比丘、比丘尼、優婆塞、優婆夷， 一切諸天、</supplied>人<g>民</g>及天、<g>龍</g>、<g>鬼</g>、神，<g>皆</g><g>来</g>集<g>會</g>。一心<g>聽</g>佛<g>說</g>法，瞻<supplied reason="lost">仰</supplied>
+<lb n="3"/><supplied reason="lost">尊顏，目不暫捨。佛言：“人生在世，父母為親。非</supplied>父不生，非<g>母</g>不<g>育</g>。是以<g>寄</g>託<g>母胎</g>，<g>懷身</g>十月。歲<supplied reason="lost">滿</supplied>
+<lb n="4"/><supplied reason="lost">■■■■■■■■■■■■■■■■</supplied>$$$TODO Translate this note to Chinese if you keep incritical notes?$$$Der Text T_2887 ist 16 Zeichen zu lang.<g>須</g> 食，非<g>母</g>不<g>顧</g>。 <g>渴</g>時<g>須</g>飲，非<g>母</g>不乳。<g>母</g><g>若</g>□乳□<supplied reason="lost">□</supplied>
+<lb n="5"/><supplied reason="lost">■■■■■■■■■■■■■■■■</supplied>$$$TODO Translate this note to Chinese if you keep in criticalnotes?$$$Der Text T_2887 ist 8 Zeichen zukurz.不親，非<g>母</g>不<g>養</g>。慈<g>母養</g><g>兒</g>，去離<g>蘭</g>車。 十<g>指</g>甲中<supplied reason="lost">食子</supplied>
+<lb n="6"/><supplied reason="lost">■■■■■■■■■■■■■■■</supplied>$$$TODO Translate this note to Chinese if you keep in criticalnotes?$$$Der Text T_2887 ist 1 Zeichen zu lang.<g>極</g>。<g>嗚</g>呼！慈<g>母</g>云何可<g>報</g>？ <g>若</g>有<g>衆</g>生<g>能為</g>父<g>母</g>書寫<supplied reason="lost">此經。</supplied>$$$TODO Translate this note to Chinese if you keep incritical notes?$$$ The text here diverges significantly from T2887. 
+<lb n="7"/><supplied reason="lost">流布世人，受持讀誦。當知此人報父母</supplied><g>恩</g>。父<g>母</g>云何可<g>報</g>？其<g>恩</g>但父<g>母</g>至<g>扵</g>行来，東<g>西</g><supplied reason="lost">隣里□</supplied>
+<lb n="8"/><supplied reason="lost">□井竈碓磨。不時還家。我兒家中啼</supplied>$$$TODO Translate this note to Chinese if you keep in criticalnotes?$$$Der Text T_2887 ist ca.2 Zeichen zu kurz.<g>哭</g>憶<g>母</g>，<g>母</g>即心<g>驚</g>。<g>兩</g>乳汁出，即<g>来</g><g>還家</g>。<g>兒或</g>在<g>蘭</g>車，<supplied reason="lost">搖頭</supplied>
+<lb n="9"/><supplied reason="lost">■■■■■■■■■■■■■</supplied>$$$TODO Translate this note to Chinese if you keep in criticalnotes?$$$Der Text T_2887 ist 3 Zeichen zu kurz.呼向<g>母</g>，<g>為</g>子 屈身下<g>就</g>，長<g>舒兩</g>手，拂<g>拭塵</g>垢，嗚 <supplied reason="lost">和</supplied>其<supplied reason="lost">口。開懷</supplied>
+<lb n="10"/><supplied reason="lost">出乳，以乳與之。母見兒歡，兒見母喜。</supplied>二情恩重<supplied reason="lost">親</supplied><g>愛</g>，親重莫<g>能過此</g>。二<g>歲</g>三<g>歲</g>，弄<supplied reason="lost">意始行。於其</supplied>
+<lb n="11"/><supplied reason="lost">食時，非母不知。父母行來，值他座席，或</supplied>得<g>餅宍</g>，不<supplied reason="lost">噉</supplied>啜味。<g>懷侠来歸</g>，向其子。十<g>来</g>九<supplied reason="lost">得恒常歡</supplied>
+<lb n="12"/><supplied reason="lost">喜。一過不得，憍啼佯哭。憍子不孝，必有</supplied>五樀。<g>孝</g>子不<g>憍</g>。，必有慈順。 <g>遂</g>至長大，<g>朋</g>友<supplied reason="lost">相隨，梳頭摩</supplied>
+<lb n="13"/><supplied reason="lost">髮。欲得好衣，覆蓋身體。弊</supplied> 衣破故，必父<g>母著</g>。<g>新</g>好綿<supplied reason="lost">帛，</supplied><g>先與</g>其子。至<g>扵</g>行<g>来</g>，官私 <supplied reason="lost">急疾。傾心南</supplied>
+<lb n="14"/><supplied reason="lost">北，逐子東西，橫上其頭。既</supplied>索妻<g>婦</g>，得<supplied reason="lost">他</supplied>子女，父<g>母</g>持踈。<g>私</g>房屋室，共相語樂。父<supplied reason="lost">母年高，氣力衰</supplied>
+<lb n="15"/><supplied reason="lost">老。終朝至暮，不來借問。惑復</supplied>父孤<g>母</g><supplied reason="lost">寡，</supplied>獨守<g>空</g>堂。<g>猶</g>如<supplied reason="lost">客</supplied>人，<g>寄扵</g>他<g>舎</g>。<g>无</g>恩愛，<supplied reason="lost">復無濡被。寒苦</supplied>
+<lb n="16"/><supplied reason="lost">辛厄，難遭之甚。年老色衰，多</supplied><g>饒</g>蟣<g>虱</g>。晝<g>夜</g><g>卧</g>，長<g>吟</g>歎<supplied reason="lost">息。何罪宿愆，</supplied>生<g>此</g>不孝之<supplied reason="lost">子！或時喚呼，瞋</supplied>
+<lb n="17"/><supplied reason="lost">目驚怒。歸兒罵詈，低頭含笑。妻</supplied><g>復</g>不孝子，<g>復</g>五樀。<supplied reason="lost">夫妻</supplied>合<supplied reason="lost">和</supplied>，同<supplied reason="lost">作</supplied><g>五逆</g>。彼時<g>喚</g><supplied reason="lost">呼，急疾取使。十</supplied>
+<lb n="18"/><supplied reason="lost">■■■■■■■■■■■■■</supplied>$$$TODO Translate this note to Chinese if you keep in criticalnotes?$$$Der Text T_2887 ist ca.4 Zeichen zulang.地上。父<g>母</g>聞之，悲<g>哭</g>懊<g>惱</g>。<g>流</g><g>淚</g><g>雙</g>下，啼<g>哭</g>目<supplied reason="lost">腫。汝初小時，非吾</supplied>
+<lb n="19"/><supplied reason="lost">不長。但吾生汝，不如本無。佛告阿</supplied><g>難</g>：“<g>若</g>有<g>善男</g>子<g>善</g>女人，<g>能為</g>父<g>母</g>受持、讀誦、<supplied reason="lost">書寫父母恩重</supplied>
+<lb n="20"/><supplied reason="lost">■■■■■■■■■■■■■</supplied>$$$TODO Translate this note to Chinese if you keep in criticalnotes?$$$Der Text T_2887 ist 3 Zeichen zu lang.耳目者，<g>所</g>有<supplied reason="lost">五</supplied>逆<g>重</g>罪，<g>悉得</g>消<g>滅</g>，<g>永盡</g><g>无</g> 餘。<supplied reason="lost">常得見佛聞法，</supplied>
+<lb n="21"/><supplied reason="lost">■■■■■■■■■■■■■■</supplied>$$$TODO Translate this note to Chinese if you keep in criticalnotes?$$$ Der Text T_2887 ist 2 Zeichen zu lang.合掌，向佛阿難前白佛言：“世<g>尊</g>，<g>此</g><g>經</g>當何<supplied reason="lost">名之？云何奉持？”</supplied>
+<lb n="22"/><supplied reason="lost">■■■■■■■■■■■■■■</supplied>$$$TODO Translate this note to Chinese if you keep in criticalnotes?$$$Der Text T_2887 ist ca.3 Zeichen zu lang.生，<g>能</g>為父<g>母</g><g>或</g>七月十五日<g>能</g>造佛<g>槃</g>，<supplied reason="lost">供養三寶，飲食眾</supplied>
+<lb n="23"/><supplied reason="lost">僧，當知是人能報父母其恩。” 帝釋、梵王、諸</supplied>天、人<g>民</g>，一<g>切</g><g>衆</g>生歡喜，<g>發</g>菩提心。諦<g>哭</g><supplied reason="lost">動地。淚下如雨，</supplied>
+<lb n="24"/><supplied reason="lost">五體投地。信受頂禮佛足，歡喜奉行。</supplied>《佛<g>說</g>父<g>母恩</g>重<g>經</g>》
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="foto">祇</lem><rdg wit="T1">耆</rdg></app>
+<app><lem wit="foto"/><rdg wit="T1">崛</rdg></app>
+<app><lem wit="foto">聞</lem><rdg wit="T2"/></app>
+<app><lem wit="foto">眷屬</lem><rdg wit="T2"/></app>
+<app><lem wit="foto">■■■■■■■■■■■■■■■■</lem><rdg wit="T_2887">月充。母子俱顯生墮草上。父母養育。臥則蘭車。父母懷抱。和和弄聲。含笑未語。飢時</rdg></app>
+<app><lem wit="foto">顧。</lem><rdg wit="T_2887">哺</rdg></app>
+<app><lem wit="foto">若□乳□□</lem><rdg wit="T_2887">中飢時。吞苦</rdg></app>
+<app><lem wit="foto">■■■■■■■■■■■■■■■■</lem><rdg wit="T_2887">吐甘。推乾就濕。非義</rdg></app>
+<app><lem wit="foto">■■■■■■■■■■■■■■■</lem><rdg wit="T_2887">不淨。應各有八斛四㪷。計論母恩。昊天罔</rdg></app>
+<app><lem>若有衆生能為父母書寫此經。</lem><rdg wit="T_2887">阿難白佛言。世尊云何可報其恩。唯願說之。佛告阿難。汝諦聽善思念之。吾當為汝分別解說。父母之恩昊天罔極。云何若有孝順慈孝之子。能為父母作福造經。或以七月十五日能造佛槃盂蘭盆。獻佛及僧得果無量。能報父母之恩。若復有人。書寫此經。</rdg></app>
+<app><lem wit="foto">其恩</lem><rdg wit="T_2887"/></app>
+<app><lem wit="foto">□井竈碓磨。不時還家。我兒家中啼</lem><rdg wit="T_2887">井竈碓磨。不時還家。我兒家中啼</rdg></app>
+<app><lem wit="foto">母，母即心驚。兩乳汁出，即来 還家。兒或在蘭車，搖頭</lem><rdg wit="T_2887">我即來還家。其兒遙見我來。或在蘭車。搖頭</rdg></app>
+<app><lem wit="foto">■■■■■■■■■■■■■</lem><rdg wit="T_2887">弄腦。或復曳腹隨行。嗚</rdg></app>
+<app><lem wit="foto">母，為子</lem><rdg wit="T_2887">母。母為其子</rdg></app>
+<app><lem wit="foto">垢</lem><rdg wit="T_2887">土</rdg></app>
+<app><lem wit="foto">恩重親 愛，親重莫能過此。</lem><rdg wit="T_2887"/></app>
+<app><lem wit="foto">啜</lem><rdg wit="T_2887">輟</rdg></app>
+<app><lem wit="foto"/><rdg wit="T_2887">與</rdg></app>
+<app><lem wit="foto">憍。</lem><rdg wit="T_2887">懷</rdg></app>
+<app><lem wit="foto">必父母著</lem><rdg wit="T_2887">父母自著</rdg></app>
+<app><lem wit="foto">持踈</lem><rdg wit="T_2887">轉疏</rdg></app>
+<app><lem wit="foto">堂</lem><rdg wit="T_2887">房</rdg></app>
+<app><lem wit="foto"/><rdg wit="T_2887">常</rdg></app>
+<app><lem wit="foto">晝</lem><rdg wit="T_2887">夙</rdg></app>
+<app><lem wit="foto"/><rdg wit="T_2887">不</rdg></app>
+<app><lem wit="foto">■■■■■■■■■■■■■</lem><rdg wit="T_2887">喚九違。盡不從順。罵詈瞋恚。不如早死。強在</rdg></app>
+<app><lem wit="foto">有</lem><rdg wit="T_2887"/></app>
+<app><lem wit="foto">■■■■■■■■■■■■■</lem><rdg wit="T_2887">大乘摩訶般若波羅蜜經一句一偈。一逕</rdg></app>
+<app><lem wit="foto">■■■■■■■■■■■■■■</lem><rdg wit="T_2887">速得解脫。阿難從座而起。偏袒右肩。長跪</rdg></app>
+<app><lem wit="foto">向佛阿難</lem><rdg wit="T_2887"/></app>
+<app><lem wit="foto">當</lem><rdg wit="T_2887">云</rdg></app>
+<app><lem wit="foto">■■■■■■■■■■■■■■</lem><rdg wit="T_2887">佛告阿難。此經名父母恩重經。若有一切眾</rdg></app>
+<app><lem wit="foto">或七月十五日能造佛槃</lem><rdg wit="T_2887">作福造經燒香請佛禮拜</rdg></app>
+<app><lem wit="foto"/><rdg wit="T_2887">聞經</rdg></app>
+<app><lem wit="foto">諦</lem><rdg wit="T_2887">[口*睪]</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>Sutra on the Profound Kindness of Parents Spoken by the Buddha</p>
+                <p>Thus have I heard. At one time the Buddha was staying at Mt. Gṛdhrakūṭa in the city of Rājagṛha, with, a retinue of great bodhisattva mahāsattvas and voice-hearers, as well as bhikṣus , bhikṣuṇīs , upāsakas , and upāsikās . All the gods and humans, as well as gods, dragons, and demons all came to the assembly. They intently listened to the Buddha preaching the dharma , and gazed up at his venerable face, their eyes nopt leaving him for a moment.</p>
+                <p>The Buddha said, “People are born into the world with a father and a mother as their parents. Without our father there is no birth; without our mother there is no nurturing. Therefore, we rely on our mother, who carries our body in her womb for ten months. When her term is complete, […] […] […] […] […] […] […] […] […] […] […] […] […] […]</p>
+                <p>“[…] […] we must eat, yet without our mother there is no care. When we are thirsty, we must drink, yet without our mother there is no nursing. Even when our mother […] nursing […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] would not be family. Without our mother, we are not raised, yet our compassionate mother raises the child. When she takes us from the orchid cart,Yifa and Romaskiewicz take this to refer to the child’s crib. See $$$TODO INSERT REF TO YIFA AND ROM p. 29 HERE$$$ she gets bits of food in her ten fingernails […] […] […] […] […] […] […] […] […] […] […] […] […] boundless […] […]. Aah! How could we repay our compassionate mother? If someone in the assembly could, for the sake of their parents, write a copy of this sutra, disseminate it to the people of the world, receive and retain it, and read and recite it, you should know that this person would repay the kindness of their parents.</p>
+                <p>“How can you repay the kindness of your parents? Furthermore, when your parents go out to neighboring villages, […] […] well, stove, or mill, and they do not return home on time, then the mother is anxious, thinking ‘My child is at home crying, thinking about their mother!’ Milk leaks from her two breasts, and she returns home.</p>
+                <p>“Or the child is in the orchid cart, shaking their head […] […] […] […] […] […] […] […] […] […] […] […] […], crying out for their mother. For the sake of her child, she bends her body down towards them, extending her two hands to wipe away the dirt and grime. Softly singing with her mouth, she takes out her breast to nurse them. When the mother sees the child, she is happy. When the child sees the mother, they are delighted. Nothing can surpass the profound kindness of their mutual feeling, the profound intimacy of their familial love.</p>
+                <p>“At two or three years old, [the child] with playful thoughts begins to walk. Without their mother, they would not know the time to eat. The parents come and go to sit at the mats of others, and sometimes they get cakes and meat, but they do not eat them or taste their flavors. They carry them back home for their child. Nine times out of ten [the child] will get them and be constantly delighted, but the one time they do not get them, they will imperiously wail and pretend to cry. Imperious children are not filial. They will certainly possess the five shortcomings.The translation reads 謫 instead of 樀 here. Filial children are not imperious; they will certainly be compasssionate and obedient.</p>
+                <p>“As the child grows older, they go along with their friends. They comb and smooth their hair. They want to get nice clothes to cover their bodies. Because their tattered clothes are worn out, their parents must wear them. When there are new and beautiful cottons and silks, they give them first to their child.</p>
+                <p>“When the time comes [for the child] to go out and about on urgent business public or private, [the parents] incline their minds north and south, and pursue their child east and west, preventing their coming-of-age ceremony.</p>
+                <p>“Then they marry a wife, taking the daughter of another. Support for the parents is neglected as they take pleasure in mutual conversation in their private rooms. As the parents’ years advance, the power of their pneuma weakens. From morning to night [their child] does not come to ask about them.</p>
+                <p>“Furthermore, if their father is alone or their mother is a widow,, living alone in an empty house, like a guest lodging at someone else’s home, without kindness and love, and even without a quilt [to keep away] the damp, they suffer bitterly in the cold. It is truly terrible to encounter such hardship! When they get old, their color fades, and they are infested with abundant lice. Morning and night they lie down, and with long moans they sigh, ‘What crimes or sins of pasts lives made us give birth to such an unfilial child?’</p>
+                <p>“Sometimes they call [for the child], and [the child] glares at them in anger. When they go home their child insults them, smiling as they bow their heads. The wife is also unfilial, and the child also has the five shortcomings. The husband and wife together both commit the five heinous crimes.The five heinous crimes (Skt. ānantarya ) are sins which lead to immediate retribution in hell. These are: matricide, patricide, killing an arhat, wounding a Buddha, and sowing dissent in the saṅgha .</p>
+                <p>“Sometimes they call [for the child], and [the child] takes on their duties with urgency. […] […] […] of ten, […] […] […] […] […] […] […] on the earth. When the parents hear this, they are agonized with grief. Tears stream down both sides of their face, and they cry until their eyes are swollen. ‘When you were small, if not for us you would not have grown. Though we gave birth to you, perhaps you should never have been.’”</p>
+                <p>The Buddha told Ānanda, ”If a gentleman or lady can, for the sake of their parents, receive and retain, read and recite, or write out the […] on the Profound Kindness of Parents , […] […] […] […] […] […] […] […] […] […] […] […] ears or eyes, then whatever grave sins or five heinous crimes belong to them will all be eliminated, completely exhausted without remainder. They will always encounter Buddhas and hear their teachings, […] […] […] […]</p>
+                <p>[…] […] […] […] […] […] […] […] […] […], pressed his palms together, and faced the Buddha. Ānanda came forward and addressed the Buddha, saying, “World Honored One, what should we call this sutra? How should we reverently maintain it?”</p>
+                <p>[…] […] […] […] […] […] […] […] […] […] […] […] […] […] beings can, for the sake of their parents, on the fifteenth day of the seventh month, can [sic] make for the Buddha a dish and offer it to the Three Gems, feeding the saṅgha , you should know that those people can repay the kindness of their parents.”</p>
+                <p>Lord Śakra and the kings of the Brahmā Heavens, and all the gods and humans and all sentient beings were delighted, and they sparked the mind of awakening. Their cries shook the earth, and their tears fell like rain. They prostrated at the Buddha’s feet, and they faithfully received it. Prostrating at the Buddha’s feet, they were delighted and reverently practiced it.</p>
+                <p>Sutra on the Profound Kindness of Parents Spoken by the Buddha</p>
+            </div>
+        </body>
+    </text>
+</TEI>

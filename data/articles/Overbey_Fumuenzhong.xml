@@ -1,0 +1,142 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+                        <seriesStmt>
+                                                <!-- Titel und Kürzel des Bandes in @n -->
+                                                <title n="sichuan_volume4" xml:lang="en">Sichuan Volume 4</title>
+                                                <title n="sichuan_volume4" xml:lang="zh">四川省第四卷</title>
+                                                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                                                <biblScope unit="chapter" n="5"/>
+                        </seriesStmt>
+                        <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date/>
+                <respStmt>
+                    <name/>
+                </respStmt>
+                <item/>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Overbey_Fumuenzhong">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">《佛説報父母恩重經》</head>
+                <head type="author">歐鋭恩</head>
+                <p>
+                    <anchor xml:id="Overbey_start_zh"/>卧佛院<hi rend="bold">59</hi>號窟内壁刊刻《涅槃經》第一至四卷。<foreign xml:lang="en">f</foreign>壁後三分之一壁面刊刻禪修文本，最末刻簡短的《佛説報父母恩重經》。窟外西側<foreign xml:lang="en">a</foreign>壁亦刻有此經。《佛説報父母恩重經》在其他地方亦被簡稱作《父母恩重經》，是中國最爲流行、傳播最爲廣泛的僞經之一。</p>
+                <div>
+                    <head>版本流傳</head>
+                    <p>《父母恩重經》自出現之初，即被官修眾經目録的編撰者判定爲中土撰述。該經最早見於武周天册萬歲元年（695）明佺（卒於712年後）編撰的《大周刊定眾經目録》，<note>《大周刊定眾經目録》T#2153，55：474a15。</note>因“文言冗雜”“理義澆浮”等較爲含糊的理由，被歸入“僞謬”之列。<note>《大周刊定眾經目録》T#2153，55：472b22－474c14，尤其是474c11－14：“右件經古來相傳皆云僞謬。觀其文言冗雜，義理澆浮。雖偷佛説之名，終露人謨之狀。迷墜群品，罔不由斯。故具疏條列之如上。”</note>三十年之後，《開元釋教録》給出了更爲具體的証據以判定其爲僞經：“父母恩重經一卷（經引丁蘭、董黯、郭巨等，故知人造。三紙）。”<note>《開元釋教録》T#2154，55：673a7。丁蘭、董黯和郭巨是漢代的三位道德楷模，在漢文典籍中被用來闡揚孝道思想。</note>
+                    </p>
+                    <p>儘管經録將其定爲僞經，《父母恩重經》仍然非常流行。該經流傳於諸多寫本中（很多仍存於敦煌寫本中），<note>關於敦煌寫本中發現的該經不同版本的全面概述，參見新井慧誉<ref type="biblio" target="Arai2002b"/>。</note>被刊刻在石板<note>發現於房山石經的經本，參見新井慧誉<ref type="biblio" target="Arai2002a"/>。</note>和石窟壁面上，并且成爲卷軸畫的主題之一。<note>參見新井慧誉<ref type="biblio" target="Arai2005"/>。小川貫弌<ref type="biblio" target="Ogawa_Kanichi1984">第22頁</ref>列舉了敦煌四座表現有《父母恩重經》故事情節的洞窟（156、170、238、449）。</note>最重要的是，因很快即被判定爲僞經，該經自宋代開始便不再收録於主要的木刻版漢文藏經中。由於没有一個規範的版本，僅僅依靠寫本和當地石刻流佈，這部經的版本流傳史十分豐富且複雜。</p>
+                    <p>關於《父母恩重經》的版本流傳，最早的主要研究是日本學者秃氏祐祥（<foreign xml:lang="sa">Tokushi Yūshō</foreign>）1928年的研究。秃氏將該經版本概述爲六種：<note>秃氏祐祥<ref type="biblio" target="Tokushi1928">第123頁</ref>。另一種分類，參見，如孫修身<ref type="biblio" target="SunXiushen1996"/>，以及張總和全薇<ref type="biblio" target="ZhangZong_Quanwei_2017"/>，附有詳盡的文獻目録。</note>
+                    </p>
+                    <list type="ordered">
+                        <item>丁蘭本，得名於文本中包含的中國孝子故事，這些孝子故事的存在導致該經被《開元釋教録》定爲僞經。經文約60行。</item>
+                        <item>古本，發現於唐代寫本中，約54行。</item>
+                        <item>增益本，將古本擴充至93行。</item>
+                        <item>高麗本，129行。</item>
+                        <item>大報本，因經名含“大報”二字得名，將高麗本擴充至212行。</item>
+                        <item>省略本，抄略自高麗本，僅23行。</item>
+                    </list>
+                    <p>20世紀末安岳卧佛院被重新發現，學者們很快便意識到了<hi rend="bold">59</hi>號窟《佛説報父母恩重經》的價值。<note>有關<hi rend="bold">59</hi>號窟刻經的研究，見孫修身<ref type="biblio" target="SunXiushen1996"/>、新井慧誉<ref type="biblio" target="Arai2000"/>、新井慧誉<ref type="biblio" target="Arai2001"/>、張總和全薇<ref type="biblio" target="ZhangZong_Quanwei_2017"/>。</note>  
+                        <hi rend="bold"> 59</hi>號窟内有一則開元二十三年（735）的供<?pb?>養人題記。如果窟内的經文也是在這一年刊刻的，那麼<hi rend="bold">59</hi>號窟的《佛説報父母恩重經》將是迄今爲止發現的該經最早的文本。<note>孫修身<ref type="biblio" target="SunXiushen1996">第246頁</ref>。孫修身謹慎地指出，在該經的諸多敦煌寫本中，或許有實際年代早於該窟刻經的未紀年者。緊隨《報父母恩重經》後的供養人題記紀年已殘，無法識讀。新井慧誉<!--（<foreign xml:lang="ja">Arai Keiyō</foreign>）-->
+                            <ref type="biblio" target="Arai2001">第182頁</ref>，認爲，該題記可能與前面一條題記同年完工，即開元二十三年（735）。參見鄭阿財<ref type="biblio" target="ChengAtsai1993a"/>和鄭阿財<ref type="biblio" target="ChengAtsai2003"/>。</note>
+                    </p>
+                    <p>據孫修身和新井慧誉（<foreign xml:lang="sa">Arai Keiyō</foreign>）研究，卧佛院刻經文本接近秃氏所稱的“古本” 。<note>該經文本與“古本”并不能完全對應。有關“古本”的詳細研究，參見新井慧誉<ref type="biblio" target="Arai1997"/>。卧佛院該經文本的逐行復原及與其他版本的比對，參見新井慧誉<ref type="biblio" target="Arai2000"/>。</note>但是經名從《父母恩重經》變爲《報父母恩重經》。</p>
+                    <p>新井將此版本稱爲“報本”，且認爲該經名稱的改變與其在武周天册萬歲元年（695）和開元十八年（730）官修經録中被定爲僞經有關。經名更改後的新版本，略去了丁蘭等中國孝子故事，以避僞經之嫌。<note>新井慧誉<ref type="biblio" target="Arai2001">第182－183頁</ref>。</note>若果真如此，<hi rend="bold">59</hi>號窟刻經版本出現的時間當在695－735年之間。</p>
+                </div>
+                <div>
+                    <head>内容概要</head>
+                    <p>該經開篇爲佛在王舍城耆闍崛山爲諸弟子説法。佛陀首先講述了父母給予子女的憐憫和慈愛無量無邊、昊天罔極。而後阿難問佛，如何報答父母恩德。佛陀回答説，孝慈之子，若爲父母作造福經或舉行法會，可報父母恩。書寫此經、流佈世人，也可報父母恩。</p>
+                    <p>該經接着更爲詳細地講述了父母對孩子的愛：母親開懷出乳，以乳哺子；父母他處赴宴，遇美味不忍食，帶回家中餵養孩兒；孩子衣裳殘破時，父母以好綿帛爲其縫製新衣，自己却破衣遮體。</p>
+                    <p>經文又講述了不行孝道的嚴重後果。當孩子不孝時，他們對年老的父母不聞不問，致使父母在晚年孤獨終老。他們的父母臨終時悲哭懊惱，希望自己從未生過此等不孝之子。</p>
+                    <p>佛陀最後勸誡世人書寫、傳佈此經，燒香請佛，禮拜供養三寶，飲食眾僧。以此供養僧團，世人即可報答父母之恩。</p>
+                </div>
+                <div>
+                    <head>卧佛院經文的重要性</head>
+                    <p>許多學者已經探討過《父母恩重經》與中國孝道思想的關聯。<note>有關該經的文化重要性及其與中國孝道之間關係的延伸討論，參見道端良秀<ref type="biblio" target="Michihata1953"/>，廣興<ref type="biblio" target="GuangXing2008"/>，以及廣興<ref type="biblio" target="GuangXing2013"/>。</note>這些論述認爲，該經典反映了佛教徒展現佛教與現有文化規範相容的願望。</p>
+                    <p>雖然卧佛院經文的確告誡讀者不孝是罪孽深重的，并規勸子女贍養年老的父母，但是對於真正報答父母恩德最明確的指示，是要求眾生傳佈此經、舉行佛教儀式以及供養佛教寺院機構。廣興認爲該經是佛教文化對中國價值觀的妥協，<note>參見廣興<ref type="biblio" target="GuangXing2008">第130－137頁</ref>。</note>但是相反地，我們也可以認爲該經是佛教對中國孝文化的挪用。經文激發了讀者的行孝之情，并引導他們通過供養佛教來踐行孝道。</p>
+                    <p>在這方面，<hi rend="bold">59</hi>號窟的經文可以與<hi rend="bold">33</hi>號窟刊刻的《灌頂經》<note>見歐鋭恩<ref type="biblio" target="Overbey2014"/>。</note>進行比較。這兩部經文都表達了對忠實履行家庭生活基本責任的深切憂慮，并且針對這些憂慮提供了佛教特有的解决辦法。</p>
+                    <p>理解卧佛院經文刊刻背景最重要的依據，是緊隨經文之後的供養人題記。題記可識讀部分顯示該經於某年六月二十六日由清信女滿□出資刊刻。學者們不斷討論《父母恩重經》的重要性，尤其是佛教與孝道之間的關係，但或許更重要的是，我們應該意識到8世紀早期在卧佛院施刻此經的是一位女性信徒。因爲這是一部關於母親及其子女的經文，所以它可能對中國女性佛教徒具有特别的吸引力。我們并不知道清信女滿□本人是不是一位母親，但我們或許可以將她出资刊刻此經，視作她對經文頌揚母愛以及勸誡眾生思量、報答母恩的明確認可。<anchor xml:id="Overbey_end_zh"/>
+                    </p>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The <hi rend="italic">Sutra <!--Spoken by the Buddha -->on <!--Repaying -->the Profound Kindness of Parents</hi>
+                </head>
+                <head type="author">Ryan Richard Overbey</head>
+                <p>
+                    <anchor xml:id="Overbey_start"/>Cave <hi rend="bold">59</hi> at the Grove of the Reclining Buddha is engraved with scrolls 1 to 4 of the <hi rend="italic">Nirvana Sutra</hi>. The last third of wall f is carved with meditation texts, and, last of all, with the short <hi rend="italic">Sutra Spoken by the Buddha on Repaying the Profound Kindness of Parents</hi> (<hi rend="italic">Foshuo bao fumu enzhong jing </hi>
+                    <foreign xml:lang="zh">佛説報父母恩重經</foreign>). The same text is engraved once again on wall a, the outside wall to the west. This text, known elsewhere simply as the <hi rend="italic">Sutra on the Profound Kindness of Parents</hi> (<hi rend="italic">Fumu enzhong jing </hi>
+                    <foreign xml:lang="zh">父母恩重經</foreign>), was one of China’s most popular and widely distributed apocryphal scriptures.</p>
+                <div>
+                    <head>Textual History</head>
+                    <p>From its first appearance, the text was recognized as a Chinese composition by the compilers of the imperial catalogs of Buddhist scriptures. The earliest mention of the <hi rend="italic">Sutra Spoken by the Buddha on the Profound Kindness of Parents</hi> in a <!--Buddhist -->catalog appears in Mingquan’s <foreign xml:lang="zh">明佺</foreign> (died after 712) 
+                        <hi rend="italic">Catalog of Scriptures, Authorized by the Great Zhou</hi> (<hi rend="italic">Da Zhou kanding zhongjing mulu </hi>
+                        <foreign xml:lang="zh">大周刊定眾經目録</foreign>) of 695.<note>T#2153, 55: 474a15.</note> It includes the text in a massive list of “counterfeit and deceitful” (<hi rend="italic">weimiu </hi>
+                        <foreign xml:lang="zh">僞謬</foreign>) scriptures, on the vague grounds that all <!--these scriptures -->had “superfluous and miscellaneous” (<hi rend="italic">rongza </hi>
+                        <foreign xml:lang="zh">冗雜</foreign>) language and “mercurial and unstable” (<hi rend="italic">jiaofu </hi>
+                        <foreign xml:lang="zh">澆浮</foreign>) philosophical principles.<note>T#2153, 55: 472b22–474c14, especially 474c11–14: <foreign xml:lang="zh">“右件經古來相傳皆云僞謬。觀其文言冗雜，義理澆浮。雖偷佛説之名，終露人謨之狀。迷墜群品，罔不由斯。故具疏條列之如上。”</foreign>
+                        </note> Three decades later, the <hi rend="italic">Kaiyuan Era Catalog of <foreign xml:lang="sa">Śākyamuni</foreign>’s Teachings</hi> (<hi rend="italic">Kaiyuan shijiao lu </hi>
+                        <foreign xml:lang="zh">開元釋教録</foreign>) gave more specific arguments<!-- for designating the sutra as a Chinese composition-->: 
+                        <quote>It references Ding Lan <foreign xml:lang="zh">丁蘭</foreign>, Dong An <foreign xml:lang="zh">董黯</foreign>, Guo Ju <foreign xml:lang="zh">郭巨</foreign>, etc. Therefore we know that men created it. <foreign xml:lang="zh">父母恩重經一卷（經引丁蘭、董黯、郭巨等，故知人造。三紙）</foreign>.<note>T#2154, 55: 673a7. Ding Lan, Dong An and Guo Ju are three Han dynasty moral exemplars, used in Chinese literature to demonstrate the virtues of filial piety.</note>
+                        </quote>
+                    </p>
+                    <p>Even as the scriptural catalogs rejected its authenticity, the <hi rend="italic">Sutra on the Profound Kindness of Parents</hi> remained immensely popular. It circulated in numerous manuscripts (many still preserved in the Dunhuang archives),<note>For a comprehensive overview of the various versions of the text found in the Dunhuang manuscripts, see <ref type="biblio" target="Arai2002b"/>. </note> was carved onto stone slabs<note>On the text among the Fangshan stone scriptures, see <ref type="biblio" target="Arai2002a"/>.<!-- On versions in Shandong see the article “The <hi rend="italic">Sutra on the Depth of the Kindness of Parents</hi> on Stelae in Shandong” by Zhang Zong in Shandong, volume 5.-->
+                        </note> and cave walls, and served as the inspira-<?pb?>tion for painted scrolls.<note>See <ref type="biblio" target="Arai2005"/>. <ref type="biblio" target="Ogawa_Kanichi1984">22</ref> lists four caves in Dunhuang (156, 170, 238, and 449) that illustrate scenes from this scripture.</note> Most importantly, as the text was immediately declared apocryphal, it was, from the Song dynasty onward, never included in the major Chinese blockprint canons. Without a normative canonical version, transmitted solely via manuscripts and local stone carvings, the scripture’s recensional history is rich and complex.</p>
+                    <p>The first major study on the textual history of the sutra <!--<hi rend="italic">Sutra on the Profound Kindness of Parents</hi>--> was conducted by the Japanese scholar <foreign xml:lang="ja">Tokushi Yūshō </foreign>
+                        <foreign xml:lang="zh">禿氏祐祥</foreign> in 1928. Tokushi outlined six distinct versions of the text:<note>
+                            <ref type="biblio" target="Tokushi1928">123</ref>.<!-- For an alternative classification, see, e.g. <ref type="biblio" target="SunXiushen1996"/>, and recently <ref type="biblio" target="ZhangZong_Quanwei_2017"/> with a comprehensive bibliography.-->
+                        </note>
+                    </p>
+                    <list type="ordered">
+                        <item>The Ding Lan Edition (<foreign xml:lang="zh">丁蘭本</foreign>), so-called because it contains references to the Chinese exemplars of filial piety which led to it being marked as a dubious scripture in the <hi rend="italic">Kaiyuan Era Catalog of <foreign xml:lang="sa">Śākyamuni</foreign>’s Teachings</hi>. Around 60 columns of text.</item>
+                        <item>The Old Edition (<foreign xml:lang="zh">古本</foreign>), found in Tang dynasty manuscripts, around 54 columns.</item>
+                        <item>An Augmented Edition (<foreign xml:lang="zh">增益本</foreign>), expanding the Old Edition to 93 columns.</item>
+                        <item>A Goryeo Edition (<foreign xml:lang="zh">高麗本</foreign>) in 129 columns.</item>
+                        <item>The Great Bao Edition (<foreign xml:lang="zh">大報本</foreign>), so-called because its title contains these two additional characters; it expands the Goryeo Edition to around 212 columns.</item>
+                        <item>The Abridged Edition (<foreign xml:lang="zh">省略本</foreign>), which contains a mere 23 columns culled from the Goryeo Edition.</item>
+                    </list>
+                    <p>When the Grove of the Reclining Buddha in An­yue was rediscovered in the late twentieth century, scholars quickly realized the value of the text in Cave <hi rend="bold">59</hi>.<note>The scripture carved in cave <hi rend="bold">59</hi> has been discussed by <ref type="biblio" target="SunXiushen1996"/>, <ref type="biblio" target="Arai2000"/>, <ref type="biblio" target="Arai2001"/>, <ref type="biblio" target="Dengxingliang2016"/>, and <ref type="biblio" target="ZhangZong_Quanwei_2017"/> (with a comprehensive bibliography).</note> There is a donor inscription in cave <hi rend="bold">59</hi> of 735. If this date applies to the sutra, this engraving would be the earliest known witness of the scripture.<note>
+                            <ref type="biblio" target="SunXiushen1996">246</ref>. Sun is careful to point out that among the dozens of Dunhuang manuscripts, there may be, of course, undated versions of the text that predate the carving at the Grove. The date of a donor inscription directly following the <hi rend="italic">Sutra on Repaying the Profound Kindness of Parents</hi> is damaged and cannot be read. <foreign xml:lang="ja">Arai Keiyō</foreign> argues that this inscription was likely completed in the same year as the previous one, in 735. See <ref type="biblio" target="Arai2001">182</ref>. See also 
+                        <ref type="biblio" target="ChengAtsai1993a"/>; <ref type="biblio" target="ChengAtsai2003"/>.</note>
+                    </p>
+                    <p>According to Sun Xiushen <foreign xml:lang="zh">孫修身</foreign> and <foreign xml:lang="ja">Arai Keiyō </foreign>
+                        <foreign xml:lang="zh">新井慧誉</foreign>, the text carved at the Grove closely matches Tokushi’s so-called “Old Edition.”<note>The text is not an exact match to the “Old Edition.” For a close study of the “Old Edition,” see <ref type="biblio" target="Arai1997"/>. For a line-by-line restoration of the text at the Grove and comparison with other versions, see <ref type="biblio" target="Arai2000"/>. For an English translation of the sutra see <ref type="biblio" target="Arai2005"/>.</note> However, the title of the text was changed from <hi rend="italic">Sutra on the Profound Kindness of Parents</hi> (<hi rend="italic">Fumu enzhong jing </hi>
+                        <foreign xml:lang="zh">父母恩重經</foreign>) to <hi rend="italic">Sutra on Repaying the Profound Kindness of Parents</hi> (<hi rend="italic">Bao fumu enzhong jing </hi>
+                        <foreign xml:lang="zh">報父母恩重經</foreign>).</p>
+                    <p>Arai thus calls this version of the text “the Bao Edition” (<foreign xml:lang="zh">報本</foreign>), and argues that the name was changed because the text was declared a forgery in the imperial catalogs of 695 and 730. The new version of the text, with the changed title, omits the references to Ding Lan and other Chinese exemplars of filial piety, to avoid the association with a counterfeit scripture.<note>
+                            <ref type="biblio" target="Arai2001">182–183</ref>.</note> If this is indeed the case, then the version of the scripture carved in cave <hi rend="bold">59</hi> would have emerged sometime between 695 and 735.</p>
+                </div>
+                <div>
+                    <head>Outline of the Text</head>
+                    <p>The text opens with the Buddha at Vulture Peak in <foreign xml:lang="sa">Rājagṛha</foreign>, preaching to a great assembly. He describes the incredible compassion and kindness of parents toward their children, measureless and boundless as the heavens. <foreign xml:lang="sa">Ānanda</foreign> asks the Buddha how one could possibly repay this kindness. The Buddha replies that filial children should sponsor sutra-copying and rituals, thereby dedicating the engendered merit to their parents. The dissemination of the <hi rend="italic">Sutra on Repaying the Profound Kindness of Parents</hi> will itself help to repay the kindness of parents.</p>
+                    <p>The scripture then discusses in more detail the love of parents for their children. The mother feeds the child milk from her breast. Mother and father, when dining elsewhere, bring tasty morsels of food back for their child. When the child’s clothes become <hi rend="nh">tattered</hi> and worn out, the parents give new clothes to the child and wear the tattered rags themselves.</p>
+                    <p>The scripture then describes the terrible consequences of the lack of filial piety. When a child is not filial, they pay no heed to their elderly parents, and condemn them to languish alone in their old age. The parents end their days crying out in grief, wishing that they had never given birth to such an unfilial child.</p>
+                    <p>The Buddha closes with an exhortation to reproduce and disseminate the scripture, burn incense for the Buddhas, perform devotional services for the Three Jewels, and to give food and drink to monks and nuns. In rendering this service to the Buddhist sangha, one can repay the kindness of one’s parents.</p>
+                </div>
+                <div>
+                    <head>Significance of the Text at the Grove</head><!--<p>Many scholars have already discussed the <hi rend="italic">Sutra on the Profound Kindness of Parents</hi> in connection with Chinese values of filial piety.<note>For extended discussions of the cultural significance of the scripture and its relation to Chinese norms of filial piety, see <ref type="biblio" target="Michihata1953"/>, <ref type="biblio" target="GuangXing2008"/>, and <ref type="biblio" target="GuangXing2013"/>.</note> In these accounts the scripture reflects a desire by Buddhists to show how the religion could be regarded as compatible with existing cultural norms.</p>-->
+                    <p>Many scholars have already discussed the <hi rend="italic">Sutra on the Profound Kindness of Parents</hi> as reflecting a desire to show how Buddhism could be compatible with Chinese values of filial piety.<note>For extended discussions of the cultural significance of the scripture and its relation to Chinese norms of filial piety, see <ref type="biblio" target="Michihata1953"/>, <ref type="biblio" target="GuangXing2008"/>, and <ref type="biblio" target="GuangXing2013"/>.</note> Although the text at the Grove does warn the reader that being unfilial is sinful, and urges children to care for their parents in old age, the most explicit instructions<!-- for actually repaying the kindness of parents--> require propagation of the scripture itself, performance of Buddhist rituals, and gifts to <!--Buddhist --> monastic institutions. Guang Xing <foreign xml:lang="zh">廣興</foreign> has argued that the scripture is a Buddhist concession to Chinese values,<note>See <ref type="biblio" target="GuangXing2008"> 130–137</ref>.</note> but we might argue instead that the text is a Buddhist appropriation of Chinese cultural norms<!--filial piety-->. The scripture triggers filial emotions and directs the reader to perform actions in service of Buddhist monastic institutions.</p>
+                    <p>The text in cave <hi rend="bold">59</hi> can, in this respect, be compared with the carving of the <hi rend="italic">Consecration Sutra</hi> (<hi rend="italic">Guanding jing</hi>
+                        <foreign xml:lang="zh">灌頂經</foreign>) in cave <hi rend="bold">33</hi>.<note>See <ref type="biblio" target="Overbey2014"/>.</note> Both texts address deep anxieties about faithfully executing fundamental duties of family life, and offer specifically Buddhist solutions to these concerns.</p>
+                    <p>The most important evidence for understanding the context of this scripture at the Grove is found in the donor inscription immediately following the text. The legible parts state that the text was sponsored on the twenty-sixth day of the sixth month, by the pious laywoman (<hi rend="italic">qingxinnü </hi>
+                        <foreign xml:lang="zh">清信女</foreign>) Man [. . .] <foreign xml:lang="zh">滿□</foreign><!--Man Wan <foreign xml:lang="zh">滿仴</foreign>-->. While scholars may endlessly discuss the significance of the <hi rend="italic">Sutra on the Profound Kindness of Parents</hi>, especially with respect to the relationship between Buddhism and filial piety, it is perhaps more important to recognize that it was a laywoman, in the early eighth century, who was primarily responsible for the carving of the scripture at the Grove. As this is a scripture about mothers and their children, it may have held special appeal for Chinese Buddhist women. We do not know whether laywoman Man was herself a mother, but we may see her material support of the carving of this scripture as a clear endorsement of the scripture’s glorification of motherhood and its exhortation to readers everywhere to contemplate and repay the great kindness of their mothers.<anchor xml:id="Overbey_end"/>
+                    </p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HR_1.2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《大隨求陀羅尼》</title>
+                <title xml:lang="en">Dhāraṇī Spell Taken from the Mahā­prati­sarā-Mahā­vidyārājñī</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">HR_1.2</idno>
+                        <idno type="EDEp">HR_1.2</idno>
+                        <idno type="jinshi">sutra-000098</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Dhāraṇī Spell Taken from the Mahā­prati­sarā-Mahā­vidyārājñī</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Hidas2012"/><citedRange unit="page">9, 195–251</citedRange></bibl>
+                        <bibl><ref target="#MuramatsuKoichi2019"/><citedRange unit="page">34</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Huirisi_shibi_zhenyan_dharani_foto.jpg">Dhāraṇī spell taken from the Mahā­prati­sarā-Mahā­vidyārājñī on the “words of truth” stone wall fragment of Huiri Monastery; photograph taken in 2023</ref></bibl>
+                        <bibl><ref target="Huirisi_shibi_zhenyan_dharani_rubbing.jpg">Rubbing of the dhāraṇī spell taken from the Mahā­prati­sarā-Mahā­vidyārājñī on the “words of truth” stone wall fragment of Huiri Monastery; photograph taken in 2019</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HR_1.2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+……
+<lb n="1"/><supplied reason="lost">戍(引)馱𩕳户嚕户嚕</supplied><g>諾</g>（<g>那</g>各反）乞<g>剎</g>録文據刻文抄録，并以《大正藏》本《普遍光明清净熾盛如意寶印心無能勝大明王大隨求陀羅尼》（T#1153，20：618b4－620b16）對勘出校。經題後或分段處空格，本録文以墨釘（■）標示。
+<lb n="2"/><supplied reason="lost">（二合)怛囉(二合)麼(引)邏</supplied>馱（引）哩 
+<lb n="3"/><supplied reason="lost">抳囉吃灑(二合)</supplied><g>𤚥</g>（引）麼 
+<lb n="4"/><supplied reason="lost">(鼻)麼(某甲鼻)阿曩(引)他(上)寫怛</supplied>囉（二合引）拏 
+<lb n="5"/><supplied reason="lost">(鼻)跛囉(引)耶拏(鼻)寫</supplied>跛哩<g>謨</g>
+<lb n="6"/><supplied reason="lost">(引)佐野冥(引)薩嚩耨</supplied><g>契</g>（引）<g>毗</g>
+<lb n="7"/><supplied reason="lost">藥(二合)戰尼戰尼</supplied><g>賛旎抳</g>
+<lb n="8"/><supplied reason="lost">吠(引)誐嚩底薩嚩訥</supplied>瑟吒（二合） 
+<lb n="9"/><supplied reason="lost">𩕳嚩(引)囉抳設咄嚕(二合)</supplied><g>博</g>乞
+<lb n="10"/><supplied reason="lost">叉(二合)鉢囉(二合)末他(上)𩕳</supplied>尾<g>惹</g>
+<lb n="11"/><supplied reason="lost">野嚩(引)呬𩕳户嚕户嚕母嚕</supplied>
+<lb n="12"/><supplied reason="lost">母嚕祖嚕祖嚕阿(去引)欲播(引)</supplied>
+<lb n="13"/><supplied reason="lost">攞𩕳蘇(上)囉嚩囉末他𩕳薩</supplied>
+<lb n="14"/><supplied reason="lost">嚩泥(上)嚩跢布(引)呲(此以反)帝地</supplied>
+<lb n="15"/><supplied reason="lost">哩地哩三滿跢(引)嚩路(引)枳</supplied>
+<lb n="16"/><supplied reason="lost">帝鉢囉(二合)陛鉢囉(二合)陛蘇鉢</supplied>
+<lb n="17"/><supplied reason="lost">囉(二合)婆尾秫弟薩嚩播(引)跛</supplied>
+<lb n="18"/><supplied reason="lost">尾戍(引)馱寧達囉達囉達囉</supplied>
+<lb n="19"/><supplied reason="lost">抳囉囉達隷蘇(上)母蘇(上)母</supplied>
+<lb n="20"/><supplied reason="lost">嚕嚕佐黎佐(引)攞耶弩瑟鵮</supplied>
+<lb n="21"/><supplied reason="lost">(二合引)布(引)囉野銘阿(去引)苫(去引)室</supplied>
+<lb n="22"/><supplied reason="lost">哩(二合引)嚩補陀難惹野</supplied>
+<lb n="1"/><g>劔</g>麼黎乞 史（二合）<g>抳</g>乞史（二合）<g>抳</g>
+<lb n="2"/>嚩囉<g>祢</g>（引）嚩囉<g>能</g>（土引）<g>矩</g><g>勢</g>（引）
+<lb n="3"/>唵（引）<g>鉢</g>納麼（二合）尾秫（詩律反）<g>苐戍</g>
+<lb n="4"/>（引）馱野<g>戍</g>（引）馱野<g>秫</g>（准上）<g>苐</g><g rend="specialfont">䟦</g>
+<lb n="5"/>囉<g rend="specialfont">䟦</g>囉<g rend="specialfont">𦤓</g>哩<g rend="specialfont">𦤓</g>哩部嚕部嚕
+<lb n="6"/>懵（去）誐攞尾秫<g>苐</g>跛尾怛囉
+<lb n="7"/>（二合）<g rend="specialfont">𥠇</g>弃<g>渇</g>（祛<g>蘖</g>反）<g>儗</g>（妍以反）<g>抳渇</g>（准上）<g>儗</g>
+<lb n="8"/><g>抳</g>佉（上）囉佉（上）囉入<g>嚩</g>（二合）里 
+<lb n="9"/>多（上）始<g>㘑</g>（<g>轉</g>舌）三（去）<g>滿</g>多（上）<g>鉢</g>
+<lb n="10"/>囉（二合）娑（上）哩多（引）<g>嚩</g>婆（去引）<g rend="specialfont">𢘻</g>
+<lb n="11"/><supplied reason="lost">多</supplied>（上）秫<g>苐</g>入<g>嚩</g>（二合）攞入<g>嚩</g>（二合）
+<lb n="12"/><supplied reason="lost">攞薩嚩泥(上)嚩誐挐三(上)麼</supplied>
+<lb n="13"/><supplied reason="lost">多迦囉灑(二合)抳薩底也(二合)嚩</supplied>
+<lb n="14"/><supplied reason="lost">帝跢囉怛囉(二合)哆(引)哩野𤚥</supplied>
+<lb n="15"/><supplied reason="lost">曩(引)誐尾𡀔枳帝攞護攞護</supplied>
+<lb n="16"/><supplied reason="lost">户弩(鼻聲)户弩(同上)乞史(二合)抳乞</supplied>
+<lb n="17"/><supplied reason="lost">史(二合)抳薩嚩擬囉(二合)賀薄乞</supplied>
+<lb n="18"/><supplied reason="lost">灑(二合)抳氷(畢孕反)誐里氷誐里祖</supplied>
+<lb n="19"/><supplied reason="lost">母祖母蘇母蘇母祖母佐㘑</supplied>
+<lb n="20"/><supplied reason="lost">多囉多囉曩(引)誐尾路枳𩕳</supplied>
+<lb n="21"/><supplied reason="lost">跢囉野覩𤚥婆誐嚩底阿瑟</supplied>
+<lb n="22"/><supplied reason="lost">吒(二合)</supplied>
+<lb n="1"/> 摩賀（引）婆（去）曳（引）<g>毗藥</g>（二合）三 
+<lb n="2"/>（去）<g>母</g>（上）<g>捺</g>囉（二合）娑（去引）誐囉（引）
+<lb n="3"/><g>鉢</g>哩<g>演</g>（二合）擔（平）<g>播</g>（引）<g>跢</g>（引）羅 
+<lb n="4"/>誐誐<g>曩</g>怛<g>覧薩嚩</g>怛囉（二合）三 
+<lb n="5"/>（去）<g>滿</g>帝（引）<g>曩你</g>（<g>泥以</g>反）<g>捨</g>（引）<g>滿苐</g>
+<lb n="6"/>（引）<g>曩嚩</g>日囉（二合）<g>鉢</g>囉（二合引）迦（引）
+<lb n="7"/>囉<g>嚩</g>日囉（二合）<g>播</g>（引）<g>捨滿</g>但<g>寗</g>
+<lb n="8"/>（引）<g>曩嚩</g>日囉（二合）入<g>嚩</g>（二合引）羅尾
+<lb n="9"/>秫<g>第</g>部哩部哩<g>蘖</g>婆（去）<g>嚩㡳</g>
+<lb n="10"/><g>蘖</g>婆（去）尾<g>戍</g>（引）馱<g>𩕳</g>鋦（俱玉反）乞
+<lb n="11"/>史（二合）三（去）布囉<g>抳</g><supplied reason="lost">入嚩（二合）羅</supplied>
+<lb n="12"/><supplied reason="lost">入嚩（二合）羅佐羅佐羅入嚩（二合）</supplied>
+<lb n="13"/><supplied reason="lost">里𩕳鉢囉（二合）韈灑覩泥（引）嚩</supplied>
+<lb n="14"/><supplied reason="lost">三滿帝（引)曩儞（泥以反)眇（引）娜計</supplied>
+<lb n="15"/><supplied reason="lost">（引)曩阿蜜栗（二合）多嚩囉灑（二合）</supplied>
+<lb n="16"/><supplied reason="lost">抳泥（引）嚩跢嚩跢羅抳阿鼻</supplied>
+<lb n="17"/><supplied reason="lost">詵者覩銘蘇（上）誐多嚩佐（上）</supplied>
+<lb n="18"/><supplied reason="lost">曩（引）密栗（二合）多嚩囉嚩補曬</supplied>
+<lb n="19"/><supplied reason="lost">囉吃灑（二合）灑吃灑（二合）麼麼（某甲）</supplied>
+<lb n="20"/><supplied reason="lost">薩嚩薩多嚩（二合）難佐薩嚩怛</supplied>
+<lb n="21"/><supplied reason="lost">囉（二合）薩嚩娜薩嚩婆曳毘</supplied>
+<lb n="1"/><g>藥</g>（二合）<g>薩</g><g>冒</g>（引）<g>鉢㮈</g>囉（二合）吠（徵反去引）
+<lb n="2"/>毗藥（二合）<g>薩冒</g>（引）<g>鉢薩</g><g>霓</g>（引）<g>毗</g> 
+<lb n="3"/><g>藥</g>（二合）<g>薩嚩</g><g>訥</g>瑟吒（二合）婆（去）<g>野</g>
+<lb n="4"/><g rend="specialfont">𦤓</g>怛<g>冩薩嚩</g>迦<g>里</g>迦攞（引）賀
+<lb n="5"/>尾仡 囉（二合）賀尾<g>嚩</g>（引）<g>娜耨</g>娑
+<lb n="6"/><g>嚩</g>（二合）跛<g>難</g>（二合）訥（<g>轉</g>舌）<g>𩕳弭</g>跢（引）
+<lb n="7"/><g>瞢</g>（去）誐里也（二合，<g>盧</g>遮反）<g>播</g>（引）跛尾<g>曩</g>
+<lb n="8"/>（引）<g>捨</g><g>𩕳</g><g>薩嚩藥</g>乞<g>灑</g>（二合）囉（引）
+<lb n="9"/>乞<g>灑</g>（二合）娑曩（引）誐<g>𩕳</g><g>嚩</g>囉<g>抳</g>
+<lb n="10"/><g>薩</g>囉<g>抳</g><g>薩</g><g>㘑</g>（引）<g>麼</g>（<g>莫</g>可反） 攞<g>麼</g>攞 
+<lb n="11"/><supplied reason="lost">麼攞嚩</supplied><g>㡳</g><supplied reason="lost">惹</supplied>野惹野惹野覩 
+<lb n="12"/><supplied reason="lost">𤚥薩嚩怛囉(二合)薩嚩迦(引)覽</supplied>
+<lb n="13"/><supplied reason="lost">悉鈿覩銘噎𤚥摩賀尾捻(儞琰反引)</supplied>
+<lb n="14"/><supplied reason="lost">娑(引去)陀野娑(去引)陀野薩嚩曼</supplied>
+<lb n="15"/><supplied reason="lost">拏(上)攞娑(引)陀𩕳伽(去引)多(上)</supplied>
+<lb n="16"/><supplied reason="lost">野薩嚩尾覲曩(二合引)惹野惹野</supplied>
+<lb n="17"/><supplied reason="lost">悉遞悉遞蘇(上)悉遞悉地野</supplied>
+<lb n="18"/><supplied reason="lost">悉遞悉遞蘇(上)悉遞悉地野</supplied>
+<lb n="19"/><supplied reason="lost">(二合)悉地野(二合)沒地野(二合)沒</supplied>
+<lb n="20"/><supplied reason="lost">地野(二合)布囉野布囉野布囉</supplied>
+<lb n="21"/><supplied reason="lost">抳布囉抳布囉野銘阿(引)苫</supplied>
+<lb n="22"/><supplied reason="lost">(去引)薩嚩尾儞也(二合引)地誐多沒</supplied>……
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>In the transcription of the actual Sanskrit spell, the Chinese characters have only a phonetic value, and could only be “translated” with great difficulty. A reconstruction of the historical pronunciation is beyond the scope of the present volume.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

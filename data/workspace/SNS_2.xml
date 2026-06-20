@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="SNS_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">水牛山《文殊師利所説摩訶般若波羅蜜經》碑陽正法節文</title>
+                <title xml:lang="en">Mañjuśrī Prajñā</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>SNS（摩崖原石）</repository>
+                        <idno type="inventory">SNS_2</idno>
+                        <idno type="EDEp">SNS_2</idno>
+                        <idno type="jinshi">sutra-000268</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Mañjuśrī Prajñā</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="179"/>
+                                        <height quantity="235"/>
+                                    </dimensions>
+                                </support>
+                                <condition>微損 / slightly damaged</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="10" writtenLines="30" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="1" max="6"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notBefore="0558" notAfter="0661" n="公元五五八到六六一年" period="sino:dynasty:sui" cert="low" datingMethod="#gregorian-converted">公元五五八到六六一年</origDate>
+                            <origPlace corresp="place-shuiniu"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：水牛山2號拓片。海德堡私人藏品。刊於《菩提心──科隆東亞藝術博物館一周年紀念展》第53頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shieryanzhaijinshiguoyanlu"/><citedRange unit="page">7852</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9252</citedRange></bibl>
+                        <bibl><ref target="#Nishibayashi1972"/><citedRange unit="page">87</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">167</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 75</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14843</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14484</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19872</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21151</citedRange></bibl>
+                        <bibl><ref target="#BaoShichen_Yizhoushuangji"/><citedRange unit="page">78–79</citedRange></bibl>
+                        <bibl><ref target="#Shieryanzhaijinshiguoyanlu"/><citedRange unit="page">7852</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4353</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19557</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9252</citedRange></bibl>
+                        <bibl><ref target="#Ningyangjinshizhi"/><citedRange unit="page">129</citedRange></bibl>
+                        <bibl><ref target="#YangShoujing_JSFQG_PBJ"/><citedRange unit="page">562</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">37–38</citedRange></bibl>
+                        <bibl><ref target="#Beitie_xulu"/><citedRange unit="page">38–39</citedRange></bibl>
+                        <bibl><ref target="#Nishibayashi1972"/><citedRange unit="page">83–87</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">12</citedRange></bibl>
+                        <bibl><ref target="#LaiFei1994"/><citedRange unit="page">33</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">21</citedRange></bibl>
+                        <bibl><ref target="#Lai_Hu2006b"/><citedRange unit="page">133</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">167–169</citedRange></bibl>
+                        <bibl><ref target="#MuseumKoeln_HAW2009"/><citedRange unit="page">52–54</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 67</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="SNS_2_stitch.jpg">Stele in the Museum in Wenshang County; photograph taken in 2007</ref></bibl>
+                        <bibl><ref target="SNS_2_rba_d017304.jpg">Rubbing A of SNS 2. Made in 2008 by the Bureau for Cultural Relics and Tourism of Zoucheng City for the exhibition in Cologne in 2009. Photograph taken by Rheinisches Bildarchiv, Köln</ref></bibl>
+                        <bibl><ref target="SNS2_st_ZM-WSBR_part_G7SB6908.jpg">Detail of the stele in the Museum in Wenshang County; photograph taken in 2007</ref></bibl>
+                        <bibl><ref target="SNS_2_3_LaiFei2000.tif">Rubbing B of SNS 2 and SNS 3</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:SNS_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>文<g>殊</g><g rend="variant">般</g>若 
+<lb n="1"/>
+<lb n="T08n0232_0731a01"/><g>尒</g>
+<lb n="T08n0232_0731a02"/>時，<persName>文殊 師利</persName>白<persName>佛</persName>言：“<persName>世 尊</persName>！我觀<g rend="variant">正</g>法<g>无</g><g rend="variant">爲</g>、
+<lb n="T08n0232_0731a03"/><g>无</g>相，<g>无</g>得、<g>无</g>利，<g>无</g>生、<g>无</g>滅，<g>无</g><g>来</g>、<g>无</g>
+<lb n="2"/>去，<g>无</g>知者、
+<lb n="T08n0232_0731a04"/><g>无</g>見者、<g>无</g><g>作</g>者。不見<g rend="variant">般</g>若<g rend="variant">波</g><g>羅</g><g>蜜</g>，亦不見<g rend="variant">般</g>
+<lb n="T08n0232_0731a05"/>若<g rend="variant">波</g><g>羅</g><g>蜜</g>境<g rend="variant">界</g>。非<g rend="variant">證</g>、非 
+<lb n="3"/>不<g rend="variant">證</g>，不<g>作</g><g rend="variant">戯</g>論，<g>无</g>有
+<lb n="T08n0232_0731a06"/>分别。一<g rend="variant">切</g>法<g>无</g>盡、離盡。<g>无</g><g>凡</g>夫法，<g>无</g><g rend="variant">聲</g>聞法，
+<lb n="T08n0232_0731a07"/><g>无</g><g rend="variant">辟</g><g>支</g>佛法、 
+<lb n="4"/>佛法。 非得、非不得，不<g>捨</g>生死，不
+<lb n="T08n0232_0731a08"/><g rend="variant">證</g>涅<g rend="variant">槃</g>。非思<g rend="variant">議</g>、非不思<g rend="variant">議</g>，非<g>作</g>、非不<g>作</g>。法相
+<lb n="T08n0232_0731a09"/>如 
+<lb n="5"/>是，不知云何當學<g rend="variant">般</g>若<g rend="variant">波</g><g>羅</g><g>蜜</g>？”
+<lb n="T08n0232_0731a10"/><g>尒</g>時<persName>佛</persName>告 <persName>文殊 師利</persName>：“若<g rend="variant">能</g>如是知諸法相，是
+<lb n="T08n0232_0731a11"/>名
+<lb n="6"/> 學<g rend="variant">般</g>若<g rend="variant">波</g><g>羅</g><g>蜜</g>。菩<g rend="variant">薩</g>摩訶<g rend="variant">薩</g>若欲學菩
+<lb n="T08n0232_0731a12"/>提自在三昧，得是三昧已，照<g>眀</g>一<g>切</g><g>甚</g>
+<lb n="7"/>深佛
+<lb n="T08n0232_0731a13"/>法， 及知一<g rend="variant">切</g>諸佛名字，亦<g rend="standard">悉</g><g>了</g><g>逹</g>諸佛<g rend="variant">世</g><g rend="variant">界</g>。”
+<lb n="T08n0232_0731a14"/>
+<lb n="T08n0232_0731a15"/><persName>文殊 師利</persName>白<persName>佛</persName>言：“<persName>世 尊</persName>！何故 
+<lb n="8"/>名<g rend="variant">般</g>
+<lb n="T08n0232_0731a16"/>若<g rend="variant">波</g><g>羅</g><g>蜜</g>？”<persName>佛</persName>言：“<g rend="variant">般</g>若<g rend="variant">波</g><g>羅</g><g>蜜</g>，<g>无</g><g rend="variant">邊</g>、<g>无</g><g rend="variant">際</g>、<g>无</g>名、
+<lb n="T08n0232_0731a17"/><g>无</g>相， 非思<g rend="standard">量</g>、<g>无</g><g rend="variant">歸</g>依、<g>无</g>洲渚、
+<lb n="9"/><g>无</g>犯、<g>无</g>福，<g>无</g><g>晦</g>、
+<lb n="T08n0232_0731a18"/><g>无</g><g>眀</g>，如法<g rend="variant">界</g><g>无</g>有分<g>齊</g>，亦<g>无</g>限<g rend="variant">數</g>，是名<g rend="variant">般</g>
+<lb n="T08n0232_0731a19"/>若<g rend="variant">波</g><g>羅</g><g>蜜</g>，亦名菩<g rend="variant">薩</g>
+<lb n="10"/>摩訶<g rend="variant">薩</g>行<g rend="variant">處</g>。非行、非不
+<lb n="T08n0232_0731a20"/>行<g rend="variant">處</g>，<g rend="standard">悉</g>入一<g>乗</g>，名非行<g rend="variant">處</g>。何以故？<g>无</g><g rend="variant">念</g><g>无</g><g>作</g>
+<lb n="T08n0232_0731a21"/>故。”
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Mañjuśrī Prajñā At that time, Mañjuśrī addressed the Buddha, and said: “ World-Honored One , I regard the Correct Law as unconditioned, as without attributes, as unobtainable, as without benefit, as unproduced, as unextinguished, as without coming or going, as without knower, as without viewer, as without doer. I do not see prajñāpāramitā [Perfection of Wisdom] nor do I see the perceptual sphere of prajñāpāramitā . It is neither confirmation nor disconfirmation, it does not engage in frivolous discourse, it is without differentiation. The Law in its entirety is inexhaustible, it transcends exhaustibility. It is without the law of ordinary people, without the law of Voice-Hearers, without the law of Pratyeka-Buddhas or the law of Buddhas. It is neither obtainable nor unobtainable. It does not relinquish life and death and does not confirm nirvana. It is neither conceivable nor inconceivable, neither conditioned nor unconditioned. If the attributes of the Law are like this, I do not know how one should study prajñāpāramitā .” At that time the Buddha told Mañjuśrī , “If one can in this way know the attributes of the Law, this is named studying prajñāpāramitā . If the bodhisattva-mahāsattva wishes to study the Samadhi [absorption] of Bodhi [enlightenment]-Sovereignty, then, after attaining this samadhi, he illuminates all exceedingly deep Buddha laws, and knows without exception all Buddha names, and furthermore thoroughly fathoms all Buddha worlds.” Mañjuśrī addressed the Buddha and said: “ World-Honored One , why is it named prajñāpāramitā ?” The Buddha said: “ Prajñāpāramitā is without boundary, without bourn, without name, without attributes, inconceivable, without refuge, without sandbank, without sin, without merit, without obscurity, without illumination. Like the Realm of the Law it is without demarcation and also limitless in number. This is named prajñāpāramitā . It is also named the Site of Bo­dhi­sattva-Mahāsattva Practice. Since it is neither a site of practice nor of non-practice—all [sites of Bo­dhi­sattva-Mahāsattva Practice] belonging to the One Vehicle—it is named the Site of Non-Practice. Why is this? Because it is unthought and unconditioned.”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

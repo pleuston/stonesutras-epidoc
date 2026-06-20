@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Ge_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">葛山 1 號：《維摩詰所說經》觀如來節文</title>
+                <title xml:lang="en">Ge 1: Passage on the Contemplation of the Tathagata from the Sutra Spoken by Vimalakīrti</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Ge（摩崖原石）</repository>
+                        <idno type="inventory">Ge_1</idno>
+                        <idno type="EDEp">Ge_1</idno>
+                        <idno type="jinshi">sutra-000489</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Ge 1: Passage on the Contemplation of the Tathagata from the Sutra Spoken by Vimalakīrti</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="836"/>
+                                        <height quantity="2088"/>
+                                    </dimensions>
+                                </support>
+                                <condition>刻字89%保存良好，11%磨滅 / 89% well preserved, 11% lost</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="10" writtenLines="41" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法、“雙鈎”刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="4" max="50"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0580" when-custom="大象:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-ge"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Set of strips of rubbings of Ge 1. Shandong Stone Carving Art Museum in Jinan; photographs taken in 2007. Published in Mount Ge: 1–48; Mount Ge: 1–48; and 24</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9254</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">7</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">74</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">305</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">121</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Xuzhaiminghualu"/><citedRange unit="page">4: 2077</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14844</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14486a</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14196a</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 39</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21153b</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9254a–9255a</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19873b</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">9089a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuonanbeichaoshikecunmu"/><citedRange unit="page">14887b</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">36–37</citedRange></bibl>
+                        <bibl><ref target="#LiuTao1989"/><citedRange unit="page">1</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">5–7</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">16</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">251–252, 261</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">206–207</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">73–86</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">305–307</citedRange></bibl>
+                        <bibl><ref target="#YangHao2002"/><citedRange unit="page">51</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">84–85</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">123–124</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">120–126</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Ge_1_small.jpg">3D model of the rock surface of Ge 1 overlaid with rubbings from set A and set B</ref></bibl>
+                        <bibl><ref target="Ge_sc_6435.jpg">Mount Ge, detail of rock carving Ge 1; photograph taken in 2008</ref></bibl>
+                        <bibl><ref target="Ge_1_alleZeichen_01.jpg">Rubbings of Ge 1, Section 1-A; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="Ge_1_alleZeichen_02.jpg">Rubbings of Ge 1, Section 1-B; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="Ge_1_alleZeichen_03.jpg">Rubbings of Ge 1, Section 2-A; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="Ge_1_alleZeichen_04.jpg">Rubbings of Ge 1, Section 2-B; photograph taken in 2005</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Ge_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>
+<lb n="T14n0475_0554c28"/><g>尒</g>時<persName>世 尊</persName> 問 <supplied reason="lost">維摩詰：“汝</supplied>欲<supplied reason="lost">見 如來 ，為以</supplied>何
+<lb n="T14n0475_0554c29"/><g rend="standard">等</g>相觀<persName>如來</persName>乎？”<persName>維摩詰</persName>言：“如自觀身<g>實</g>相，觀
+<lb n="T14n0475_0555a01"/>佛<g rend="variant">亦</g><g>然</g>。<g rend="variant">我</g>觀<persName>如來</persName>，前 
+<lb n="02"/><g>際</g>不來，<g>後</g><supplied reason="lost">際不去，今則不住。不觀色，不觀色</supplied> 如 ，不觀<g rend="variant">色</g><g rend="variant">性</g>。
+<lb n="T14n0475_0555a03"/>不觀<g rend="variant">受</g>、想、行、<g>識</g>。不觀<g>識</g>如，不觀<g rend="variant">色</g><g rend="variant">性</g>。非
+<lb n="T14n0475_0555a04"/><g>四</g>大<g rend="variant">起</g>， 
+<lb n="03"/>同<g>扵</g>虛空 。六<supplied reason="lost">入无</supplied><unclear>積，眼、耳、鼻、舌、身、</unclear>
+<lb n="T14n0475_0555a05"/>心己<unclear>過。不在三界</unclear>，三垢<g>己</g> 離，順三<g rend="variant">脫</g>門， 三<g>朙</g><g rend="variant">與</g><g>无</g><g>朙</g><g rend="standard">等</g>。<unclear>不一</unclear><supplied reason="lost">相，不異</supplied><unclear>相</unclear>。 
+<lb n="04"/>不<unclear>自相</unclear>，不<supplied reason="lost">他相。非</supplied><unclear>无</unclear><supplied reason="lost">相，</supplied><supplied reason="lost">非</supplied><unclear>取相</unclear>。<unclear>不</unclear><g>此</g><g rend="variant">岸</g>， 不<g>佊</g>
+<lb n="T14n0475_0555a08"/>岸，<supplied reason="lost">不</supplied><unclear>中</unclear><g rend="variant">流</g>，<unclear>而</unclear>化<g rend="variant">衆</g>生。觀<g>扵</g><g rend="standard">寂</g> 滅，<g rend="variant">亦</g>不永
+<lb n="T14n0475_0555a09"/>滅。不<g>此</g>、不<g>佊</g>，不<g rend="variant">以</g><g>此</g>、 
+<lb n="05"/>不<g rend="variant">以</g><supplied reason="lost">佊。</supplied><unclear>不</unclear><supplied reason="lost">可以智 知，</supplied><unclear>不</unclear>可<supplied reason="lost">以識識。</supplied><g>无</g><unclear>晦</unclear>、<g>无</g><unclear>朙</unclear>， <g>无</g><g>名</g>、<unclear>无相</unclear>，<g>无</g>
+<lb n="T14n0475_0555a11"/><g>强</g>、<g>无</g>弱，非淨、非<g>穢</g>，不在方、不離方，非有
+<lb n="T14n0475_0555a12"/><g rend="variant">為</g>、非<g>无</g>
+<lb n="06"/><g rend="variant">為</g>，<g>无</g><unclear>示、无</unclear><g rend="variant">說</g>。 不<unclear>施</unclear>、不 <unclear>慳</unclear>，不戒、不 
+<lb n="T14n0475_0555a13"/><g>犯</g>，不<g>忍</g>、不恚，不<g>進</g>、不怠，不<g rend="variant">定</g>、不<g>亂</g>，不智、
+<lb n="T14n0475_0555a14"/>不 <unclear>愚，</unclear><unclear>思</unclear>不<g>成</g>、不欺，不來、不去，不出、不 
+<lb n="07"/><unclear>入</unclear>，一
+<lb n="T14n0475_0555a15"/><g rend="variant">切</g>言語<g>道</g><g rend="variant">斷</g>。非<supplied reason="lost">福 田、</supplied>非不福田，非應供
+<lb n="T14n0475_0555a16"/><supplied reason="lost">養、</supplied><unclear>非</unclear>不應<g rend="variant">供</g><g rend="variant">養</g>。非取、非<g>捨</g>，非 相、非<g>无</g>
+<lb n="T14n0475_0555a17"/>相。同真<g>際</g>，<g rend="standard">等</g>法<g rend="variant">性</g>。不可 
+<lb n="08"/><g>稱</g>、<unclear>不</unclear>可量，過
+<lb n="T14n0475_0555a18"/>諸<g>稱</g><unclear>量</unclear>。非大、非小，非 <unclear>見</unclear>、非聞，非<unclear>覺</unclear>、非知，
+<lb n="T14n0475_0555a19"/>離<g rend="variant">衆</g><g rend="variant">結</g><g rend="variant">縳</g>。<g rend="standard">等</g>諸智，同<g rend="variant">衆</g>生，<g>扵</g>諸<unclear>法</unclear><g>无</g><g rend="variant">分</g>
+<lb n="T14n0475_0555a20"/>別。一<g rend="variant">切</g><g>无</g>失， 
+<lb n="09"/><g>无</g>濁、<g>无</g><g rend="variant">惱</g>，<g>无</g><g>作</g>、<g>无</g><g rend="variant">起</g>，<g>无</g>生、
+<lb n="T14n0475_0555a21"/><g>无</g>滅，<g>无畏</g>、<g>无</g><unclear>憂</unclear>，<g>无</g><unclear>喜</unclear>、<g>无</g>厭。 <g>无</g><g>己</g>有、
+<lb n="T14n0475_0555a22"/><g>无</g><unclear>當</unclear> 有、<g>无</g>今有。不可<supplied reason="lost">以</supplied>一<unclear>切</unclear>言<g rend="variant">說</g><g rend="variant">分</g>別<g rend="variant">顯</g>
+<lb n="T14n0475_0555a23"/>示。 
+<lb n="10"/><persName>世 尊</persName>！<persName>如來</persName>身<unclear>為</unclear>若<g>此</g>，<g>作</g>如是觀。<g rend="variant">以</g>斯
+<lb n="T14n0475_0555a24"/>觀者，<g rend="variant">名</g><g rend="variant">為</g><g rend="variant">正</g>觀。若他觀者，<g rend="variant">名</g><g rend="variant">為</g><g>耶</g>觀。”大<unclear>像</unclear><g>兩</g><g>秊</g>歳玄枵律<g>俠</g>鐘<g>廿</g>六日
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>At that time, the World-Honored One asked Vimalakīrti: “When you wish to see the Thus Come One, based upon which attributes do you contemplate the Thus Come One?” Vimalakīrti said: “Just as I contemplate the real attributes of my own body, so also do I contemplate the Buddha. I contemplate that the Thus Come One did not come from the past, will not go into the future, and does not abide in the present.</p>
+                <p>I do not contemplate him as form. I do not contemplate him as the suchness of form, and I do not contemplate him as the nature of form. I do not contemplate him as Feeling, Perception, Volition, or Consciousness. I do not contemplate him as the suchness of Consciousness. I do not contemplate him as the nature of Form, for he does not arise from the Four Great Elements, but is identical to empty space.</p>
+                <p>He has no accumulation of the Six Sensory Capacities, eye, ear, nose, tongue, body, and mind, for he has passed beyond. He is not within the Three Realms; he has transcended the Three Stains; he is in accord with the Three Gates to Liberation; his [having] Three Illuminations is equal to not having the Illuminations.</p>
+                <p>He is neither of one attribute, nor of differing attributes. He is neither of self-attribute, nor of other-attribute. He is neither devoid of attributes, nor possessed of attributes. He is neither of this shore, nor of that shore, nor of the stream between them, yet he converts all beings.</p>
+                <p>I contemplate him as in quiescent extinction and also as not eternally extinct. He is neither this nor that, and neither does he rely on this, nor rely on that.</p>
+                <p>He cannot be known through knowledge, nor can he be cognized through consciousness. He is without obscurity and without illumination, without name and without attribute, without strength and without weakness, neither pure nor impure, neither located in a place, nor transcending place, neither conditioned nor unconditioned, without expression and without explanation.</p>
+                <p>He is neither generous nor stingy, neither keeping nor transgressing [the precepts], neither patient nor angry, neither effortful nor lazy, neither concentrated nor distracted, neither wise nor foolish, neither sincere nor dissembling, neither coming nor going, neither exiting nor entering; the paths of words are all cut off.</p>
+                <p>He is neither a field of blessings nor not a field of blessings, neither worthy of offerings nor not worthy of offerings.</p>
+                <p>He is neither grasped nor renounced, neither with attributes nor without attributes. He is identical to the true bourn and equivalent to the nature of the Law. He is unweighable and immeasurable; he is beyond weights and measures. He is neither large nor small, neither seen nor heard, neither understood nor known; he transcends all bonds. He is equal to an omniscient one and identical to all beings; for him all dharmas are devoid of differentiation.</p>
+                <p>He is utterly without failings, without pollution or vexation, uncreated and unarisen, without birth or extinction, without fear or sorrow, without affection or dislike. He did not exist, shall not exist, and does not exist. He cannot be made manifest by any discursive analyses.</p>
+                <p>World-Honored One, the body of the Thus Come One is like this. This is how [I] contemplate him.</p>
+                <p>He who contemplates in this way is said to be contemplating correctly. If he contemplates in any other way, he is said to be contemplating falsely.”</p>
+                <p>Twenty-sixth day of the second month of the second year of the daxiang era, Jupiter in Aquarius [March 27, 580].</p>
+            </div>
+        </body>
+    </text>
+</TEI>

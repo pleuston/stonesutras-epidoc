@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="WFY_76_GoldenLight">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">WFY_76_GoldenLight</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>WFY_76（摩崖原石）</repository>
+                        <idno type="inventory">WFY_76_GoldenLight</idno>
+                        <idno type="EDEp">WFY_76_GoldenLight</idno>
+                        <idno type="jinshi">sutra-000389</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>WFY_76_GoldenLight</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-groveoftherecliningbuddha"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="">rubbing</ref></bibl>
+                        <bibl><ref target="">stone</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:WFY_76_GoldenLight"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+隸定録文Transcription《合部〈金光明經〉》The Synoptic Golden Light Sutra 76號窟<foreign xml:lang="en">d</foreign>壁<foreign xml:lang="en">Cave 76, wall d</foreign>
+<lb n="1"/><supplied reason="lost">《金光明經•陀羅尼最浄地品•第七》</supplied>本録文根據窟壁上石經移録，并以《中華大藏經》本（ZH#136，16：362a－370a）、《大正藏》本（T#664，16：372c02－378a24）以及敦煌寫本北1429號（《敦煌寶藏》67：487b－495a）之《合部金光明經•卷三•陀羅尼最净地品》對勘出校。此外，日本正倉院《聖語蔵》《金光明經》真諦（499－569）譯本（宫内庁正倉院事務所，<foreign xml:lang="en">DVD</foreign>第95號，經文第119－120號，通卷數第1527－1531號，第4類通卷數第534－538號）保存良好，其《陀羅尼最净地品》卷首部分與以上三本稍异，石刻本前數行風化不清之處亦參考了此寫本。另外，上列四本此處卷名皆作“《陀羅尼最净地品•第六》”，本録文延續73號窟刻經，補作“《陀羅尼最净地品•第七》”。關於字形與補充文字的處理，詳見本卷“凡例”。<supplied reason="lost">是時，師子相无㝵光焰菩薩與无量億衆從座俱起，偏袒右肩，右膝著地，合掌恭敬，頂禮佛足，以種種華香、寳幢、幡蓋以為供養，而作是言：“以幾囙緣得菩提心，何者是菩提心？世尊！扵菩提者，現在心不可得，未来心不可得，</supplied>
+<lb n="2"/>
+<lb n="T16n0664_0372c12"/><supplied reason="lost">過去心不可得。離菩提者，菩提心亦不可得。菩提者不可言説，心者亦无色、无相、无事、无業，</supplied>《大正藏》本作“無事、無業”字，《聖語蔵》真諦譯本作“无事、業”字。<supplied reason="lost">非可造作。衆生者，亦不可得，亦不可知。世尊！云何諸法甚深之義，而可得知？”佛言：“善男子！菩提祕密事業造作不可得知，離菩提、菩提心亦不</supplied>可<supplied reason="lost">得，菩提者不可</supplied>
+<lb n="3"/><supplied reason="lost">言説。心亦无相，衆生亦不可得知。何以故？如意心亦如是，如心菩提亦如是，如心如菩提衆生亦如是，如衆生一切三世法亦如是。”佛言：“善男子！如是菩薩摩訶薩得名。是心通一切法，是説菩提、菩提心。菩提非過去、非未来、非現在，心亦如是，衆生</supplied>
+<lb n="4"/><supplied reason="lost">亦如是。扵如此中亦不可得。何以故？一切法无生故。菩提不可得，菩提名不可得，衆生、衆生名不可得，聲聞、聲聞名不可得，緣覺、緣覺名不可得，菩薩、菩薩名不可得，佛、佛名不可得，行、非行不可得，行、非行名不可得，扵一切寂靜法中而得安住。”</supplied>本卷76號窟d壁圖版1D顯示，第四行接近行尾部分可辨識一“衆”字，但根據傳世經文本無法確定其在經文中的位置。
+<lb n="5"/><supplied reason="lost">佛言：“善男子！</supplied>《聖語蔵》真諦譯本作“佛言：善男子！”，《大正藏》本此處無字。本行依此壁標準行字數根據《聖語蔵》本補充。<supplied reason="lost">依一切功德善根而得發出，是名初發菩提心。譬如寳湏彌山王，</supplied>《大正藏》本作“譬如寶須彌山王”字，《聖語蔵》真諦譯本作“如寶須彌山”字。<supplied reason="lost">是名檀波羅蜜囙。 第二發心譬如大地持一一法事故，是名尸波羅蜜囙。譬如師子臆長毫獸王有大神力獨步无畏，无有戰怖，如是第三心説羼提</supplied>波
+<lb n="T16n0664_0373a05"/><g>羅蜜囙</g>。<supplied reason="lost">譬如風輪</supplied>
+<lb n="6"/>第五行“波<g>羅蜜囙</g>”四字可辨，經文應於此處换行。如此，第六行刻文多於此壁標準行字數8字。基於石面風化嚴重，無法作出進一步的復原，故本録文據上述校勘本補出全數經文。<supplied reason="lost">那羅延力勇壯速疾，如是第四心不退轉，是名毗梨耶波羅蜜囙。譬如七寳樓觀有四階道清涼之風来吹四門，如是第五心上種種功德、法藏猶未滿足，是名禪波羅蜜囙。譬如日輪光耀炎盛，如是第六心能破滅生死大闇故，是名般若波羅蜜囙。譬</supplied>如大富商主能<supplied reason="lost">令一切</supplied>
+<lb n="7"/><supplied reason="lost">心願滿足，如是第七心能令得度生死險悪道故，能令得多功德寳故，是名方便勝智波羅蜜囙。譬如月浄圓滿，如是第八心一切境界清浄具足故，是名願波羅蜜囙。譬如轉輪聖王主兵寳臣如意處分，如是第九心善能莊嚴清浄佛土功德普</supplied>
+<lb n="8"/><supplied reason="lost">洽廣利一切故，是名力波羅蜜囙。譬如虛空及轉輪聖王，如是第十心扵一切境界皆悉通達故，扵一切法自在至灌頂位故，是名智波羅蜜囙。”佛言：“善男子！如是十種菩薩摩訶薩菩提心囙。”佛言：“善男子！依五種法</supplied>成就<supplied reason="lost">菩薩摩訶薩檀波羅</supplied><g>蜜</g>。<supplied reason="lost">何者</supplied>
+<lb n="9"/><supplied reason="lost">為五？一者信根，二者慈悲，三者无求欲心，四者攝受一切衆生，五者願求一切智智。是善男子！依是五法檀波羅蜜能得成就。”佛言：“善男子！依是五法，菩薩摩訶薩成就尸波羅蜜，何者為五？一者、三業</supplied>清<g>浄</g>。<supplied reason="lost">二者、不為一</supplied><g>切衆</g>生<supplied reason="lost">作煩</supplied><g>惱囙</g><supplied reason="lost">緣。三</supplied>
+<lb n="10"/><supplied reason="lost">者、斷諸悪道開善道門。四者、過扵聲聞緣覺之地。五者、一切功德願滿足故。善男子！依是五法尸波羅蜜能得成就。” 佛言：“善男子！又依五法，菩薩摩訶薩成就羼提波羅蜜，何者為五？一者、伏貪瞋</supplied>煩<g>惱</g>。二<supplied reason="lost">者、不惜身</supplied>命，不生<supplied reason="lost">安樂</supplied><g>止</g><supplied reason="lost">息之</supplied>
+<lb n="11"/><supplied reason="lost">觀。三者、思惟往業。四者、為欲成熟一切衆生功德善根，發慈悲心。五者、為得甚深无生法忍。善男子！是名菩薩摩訶薩成就羼提波羅蜜。” 佛言：“善男子！又依五法，菩薩摩訶薩成就毗梨耶波羅</supplied>蜜，何 者<g>為</g>五？一者、<supplied reason="lost">與諸煩</supplied><g>惱</g>不得
+<lb n="T16n0664_0373b11"/>共住。二者、福德未 
+<lb n="12"/><supplied reason="lost">具不得安樂。三者、一切難行不生厭心。四者、為欲利益一切衆生，成就大慈悲攝受。五者、願求不退轉地。善男子！ 是名菩薩摩訶薩成就毗梨耶波羅蜜。”佛言：“善男子！又依五法，成就菩薩摩訶薩禪那波羅蜜，</supplied>何等<g>為</g>五？一者、<supplied reason="lost">一切善</supplied>法<g>攝</g>持不
+<lb n="T16n0664_0373b17"/>散。二者、解脫生 
+<lb n="13"/><supplied reason="lost">死二處不著。三者、願得神通， 為成就衆生善根故。四者、發心洗浣法界，為清浄心故。五者、為斷衆生一切煩惱根故。善男子！是名菩薩摩訶薩成就禪那波羅蜜。” 佛言：“善男子！又有五法，菩薩摩訶薩成</supplied>就<g>般</g>
+<lb n="T16n0664_0373b22"/><g>若波羅蜜</g>，<supplied reason="lost">云何</supplied><g>為</g><supplied reason="lost">五？</supplied>一者、一<g>切</g>諸<g>佛菩薩</g><g>聪</g>
+<lb n="14"/>
+<lb n="T16n0664_0373b23"/><supplied reason="lost">慧大智，供養親近，心无厭足。二者、諸佛如来 説甚深法，心常樂聞，无有厭</supplied>足。<supplied reason="lost">三</supplied>者、真俗<supplied reason="lost">勝智。四者、見思煩惱，如是勝智，能分別斷。五者、扵世間五明之法，皆悉通達。善男子！是名菩 薩摩訶薩，成就般若波</supplied><g>羅</g><g>蜜</g>。”<g>佛</g>言：“<g>善男</g><supplied reason="lost">子！又依五</supplied>法，<g>菩薩</g>摩訶<g>薩</g>成 就
+<lb n="15"/><supplied reason="lost">方便勝智波羅蜜， 何者為五？一者、扵一切衆生意欲煩惱，行心悉</supplied><g>通</g>達。二者、<g>无</g>量<g>對治</g>諸<g>法</g><supplied reason="lost">之門，心皆曉了。 三者、大慈大悲，入出自在。四者、扵摩訶波羅蜜多能脩行，成熟滿足，悉皆願求。五者、一切佛法了</supplied><g>達</g>，<g>攝受皆</g>願求。<supplied reason="lost">善</supplied>男子！<g>是</g><g>菩薩</g>
+<lb n="T16n0664_0373c05"/>摩<g>訶薩成</g>
+<lb n="16"/><supplied reason="lost">就方便勝智波羅蜜。” 佛言：“善男子！又有五法，菩薩摩訶薩成就</supplied><g>願</g>
+<lb n="T16n0664_0373c07"/>波<g>羅蜜</g>，何者<g>為</g>五？一者、<g>扵</g><supplied reason="lost">一切法，本来不生不滅，不有不无，心安樂住。二者、觀一切諸法最妙，一切垢清浄心得安住。三者、過一切相心如如，无</supplied>作<g>无</g>行，<g>不異不動</g>，安<supplied reason="lost">心</supplied><g>扵</g><supplied reason="lost">如。</supplied>四者、
+<lb n="T16n0664_0373c11"/><g>為</g>利<g>益衆</g>生事，<g>扵俗</g>
+<lb n="17"/><supplied reason="lost">諦中得安心住。五者、扵奢摩他毗鉢舍那同時能住。善男子！是名菩</supplied>
+<lb n="T16n0664_0373c13"/><g>薩</g><g>摩</g>訶<g>薩成就願波</g>羅<supplied reason="lost">蜜。” 佛言：“善男子！依此五法，菩薩摩訶薩成就力波羅蜜，何者為五？一者、一切衆生心行險悪，智力</supplied>能解。二<supplied reason="lost">者、</supplied>能令一<g>切衆</g>生入<g>扵甚</g>深<g>之</g>
+<lb n="T16n0664_0373c17"/>法。三者、一<g>切衆</g>生<g>往還</g>生<g>死</g>， 
+<lb n="18"/><supplied reason="lost">随其囙緣如是見知。四者、扵一切衆生三聚智力，能分別知。 五者、如理為種、</supplied><g>為</g><g>熟</g>、<g>為脫</g>，如<g>是説法</g>智
+<lb n="T16n0664_0373c20"/>力故。善<supplied reason="lost">男子！是名菩薩摩訶薩成就力波羅蜜。” 佛言：“善男子！復有五法，菩薩摩訶薩脩</supplied><g>行</g>成
+<lb n="T16n0664_0373c23"/>就智波<g>羅蜜</g>，何<g>等為</g>五？一者、<g>扵</g>一<g>切</g>法，<g>分別</g>，<g>具</g><g>足</g>智能。 
+<lb n="19"/><supplied reason="lost">二者、扵黑白法，遠離攝受，具足智能。三者、扵生死涅槃，不厭不喜，具足</supplied>智
+<lb n="T16n0664_0373c26"/>能。四者、<g>福</g>德行，大智<g>慧</g>行，得<supplied reason="lost">度究竟，具足智能。五者、一切諸佛，不共法等，及一切智智， 具足灌頂智能。善男子！是名</supplied>菩<g>薩摩</g>訶<g>薩</g>，成
+<lb n="T16n0664_0373c29"/><g>就</g>智<g>波羅蜜</g>。’<g>佛</g>言：‘<g>善男子</g>！何者<g>波羅蜜義</g>，
+<lb n="T16n0664_0374a01"/>行
+<lb n="20"/><supplied reason="lost">道勝利，是波羅蜜義。大甚深智滿足，是波羅蜜義。行非行法，心不執</supplied><g>著</g>，<g>是</g><g>波羅蜜義</g>。生
+<lb n="T16n0664_0374a03"/><g>死過</g>失<g>涅</g><g>槃</g>功德<g>正</g><supplied reason="lost">覺正觀，是波羅蜜義。愚 人智人皆悉攝受，是波羅</supplied><g>蜜義</g>。<supplied reason="lost">能現</supplied>種種珍
+<lb n="T16n0664_0374a05"/>妙法<g>寳</g>，是波<g>羅蜜義</g>。<g>无㝵</g><g>解</g> 脫智<g>滿足</g>，<g>是</g>
+<lb n="T16n0664_0374a06"/><g>波羅蜜</g><g>義</g>。<g>法界、衆</g>
+<lb n="21"/><supplied reason="lost">生界正分別知，是波羅蜜 義。檀等及智能令至不退轉地，是波羅</supplied><g>蜜</g><g>義</g>。 
+<lb n="T16n0664_0374a08"/><g>能令滿足无</g>生法忍，<g>是</g>波<g>羅蜜義</g>。<supplied reason="lost">一切</supplied><g>衆</g><supplied reason="lost">生功</supplied>德<supplied reason="lost">善</supplied>根<supplied reason="lost">能</supplied>令<supplied reason="lost">成熟，是波</supplied><g>羅</g><supplied reason="lost">蜜義。</supplied><g>扵菩</g><supplied reason="lost">提清 涼道</supplied>場，<g>佛</g><supplied reason="lost">慧</supplied>十力、四<g>无</g>畏、不共法<g>等成就</g>，<g>是</g>
+<lb n="T16n0664_0374a11"/><g>波羅蜜義</g>。 <g>生死</g>、<g>涅槃</g>，<g>皆</g>是<g>妄見</g>，<g>能度无</g>
+<lb n="22"/><supplied reason="lost">餘，是波羅蜜義。濟度一切，是波羅蜜義。一切外人来相詰難，善能</supplied><g>解</g><g>釋，令</g>其<g>降</g>伏，<g>見</g><g>波</g><g>羅蜜</g>。 
+<lb n="T16n0664_0374a14"/>能轉十二行<g>法輪</g>，是<g>波羅</g><g>蜜義</g>。<g>无</g><supplied reason="lost">所著、</supplied><g>无所</g>
+<lb n="T16n0664_0374a15"/>見、<supplied reason="lost">无患累、无異思惟，是波羅蜜義。</supplied>
+<lb n="T16n0664_0374a16"/><g>善男子</g>！初<g>菩薩</g>是相前<g>現</g>。三千大千<supplied reason="lost">世</supplied>界
+<lb n="T16n0664_0374a17"/><g>无</g>量、<g>无邊種種寳</g><g>等藏</g>
+<lb n="23"/><supplied reason="lost">皆悉盈滿，菩薩悉見。 善男子！菩薩二地是相前現，三千大千世界</supplied>
+<lb n="T16n0664_0374a20"/>地平如掌，<g>无量</g>、<g>无</g><g>邊</g>， 種種妙色，清<g>浄之</g>寳<g>莊</g>
+<lb n="T16n0664_0374a21"/><g>嚴</g>之具，<g>菩薩悉</g><supplied reason="lost">見。</supplied>
+<lb n="T16n0664_0374a22"/><g>善男子</g>！<supplied reason="lost">菩薩三地是相前現，自身勇健，</supplied>鎧<supplied reason="lost">仗 莊</supplied>嚴，一<g>切</g>怨賊，皆<g>能摧</g>伏，<g>菩薩悉見</g>。
+<lb n="T16n0664_0374a24"/><g>善男子</g>！<g>菩薩</g>四<g>地是</g>相<g>前</g>現，四方
+<lb n="24"/><supplied reason="lost">風輪，種種妙華，悉皆散灑，圓滿地上，菩薩悉見。 善男子！菩薩</supplied>五<g>地是</g>相<g>前現</g>，如<g>寳女</g>人，一<g>切</g>
+<lb n="T16n0664_0374a27"/><g>莊嚴</g>，其身<g>頂</g>上，<g>散</g>多那華，妙<g>寳</g>瓔珞，<supplied reason="lost">貫</supplied>飾身
+<lb n="T16n0664_0374a28"/>首，菩<g>薩悉</g>見。
+<lb n="T16n0664_0374a29"/><supplied reason="lost">善男</supplied> 子！<supplied reason="lost">菩薩</supplied>六地是相<g>前現</g>，七<g>寳華</g>池，有四
+<lb n="T16n0664_0374b01"/><g>堦</g>道，金<g>沙遍滿</g>，清<g>浄</g><g>无穢</g>，八<g>功德</g>水，<g>皆悉盈</g>
+<lb n="T16n0664_0374b02"/><g>滿</g>，<g>欝</g>
+<lb n="25"/><supplied reason="lost">波羅花、拘物頭華、分陀利華，莊嚴其池。扵華池所，自身遊戲。快</supplied>樂清<g>浄</g>，清<g>浄</g><g>无</g>
+<lb n="T16n0664_0374b04"/>比，<g>菩薩悉見</g>。<g>善男子</g>！<g>菩薩</g>七地是相<g>前現</g>，<supplied reason="lost">左 邊</supplied>右邊，應<supplied reason="lost">墮</supplied>地獄，<supplied reason="lost">以</supplied><g>菩薩</g><supplied reason="lost">力故，還得不</supplied>墮，<g>无</g>
+<lb n="T16n0664_0374b06"/><supplied reason="lost">有</supplied><g>損傷</g>，<g>无</g>有病<g>苦</g>，<g>菩薩悉見</g>。 
+<lb n="T16n0664_0374b07"/><g>善男子</g>！<g>菩薩</g>八<g>地是</g>相<g>前現</g>，<g>左邊</g>右
+<lb n="26"/><supplied reason="lost">邊，師子 臆長毫獸王，一切衆獸悉皆怖畏，菩薩悉見。善男子！菩</supplied><g>薩</g>九地是相<g>前現</g>，轉輪聖王<g>无</g>
+<lb n="T16n0664_0374b10"/>量億<g>衆</g>圍繞<g>供</g>養，<g>頂</g>上白<g>盖</g><g>无</g><g>量衆寳</g>之<g>所</g>
+<lb n="T16n0664_0374b11"/>莊嚴，以覆<g>扵</g><supplied reason="lost">上，</supplied><g>菩薩</g><g>悉</g>見。 
+<lb n="T16n0664_0374b12"/><g>善男</g>子！<g>菩薩</g>十地<g>是相前現</g>，如<g>来</g><g>之</g>身金色
+<lb n="T16n0664_0374b13"/><g>晃耀</g>，<g>无</g>量<g>浄</g>光<g>悉皆圓</g>
+<lb n="27"/><supplied reason="lost">滿，无量億梵王圍繞， 恭敬供養，轉扵无上微妙法輪，菩薩悉見。</supplied>
+<lb n="T16n0664_0374b15"/><g>善</g><g>男子</g>！云何<g>初</g>地而名<g>歡</g>喜？得出世心<g>昔所</g>
+<lb n="T16n0664_0374b16"/><g>未得</g>，而今始<g>得</g>大事大用。如意<g>所願悉皆成</g>
+<lb n="T16n0664_0374b17"/><g>就</g>，大<g>歡喜</g>慶<supplied reason="lost">樂故，</supplied>是故初地名<g>為歡喜</g>。 
+<lb n="T16n0664_0374b18"/>一<g>切微細之</g>罪，<g>破戒過</g>失<g>皆</g>清<g>浄故</g>，<g>是故</g>二
+<lb n="T16n0664_0374b19"/>地<g>説名</g><g>无垢</g>地。
+<lb n="28"/>
+<lb n="T16n0664_0374b20"/><supplied reason="lost">无量智慧光明三昧，不可傾動无能摧伏，聞 持陀羅尼為作本故，是</supplied><g>故</g>三地<g>説</g>名<g>明</g>地。 
+<lb n="T16n0664_0374b22"/><g>能燒煩惱</g>，以智<g>慧</g>火，增長光<g>明</g>，是<g>脩</g>行道品
+<lb n="T16n0664_0374b23"/>依<g>處所故</g>，<g>是故</g>四地<g>説</g>名炎地。<g>是</g>脩行方便，
+<lb n="T16n0664_0374b24"/><g>勝</g>智自在<g>難得故</g>，<g>見</g>斯<g>煩惱</g>不可伏故，<g>是</g>故 
+<lb n="T16n0664_0374b25"/>五<g>地説</g>名<g>難勝</g>地。行法相<g>續</g>，了
+<lb n="29"/><supplied reason="lost">了顯現，无相多思惟現前故，是故六地説名現前地。 无漏、无間、无相思惟，</supplied><g>解</g><g>脫</g>三<g>昧遠脩</g>行故，是
+<lb n="T16n0664_0374b28"/>地清<g>浄无鄣</g><g>无㝵</g>，是故七地<g>説</g>名<g>遠</g>行。
+<lb n="T16n0664_0374b29"/><g>无</g>相正<g>思惟脩</g><g>德</g>自在，諸煩<g>惱</g>行不能令
+<lb n="T16n0664_0374c01"/><g>動</g>，<g>是</g>故八<g>地説</g>名<g>无</g><g>動</g>地。 
+<lb n="T16n0664_0374c02"/><g>説</g>一<g>切</g>種種<g>法</g>，<g>而得</g>自在，<g>无患累故</g>，<g>增長智</g>
+<lb n="T16n0664_0374c03"/><g>慧</g>自在<g>故</g>，<g>是</g>
+<lb n="30"/><supplied reason="lost">故九地説名善慧地。 法身如虛空，智慧如大雲，能令遍滿覆一切故，是故第十</supplied>名法雲地。 <g>欲</g>行有相，道是<g>无</g>明，生<g>死怖</g>畏<g>是</g>
+<lb n="T16n0664_0374c07"/><g>无明</g>，依二種<g>麁</g>心是初地<g>鄣</g>。 
+<lb n="T16n0664_0374c08"/><g>微細</g>罪<g>過囙无明</g>，種種<g>業</g>行相<g>囙无明</g>，<g>依</g>二
+<lb n="T16n0664_0374c09"/>種<g>麁</g>心<g>是</g>二地<g>鄣</g>。 
+<lb n="T16n0664_0374c10"/><g>昔所未得勝</g>利<g>得故</g>，<g>動踊囙无明</g>，不<g>具聞</g>
+<lb n="T16n0664_0374c11"/><g>持陀</g>
+<lb n="31"/><supplied reason="lost">羅尼囙无明，依二種麁心是三地鄣。 味禪定樂生愛著心囙无明，微妙浄法愛囙无</supplied><g>明</g>，依二種<g>麁</g>心<g>是</g>四地<g>鄣</g>。 
+<lb n="T16n0664_0374c14"/>一意<g>欲</g>入<g>涅槃</g>思惟，一意<g>欲</g>入生死<g>思惟</g>，<g>是</g>生死思<g>惟</g>，<g>无</g><g>明為</g>作<g>囙</g>；<g>生死涅槃</g>，
+<lb n="T16n0664_0374c16"/>不平<g>等</g><g>思惟</g>，<g>无</g><g>明為囙</g>，<g>依</g>二種<g>麁</g>心是五地
+<lb n="T16n0664_0374c17"/><g>鄣</g>。 <g>法</g>行相<g>續</g>，<g>了了顯現</g>， 
+<lb n="32"/><supplied reason="lost">无明為囙；法相數數，行至扵心，无明為囙，依二種麁心是六地障。 微細諸相，或現不現，无明；一味</supplied>熟思惟<g>欲断</g>
+<lb n="T16n0664_0374c21"/><g>未得方</g>便，<g>无明</g><g>為囙</g>，依二種<g>麁</g>心是七<g>地障</g>。
+<lb n="T16n0664_0374c22"/><g>扵无</g>相<g>法</g>，多用<g>功</g>力，<g>无明</g><g>為囙</g>；<g>執</g>相自<g>在</g>，<g>難</g>可<g>得</g>
+<lb n="T16n0664_0374c23"/><g>度</g>，<g>无</g>明<g>為囙</g>，<g>依</g>二種<g>麁</g>心 <g>是</g>八地<g>鄣</g>。
+<lb n="T16n0664_0374c24"/><g>説法</g><g>无量</g>，名<g>味</g>句<g>无</g>
+<lb n="33"/><supplied reason="lost">量，智慧分別无量，未能攝持，无明；四无礙辯未得自在，无明依二種麁心是九地障。最大神</supplied>通未<g>得</g>如<g>意</g>，<g>无</g>明<g>為囙</g>；<g>微妙祕密之藏</g>，<g>脩</g>
+<lb n="T16n0664_0374c28"/>行<g>未足</g>，<g>无</g>明<g>為囙</g>，<g>依</g>二種<g>麁</g>心是十<g>地障</g>。 
+<lb n="T16n0664_0374c29"/>一<g>切境界，微細智㝵</g>，<g>无</g>明<g>為囙</g>，<g>未来是</g><g>地鄣</g>。
+<lb n="T16n0664_0375a02"/><g>是善男子</g>，<g>扵初菩薩地</g>，行
+<lb n="34"/><supplied reason="lost">向檀波羅蜜。 扵二地行向尸波羅蜜，扵三地行向羼提波羅蜜，四地行向毗黎耶波羅蜜， 五地行向禪</supplied>那<g>波羅蜜</g>，
+<lb n="T16n0664_0375a07"/>六地行向<g>般若波羅蜜</g>， 
+<lb n="T16n0664_0375a08"/>七地<g>行</g>向<g>方便勝智波羅蜜</g>，
+<lb n="T16n0664_0375a09"/>八地行向<g>願波羅蜜</g>，
+<lb n="T16n0664_0375a10"/>九地行向力<g>波羅蜜</g>，
+<lb n="T16n0664_0375a11"/>十地行向<g>智波羅蜜</g>。 
+<lb n="T16n0664_0375a12"/><g>善男子</g>！<g>菩薩摩訶薩初</g>
+<lb n="35"/><supplied reason="lost">發心，名妙寳起三摩提攝受得生。 第二發心，可愛住三摩提攝受得生。 第三發心，難動三摩提</supplied><g>攝受</g><g>得生</g>。 
+<lb n="T16n0664_0375a16"/><g>第</g>四<g>發心</g>，<g>不退轉</g>三昧<g>攝受得</g>生。 
+<lb n="T16n0664_0375a17"/><g>第</g>五<g>發</g>心，<g>寳華</g>三昧<g>攝</g>受<g>得</g>生。 
+<lb n="T16n0664_0375a18"/><g>第</g>六<g>發</g>心，日<g>圓</g>光炎三<g>昧攝受得</g>生。 
+<lb n="T16n0664_0375a19"/><g>第</g>七<g>發</g>心，一<g>切願</g>如意<g>成就</g>三<g>昧攝</g>受<g>得</g>
+<lb n="36"/>
+<lb n="T16n0664_0375a20"/><supplied reason="lost">生。 第八發心，現在佛現前證住三昧攝受得生。 第九發心，智藏三昧攝受得生。 第十發心，首楞嚴摩伽三昧攝受得生。善</supplied><g>男</g><g>子</g>！<g>是</g><g>諸菩</g><supplied reason="lost">薩摩訶</supplied><g>薩</g>十種<g>發</g>心。<g>善男</g>
+<lb n="T16n0664_0375a25"/>子！<g>菩薩摩訶薩</g><g>扵此初地</g>，<g>依功德</g>力，名<g>陀羅</g>
+<lb n="T16n0664_0375a26"/><g>尼得</g>生。 ”
+<lb n="T16n0664_0375a27"/><g>尒</g>時，世<g>尊</g>而<g>説</g>曰：“
+<lb n="T16n0664_0375a28"/><g>怚</g><g>荼</g>（<g>陀也反</g>）他<g>富樓</g><g>抳</g>（<g>諾履反</g>）
+<lb n="37"/>
+<lb n="T16n0664_0375a29"/><supplied reason="lost">那羅弟（吴音呼弟。其三） 頭吼頭吼頭吼（其四） 那（移我切）跋脩履愈（其五） 烏婆娑底（知履切。其六） 那（移我切）跋旃杜魯（其七） 弟 （吴音呼弟）愈多底（吴音呼底。其八） 多跋鐸洛衫 （霜艦切。其九） 但地（圖賣切） 波</supplied><g>履</g>訶<g>嵐</g><g>苟</g>留<g>莎</g>（<g>鏁</g>音）呵。”
+<lb n="T16n0664_0375b05"/>“<g>善男子</g>！<g>是陀羅尼</g>，名<g>過</g>一<g>恒</g>河沙<g>數諸佛為</g>
+<lb n="T16n0664_0375b06"/><g>救護</g>。<g>初地菩薩誦持此陀羅尼呪</g>，<g>得度脫</g>一
+<lb n="T16n0664_0375b07"/><g>切怖畏</g>、一<g>切悪獸</g>、一<g>切悪鬼</g>、人非
+<lb n="38"/><supplied reason="lost">人等、灾横諸惱，解脫五障不忘念初地。 善男子！諸菩薩摩訶薩扵此二地，善安樂住，名陀羅尼得生：‘</supplied><supplied reason="lost">怛</supplied>荼他<g>欝社</g>（市□反）<g>詈</g><g>旨履旨履</g><g>欝社</g>詈<g>社羅祢</g><g>禪斗禪斗</g><g>欝社詈</g><g>吼柳吼柳</g><g>莎呵</g>。’
+<lb n="T16n0664_0375b14"/><g>善</g><g>男</g>子！<g>是陀羅尼</g>，<g>名過</g>二恒河沙<g>數諸佛</g><g>為</g>。二地
+<lb n="39"/><supplied reason="lost">菩薩誦持此陀羅尼呪，得度脫一切怖畏、一切悪獸、一切悪鬼、人非人等、怨賊、灾横諸惱，解脫五障不忘</supplied>念<supplied reason="lost">二</supplied>地。
+<lb n="T16n0664_0375b18"/><g>善男</g>子！<g>菩薩</g>摩訶<g>薩扵此</g>三地，<g>難勝</g>大力，名
+<lb n="T16n0664_0375b19"/><g>陀羅尼得</g>生：‘怛<g>荼</g>他<g>檀陀抧</g><g>般陀抧</g>柯<g>羅</g>智<g>高懶</g>智<g>抧由詈</g><g>檀</g>智<g>詈</g><g>莎呵</g>
+<lb n="T16n0664_0375b20"/>。’
+<lb n="T16n0664_0375b23"/><g>善</g><g>男</g>子！<g>是陀</g>
+<lb n="40"/><supplied reason="lost">羅尼，名過三恒河沙諸佛為救護，三地菩薩誦持陀羅尼呪，得度脫一切怖畏、一切悪獸虎狼師子、一切</supplied>悪鬼、人非人<g>等</g>、
+<lb n="T16n0664_0375b26"/>怨<g>賊</g>、<g>灾</g><supplied reason="lost">横、諸</supplied>有<g>惱害</g>，<g>解脫</g>五<g>鄣</g>不忘<g>念</g>三地。 
+<lb n="T16n0664_0375b27"/><g>善男子</g>！<g>菩薩摩訶薩</g><g>扵此</g>四地，大利<g>益難壞</g>，
+<lb n="T16n0664_0375b28"/>名<g>陀羅尼得</g>生：‘ 
+<lb n="T16n0664_0375b29"/><g>怛</g><g>荼</g>他屎<g>履</g>屎<g>履</g>，<g>陀</g>
+<lb n="41"/><supplied reason="lost">彌尼陀彌尼（其三） 陀履陀履尼（其四） 尸履尸履尼（其五） 毗（防履切）捨（申我切）羅（留我切）婆細（吴音呼洒。其六） 波豕那（其七） 盤陀訶（虎可切）寐（无死切）底（吴音呼底。其八） 鎖訶（虎可切。其九）。’善男子！是</supplied>陀<g>羅</g>尼，名<g>過</g>四<supplied reason="lost">恒</supplied>河<g>沙</g><supplied reason="lost">諸佛</supplied><g>為救</g>
+<lb n="T16n0664_0375c05"/><g>護</g>。四地<g>菩薩誦持陀羅尼</g>，<g>得度</g>一切<g>怖畏</g>、一 
+<lb n="T16n0664_0375c06"/>切<g>悪獸虎狼師</g>子、一切<g>悪鬼</g>、人非人<g>等</g>、<g>怨賊</g>、
+<lb n="T16n0664_0375c07"/><g>灾横</g>及諸<g>毒害</g>。<g>解</g><g>除</g>五
+<lb n="42"/><supplied reason="lost">障，不忘念四地。……</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

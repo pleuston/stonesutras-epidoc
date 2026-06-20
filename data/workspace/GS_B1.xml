@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="GS_B1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">崗B1號</title>
+                <title xml:lang="en">Segment GS B1</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">GS_B1</idno>
+                        <idno type="EDEp">GS_B1</idno>
+                        <idno type="jinshi">sutra-000443</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Segment GS B1</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="356"/>
+                                        <height quantity="196"/>
+                                    </dimensions>
+                                </support>
+                                <condition>完好 / very good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="7" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>“凵”形刻法、“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="9" max="36"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0580" n="大象二年七月三日" when-custom="大象:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted">大象二年七月三日</origDate>
+                            <origPlace corresp="place-gang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>Rubbing of GS B1. Shandong Stone Carving Art Museum in Jinan; photograph taken in 2005. Published in pl. 32; Mount Gang: 1–4; Mount Gang: 1–4; 70–72; 226–229.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="GS_B1.jpg">Mount Gang, rubbing of GS B1</ref></bibl>
+                        <bibl><ref target="GS_r_B1_part_G7S91920.JPG">Mount Gang, rock carving GS B1; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="GS_r_B1_total_G7SB7699.JPG">Mount Gang, showing the inscription GS B1 high up on a massive corner rock at the entrance to Wolf Gorge; photograph taken in 2007</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:GS_B1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>
+<lb n="T16n0671_0514c07"/> 如 <g rend="variant">是</g>
+<lb n="02"/><g rend="variant">我</g><g rend="variant">聞</g>： 
+<lb n="03"/> 一時 
+<lb n="04"/>
+<lb n="T16n0671_0514c08"/><persName>婆伽婆</persName>住 
+<lb n="05"/> 大 <g rend="variant">海</g>畔 摩 
+<lb n="06"/><g rend="variant">羅</g><g rend="variant">耶</g>山 <g rend="variant">頂</g>
+<lb n="07"/> 上
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Thus have I heard: At one time the Bhagavat dwelt by the shore of the great ocean, on the peak of Mount Malaya</p>
+            </div>
+        </body>
+    </text>
+</TEI>

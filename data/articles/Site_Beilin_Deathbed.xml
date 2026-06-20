@@ -1,0 +1,575 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Stele Fragment of the <hi rend="italic">Deathbed Injunction Sutra</hi>,
+                    Forest of Steles Museum in Xi’an</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shaanxi_volume3" xml:lang="en">Shaanxi Volume 3</title>
+                <title n="shaanxi_volume3" xml:lang="zh">陜西省第三卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="12"/>
+            </seriesStmt>
+
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>30.07.2013</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>File created</item>
+            </change>
+            <change>
+                <date>26.10.2023</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>work on article begun</item>
+            </change>
+            <change>
+                <date>14.11.2023</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>write-up of the article after I understood what happened to the stone</item>
+            </change>
+            <change>
+                <date>3.6.2024</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>Michael sent his copy-edits</item>
+            </change>
+            <change>
+                <date>19.2.2025</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>Wu Tao finished the Chinese translation; CW adds it to the XML</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Site_Beilin_Deathbed">
+        <front/>
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">西安市碑林博物館藏殘碑（9世纪）<!--《佛垂般涅槃略説教誡經》殘碑--></head>
+
+
+                <head type="author">温狄婭</head>
+                <p>西安碑林博物館陳列一方北宋書僧夢英（945－1004
+                    年）以十八種篆體書丹的殘碑，其碑陰殘存三分之一的《佛垂般涅槃略説教誡經》，引起當代學者關注，方知夢英這件名作刻在這方圓首刻經碑的碑陰。迄今爲止，尚不清楚《佛垂般涅槃略説教誡經》最初是否刻在獨立的石碑上，也有可能在刻有此經的石板與多塊石板所合成的，含有多部經本的石壁之上。</p>
+
+                <div>
+                    <head>碑刻</head>
+                    <p>夢英《十八體篆書碑》爲圓首石碑，高202厘米，寬80厘米，厚23.50厘米（<ptr target="Beilin_Deathbed_Injunction_front_side_20231030_175301_CUT.jpg"/>）。<note>碑陽的描述見《西安碑林全集》<ref type="biblio" target="Xianbeilin_qj">第3函，第26卷，第2622頁</ref>，以及路遠<ref type="biblio" target="LuYuan2009">第65－66頁</ref>。碑陽拓片見《西安碑林全集》<ref type="biblio" target="Xianbeilin_qj">第3函，第26卷，第2623－2632頁</ref>。</note>碑首無裝飾，刻有14字題額：“南岳宣義大師賜紫夢英十八體書”。
+                        其下刻銘分五欄。</p>
+                    <p>下方三欄等高，刻有夢英的篆書，每字另有小字隸書説明。上方兩欄刻有不同作者贈予夢英的詩，其中一則出自其友人郭忠恕（928－977）。<note>喬迅<ref type="biblio" target="Hay2019">第278－282頁</ref>深入解讀了夢英與古文字學家、書法家及畫家郭忠恕之間的友誼。</note>
+                            据碑上所刻款識，贈詩由袁允忠（生卒年不詳）以楷書書丹。<note>臺北故宫故博物院藏有此碑碑陽拓片（無第一欄），詳見https://digitalarchive.npm.gov.tw。
+                                此網頁也有贈詩録文。題記有袁允忠的落款：“鄉貢進士袁允忠書歌詩”。見路遠<ref type="biblio" target="LuYuan2009">第66頁</ref>。</note>
+                    </p>
+                    <p>兩欄上方高度不一，第一欄每行34刻字，第二欄每行21刻字，高度不及第一欄的三分之二，以大字標題“南岳宣義大師夢英十八體書”起始，與題額幾無二致，其後爲贈詩，
+                        末题：“丁卯年於長安集”，與題額等大，是此碑唯一的紀年。通常認爲此處“丁卯年”即宋乾德五年（967年）。<note>路遠<ref type="biblio" target="LuYuan2009">第66頁</ref>。</note>第二欄标题及末尾的紀年大小一致，且由同一人書丹。
+                                這两處可能是後加的。此碑曾斷爲两段，有标题的第一欄佚失，這兩處可能爲此時的添刻。一道大而直的裂縫將第一欄與第二欄分開。此裂縫最遲於1938年碑林清理期間已用混凝土修補過，當時此碑已在現今位置。<note>路遠<ref type="biblio" target="LuYuan2009">第73頁，注2</ref>。</note>
+                    </p>
+                    <p>碑陰上的裂縫更爲明顯（<ptr target="Beilin_Deathbed-Injunction_rub_total_2016.JPG"/>）。裂縫下方有《夫子廟堂記》，由唐駕部郎中程浩撰文於大曆二年（767）。<note>碑陰的描述與刻經見《西安碑林全集》<ref type="biblio" target="Xianbeilin_qj">第3函，第26卷，第2648頁</ref>，以及路遠<ref type="biblio" target="LuYuan2009">第66頁</ref>。碑陰拓片出版於《西安碑林全集》<ref type="biblio" target="Xianbeilin_qj">第3函，第26卷，第
+                            2649－2653頁</ref>。</note>文末記書丹者：“南岳講華嚴經法界觀文章字學宣義大師賜紫夢英”，<note>杜順
+                                (557－640)《華嚴（經）法界觀（門）》爲華嚴核心經典。相關詳細研究見<ref type="biblio" target="Gimello1976a"/>，尤其第
+                                5－45頁。宋太宗召見時年19歲的夢英爲其講授此經，因此機緣獲賜紫衣。見喬迅<ref type="biblio" target="Hay2019">第278－279頁</ref>。</note>其後爲紀年：“太平興國七年”。</p>
+                    <figure xml:id="Beilin_Deathbed_Injunction_front_side_20231030_175301_CUT.jpg" rend="left">
+                        <head>Front side of the <hi rend="italic">Stele with Eighteen Types of Seal
+                                Script</hi> at display in the Forest of Steles Museum in Xi’an;
+                            photograph taken in 2023</head>
+                        <head xml:lang="zh">西安碑林博物館陳列《十八體篆書碑》碑陽。2023年拍攝</head>
+                        <graphic url="Beilin_Deathbed_Injunction_front_side_20231030_175301_CUT.jpg"/>
+                    </figure>
+
+                    <p>碑陰裂縫上方刻有《佛垂般涅槃略説教誡經》（T#389）節文，即通常所稱《遺教經》，<note><!--For a summary of the sutra’s
+                            content and history，-->關於此經的内容及歷史，見陳世崇<ref type="biblio" target="ChenShihChung2014b"/>。</note> 其字號小於此碑宋代刻銘，且筆法不同，爲等高的三欄。
+                        其中第二欄保存尚完好，有35行，每行15字，欄高28厘米；第三欄僅33行，每行6字以内；
+                        第一欄34行，僅存14字。 原石刻成圓形碑首，致使刻字損毁。《遺教經》部分高70厘米左右，寬80厘米左右。</p>
+                    <p>《十八體篆書碑》碑陰何以存有《遺教經》的猜想是，<note>這一設想與路遠<ref type="biblio" target="LuYuan2009">第65－67頁</ref>大體相同。</note>967年刊刻《十八體篆書碑》時，石工采用刻有《遺教經》的石碑。
+                        石工先是把經石頂部修整成圓形的碑首，
+                        而這塊裁切過的唐代石板的背面成爲新刻《十八體篆書碑》碑陽。不遲於此後不久的982年，在碑陰刻《夫子廟堂記》時，碑身斷裂爲兩段，而上部佚失。
+                        因此，《夫子廟堂記》刻字始於下部上緣，而非原碑上緣。 </p>
+
+                    <p>金石文獻提供了此碑頂部缺失的其他依據。金石學家未曾提及刻在《十八體篆書碑》第一欄的文字，而是從第二欄展開研究。清代金石學家陸耀遹（1771－1836）在其《金石續編》中直接從第二欄標題“南岳宣義大師夢英十八體書”開始轉寫刻文。<note>《金石續編》<ref type="biblio" target="Jinshixubian">第5册，第3271－3275頁</ref>。</note>
+                    </p>
+                    <p>另有一種可能便是，從一開始，刊刻《十八體篆書碑》的石材并非單塊石板，而是兩塊曡放石板。石碑頂部與底部之間流暢的裂紋（或稱作銜接）可支持這一説法。這一猜想還可以解釋爲何《十八體篆書碑》第一欄比第二欄高出如此之多，即原本要雕刻於碑陽五欄的布局遵循了石材特性，而刻工不希望刻文因石材斷裂面分割。</p>
+                    <p>967年刊刻《十八體篆書碑》時，并非觸及背面，即唐代刊刻《遺教經》石板，《遺教經》得以幸存。
+                        而當982年石碑上部已佚失而碑陰下部已刻有銘文，倘若《遺教經》原本在一塊石碑上，則此時有抹去餘存經文的必要，以刊刻《夫子廟堂記》。
+                                路遠2009年撰文，檢驗此石碑時，未見刻於982年的《夫子廟堂記》底下有刻字，但他亦無法排除此下曾有刻字而被完全磨平的可能性。<note>路遠<ref type="biblio" target="LuYuan2009">第77頁</ref>。</note>因此原碑爲獨立的巨石，還是相叠加的兩塊石板，無從斷定。</p>
+
+                    <figure xml:id="Beilin_Deathbed-Injunction_reconstruction_Manuel_cut.jpg" rend="center">
+                        <head>Reconstruction of the original carved text of the <hi rend="italic">Deathbed Injunction Sutra</hi>; measurements of the stone
+                            approximately 140 cm in height and 110 cm in width</head>
+                        <head xml:lang="zh">《佛垂般涅槃略説教誡經》原始刻經面復原示意圖，高寬140厘米和110厘米左右</head>
+                        <graphic url="Beilin_Deathbed-Injunction_reconstruction_Manuel_cut.jpg"/>
+                    </figure>
+
+                    <p>陸耀遹《金石續編》刊行之際和1938年碑林清理之後，缺失的《十八體篆書碑》上部被发现，并得以與下部復合。</p>
+                    <p>《十八體篆書碑》屬於964－970年任長安京兆尹的吴廷祚（918－971）發起的刊刻項目。此舉旨在整修長安尚書省文廟碑刻。唐朝覆亡之後，文廟成爲前朝國子監太學内所立大部分重要碑刻的庇護所。</p>
+                    <p>文廟碑刻之菁華是開成石經，是唐朝教育系統基石之一。這些儒家經典的標準讀物刊刻於833－837年，計114方石板，大部分尚存於西安碑林（見本卷<ptr type="infra" target="kaicheng_stone_classics_zh                         kaicheng_stone_classics_end_zh"/>）。宋朝建立後，長安的地方官員長期負責這些碑刻的維護工作，不僅負責保存碑石，還致力依據拓片複刻佚失碑刻，以及委托刊刻新碑。吴廷佐在長安任職期間，責成刊刻當時書法名作，以延續唐朝以來的悠久傳統，此舉爲藏品納新增色不少。喬迅（<foreign xml:lang="en">Jonathan
+                                Hay</foreign>）在西安碑林的藏品辨別出七方石碑屬於吴廷佐發起的修繕項目，夢英的《十八體篆書碑》則爲其一。<note>喬迅<ref type="biblio" target="Hay2019">第282－311頁</ref>按時間順序列出七方石碑，并配以照片及拓片。</note>
+                    </p>
+                    <p>這七方石碑的顯著特點是利用唐碑重刻。此外，据喬迅觀察，宋刻與唐代原刻的布局有一種修辭結構：出於著名書家之手的珍稀銘文，唐碑碑陽的刻銘未動。此情况下的宋代刻銘置於碑陰，與唐代範本分庭抗禮。<note>喬迅所列七方石碑中有兩方屬於此種情况（2號碑和6號碑），其一爲743年未署名的《隆闡法師碑銘并序》及其碑陰966年添刻的《三體陰符經》，其二爲663年歐陽詢（557－641）之子歐陽通（625－691）書丹的《唐道因法師碑》及其碑陰正蒙所書《楷書三十二家贈［夢英］詩》。</note>唐碑上精緻的圖案同樣未鏟刻。</p>
+                    <p>唐碑再利用之舉別有意義之處在於宋代書家復刻唐代書家失傳作品。如夢英仿顔真卿（709－784）書風作《行書張仲荀抄陶穀撰高僧傳序》刻於一唐碑碑陰，<note>此爲喬迅所列七方石碑中4號碑。</note>原刻已無從知曉，1073－1075年間被再次使用，此碑還有以行書複刻顔真卿764年所作《争座位稿》。</p>
+                    <p>夢英以篆書書丹的碑石爲一方唐碑，保留了碑陰的唐刻，直到1054年碑陰刻文被新刻銘文取代。<note>此爲喬迅所列七方石碑中7號碑。</note>另兩方唐碑的碑陰及碑陽被宋刻取而代之。<note>此爲喬迅所列七方石碑中1號碑及5號碑。</note>本文探討的石碑亦屬於此等情况。這些例子中被選中的唐代碑石主要因爲其材質，起初無意保留唐刻，或許因爲其刻銘質量凡庸。經文抄本向來采用易於辯讀的楷書而視爲平平之作。</p>
+
+                </div>
+                <div>
+                    <head>經刻</head>
+
+                    <p>《遺教經》泰半刻於《十八體篆書碑》殘存的頂部，分布於等高的三欄（<ptr target="Beilin_Deathbed-Injunction_rub_total_2016.JPG"/> 和 <ptr target="BL_1_rubbing.jpg"/>）。通過比對傳世經本，應該可以復原刻經原本的布局（<ptr target="Beilin_Deathbed-Injunction_reconstruction_Manuel_cut.jpg"/>）。《遺教經》平行分布於四欄，每欄41或42字不等。現存第三欄高28厘米，與上下兩欄間距皆爲2.3厘米，以此可推斷原石四欄通高123.50厘米。<!--就寬度而言，現存凡35列刻字寬爲80厘米，但原刻多出7列（即第36－42列），原刻則比現存寬度多出五分之一左右，即96厘米。-->
+                    </p>
+                    <p>以<ptr target="Beilin_Deathbed-Injunction_reconstruction_Manuel_cut_2.jpg"/>《遺教經》原碑範圍及其四個經文分區（A區、B區、C區和D區）與殘存的《十八體篆書碑》頂部，整個A區及D區約三分之二内容被切割。此外，石碑左側有7行（即第36－42列）刻字無存。參照上文所述，原碑石面寬96厘米左右。<note>路遠<ref type="biblio" target="LuYuan2009">第69頁</ref>稱原石大致高140厘米、寬110厘米。</note>
+                    </p>
+
+                    <p>當然，我們無從知曉刊刻《十八體篆書碑》的原石是否帶有123.50 × 96
+                        厘米左右的刻經面。碑石在宋代再度使用時或許已經斷裂。盡管如此，復原刻經原本的布局爲唐刻《遺教經》的展示方式提供了若干可能。</p>
+                    <p>橫欄等高的刻經布局首見於中國9世紀初（見本卷<ptr type="infra" target="registers_start_zh                         registers_end_zh"/>）。以唐朝典型楷書上石的《遺教經》殘存部分的斷代也應在此世紀。</p>
+                    <p>
+                        <anchor xml:id="multislab_zh"/>橫欄布局標准化最具代表性的作品爲前述開成石經。其每塊石板高215厘米左右，寬85至98厘米不等，石板雙面刻經，每欄8行，每行10字左右。</p>
+                    <p>開成石經并非僅僅爲單體石板的集合，石板緊密置於兩排，形成兩石壁。因此，選刻的儒家經典并不遵循單體石板的格式限制，而是以并排竪立的石板排列成空間更大的石壁。單個橫欄的刻經因此可能會跨兩塊或多塊石板。</p>
+                    <p>這或許可以解釋本文討論的《遺教經》何以缺失左側七行刻經。或許缺失的七行原先刻於後被切割以刊刻《十八體篆書碑》的原石左側。這又意味着《遺教經》可能是若干石板組合成石壁的一部分，此石壁原刻其他佛教典籍。本卷收入西安碑林博物館藏《金剛經》石壁殘存的石板，這件殘存石板爲原高2米、寬3.8米左右的石壁的一部分。<note>見下文<ptr target="Diamond_measures_zh" type="infra"/>。</note>
+                    </p>
+
+                    <p>開成石經石壁及復原的《金剛經》的石壁均高兩米多，可以借此推斷《遺教經》原石板并非僅有四欄，123厘米左右的通高，而是共六欄<hi rend="dash">——</hi>兩欄刻有其他經文<hi rend="dash">——</hi>184厘米左右的通高。六欄也是對復原《金剛經》石壁提出的合理推斷（見<ptr target="Beilin_Diamond_Asanga_total_korr.tif"/>）。倘若這些假設成立，那《十八體篆書碑》頂部遺存的《遺教經》石板起初或許祇是屬於刊刻有更多未知佛教經典的多石板石壁的一部分。</p>
+                    <p>唐代時期，筆法妍美的《遺教經》抄本會刊刻上石，以作書法範本。<note>路遠<ref type="biblio" target="LuYuan2009">第69－72頁</ref>討論了兩例，其一爲王羲之（321－379）小楷，其二爲孫過庭（646－691）之章草。</note>《十八體篆書碑》碑陰之《遺教經》書體規整但不出眾，難堪此用。此《遺教經》作爲單體碑或石壁的一部分，極有可能用於教化，原立於寺院之内，以便每欄以一紙采拓，做成拓片。</p>
+                    <p>現存《遺教經》的早期版本中，碑林博物館藏9世紀的《遺教經》位居第三<!--房山雷音洞内的《遺教經》爲最早，<note>拓片出版見《房山石經》<ref type="biblio" target="FS_SJ2000">第1册：第116－118頁</ref>。</note>因此洞於616年安置舍利之時完工。<note>For the inscription with this date on a relic
+                        casket unearthed in 1981, see <ref type="biblio" target="Ledderose2003">240</ref>.</note>-->另一早期的經本則爲法門寺《禪師惠恭大德之碑》碑陰的《遺教經》，此本詳見本卷<ptr type="infra" target="FMS_deathbed_start_zh FMS_deathbed_end_zh"/> 。</p>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">Stele Fragment <!--with <hi rend="italic">Deathbed Injunction
+                    Sutra</hi>-->in the Forest of Steles Museum in Xi’an (9th
+                    Century)</head>
+                <!--<head type="nonrepeat">Forest of Steles Museum in Xi’an</head>-->
+                <head type="author">Claudia Wenzel</head>
+                <p>The Forest of Steles Museum in Xi’an <foreign xml:lang="zh">西安碑林博物館</foreign>
+                    displays a stele with characters written in eighteen types of seal script by the
+                    monk calligrapher Mengying <foreign xml:lang="zh">夢英</foreign> (945–1004) of the
+                    Northern Song <foreign xml:lang="zh">北宋</foreign> dynasty (960–1279). Only
+                    recently have scholars paid attention to the rear side of this stele, on which a
+                    fragmented carving of the <hi rend="italic">Deathbed Injunction Sutra</hi>
+                    occupies the upper third of the stone surface. It turned out that Mengying’s
+                    famous calligraphy was carved on the rear of a sutra stone dressed in the shape
+                    of a round-head stele. To date it is unclear if the <hi rend="italic">Deathbed
+                        Injunction Sutra</hi> was originally carved on a single, free-standing
+                    stele, or if the stone slab with this text formed part of a multi-slab stone
+                    wall with more than one sutra text. </p>
+                <div>
+                    <head>The Stele</head>
+                    <p>The <hi rend="italic">Stele with Eighteen Types of Seal Script</hi> (<hi rend="italic">Shiba ti zhuanshu bei </hi>
+                        <foreign xml:lang="zh">十八體篆書碑</foreign>) by the Song monk calligrapher Mengying
+                        <!-- Hay, 247, gives  (934/6–999 or later)--> is a large round-head stele
+                        measuring about 202 cm in height, 80 cm in width, and 23.5 cm in depth (fig.
+                            <ptr target="Beilin_Deathbed_Injunction_front_side_20231030_175301_CUT.jpg"/>).<note>For a description of the stele and the texts carved on the <hi rend="italic">recto</hi> side, see <ref type="biblio" target="Xianbeilin_qj">
+                                <hi rend="italic">han</hi> 3, <hi rend="italic">juan</hi> 26: 2622</ref>, and <ref type="biblio" target="LuYuan2009">65–66</ref>. Rubbings taken from the stele’s <hi rend="italic">recto</hi> side are published in <ref type="biblio" target="Xianbeilin_qj">
+                                <hi rend="italic">han</hi> 3, <hi rend="italic">juan</hi> 26: 2623–2632</ref>.</note> The
+                        unadorned head of stele’s <hi rend="italic">recto</hi> side carries a title
+                        of 14 characters arranged in one horizontal row that reads from right to
+                        left: <hi rend="italic">Eighteen Types of Seal Script by the Wearer of the
+                            Purple Robe, Mengying, Master Xuanyi of the Southern Sacred Peak</hi>
+                            (<hi rend="italic">Nanyue Xuanyi dashi cizi Mengying shiba tishu
+                            </hi>
+                        <foreign xml:lang="zh">南岳宣義大師賜紫夢英十八體書</foreign>). Below the title,
+                        texts are arranged in five horizontal registers.</p>
+                    <p>The three bottommost registers are of equal height. They display the
+                        seal-script calligraphy by Mengying, each character accompanied by an
+                        explanation written in smaller clerical script. Above, the first two
+                        registers contain poems by different authors that were once given to
+                        Mengying, including a letter written by his friend Guo Zhongshu <foreign xml:lang="zh">郭忠恕</foreign> (928–977).<note>
+                            <ref type="biblio" target="Hay2019">278–282</ref>, explored in some detail the
+                            friendship between <!--the Buddhist monk-paleographer -->Mengying and
+                            the paleographer, calligrapher, and painter Guo Zhongshu.</note>
+                        According to a colophon carved on the stele, these poems were transcribed in
+                        regular script by Yuan Yunzhong <foreign xml:lang="zh">袁允忠</foreign> (date
+                            unknown).<note>The National Palace Museum of Taiwan <foreign xml:lang="zh">國立故宫博物院</foreign> in Taibei <foreign xml:lang="zh">臺北</foreign> holds a rubbing of the <hi rend="italic">recto</hi>
+                            side of the stele (without the first register), which is accessible at
+                            https://digitalarchive.npm.gov.tw. The respective website also provides
+                            transcriptions of the poems. The colophon that mentions Yuan Yunzhong
+                            reads: “The Prefectural Nominee for [the examinations for] Metropolitan
+                            Graduates, Yuan Yunzhong, wrote the poems <foreign xml:lang="zh">鄉貢進士袁允忠書歌詩</foreign>”; see also <ref type="biblio" target="LuYuan2009">66</ref>.</note>
+                    </p>
+                    <p>The two topmost registers differ in height, as the first accommodates up to
+                        34 characters per column, and the second only 21 characters. Thus, the
+                        second register measures less than two thirds of the first register’s
+                        height. It begins with a title in large characters, which repeats the title
+                        of the stele head almost in total: <hi rend="italic">Eighteen Types of Seal
+                            Script by Mengying, Master Xuanyi of the Southern Sacred Peak</hi>. Then
+                        follow the transcripts of the poems. At the end of the second register, we
+                        read in characters written as large as the preceding title: “Compiled in
+                        Chang’an, in a <hi rend="italic">dingmao</hi> year <foreign xml:lang="zh">丁卯年於長安集</foreign>.” This is the only date on the <hi rend="italic">recto</hi> side of the stele. It is generally identified as the fifth
+                        year of the <hi rend="italic">qiande</hi> era (<foreign xml:lang="zh">乾德五年</foreign>), which corresponds to 967.<note>
+                            <ref type="biblio" target="LuYuan2009">66</ref>.</note> The title in front of the
+                        second register, and the date at its end, were written not only in the same
+                        size, but also by the same hand. Both may be later additions to the second
+                        register, probably from the time when the first register with the stele
+                        title had gone missing, as the stele was once broken into two parts.</p>
+                    <p>A large and very straight fracture separates the topmost from the second text
+                        register. This fracture has been mended with concrete, at the latest during
+                        the museum clean-up in 1938. At that time, the stele already stood at its
+                        present location.<note>
+                            <ref type="biblio" target="LuYuan2009">73, note
+                                2</ref>.</note>
+                    </p>
+
+                    <p>On the rear side of the stele, the fracture in the stone is even clearer
+                        (fig. <ptr target="Beilin_Deathbed-Injunction_rub_total_2016.JPG"/>). Below
+                        the fracture, another text was carved in Mengying’s calligraphy, this time
+                        in standard script (<hi rend="italic">zhengshu </hi>
+                        <foreign xml:lang="zh">正書</foreign>). It is the <hi rend="italic">Record of the Confucius
+                            Temple</hi> (<hi rend="italic">Fuzi miaotang ji </hi>
+                        <foreign xml:lang="zh">夫子廟堂記</foreign>), a text originally composed in 767
+                            (<foreign xml:lang="zh">大曆二年</foreign>) by the Director in the Ministry
+                        of War, Cheng Hao of the Tang <foreign xml:lang="zh">唐駕部郎中程浩</foreign>.<note>For a description of the text carved on the <hi rend="italic">verso</hi> side, see <ref type="biblio" target="Xianbeilin_qj">
+                                <hi rend="italic">han</hi> 3, <hi rend="italic">juan</hi> 26: 2648</ref>, and <ref type="biblio" target="LuYuan2009">66</ref>. Rubbings taken from the stele’s <hi rend="italic">verso</hi> side are published in <ref type="biblio" target="Xianbeilin_qj">
+                                <hi rend="italic">han</hi> 3, <hi rend="italic">juan</hi> 26: 2649–2653</ref>.</note> The
+                        calligrapher himself states that this text
+                        <!--and the title in seal script -->was written by “Master Xuanyi, the
+                        Wearer of the Purple Robe, Mengying, who lectured on the Southern Sacred
+                        Peak on problems of interpretation and philology in the <hi rend="italic">Discernments of the </hi>
+                        <foreign xml:lang="sa">Dharmadhātu
+                            </foreign>
+                        <hi rend="italic">of the <foreign xml:lang="sa">Avataṃsaka
+                            </foreign>
+                        </hi>
+                        <foreign xml:lang="zh">南岳講華嚴經法界觀文章字學宣義大師賜紫夢英</foreign>.”<note>The <hi rend="italic">Discernments of the </hi>
+                            <foreign xml:lang="sa">Dharmadhātu </foreign>
+                            <hi rend="italic">of the <foreign xml:lang="sa">Avataṃsaka </foreign>
+                            </hi> (<hi rend="italic">Huayan (jing) fajie guan(men) </hi>
+                            <foreign xml:lang="zh">華嚴（經）法界觀（門）</foreign>) by Dushun <foreign xml:lang="zh">杜順</foreign> (557–640) is the central text of the
+                            Huayan <foreign xml:lang="zh">華嚴</foreign> tradition. It is studied
+                            extensively in <ref type="biblio" target="Gimello1976a"/>, especially
+                            5–45. At the age of 19, Mengying lectured on this text in an imperial
+                            audience, upon which the Purple Robe was granted to him; see <ref type="biblio" target="Hay2019">278–279</ref>.</note> Mengying
+                        further added a postscript, which dates his calligraphy to the year 982
+                            (<foreign xml:lang="zh">太平興國七年</foreign>). </p>
+
+                    <p>Above the fracture dividing the stele’s rear side appears a section of the
+                            <hi rend="italic">Sutra of Teachings and Injunctions Briefly Spoken by
+                            the Buddha on the Brink of Entry into <foreign xml:lang="sa">Parinirvāṇa</foreign>
+                        </hi> (<hi rend="italic">Fo chui banniepan
+                            lueshuo jiaojie jing </hi>
+                        <foreign xml:lang="zh">佛垂般涅槃略説教誡經</foreign>,
+                        T#389), a text usually referred to as the <hi rend="italic">Deathbed
+                            Injunction Sutra</hi> (<hi rend="italic">Yijiao jing </hi>
+                        <foreign xml:lang="zh">遺教經</foreign>). This text, carved in much smaller
+                        characters and in hand-writing different from the Song inscriptions, is
+                        arranged in three horizontal registers of equal height. Only the second
+                        register is still complete. It contains 35 text columns with 15 characters
+                        on average, and it measures 28 cm in height. In the third register, 33 text
+                        columns have remained, each containing not more than six characters. In the
+                        top register, 34 columns with up to 14 characters have survived. The missing
+                        characters fell victim to the mason who dressed the original stone in the
+                        shape of a round stele head. The entire chunk of stone that carries the <hi rend="italic">Deathbed Injunction Sutra</hi> fragment measures about 70
+                        cm in height, and 80 cm in width. </p>
+                    <p>The most likely scenario as to how the fragment of the <hi rend="italic">Deathbed Injunction Sutra</hi> survived on the rear of the <hi rend="italic">Stele with Eighteen Types of Seal Script</hi> is as
+                            follows:<note>The scenario presented here is no different from
+                            conclusions already drawn in <ref type="biblio" target="LuYuan2009">65–67</ref>.</note> When the <hi rend="italic">Stele with Eighteen
+                            Types of Seal Script</hi> was carved in 967, the masons re-used a stone
+                        on which the <hi rend="italic">Deathbed Injunction Sutra</hi> was carved. At
+                        first, they dressed the top of the sutra stone in the shape of a round stele
+                        head. The rear side of this cropped Tang stone slab thus became the front
+                        side of the new <hi rend="italic">Stele with Eigh­teen Types of Seal
+                            Script</hi>. Very soon afterwards, no later than 982, when the rear side
+                        of the stele was carved with the <hi rend="italic">Record of the Confucius
+                            Temple</hi>, the stele broke into two parts, and the upper part went
+                        missing. For this reason, the text of the <hi rend="italic">Record of the
+                            Confucius Temple</hi> starts at the upper edge of the lower chunk, and
+                        not at the upper edge of the original stele.</p>
+                    <figure xml:id="Beilin_Deathbed-Injunction_reconstruction_Manuel_cut_2.jpg" rend="left">
+                        <head>Expansion of the original four text registers (A, B, C, D) of the <hi rend="italic">Deathbed Injunction Sutra</hi> in comparison with the
+                            extant stone fragment; photograph taken in 2016</head>
+                        <head xml:lang="zh">《佛垂般涅槃略説教誡經》殘存部分及復原原石的A區、B區、C區和D區位置示意圖。2016年拍攝</head>
+                        <graphic url="Beilin_Deathbed-Injunction_reconstruction_Manuel_cut_2.jpg"/>
+                    </figure>
+                    <p>Epigraphic sources provide additional evidence for the early loss of the top
+                        chunk of this stele. Scholars never mention the text carved in the first
+                        register of the <hi rend="italic">Stele with Eighteen Types of Seal
+                            Script</hi>, but start their surveys with the second register. In his
+                            <hi rend="italic">Sequel to Editions of Epigraphica</hi> (<hi rend="italic">Jinshi xubian </hi>
+                        <foreign xml:lang="zh">金石續編</foreign>),
+                        the Qing scholar Lu Yaoyu <foreign xml:lang="zh">陸耀遹</foreign> (1771–1836)
+                        only starts the transcription of the stele text with the title that precedes
+                        the second register, <hi rend="italic">Eighteen Types of Seal Script by
+                            Meng­ying, Master Xuanyi of the Southern Sacred Peak</hi>.<note>
+                            <ref type="biblio" target="Jinshixubian">5: 3271–3275</ref>. </note>
+                    </p>
+
+
+                    <p>It is also possible that right from the beginning, the stone which was
+                        prepared for carving the <hi rend="italic">Eigh­teen Types of Seal
+                            Script</hi> was not a single slab, but consisted of two slabs set on top
+                        of each. The smooth fracture (or join, on this theory) between the top and
+                        the bottom part of the stele speaks in favor of this theory. This assumption
+                        also offers an explanation as to why the first text register of the <hi rend="italic">Stele with Eighteen Types of Seal Script</hi> is so much
+                        higher than the second: The original layout of the five text registers to be
+                        carved on the front side of the stele followed the materiality of the stone,
+                        and the carvers did not want a text register to be divided by the crack
+                        running between the two stone slabs.</p>
+                    <p>The rear side of the <hi rend="italic">Stele with Eighteen Types of Seal
+                            Script</hi>—the front side of the sutra slab from the Tang—was initially
+                        left untouched in 967, and thus the fragment of the <hi rend="italic">Deathbed Injunction Sutra</hi> could survive. When the top part of the
+                        stele broke off, and the bottom part was carved on the rear in 982, only if
+                        the repair work had re-used from the very first a single, large slab, would
+                        it have been necessary to erase more sutra texts.
+                        <!--When the top part of the stele broke off, and the bottom
+                        part was carved on the rear in 982, it would have been necessary to erase more sutra
+                        texts only in the case a single, large slab was re-used at first. -->
+                        When examining the stone for his article first published in 2009, Lu Yuan
+                            <foreign xml:lang="zh">路遠</foreign> could not find any traces of more
+                        sutra characters underneath the <hi rend="italic">Record of the Confucius
+                            Temple</hi> carved in 982, but he also could not exclude the possibility
+                        that such characters had been erased thoroughly.<note>
+                            <ref type="biblio" target="LuYuan2009">77</ref>.</note> Therefore, the question of
+                        whether the original slab was a solid large stone, or whether it joined two
+                        slabs on top of each other, remains open.</p>
+
+
+
+                    <p>At some unknown point in time after the publication of Lu Yaoyu’s <hi rend="italic">Sequel to Editions of Epigraphica</hi> and the museum
+                        clean-up in 1938, the missing top part of the <hi rend="italic">Stele with
+                            Eighteen Types of Seal Script</hi> was found and reunited with the
+                        bottom part.</p>
+
+                    <p>The <hi rend="italic">Stele with Eighteen Types of Seal Script</hi> by
+                        Mengying was part of a project initiated by Wu Tingzuo <foreign xml:lang="zh">吴廷祚</foreign> (918–971), who served as governor of
+                        Chang’an (Jingzhao yin <foreign xml:lang="zh">京兆尹</foreign>) from 964–970.
+                        The aim of this project was to refurbish the stele collection of the
+                        Confucius Temple in the grounds of the former Tang Department of State
+                        Affairs (<hi rend="italic">shangshu sheng </hi>
+                        <foreign xml:lang="zh">尚書省</foreign>) in Chang’an. After the demise of the
+                        Tang dynasty (618–907), the Confucius Temple became home to some of the most
+                        important stele monuments that once stood in front of the former National
+                        University (Taixue <foreign xml:lang="zh">太學</foreign>) inside the
+                        Directorate of Education (Guozijian <foreign xml:lang="zh">國子監</foreign>)
+                        complex.</p>
+                    <p>The core of the Confucius Temple stele collection was the <hi rend="italic">Kaicheng Stone Classics</hi> (<hi rend="italic">Kaicheng shi­jing
+                            </hi>
+                        <foreign xml:lang="zh">開成石經</foreign>), one of the fundaments of
+                        the educational system of the Tang. This edition of the standard Confucian
+                        scriptures was carved from 833–837 on a total of 114 stone slabs, most of
+                        which are still preserved today in the Forest of Steles Museum.<note>See below,
+                            pp. <ptr type="infra" target="kaicheng_stone_classics kaicheng_stone_classics_end"/>.</note> After
+                        the founding of the Song dynasty in 960, maintenance of these stele
+                        treasures fell under the responsibility of the governors of Chang’an, who
+                        saw to their preservation, but also added re-carvings of lost steles from
+                        rubbings, or commissioned the carving of new inscriptions. When he served at
+                        Chang’an, Wu Tingzuo added to the collection by commissioning carvings of
+                        exceptional, contemporary calligraphy in order to continue the long-standing
+                        tradition of the Tang.</p>
+                    <p>Jonathan Hay was able to identify seven steles in the modern Forest of Steles
+                        in Xi’an that were once part of Wu’s refurbishing project, the <hi rend="italic">Stele with Eighteen Types of Seal Script</hi> by Mengying
+                        being one of them.<note>
+                            <ref type="biblio" target="Hay2019">282–311</ref>,
+                            lists all seven steles in chronological order, and illustrates the
+                            carvings in photographs and rubbings.</note> It is remarkable that all
+                        of these seven steles recycled Tang steles. Moreover, Hay observed a
+                        rhetorical structure with regard to the placement of the Song inscriptions
+                        in relation to the Tang originals: For highly cherished inscriptions by
+                        famous calligraphers, the original carving on the <hi rend="italic">recto</hi> side of the Tang stele was not touched. In such cases, the
+                        Song inscriptions were deferred to the <hi rend="italic">verso</hi> sides of
+                        the steles, submitting to the Tang models, yet also vying with
+                            them.<note>Two of the seven steles identified by Hay (stele 2 and stele
+                            6) fall into this category: (1) the <hi rend="italic">Stele Inscription
+                                for Dharma Master Longchan with Preface</hi> (<hi rend="italic">Longchan fashi beiming bing xu </hi>
+                                <foreign xml:lang="zh">隆闡法師碑銘并序</foreign>) of 743 in running script by
+                            an unidentified
+                            calligrapher<!-- originally erected at Shiji Monastery 實際寺 in 743 in memory of the monk Huaiyun 懷惲-->,
+                            to which Guo Zhongshu’s transcription of the <hi rend="italic">Hidden
+                                Talisman Scripture in Three Kinds of Script</hi> (<hi rend="italic">Santi Yinfu jing </hi>
+                            <foreign xml:lang="zh">三體陰符經</foreign>) was
+                            added in 966 on the <hi rend="italic">verso</hi> side; and (2) the <hi rend="italic">Stele for Dharma Master Daoyin (587–658) of the Tang
+                            </hi> (<hi rend="italic">Tang Daoyin fashi bei </hi>
+                            <foreign xml:lang="zh">唐道因法師碑</foreign>) dated to 663, written in the
+                            calligraphy of Ouyang Tong <foreign xml:lang="zh">歐陽通</foreign>
+                            (625–691), the son of Ouyang Xun <foreign xml:lang="zh">歐陽詢</foreign>
+                            (557–641), to which was added on the rear another <hi rend="italic">Regular-Script Transcription of Poems to Mengying by 32
+                                Writers</hi> (<hi rend="italic">Kaishu sanshi’er jia zengshi
+                                </hi>
+                            <foreign xml:lang="zh">楷書三十二家贈詩</foreign>) by Zhengmeng
+                                <foreign xml:lang="zh">正蒙</foreign>. </note> High quality pictorial
+                        designs on the Tang steles were equally left untouched.</p>
+                    <p>The recycling of Tang steles was most purposeful when a Song calligrapher
+                        recreated the lost work of a Tang calligrapher. This was the case when
+                        Meng­ying placed his version of <hi rend="italic">Zhang Zhongxun’s Copy of
+                            Tao Gu’s <hi rend="normal">Preface to the Biographies of Eminent
+                                Monks</hi> in Running Script</hi> (<hi rend="italic">Xingshu Zhang
+                            Zhongxun chao Tao Gu Gaoseng zhuan xu </hi>
+                        <foreign xml:lang="zh">行書張仲荀抄陶穀撰高僧傳序</foreign>) in the style of Yan Zhenqing <foreign xml:lang="zh">顔真卿</foreign> (709–784) on the <hi rend="italic">verso</hi> of a Tang stele.<note>This is stele 4 in the group
+                            identified by Jonathan Hay.</note> It is no longer known what was
+                        originally carved on the <hi rend="italic">recto</hi> side of the same
+                        stele, as this side was also recycled in ca. 1073–1075, when a copy of Yan
+                        Zhenqing’s <hi rend="italic">Draft of “Controversy over Seating
+                            Protocol”</hi> (<hi rend="italic">Zheng zuowei gao </hi>
+                        <foreign xml:lang="zh">争座位稿</foreign>) of 764 in running script was carved. </p>
+                    <p>On one recycled Tang stele, the place of honor on the <hi rend="italic">recto</hi> side was given over to Mengying’s seal script calligraphy,
+                        yet without erasing the original Tang carving on the <hi rend="italic">verso</hi> side, at least initially, before this side was also replaced
+                        in 1054 by a still newer inscription.<note>Stele 7 in Hay’s group.</note> On
+                        two other Tang steles, contemporary Song calligraphic works were carved on
+                        both sides of the original Tang stele.<note>Steles 1 and 5 Hay’s
+                            group.</note> This is also the case with the stele presently under
+                        discussion. The Tang stones may have been primarily chosen for their
+                        material value, and preservation of the original Tang inscriptions was never
+                        intended in the first place, probably because their quality was considered
+                        mediocre. Sutra text copies had a reputation for “average” quality, as they
+                        were usually written in standard script for intelligibility. </p>
+                    <!--<p>According to the museum’s records, the stele was moved to the Forest of Steles from the Confucian Temple <foreign xml:lang="zh">文廟</foreign> in Fufeng County (Fufeng Xian <foreign xml:lang="zh">扶風縣</foreign>).<note><ref type="biblio" target="Xianbeilin_qj"><!-\-juan 26  -\->3: 2648</ref>.</note> The most important Buddhist site of this county is Famen Monastery <foreign xml:lang="zh">法門寺</foreign>, where monuments bearing sutra texts were once erected.<note><ref type="biblio" target="Chen_Bai_Han1991">167</ref>, records a stele with a
+                            sutra text on the rear, and a <hi rend="italic"><foreign xml:lang="sa">dhāraṇī</foreign></hi> pillar dated to 856. Both artifacts are now lost.</note> This leaves at least the possibility that the re-used stone with the <hi rend="italic">Deathbed Injunction Sutra</hi> may have originally been produced for Famen Monastery. The <hi rend="italic">Stele of the Bhadanta Meditation Master Huigong</hi> (active 649–689; <hi rend="italic">Chanshi Huigong dade zhi bei </hi><foreign xml:lang="zh">禪師惠恭大德之碑</foreign>), which was found in the famous underground palace of Famen Monastery, and which is documented in the present volume, also features the <hi rend="italic">Deathbed Injunction Sutra</hi> on its rear.</p>-->
+                    <figure rend="center" n="figure" xml:id="BL_1_rubbing.jpg">
+                        <head xml:lang="zh">西安碑林博物館藏《佛垂般涅槃略説教誡經》拓片；2016年拍攝</head>
+                        <head>Rubbing taken from the stone fragment with the <hi rend="italic">Deathbed Injunction Sutra</hi> in the Forest of Steles Museum in
+                            Xi’an; photograph taken in 2016</head>
+                        <graphic url="BL_1_rubbing.jpg"/>
+                    </figure>
+
+                    <figure rend="center" n="figure" xml:id="BL_1_Foto_NEU.jpg">
+                        <head xml:lang="zh">《佛垂般涅槃略説教誡經》原石局部，對應B區和C區經文；2016年拍攝</head>
+                        <head>Part of the stone fragment corresponding to registers B and C of the
+                            original text of the <hi rend="italic">Deathbed Injunction Sutra</hi>;
+                            photograph taken in 2016</head>
+                        <graphic url="BL_1_Foto_NEU.jpg"/>
+                    </figure>
+
+                </div>
+                <div>
+                    <head>The Sutra Carving</head>
+
+                    <p>About half of the text of the <hi rend="italic">Deathbed Injunction
+                            Sutra</hi> has survived on the stone fragment that constitutes the top
+                        part of the <hi rend="italic">Stele with Eighteen Types of Seal Script</hi>.
+                        The surviving text is divided into three horizontal registers of equal
+                        height (fig. <ptr target="Beilin_Deathbed-Injunction_rub_total_2016.JPG"/>
+                        and fig. <ptr target="BL_1_rubbing.jpg"/>). By comparison with the
+                        transmitted text, it was possible to reconstruct the layout of the sutra
+                        text on the original stone (fig. <ptr target="Beilin_Deathbed-Injunction_reconstruction_Manuel_cut.jpg"/>).
+                        The entire <hi rend="italic">Deathbed Injunction Sutra</hi> fits neatly into
+                        four horizontal registers, each of which would be 41 or 42 text columns
+                        wide. Because the preserved height of the third register is 28 cm, and the
+                        distance to the next registers is 2.3 cm, it is possible to calculate that
+                        the original stone surface was covered by four registers measuring 123.5 cm
+                        in
+                        height.<!-- In width, the surviving 35 columns measure 80 cm, yet seven more columns (columns 36–42) were originally carved. That means that the original width was about one fifth wider than 80 cm, which yields to 96 cm.-->
+                    </p>
+                    <figure xml:id="Beilin_Deathbed-Injunction_rub_total_2016.JPG" rend="left">
+                        <head>Rubbing of the rear side of the <hi rend="italic">Stele with Eighteen
+                                Types of Seal Script</hi>, with fragment of <hi rend="italic">Deathbed Injunction Sutra</hi> above; photograph taken in
+                            2016</head>
+                        <head xml:lang="zh">《十八體篆書碑》碑陰拓片，上部爲《佛垂般涅槃略説教誡經》遺存部分；2016年拍攝</head>
+                        <graphic url="Beilin_Deathbed-Injunction_rub_total_2016.JPG"/>
+                    </figure>
+                    <p>Fig. <ptr target="Beilin_Deathbed-Injunction_reconstruction_Manuel_cut_2.jpg"/> shows the original extent of the stone with its four text registers (A,
+                        B, C, D) of the <hi rend="italic">Deathbed Injunction Sutra</hi>, in
+                        comparison with the extant stone fragment on top of the <hi rend="italic">Stele with Eighteen Types of Seal Script</hi>. The entire first
+                        register A and about two thirds of the fourth register D were trimmed.
+                        Moreover, on the left-hand side, seven text columns (columns 36–42) are
+                        missing. Inference from these facts yields an original stone surface about
+                        96 cm wide.<note>
+                            <ref type="biblio" target="LuYuan2009">69</ref>, gives a
+                            more generous estimation of 140 cm in height, and 110 cm in width for
+                            the original slab. </note>
+                    </p>
+
+                    <p>Of course, we cannot know if the original stone material that was re-used for
+                        the <hi rend="italic">Stele with Eigh­teen Types of Seal Script</hi> was a
+                        stele with a field of script measuring about 123.5 × 96 cm. The stone may
+                        have already been broken when it was repurposed for the Song stele.
+                        Nevertheless, the reconstruction of the original layout of the carved texts
+                        opens up several possibilities for how the Tang <hi rend="italic">Deathbed
+                            Injunction Sutra</hi> was displayed. </p>
+                    <p>Text layout in horizontal registers of equal height is first attested in
+                        China at the beginning of the ninth century.<note>See below, pp. <ptr type="infra" target="registers_start registers_end"/>.</note> For this reason,
+                        the fragment of the <hi rend="italic">Deathbed Injunction Sutra</hi>,
+                        written in regular script (<hi rend="italic">kaishu </hi>
+                        <foreign xml:lang="zh">楷書</foreign>) typical for the Tang dynasty, can be dated
+                        to this century.</p>
+                    <p>
+                        <anchor xml:id="multislab"/>The most prominent representatives for a layout
+                        in standardized registers are the aforementioned <hi rend="italic">Kaicheng
+                            Stone Classics</hi>. Each slab of this stone edition measures about 215
+                        cm in height, and 85–98 cm in width. Both the front and the rear sides of
+                        these slabs are carved with texts. The texts are arranged in eight registers
+                        per side, and each register contains text columns of a standardized height
+                        of 10 characters. </p>
+                    <p>The slabs of the <hi rend="italic">Kaicheng Stone Classics</hi> are not
+                        simply a collection of individual steles. They were set up in two tight rows
+                        that formed two stone walls (<hi rend="italic">shibi </hi>
+                        <foreign xml:lang="zh">石壁</foreign>). As a result, the distribution of the
+                        Confucian texts selected for carving does not follow the restrictions given
+                        by the format for single steles, but is adjusted to the much larger space
+                        offered by a stone wall comprising multiple slabs erected next to each
+                        other. In this way, the flow of text in a single register may spread across
+                        two or more slabs.</p>
+                    <p>This is what probably happened to the missing seven left-hand side seven text
+                        columns of our <hi rend="italic">Deathbed Injunction Sutra</hi>. Probably,
+                        they were carved on a slab that was originally erected to the left-hand side
+                        of the stone that was later trimmed to create the <hi rend="italic">Stele
+                            with Eighteen Types of Seal Script</hi>. That in turn means that the <hi rend="italic">Deathbed Injunction Sutra</hi> formed part of a multi-slab
+                        stone wall on which more Buddhist texts were carved. Another fragment of
+                        such a stone wall, kept in the Forest of Steles Museum, is explored in the
+                        next entry in the present volume, on a fragment of a <hi rend="italic">Diamond Sutra</hi> stone wall. This fragment originally formed part of
+                        a sutra wall measuring about 2 m in height and 3.8 m in width.<note>See
+                            below, p. <ptr target="Diamond_measures" type="infra"/>.</note>
+                    </p>
+                    <p>As the <hi rend="italic">Kaicheng Stone Classics</hi> wall and the
+                        reconstructed wall with the <hi rend="italic">Diamond Sutra</hi> both attest
+                        to an ideal height of a little over 2 meters for such walls, we may further
+                        speculate that the original slab with the <hi rend="italic">Deathbed
+                            Injunction Sutra</hi> not only featured four text registers, ca. 123 cm
+                        high in total, but six registers—two filled with another Buddhist
+                        text—yielding a total height of about 184 cm for the field of script alone.
+                        Six text registers is also a reasonable suggestion for the original format
+                        of the reconstructed stone wall with the <hi rend="italic">Diamond
+                            Sutra</hi>.<note>See fig. <ptr target="Beilin_Diamond_Asanga_total_korr.tif"/>.</note> Presuming that all these assumptions are correct, the stone fragment of
+                        the <hi rend="italic">Deathbed Injunction Sutra</hi> preserved as the top
+                        part of the <hi rend="italic">Stele with Eighteen Types of Seal Script</hi>
+                        would originally have been just one of a larger collection of Buddhist texts
+                        carved on a multi-slab stone wall of unknown expanse.</p>
+
+                    <p>During the Tang dynasty, copies of the text of the <hi rend="italic">Deathbed
+                            Injunction Sutra</hi> in fine calligraphy were sometimes carved in stone
+                        to serve as calligraphy models.<note>
+                            <ref type="biblio" target="LuYuan2009">69–72</ref>, discusses two examples, a <hi rend="italic">Deathbed
+                                Injunction Sutra</hi> in small regular script in the style of Wang
+                            Xizhi <foreign xml:lang="zh">王羲之</foreign> (321–379), and a <hi rend="italic">Deathbed Injunction Sutra</hi> in cursive script (<hi rend="italic">zhangcao </hi>
+                            <foreign xml:lang="zh">章草</foreign>) in
+                            the style of Sun Guoting<foreign xml:lang="zh">孫過庭</foreign>
+                            (646–691).</note> The neat but average calligraphic quality of the
+                        fragment on the rear of the <hi rend="italic">Stele with Eigh­teen Types of
+                            Seal Script</hi> does not speak in favor of such a use. More likely, the
+                            <hi rend="italic">Deathbed Injunction Sutra</hi> was carved on a stele
+                        or as part of a stone wall to be displayed inside a monastery for
+                        educational purposes, with the possibility to take rubbings of the text on
+                        one sheet of paper for each text register.</p>
+                    <p>The ninth-century fragment of the <hi rend="italic">Deathbed Injunction
+                            Sutra</hi> in the Forest of Steles Museum is an early stone witness of
+                        this text. <!--The <hi rend="italic">Deathbed Injunction Sutra</hi>
+                        <!-\-carved on three slabs inserted into the topmost register of the rear wall-\->
+                        inside Thunder Sound Cave (Leiyin Dong <foreign xml:lang="zh">雷音洞</foreign>) in Fangshan <foreign xml:lang="zh">房山</foreign><note> Rubbing published in <ref type="biblio" target="FS_SJ2000">1: 116–118</ref>.</note> is the earliest, as
+                        the completion of this cave is generally dated to the year 616, when relics were interred underneath the altar.<note>For the inscription with this date on a relic
+                            casket unearthed in 1981, see <ref type="biblio" target="Ledderose2003">240</ref>.</note>-->
+                        Another early stone witness documented in the present volume is the <hi rend="italic">Deathbed Injunction Sutra</hi> carved on the rear side of
+                        the <hi rend="italic">Stele of the Bhadanta Meditation Master Huigong</hi>
+                            (<hi rend="italic">Chanshi Huigong dade zhi bei </hi>
+                        <foreign xml:lang="zh">禪師惠恭<supplied>大</supplied>德之碑</foreign>) at Famen
+                        Monastery (Famen Si <foreign xml:lang="zh">法門寺</foreign>).<note>See pp. <ptr type="infra" target="FMS_deathbed_start FMS_deathbed_end"/>.</note>
+                    </p>
+
+
+                </div>
+
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="SF_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">石佛寺碑2號：石佛寺碑陰頌文</title>
+                <title xml:lang="en">SF 2: Hymn on the back side of the stele from Shifo Monastery</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">SF_2</idno>
+                        <idno type="EDEp">SF_2</idno>
+                        <idno type="jinshi">sutra-000260</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>SF 2: Hymn on the back side of the stele from Shifo Monastery</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="81"/>
+                                        <height quantity="229"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0564" when-custom="保定:4" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-shifomonasterystele"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：石佛寺碑2號拓本；2007年拍攝</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">15–16</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">164</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 71–72</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="SF_2_total_DSC3881.jpg">Rubbing A of SF 2; photograph taken in 2008</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:SF_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><g>齋</g>主張<g>伏</g><g>徳</g>、 
+<lb n="2"/><g>经</g>主劉光武、 
+<lb n="3"/><g>像</g>主龐思<g>達</g>、 
+<lb n="4"/>菩薩主張肫、 
+<lb n="5"/>菩薩主張<g>琳</g>
+<lb n="6"/>周。 
+<lb n="1"/>大□□<persName>□□和［?］</persName>。 
+<lb n="2"/>夫駕應騰天，動慈雲如注法□，六道有
+<lb n="3"/><g rend="variant">縁</g>，荷恩頌澤，<g>扵</g>是惑息刑<g rend="variant">遷</g>，<g rend="variant">泯</g>軀<g rend="variant">淨</g><g>圡</g>， 
+<lb n="4"/>彿去<g rend="variant">遐</g>遙，<g rend="variant">衆</g>生<g rend="variant">抱</g><g rend="variant">或</g>，自不<unclear>惠</unclear><unclear>□</unclear>鑒<unclear>琞</unclear><unclear>□</unclear>海，識
+<lb n="5"/>知<g rend="variant">遠</g><g rend="variant">趣</g>者，今<g>此</g>大頌主劉<g rend="variant">珎</g>東，大<g>建</g>
+<lb n="6"/>心主張曇偘，大都維<g rend="variant">那</g>張法<g>敬</g>，大都維
+<lb n="7"/><g rend="variant">那</g>張苗，大都維<g rend="variant">那</g>王遵義二百人<g rend="standard">等</g>，
+<lb n="8"/>可謂論其姓<g>羙</g>，<g rend="standard">望</g>重天齊，懷真□出，斬
+<lb n="9"/><g rend="variant">或</g>流而<g rend="variant">起</g>信，各捨<unclear>□</unclear><unclear>瓊</unclear><unclear>□</unclear>，人<unclear>抽</unclear><unclear>柚</unclear>上<unclear>□</unclear>，敬造
+<lb n="10"/><g rend="variant">经</g><g rend="variant">像</g>一區，欲<g rend="variant">使</g><g>舍</g>利雲<unclear>□</unclear>，□石之文<unclear>更</unclear><unclear>史</unclear><unclear>□</unclear>
+<lb n="11"/><unclear>顯</unclear><unclear>頌</unclear>，<g rend="variant">願</g>今<g rend="variant">善</g>力，<g rend="variant">使</g><g>国</g>祚永<unclear>長，師僧</unclear><unclear>□，□□</unclear>獲益，父
+<lb n="12"/>毌<g>蒙</g>恩，眷屬<unclear>並</unclear><unclear>羙</unclear>受天<g>福</g>，一切<g rend="variant">衆</g>生，齊登
+<lb n="13"/>彼<g rend="variant">岸</g>。乃<g rend="variant">為</g>頌曰：
+<lb n="14"/>駕<g>導</g><g>龍</g>威，<g>振</g>動慈雲，澤祐六<g rend="variant">趣</g>，<unclear>□</unclear>及<g>滄</g>
+<lb n="15"/><g>津</g>。<g rend="variant">所</g>作<g>巳</g><g rend="variant">辨</g>，晝<g>夜</g><g>无</g>言，信向之<unclear>□</unclear>，
+<lb n="16"/>聞<g rend="variant">经</g>造行。<g>捨</g>財<g rend="variant">若</g><g>圡</g> ，不惜身命，未<unclear>□</unclear>成
+<lb n="17"/>彿，<g>道</g>登究竟。功<g>徳</g>既就，<g rend="variant">善</g>力<unclear>□□</unclear>，<g rend="variant">師</g>
+<lb n="18"/><g rend="variant">僧</g>父毌，眷屬同之，普及六道，彼<supplied reason="lost">岸</supplied><g rend="variant">為</g>期。
+<lb n="19"/>大化主<persName>□□□</persName>。 
+<lb n="1"/>大都維那徐買奴
+<lb n="2"/>大都維那張凡周
+<lb n="3"/>大都維那張□周
+<lb n="4"/>都維那張□威
+<lb n="5"/>維那翟浂朗
+<lb n="6"/>維那徐道□
+<lb n="7"/>維那張琳周
+<lb n="8"/>維那張肫生
+<lb n="9"/>維那□□<g rend="variant">衆</g>
+<lb n="10"/>維那張思［?］伯［?］
+<lb n="11"/>維那閻［?］□□
+<lb n="12"/>維那徐明□
+<lb n="13"/>維那趙□進
+<lb n="14"/>維那□□人
+<lb n="15"/>維那張安都
+<lb n="16"/>維那徐□
+<lb n="17"/>維那張思紹
+<lb n="18"/>維那□□昌
+<lb n="19"/><supplied reason="lost">維那</supplied>□洪慶
+<lb n="20"/>維那張興□
+<lb n="21"/>維那張□□
+<lb n="22"/>維那張□□
+<lb n="23"/>維那□□明
+<lb n="24"/>維那張□賓。 
+<lb n="1"/>都維那張［?］<g>漢</g>侲
+<lb n="2"/>維那□□□
+<lb n="3"/><supplied reason="lost">維那</supplied>張□□
+<lb n="4"/>維那張僧伽
+<lb n="5"/>維那張星［?］賓
+<lb n="6"/>維那訾元達
+<lb n="7"/>維那馬孝議［?］
+<lb n="8"/>維那王□奴
+<lb n="9"/>維那張□□
+<lb n="10"/>邑子閻傳平
+<lb n="11"/>邑子徐□遠
+<lb n="12"/>邑子張廣□
+<lb n="13"/>邑子□天思
+<lb n="14"/>邑子張起龍
+<lb n="15"/>邑子張伯生
+<lb n="16"/>邑子張金□
+<lb n="17"/>邑子王<g rend="variant">衆</g>遠
+<lb n="18"/>邑子靜方勝
+<lb n="19"/>邑子張思敬
+<lb n="20"/>邑子戚［?］ □
+<lb n="21"/>邑子劉［?］<g>珎</g>卓［?］
+<lb n="22"/>邑子□□方
+<lb n="23"/>邑子來惠道
+<lb n="24"/>邑子賈怡［?］。 
+<lb n="1"/>維那張<g>漢</g>□
+<lb n="2"/>邑子張□□
+<lb n="3"/>邑子□□□
+<lb n="4"/>邑子□□□
+<lb n="5"/>邑子□□□
+<lb n="6"/>邑子□□□
+<lb n="7"/>邑子張□□
+<lb n="8"/>邑子張□□
+<lb n="9"/>邑子張□□
+<lb n="10"/>邑子張□
+<lb n="11"/>邑子王子穆
+<lb n="12"/>邑子張□
+<lb n="13"/>邑子□□伏
+<lb n="14"/>邑子□□□
+<lb n="15"/>邑子張□□
+<lb n="16"/>邑子□肫
+<lb n="17"/>邑子□人伯
+<lb n="18"/>邑子張□□
+<lb n="19"/>邑子□□宗
+<lb n="20"/>邑子王□□
+<lb n="21"/>邑子徐□□
+<lb n=""/>
+<lb n="22"/>邑子孟［?］子□
+<lb n="23"/>邑子杜□□
+<lb n="24"/>邑子□□睹。
+<lb n="1"/>邑子張妻［?］杲頁
+<lb n="2"/>邑子徐<g>珎</g>抡［?］
+<lb n="3"/>邑子仇□
+<lb n="4"/>邑子和子尚
+<lb n="5"/>邑子張子超
+<lb n="6"/>邑子徐因［?］子
+<lb n="7"/>邑子張□摩
+<lb n="8"/>邑子尹□□
+<lb n="9"/>邑子劉［?］□□
+<lb n="10"/>邑子□泰□
+<lb n="11"/>邑子閻子□
+<lb n="12"/>邑子□□□
+<lb n="13"/>邑子□□□
+<lb n="14"/>邑子□□傳
+<lb n="15"/>邑子張□生
+<lb n="16"/>邑子王子能
+<lb n="17"/>邑子張□□
+<lb n="18"/>邑子張洪□
+<lb n="19"/>邑子張洪仕
+<lb n="20"/>邑子張頤
+<lb n="21"/>邑子王子□
+<lb n="22"/>邑子閻□□
+<lb n="23"/>邑子張那由
+<lb n="24"/>邑子訾□□。 
+<lb n="1"/>維［那］□□□
+<lb n="2"/>維那□子□
+<lb n="3"/>維那□□拈
+<lb n="4"/>維那□奉［?］先
+<lb n="5"/>維那張通洛
+<lb n="6"/>邑子張□□
+<lb n="7"/>邑子張方□
+<lb n="8"/>邑子張伯□
+<lb n="9"/>邑子□□□
+<lb n="10"/>邑子□□□
+<lb n="11"/>邑子張子□
+<lb n="12"/>邑子張紫□
+<lb n=""/>
+<lb n=""/>
+<lb n="13"/>邑子戴□□
+<lb n="14"/>邑子龐承
+<lb n="15"/>邑子龐□□
+<lb n="16"/>邑子王休幸
+<lb n="17"/>邑子龐思<g>達</g>
+<lb n="18"/>邑子□□尚。 
+<lb n="1"/>維［那］□□□
+<lb n="2"/>維［那］馬□□
+<lb n="3"/>維那張姿容
+<lb n="4"/>［維那］閻清
+<lb n="5"/>維那閻伯女
+<lb n="6"/>維那仇醜
+<lb n="7"/>維那龐甑
+<lb n="8"/>維那［閻］劉益容
+<lb n="9"/>維那王女□
+<lb n="10"/>維那張秀
+<lb n="11"/>維那王華珠
+<lb n="12"/>邑子伊惕［?］仁［?］
+<lb n="13"/>邑子米含姬
+<lb n="14"/>邑子徐<g>碧</g>
+<lb n="15"/>邑子甘妃
+<lb n="16"/>邑子張□
+<lb n="17"/>邑子徐玉［?］
+<lb n="18"/>邑子張<g>縁</g>
+<lb n="19"/>邑子賀嬌□
+<lb n="20"/>邑子仇清
+<lb n="21"/>邑子張靜妃
+<lb n="22"/>邑子張貴姿［?］
+<lb n="23"/>邑子張外妃。 
+<lb n="1"/>維那張□姿
+<lb n="2"/>邑子王黃思
+<lb n="3"/>邑子蕭敬容
+<lb n="4"/>邑子谷□姜
+<lb n="5"/>邑子趙□姜
+<lb n="6"/>邑子□琉璃
+<lb n="7"/>邑子張<g>詳</g>怜
+<lb n="8"/>邑子戴［?］姪［?］女
+<lb n=""/>
+<lb n=""/>
+<lb n="9"/>邑子王瓔珞
+<lb n="10"/>邑子□<g>甥</g>姪
+<lb n=""/>
+<lb n=""/>
+<lb n=""/>
+<lb n="11"/>齋主比丘僧始
+<lb n="12"/>齋主比丘靜振。 
+<lb n=""/>
+<lb n="1"/>維那張羅姜。 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Donor of the fast Zhang Fude; donor of the sutra Liu Guangwu; donor of the statue [of the Buddha] Pang Sida; donor of [the statue of] a bodhisattva Zhang Zhun; donor of [the statue of] a bodhisattva Zhang Lin­zhou. [The great . . .]. Piloting the winding [dragon], [the Buddha] soared into the sky. Shaking the clouds of compassion, He poured down the [Wheel of] the Dharma. Those beings within the Six Paths [of rebirth] who have the good karmic conditions [to meet the Buddha], bearing His grace and praising His favor, will, their confusions having been brought to an end and their bodily forms transformed, reach the end of their physical existence in the Pure Land. But since the Buddha has gone far away, sentient beings are confused. By themselves they can neither wisely scrutinize the ocean of the sages, nor recognize their far-reaching aims. Now, here are over two hundred people, including the Great Donor of the hymn Liu Zhendong; the Great Donor of establishing the mind Zhang Tankan; the Great Chief Overseer Zhang Fajing; the Great Chief Overseer Zhang Miao, and the Great Chief Overseer Wang Zunyi. Of them we can truly say: Their clans are splendid, their fame is as high as the heavens. Holding to the true and […] out, they cut off the stream of confusions and aroused faith. Each of them donated […] precious stone and everyone drew the superior […] and reverently made one stele with a sutra and statues, with the wish that the Buddha’s relics might thereby [accumulate] like clouds and that [sacred] texts on [polished] stone might become even more evident [in the world]. May the power of their good deeds prolong the happiness of the country forever, cause [the masters and the clergy] to reap profit, make fathers and mothers receive [the Buddha’s] grace, cause [their] family members to obtain heavenly bliss together, and allow all sentient beings equally to ascend to the other shore. For this purpose [I] thus compose a hymn saying: Piloting and leading the dragon’s might, shaking the clouds of compassion. His favor aids [the beings] of the Six Paths, [His grace] reaches oceans and fords. Having done what was to be done, day and night He is silent. [Those] whose faith is [properly] inclined, upon hearing the sutra, they perform [good] deeds. Throwing away their wealth as if it were mere dirt, they do not cling to their bodies nor lives. Becoming buddhas in the future, they ascend to the ultimate path. Their merits and virtues have been completed, the power of their good deed […] […] The masters, the clergy, fathers and mothers, and their family members all share in it. It shall universally reach [all beings of] the Six Paths until they attain the other shore. The Great Fundraiser . . . Great Chief Overseer Xu Mainu, Great Chief Overseer Zhang Fanzhou, Great Chief Overseer Zhang […]zhou, Chief Overseer Zhang […]wei, Overseer Zhai Yilang, Overseer Xu Dao[…], Overseer Zhang Lin­zhou, Overseer Zhang Zhunsheng, Overseer […] […]zhong, Overseer Zhang Si[?]bo[?], Overseer Yan [?] […][…], Overseer Xu Ming[…], Overseer Zhao […]jin, Overseer […] […]ren, Overseer Zhang Andu, Overseer Xu […], Overseer Zhang Sishao, Overseer […] […]chang, [Overseer] […] Hongqing, Overseer Zhang Xing[…], Overseer Zhang […][…], Overseer Zhang […][…], Overseer […] […]ming, Overseer Zhang […]bin. Chief Overseer Zhang[?] Hanzhen, Overseer […] […][…], [Overseer] Zhang […][…], Overseer Zhang Sengqie, Overseer Zhang Xing[?]bin, Overseer Zi Yuanda, Overseer Ma Xiaoyi[?], Overseer Wang […]nu, Overseer Zhang […][…], Member of the lay society Yan Chuanping, Member of the lay society Xu […]yuan, Member of the lay society Zhang Guang[…], Member of the lay society […] Tiansi, Member of the lay society Zhang Qilong, Member of the lay society Zhang Baisheng, Member of the lay society Zhang Jin […], Member of the lay society Wang Zhongyuan, Member of the lay society Jing Fangsheng, Member of the lay society Zhang Sijing, Member of the lay society Qi[?] […], Member of the lay society Liu[?] Zhenzhuo[?], Member of the lay society […] […]fang, Member of the lay society Lai Huidao, Member of the lay society Jia Yi[?]. Overseer Zhang Han[…], Member of the lay society Zhang […][…], Member of the lay society […] […][…], Member of the lay society […] […][…], Member of the lay society […] […][…], Member of the lay society […] […][…], Member of the lay socitey Zhang […][…], Member of the lay society Zhang […][…], Member of the lay society Zhang […][…], Member of the lay society Zhang […], Member of the lay society Wang Zimu, Member of the lay society Zhang […], Member of the lay society […] […]fu, Member of the lay society […] […][…], Member of the lay society Zhang […][…], Member of the lay society […] Zhun, Member of the lay society […] Renbai, Member of the lay society Zhang […][…], Member of the lay society […] […]zong, Member of the lay society Wang […][…], Member of the lay society Xu […][…], Member of the lay society Meng[?] Zi[…], Member of the lay society Du […][…], Member of the lay society […] […]du. Member of the lay society Zhang Qi[?]gao ye? ($$$ not in layout text), Member of the lay society Xu Zhenlun[?], Member of the lay society Chou[?] […], Member of the lay society He Zishang, Member of the lay society Zhang Zichao, Member of the lay society Xu Yin[?]zi, Member of the lay society Zhang […]mo, Member of the lay society Yin […][…], Member of the lay society Liu[?] […][…], Member of the lay society […] Tai[…], Member of the lay society Yan Zi[…], Member of the lay society […] […][…], Member of the lay society […] […][…], Member of the lay society […] […]zhuan, Member of the lay society Zhang […]sheng, Member of the lay society Wang Zineng, Member of the lay society Zhang […][…] Member of the lay society Zhang Hong[…], Member of the lay society Zhang Hongshi, Member of the lay society Zhang Yi, Member of the lay society Wang Zi[…], Member of the lay society Yan […][…], Member of the lay society Zhang Nayou, Member of the lay society Zi […][…]. Overseer […] […][…], Overseer […] Zi[…], Overseer […] […]nian, Overseer […] Feng[?]xian, Overseer Zhang Tongluo, Member of the lay society Zhang […][…], Member of the lay society Zhang Fang[…], Member of the lay society Zhang Bai[…], Member of the lay society […] […][…], Member of the lay society […] […][…], Member of the lay society Zhang Zi[…], Member of the lay society Zhang Zi[…], Member of the lay society Dai […][…], Member of the lay society Pang Cheng, Member of the lay society Pang […][…], Member of the lay society Wang Xiuxing, Member of the lay society Pang Sida, Member of the lay society […] […]shang. Overseer […] […][…], Overseer Ma […][…], Overseer Zhang Zirong, [Overseer] Yan Qing, Overseer Yan Bainü, Overseer Chou Chou, Overseer Pang Zeng, Overseer Yan[?] Yirong, Overseer Wang Nü[…], Overseer Zhang Xiu, Overseer Wang Huazhu, Member of the lay society Yi Ti[?]ren[?], Member of the lay society Mi Hanji, Member of the lay society Xu Bi, Member of the lay society Gan Fei, Member of the lay society Zhang […], Member of the lay society Xu Yu[?], Member of the lay society Zhang Yuan, Member of the lay society He Jiao[…], Member of the lay society Chou Qing, Member of the lay society Zhang Jingfei, Member of the lay society Zhang Guizi[?], Member of the lay society Zhang Waifei. Overseer Zhang […]zi, Member of the lay society Wang Huangsi, Member of the lay society Xiao Jingrong, Member of the lay society Gu […]jiang, Member of the lay society Zhao […]jiang, Member of the lay society […] Liuli, Member of the lay society Zhang Xianglian, Member of the lay society Dai[?] Zhi[?]nü, Member of the lay society Wang Yingluo, Member of the lay society […] Shengzhi, Donor of the fast, Monk ( bhikṣu ) Sengshi, Donor of the fast, Monk ( bhikṣu ) Jingzhen. Overseer Zhang Luo Jiang.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,46 @@
+name: Deploy static site to GitHub Pages
+
+# The site is fully static: every page fetch()es pre-built artifacts under ./data
+# at runtime, so there is NO build step — we just publish the repository root.
+#
+# RELEASE: cleared for public release (data licensed CC BY-SA 4.0, code MIT).
+# Enabling Pages with "Source: GitHub Actions" activates this workflow; it then
+# publishes the repository root on every push to `main`.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:        # allow a manual deploy from the Actions tab
+
+# Minimum permissions for the official Pages deploy actions.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Never run two deployments at once; a newer push supersedes an in-flight one.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site artifact (repo root)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

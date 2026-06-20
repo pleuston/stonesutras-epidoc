@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HSY_7">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">姚敬遵元象二年造像題記</title>
+                <title xml:lang="en">Votive Inscription of 539 by Yao Jingzun</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>HSY（摩崖原石）</repository>
+                        <idno type="inventory">HSY_7</idno>
+                        <idno type="EDEp">HSY_7</idno>
+                        <idno type="jinshi">sutra-000105</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Votive Inscription of 539 by Yao Jingzun</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0539" when-custom="元象:2" period="sino:dynasty:dongwei" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-huangshicliff"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：黄石崖7號拓片。中國國家圖書館藏品，繆荃孫舊藏。刊於《北京圖書館藏中國歷代石刻拓本匯編》第6册：第55頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4278</citedRange></bibl>
+                        <bibl><ref target="#Lichengjinshixukao"/><citedRange unit="page">396</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong1996"/><citedRange unit="page">44</citedRange></bibl>
+                        <bibl><ref target="#Okada1997"/><citedRange unit="page">37</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">7</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="HSY_7.jpg">Rubbing A of HSY 7</ref></bibl>
+                        <bibl><ref target="HSY_7_scenery_DSC3033.jpg">Niche 11 with Maitreya figure and the votive inscription HSY 7 below; photograph taken in 2012</ref></bibl>
+                        <bibl><ref target="HSY_7_Kyoto_505.jpg">Rubbing C of HSY 7</ref></bibl>
+                        <bibl><ref target="HSY_7_stone_DSC3031.jpg">Yellow Stone Cliff, votive inscription HSY 7; photograph taken in 2012</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HSY_7"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>大<g>魏</g>元象二<g>年</g><g>歲</g>
+<lb n="2"/>次己未三月廿三
+<lb n="3"/>日，<g>假</g>伏波<g>将</g>軍、<g>魏</g>
+<lb n="4"/>郡丞姚<g>敬</g>遵，<g>敬</g>造
+<lb n="5"/><g>弥</g><g>勒</g>像一區。<g>畫</g><g>餝</g>“飾”字之異體字。
+<lb n="6"/>訖<g>功</g>，上爲七世
+<lb n="7"/>父母、現在眷<g>属</g>，常
+<lb n="8"/>與<g>善</g>居，<g>值</g><g>佛</g>聞法，
+<lb n="9"/>一<g>切</g><g>衆</g>生，咸同斯
+<lb n="10"/><g>福</g>。
+<lb n="11"/>息暉振、<g>彥</g>宗、<g>僧</g><g>寳</g>、
+<lb n="12"/><g>惠</g><g>鳳</g>、清<g>虎</g>、子林。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>On the twenty-third day of the third month of the second year of the yuanxiang era, an yiwei year, of the Great Wei dynasty [April 26, 539], the Honorary General Subduing the Waves, Governor of Wei Commandery, Yao Jingzun, respectfully made one Maitreya image. Now, the work of painting and embellishing is completed. He presents it for the sake of his ancestors of seven generations, and for his family members in this life, [praying that] they will forever be granted good abodes, meet the Buddha and hear the Dharma. May all beings in the same way enjoy these blessings. The children, Huizhen, Yanzong, Sengbao, Huifeng, Qinghu, Zilin.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

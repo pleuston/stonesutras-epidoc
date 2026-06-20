@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="CLS_9">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">光化寺舊存佛名三則</title>
+                <title xml:lang="en">Three Buddha Names, Formerly on the Boulder near Guanghua Monastery</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>CLS（摩崖原石）</repository>
+                        <idno type="inventory">CLS_9</idno>
+                        <idno type="EDEp">CLS_9</idno>
+                        <idno type="jinshi">sutra-000009</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Three Buddha Names, Formerly on the Boulder near Guanghua Monastery</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="94"/>
+                                        <height quantity="105"/>
+                                    </dimensions>
+                                </support>
+                                <condition>佚失 / stone lost</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="14" max="55"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0570" n="武平元年" when-custom="天統:6" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">武平元年</origDate>
+                            <origPlace corresp="place-culaishan"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of CLS 9. National Library of China, Beijing. Height: 105 cm; width: 94 cm. Published in 8: 17.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Dailan_b"/><citedRange unit="page">4: juan 22, 481</citedRange></bibl>
+                        <bibl><ref target="#Taishantuzhi"/><citedRange unit="page">5: 215</citedRange></bibl>
+                        <bibl><ref target="#Jinshicuibian"/><citedRange unit="page">597</citedRange></bibl>
+                        <bibl><ref target="#Tokiwa1923"/><citedRange unit="page">95</citedRange></bibl>
+                        <bibl><ref target="#Sekino_Tokiwa1925_31"/><citedRange unit="page">2: 163</citedRange></bibl>
+                        <bibl><ref target="#Tokiwa1938"/><citedRange unit="page">271–272</citedRange></bibl>
+                        <bibl><ref target="#Adachi1972"/><citedRange unit="page">64</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">11</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">37</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">275</citedRange></bibl>
+                        <bibl><ref target="#Taishanshikedaguan"/><citedRange unit="page">1: no. 3: 53</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">42</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 46</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Taianfuzhi"/><citedRange unit="page">64: 229</citedRange></bibl>
+                        <bibl><ref target="#Taishandaoliji_b"/><citedRange unit="page">9: 67</citedRange></bibl>
+                        <bibl><ref target="#Taishantuzhi"/><citedRange unit="page">5: 215</citedRange></bibl>
+                        <bibl><ref target="#Qianyantangjinshiwenbawei"/><citedRange unit="page">18767</citedRange></bibl>
+                        <bibl><ref target="#Dailan_b"/><citedRange unit="page">4: juan 22, 481</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14828</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14477</citedRange></bibl>
+                        <bibl><ref target="#Taishanzhi_b"/><citedRange unit="page">7: 365</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19871</citedRange></bibl>
+                        <bibl><ref target="#Jinshicuibian"/><citedRange unit="page">597–598</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19550</citedRange></bibl>
+                        <bibl><ref target="#Jinshisuo"/><citedRange unit="page">4: 756</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21119</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 33</citedRange></bibl>
+                        <bibl><ref target="#Shieryanzhaijinshiguoyanlu"/><citedRange unit="page">7851</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">9071</citedRange></bibl>
+                        <bibl><ref target="#Tokiwa1923"/><citedRange unit="page">95</citedRange></bibl>
+                        <bibl><ref target="#Sekino_Tokiwa1925_31"/><citedRange unit="page">2: 163</citedRange></bibl>
+                        <bibl><ref target="#Xubuhuanyufangbeilu"/><citedRange unit="page">20345</citedRange></bibl>
+                        <bibl><ref target="#Tokiwa_Sekino1939-1941"/><citedRange unit="page">Text 11: 73</citedRange></bibl>
+                        <bibl><ref target="#Fushimi1971"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#Adachi1972"/><citedRange unit="page">64</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">11</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">37</citedRange></bibl>
+                        <bibl><ref target="#Taishanshikedaguan"/><citedRange unit="page">1: no. 3: 53–54</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">20</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">42</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 46</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="CLS_9.1-3.jpg">Rubbing of CLS 9</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:CLS_9"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><persName>弥勒佛</persName>
+<lb n="2"/><persName>阿弥陁佛</persName>
+<lb n="3"/><persName>觀世音佛觀世音菩薩</persName>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Buddha MaitreyaBuddha AmitābhaBuddha Perceiver of the World’s Sounds</p>
+            </div>
+        </body>
+    </text>
+</TEI>

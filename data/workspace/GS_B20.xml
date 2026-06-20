@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="GS_B20">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">崗山B20號（佚失）</title>
+                <title xml:lang="en">Missing Segment GS B20</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">GS_B20</idno>
+                        <idno type="EDEp">GS_B20</idno>
+                        <idno type="jinshi">sutra-000455</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Missing Segment GS B20</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0580" n="大象二年七月三日" when-custom="大象:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted">大象二年七月三日</origDate>
+                            <origPlace corresp="place-gang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>Mount Gang, rubbing of a fragment of the character chu 處 of the lost segment GS B20. Shandong Stone Carving Art Museum in Jinan; photograph taken in 2005. Unpub</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="GS_rub_JN_lost_chu_total_G7S90453.JPG">Mount Gang, rubbing of a fragment of the character chu 處 of GS B20</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:GS_B20"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/><supplied reason="lost">屈曲，處</supplied><supplied reason="lost">處</supplied>
+<lb n="T16n0671_0514c13"/><supplied reason="lost">皆</supplied>
+<lb n="02"/><supplied reason="lost">有仙堂、靈室、</supplied>
+<lb n="03"/><supplied reason="lost">龕窟，无數衆</supplied>
+<lb n="04"/><supplied reason="lost">寳所成。内外</supplied><foreign xml:lang="zh">錄文排列出於推測。刻經石面已不得而知。</foreign><foreign xml:lang="en">This layout has been arbitrarily recreated. It is not known on how many stones the segment was carved.</foreign>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>that twist and turn, there are everywhere halls of transcendents and numinous abodes, innumerable grottoes and caves formed of masses of gems. Inside and outside,</p>
+            </div>
+        </body>
+    </text>
+</TEI>

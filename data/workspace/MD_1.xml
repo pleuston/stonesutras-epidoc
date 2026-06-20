@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MD_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">明道寺１號：殘碑一佛二菩薩名號刻銘</title>
+                <title xml:lang="en">MD 1: Fragment of a Stele with One Buddha and Two Bodhisattva Names</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>MD（摩崖原石）</repository>
+                        <idno type="inventory">MD_1</idno>
+                        <idno type="EDEp">MD_1</idno>
+                        <idno type="jinshi">sutra-000234</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>MD 1: Fragment of a Stele with One Buddha and Two Bodhisattva Names</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="5" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="1" max="2"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-mingdaomonasterysculptures"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>明道寺1號拓本A。刊於《臨朐金石志》第545頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#SunBoGongDejie2002"/><citedRange unit="page">81</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">6</citedRange></bibl>
+                        <bibl><ref target="#Linqu_fojiao2010"/><citedRange unit="page">21</citedRange></bibl>
+                        <bibl><ref target="#GongDejie2016"/><citedRange unit="page">333</citedRange></bibl>
+                        <bibl><ref target="#Linqujinshizhi2023"/><citedRange unit="page">545</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="MD1_2007_and_2025.jpg">MD 1; photographs taken in 2007 (left) and in 2025 (right)</ref></bibl>
+                        <bibl><ref target="MD_1_rubbing_Linqujingshizhi2023-545.tif">Rubbing of MD 1; after 545</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:MD_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><persName>日月燈眀佛</persName>、有關此佛名的翻譯，見。
+<lb n="2"/><persName>弥 勒菩薩</persName>、
+<lb n="3"/><persName>德藏菩薩。有關此菩薩名的翻譯，見。《妙法蓮華經》卷1〈1 序品〉：“時有菩薩，名曰德藏，日月燈明佛即授其記。告諸比丘：‘是德藏菩薩，次當作佛，號曰淨身多陀阿伽度、阿羅訶、三藐三佛陀。’”(CBETA 2025.R2, T09, no. 262, p. 4b2-5)</persName>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Buddha Brilliance of the Sun, Moon and Lamps (Candrasūryapradīpabuddha),For the translation of the Buddha name see . Bodhisattva Maitreya, and Bodhisattva Womb of Merits (Bodhisattva [Śrī]garbha ).For the translation of the Bodhisattva name see .</p>
+            </div>
+        </body>
+    </text>
+</TEI>

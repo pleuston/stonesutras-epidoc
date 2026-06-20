@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tai_10">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">萬恭《水簾》刻銘，1572年</title>
+                <title xml:lang="en">Wan Gong, Water Curtain, 1572</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tai（摩崖原石）</repository>
+                        <idno type="inventory">Tai_10</idno>
+                        <idno type="EDEp">Tai_10</idno>
+                        <idno type="jinshi">sutra-000294</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Wan Gong, Water Curtain, 1572</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="154"/>
+                                        <height quantity="65"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="6" writtenLines="5" style="writing-mode: vertical-rl">
+                                    <ab>“U”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="11" max="64"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_r_D10_C13_2080.jpg">Mount Tai, rock carving Tai 10; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D10_DSC_0603.jpg">Rubbing of Tai 10; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="Tai_D10_r_C13_0579.jpg">Detail of Tai 10; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D10_r_C13_0580.jpg">Detail of Tai 10; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tai_10"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>明隆慶六年
+<lb n="2"/>壬申十月<unclear>□□</unclear>
+<lb n="3"/>水
+<lb n="4"/>簾
+<lb n="5"/><persName>［兵部左］侍郎 南昌萬恭</persName>書
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>[...day] of the tenth month of renshen [year], the sixth year of the Longqing era, of the Ming Dynasty [i.e., between November 6 and December 4, 1572].</p>
+                <p>WATER CURTAIN.</p>
+                <p>Written by the [Left] Vice Minister [of War], Wan Gong of Nanchang.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,812 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="sichuan_volume2" xml:lang="en">Sichuan Volume 2</title>
+                <title n="sichuan_volume2" xml:lang="zh">四川省第二卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="3"/>
+            </seriesStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>2012-12-4</date>
+                <respStmt>
+                    <nameCW/>
+                </respStmt>
+                <item>file created </item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Overbey_ConsecrationSutra">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">《灌頂經》卷十二與卷十一</head>
+                <head type="author">歐 銳 恩</head>
+                <anchor xml:id="RRO_CS_Anfang_zh"/>
+                <p>《灌頂經》<note>《灌頂經》T#1331, 21: 495a2－536b6。</note>編纂於5世紀，是十二部不同的漢文佛經構成的選集。
+                    該文集的佛經都十分重視護佑、醫治生者和死者並為其積累功德的儀軌。這部關於儀軌的文集篇幅較長、記述詳細，
+                        因此成為理解中國中古早期佛教徒的憂慮、渴望和禮儀活動的引人入勝的資料。十二部佛經中的兩部刊刻於臥佛院<hi rend="bold">33</hi>號窟的壁面。 在深入探究這兩部佛經之前，先簡要概述《灌頂經》。</p>
+                <div>
+                    <head>《灌頂經》成書時間與作者歸屬</head>
+                    <p>《歷代三寶紀》（成書於597年）將九卷本《灌頂經》的作者歸為帛尸梨蜜多羅（<foreign xml:lang="sa">Śrīmitra</foreign>）， 這位印度僧人活動於4世紀早期，以擅長清談和佛教咒語聞名於晉朝（265－420）宮廷。
+                            <note>《歷代三寶紀》T#2034, 49: 69a10－23。</note>
+                        這一判斷無疑是不準確的。現代學者認為，現存十二卷本《灌頂經》是由僧人慧簡（5世紀中期）於457年編纂而成。
+                        僧祐（445－518）於6世紀早期編纂的佛經目錄《出三藏記集》有證據支持這一觀點，該目錄首次提及《灌頂經》。
+                            僧祐認為這部選集應分兩部分，前九卷作者不詳，構成《灌頂經》的核心，後三卷為後人陸續加入。<note>《出三藏記集》T#2145, 55:
+                            31a24－b8。</note> 著錄前十一卷為譯自印度的真經，只是譯者不詳，最後一卷是稱頌藥師琉璃光菩薩的佛經，僧祐認為出自中國僧人慧簡之手。
+                            他說，慧簡照搬了印度經文的風格，寫成一部新經，由於新經文中有續命法儀文，整部經文得以遍行於世。<note>《出三藏記集》T#2145, 55:
+                            39a21－23。</note>
+                            由於僧祐將偽造的第十二卷定為慧簡所作，而今天的學者們認為，現存的整部《灌頂經》皆可視為出於慧簡之手。<note>僧祐認為，慧簡結合舊的文本資料，撰寫了《灌頂經》卷十二。此部經各卷首以舊詞“聞如是”開篇，可為僧祐觀點的佐證。4世紀晚期和5世紀早期，竺佛念和鳩摩羅什的佛經譯本以“如是我聞”替代了“聞如是”
+                                （船山徹<ref type="biblio" target="Funayama2007">
+                            第243－244頁</ref>）。因此，鑒於其舊翻譯風格，《灌頂經》的部分內容可推斷為4世紀。</note>
+                    </p>
+                    <p>對此，司馬虛（<foreign xml:lang="en">Michel Strickmann</foreign>）的態度最為堅定。
+                                <note>見司馬虛<ref type="biblio" target="Strickmann1990"/>，這是迄今以西方語言研究《灌頂經》最全面的一部。</note>
+                        他認為，這部經文集不僅十分符合5世紀中國佛教的語境，而且在這個十二部經的合集貫穿著相同的母題和訴求。
+                            司馬虛相信，該經集的編纂並非雜亂無章，而是“根據一個清晰的計劃構成，並且有著統一的順序原則”。<note>同上，第84頁。</note>
+                    </p>
+                </div>
+                <div>
+                    <head>《灌頂經》內容提要</head>
+                    <p>概括這十二部經的合集並非易事。儘管共同的主題和母題在整部文集中一再出現，但十二部經皆可作為獨立的文本。 下文將簡要敘述這十二部佛經的內容。</p>
+                    <div>
+                        <p>
+                            <hi rend="bold">卷一《佛說灌頂七萬二千神王護比丘呪經》</hi>：佛陀列舉了諸神王的名字，
+                            他們皆能率領其部眾護佑比丘，使其免於危難。經文規定如何舉行一場繼位灌頂儀式，使行儀式者被七萬二千鬼神前後護衛，
+                            免遭邪毒、猛獸和其他兇險侵害。</p>
+                        <p>
+                            <hi rend="bold">卷二《佛說灌頂十二萬神王護比丘尼經》</hi>：接著，佛陀提出一連串神靈的名字以護佑一位在修行時受到惡鬼侵擾的比丘尼。
+                            有意思的是，這些名字並非皆為神王之名，其中一些是神王女，她們與其神靈部眾一同保佑著比丘尼。</p>
+                        <p>
+                            <hi rend="bold">卷三《佛說灌頂三歸五戒帶佩護身呪經》：</hi>佛陀規誡弟子在念誦三歸時，應在身上佩帶神王之名號，以免於災難臨身。
+                            此外，持五戒中的每一戒皆能使五位神王貼身保護皈依者。經文又勸誡僧人應在身上佩帶這些保護神靈的名字。
+                            毀犯五戒中的任何一個，都將使相應的保護神靈遁去，而這將使群魔有機可乘，擊破佛教徒的防線，致其身體患病或遭遇不幸。</p>
+                        <p>
+                            <hi rend="bold">卷四《佛說灌頂百結神王護身呪經》</hi>：佛陀隨後給出了更多神靈的名字，用於佩帶在身體上，
+                            以保佑佩帶者在戰爭中得以平安歸來、生產順利、療治毒症等等。</p>
+                        <p>
+                            <hi rend="bold">卷五《佛說灌頂呪宮宅神王守鎮左右經》</hi>：該卷以一個戲劇性的事件為開端：整個村莊受惡鬼侵擾，災難接踵而至。
+                            村中的婆羅門決定以牲祭安撫諸鬼神，但被佛陀的弟子目犍連阻止，他規勸村民莫要無謂地殺害生靈。
+                            佛陀現身，列舉了四方及中央的神靈名字，他們能保民眾無病無災。經文建議將這些名字書於紙上，放入特製的函中並將函置於家宅內，
+                            以禳除惡鬼的侵擾。</p>
+                        <p>
+                            <hi rend="bold">卷六《佛說灌頂塚墓因緣四方神呪經》</hi>：佛陀行將滅度，被問及他的葬禮當如何舉行，他的身舍利是何性質，以及如何保護佛教徒的墓冢和塔廟免遭褻瀆。
+                            該卷顯然源自東亞，因為它將佛教徒的墓葬與中國（這裡稱為震旦國）周邊種族的葬俗相比較，並且描述了如何將佛教徒的地獄理論與中國關於魂的概念相融合。
+                            經文末尾列舉了四方神王的名字，在此念誦它們是為了保護冢墓在末法時代免遭褻瀆。</p>
+                        <p>
+                            <hi rend="bold">卷七《佛說灌頂伏魔封印大神呪經》</hi>：在該卷中，佛陀教導帝釋天如何使用一種神印（<foreign xml:lang="sa">mudrā</foreign>），即刻有咒語的圓木章，
+                            以獲致諸良善守護神靈的救助。經文記述了一個有趣的治療儀式，治療者將印按在病人身體上，迫使致病的邪鬼退散。 <note>司馬虛<ref type="biblio" target="Strickmann2002">第132－140頁</ref>對此卷有詳盡的討論。
+                            </note>
+                        </p>
+                        <p>
+                            <hi rend="bold">卷八《佛說灌頂摩尼羅亶大神呪經》</hi>：
+                                該卷是另一部獨立流傳的經文《佛說摩尼羅亶經》的擴充版本。<note>《佛說摩尼羅亶經》T#1393, 21:
+                                    910b2－911a13。有關這一部佛經的研究，見司馬虛<ref type="biblio" target="Strickmann2002">第109－113頁</ref>。</note>
+                            在此佛經中，佛陀列舉了能夠佑助誦經者的諸生靈的名字：過去諸佛、八大菩薩、佛陀的大弟子如目犍連、諸龍王、諸大神將軍等等。佛陀隨後告訴阿難約二百個鬼名，在末法時，念誦其名者可獲其庇佑。
+                                經文還記述了一個獻祭食物安撫惡鬼的簡短儀式。<note>司馬虛對《灌頂經》的這一卷作了較為詳細的討論。同上，第113－119頁。</note>
+                        </p>
+                        <p>
+                            <hi rend="bold">卷九《佛說灌頂召五方龍王攝疫毒神呪經》</hi>：其時維耶離城（<foreign xml:lang="sa">Vaiśālī</foreign>）有一種致死的熱病肆虐，阿難向佛陀求助。
+                            佛陀告訴阿難，因為維耶離城的居民殺獵走獸，網捕魚鱉，諸動物發誓復仇，來世投生為惡鬼，使此中人民沾染熱疫；或化作海中毒蛟，吐毒氣霧，為害生民。
+                            佛陀為此難題出一方策：召五方大小龍王，令此惡毒勢力收斂氣焰，使該城不再受瘟疫之苦。</p>
+                        <p>
+                            <hi rend="bold">卷十《佛說灌頂梵天神策經》</hi>：
+                            印度神梵天擔心唯有佛教缺少為人決疑的具體方法。他得到佛陀許可，演說卜經一百偈頌，以用於占卜未來。
+                            這些偈頌卜策被置於絲囊之中，占卜時逐枚取出，直到待決之疑問獲得滿意的解答。
+                                    司馬虛在他對佛教和道教寺廟占卜所作的深入研究中指出，此經是已知最早的東亞佛教占卜文本。<note>見司馬虛<ref type="biblio" target="Strickmann2005">第57－75頁</ref>。有關占卜文本全新的綜合研究，見龐緯 <ref type="biblio" target="Banck1976"/> 和 <ref type="biblio" target="Banck1985"/>。
+                            </note>
+                        </p>
+                        <p>
+                            <hi rend="bold">卷十一《佛說灌頂隨願往生十方淨土經》</hi>：
+                            在佛陀將入涅槃前夕，他口述了使人得以往生淨土的頌禱儀式，並列舉了其他儀式，以幫助人減輕罪業，令人或其亡故的親屬投生到更好的地方。 </p>
+                        <p>
+                            <hi rend="bold">卷十二《佛說灌頂拔除過罪生死得度經》</hi>：這個文本是以藥師琉璃光菩薩為中心的佛經的最早版本，
+                                    對這位“藥師佛”的信仰崇拜後來興盛於中亞和東亞。<note>關於藥師琉璃光菩薩的形象，見<ref type="biblio" target="Birnbaum1979"/>。 該經的梵文抄本現存吉爾吉特（<foreign xml:lang="en">Gilgit</foreign>），見<ref type="biblio" target="Schopen1978"/>。</note> 經文描述了藥師佛所發的十二大願，隨後記述了替人消除病痛，避免橫死的頌禱儀式。</p>
+                        <p>以上提要說明，對於中古早期中國佛教徒的儀式生活感興趣的學者而言，這個經文集包含著極其豐富的材料。
+                            《灌頂經》描述了侵擾生民（比丘、比丘尼和居士）的惡鬼，以及聚集於特定地點（墓地、家宅）的邪靈。經文提供了保佑人平安的咒語，通常由忠誠的神靈或其統帥的名字構成，
+                            他們召集人界之外的力量抵禦惡鬼的進犯。</p>
+                        <p>經文還交代了如何製作驅除邪魔的法印，提供了最早的佛教占卜偈頌，告訴我們中古早期中國的佛教組織如何通過儀式處理人類普遍的疾病和死亡的問題。
+                            最後幾卷主要關注護佑人免於橫死，以及確保垂死的父母和其他親人得到好的果報和來生的方法。這在當時是一個特別迫切的需求，
+                            因為在地獄中受苦的親人們不得安息，他們經常返回人間，在家中出沒，給生者帶來疾病和不幸。人們或許會認為《灌頂經》對宗教史學家的價值
+                            就在於它清楚地表達了中古早期中國社會底層的憂慮。經文不僅極盡能事地渲染了一個惡鬼的世界，還列出了佛教機構所提供的一整套服務，以與這些憂懼的來源作鬥爭。</p>
+                    </div>
+                </div>
+                <div>
+                    <head>《灌頂經》的流佈</head>
+                    <p>從流傳之廣、傳播媒介之多樣來看，我們知道《灌頂經》對中國社會有著深入的影響。該經見於最早的佛經目錄和經藏。它被刊刻於洞窟壁上和房山雲居寺的石經板上。
+                                <note>房山石經包括這部經文集的幾個版本。一個卷十二的本子刻於開元十年（722），見《房山石經》<ref type="biblio" target="FS_SJ2000">3: 2</ref>；一個卷十一的本子刻於大和五年（831），見《房山石經》<ref type="biblio" target="FS_SJ2000">3:
+                                387－388</ref>；一部完整的十二卷本刻於元祐三年（1088），見《房山石經》<ref type="biblio" target="FS_SJ2000">10: 285－306</ref>。</note>
+                                不少人為該經作過註，可惜已佚失。《灌頂經》的抄本流傳於整個東亞，見諸敦煌藏經洞與日本的寺廟。<note>見司馬虛<ref type="biblio" target="Strickmann1990">第110－111頁，註17
+                                </ref>。有關敦煌寫本中《灌頂經》的各種不同版本，見《敦煌遺書總目索引新編》<ref type="biblio" target="DH_yishuzongmu2000">第68和152頁</ref>。</note>
+                        但有必要指出，《灌頂經》是編纂而成的，人們往往出資刊刻或繕寫十二部佛經之中的某一種。</p>
+                </div>
+                <div>
+                    <head>安岳臥佛院的經文</head>
+                    <p>倘若僅僅以《大正新修大藏經》本《灌頂經》（此本出自1236年至1251年重刻《高麗藏》再雕本）為參考，<note>有關佛教雕版《大藏經》及其源流的精要概覽，見左冠明<ref type="biblio" target="Zacchetti2005">第92－121頁</ref>。</note>可能會認為臥佛院的刻經是反常的，
+                        但看來《高麗藏》再雕本的編者對這個本子作過重大改動，或者他們參考了一個足本，而此本迥異於唐初諸本。</p>
+                    <p>臥佛院<hi rend="bold">33</hi>號窟經文的異讀與《大正藏》校定的宋、元、明佛經刻本大致相符，也同房山石經的早期版本一致。
+                        大多數差異與內容本質無關，常見的不同只是一些異體字，如“瑠”（《高麗藏》再雕本）作“琉”（臥佛院）。《高麗藏》再雕本還會增刪字符，
+                            使經文讀起來更符合四言韻文的形式，這種形式普遍用於中古中國的佛經。<note>例如“應墮三惡道”五字在《高麗藏》再雕本中縮減為“應墮惡道”四字，
+                            “不為邪鬼所得便”七字則在《高麗藏》再雕本為“不為邪鬼之所得便”八字，見T#1331, 21: 529c27和534b25。</note>
+                            換言之，<hi rend="italic">
+                            <foreign xml:lang="en">lectio difficilior
+                                potior</foreign>
+                        </hi>（彌難彌舊）這一概念並不通行於中國文獻學，
+                            在許多情況下可能成立。<note>另一個“彌難彌舊”的例子是，臥佛院“婆羅門沙門”這一短語在《高麗藏》再雕本中調整詞序為更常見的“沙門婆羅門”，見《灌頂經》T#1331,
+                            21: 530c3。</note>基於此，有理由認為臥佛院的版本早於《高麗藏》再雕本所收的本子。 </p>
+                    <p>在安岳臥佛院，僅於<hi rend="bold">33</hi>號窟的<foreign xml:lang="en">d</foreign>壁和<foreign xml:lang="en">e</foreign>壁的起始部分刊刻了十二卷中的兩卷。先刻的是第十二卷，這卷經文以藥師琉璃光菩薩為中心。
+                                次為第十一卷，內容是關於往生淨土。然而，經卷號碼似乎未被刊刻。<note>見本卷第<ptr type="infra" target="SectionATextMarker_ZH"/>頁，“佛經標識”。</note>
+                    </p>
+                    <div>
+                        <head>卷十二提要</head>
+                        <p>《佛說灌頂拔除過罪生死得度經》是東亞已知最早的稱頌藥師琉璃光菩薩的經文。對這位菩薩的信仰遍及南亞和東亞， 從吉爾吉特（<foreign xml:lang="en">Gilgit</foreign>）至日本京都，尤其在東亞，關於藥師佛的文獻和藝術史資料極為豐富。</p>
+                        <p>儘管《藥師經》後來的諸譯本與之略有差異，<note>關於此經各漢文譯本和概述，見<ref type="biblio" target="Birnbaum1979"/>。</note>但其基本結構和觀念在《灌頂經》卷十二已經大體確立。
+                            經文記述了藥師菩薩所發十二大願，他要救治眾生，助其度脫牢獄、窮困和其他形式的苦難。
+                            在描述藥師的大願之後，經文繼而列出了藥師信仰的基本實踐：念誦藥師佛之名所得的功德，如何供養他的經典和形像，
+                            以及新穎的儀式活動的細節，包括特殊的燈飾和一個新的儀式用品，名為續命幡。這種新儀式不僅能防止九種橫死，
+                            而且令人在死後閻羅王閱名籍審判之時能投生得更好。經文結束處列出護佑供養者的十二位神王之名，並給出了一條禳除厄難的咒語。</p>
+                    </div>
+                    <div>
+                        <head>卷十一提要</head>
+                        <p>《佛說灌頂隨願往生十方淨土經》開篇寫佛陀坐於娑羅雙樹下，將入涅槃。經文先描述十方佛及其相應的淨土。
+                            預料到阿彌陀佛的信徒會有所質疑，該經強調儘管阿彌陀佛的淨土是使人皈依佛教的有效權宜手段，但其實各個佛教淨土並無差別。
+                            經文繼而記述如何確保往生淨土，方法是焚香、燃燈、於塔上立旌旗、懸幡，以及誦經。</p>
+                        <p>雖然這一開始看似標準的大乘敘事，鼓勵虔誠的信徒從事寺廟的儀式服務，
+                            但經文轉而描述了人們可以利用儀式服務為自己以及健在或故去的親屬祈福的各種方式。舉行儀式和懺悔個人的罪過對於本人顯然是有效的，
+                            但他還可以替逝者悔罪。 假如某人想為生前不信佛的死者舉行儀式，經文中將這個儀式的功德定為正常的七分之一。這部經告訴人們，
+                            使非佛教徒死者免入地獄的最佳方法是將死者埋於一處好地產，並將此地捐獻給佛教團體。</p>
+                        <p>在傳統的中國家庭中，孝子會為過世的父母舉行儀式。然而，這個佛教文本引入了一個有趣的轉變：它鼓勵佛教徒在死前為自己舉行為期二十一天的儀式
+                            以確保順利投生至有福之地。這個文本在此說明中國宗教文化中顯然有過的一個根本的憂慮：我的孩子在我死後會忠實地履行其禮儀義務嗎？
+                            《灌頂經》卷十一給佛教徒提供了一條途徑，讓他們將來生掌握在自己手中。</p>
+                        <p>經文結尾講述了一則軼事，以顯示在實踐中如何運用儀式上的建議。一位名為那舍的婆羅門，其父母慳吝，不願供養佛教僧侶。
+                            他們死後，那舍為之舉行《灌頂經》的儀式。那舍後來身患重病，在病痛中神遊地獄，驚訝地發現他的父母在那裡受苦，而他已虔誠地舉行了儀式。
+                            那舍問佛陀，為何他的父母依舊受苦，佛告訴他，其父母罪孽深重，唯一的解救辦法是替他們舉辦一個懺悔儀式。
+                            經文結尾處寫了一則咒語，聞說者將隨願往生，又列出了為確保修集此經無量功德須行的十二事。</p>
+                    </div>
+                    <div>
+                        <head>《灌頂經》在安岳臥佛院的功能</head>
+                        <p>為什麽《灌頂經》卷十二和卷十一刊刻於安岳臥佛院？又為何以這種順序刊刻？首先應該強調的是，很難在這些文本上強加任何“順序”的概念。
+                            有許多《藥師經》版本和關於淨土的文本獨立流傳，它們的模件性和可以獨立於《灌頂經》經文集主體的特徵表明，
+                            中國佛教徒習慣於在他們認為合適的地方獨立地使用這些文本。由於《灌頂經》的章節出現過獨立流傳的先例，或許在探究選擇和排序問題時，
+                            專注於經文的內容本身是更有成效的方法。關於何為在安岳以這個順序使用這些文本的問題，在此有兩個假設。</p>
+                        <p>首先，可以猜想敘事本身的時間順序對供養人有所影響。卷十二中文殊師利在維耶離音樂樹下向佛提問。卷十一中則是佛陀休憩於娑羅雙樹下，行將滅度。
+                            在臥佛院，一尊巨大的臥佛成為中心，那麽以佛涅槃時所說經文為結尾的刊刻順序或許並不令人驚訝。</p>
+                        <p>其次，可以從觀者的視角設想，鑿刻於臥佛院的經文表達了實踐和功能上的邏輯遞進。在卷十二中，人們得知了藥師的十二大願。
+                            藥師救助眾生使之免於橫死。換言之，他給予人們繼續活著的力量。此外，他還使人擺脫日常生活中可能遭遇的刑罰與困苦。
+                            人所遭受的疾病、饑荒，以及國家或盜賊所強加的迫害都因藥師的悲願而得拔除。人們瞭解了確保幸福與安寧的日常儀式。</p>
+                        <p>而在卷十一中，人們看到通過有效的儀式活動消除畢生惡業的各種方法，
+                            信徒瞭解到如何在自己臨死的幾周前舉行懺悔儀式，修集功德，以及如何替剛過世的亡者擧行這些儀式。
+                            這麼做的目的與其說是為了確保現世更加幸福，毋寧說是為了保證來世不投生作餓鬼或在地獄中受苦。</p>
+                        <p>兩卷皆強調為了得到生與來世的特定福祉，需要舉行特定的儀式。
+                            更重要的是，這些儀式實踐會使得虔誠的信眾與安岳的佛教寺廟機構之間產生經濟往來。粗略而言，
+                            可以認為這些經文是寺廟機構所提供服務的廣告，幫人袪除疾病或為逝者做功德。由於在兩種情況下都需要誦讀經文，
+                            我們不禁好奇安岳的僧侶們是否可能為在世或已故的主顧踐行《灌頂經》中的儀式。《灌頂經》的刊刻是否出自一個病人的虔誠供奉，
+                                或者一個大限將至的富有施主，抑或是憂心忡忡的子女害怕亡故親屬遭到因果報應？由於<hi rend="bold">33</hi>號窟沒有供養人題記， 我們無從知曉。但可以肯定，刊刻於臥佛院壁面上的《灌頂經》說的是普通中國佛教信眾心中的根本問題：
+                                疾病和死亡，以及在因果報應和投生問題上不可避免的憂慮。<anchor xml:id="RRO_CS_Ende_zh"/>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">Scrolls 12 and 11 of the <hi rend="italic">Consecration
+                        Sutra</hi>
+                </head>
+                <head type="author">Ryan Richard Overbey</head>
+                <p>
+                    <anchor xml:id="RRO_CS_Anfang"/>The <title>
+                        <hi rend="italic">Consecration
+                            Sutra</hi> (<hi rend="italic">Guanding jing </hi>
+                        <foreign xml:lang="zh">灌頂經</foreign>
+                    </title>)<note>T#1331, 21: 495a2–536b6.</note> is an
+                    anthology of twelve distinct Chinese Buddhist sutras compiled in the fifth
+                    century. The sutras in this collection are overwhelmingly focused on rituals for
+                    protection, healing, and the production of merit for the living and the dead.
+                    The length and narrative detail of this <hi rend="nh">ritual</hi> anthology
+                    makes the <title>
+                        <hi rend="italic">Consecration Sutra</hi>
+                    </title> a fascinating
+                    resource for understanding the anxieties, desires, and ritual practices of
+                    Buddhists in early medieval China. Two of the twelve sutras are carved on the
+                    walls of cave <hi rend="bold">33</hi> at the Grove of the Reclining Buddha.
+                    Before exploring these two sutras in detail, I shall begin with a brief general
+                    overview of the text.</p>
+                <div>
+                    <head>Date and Authorship</head>
+                    <p>The <title>
+                            <hi rend="italic">Record of the Three Jewels throughout Successive
+                                Generations</hi> (<hi rend="italic">Lidai sanbao ji</hi>
+                            <foreign xml:lang="zh">歷代三寶紀</foreign>
+                        </title>, completed 597) attributes a
+                                <title>
+                            <hi rend="italic">Consecration Sutra</hi>
+                        </title> in nine
+                        scrolls to <foreign xml:lang="sa">Śrīmitra</foreign> (Boshilimiduoluo
+                            <foreign xml:lang="zh">帛尸梨蜜多羅</foreign>), an Indian monk of the early
+                        fourth century, celebrated in the Jin <foreign xml:lang="zh">晉</foreign>
+                        (265–420) court for his ability to participate in Pure Conversation (<hi rend="italic">qingtan</hi>
+                        <foreign xml:lang="zh">清談</foreign>) and his
+                        incantations of Buddhist spells.<note>T#2034, 49: 69a10–23.</note> This
+                        attribution appears to be incorrect; modern scholars agree that the
+                        compilation of the <title>
+                            <hi rend="italic">Consecration Sutra</hi>
+                        </title>
+                        in its current, twelve-scroll form should be credited to a certain monk,
+                        Huijian <foreign xml:lang="zh">慧簡</foreign> (mid-5th century), with a <hi rend="italic">terminus post quem</hi> of 457. Evidence supporting this
+                        view may be found in the <title>
+                            <hi rend="italic">Compilation of Notes on
+                                the Issuing of the Tripitaka</hi> (<hi rend="italic">Chu sanzang
+                                jiji</hi>
+                            <foreign xml:lang="zh">出三藏記集</foreign>
+                        </title>), a catalog
+                        compiled by Sengyou <foreign xml:lang="zh">僧祐</foreign> (445–518) in the
+                        early sixth century. This catalog contains the earliest mention of the
+                                <title>
+                            <hi rend="italic">Consecration Sutra</hi>
+                        </title>. Sengyou
+                        claims that the anthology should be divided into two parts. The first nine
+                        scrolls, of unknown authorship, formed the core of the anthology. The final
+                        three scrolls were added to the collection in subsequent
+                            redactions.<note>T#2145, 55: 31a24–b8.</note> While the first eleven
+                        scrolls are recorded as authentic Indian texts with unknown translators,
+                        Sengyou notes that the final scroll, the sutra praising the Medicine Master
+                        Berylline Radiance Bodhisattva, was a Chinese composition by the monk
+                        Huijian. According to Seng­you, Huijian copied the style of authentic sutras
+                        in order to produce a new sutra, and, on account of the rituals for
+                        extending life in this new composition, the text spread throughout the
+                            world.<note>T#2145, 55: 39a21–23.</note> Since Sengyou attributes the
+                        apocryphal twelfth scroll to Huijian, modern scholars claim that the entire
+                                <title>
+                            <hi rend="italic">Consecration Sutra</hi>
+                        </title> anthology
+                        in its current form may be a compilation by Huijian.<note>Sengyou’s argument
+                            that Huijian authored the twelfth scroll and combined it with older
+                            material may be strengthened by the fact that all the sutras in the
+                            anthology translate the opening phrase “[I] have heard thus” with the
+                            more archaic <hi rend="italic">wen rushi </hi>
+                            <foreign xml:lang="zh">聞如是</foreign>. This rendering was later supplanted by <hi rend="italic">rushi wo wen </hi>
+                            <foreign xml:lang="zh">如是我聞</foreign>, “thus I have heard”, after the late fourth and
+                            early fifth century translations of Zhu Fonian<foreign xml:lang="zh">
+                                竺佛念</foreign> and <foreign xml:lang="sa">Kumārajīva</foreign> (<ref type="biblio" target="Funayama2007"> 243–244</ref>). It is possible,
+                            then, that some of the material in the anthology could be dated on the
+                            basis of translation style to the fourth century. </note>
+                    </p>
+                    <p>Michel Strickmann has made this case most forcefully,<note>See <ref type="biblio" target="Strickmann1990"/>, the most comprehensive
+                            Western-language work to date on the <title>
+                                <hi rend="italic">Consecration Sutra</hi>
+                            </title>.</note> arguing that the
+                        collection not only fits well within a fifth-century Chinese Buddhist
+                        context, but also that common motifs and concerns are repeated throughout
+                        the twelve sutras of the <hi rend="nh">collection</hi>. Strickmann believed
+                        that the compilation was not haphazard; rather it was “constructed on a
+                        clear plan and had a unifying principle of order.”<note>
+                            <ref type="biblio" target="Strickmann1990">84</ref>.</note>
+                    </p>
+                </div>
+                <div>
+                    <head>Outline of the <hi rend="italic">Consecration Sutra</hi>
+                    </head>
+                    <p>This anthology of twelve sutras is not easily summarized. While common themes
+                        and motifs recur throughout, each of the twelve sutras can function as an
+                        autonomous text. Below is a list of the twelve, with a brief description of
+                        their contents.</p>
+                    <div>
+                        <p>
+                            <hi rend="bold">Scroll 1</hi>: <title>
+                                <hi rend="italic">Consecration
+                                    Sutra Spoken by the Buddha Concerning the Spell of the 72,000
+                                    Divine Kings who Protect <foreign xml:lang="sa">Bhikṣus</foreign>
+                                </hi> (<hi rend="italic">Fo shuo guanding
+                                    qiwan erqian shenwang hu biqiu zhou jing</hi>
+                                <foreign xml:lang="zh">佛說灌頂七萬二千神王護比丘呪經</foreign>
+                            </title>)</p>
+                        <p>In this scroll, the Buddha gives the names of various divine kings who
+                            can marshal their armies to protect Buddhist monks from danger. The text
+                            prescribes a ritual of royal consecration, which engenders an army of
+                            72,000 spirits surrounding the monk, all eager to protect him from
+                            poison, from vicious wild animals, and other threats.</p>
+                        <p>
+                            <hi rend="bold">Scroll 2</hi>: <title>
+                                <hi rend="italic">Consecration
+                                    Sutra Spoken by the Buddha Concerning the 12,000 Divine Kings
+                                    who <hi rend="nh">Protect </hi>
+                                    <foreign xml:lang="sa">Bhikṣuṇīs</foreign>
+                                </hi> (<hi rend="italic">Fo shuo
+                                    guanding shierwan shenwang hu biqiuni jing</hi>
+                                <foreign xml:lang="zh">佛說灌頂十二萬神王護比丘尼經</foreign>
+                            </title>)</p>
+                        <p>Next, the Buddha offers a series of spirit names to protect a nun who was
+                            disturbed by demons during her meditation. Interestingly, not all of the
+                            names are of divine kings; some are of divine queens (<hi rend="italic">shenwangnü </hi>
+                            <foreign xml:lang="zh">神王女</foreign>), who protect
+                            nuns with their spirit armies.</p>
+                        <p>
+                            <hi rend="bold">Scroll 3</hi>: <title>
+                                <hi rend="italic">Consecration
+                                    Sutra Spoken by the Buddha Concerning the Spells of the Three
+                                    Refuges and Five Precepts Worn to Protect the Body</hi> (<hi rend="italic">Fo shuo guanding sangui wujie daipei hushen zhou
+                                    jing </hi>
+                                <foreign xml:lang="zh">佛說灌頂三歸五戒帶佩護身呪經</foreign>
+                            </title>)</p>
+                        <p>In this scroll, the Buddha recommends that <hi rend="nh">disciples</hi>
+                            who recite the Three Refuges should wear the names of divine kings on
+                            their bodies to protect themselves from danger. In addition, each of the
+                            five precepts grants the initiate a retinue of five spirits, who gather
+                            around his body and protect him. The text again recommends that the
+                            disciples should wear the names of these protective spirits somewhere on
+                            their physical person. Breaking any of the five precepts causes their
+                            corresponding guardian angels to flee, which in turn gives the demonic
+                            horde a chance to break through the Buddhist’s defenses to infect the
+                            body with disease or misfortune.</p>
+                        <p>
+                            <hi rend="bold">Scroll 4</hi>: <title>
+                                <hi rend="italic">Consecration
+                                    Sutra Spoken by the Buddha Concerning the Hundred Binding Spells
+                                    of the Divine Kings that Protect the Body</hi> (<hi rend="italic">Fo shuo guan­ding baijie shenwang hushen zhou
+                                    jing</hi>
+                                <foreign xml:lang="zh">佛說灌頂百結神王護身呪經</foreign>
+                            </title>)</p>
+                        <p>The Buddha gives more lists of spirit names to be worn on the body to
+                            protect the wearer in warfare, to secure good childbirth, cure poison,
+                            and so on.</p>
+                        <p>
+                            <hi rend="bold">Scroll 5</hi>: <title>
+                                <hi rend="italic">Consecration
+                                    Sutra Spoken by the Buddha Concerning the Enchantment of the
+                                    Home and Divine Kings who Guard One’s Surroundings </hi>(<hi rend="italic">Fo shuo guanding zhou gongzhai shenwang shouzhen
+                                    zuoyou jing</hi>
+                                <foreign xml:lang="zh">佛說灌頂呪宮宅神王守鎮左右經</foreign>
+                            </title>)</p>
+                        <p>This scroll opens with a dramatic episode of demonic invasion, in which
+                            an entire village is infested with demons and disaster ensues. The
+                            brahmins of the village decide to attempt an animal sacrifice to placate
+                            the gods, but the Buddha’s disciple, <foreign xml:lang="sa">Maudgalyāyana</foreign>, intervenes, persuading the villagers not
+                            senselessly to kill living beings. The Buddha appears and lists names of
+                            spirits of the four cardinal directions and of the center who can
+                            protect people from disease and danger. The text recommends that these
+                            names be inscribed on paper and placed in a special ornamented box
+                            inside the home to ward off demonic infestation.</p>
+                        <p>
+                            <hi rend="bold">Scroll 6</hi>: <title>
+                                <hi rend="italic">Consecration
+                                    Sutra Spoken by the Buddha Concerning the Divine Spells of the
+                                    Four Directions in the Causes and Conditions of Tombs</hi> (<hi rend="italic">Fo shuo guanding zhongmu yinyuan sifang shen­zhou
+                                    jing</hi>
+                                <foreign xml:lang="zh">佛說灌頂塚墓因緣四方神呪經</foreign>
+                            </title>)</p>
+                        <p>The Buddha, about to enter <foreign xml:lang="sa">
+                                <hi rend="italic">parinirvāṇa</hi>
+                            </foreign>, is asked about the rites for his
+                            burial, about the nature of his bodily relics, and about the ways to
+                            protect Buddhist tombs and shrines from desecration. This scroll is
+                            obviously of East Asian origin, as it contrasts Buddhist burials with
+                            the burial customs of tribes on the periphery of China (called here
+                            Zhendan Guo <foreign xml:lang="zh">震旦國</foreign>), and it describes how
+                            to integrate Buddhist theories of hell with the Chinese concept of the
+                                <hi rend="italic">hun</hi>
+                            <foreign xml:lang="zh">魂</foreign>, soul.
+                            The text closes with the names of the divine kings of the four cardinal
+                            directions, invoked here to protect tombs from desecration in the
+                            apocalyptic final age of the Dharma.</p>
+                        <p>
+                            <hi rend="bold">Scroll 7</hi>: <title>
+                                <hi rend="italic">Consecration
+                                    Sutra Spoken by the Buddha Concerning the Seals and Great Divine
+                                    Spells that Subdue Demons</hi> (<hi rend="italic">Fo shuo
+                                    guanding fu mo feng­yin da shenzhou jing </hi>
+                                <foreign xml:lang="zh">佛說灌頂伏魔封印大神呪經</foreign>
+                            </title>)</p>
+                        <p>In this scroll, the Buddha teaches Indra how to use a Divine Seal
+                                (<foreign xml:lang="sa">
+                                <hi rend="italic">mudrā</hi>
+                            </foreign>)—a
+                            round wooden token carved with magical syllables—to attract the aid of
+                            benevolent guardian spirits. The text features an interesting ritual of
+                            healing, in which the healer presses the seal against the body of the
+                            sick person, causing demons of infection to flee.<note>See <ref type="biblio" target="Strickmann2002"> 132–140</ref>, for a
+                                detailed discussion of this scroll.</note>
+                        </p>
+                        <p>
+                            <hi rend="bold">Scroll 8</hi>: <title>
+                                <hi rend="italic">Consecration
+                                    Sutra Spoken by the Buddha Concerning the Great Divine Spell of
+                                        <foreign xml:lang="sa">Maṇiratna</foreign>
+                                </hi> (<hi rend="italic">Fo shuo guanding Moniluodan da shen­zhou
+                                    jing</hi>
+                                <foreign xml:lang="zh">佛說灌頂摩尼羅亶大神呪經</foreign>
+                            </title>)</p>
+                        <p>This is an expanded version of another independently circulating text,
+                            the <hi rend="italic">True Sutra of the <foreign xml:lang="sa">Maṇiratna</foreign> Spoken by the Buddha</hi> (<hi rend="italic">Fo shuo Moniluo dan jing</hi>
+                            <foreign xml:lang="zh">佛說摩尼羅亶經</foreign>).<note>T#1393, 21: 910b2–911a13. On this text see
+                                    <ref type="biblio" target="Strickmann2002">
+                                109–113</ref>.</note> In this text, the Buddha lists the names of
+                            various beings who can assist the reciter: previous Buddhas, eight great
+                            bodhisattvas, great disciples of the Buddha, such as <foreign xml:lang="sa">Maudgalyāyana</foreign>, Naga kings, great divine
+                            generals (<hi rend="italic">da shenjiangjun</hi>
+                            <foreign xml:lang="zh">大神將軍</foreign>), and so on. The Buddha then gives to his disciple
+                                <foreign xml:lang="sa">Ānanda</foreign> a list of nearly two hundred
+                            demons, which can be summoned to protect the reciter in the apocalyptic
+                            final age of the Dharma. The text contains a short ritual for
+                            propitiating these demons with offerings of food.<note>This scroll of
+                                the <title>
+                                    <hi rend="italic">Consecration Sutra</hi>
+                                </title> is
+                                discussed in some detail by <ref type="biblio" target="Strickmann2002">113–119</ref>.</note>
+                        </p>
+                        <p>
+                            <hi rend="bold">Scroll 9</hi>: <title>
+                                <hi rend="italic">Consecration
+                                    Sutra Spoken by the Buddha Concerning the Divine Spells which
+                                    Summon the Dragon Kings of the Five Directions who Quell Plague
+                                    and Poison</hi> (<hi rend="italic">Fo shuo guanding zhao wufang
+                                    longwang she yidu shenzhou jing</hi>
+                                <foreign xml:lang="zh">佛說灌頂召五方龍王攝疫毒神呪經</foreign>
+                            </title>)</p>
+                        <p>When the town of <foreign xml:lang="sa">Vaiśālī</foreign> is overrun with
+                            a deadly fever epidemic, <foreign xml:lang="sa">Ānanda</foreign> asks
+                            the Buddha for help. The Buddha tells <foreign xml:lang="sa">Ānanda</foreign> that since the people of <foreign xml:lang="sa">Vaiśālī</foreign> hunt animals on land and take fish from water,
+                            the creatures vow to take revenge by being reborn as demons, who infect
+                            the populace with fever, or as poisonous sea beasts, who spew out
+                            poisonous vapors to harm human beings. The Buddha offers a solution to
+                            this problem: summoning the major and minor Dragon Kings of the five
+                            directions, who will pacify these malevolent forces and rid the town of
+                            the plague that afflicts them.</p>
+                        <p>
+                            <hi rend="bold">Scroll 10</hi>: <title>
+                                <hi rend="italic">Consecration
+                                    Sutra Spoken by the Buddha Concerning the Divine Oracle of
+                                        <foreign xml:lang="sa">Brahmā</foreign>
+                                </hi> (<hi rend="italic">Fo shuo guanding Fantian shence jing</hi>
+                                <foreign xml:lang="zh">佛說灌頂梵天神策經</foreign>
+                            </title>)</p>
+                        <p>The Indian god <foreign xml:lang="sa">Brahmā</foreign> is alarmed that
+                            only the Buddhist religion has no specific method for people to resolve
+                            their doubts. He secures permission from the Buddha to utter 100
+                            oracular verses that may be consulted to divine the future. These
+                            oracular verses, placed into a silk pouch, are drawn out one by one
+                            until the question at stake is satisfactorily answered. Strickmann, in
+                            his extensive study of Buddhist and Daoist temple oracles, noted that
+                            this is the earliest known Buddhist oracle text in East Asia.<note>See
+                                    <ref type="biblio" target="Strickmann2005">57–75</ref>. For a
+                                groundbreaking and comprehensive study of oracle texts, see <ref type="biblio" target="Banck1976"/> and <ref type="biblio" target="Banck1985"/>.</note>
+                        </p>
+                        <p>
+                            <hi rend="bold">Scroll 11</hi>: The <title>
+                                <hi rend="italic">Consecration Sutra Spoken by the Buddha Concerning Rebirth in the Pure Lands of the Ten Directions According to One’s Wish</hi> (<hi rend="italic">Fo shuo guanding suiyuan wangsheng shifang jingtu
+                                    jing</hi>
+                                <foreign xml:lang="zh">佛說灌頂隨願往生十方淨土經</foreign>
+                            </title>)</p>
+                        <p>On the eve of his <hi rend="italic">
+                                <foreign xml:lang="sa">parinirvāṇa</foreign>
+                            </hi>, the Buddha describes devotional
+                            rituals that will ensure rebirth in one of the Pure Lands and lists
+                            additional rituals to reduce the impact of sin and secure an improved
+                            rebirth for oneself or one’s deceased relatives.</p>
+                        <p>
+                            <hi rend="bold">Scroll 12</hi>: The <title>
+                                <hi rend="italic">Consecration
+                                    Sutra Spoken by the Buddha that Rescues from Sin and Enables
+                                    Salvation from Birth and Death</hi> (<hi rend="italic">Fo shuo
+                                    guanding bachu guozui shengsi dedu jing</hi>
+                                <foreign xml:lang="zh">佛說灌頂拔除過罪生死得度經</foreign>
+                            </title>)</p>
+                        <p>This text is the earliest version of the scripture of the Medicine Master
+                            Berylline Radiance Bodhisattva, the so-called “Healing Buddha”, whose
+                            cult would, in time, flourish in Central and East Asia.<note>On the
+                                figure of the Medicine Master Berylline Radiance Bodhisattva, see
+                                    <ref type="biblio" target="Birnbaum1979"/>. Sanskrit manuscripts
+                                of this sutra exist at Gilgit, on which see <ref type="biblio" target="Schopen1978"/>.</note> After listing the twelve vows
+                            made by the Medicine Lord, the text describes devotional rituals that
+                            secure healing and prevent untimely death.</p>
+                        <p>One can glean from the above outline that this anthology contains an
+                            embarrassment of riches for scholars interested in the ritual life of
+                            Buddhists in early medieval China. The <title>
+                                <hi rend="italic">Consecration Sutra</hi>
+                            </title> describes the demons who
+                            afflict people (monks, nuns, and lay people), as well as demons who
+                            congregate in specific places (graveyards, the home). The text offers
+                            protective spells, often consisting of the names of loyal spirits or
+                            their leaders, which marshal otherworldly forces to defend against
+                            demonic infestation.</p>
+                        <p>The text also gives instruction in magical seals that ward off evil,
+                            provides the earliest example of Buddhist oracular verse, and tells us
+                            how Buddhist institutions in early medieval China ritually approached
+                            the universal human problems of illness and death. The overarching
+                            concern in the final chapters is to secure protection from untimely
+                            death and to secure good karma and rebirth on a higher level for one’s
+                            dying parents and other relatives. This was a particularly pressing
+                            concern, as relatives suffering in hell did not go quietly into that
+                            good night; they often came back to haunt the family and afflict the
+                            living with sickness or misfortune. One might argue that the value of
+                            the <title>
+                                <hi rend="italic">Consecration Sutra</hi>
+                            </title> for
+                            historians of religion lies in its clear expression of the anxieties at
+                            the root of Chinese society in the early medieval period. Not only does
+                            the text describe the demonic world in all its riotous profusion; it
+                            provides a catalog of services offered by Buddhist institutions to
+                            combat these sources of anxiety.</p>
+                    </div>
+                </div>
+                <div>
+                    <head>Circulation and Reception</head>
+                    <p>One can infer from its wide distribution in a variety of media that the
+                                <title>
+                            <hi rend="italic">Consecration Sutra</hi>
+                        </title> had a
+                        profound impact on Chinese society. The text is found in the earliest
+                        Buddhist catalogs and canons. It was carved on cave walls, and into the
+                        stone slabs of Cloud Dwelling Monastery (Yunju Si <foreign xml:lang="zh">雲居寺</foreign>) at Fangshan <foreign xml:lang="zh">房山</foreign>.<note>The Fangshan stone sutras contain several carvings
+                            from this anthology. See Fangshan <foreign xml:lang="zh">房山</foreign>
+                            no. 0088, <ref type="biblio" target="FS_SJ2000">3: 2</ref> for a carving
+                            of scroll 12 executed in 722; Fangshan <foreign xml:lang="zh">房山</foreign> no. 0130, <ref type="biblio" target="FS_SJ2000">3:
+                                387–388</ref> for a carving of scroll 11 dating to 831; and Fangshan
+                                <foreign xml:lang="zh">房山</foreign> no. 0430, <ref type="biblio" target="FS_SJ2000">10: 285–306</ref> for a complete carving of all
+                            twelve scrolls dating to 1088.</note> Several commentaries were
+                        compiled, now unfortunately lost. Manuscripts of the <title>
+                            <hi rend="italic">Consecration Sutra</hi>
+                        </title> circulated throughout
+                        East Asia, from the caves of Dunhuang <foreign xml:lang="zh">敦煌</foreign> to
+                        the temples of Japan.<note>See <ref type="biblio" target="Strickmann1990">110–111, note 17</ref>. For various versions of the <hi rend="italic">Consecration Sutra</hi> manuscripts in the Dunhuang
+                            archives, see <ref type="biblio" target="DH_yishuzongmu2000">index, 68,
+                                152</ref>.</note> It is important to note, however, that the
+                                <title>
+                            <hi rend="italic">Consecration Sutra</hi>
+                        </title> was
+                        composite in nature; often people would sponsor a carving or manuscript copy
+                        of only one of the twelve sutras in the anthology.</p>
+                </div>
+                <div>
+                    <head>The Text at the Grove of the Reclining Buddha</head>
+                    <p>Were we to examine only the text of the <hi rend="italic">Consecration
+                            Sutra</hi> found in the <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō shinshū daizōkyō </foreign>
+                            </hi>
+                        </title>
+                        <foreign xml:lang="zh">大正新修大藏經</foreign> (a text based in turn on the Second
+                        Goryeo Canon, carved on wood blocks in the years
+                            1236–1251),<note><!--ref type="biblio" target="TripitakaKoreana">19: 575–635</ref-->For
+                            a useful overview of the Buddhist printed canons and their development,
+                            see <ref type="biblio" target="Zacchetti2005">92–121</ref>.</note> we
+                        would think that the carving at the Grove of the Reclining Buddha is
+                        anomalous. But it seems that editors of the Second Goryeo edition intervened
+                        heavily in this text, or else were looking at a root text very different
+                        from the ones established by the early Tang dynasty.</p>
+                    <p>The readings of the characters at the Grove of the Reclining Buddha largely
+                        agree with the Song, Yuan, and Ming dynasty blockprint editions of the
+                        Buddhist canon collated in the <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi>
+                        </title>. They also agree
+                        with the early carvings in the collection of stone sutras at Fangshan. Most
+                        of the variants are not substantive; we often encounter simple character
+                        variants, such as <hi rend="italic">liu </hi>
+                        <foreign xml:lang="zh">瑠</foreign> (Second Goryeo edition) for <hi rend="italic">liu
+                            </hi>
+                        <foreign xml:lang="zh">琉</foreign> (Wofoyuan). The Second Goryeo
+                        edition also adds or subtracts characters to make the text read more
+                        comfortably in a tetrasyllabic rhythm found in most medieval Chinese
+                        Buddhist sutras.<note>For example, the five-character phrase <hi rend="italic">ying duo san edao </hi>
+                            <foreign xml:lang="zh">應墮三惡道</foreign> is reduced in the Second Goryeo edition to the
+                            four-characters <hi rend="italic">ying duo edao </hi>
+                            <foreign xml:lang="zh">應墮惡道</foreign>; the seven-character phrase <hi rend="italic">bu wei xiegui suo de bian </hi>
+                            <foreign xml:lang="zh">不為邪鬼所得便</foreign>, as carved at the Grove of the Reclining Buddha,
+                            appears as eight characters <hi rend="italic">bu wei xiegui zhi suo de
+                                bian </hi>
+                            <foreign xml:lang="zh">不為邪鬼之所得便</foreign> in the Second
+                            Goryeo edition. See T#1331, 21: 529c27 and 534b25.</note> In other
+                        words, the concept of <hi rend="italic">lectio difficilior potior</hi>,
+                        although not a universal rule of Chinese philology, probably does hold in
+                        many of these cases.<note>Another possible example of <hi rend="italic">lectio difficilior potior</hi> is the phrase <hi rend="italic">poluomen shamen </hi>
+                            <foreign xml:lang="zh">婆羅門沙門</foreign> at the
+                            Grove, which is transposed by the Second Goryeo to the more frequent <hi rend="italic">shamen poluomen </hi>
+                            <foreign xml:lang="zh">沙門婆羅門</foreign>. T#1331, 21: 530c3.</note> On this basis, it can be
+                        argued that the Wofoyuan version represents an earlier stage than that of
+                        the Second Goryeo edition. </p>
+                    <p>Only two scrolls of the twelve were carved at the Grove of the Reclining
+                        Buddha, on wall d and the beginning of wall e of cave <hi rend="bold">33</hi>. The first to be carved was the twelfth scroll, on the Medicine
+                        Master Berylline Radiance Bodhisattva. This was followed by the eleventh
+                        scroll, on rebirth in the Pure Lands. However, it appears that the scroll
+                        numbers were not carved.<note>See below, p. <ptr type="infra" target="SectionATextMarker"/>, Text markers.</note>
+                    </p>
+                    <div>
+                        <head>Outline of Scroll 12</head>
+                        <p>The <title>
+                                <hi rend="italic">Consecration Sutra Spoken by the Buddha that
+                                    Rescues from Sin and Enables Salvation from Birth and
+                                Death</hi>
+                            </title> is the earliest known version of the sutra in
+                            East Asia dedicated to a bodhisattva named <foreign xml:lang="sa">Bhaiṣajyaguru Vaiḍūryaprabha</foreign>, the Medicine Master of
+                            Berylline Radiance. The cult of this bodhisattva spread throughout South
+                            and East Asia, from Gilgit to <foreign xml:lang="ja">Kyōto</foreign>,
+                            and particularly in East Asia the Medicine Master proliferated in both
+                            the textual and art-historical record.</p>
+                        <p>While later translations of the <title>
+                                <hi rend="italic">Medicine Master
+                                    Sutra</hi>
+                            </title> (<hi rend="italic">Yaoshi jing </hi>
+                            <foreign xml:lang="zh">藥師經</foreign>) differed somewhat,<note>See <ref type="biblio" target="Birnbaum1979"/> for summaries and
+                                translations of the different Chinese versions of this sutra.</note>
+                            the basic structure and ideas were already well established in the
+                            version found in the twelfth scroll of the <title>
+                                <hi rend="italic">Consecration Sutra</hi>
+                            </title>. The text describes twelve vows
+                            made by Medicine Master Bodhisattva to heal beings and provide them with
+                            succor in imprisonment, poverty and other forms of suffering and
+                            deprivation. After describing the great vow of the Medicine Master, the
+                            text goes on to outline the basic practices of his cult: the benefits of
+                            reciting the Medicine Master’s name, instructions for worshiping his
+                            sutra and venerating his image, and details of innovative ritual
+                            practices, involving special lanterns and a new liturgical item, called
+                            a Replenishing Life Banner. This new ritual would not only prevent the
+                            nine forms of untimely death, but would also ensure that one will
+                            achieve a higher status in the next life, when Lord Yama reads the
+                            register of names at death to pass judgment. The text closes with a list
+                            of twelve demon kings, who protect the devotee of this sutra, and gives
+                            a spell to ward off danger.</p>
+                        <?cb?>
+                    </div>
+                    <div>
+                        <head>Outline of Scroll 11</head>
+                        <p>The <title>
+                                <hi rend="italic">Consecration Sutra Spoken by the Buddha
+                                    Concerning Rebirth in the Pure Lands of the Ten Directions
+                                    According to One’s Wish</hi>
+                            </title> opens with the Buddha
+                            beneath the twin <hi rend="italic">
+                                <foreign xml:lang="sa">śāla</foreign>
+                            </hi> trees, as he is on the verge of entering his
+                                <hi rend="italic">
+                                <foreign xml:lang="sa">parinirvāṇa</foreign>
+                            </hi>.
+                            The text begins by describing the Buddhas of the ten directions and
+                            their respective Pure Lands. Anticipating questions from devotees of
+                                <foreign xml:lang="sa">Amitābha</foreign>, this sutra emphasizes
+                            that, while <foreign xml:lang="sa">Amitābha</foreign>’s Pure Land is a
+                            useful expedient technique to win converts to the Buddhist religion, in
+                            reality no Buddhist Pure Land is different from any other. The text goes
+                            on to describe how to ensure rebirth in the Pure Lands, through burning
+                            incense, lighting lamps, erecting flags at stupas, hanging banners, and
+                            reciting sutras.</p>
+                        <p>While at first, this may seem a standard Mahayana narrative, urging the
+                            pious lay person to invest in monastic liturgical services, the text
+                            goes on to describe different ways in which one might use these
+                            liturgical services to benefit not just oneself, but also one’s living
+                            or deceased relatives. While performing the liturgy and repenting of
+                            one’s sins are obviously effective for oneself, one may substitute
+                            oneself and repent on behalf of an already-deceased person. If one wants
+                            to perform the liturgy for a deceased person, who was not a Buddhist in
+                            their lifetime, the text calculates that the merit for the liturgy will
+                            be one seventh of the normal amount. The best method to save the
+                            non-Buddhist deceased from hell, the sutra informs us, is to bury the
+                            dead in a nice plot of real estate and donate this land to the Buddhist
+                            order.</p>
+                        <p>In the traditional Chinese family, a dutiful son will perform rites on
+                            behalf of his deceased parents. This Buddhist text, however, introduces
+                            an interesting twist; it encourages the practitioner to practice
+                            pre-mortem rites on his own behalf for 21 days, to ensure a smooth
+                            transition to a more meritorious rebirth. The text thus plays on what
+                            surely must have been a fundamental anxiety in Chinese religious
+                            culture: will my children faithfully execute their ritual
+                            responsibilities after my death? The eleventh scroll of the <title>
+                                <hi rend="italic">Consecration Sutra</hi>
+                            </title> offers Buddhists a
+                            way to take their afterlives into their own hands.</p>
+                        <p>The text closes with an anecdote to illustrate how the liturgical advice
+                            works in practice. A brahmin named <foreign xml:lang="sa">Nāśa</foreign>
+                            has greedy parents who refuse to donate to Buddhist monks. After they
+                            die, <foreign xml:lang="sa">Nāśa</foreign> performs the rites of the
+                                    <title>
+                                <hi rend="italic">Consecration Sutra</hi>
+                            </title> on
+                            their behalf. But when <foreign xml:lang="sa">Nāśa</foreign> falls
+                            gravely ill, and, in the throes of his sickness, he takes a tour of the
+                            netherworld, he is astounded to find his parents suffering in hell
+                            despite his faithful performance of the rite. <foreign xml:lang="sa">Nāśa</foreign> asks the Buddha why his parents still suffer, and
+                            the Buddha informs him that his parents were especially wicked, and that
+                            the only way to save them would be to substitute himself for his parents
+                            in a rite of repentance. The text closes with a magical spell to ensure
+                            a good afterlife and lists twelve practices that will guarantee access
+                            to the benefits of this most meritorious sutra.</p>
+                    </div>
+                    <div>
+                        <head>The Role of the <title>
+                                <hi rend="italic">Consecration
+                                Sutra</hi>
+                            </title> at the Grove of the Reclining Buddha</head>
+                        <p>Why, then, were the twelfth and eleventh scrolls of the <hi rend="italic">Consecration Sutra</hi> carved at the Grove of the Reclining
+                            Buddha? And why were they carved in this particular order? First, it
+                            should be emphasized that imposing any notion of “order” on these texts
+                            is quite difficult. There are many independently circulating versions of
+                            the <title>
+                                <hi rend="italic">Medicine Master Sutra</hi>
+                            </title> as well
+                            as of the Pure Lands text. Their modularity and separability from the
+                            main <title>
+                                <hi rend="italic">Consecration Sutra</hi>
+                            </title> anthology
+                            suggests that Chinese Buddhists were accustomed to use these texts
+                            independently, as they saw fit. Indeed, since the carvings at the Grove
+                            do not appear to mention scroll numbers, it is likely that the community
+                            regarded these texts as independent works. Perhaps a more productive way
+                            to ask questions about selection and ordering would be to focus on the
+                            content of the sutras themselves. Two hypotheses come to mind for the
+                            use of these texts in this order at the Grove. </p>
+                        <p>First, one might guess that the chronological order of the narratives
+                            themselves influenced the sponsor. In scroll 12, <foreign xml:lang="sa">Mañjuśrī</foreign> asks the Buddha questions beneath the Tree of
+                            Music in <foreign xml:lang="sa">Vaiśālī</foreign>. In scroll 11, on the
+                            other hand, the Buddha reposes under the twin <hi rend="italic">
+                                <foreign xml:lang="sa">śāla</foreign>
+                            </hi> trees on the occasion of his
+                                <hi rend="italic">
+                                <foreign xml:lang="sa">parinirvāṇa</foreign>
+                            </hi>.
+                            At the Grove, a site with a giant reclining Buddha dominating the
+                            landscape, perhaps it is not so surprising to see an arrangement of
+                            texts that culminates in the Buddha’s <hi rend="italic">
+                                <foreign xml:lang="sa">parinirvāṇa</foreign>
+                            </hi>.</p>
+                        <p>Second, one might imagine that the texts carved at the Grove express a
+                            logical progression of practice and function from the perspective of the
+                            viewer. In scroll 12, we learn of the twelve vows of the Medicine
+                            Master. The Medicine Master saves beings from untimely death—he gives us
+                            the power, in other words, to continue our lives. In addition, he saves
+                            us from the trials and tribulations we might encounter day to day. Our
+                            suffering from sickness, famine, and oppression by the state or by
+                            bandits is relieved by the Medicine Master’s compassionate vow. We learn
+                            of the rituals to perform in the course of our normal lives to ensure
+                            happiness and security.</p>
+                        <p>In scroll 11, on the other hand, we learn about the various ways in which
+                            the bad karma acquired over an entire lifetime can be erased through
+                            efficacious ritual practice. We learn how to perform rites of repentance
+                            and how to achieve merit in the weeks preceding our own death. And we
+                            also learn how to perform such rites on behalf of the recently deceased.
+                            The goal is not to ensure that our current life is a happier one, but
+                            rather to ensure that we are not reborn as hungry ghosts or in hell.</p>
+                        <p>Both scrolls emphasize specific ritual practices to be performed for
+                            specific benefits—benefits in this life or in the next. More
+                            importantly, these ritual practices would have required economic
+                            interactions between pious lay people and the Buddhist monastic
+                            institution at the Grove of the Reclining Buddha. To put it crudely, one
+                            might think of these texts as advertisements for services provided by
+                            the monastic institution, to assist in the curing of illness or the
+                            production of good merit for the deceased. Since the recitation of the
+                            text in both cases is required, one wonders whether the monks may have
+                            been in the position to assist in the performance of rites from the
+                                    <title>
+                                <hi rend="italic">Consecration Sutra</hi>
+                            </title> on
+                            behalf of living or deceased clients. Was the carving of the <title>
+                                <hi rend="italic">Consecration Sutra</hi>
+                            </title> itself an act of
+                            pious devotion by a sick patient, or by a wealthy donor concerned with
+                            his impending death, or by an anxious son or daughter worried about the
+                            karmic retribution being visited upon their dearly departed family
+                            members? Without any donor inscriptions in cave <hi rend="bold">33</hi>,
+                            there is no way to know for sure. But one can make a strong and credible
+                            claim that the text of the <title>
+                                <hi rend="italic">Consecration
+                                    Sutra</hi>
+                            </title> carved on the walls in the Grove of the
+                            Reclining Buddha addressed fundamental questions that occupied the
+                            average Chinese Buddhist lay person: problems of sickness and death, and
+                            the inevitable anxieties surrounding karma and rebirth.<anchor xml:id="RRO_CS_Ende"/>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="GS_A1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">崗山A1號</title>
+                <title xml:lang="en">Segment GS A1</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">GS_A1</idno>
+                        <idno type="EDEp">GS_A1</idno>
+                        <idno type="jinshi">sutra-000437</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Segment GS A1</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="89"/>
+                                        <height quantity="252"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="4" writtenLines="13" style="writing-mode: vertical-rl">
+                                    <ab>“U”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="3" max="23"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0580" n="大象二年七月三日" when-custom="大象:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted">大象二年七月三日</origDate>
+                            <origPlace corresp="place-gang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of GS A1. Shandong Stone Carving Art Museum in Jinan; photograph taken in 2005. Published in pl. 28; Mount Gang: 25, 27–29; Mount Gang: 25, 27–29; 23</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="GS_A1.jpg">Mount Gang, rubbing A of GS A1</ref></bibl>
+                        <bibl><ref target="GS_A1_A2_rba_d017305.jpg">Mount Gang, rubbing B of GS A1 and GS A2. Photograph taken in 2009 by Rheinisches Bildarchiv, Köln</ref></bibl>
+                        <bibl><ref target="GS_r_A1_total_G7S92064.JPG">Mount Gang, rock carving GS A1; photograph taken in 2005</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:GS_A1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>
+<lb n="T16n0671_0514c07"/>如是我聞：一時
+<lb n="T16n0671_0514c08"/><persName>婆伽婆</persName>住大海畔
+<lb n="02"/>摩<g rend="variant">羅</g>耶山頂上<g>楞</g>伽城中，
+<lb n="T16n0671_0514c09"/><g>佊</g>山<g rend="variant">種</g>
+<lb n="03"/><g rend="variant">種</g><g>寳</g><g>性</g><g rend="variant">所</g>成，諸<g>寳</g>間錯，光明<g rend="variant">赫</g><g rend="variant">炎</g>，
+<lb n="04"/>
+<lb n="T16n0671_0514c10"/>如百千日<g>照</g><g rend="variant">曜</g><g rend="variant">金</g>山。<g rend="variant">復</g>有<g rend="variant">无</g><g rend="variant">量</g><g rend="variant">華</g>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Thus have I heard: At one time the Bhagavat dwelt by the shore of the great ocean, on the peak of Mount Malaya in the City of Laṅkā , a mountain formed of all manner of things of gem-like nature. The gems are strewn together, sparkling and illuminated with a fiery brilliance, like hundreds and thousands of suns, shining and reflected off golden mountains. Further, there are countless flower</p>
+            </div>
+        </body>
+    </text>
+</TEI>

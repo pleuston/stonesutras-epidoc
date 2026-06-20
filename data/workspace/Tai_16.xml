@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tai_16">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">李三才《暴經峪水簾》刻銘，1588年</title>
+                <title xml:lang="en">Li Sancai, Water Curtain in Sutra-Basking Valley, 1588</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tai（摩崖原石）</repository>
+                        <idno type="inventory">Tai_16</idno>
+                        <idno type="EDEp">Tai_16</idno>
+                        <idno type="jinshi">sutra-000300</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Li Sancai, Water Curtain in Sutra-Basking Valley, 1588</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <material ref="sino:material:shihuiyan"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="83"/>
+                                        <height quantity="196"/>
+                                    </dimensions>
+                                </support>
+                                <condition>基本完好 / fairly good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="5" writtenLines="1" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="4" max="14"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D16_st_C30_B08_IMG_6048.jpg">Mount Tai, rock carving Tai 16; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D16_st_30_part_G7SB5537.jpg">Detail of the date of Tai 16; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_16_old_position_DSC4688.jpg">Old photograph showing the original position of Tai 16 indicated by the arrow; photograph taken in 1930s</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tai_16"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>暴經峪水簾
+<lb n="2"/>暴經<g>石</g>傍水泠泠，鎮日獨來<g>倚</g>樹
+<lb n="3"/>聽。<g>此</g>意世人渾未<g>觧</g>，<foreign xml:lang="en">Variant for jie</foreign>解.半天<g>矯</g>首
+<lb n="4"/>萬山青。<g>關</g>&gt;西<persName>關西指函谷關以西的地域，今陝西、甘肅省一帶。李三才道甫</persName>題。
+<lb n="5"/>萬曆戊子春吉，<persName>濟南府通判閻廷梓</persName>、<persName>泰安知州劉從仁</persName>立石。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Next to Sutra-Basking Rock the water is murmuring;Alone, I spent the day here, leaning against a tree and listening.Such a taste as this, ordinary people would never understand;After a long while I raise my head: the ten-thousand mountains are green.</p>
+                <p>Inscribed by Li Sancai [1554–1623], Daofu, from West of the Pass.XX關西指函谷關以西的地域，今陝西、甘肅省一帶。 On an auspicious spring day of the wuzi year of the Wanli era [1588], Assistant Prefect of Jinan Prefecture, Yan Tingzi, and Subprefectural Magistrate of Tai’an, Liu Congren, erected the stone.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

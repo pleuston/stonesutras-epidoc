@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LYS_Pillar_Dharani_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">靈岩寺刻經3號</title>
+                <title xml:lang="en">LYS 3: (Dharani 2)</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">LYS_Pillar_Dharani_2</idno>
+                        <idno type="EDEp">LYS_Pillar_Dharani_2</idno>
+                        <idno type="jinshi">sutra-000231</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>LYS 3: (Dharani 2)</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-siteoflingyanmonastery"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:LYS_Pillar_Dharani_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+第一面本録文根據濟南靈岩寺陀羅尼經幢石刻排印，以《大正藏》本《集諸經禮懺儀》（T#944A， 100a7－102c17）。石刻本多有刪減及調整文字前後順序，不另出校。關於字形與補充文字的處理，詳見本卷“凡例”。
+<lb n="1"/><supplied reason="lost">《大佛頂如來放光悉怛多鉢怛囉陀羅尼》</supplied>本録文根據濟南靈岩寺陀羅尼經幢石刻排印，以《大正藏》本《大佛頂如來放光悉怛多鉢怛囉陀羅尼》（T#0944A）對勘補充。石刻本多有刪減及調整文字前後順序，不另出校。關於字形與補充文字的處理，詳見本卷“凡例”。<supplied reason="lost">$$$</supplied>大佛頂如來放光摩訶悉怛多鉢怛□□□
+<lb n="2"/>南<g>无</g>一切十方三世一切諸佛，南<g>无</g>一切諸菩薩□□
+<lb n="3"/>曩□□□□□□□□□□□□
+<lb n="4"/>曩□□□□□怛□夜□曩謨婆□□□
+<lb n="5"/>□□□□□□□□□□帝六馱□□□
+<lb n="6"/>□□□□□□□□□□曩謨婆□□
+<lb n="7"/>□□□□□□□□□□帝□九□□□第二面其實每一列能看出一倆個字，但問題在於無法確定前後各有幾個字符。LMY
+<lb n="8"/>□□□□二合
+<lb n="9"/>哩
+<lb n="10"/>
+<lb n="11"/>
+<lb n="12"/>
+<lb n="13"/>□□二合
+<lb n="14"/>嚕第三面
+<lb n="15"/>瑟□二合□尾□□□□摩□□□□囉二合曩迦□□□□□
+<lb n="16"/>(CBETA 2023.Q3, T19, no. 944A, p. 100c24)染婆曩六□□□□□二合曩六吽𢻵啉二合□訶□□□□□□□
+<lb n="17"/>(CBETA 2023.Q3, T19, no. 944A, p.101a2)訶<supplied reason="lost">娑訶</supplied>娑<supplied reason="lost">囉</supplied>六<supplied reason="lost">喃尾二合囊捨曩迦囉七□□</supplied>阿瑟吒<supplied reason="lost">尾孕設底喃</supplied>□□□□
+<lb n="18"/>(CBETA 2023.Q3, T19, no. 944A, p. 101a9)娑訶□<supplied reason="lost">娑囉</supplied>二合<supplied reason="lost">尸</supplied>哩□二合
+<lb n="19"/>婆□五訶□□□二合婆耶六□□□婆耶七□□□□□□二合□□□□□□□□
+<lb n="20"/>□□□□□曩□□□□□□曩□□□□□□□□□□□
+<lb n="21"/>摩訶第四面
+<lb n="22"/>(CBETA 2023.Q3, T19, no. 944A, p. 101b9-10)孽嚕拏索醯。<supplied reason="lost">耶</supplied>二訖<supplied reason="lost">哩，擔</supplied>尾捻，<supplied reason="lost">瞋娜</supplied>夜弭枳羅<supplied reason="lost">耶弭摩訶迦</supplied>羅摩底哩<supplied reason="lost">誐拏</supplied>訖哩<supplied reason="lost">擔</supplied>
+<lb n="23"/>尾捻瞋娜夜弭□枳羅夜□五<supplied reason="lost">弭迦跛理迦訖哩</supplied>□□□□□□□□夜□□□擔尾<supplied reason="lost">捻</supplied>
+<lb n="24"/>囉二合跛<g>你</g>三訖哩擔四尾捻瞋娜夜弭五枳羅夜弭六没□□□□□□訖哩二合□□□□囉二合□□
+<lb n="25"/>曩囉迦二合<supplied reason="lost">𠸪</supplied>鉢囉二合<supplied reason="lost">婆娑普</supplied>二吒二尾迦悉怛跢鉢<supplied reason="lost">怛㘑入</supplied>嚩攞此處難辨到底是三個字符還是五個字符，按照經文原文可能是五個，這一段經幢確實存在一個字符的空間嵌入兩個的情況，LMY按五入嚩馱迦馱迦尾馱迦尾□
+<lb n="26"/>□□尾捺囉二合跛迦耶泮吒九薩嚩<g>祢</g>引<supplied reason="lost">吠毘藥</supplied>二合耶泮吒□□一嚩曩<supplied reason="lost">藝弊</supplied>耶泮吒
+<lb n="27"/>囉□□泮吒九薩嚩步帝弊耶泮吒九薩嚩比舍□弊泮吒十□嚩□□□□泮吒薩一□
+<lb n="28"/>泮吒七薩嚩□囉二合□□□泮吒八薩嚩底㗚二合□鷄□□□□薩嚩嗢莽□□第五面
+<lb n="29"/><supplied reason="lost">哩</supplied>俱蘭(CBETA 2023.Q3, T19, no. 944A, p. 102a2)一（？）陀□尾<g>你</g>也二合□□誓泮吒七摩訶□□□□□□□弊耶泮□
+<lb n="30"/>(CBETA 2023.Q3, T19, no. 944A, p. 102a7)弭二合<g>你</g>曳泮吒五嚕<g>捺</g>囉耶泮吒六尾瑟拏尾曳<supplied reason="lost">泮吒</supplied>尾瑟<g>妳</g>尾曳泮吒物囉訶<g>弭</g>
+<lb n="31"/>(CBETA 2023.Q3, T19, no. 944A, p. 100b20)$$$哆嚩二合麼□一訥瑟吒二合質哆二□□□□□□□□□□□尾□□□
+<lb n="32"/>(CBETA 2023.Q3, T19, no. 944A, p. 102a23)□<supplied reason="lost">惹</supplied>訶□囉七嚩娑訶囉八惹哆訶囉九<g>尔</g>尾跢訶囉<supplied reason="lost">末</supplied>略□□□□□□□□□
+<lb n="33"/>阿□羅二合孽囉訶五(CBETA 2023.Q3, T19, no.944A, p. 102b1)<supplied reason="lost">孽</supplied>嚕拏𦽆囉訶<supplied reason="lost">緊</supplied>娜囉𦽆囉訶麼□□□□□□
+<lb n="34"/>□□五□□□□二合□□□囉訶□□□□□□囉□□□□□□□□□□□
+<lb n="35"/>第六面
+<lb n="36"/>□□□(CBETA 2023.Q3, T19, no. 944A, p. 102b21-22)輸藍迦智輸藍二合嚩娑底二合輸藍七十嗚嚧輸藍穰伽輸藍<supplied reason="lost">賀娑多</supplied>輸藍三<supplied reason="lost">播</supplied>
+<lb n="37"/>(CBETA 2023.Q3, T19, no. 944A, p. 102b28)阿㘈<g>你</g>二合嗚娜迦引二末囉尾囉三建哆囉二合阿迦引羅四沒哩二合底庾五哆囇二合目迦六<supplied reason="lost">帝㘑</supplied>
+<lb n="38"/>𡀔二合引瑟膩二合衫五摩訶鉢囉□□底孕二合㘈口歎二合六夜引嚩娜嚩引娜舍瑜惹曩七□□
+<lb n="39"/>□(CBETA 2023.Q3, T19, no. 944A, p. 102c7)嚕引弥五怛<g>你</g>也二合(CBETA 2023.Q3, T19, no. 944A, p. 102c12)他六唵引七阿曩囇阿曩囇八尾捨娜九滿馱滿馱一滿
+<lb n="40"/>□□□(CBETA 2023.Q3, T19, no. 944A, p. 102c15) 二娑嚩二合賀引三。都五百廿三句。佛頂尊勝真言。□
+<lb n="41"/>《佛頂尊勝陀羅尼經》：(CBETA 2023.Q3, T19, no. 967, p.350b29-c1)□□□□阿<supplied reason="lost">鼻詵左</supplied>𤚥素<supplied reason="lost">蘖</supplied>多嚩囉嚩左曩阿<supplied reason="lost">蜜㗚</supplied>哆鼻矖罽原經文這裏還有一句：《佛頂尊勝陀羅尼經》：「摩賀曼怛囉(二合)橎乃(二十一)」(CBETA2023.Q3, T19, no. 967, p. 350c2-3)阿賀囉
+<lb n="42"/>(CBETA 2023.Q3, T19, no. 967, p. 350c9)<supplied reason="lost">姹</supplied>曩地瑟<g>恥</g>多母捺口歎嚩日囉迦野僧賀多曩秫弟薩嚩嚩□□第七面
+<lb n="43"/>(CBETA 2023.Q3, T19, no. 967, p. 350c16)野尾惹野娑麼囉娑麼囉薩嚩沒馱地瑟<g>恥</g>哆秫弟嚩日口歎嚩日囉蘖陛
+<lb n="44"/>(CBETA 2023.Q3, T19, no. 967, p. 350c27)姹曩地瑟<g>恥</g><supplied reason="lost">哆摩</supplied>賀母捺㘑娑嚩賀□□□真言真言二字開始不在此經文中，亦無法確定出自哪篇，相似的許多，完全符合的沒有。曩謨三滿多沒馱喃唵□
+<lb n="45"/> □□□□□□□□□□□□□□□□□□□□□大施主出處不明，可能為供養人□□□□
+<lb n="46"/> □□□□□□□□□□□□□□□□□□□□□施主□□□□□
+<lb n="47"/> □□□□□□□□□□□□□□□□□□□□□□是□縣□□□
+<lb n="48"/> □□□□□□□□□□□□□□□張三人□□□一人□□□
+<lb n="49"/>第八面此面基本為供養人或者立碑人姓名及介紹，大部分字符緩慢不清。無從考證。
+<lb n="50"/>□□□□□□□□□□□□□□意□公名倫□□隱世居□□□
+<lb n="51"/>□□□□□□□□□□□□駐□□夏<g>勳</g>□□□□□□□□□□□□
+<lb n="52"/>
+<lb n="53"/>
+<lb n="54"/>
+<lb n="55"/>
+<lb n="56"/>
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

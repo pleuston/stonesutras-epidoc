@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="SY_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">大空王佛</title>
+                <title xml:lang="en">Buddha King of Great Emptiness</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>SY（摩崖原石）</repository>
+                        <idno type="inventory">SY_1</idno>
+                        <idno type="EDEp">SY_1</idno>
+                        <idno type="jinshi">sutra-000270</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:foming">
+                        <summary>Buddha King of Great Emptiness</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <material ref="sino:material:shihuiyan"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="49"/>
+                                        <height quantity="193"/>
+                                    </dimensions>
+                                </support>
+                                <condition>尚佳 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>“Ｕ”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="27" max="98"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate n="北齊，北周" cert="low" datingMethod="#gregorian-converted">北齊，北周</origDate>
+                            <origPlace corresp="place-eastmountshuyuan"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>Rubbing of SY 1. Shandong Stone Carving Art Museum in Jinan; photograph taken in 2006.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">51</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">104, 120</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">180</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">103-104</citedRange></bibl>
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">174</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">13-14</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">51, 74</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">120</citedRange></bibl>
+                        <bibl><ref target="#MaZhongli2003"/><citedRange unit="page">262</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">103-104</citedRange></bibl>
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">174</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">13-14</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="SY_1.jpg">Rubbing of SY 1</ref></bibl>
+                        <bibl><ref target="SY_r_total_DSCF0165.JPG">East Mount Shuyuan, rock carving SY 1; photograph taken in 2004</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:SY_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<persName>大空王佛</persName>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Buddha King of Great Emptiness</p>
+            </div>
+        </body>
+    </text>
+</TEI>

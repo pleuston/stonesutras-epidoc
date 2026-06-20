@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="NXTS_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">NXTS_1</title>
+                <title xml:lang="en">Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī (T#232, 8: 731a15-21) combined with passage on the Four Immeasurable States of Mind from the Great Collection Sutra (T#397(5), 13: 50b18-20) carved at Southern Xiangtangshan, cave 2, front wall left of the entrance</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">NXTS_1</idno>
+                        <idno type="EDEp">NXTS_1</idno>
+                        <idno type="jinshi">sutra-000406</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī (T#232, 8: 731a15-21) combined with passage on the Four Immeasurable States of Mind from the Great Collection Sutra (T#397(5), 13: 50b18-20) carved at Southern Xiangtangshan, cave 2, front wall left of the entrance</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="178"/>
+                                        <height quantity="210"/>
+                                    </dimensions>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#MaZhongli2003"/><citedRange unit="page">257</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="">rubbing</ref></bibl>
+                        <bibl><ref target="">rubbing</ref></bibl>
+                        <bibl><ref target="">stone</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:NXTS_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/><persName>文殊 文殊師利 文殊師利 文殊</persName>白<persName>佛</persName>言： <persName>世尊</persName>，何  故名般若 
+<lb n="02"/>波羅蜜？<persName>佛</persName>言：般若波羅蜜無邊 、無際、 
+<lb n="03"/>無名、無相、非思量，無歸依，無洲渚，無
+<lb n="04"/>犯、無福、無晦、無朙， 如法界 無有分亝，
+<lb n="05"/>亦無限數，是名般若波羅蜜。亦名菩
+<lb n="06"/>薩摩訶薩行處。非 行、非不行處，悉入
+<lb n="07"/>壹乗，名非行處。何以故？無念無作故。
+<lb n="08"/>知諸衆生，心性本淨，是名爲慈；觀扵
+<lb n="09"/>一切，等如虛空，是名爲悲； 断一切喜，
+<lb n="10"/>名爲喜心；遠一切行，名爲捨心。 
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="R1 T_233_1 T_232_2"/><rdg wit="T_232_1">以</rdg></app>
+<app><lem wit="R1 T_233_3 T_232_4">如</lem><rdg wit="T_232_3">猶如</rdg></app>
+<app><lem wit="R1 T_232_6 T_233_2">行</lem><rdg wit="T_232_5">處</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>Mañjuśrī addressed the Buddha, saying: “ World-Honored One , why is it named prajñāpāramitā ?” The Buddha said: “ Prajñāpāramitā is without boundary, without bourn; without name, without attributes; inconceivable, without refuge, without sandbank; without sin, without merit; without obscurity, without illumination. Like the Realm of the Law, it is without demarcation and also limitless in number. This is named prajñāpāramitā . It is also named the Site of Bodhisattva-Mahāsattva Practice. Since it is neither a site of practice nor of non-practice — all [Sites of Bodhisattva-Mahāsattva Practice] belonging to the One Vehicle — it is named the Site of Non-Practice. Why is this? Because it is unthought and unconditioned.”</p>
+                <p>Knowing that the mind-nature of all beings is at root pure; this is named Loving Kindness; contemplating that everything is the same as empty space; this is named Compassion; cutting off all joy; this is named the Joyful Mind; keeping distant from all conditioned things; this is named the Relinquishing Mind.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

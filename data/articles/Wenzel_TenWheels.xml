@@ -1,0 +1,298 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date/>
+                <respStmt>
+                    <name/>
+                </respStmt>
+                <item/>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Wenzel_TenWheels">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">《大乘大集地藏十輪經》</head>
+                <head type="author">温狄婭</head>
+                <p>
+                    <anchor xml:id="Wenzel_start_zh"/>
+                    <hi rend="bold">59</hi>號窟f壁刊刻《大乘大集地藏十輪經》（<hi rend="italic">
+                        <foreign xml:lang="sa">*Mahā­yāna­mahā­samnipāta­kṣiti­garbha­daśa­cakra-sūtra</foreign>
+                    </hi>；T#411，13：721a－777c；以下簡稱《十輪經》）經文一段。這段經文出自《十輪經》第三卷“無依行品”第三之一，<note>《十輪經》品目與内容概要，見張總<ref type="biblio" target="ZhangZong2003dID">第10－15頁</ref>。</note>給出佛陀對於修定的指示。此段經文<note>該節文涵蓋《十輪經》T#411，13：735b13－736a11。</note>構成李涉出資施刻新彙編經文的第一部分，而第二部分由《禪秘要經》十五段節文組成。<note>見本卷葛利尹（Eric M. Greene）“《禪秘要經》<hi rend="dash">──</hi>開元時期的禪法權威”一文。</note>下文將從總體上簡要介紹《十輪經》，希望藉此闡明引自該經的這段簡短節文出現在卧佛院的原因。
+                </p>
+                <div>
+                    <head>玄奘譯本</head>
+                    <p>大正藏版《十輪經》提供了一些關於其翻譯過程的有趣細節。附在第一卷末尾的名單，記録了在都城長安大慈恩寺翻經院協助玄奘（約602－664）翻譯佛經的人員。根據記載，譯經日期爲永徽二年正月廿三日（651年2月18日）。在譯經人員名單中，玄奘“奉詔譯”，爲項目負責人，此外還包括來自十二個不同寺院的十五位沙門（<hi rend="italic">
+                            <foreign xml:lang="sa">śramaṇas</foreign>
+                        </hi>），他們分工如下：筆受三人、證文三人、正字二人、證義七人。<note xml:id="postscript_date_zh">《十輪經》T#411，13：728a11－20。該後記出自且僅見於奈良宫内廳正倉院聖語藏寫本（見T#411，13：728a11－20註1），後記中所載翻譯活動的日期與《十輪經》序所言不符。見下文， <ptr type="infrafootnote_zh" target="preface_date_zh"/>。</note>
+                    </p>
+                    <p>新譯本序言由三筆受之一、來自法海寺的高麗僧人神昉（？－695）<note>武周證聖元年（695）五月武三思撰《唐慈恩寺神昉法師塔銘》，見《寳刻叢編》<ref type="biblio" target="Baokecongbian">第18207頁</ref>。</note>執筆，附在經文末尾、第十卷之後。<note>《十輪經》T#411，13：777a17－c3。</note>神昉是玄奘長期助手之一，參與了玄奘最重要的一些譯經項目。衆所周知，他是唐貞觀二十年（646）弘福寺翻經院首批成員之一。<note>見《開元釋教録》T#2154，55：559a24－b3。</note>神昉的序明確顯示他與《十輪經》關係密切，或許這是他於永徽二年（651）加入翻經院并參與譯經的原因。而且，神昉後來著有《十輪經抄》（今已不存），爲此經註疏。<note>釋智如 <ref type="biblio" target="Zhiru2007">第63頁</ref>指出該二卷或三卷本經抄歸於大乘昉師，收録於以下日本經録：《法相宗章疏》（<hi rend="italic">
+                                <foreign xml:lang="ja">Hossō shū shōsho</foreign>
+                            </hi>；T#2180，55：1139a9）；《東域傳燈目録》（<hi rend="italic">
+                                <foreign xml:lang="ja">Tōiki dentō mokuroku</foreign>
+                            </hi>；T#2183，55：1150b22）；《注進法相宗章疏》（<hi rend="italic">
+                                <foreign xml:lang="ja">Chūshin hossō shū shōsho</foreign>
+                            </hi>；T#2181，55：1141b10）。</note>
+                    </p>
+                    <p>在《十輪經》序中，神昉首先全面介紹該經對佛法傳承的重要性，然後給出翻譯工作細節：</p>
+                    <quote>粵以永徽二年歲次辛亥正月乙未（651年1月27日），盡其年十二月甲寅（652年2月10日）翻譯始畢，凡八品十卷。以今所翻比諸舊本，舊本已有今更詳明，舊本所無斯文具載。<note xml:id="preface_date_zh">《十輪經》T#411，13：777b24－27。“粵以永徽二年歲次辛亥正月乙未，盡其年十二月甲寅翻譯始畢，凡八品十卷。以今所翻比諸舊本，舊本已有今更詳明，舊本所無斯文具載。”注意此處所載翻譯活動日期與正倉院寫本後記中不同。見上文，<ptr type="infrafootnote_zh" target="postscript_date_zh"/>。</note>
+                    </quote>
+                    <p>此處，神昉提到了該經舊本，他認爲“舊經之來，年代蓋久，但譜第遺目，傳人失記”。<note>《十輪經》 T#411，13：777b8－9。</note>他質疑舊本譯文的可靠性，認爲這可能導致該經對當今世界的非凡意義無法順利彰顯。正如他在序的開端中提出的，昔者佛陀智慧普照，一乘之教繁榮，但時過境遷，如今：</p>
+                    <quote>正法既往、久當像末，定慧與福德異時，醇化與澆風殊運，然則一乘三乘之駕，安可以同其轍哉？<note>《十輪經》 T#411，13：777a23－25。</note>
+                    </quote>
+                    <p>然後他接着説：“十輪經者，則此土末法之教也。”他發現拯救時弊的唯一辦法就在《十輪經》中，因爲該經“成三乘之道果”。<note>見釋智如<ref type="biblio" target="Zhiru2007">第62頁</ref>部分序言（《十輪經》 T#411，13：777a27－b4）譯文。</note>
+                    </p>
+                    <p>神昉没有明確指出，他此處所言其實符合三階教的教義，該教派由僧人信行（540－594）創立於隋代，至神昉時代仍舊流行。從稍晚日本净土宗著作援引的《十輪經抄》片段可知，神昉熟悉信行學説。其中，神昉稱信行：</p>
+                    <quote>獨尺此經（即《十輪經》），欲使學必依根，法皆應病。以爲時當未法，根被三乗，行以福德爲大。<note>《釋净土群疑論探要記》（<hi rend="italic">
+                                <foreign xml:lang="ja">Shaka jōdo gungi ron tanyōki</foreign>
+                            </hi>）第六卷，收録於臺北國家圖書館善本佛典，見中華電子佛典協會CBETA，D44，no. 8914，291b4－292a2。英譯在釋智如<ref type="biblio" target="Zhiru2007">第63頁</ref>基礎上稍作修改。</note>
+                    </quote>
+                    <p>《十輪經》舊譯本（見下文）對三階教的影響不容置疑，因爲信行常常在著作中引用此經。陜西省淳化縣金川湾刻經窟，由三階教信徒開鑿於唐龍朔二年（662）至咸亨元年（670）。該經窟東壁第4至第11層、信行三段經文正上方，刊刻着一部完整的《大方廣十輪經》。20世紀80年代該經窟被重新發現，使得三階教的學術研究取得突破性的進展。三階教有着三百年曲折歷史，在經歷了四次控制及約束其機構發展的禁令之後，最終於十世紀湮没不傳。</p>
+                    <p>然而，我們既無從知曉神昉對該經的信奉究竟有多熱切，也無法判斷該經是否在其宗教生命中扮演重要角色。畢竟，神昉還參與了玄奘巨著，即六百卷《大般若波羅蜜多經》（<hi rend="italic">
+                            <foreign xml:lang="sa">Mahāprajñāpāramitā-sūtra</foreign>
+                        </hi>；T#220）的翻譯，并且在神昉其他存世著作中，他通常被視爲唯識學者。<note>釋智如<ref type="biblio" target="Zhiru2007">第61頁</ref>。</note>《釋門自鏡録》中有一段關於神昉“乞食爲業”、“六時禮懺”，且“精勤苦行特異常人”等典型三階教信徒行爲的記載。<note>關於此書作者與年代的討論，見陳金華 <ref type="biblio" target="ChenJinhua2007">第21頁、第37頁</ref>，陳金華認爲成書年代當在武周聖歷元年（698）至長安四年（704）之間。此神昉是否即是參與玄奘譯經的神昉尚存疑。《釋門自鏡録》載“慈悲寺神昉”，且“常説衆生不合讀誦大乘經”。而譯經的神昉初住法海寺，後隨玄奘至大慈恩寺，且精通大乘，在藏俊撰《注進法相宗章疏》（中華電子佛典協會CBETA，T55，No.2181）中，稱他爲“大乘昉”。作爲玄奘成就最高的弟子之一，他與嘉尚（635~683－706~755）、普光（601~644－655~700）和窺基（632－682）并稱“奘門四哲”。</note>該記載不僅强調神昉狂熱投身《十輪經》，而且稱其譴責一切誦讀大乘經典的行爲，致使他“畢至命終時，生身被地獄火燒”。<note>T#2083，51：806b24－c5，關於神昉生平短評的英譯，見釋智如<ref type="biblio" target="Zhiru2007">第63－64頁</ref>。</note>這無疑是一則强烈反對三階教的實例。僧人孝慈以完全相同的措辭被譴責，據説他宣揚“不合誦讀大乘經”，因爲誦讀大乘經的人將墮入地獄。<note>對比孝慈（T#2083，51：806b6－7：“常言不合讀誦大乘經，讀誦者，入十方阿鼻地獄。”）與神昉（T#2083，51：806b26－27：“常説衆生不合讀誦大乘經，讀誦者，墮地獄。”）的定論。這些譴責本質上可能植根於對“大乘經”的不同理解。按照根機利鈍，三階教將人分爲三階。第一階人擁有最高智慧，可從一乘（<hi rend="italic">
+                                <foreign xml:lang="sa">ekayāna</foreign>
+                            </hi>）經典中受益，第二階人則需要諸如《十輪經》之類説三乘（<hi rend="italic">
+                                <foreign xml:lang="sa">triyāna</foreign>
+                            </hi>）法的經典。《釋門自鏡録》作者將“大乘經”與以《妙法蓮華經》爲首的説一乘法的經典聯繫起來。金川灣石窟西壁亦刊刻《妙法蓮華經》全文，由此可知三階教信徒并未擯棄該經本身，但是堅持認爲第三階人根機頑愚低劣，祗能從普法經典和教義中獲益。身處當下末法濁世之人，幾乎都屬於第三階；極少數人具備第二階人根機，没有人屬於第一階。見哈伯德<ref type="biblio" target="Hubbard2001">第93頁</ref>總結三階教特徵的圖表。</note>
+                    </p>
+                    <p>根據這一證據，或許可以確定神昉的確與《十輪經》有密切的個人關聯，他有資格爲《十輪經》作序，但其序言僅停留在一般框架内，首先歌頌此經時代價值，而後頌揚玄奘功績，即保護珍貴的印度佛經，并純熟地翻譯它們。關於神昉在宗教活動中步入歧途的灾難性描述，强調了他對三階教的認同。這點應結合當時武則天（684－704年在位）於武周聖歷二年（699）發布三階教禁令的背景加以理解。<note>這意味着陳金華<ref type="biblio" target="ChenJinhua2007">第37頁</ref>將《釋門自鏡録》年代定在武周聖歷元年（698）至長安四年（704）之間是可信的。</note>
+                    </p>
+                </div>
+                <div>
+                    <head>舊失譯本</head>
+                    <p>最早提及《十輪經》舊譯本的經録，是隋開皇17年（597）費長房（活動於574－597年）所撰《歷代三寶紀》（T#2034，49：22－127）。其中，七卷本《方廣十輪經》收録於“大乘修多羅失譯”條目下，但無更多信息。<note>T#2034，49：112b3。</note>該條目表明隋開皇17年（597）前《十輪經》已經流通。而更早的文獻，如内容信實的《出三藏記集》（T#2145，55：1－114）則没有提及。<note>釋智如<ref type="biblio" target="Zhiru2007">第225－228頁</ref>，附録1在評估發現於經録中的《大方廣十輪經》信息之後，認爲其是否産生於五世紀仍有待商榷，但在六世紀時定已流行。關於費長房廣搜博尋的大藏經編撰原則，見斯托奇<ref type="biblio" target="Storch2016"/>。</note>其後，隋仁壽二年（602）彥琮（557－610）撰《衆經目録》，列出“《大方廣十輪經》十卷（或八卷）”。<note>T#2147，55：152c5。</note>在玄奘着手重譯《十輪經》之前，《歷代三寶紀》和彥琮的經録是目前僅知記載該經舊譯本的文獻。據載，舊譯本卷數爲七、八或十。彥琮的經録表明，該經篇幅似乎有八卷或十卷兩種。</p>
+                    <p>對《十輪經》的收録及討論亦見於唐代所有經目，最早見於靖邁（活動於627－649年）撰《古今譯經圖記》<note>T#2151，55：367b10－11。經名英譯出自斯托奇<ref type="biblio" target="Storch2016">第128－129頁</ref>，斯托奇認爲靖邁作此經録，意在爲長安大慈恩寺壁畫譯經大師肖像作註。</note>靖邁是玄奘在大慈恩寺翻經院的助手之一。該經録没有著重於玄奘譯文的真實性（這一點毫無疑問），而在於它與另一舊譯本，即八卷本《大方廣十輪經》（<hi rend="italic">
+                            <foreign xml:lang="sa">Mahāvaipulyadaśacakra-sūtra</foreign>
+                        </hi>；T#410，13：681a－720a）之間的關係。</p>
+                    <p>在玄奘譯本之後編撰的經録，主要集中於探索舊譯本和新譯本之間的關係。從静泰（活動於660－666年）撰《衆經目録》<note>關於該經録的綜合研究，見左冠明<ref type="biblio" target="Zacchetti2016"/>。</note>可知：《十輪經》依北凉譯《大方廣十輪經》所據經本，在永徽年間（650－655）譯成。<note>T#2148，55：189b25－28：“《大方廣十輪經》八卷（或七卷一百一十紙）。《大乘大集地藏十輪經》十卷（一百七十一紙），唐永徽年玄奘譯。右二經同本異譯。”</note>
+                    </p>
+                    <p>唐麟德元年（664）道宣（596－667）撰《大唐内典録》，體例完善、内容詳盡，分别收録了兩種譯本，其中八卷本《大方廣十輪經》位於“大乘經一譯”條目下，<note>T#2149，55：303a27：“《大方廣十輪經》（八卷）一帙。”</note>十卷本《十輪經》位於“大乘經重翻”條目下。<note>T#2149，55：305b26：“《大乘大集地藏十輪經》（十卷一帙）。”</note>這當然是一個矛盾：如果八卷的舊譯本是一個單譯本，那麼十卷的新譯本不可能是它的重譯。最後，道宣判定“二本大同”。<note>T#2149，55：314a10－13：“《大乘大集地藏十輪經》（十卷一百七十一紙），唐永徽年玄奘於京師慈恩寺譯。右一經前譯稱《大方廣十輪經》，八卷，失翻人代，文義分明。二本大同。”</note>
+                    </p>
+                    <p>武周天册萬歲元年（695）明佺（卒於712年後）撰《大周刊定衆經目録》，首次給出了舊譯八卷（或七卷）《大方廣十輪經》的更多細節，據説其由曇無讖（<foreign xml:lang="sa">Dharmakṣema</foreign>，385－433）於北凉（386－403）都城姑臧譯成。<note>T#2153，55：384a25－26：“《大方廣十輪經》一部八卷（或七卷一百二十四紙），右北凉沙門曇無讖於姑臧譯，出《長房録》。”</note>明佺聲稱從費長房處得此信息，但現存《歷代三寶紀》版本無法證實該説法。<note>釋智如<ref type="biblio" target="Zhiru2007">第227頁</ref>。</note>儘管如此，舊譯本從此被稱爲“北凉本”。</p>
+                    <p>唐開元十八年（730）智昇（約669－740）撰《開元釋教録》，採用了《大方廣十輪經》北凉譯成的説法，但譯者記爲不詳。<note>T#2154，55：702b15－16：“《大方廣十輪經》八卷（一百九紙），失譯，今附《北凉録》。”</note>該經録亦區分了八卷的舊譯本和十卷的玄奘譯本，指出二者乃“同本異譯”。<note>T#2154，55：588c4－8：“《大乘大集地藏十輪經》十卷（第十三分一帙），大唐三藏玄奘譯（出《内典録》第二譯）。《大方廣十輪經》八卷，失譯（今附北凉録第一譯）。右二經同本異譯。”</note>智昇甚至坦言，道宣“以舊十輪經爲單本，新十輪經爲重譯”的觀點有誤。<note>T#2154，55：578b11：“以舊《十輪經》爲單本，新《十輪經》爲重譯八誤。”</note>
+                    </p>
+                </div>
+                <div>
+                    <head>二譯本刊刻節文</head>
+                    <p>舊譯本和玄奘譯本被鑒定爲“内容相當近似”。<note>釋智如<ref type="biblio" target="Zhiru2007">第30頁</ref>。</note>然而，二譯本的卷次劃分及品數并不相同：現流傳的《大方廣十輪經》有八卷十五品、《十輪經》十卷八品。因此，玄奘譯本的某些品特别長：“無依行品” 第三和“有依行品” 第四細分爲“之一”、“之二”、“之三”，“善業道品” 第六和“福田相品”第七細分爲“之一”、“之二”。</p>
+                    <p>當我們將<hi rend="bold">59</hi>號窟刊刻節文（T411，13：735b13－736a11）與舊失譯本（T410，13：693b5－c16）相關段落進行比對時，二譯本在結構和内容上的相似性一目了然。在舊譯本中，該節文位於第三卷“相輪品”第五。在玄奘譯本中，該節文位於第三卷“無依行品”第三之一。就該節文在整部經的叙事順序中的相對位置來説，二譯本是一致的。</p>
+                    <p>就刊刻節文的行文邏輯來説，二譯本也是一致的。該節文可以分爲四部分：第一部分，佛陀回應大梵天（<foreign xml:lang="sa">Great Brahmā</foreign>）的疑問，向他宣説第一組十種無依行法，并對由此産生的惡果作出警示；第二部分，佛陀向大梵天演説另外一組十種無依行法，該行法亦帶來惡果，甚至可能令人墮入无間地獄，對此，佛陀作了更長的警示；第三部分，佛陀向五比丘之一阿若多憍陳那（<foreign xml:lang="sa">Ājñāta Kauṇḍinya</foreign>）宣説，允許他爲修定者提供一切所需資緣，如此，修定者方可成就諸三摩地；最後，該節文以佛陀所説短偈作結，稱頌修定者。</p>
+                    <p>儘管在舊譯本和玄奘譯本中，對話者與事件發生的順序一致，但二譯本文風差異較大。首先，該節文在舊譯本中篇幅較短，僅593字，而玄奘譯本則有894字，字數的差異完全是由文辭所致。其次，玄奘譯本用詞更加規範。玄奘譯本的兩組“十種無依行法”在舊譯本中命名不同：第一組爲“十不善論”，第二組爲“十事而不能得成就禪定”。玄奘全文統一稱“修定”，而舊譯本既稱“修禪”，又常常以詞組“禪定” 指代禪。再次，在梵文名音譯方面，二譯本亦存在差别；然而，在主要人物方面，二者是一致的。總之，基於以上對刊刻節文的分析，舊失譯本和玄奘譯本依據的可能是同一原始梵文經本，或者至少是兩個十分接近的原始經本。</p>
+                </div>
+                <div>
+                    <head>結論</head>
+                    <p>《十輪經》在佛教史中意義主要有：其一，它是最早確立一位特定菩薩，即地藏菩薩（<foreign xml:lang="sa">Kṣitigarbha</foreign>）崇拜的經典之一；其二，它與三階教關係密切。</p>
+                    <p>在《十輪經》“序品”中，佛陀稱頌地藏菩薩於“五濁惡世”救苦救難的品質，奠定地藏菩薩作爲救度一切衆生受人崇拜的形象基礎。“序品”描述地藏菩薩爲着僧袍的比丘，如同佛陀最早的弟子，“作聲聞（<hi rend="italic">
+                            <foreign xml:lang="sa">śrāvaka</foreign>
+                        </hi>）像”，似乎也影響了地藏菩薩的造型。地藏菩薩具備解脱種種憂苦的能力，可以爲信徒提供如意珠（<hi rend="italic">
+                            <foreign xml:lang="sa">cintāmaṇi</foreign>
+                        </hi>）。<note>釋智如<ref type="biblio" target="Zhiru2007">第30－33頁</ref>。</note>地藏菩薩還請求佛陀演説《十輪經》，但在該經主要部分，僅以對話者身份偶爾出現。《十輪經》倡導佛教僧團的絶對自主，其本質實際上是政權與教權之争。而且，該經要求僧人完全自主的地位。甚至，該經捍衛僧人神聖的形象，即便是不奉行戒律的僧人，亦不可依世俗律法懲處。</p>
+                    <p>無條件尊重所有僧人這一點，對三階教信徒特别有吸引力。三階信徒深信自己根性低劣、無法分辨是非，所以他們寧願不問德行、普敬僧人。信行特别推崇《大方廣十輪經》所述“哑羊僧”，稱其爲末法時代的理想僧侣。<note>啞羊僧的含義及其在第三階人修行中的作用，見哈伯德 <ref type="biblio" target="Hubbard2001">第89－92頁</ref>。</note>
+                    </p>
+                    <p>《大方廣十輪經》是三階教創立者信行在著作中最常引用的經典之一。《十輪經》舊譯本全文刊刻在陜西省金川灣石窟東壁，同一地點還發現了信行撰寫其他三段經文。相比之下，玄奘譯本并未立即對三階教産生影響。在這一點上，不應過分誇大精通三階教義的神昉的作用，雖然他爲玄奘譯本作序。畢竟，卧佛院<hi rend="bold">59</hi>號窟僅刊刻一小段《十輪經》經文，且該節文并未討論三階教的重要觀點<hi rend="dash">──</hi>既没有描述末法，也没有提及對犯戒僧人無條件的尊敬。其主要目的似乎是鼓勵修定，并給予俗人爲修持者提供一切所需資源的合法性，以防他們破戒，或承受退轉之苦。如此看來，將卧佛院《十輪經》節文的刊刻與該经址三階教活動相聯繫，似乎是存在問題的。<note>持該觀點的學者，如李琛妍<ref type="biblio" target="LeeSonyaS2009">第65－66頁</ref>。</note>刊刻節文不是出自該經舊譯本，而是出自玄奘譯本的事實，或許更加表明<hi rend="bold">59</hi>號窟禪修經文的擇編者在刻意避免與三階教的這種關聯。
+                    <anchor xml:id="Wenzel_end_zh"/>
+                    </p>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The <hi rend="italic">Sutra on the Ten Wheels</hi>
+                </head>
+                <head type="author">Claudia Wenzel</head>
+                <p>
+                    <anchor xml:id="Wenzel_start"/>An excerpt taken from the <hi rend="italic">Great Vehicle Great Collection Sutra on the Earth-Store Bodhisattva and the Ten
+                        Wheels</hi> (<hi rend="italic">
+                        <foreign xml:lang="sa">*<!--Mahā­yāna­mahā­samnipāta­kṣiti­garbha­-->daśa­cakra-sūtra</foreign>
+                    </hi>; <hi rend="italic">Dasheng daji Dizang shilun jing </hi>
+                    <foreign xml:lang="zh">大乘大集地藏十輪經</foreign>; T#411, 13: 721a–777c; hereafter <hi rend="italic">Sutra on the Ten Wheels</hi>) was engraved on wall f in cave <hi rend="bold">59</hi>. It is extracted from scroll 3 of this sutra, from the first part of chapter 3, entitled <hi rend="italic">Chapter on Baseless Actions</hi> (<hi rend="italic">Wuyi xing pin </hi>
+                    <foreign xml:lang="zh">無依行品</foreign>),<note>See the list of chapter titles and a general summary of the contents of the sutra in <ref type="biblio" target="ZhangZong2003dID">10–15</ref>.</note> and sets out an instruction given by the Buddha on the cultivation of concentration (<hi rend="italic">xiuding </hi>
+                    <foreign xml:lang="zh">修定</foreign>). This excerpt<note>The excerpt spans T#411, 13: 735b13–736a11.</note> constitutes the first part of a newly edited compilation sponsored by a certain Li She <foreign xml:lang="zh">李涉</foreign>, the second part of which is composed of a total of fifteen excerpts taken from the <hi rend="italic">Scripture on the Secret Essentials of Meditation</hi> (<hi rend="italic">Chan mi </hi>
+                    <hi rend="italic">yao jing </hi>
+                    <foreign xml:lang="zh">禪秘要經</foreign>).<note>See the article “The <hi rend="italic">Secret Essentials of Meditation</hi>: the Authority of Meditation in the Kaiyuan Era” by Eric M. Greene in the present volume.</note> In what follows, I will give a short introduction to the <hi rend="italic">Sutra on the Ten Wheels</hi> in general, thereby hoping to clarify some of the reasons why this short passage appears at the Grove of the Reclining Buddha. </p>
+                <div>
+                    <head>The Translation by Xuanzang</head>
+                    <p>The <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> text edition of the <hi rend="italic">Sutra on the Ten Wheels</hi> provides some interesting details about its translation process. Attached at the end of the first scroll is a list of the participants who assisted Xuanzang <foreign xml:lang="zh">玄奘</foreign> (ca. 602–664) in the translation court (<hi rend="italic">fanjing yuan </hi>
+                        <foreign xml:lang="zh">翻經院</foreign>) of Da Ci’en Monastery <foreign xml:lang="zh">大慈恩寺</foreign> at the capital, Chang’an <foreign xml:lang="zh">長安</foreign>. The date of the translation is given as the twenty-third day of the first month of the second year of the <hi rend="italic">yonghui </hi>
+                        <foreign xml:lang="zh">永徽</foreign> era (February 18, 651). Apart from Xuanzang, the head of the project, who “offered the translation ordered by Imperial edict” (<hi rend="italic">feng zhao yi </hi>
+                        <foreign xml:lang="zh">奉詔譯</foreign>), the list of participants comprises the names of 15 renunciants (<hi rend="italic">
+                            <foreign xml:lang="sa">śramaṇas </foreign>
+                        </hi>
+                        <foreign xml:lang="zh">沙門</foreign>) from 12 different monasteries and lists their functions: Three of them served as scribes (<hi rend="italic">bishou </hi>
+                        <foreign xml:lang="zh">筆受</foreign>), three as verifiers of [Sanskrit] words (<hi rend="italic">zhengwen </hi>
+                        <foreign xml:lang="zh">證文</foreign>), two “corrected the characters” (<hi rend="italic">zhengzi </hi>
+                        <foreign xml:lang="zh">正字</foreign>), and seven more “verified the meaning” (<hi rend="italic">zhengyi </hi>
+                        <foreign xml:lang="zh">證義</foreign>).<note xml:id="postscript_date">T#411, 13: 728a11–20. The fact that this particular postscript is based on a manuscript kept in the <foreign xml:lang="ja">Shōgozō </foreign>
+                            <foreign xml:lang="zh">聖語藏</foreign> collection of the imperial storehouse, <foreign xml:lang="ja">Shōsōin </foreign>
+                            <foreign xml:lang="zh">正倉院</foreign>, in Nara (see T#411, 13: 728 note 1), may account for the discrepancy between the translation date given here, and the date given in the preface to T#411, see below, <ptr type="infrafootnote" target="preface_date"/>. <!--: “(永徽二年正月廿三日於長安大慈恩寺翻經院法師玄奘奉　詔譯)
+                        　(大慈恩寺沙門大乘光筆受　法海寺沙門神昉筆受)
+                        　(大總持寺沙門道觀筆受　蒲洲普救寺沙門行友證文)
+                        　(普光寺沙門道智證文　汴洲真諦寺沙門玄忠證文)
+                        　(弘福寺沙門明濬正字　大總持寺沙門玄應正字)
+                        　(弘福寺沙門文備證義　蒲洲栖巖寺沙門神泰證義)
+                        　(廓洲法講寺沙門道深證義　寶昌寺沙門法祥證義)
+                        　(羅漢寺沙門慧貴證義　實際寺沙門道明證義)
+                        　(大總持寺沙門道洪證義　大慈恩寺沙門玄奘奉詔譯)”-->
+                        </note>
+                    </p>
+                    <p>A preface to the new translation, written by one of the three scribes, the Korean renunciant Sinbang <foreign xml:lang="zh">神昉</foreign> (?–695)<note>The <hi rend="italic">Relic Pagoda Inscription of Dharma Master Sinbang of Ci’en Monastery of the Tang</hi> (<hi rend="italic">Tang Ci’en Si Sinbang fashi ta­ming </hi>
+                            <foreign xml:lang="zh">唐慈恩寺神昉法師塔銘</foreign>) was compiled by a certain Wu Sansi <foreign xml:lang="zh">武三思</foreign> in 695, in the fifth month of the first year of the <hi rend="italic">zhengsheng </hi>
+                            <foreign xml:lang="zh">證聖</foreign> era; see <ref type="biblio" target="Baokecongbian">18207</ref>.</note> from Fahai Monastery <foreign xml:lang="zh">法海寺</foreign>, is attached to the end of the sutra, following scroll 10.<note>T#411, 13: 777a17–c3.<!-- A partial translation of this preface, covering T#411, 13: 777a27–b4, is found in <ref type="biblio" target="Zhiru2007">62</ref>.--></note> 
+                        
+                        Sinbang was one of Xuanzang’s long-standing collaborators, who participated in some of his most important translation projects. He is known to have been a member of the first translation workshop at Hongfu Monastery <foreign xml:lang="zh">弘福寺</foreign> in 646.<note>See the comment in the <hi rend="italic">Kaiyuan Era Catalog of <foreign xml:lang="sa">Śākyamuni</foreign>’s Teachings</hi>, T#2154, 55: 559a24–b3.</note> When the <hi rend="italic">Sutra on the Ten Wheels</hi> was translated in 651, Sinbang may also have joined the translation court, because of his close personal affiliation with this particular text, a fact that becomes evident in his preface. Moreover, Sinbang later composed a commentary on the sutra, entitled <hi rend="italic">Extracts from the Sutra on the Ten Wheels</hi> (<hi rend="italic">Shilun jing chao </hi>
+                        <foreign xml:lang="zh">十輪經抄</foreign>), which is now lost.<note>
+                            <ref type="biblio" target="Zhiru2007">63</ref> points out that this commentary in two or three scrolls is attributed to a certain Great Vehicle Master Bang <foreign xml:lang="zh">大乘昉師</foreign> in the following Japanese catalogs: The <hi rend="italic">Chapters and Commentaries of the <foreign xml:lang="ja">Hossō</foreign> School</hi> (<hi rend="italic">
+                                <foreign xml:lang="ja">Hossō shū shōsho </foreign>
+                            </hi>
+                            <foreign xml:lang="zh">法相宗章疏</foreign>, T#2180, 55: 1139a9); the <hi rend="italic">Catalog of the Transmission of the Lamp in the Eastern Region</hi> (<hi rend="italic">
+                                <foreign xml:lang="ja">Tōiki dentō mokuroku </foreign>
+                            </hi>
+                            <foreign xml:lang="zh">東域傳燈目録</foreign>, T#2183, 55: 1150b22; and the <hi rend="italic">Further Inroads into the Chapters and Commentaries of the <foreign xml:lang="ja">Hossō</foreign> School</hi> (<hi rend="italic">
+                                <foreign xml:lang="ja">Chūshin hossō shū shōsho </foreign>
+                            </hi>
+                            <foreign xml:lang="zh">注進法相宗章疏</foreign> T#2181, 55: 1141b10).</note>
+                    </p>
+                    <p>In his preface to the <hi rend="italic">Sutra on the Ten Wheels</hi>, Sinbang
+                        first gives an introduction on the significance of this sutra for the
+                        Buddhist teaching in general, followed by more details on the
+                        translation:</p>
+                    <quote>The translation started on January 27, 651, and was completed on February 10, 652; it comprises a total of eight chapters in ten scrolls. Comparing the new translation to the old texts, what the old texts already contained is much clearer now, and what they were lacking is completely recorded in the present text.<note xml:id="preface_date">T#411, 13: 777b24–27: <foreign xml:lang="zh">“粵以永徽二年歲次辛亥正月乙未，盡其年十二月甲寅翻譯始畢，凡八品十卷。以今所翻比諸舊本，舊本已有今更詳明，舊本所無斯文具載。”</foreign> Note the different translation date given in the postscript of the <foreign xml:lang="ja">Shōsōin </foreign>
+                            <foreign xml:lang="zh">正倉院</foreign> manuscript, see above, <ptr type="infrafootnote" target="postscript_date"/>.</note>
+                    </quote>
+                    <p>Sinbang refers here to the earlier translation of the sutra; he believes that no
+                        record of its transmission has been handed down.<note>T#411, 13: 777b8–9: <foreign xml:lang="zh">“舊經之來，年代蓋久，但譜第遺目，傳人失記。”</foreign>
+                        </note> He is worried about the reliability of this translation, which may not do justice to the sutra’s extraordinary significance for the current world-age. As he sets forth at the beginning of his preface, in former times, the teaching of the One Vehicle was flourishing, because the wisdom of the Buddha was still available everywhere. But times have changed, and now</p>
+                    <quote>the [period of] the Correct Dharma belongs to the past, and for a long time we have been dwelling in [the periods of] the Semblance and the Decline [of the Dharma], in a different time with regard to concentration, wisdom, and meritorious virtue, which is characterized by degenerate ways instead of purification, and thus [distinguishes between] the way of the One Vehicle and the Three Vehicles. How could they be made to run in the same rut?<note>T#411, 13: 777a23–25: <foreign xml:lang="zh">“正法既往、久當像末，定慧與福德異時，醇化與澆風殊運，然則一乘三乘之駕，安可以同其轍哉？”</foreign>
+                        </note>
+                    </quote>
+                    <p>Then he continues by saying that, “the <hi rend="italic">Sutra on the Ten Wheels</hi> is the appropriate teaching for this land in the [age of the] Decline of the Dharma <foreign xml:lang="zh">十輪經者，則此土末法之教也。</foreign>” He finds in the sutra the only cure for the diseases of the current age, because it “brings to fruition the way of the Three Vehicles <foreign xml:lang="zh">成三乘之道果</foreign>.”<note>See also the translation of part of the preface (T#411, 13: 777a27–b4) in <ref type="biblio" target="Zhiru2007">62</ref>.</note>
+                    </p>
+                    <p>Without explicitly saying so, Sinbang refers here to a particular teaching, that of the Three Levels (<hi rend="italic">sanjie </hi>
+                        <foreign xml:lang="zh">三階</foreign>) movement, which was founded under the Sui dynasty by Xinxing <foreign xml:lang="zh">信行</foreign> (540–594), and still thriving in Sinbang’s time. That Sinbang was familiar with the teachings of Xinxing is known from a fragment of his <hi rend="italic">Extracts from the Sutra on the Ten Wheels</hi>, which has survived as a quotation in a later Japanese work of the Pure Land School. In this commentary, Sinbang claims that Xinxing</p>
+                    <quote>only took this sutra [i.e. the <hi rend="italic">Sutra on the Ten Wheels</hi>] as standard, with the intention of making studies accord with the capacities [of the practitioners], and the teachings accord with the maladies. He held the times to be the Decline of the Dharma, the capacities to be that of the Three Vehicles, and the best practice to be that of meritorious virtue.<note>
+                            <foreign xml:lang="zh">“獨尺此經，欲使學必依根，法皆應病。以爲時當未法，根被三乗，行以福德爲大。”</foreign> In scroll 6 of the <hi rend="italic">
+                                <foreign xml:lang="ja">Shaka jōdo gungi ron tanyōki </foreign>
+                            </hi>
+                            <foreign xml:lang="zh">釋净土群疑論探要記</foreign>, held in the Taipei National Central Library Buddhist Rare Book Collection <foreign xml:lang="zh">國家圖書館善本佛典 </foreign>, accessible via CBETA, D44, no. 8914, 291b4–292a2. Translation modified after <ref type="biblio" target="Zhiru2007">63</ref>.</note>
+                    </quote>
+                    <p>The influence of the <hi rend="italic">Sutra on the Ten Wheels</hi>—in the earlier translation, which will be discussed below—on the Three Levels Teaching is indisputable, as Xinxing commonly quoted from it in his commentaries. The sutra cave at Jinchuanwan <foreign xml:lang="zh">金川湾</foreign>, in Chunhua County <foreign xml:lang="zh">淳化縣</foreign>, Shaanxi Province, which was cut out by followers of the Three Levels Teaching in 662–670, houses a complete version of the sutra, carved in registers 4–11 on the east wall inside the cave. This stone sutra is located directly above three of Xinxing’s scriptures. Their re-discovery in the 1980s revolutionized academic studies on the Three Levels Teaching, a teaching that had finally expired in the tenth century after a chequered history of three hundred years and four imperial edicts controlling and restricting its institutions.</p>
+                    <p>It is, however, by no means clear how deep Sinbang’s commitment to the sutra really was, and whether it played a major role in his religious life. After all, he had also participated in Xuanzang’s <hi rend="italic">magnum opus</hi>, the translation of the <hi rend="italic">Great Perfection of Wisdom Sutra</hi> (<hi rend="italic">
+                            <foreign xml:lang="sa">Mahā­prajñā­pāramitā-sūtra</foreign>
+                        </hi>; <hi rend="italic">Da bore boluomiduo jing </hi>
+                        <foreign xml:lang="zh">大般若波羅蜜多經</foreign>; T#220) in 600 scrolls, and in his other surviving works, he is usually referred to as a <foreign xml:lang="sa">Yogācāra</foreign> scholar.<note>
+                            <ref type="biblio" target="Zhiru2007">61</ref>.
+                        </note> An account ascribing to him typical Three Levels practices like alms begging, repenting six times daily, and zealous asceticism, is found in the <hi rend="italic">Record of [Persons and Events] to be Used as Mirrors by the Disciples of <foreign xml:lang="sa">Śākya</foreign>
+                        </hi> (<hi rend="italic">Shimen zijing lu </hi>
+                        <foreign xml:lang="zh">釋門自鏡録</foreign>; T#2083, 51: 802a16–826a9).<note>For a discussion of the authorship and date of this work, see <ref type="biblio" target="ChenJinhua2007">21, 37</ref>, who proposes that it was written sometime between 698 and 704. Some doubt remains whether the Sinbang mentioned in this work is identical with the monk by the same name who participated in Xuanzang’s translation project: In the <hi rend="italic">Record of [Persons and Events] to be Used as Mirrors by the Disciples of <foreign xml:lang="sa">Śākya</foreign>
+                            </hi>, a certain “Sinbang from Cibei Monastery <foreign xml:lang="zh">慈悲寺神昉</foreign> . . . often said that beings ought not recite Mahayana sutras <foreign xml:lang="zh">常説衆生不合讀誦大乘經</foreign>”; yet Sinbang, the translator, first stayed at Fahai Monastery <foreign xml:lang="zh">法海寺</foreign>, and moved later to Da Ci’en Monastery <foreign xml:lang="zh">大慈恩寺</foreign> to join Xuanzang’s team. This Sinbang was proficient in Mahayana Buddhism; the compiler of the <hi rend="italic">Further Inroads into the Chapters and Commentaries of the <foreign xml:lang="ja">Hossō</foreign> School</hi>, <foreign xml:lang="ja">Zōshun </foreign>
+                            <foreign xml:lang="zh">藏俊</foreign>, calls him “Mahayana [Sin]bang <foreign xml:lang="zh">大乘昉</foreign>” (T#2181, 55: 1141b10). He was one of the most accomplished students of Xuanzang; together with Jiashan <foreign xml:lang="zh">嘉尚</foreign> (635~683–706~755), Puguang <foreign xml:lang="zh">普光</foreign> (601~644–655~700), and Kuiji <foreign xml:lang="zh">窺基</foreign> (632–682), he became known as one of “the four philosophers in the succession of [Xuan]zang <foreign xml:lang="zh">奘門四哲</foreign>”. </note> This account not only stresses Sinbang’s excessive commitment to the <hi rend="italic">Sutra on the Ten Wheels</hi>, but also ascribes to him a general condemnation of Maha­yana sutras, resulting in his body burning in hell after his demise.<note>The short account on Sinbang’s life at T#2083, 51: 806b24–c5 is translated in <ref type="biblio" target="Zhiru2007">63–64</ref>.</note> Here we doubtless have a case of a polemic against the Three Levels. A certain renunciant Xiaoci <foreign xml:lang="zh">孝慈</foreign> is reproached in exactly the same words, allegedly having preached that “it is not proper to recite Great Vehicle Sutras <foreign xml:lang="zh">不合讀誦大乘經</foreign>,” because those who do so, will end up in hell.<note>Compare the verdict on Xiaoci (T#2083, 51: 806b6–7: <foreign xml:lang="zh">“常言不合讀誦大乘經，讀誦者，入十方阿鼻地獄。”</foreign>) with that on Sinbang (T#2083, 51: 806b26–27:<foreign xml:lang="zh"> “常説衆生不合讀誦大乘經，讀誦者，墮地獄。”</foreign>). At the core of these accusations probably lies a different understanding of “Great Vehicle Sutras.” The Teaching of the Three Levels distinguishes between three levels of human capacity for understanding the Buddhist teachings. Beings of the first level possess the highest capacities and benefit from sutras of the One Vehicle (<hi rend="italic">
+                                <foreign xml:lang="sa">ekayāna</foreign>
+                            </hi>; <hi rend="italic">yisheng </hi>
+                            <foreign xml:lang="zh">一乘</foreign>), while those of the second level are in need of sutras classified as teaching the Three Vehicles (<hi rend="italic">
+                                <foreign xml:lang="sa">triyāna</foreign>
+                            </hi>; <hi rend="italic">sansheng </hi>
+                            <foreign xml:lang="zh">三乘</foreign>), like the <hi rend="italic">Sutra on the Ten Wheels</hi>. The author of the <hi rend="italic">Record of [Persons and Events] to be Used as Mirrors by the Disciples of <foreign xml:lang="sa">Śākya</foreign>
+                            </hi> identified “Great Vehicle Sutras” as those teaching the One Vehicle, first of all the <hi rend="italic">Lotus Sutra</hi>. While Three Level followers did not reject the <hi rend="italic">Lotus Sutra </hi>
+                            <hi rend="italic">per se</hi>—it was also carved in full on the west wall of the Jinchuanwan cave—they would have insisted that the capacity of human beings of the third level was in such a degenerate state, that only sutras and doctrines classified as universal (<hi rend="italic">pu </hi>
+                            <foreign xml:lang="zh">普</foreign>) teachings could be of any benefit to them. Almost all beings living in the current time of the Decline of the Dharma belong to the third level; very few could be said to possess the capacities of the second level, and none that of the first level. See also <ref type="biblio" target="Hubbard2001">93</ref> for a chart with summary characteristics of the Three Levels.</note>
+                    </p>
+                    <p>In the light of this evidence, it may be concluded that Sinbang certainly had a personal affiliation with the <hi rend="italic">Sutra on the Ten Wheels</hi>, as he was qualified to write a preface to it, but his preface stays within the common frame of praising the sutra’s significance for the current world-age, followed by a eulogy of Xuanzang’s achievements in securing precious sutras from India and masterfully translating them. The account of Sinbang’s misguided religious activities stresses his sympathy with the Three Level Teaching and may best be seen in relation to the contemporary restrictions imposed on the Three Levels Teaching under Empress Wu Zetian <foreign xml:lang="zh">武則天</foreign> (r. 684–704) in 699.<note>This implies that the dating of this work to 698–704 as suggested by <ref type="biblio" target="ChenJinhua2007">37</ref> is correct.</note>
+                    </p>
+                </div>
+                <div>
+                    <head>The Earlier Anonymous Translation</head>
+                    <p>The first catalog that mentions an earlier translation of the <hi rend="italic">Sutra on the Ten Wheels</hi> is the <hi rend="italic">Record of the Three Jewels in Successive Dynasties</hi> (<hi rend="italic">Lidai sanbao ji </hi>
+                        <foreign xml:lang="zh">歷代三寶紀</foreign>; T#2034, 49: 22–127) compiled by Fei Changfang <foreign xml:lang="zh">費長房</foreign> (–574–597–) in 597. Here, an <hi rend="italic">Extended Sutra on the Ten Wheels</hi> (<hi rend="italic">Fangguang shilun jing </hi>
+                        <foreign xml:lang="zh">方廣十輪經</foreign>) in seven scrolls is listed under the category of “anonymous translations of Great Vehicle sutras” <foreign xml:lang="zh">大乘修多羅失譯</foreign>, but without any further information.<note>T#2034, 49: 112b3.</note> This entry provides evidence that the <hi rend="italic">Sutra on the Ten Wheels</hi> was circulating in 597. Earlier records like the reliable <hi rend="italic">Compilation of Notes on the Issuing of the Tripitaka</hi> (<hi rend="italic">Chu sanzang jiji </hi>
+                        <foreign xml:lang="zh">出三藏記集</foreign>; T#2145, 55: 1–114) conspicuously do not mention it.<note>
+                            <ref type="biblio" target="Zhiru2007"/>, in her Appendix 1, 225–228, evaluates the information on the <hi rend="italic">Great Extended Sutra on the Ten Wheels</hi> found in the catalogs and concludes that it was not necessarily a work of the fifth century, but certainly known in the sixth century. For Fei Changfang’s policy of including more works into the Buddhist canon than ever before, see <ref type="biblio" target="Storch2016"/>.</note>
+                        The next catalog that lists a “<hi rend="italic">Great Extended Sutra on the Ten Wheels</hi> in ten scrolls (or in eight scrolls)” is the <hi rend="italic">Catalog of All Canonical Scriptures</hi> (<hi rend="italic">Zhongjing mulu </hi>
+                        <foreign xml:lang="zh">衆經目録</foreign>), compiled in 602 by Yancong <foreign xml:lang="zh">彥琮</foreign> (557–610).<note>T#2147, 55: 152c5: <foreign xml:lang="zh">“大方廣十輪經十卷（或八卷）。”</foreign>
+                        </note> The <hi rend="italic">Record of the Three Jewels in Successive Dynasties</hi> and Yancong’s catalog are the only available evidence of the earlier version of the sutra, before Xuanzang set out to retranslate it. The number of scrolls is given as seven, eight, or ten. Yancong’s catalog seems to indicate that the sutra was known in two different lengths, comprising either eight or ten scrolls. </p>
+                    <p>The <hi rend="italic">Sutra on the Ten Wheels</hi> is also listed and discussed in all bibliographical catalogs of the Tang dynasty, starting with the <hi rend="italic">Notes on the Illustrations to the Translations of Scriptures of Old and Modern Times</hi>
+                        <note>Translation of the title by <ref type="biblio" target="Storch2016">128–129</ref>, who explains that Jingmai wrote his catalog as an explanation to the portraits of famous translators at display on the walls of Da Ci’en Monastery in Chang’an.</note> (<hi rend="italic">Gujin yijing tu ji </hi>
+                        <foreign xml:lang="zh">古今譯經圖記</foreign>) by Jingmai <foreign xml:lang="zh">靖邁</foreign> (active 627–649),<note>T#2151, 55: 367b10–11.</note> one of Xuanzang’s collaborators in the translation court of Da Ci’en Monastery.
+                        
+                        The focus of interest in the bibliographical catalogs is, however, not the authenticity of the translation by Xuanzang, which is beyond doubt, but its relationship to another, different earlier translation in eight scrolls, entitled <hi rend="italic">Great Extended Sutra on the Ten Wheels</hi> (<hi rend="italic">
+                            <foreign xml:lang="sa">Mahāvaipulyadaśacakra-sūtra</foreign>
+                        </hi>; <hi rend="italic">Da fangguang shilun jing </hi>
+                        <foreign xml:lang="zh">大方廣十輪經</foreign>; T#410, 13: 681a–720a). </p>
+                    <p>Catalogs compiled after Xuanzang’s translation mainly focus on exploring the relationship between the earlier and the more recent translations. The <hi rend="italic">Catalog of All Scriptures</hi> (<hi rend="italic">Zhongjing mulu </hi>
+                        <foreign xml:lang="zh">衆經目録</foreign>) by Jingtai <foreign xml:lang="zh">静泰</foreign> (fl. 660–666)<note>For a comprehensive discussion of this catalog, see <ref type="biblio" target="Zacchetti2016"/>.</note> informs us that the sutra was translated during the <hi rend="italic">yonghui </hi>
+                        <foreign xml:lang="zh">永徽</foreign> era (650–655) from the same text as the earlier <hi rend="italic">Great Extended Sutra on the Ten Wheels</hi>.<note>T#2148, 55: 189b25–28: <foreign xml:lang="zh">“《大方廣十輪經》八卷（或七卷一百一十紙）。《大乘大集地藏十輪經》十卷（一百七十一紙），唐永徽年玄奘譯。右二經同本異譯。”</foreign>
+                        </note>
+                    </p>
+                    <p>Daoxuan’s <foreign xml:lang="zh">道宣</foreign> (596–667) comprehensive <hi rend="italic">Records of the Inner Canon (Buddhist Works) of the Great Tang</hi> (<hi rend="italic">Da Tang neidian lu </hi>
+                        <foreign xml:lang="zh">大唐内典録</foreign>), compiled in 664, lists the two translations separately, the <hi rend="italic">Great Extended Sutra on the Ten Wheels</hi> in eight scrolls under “Great Vehicle Sutras, translated once <foreign xml:lang="zh">大乘經一譯</foreign>,”<note>T#2149, 55: 303a27: <foreign xml:lang="zh">“《大方廣十輪經》（八卷）一帙。”</foreign>
+                        </note> and the <hi rend="italic">Sutra on the Ten Wheels</hi> in ten scrolls under “Retranslations of Great Vehicle Sutras <foreign xml:lang="zh">大乘經重翻</foreign>.”<note>T#2149, 55: 305b26: <foreign xml:lang="zh">“《大乘大集地藏十輪經》（十卷一帙）。”</foreign>
+                        </note> This is, of course, a contradiction: If the earlier version in eight scrolls were a single translation, the later version in ten scrolls cannot have been a retranslation of it. Finally, Daoxuan concludes that “both versions are more or less the same <foreign xml:lang="zh">二本大同</foreign>.”<note>T#2149, 55: 314a10–13: <foreign xml:lang="zh">“《大乘大集地藏十輪經》（十卷一百七十一紙），唐永徽年玄奘於京師慈恩寺譯。右一經前譯稱《大方廣十輪經》，八卷，失翻人代，文義分明。二本大同。”</foreign>
+                        </note>
+                    </p>
+                    <p>In 695, the <hi rend="italic">Catalog of Sutras, Authorized by the Great Zhou</hi> (<hi rend="italic">Da Zhou kanding zhongjing mulu </hi>
+                        <foreign xml:lang="zh">大周刊定衆經目録</foreign>) compiled by Mingquan <foreign xml:lang="zh">明佺</foreign> (d. after 712), for the first time provides more details on the earlier <hi rend="italic">Great Extended Sutra on the Ten Wheels</hi> in eight (or seven) scrolls, which is said to have been translated by <foreign xml:lang="sa">Dharmakṣema</foreign> (Tan Wuchen <foreign xml:lang="zh">曇無讖</foreign>; 385–433) in Guzang <foreign xml:lang="zh">姑臧</foreign>, the capital of the Northern Liang dynasty <foreign xml:lang="zh">北凉</foreign> (386–403).<note>T#2153, 55: 384a25–26: <foreign xml:lang="zh">“《大方廣十輪經》，一部八卷（或七卷一百二十四紙），右北凉沙門曇無讖於姑臧譯，出《長房録》。”</foreign><!--T#2153, 55: 384c15–17:「大方等大集地藏菩薩十輪經一部十卷。右大唐永徽年三藏玄奘於京師大慈恩寺譯。出内典録。T#2153, 55: 461a27:「大方廣十輪經一部八卷(一百二十四紙) T#2153, 55: 461b17:「大方等大集地藏菩薩十輪經一部十卷-->
+                        </note> Mingquan claims to have gained this information from Fei Changfang, a claim that cannot be verified in the surviving edition of the <hi rend="italic">Record of the Three Jewels in Successive Dynasties</hi>.<note>
+                            <ref type="biblio" target="Zhiru2007">227</ref>.</note> Nevertheless, from now on, the earlier translation of the sutra was known as the “Northern Liang edition.” </p>
+                    <p>The <hi rend="italic">Kaiyuan Era Catalog of <foreign xml:lang="sa">Śākyamuni</foreign>’s Teachings</hi> (<hi rend="italic">Kaiyuan shijiao lu </hi>
+                        <foreign xml:lang="zh">開元釋教録</foreign>), compiled by Zhisheng <foreign xml:lang="zh">智昇</foreign> (ca. 669–740) in 730, accepts the attribution to the Northern Liang dynasty, but prefers to classify the translation as anonymous.<note>T#2154, 55: 702b15–16: <foreign xml:lang="zh">“《大方廣十輪經》八卷（一百九紙）。失譯，今附《北凉録》。”</foreign>
+                        </note> This catalog also distinguishes between the earlier translation in eight scrolls, and the translation by Xuanzang in ten scrolls, stating that the two are different translations of the same text (<hi rend="italic">tongben yishi </hi>
+                        <foreign xml:lang="zh">同本異譯</foreign>).<note>T#2154, 55: 588c4–8: <foreign xml:lang="zh">“《大乘大集地藏十輪經》十卷（第十三分一帙），大唐三藏玄奘譯（出《内典録》第二譯）。《大方廣十輪經》八卷，失譯（今附北凉録第一譯）。右二經同本異譯。”</foreign>
+                        </note> Zhisheng even comments on Dao­xuan’s error of first listing the earlier version as a single translation (<hi rend="italic">danben </hi>
+                        <foreign xml:lang="zh">單本</foreign>), and later classifying Xuanzang’s more recent text as a retranslation (<hi rend="italic">chongyi </hi>
+                        <foreign xml:lang="zh">重譯</foreign>) of that earlier text.<note>T#2154, 55: 578b11: <foreign xml:lang="zh">“以舊《十輪經》爲單本，新《十輪經》爲重譯八誤。”</foreign>
+                        </note>
+                    </p>
+                    <p/>
+                </div>
+                <div>
+                    <head>The Carved Passage in Both Translations</head>
+                    <p>Both translations, the earlier and the more recent, have been characterized as “sufficiently similar in content.”<note>
+                            <ref type="biblio" target="Zhiru2007">30</ref>.</note> However, the number of chapters and their distribution over the scrolls are different in the two versions: While the <hi rend="italic">Great Extended Sutra on the Ten Wheels</hi> counts 15 chapters in only eight scrolls, the <hi rend="italic">Sutra on the Ten Wheels</hi> has eight chapters distributed over ten scrolls. As a result, some chapters in Xuanzang’s text are very long. Therefore, his third <hi rend="italic">Chapter on Baseless Actions</hi> (<hi rend="italic">Wuyi xing pin </hi>
+                        <foreign xml:lang="zh">無依行品</foreign>), and his fourth <hi rend="italic">Chapter on Supportive Actions</hi> (<hi rend="italic">Youyi xing pin </hi>
+                        <foreign xml:lang="zh">有依行品</foreign>) have been subdivided into three parts, and his sixth <hi rend="italic">Chapter on the Path of Good Activities</hi> (<hi rend="italic">Shanye dao pin </hi>
+                        <foreign xml:lang="zh">善業道品</foreign>), as well as his seventh <hi rend="italic">Chapter on the Attributes of the Fields of Merit</hi> (<hi rend="italic">Futian xiang pin </hi>
+                        <foreign xml:lang="zh">福田相品</foreign>) have been subdivided into two parts.</p>
+                    <p>The similarity in structure and content of both translations becomes clearer, when we compare the passage<!-- taken from Xuanzang’s translation--> that was carved in cave <hi rend="bold">59</hi> (T#411, 13: 735b13–736a11) with the respective passage in the earlier anonymous translation (T#410, 13: 693b5–c16). In the earlier translation, the passage is located in the fifth chapter, entitled <hi rend="italic">Chapter on the Attributes of the Wheels</hi> (<hi rend="italic">Xiang­lun pin </hi>
+                        <foreign xml:lang="zh">相輪品</foreign>) in scroll 3. Xuanzang’s translation places it in the first part of chapter 3, the <hi rend="italic">Chapter on Baseless Actions</hi>, also in scroll 3. In both versions, the relative position of the passage in the sequence of events in the sutra as a whole remains the same. </p>
+                    <p>The same is true for the inherent structure of the passage, which may be divided into four parts: In the first part, the Buddha addresses Great <foreign xml:lang="sa">Brahmā</foreign> to explain to him the first set of the ten baseless actions, followed by a warning about the negative effects that they produce. In the second part, the Buddha presents to Great <foreign xml:lang="sa">Brahmā</foreign> another set of ten baseless actions, followed by an even longer warning about their undesirable effects, which may lead to rebirth in hell. In the third part, the Buddha addresses <foreign xml:lang="sa">Ājñāta Kauṇḍinya</foreign>, one of the first five monks, to grant him an allowance to provide for meditating monks whatever they might need. Only in this way, the Buddha explains, will they receive all spiritual benefits of their meditation practice. The passage ends with a short verse spoken by the Buddha, praising those who cultivate and practice meditation.  </p>
+                    <p>While the interlocutors and the sequence of events are the same in the earlier and the later translations, the language is very different. First of all, the passage in the earlier translation is much shorter, comprising only 593 characters, compared to 894 characters in Xuanzang’s translation. This difference is solely due to the style of language. As usual, the terminology is more standardized in Xuanzang’s translation. Xuanzang’s two sets of the “doctrine (<hi rend="italic">dharma</hi>) of ten kinds of baseless actions <foreign xml:lang="zh">十種無依行法</foreign>” are named differently in the earlier translation. The first set is here called “ten unsalutary wheels” (<hi rend="italic">shi bushan lun </hi>
+                        <foreign xml:lang="zh">十不善輪</foreign>), and the second is described as “ten things preventing [the practitioner] from achieving meditative concentration <foreign xml:lang="zh">十事而不能得成就禪定</foreign>.” While Xuanzang consistently speaks about the “cultivation of concentration” (<hi rend="italic">xiuding </hi>
+                        <foreign xml:lang="zh">修定</foreign>), the earlier text has “cultivation of meditation” (<hi rend="italic">xiuchan </hi>
+                        <foreign xml:lang="zh">修禪</foreign>), and usually refers to “meditation” with the compound (<hi rend="italic">chanding </hi>
+                        <foreign xml:lang="zh">禪定</foreign>). In the transliteration of Indian names, there are also differences between the two text versions; however, the personages cited do not differ from each other. In sum, based on the text passage examined here, the earlier anonymous translation and that by Xuanzang may have been derived from the same original, or at least from two very similar source texts.</p>
+                </div>
+                <div>
+                    <head>Conclusion</head>
+                    <p>The significance of the <hi rend="italic">Sutra on the Ten Wheels</hi> for the history of Buddhism is twofold: It is one of the earliest sutras to establish the worship of a particular bodhisattva figure, namely the Earth-Store Bodhisattva (<foreign xml:lang="sa">Kṣitigarbha</foreign>; Dizang <foreign xml:lang="zh">地藏</foreign>), and it is well-known for its connection with the Three Levels Teaching.</p>
+                    <p>The foundation for the cult of the Earth-Store Bodhisattva as a saviour figure is laid down in the <hi rend="italic">Prefatory Chapter </hi>(<hi rend="italic">Xupin </hi>
+                        <foreign xml:lang="zh">序品</foreign>) of the sutra, where the Buddha praises this bodhisattva’s salvific qualities in our “vile age of the five turbulences” (<hi rend="italic">wuzhuo eshi </hi>
+                        <foreign xml:lang="zh">五濁惡世</foreign>). The <hi rend="italic">Prefatory Chapter</hi> also seems to have been influential for the iconography of this figure, because it describes the bodhisattva as a renunciant, dressed in a monk’s robe, like the original disciples of the Buddha, the Voice-Hearers (<hi rend="italic">
+                            <foreign xml:lang="sa">śrāvaka</foreign>
+                        </hi>; <hi rend="italic">shengwen </hi>
+                        <foreign xml:lang="zh">聲聞</foreign>). In his capacity to save from all kinds of perils, the Earth-Store Bodhisattva is able to supply his believers with wish-granting jewels (<hi rend="italic">
+                            <foreign xml:lang="sa">cintāmaṇi</foreign>
+                        </hi>; <hi rend="italic">ruyi zhu </hi>
+                        <foreign xml:lang="zh">如意珠</foreign>).<note>
+                            <ref type="biblio" target="Zhiru2007">30–33</ref>.</note> This bodhisattva also asks the Buddha to teach the <hi rend="italic">Sutra on the Ten Wheels</hi>; but in the main part of the sutra, he appears only rarely as an interlocutor. The core issue is actually the relationship of state and monastic institutions, with the sutra arguing for a complete autonomy of the Buddhist sangha. Moreover, the sutra defends the status of the ordained as untouchable, even when those wearing the robes of monks do not keep the monastic precepts, but violate them. </p>
+                    <p>It is this issue of unconditional respect for all monks that particularly appealed to the followers of the Three Levels Teaching. Profoundly convinced of their own sinful nature and absolute incapability to distinguish right from wrong, beings of the third level preferred to worship universally all members of the monastic community, irrespective of their moral behaviour. Xinxing in particular praised the “mute sheep monks” (<hi rend="italic">yayang seng </hi>
+                        <foreign xml:lang="zh">啞羊僧</foreign>), described in the <hi rend="italic">Great Extended Sutra on the Ten Wheels</hi>, as the ideal monks in our age of decline.<note>For the meaning of the mute sheep monks and their role in the liberation of beings of the third level see <ref type="biblio" target="Hubbard2001">89–92</ref>.</note>
+                    </p>
+                    <p>The <hi rend="italic">Great Extended Sutra on the Ten Wheels</hi> is one of the most cited sources in the works by Xin­xing, the founder of the Three Levels Teachings. As mentioned, its earlier translation was carved in its entirety into the east wall of the cave in Jinchuanwan in Shaanxi Province, where three more scriptures by Xinxing are found. By contrast, the translation of the <hi rend="italic">Sutra on the Ten Wheels</hi> by Xuanzang does not immediately evoke an association with this particular school. The preface to this translation, written by Sinbang, who was familiar with the doctrine of the Three Levels, should not be overemphasized in this respect. After all, cave <hi rend="bold">59</hi> at the Grove presents only a short passage taken from the <hi rend="italic">Sutra on the Ten Wheels</hi>, which discusses none of the issues important for the Three Levels Teaching: The carved text neither describes the Decline of the Dharma, nor does it invoke the unconditioned veneration of monks breaking the precepts. Its sole purpose seems to be the encouragement of meditation, and the authorization of all kinds of material support for meditating monks, in order to prevent them from breaking the precepts or suffering setbacks on their path to liberation. In this respect, it seems problematic to construe the presence of a passage from the <hi rend="italic">Sutra on the Ten Wheels</hi> at the Grove as a possible connection with Three Levels activities at the site.<note>As, for example, proposed by <ref type="biblio" target="LeeSonyaS2009">65–66</ref>.</note> The fact that the carved passage was not taken from the earlier translation of the sutra, but from the translation by Xuanzang, may even indicate that the editors of the meditation texts in cave <hi rend="bold">59</hi> preferred to distance themselves from such a connection. <anchor xml:id="Wenzel_end"/>
+                    </p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

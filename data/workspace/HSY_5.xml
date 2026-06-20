@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HSY_5">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">王僧歡建義元年造像題記</title>
+                <title xml:lang="en">Votive Inscription of 528 by Wang Senghuan</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>HSY（摩崖原石）</repository>
+                        <idno type="inventory">HSY_5</idno>
+                        <idno type="EDEp">HSY_5</idno>
+                        <idno type="jinshi">sutra-000103</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Votive Inscription of 528 by Wang Senghuan</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0528" when-custom="武泰:1" period="sino:dynasty:beiwei" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-huangshicliff"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：黄石崖5號刻經拓片。中國國家圖書館藏品，繆荃孫舊藏。刊於《北京圖書館藏中國歷代石刻拓本匯編》第5册：第84頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4236</citedRange></bibl>
+                        <bibl><ref target="#Lichengjinshixukao"/><citedRange unit="page">396</citedRange></bibl>
+                        <bibl><ref target="#Sekino_Tokiwa1925_31"/><citedRange unit="page">Text 2: 160</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong1996"/><citedRange unit="page">44</citedRange></bibl>
+                        <bibl><ref target="#Okada1997"/><citedRange unit="page">37</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">7</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="HSY_5.jpg">Rubbing A of HSY 5</ref></bibl>
+                        <bibl><ref target="HSY_4and5_scenery_DSC3037.jpg">Yellow Stone Cliff, position of votive inscriptions HSY 4 and HSY 5: niche 17 to the left, niches 14–16 above; photograph taken in 2012</ref></bibl>
+                        <bibl><ref target="HSY_5_stone_DSC3029.jpg">Yellow Stone Cliff, votive inscription HSY 5; photograph taken in 2012</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HSY_5"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>維大<g>魏</g>建<g>義</g>元<g>年</g>五月四日，清信士佛弟
+<lb n="2"/>子<g>雍</g>州<g>長</g>安人王僧<g>歡</g>，<g>敬</g>造尊像一軀，上
+<lb n="3"/><g>願</g>皇祚永隆，<g>歷</g><g>劫</g><g>師</g>僧、七世父母、兄弟<g>姊</g>妹、
+<lb n="4"/>妻子女<g>等</g>，及<g>善</g><g>友</g>知識、<g>邊</g>地<g>衆</g>生，常生佛
+<lb n="5"/><g>國</g>；<g>弥</g><g>勒</g>出世，<g>龍</g>華三<g>會</g>，<g>願</g>登<g>初</g>首。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>On the fourth day of the fifth month of the first year of the jianyi 建義 era of the Great Wei dynasty [June 6, 528], the layman of pure faith, disciple of the Buddha, Wang Senghuan of Chang’an in Yong Prefecture, respectfully made one figure of an honored image, praying that above the Emperor’s reign will last forever, and that the masters and monks of all ages, his ancestors of seven generations, the brothers and sisters, wife and children, as well as the virtuous friends and fellow practitioners, and all beings in the border lands, will be constantly reborn in a Buddha land; when Maitreya appears in the world, among the three assemblies under the Dragon Flower [tree], we pray that they will be the earliest and first to ascend.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

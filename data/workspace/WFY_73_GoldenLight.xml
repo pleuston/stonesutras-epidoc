@@ -1,0 +1,1187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="WFY_73_GoldenLight">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">WFY_73_GoldenLight</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>WFY_73（摩崖原石）</repository>
+                        <idno type="inventory">WFY_73_GoldenLight</idno>
+                        <idno type="EDEp">WFY_73_GoldenLight</idno>
+                        <idno type="jinshi">sutra-000388</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>WFY_73_GoldenLight</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-groveoftherecliningbuddha"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="">rubbing</ref></bibl>
+                        <bibl><ref target="">stone</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:WFY_73_GoldenLight"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+隸定録文Transcription《合部〈金光明經〉》The Synoptic Golden Light Sutra 73號窟<foreign xml:lang="en">d</foreign> 壁 <foreign xml:lang="en">Cave 73, wall d</foreign>檀三藏<g>經</g>開元十五年二月<g>鎸</g>了此題記位於第三十一至第四十三行上方，由右往左横向刊刻。
+<lb n="1"/>
+<lb n="T16n0664_0359c13"/><supplied reason="lost">《金光明經•序品•第一》</supplied>本録文根據窟壁上石經排印，以《大正藏》本《合部金光明經》卷一至卷四（T#664，16：359c14－379b5）對勘出校。關於字形與補充文字的處理，詳見本卷“凡例”。<supplied reason="lost">一 如是我聞：一時有關“如是我聞一時”梵文語法的斷句問題，見船山徹。 佛在王舍大城耆闍崛山。是時，如来遊扵无量甚深法性諸佛行處，過諸菩薩所行清浄。是《金光明》，諸經之王，若有聞者，則能思惟无上微妙甚深之義。如是經典，常為四方四佛世尊之所護持，東方阿閦、南方寳相、西无量壽、北微妙聲。我今當説懺悔等法，所生功德，為无有上，能壞諸苦、盡不善業。一切種智，而為根本；无量功德，之所莊嚴。滅除諸苦，與无量樂。 諸根不具，壽命損減，貧窮困苦，諸天捨離，親厚鬪訟，王法所加，各各忿諍，財物損耗，愁憂恐怖，悪星災異，衆邪蠱道，變怪相續，卧見悪夢，晝則愁惱， 當浄洗浴，聽是經典，至心清浄，著浄潔衣，專聽是經，甚深行處。是經威德，能悉消除，如是諸悪，令其寂滅。護世四王，將諸官屬， 并及无量，夜叉之衆，悉来擁護，是持經典。大辯天神、尼連河神、鬼子母神、地神堅牢、大梵尊天、三十三天、大神龍王、緊那羅王、迦樓羅王、阿脩羅王 與其眷屬，悉共至彼，擁護是人，晝夜不 離。我今所説，諸佛世尊，甚深祕密，微妙行處，億百千劫，甚難得值。若得聞經，若為他説，若心随喜，若設供養，如是之人， 扵无量劫，常為諸天、八部所敬。如是脩行，生功德者，得不思議，无量福聚。亦為十方 諸佛世尊、深行</supplied>
+<lb n="6"/><supplied reason="lost">菩薩，之所護持。著浄衣服，以上妙香，慈心供養，常不遠離。身意清浄，无有垢穢，歡喜悅豫，深樂是典。若得聽聞，當知善得，</supplied>人<supplied reason="lost">身</supplied>人道，及以正命。
+<lb n="T16n0664_0360a25"/><supplied reason="lost">若聞懺悔，執持在心，是上</supplied>善根， 
+<lb n="T16n0664_0360a26"/>諸佛所讚。 <supplied reason="lost">《金光明經•壽量品•第二》</supplied>
+<lb n="T16n0664_0360a28"/><supplied reason="lost">尒時，王舍</supplied>
+<lb n="7"/><supplied reason="lost">城中有菩薩摩訶薩名曰信相，已曾供養過去</supplied><g>无</g><supplied reason="lost">量億那由他百千諸佛，種諸善根。是信相菩薩作是思惟：何囙何緣釋迦</supplied>如 
+<lb n="T16n0664_0360b02"/><g>来</g>壽命<supplied reason="lost">短促，方</supplied>八十<supplied reason="lost">年？復更</supplied>念言：如佛<g>所説</g>，<supplied reason="lost">有</supplied>二<g>囙</g>緣，壽命<supplied reason="lost">得長。何等為</supplied>二？一者不<supplied reason="lost">殺，</supplied>二
+<lb n="T16n0664_0360b04"/><supplied reason="lost">者</supplied>
+<lb n="8"/><supplied reason="lost">施食。而我世尊扵无量百千億那由他阿僧祇劫脩不殺戒、</supplied><supplied reason="lost">具足十善、飲食惠施</supplied>不<supplied reason="lost">可限量，乃至己</supplied>身、<supplied reason="lost">骨、髓、血、肉充足飽</supplied>滿<supplied reason="lost">飢餓</supplied><g>衆</g>
+<lb n="T16n0664_0360b07"/>生，況餘飲食？大<supplied reason="lost">士如是至</supplied>心念佛，思是<supplied reason="lost">義</supplied>時，
+<lb n="T16n0664_0360b08"/>其室自然<supplied reason="lost">廣博嚴</supplied>事，天<supplied reason="lost">紺琉璃、種種衆寳</supplied>
+<lb n="9"/><supplied reason="lost">雜廁間錯以成其地，猶如如来所居浄土。有妙香氣過諸天香，煙雲垂布，遍滿其室。</supplied><supplied reason="lost">其室四面，各有四寳，上</supplied>妙<supplied reason="lost">高座</supplied>自然而出，純以天衣
+<lb n="T16n0664_0360b12"/>而<g>為</g>敷具。是妙<g>坐</g>上各有諸佛，<g>所</g>受<supplied reason="lost">用華衆寳</supplied>合<supplied reason="lost">成，扵蓮</supplied><g>華</g>上有四如<g>来</g>：
+<lb n="T16n0664_0360b14"/>東方名
+<lb n="10"/><supplied reason="lost">阿閦、南方名寳相、西方无量壽、北方微妙聲。是四如</supplied><supplied reason="lost">来自然而坐師子座上，放大光明照王舍城及</supplied>此三千大千世<g>界</g>，乃至十方恒河
+<lb n="T16n0664_0360b18"/>沙等諸佛世<g>界</g>，雨諸天<g>華</g>，作天 <supplied reason="lost">伎樂。</supplied><g>尒</g>時，三
+<lb n="T16n0664_0360b19"/>千<supplied reason="lost">大千</supplied>世<g>界所</g>有<g>衆</g>生以佛神力
+<lb n="11"/><supplied reason="lost">受天快樂，諸根不具即得具足。舉要言之，一切世間所有利益、未曾有事悉具出現。</supplied>
+<lb n="T16n0664_0360b22"/><supplied reason="lost">尒時信相菩薩見是</supplied><supplied reason="lost">諸佛及</supplied><supplied reason="lost">希有</supplied>事，歡喜踊
+<lb n="T16n0664_0360b23"/>躍，恭敬合掌向諸世尊，<supplied reason="lost">至</supplied>心<supplied reason="lost">念佛，作是</supplied>思惟：
+<lb n="T16n0664_0360b24"/>釋迦如<g>来</g>，<g>无</g>量功德，唯<g>壽</g>命中，心生<supplied reason="lost">疑惑。</supplied>云
+<lb n="12"/>
+<lb n="T16n0664_0360b25"/><supplied reason="lost">何如来壽命如是方八十年？尒時四佛以正遍知告信相菩薩：</supplied>“<g>善男子</g>！<supplied reason="lost">汝</supplied>
+<lb n="T16n0664_0360b27"/><supplied reason="lost">今不應思量如来壽命短促。何以故？</supplied>善男子！
+<lb n="T16n0664_0360b28"/><supplied reason="lost">我</supplied>等不見諸天、<supplied reason="lost">世</supplied>人、魔<g>衆</g>、梵<g>衆</g>、<supplied reason="lost">沙</supplied>門、婆<supplied reason="lost">羅門、</supplied>人
+<lb n="T16n0664_0360b29"/><supplied reason="lost">及</supplied>非人，有能思<g>笇</g><supplied reason="lost">如来</supplied>壽量，知其齊限，惟除
+<lb n="T16n0664_0360c01"/>如<g>来</g>。”時 
+<lb n="13"/><supplied reason="lost">四如来將欲宣暢釋迦文佛所得壽命，欲色界天、諸龍、鬼神、乾闥婆、阿脩羅、迦樓羅、緊那羅、摩睺羅伽，及无量</supplied>百千<supplied reason="lost">億</supplied>那由他
+<lb n="T16n0664_0360c04"/><g>菩薩</g>摩訶<supplied reason="lost">薩，以</supplied><g>佛</g>神力悉<g>来</g>聚集<supplied reason="lost">信</supplied>相菩薩
+<lb n="T16n0664_0360c05"/>摩訶薩室。<g>尒</g>時四<g>佛扵</g>大<g>衆</g>中略以<g>偈</g>喻説
+<lb n="T16n0664_0360c06"/><supplied reason="lost">釋</supplied>
+<lb n="14"/>-++++++++++++++++++++++++++ <supplied reason="lost">迦如来所得壽量，而作頌曰：“一切諸水，可知幾渧；无有能數，釋尊壽命。諸須彌山，可知斤兩；无有能量， 釋尊壽命。</supplied>一切大地，
+<lb n="T16n0664_0360c10"/>可知塵數；<g>无</g>有能<g>等</g>，釋尊<g>壽</g>命。
+<lb n="T16n0664_0360c11"/><g>虚</g><g>空</g><supplied reason="lost">分界，</supplied><supplied reason="lost">尚可盡邊；</supplied><g>无</g>有<g>能</g><supplied reason="lost">計， 釋</supplied>尊壽命。不可計<g>劫</g>，億百千<supplied reason="lost">万；</supplied>
+<lb n="15"/>
+<lb n="T16n0664_0360c13"/><supplied reason="lost">佛壽如是，无量无邊。以是囙緣，故説二緣，不害物命，施食无量。是故，大士！壽不可計，无量无邊，亦无齊限。 是故汝</supplied>今，不應<g>扵佛</g>，
+<lb n="T16n0664_0360c17"/><g>无</g>量<g>壽</g>命，<supplied reason="lost">而</supplied>生疑惑。”
+<lb n="T16n0664_0361b25"/>是時，大會有 <supplied reason="lost">婆羅門，</supplied>姓憍 <supplied reason="lost">陳</supplied>如，名曰<supplied reason="lost">聖記。</supplied>在
+<lb n="T16n0664_0361b26"/><g>扵</g>衆中諦心安坐，<g>无</g>量<supplied reason="lost">百</supplied>
+<lb n="16"/><supplied reason="lost">千婆羅門衆前後圍遶而共恭敬供養如来，聞佛世尊壽命八十應般涅槃，涕淚悲泣，與扵百千婆羅門衆俱從</supplied>坐起，頂<g>礼佛</g>足，白言：“世<supplied reason="lost">尊！</supplied><g>若</g><g>佛</g>如<g>来</g>憐
+<lb n="T16n0664_0361c01"/><g>愍</g>利益一<g>切</g><g>衆</g>生，大<supplied reason="lost">慈</supplied>大悲 <supplied reason="lost">欲令</supplied>皆<g>悉</g>得大
+<lb n="T16n0664_0361c02"/>安樂，<g>為</g><g>衆</g>生作真
+<lb n="17"/><supplied reason="lost">實父母、最上无等及无等等，為世間作歸依覆護，令諸衆生快樂清涼，如浄滿月作大光明，如日照扵優陁延</supplied>山。<supplied reason="lost">若</supplied>
+<lb n="T16n0664_0361c05"/><g>佛</g>世尊等觀<g>衆</g>生如羅睺羅，願<g>佛為</g>我施一
+<lb n="T16n0664_0361c06"/>恩德。”是時，如<g>来</g><supplied reason="lost">默然</supplied>不答。<supplied reason="lost">扵此</supplied>大會有<g>栗</g>
+<lb n="T16n0664_0361c07"/>車國王<supplied reason="lost">童</supplied>子，名 
+<lb n="18"/><supplied reason="lost">曰一切衆生喜見，在大衆中，具足辭辯，善能問答。是時，王子承佛神力語婆羅門憍陳如言：“大婆羅門！汝扵世尊求</supplied>
+<lb n="T16n0664_0361c10"/>何恩德？我能<g>為</g>汝施 <supplied reason="lost">如意</supplied>恩。”婆羅門言：“善哉，
+<lb n="T16n0664_0361c11"/>王子！<supplied reason="lost">我等願</supplied>欲恭敬供養世尊之身，是故欲
+<lb n="T16n0664_0361c12"/>得如<g>来</g>舍利<supplied reason="lost">如</supplied>
+<lb n="19"/><supplied reason="lost">芥子許。所以者何？如我所聞：若善男子及善女人，恭敬供養如来舍利，六天帝主富貴安樂必得无窮。”是</supplied>時，王子即便
+<lb n="T16n0664_0361c15"/>答言：“大<supplied reason="lost">婆羅</supplied>門！<supplied reason="lost">汝</supplied>一心聽。若欲<supplied reason="lost">願求无量功德及</supplied>六<supplied reason="lost">天報，此《金</supplied>光明》諸經之王，<supplied reason="lost">難</supplied>思
+<lb n="T16n0664_0361c17"/><supplied reason="lost">難解，福</supplied>
+<lb n="20"/><supplied reason="lost">報无窮，聲聞、緣覺所不能知。此經攝持如是功德，无邊福報不可思議，我今為汝略説之耳。”婆羅門言：“善哉，王子！如是《金光明》微妙經典，功德无邊，難解難覺，乃至如此</supplied>
+<lb n="T16n0664_0361c21"/>不可<supplied reason="lost">思議。</supplied>我等邊國婆羅門等<supplied reason="lost">作如此</supplied>説：‘若
+<lb n="T16n0664_0361c22"/>善男子<supplied reason="lost">及善女人得</supplied><supplied reason="lost">佛</supplied>舍<supplied reason="lost">利如芥子許，置小</supplied>
+<lb n="T16n0664_0361c23"/>塔中暫時<g>礼</g>拜、恭敬、供養，功 
+<lb n="21"/><supplied reason="lost">德无邊，是人命終作六天主，受上妙樂不可窮盡。汝今云何而不願樂供養舍利求此報耶？’如是，王子！以是囙緣，我今從</supplied>佛欲求一恩。”
+<lb n="T16n0664_0361c27"/>是時，王子即以偈答婆羅門言：
+<lb n="T16n0664_0361c28"/>“設河<supplied reason="lost">駛</supplied>流中， 可<supplied reason="lost">生拘物</supplied><g>華</g>，
+<lb n="T16n0664_0361c29"/>世<g>尊</g>身舍利，<g>畢</g>竟不可得。 
+<lb n="22"/>
+<lb n="T16n0664_0362a01"/><supplied reason="lost">假使烏赤色，拘枳羅白形，世尊真實身，不可成舍利。設使閻浮樹，能生多羅果；佉受羅樹等，轉生菴羅實， 如来身无滅，不可生舍利。設使龜毛等，可以為衣裳，佛身非虚妄，終无有</supplied>舍利。
+<lb n="T16n0664_0362a08"/>假令<g>蚊</g><supplied reason="lost">蚋</supplied>脚，可以作城樓，
+<lb n="T16n0664_0362a09"/>如<g>来</g><supplied reason="lost">寂靜</supplied>身， <g>无</g>有舍利<supplied reason="lost">事。假令</supplied>水<g>蛭</g><g>蟲</g>，口中生白齒，
+<lb n="T16n0664_0362a11"/>如<g>蚊解</g>
+<lb n="23"/><supplied reason="lost">脫身，終无繫縛色。兔角為梯橙，從地得昇天，邪思惟舍利，功德无是處。鼠登兔角梯，蝕月除脩羅，依舍利盡惑， 解脫无是處。</supplied>
+<lb n="T16n0664_0362a16"/>如<supplied reason="lost">蠅大醉酒，</supplied> 不<supplied reason="lost">能</supplied>造窠穴，
+<lb n="T16n0664_0362a17"/><g>扵</g>佛<g>无</g>正行， 不<supplied reason="lost">能</supplied>至三乘。
+<lb n="T16n0664_0362a18"/>如驢<supplied reason="lost">但飽食，</supplied> 終<g>无</g>有<g>伎能</g>，
+<lb n="T16n0664_0362a19"/>歌舞令他<g>樂</g>；凡
+<lb n="24"/><supplied reason="lost">夫、二乘等，能説及能行，自他无是處。假使烏與鵄，同時一樹栖，和合相愛念；如来真實體，舍利虚妄身， 俱有无是處。如波羅奈葉，不能遮風</supplied>雨，
+<lb n="T16n0664_0362a25"/><g>扵</g>佛<g>起</g><supplied reason="lost">虚妄，生死</supplied>終不滅。
+<lb n="T16n0664_0362a26"/>如海大舶船，<supplied reason="lost">具足諸</supplied>財寶，
+<lb n="T16n0664_0362a27"/>新生<g>女</g>人力，<g>執</g>持<g>无</g><supplied reason="lost">是</supplied>
+<lb n="25"/><supplied reason="lost">處；法身无邊際，不浄地煩惱，不能攝如来，其義亦如是。譬如諸鳥雀，不能銜香山；煩惱依法身，不為煩惱動。 如是如来身，甚深難思量，若不如</supplied>法觀，<g>所</g><supplied reason="lost">願</supplied>不成<supplied reason="lost">就。”</supplied>時<supplied reason="lost">婆</supplied>羅門聞此義已，<supplied reason="lost">即便説</supplied><g>偈</g><g>答</g>王子言：
+<lb n="T16n0664_0362b06"/>“善哉善哉！汝真
+<lb n="26"/><g>佛</g>子！<supplied reason="lost">大吉祥人，善巧方便， 扵理不動，已獲正記。王子聽我，今次第説：‘度世依處，佛德難思；如来境界，无能知者。一切諸佛，不與他共；一切諸佛，</supplied>
+<lb n="T16n0664_0362b11"/>本<g>来</g>寂<g>靜</g>；一<g>切</g>諸<g>佛</g>，<supplied reason="lost">所脩</supplied>行<supplied reason="lost">同；</supplied>
+<lb n="T16n0664_0362b12"/>一<g>切</g>諸<g>佛</g>， <supplied reason="lost">後際</supplied>常住；一<g>切</g>諸<g>佛</g>，
+<lb n="T16n0664_0362b13"/>同共一體。 如
+<lb n="27"/><g>是</g><g>等義</g>，<g>是</g><supplied reason="lost">如来法， 如来真身，非所造作。所以者何？諸佛无生，金剛不毀，内外无㝵，示現身相，随化衆生。如来大仙，无有色像，</supplied>如是<supplied reason="lost">身者，非扵血</supplied>肉。
+<lb n="T16n0664_0362b18"/>云何而得，有<g>扵</g>舍利？<supplied reason="lost">為</supplied>化<g>衆</g>生，
+<lb n="T16n0664_0362b19"/>方便<supplied reason="lost">示現。 一</supplied>切<g>正</g>覺，真法<g>為</g>身，
+<lb n="T16n0664_0362b20"/>法<g>界</g>清<g>浄</g>，
+<lb n="28"/>是名如<g>来</g>。’王子當<supplied reason="lost">知，佛身如是，如如来説。 如是之義，我已聞知，為請如来，廣演分别，真實之義，故求舍利， 開方便門。”是時，會中三万二千天子聞説如来如是甚深壽量義已，</supplied>一切<supplied reason="lost">皆</supplied>扵<g>无</g>上菩提，<supplied reason="lost">發</supplied>堅固心，
+<lb n="T16n0664_0362b26"/>歡喜<supplied reason="lost">踊躍，</supplied><g>異</g>口同音説偈讚言：
+<lb n="T16n0664_0362b27"/>“一切諸佛， 
+<lb n="29"/>不<g>般</g>涅<g>槃</g>；一切諸<g>佛</g>，
+<lb n="T16n0664_0362b28"/>身<g>无</g><supplied reason="lost">破壞。但為成熟，諸衆生故，方便勝智，示現涅槃。前際如来，不可思議；後際如来，常无破壞；</supplied>中<supplied reason="lost">際如来，種種莊嚴；衆生法界， 皆為利</supplied>他。”
+<lb n="T16n0664_0362c04"/>是時，信相菩薩從諸如<g>来</g>及二大<supplied reason="lost">士聞説</supplied> 釋
+<lb n="T16n0664_0362c05"/>迦壽命義已，得滿所願，心
+<lb n="30"/><g>无</g><g>疑惑</g>，<g>踊躍歡喜</g>，
+<lb n="T16n0664_0362c06"/>身心<g>快樂</g>，内<supplied reason="lost">外遍滿。尒時，復有无量阿僧祇等諸衆生類，聞説是義，扵无上道皆得發心。時四如</supplied><g>来</g>忽<supplied reason="lost">然</supplied>不<supplied reason="lost">現，是大</supplied>會中<supplied reason="lost">惟</supplied>釋迦在。 
+<lb n="T16n0664_0362c10"/>《金光明經•三身分别品•第三》 是時，<g>虚</g>空藏菩<g>薩</g>摩訶<g>薩</g>在 
+<lb n="31"/>大<g>衆</g>中<g>從座</g>而
+<lb n="T16n0664_0362c13"/><g>起</g>，偏袒右肩，右<g>膝</g>著<supplied reason="lost">地，合掌恭敬頂礼佛足，以上微妙金寳之華、寳幢、幡蓋悉以供養，</supplied>
+<lb n="T16n0664_0362c15"/>而白<supplied reason="lost">佛言：“世尊！云</supplied>何菩<supplied reason="lost">薩</supplied>摩訶<supplied reason="lost">薩扵</supplied>諸如<g>来</g>
+<lb n="T16n0664_0362c16"/>如法正<g>脩</g>行？”
+<lb n="T16n0664_0362c17"/>佛言：“善<supplied reason="lost">男</supplied>子！諦<g>聽</g>諦<g>聽</g>！<supplied reason="lost">善</supplied>思念之！吾當<g>為</g>汝
+<lb n="T16n0664_0362c18"/>分别解説。善 
+<lb n="32"/><g>男</g>子！<g>菩薩</g>摩訶<g>薩</g>！一切如<g>来</g>有三種身，汝應當<supplied reason="lost">知。何者為三？一者化身，二者應身，三者法身。如是三身攝受</supplied>阿<supplied reason="lost">耨多</supplied>羅三藐三菩提。
+<lb n="T16n0664_0362c22"/>云<supplied reason="lost">何菩</supplied>薩了<g>别</g>化身？善<g>男</g>子！如<g>来</g>昔<supplied reason="lost">在脩</supplied>行
+<lb n="T16n0664_0362c23"/>地中，<supplied reason="lost">為</supplied>一切<g>衆</g>生<g>脩</g>種種法。<g>是</g>諸<g>脩</g>法，至 
+<lb n="33"/><g>脩</g>
+<lb n="T16n0664_0362c24"/>行<g>滿</g>。<g>脩</g>行力故，得至自在。自在力故，<g>随衆</g>生意，<g>随</g>衆<supplied reason="lost">生行，随 衆生界，多種了别。不待時，不過時。處</supplied>所相應，<supplied reason="lost">時</supplied>相應，<supplied reason="lost">行</supplied>相應，説法相應，
+<lb n="T16n0664_0362c27"/>現<supplied reason="lost">種</supplied>種身。<g>是</g>名化身。
+<lb n="T16n0664_0362c28"/>善<g>男</g>子！是諸如<g>来</g>，<supplied reason="lost">為諸</supplied>菩薩得通達 <g>説</g>
+<lb n="T16n0664_0362c29"/><g>扵</g>真諦。<g>為</g>通<g>達</g>生死 
+<lb n="34"/><g>涅</g><g>槃</g>一味故、<g>身見衆</g>生
+<lb n="T16n0664_0363a01"/>怖<g>畏歡喜</g>故，<g>无邊佛</g>法 之<g>本</g>，如<g>来</g>相
+<lb n="T16n0664_0363a02"/>應如<supplied reason="lost">如。如如智願力故，是身得現具</supplied>足<supplied reason="lost">三</supplied>十
+<lb n="T16n0664_0363a03"/>二<supplied reason="lost">相、</supplied>八十<supplied reason="lost">種</supplied>好、項背圓光，是名<supplied reason="lost">應</supplied><g>身</g>。
+<lb n="T16n0664_0363a04"/><g>善男</g>子！云何菩薩摩訶薩<supplied reason="lost">了</supplied>别法<g>身</g>？<g>為</g><supplied reason="lost">欲</supplied>滅
+<lb n="T16n0664_0363a05"/><supplied reason="lost">除</supplied>一切諸煩<g>惱</g><g>等障</g>，<g>為</g>欲具<g>足</g>
+<lb n="35"/>一<g>切</g><g>善</g>法
+<lb n="T16n0664_0363a06"/>故，<g>唯</g>“<g>唯</g>”，《大正藏》本作“惟”字，此二字相通。有如如如如智，<g>是</g>名<g>法</g>身。<g>是</g>二種<g>身是</g>
+<lb n="T16n0664_0363a07"/><g>假</g>名有，<g>是第</g><supplied reason="lost">三身名為真有，為前二身而作</supplied>
+<lb n="T16n0664_0363a08"/>本故。何以<supplied reason="lost">故？</supplied>離法如如，離<g>无</g>分别智，一切諸
+<lb n="T16n0664_0363a09"/><g>佛</g>，<g>无</g>有别法。何以故？一切諸<g>佛</g>智慧具足故，
+<lb n="T16n0664_0363a10"/>一切煩<g>惱</g>究竟滅 故，得清<g>浄佛</g>
+<lb n="36"/>地故。<g>是</g>
+<lb n="T16n0664_0363a11"/>故如如法、如如智<g>攝</g>一<g>切佛</g>法故。
+<lb n="T16n0664_0363a12"/><g>復</g>次，<g>善男</g>子！一<g>切</g>諸<g>佛</g>，利<g>益</g>自他，<supplied reason="lost">至扵究竟。</supplied>
+<lb n="T16n0664_0363a13"/>自利益者，是法如如；利<supplied reason="lost">益</supplied>他者，是如如智，<g>扵</g>
+<lb n="T16n0664_0363a14"/>自他利益處得自在故，種種<g>无</g>邊用故。是故，
+<lb n="T16n0664_0363a15"/>分别佛法<g>无</g>量<g>无</g>邊種種故。<g>善</g><g>男</g>子！<g>譬</g>如 
+<lb n="37"/>依
+<lb n="T16n0664_0363a16"/><g>妄想</g>思惟<g>説</g>種種煩<g>惱</g>、<g>説</g>種種業、説種種果
+<lb n="T16n0664_0363a17"/><g>報</g>；依如<g>是法</g>如如智，<g>説</g>種種<g>佛</g>法、<g>説</g>種 
+<lb n="T16n0664_0363a18"/>種緣覺法、説種種聲聞法。依法如如，依法如如
+<lb n="T16n0664_0363a19"/>智，一切<g>佛</g>法得自在成就，是第一不可思
+<lb n="T16n0664_0363a20"/><g>議</g>。<g>譬</g>如<supplied reason="lost">畫空</supplied>作莊嚴具亦難思議，如<g>是</g><g>扵</g>
+<lb n="38"/>如如智，<g>攝成佛法亦難</g>思<g>議</g>。
+<lb n="T16n0664_0363a22"/><g>善男</g>子！云何 如如智，二種<g>无分别</g>而
+<lb n="T16n0664_p0363a23"/>得自在事？善<g>男</g>子！<supplied reason="lost">譬如</supplied>如来已般涅<supplied reason="lost">槃，願自</supplied>
+<lb n="T16n0664_p0363a24"/>在故，種種事未盡故，如是法如如、如如智而
+<lb n="T16n0664_p0363a25"/>得自在事。
+<lb n="T16n0664_0363a26"/><g>復</g>次，菩薩摩訶<supplied reason="lost">薩入无</supplied>心定，依前願力<g>從</g>禪
+<lb n="T16n0664_0363a27"/><g>定</g><g>起</g>事，
+<lb n="39"/>如<g>是</g>二<g>法无</g>有<g>分别</g>，<g>得</g>自在事。<g>善</g>
+<lb n="T16n0664_0363a28"/><g>男子</g>！<g>譬</g>如日月<g>无</g>有<g>分别</g>，<g>亦</g>如水<g>鏡无</g>有<g>分</g>
+<lb n="T16n0664_0363a29"/><g>别</g>，光明<supplied reason="lost">亦</supplied><g>无</g>分别，三種和合<supplied reason="lost">故</supplied><g>得</g>有影。如是，
+<lb n="T16n0664_0363b01"/>法如如、如如智<g>亦</g><g>无分别</g>，以<g>願</g>自在故。<g>衆</g>生
+<lb n="T16n0664_0363b02"/>有<g>感</g>，故應二身，如<supplied reason="lost">日、</supplied>月、影和合出生。<g>復</g>次，
+<lb n="T16n0664_0363b03"/><g>善男</g>子！
+<lb n="40"/><g>譬</g>如<g>扵</g><g>无量</g>二<g>邊</g>水<g>鏡</g>，依<g>扵</g>光故，<g>空影</g>
+<lb n="T16n0664_0363b04"/><g>得</g>現種種<g>異</g>相，<g>空</g>者<g>即是无</g>相。
+<lb n="T16n0664_0363b05"/><g>善男子</g>！如<g>是</g>受<supplied reason="lost">化</supplied>之<supplied reason="lost">衆、諸</supplied>弟子<g>等</g>，是法<g>身</g>影，
+<lb n="T16n0664_0363b06"/>以<g>願</g>力故，應<g>扵</g>二身現種種相<g>貌</g>，<g>扵</g>法身地
+<lb n="T16n0664_0363b07"/><g>无</g>有<g>異</g>相。善<g>男子</g>！<g>依</g>此二<supplied reason="lost">身，</supplied>一<g>切</g><g>佛説</g>有
+<lb n="T16n0664_0363b08"/><g>餘涅槃</g>；依法身
+<lb n="41"/>者，<g>説</g><g>无餘涅槃</g>。何以故？一<g>切</g>
+<lb n="T16n0664_0363b09"/><g>餘</g>究竟<g>盡故</g>。依<g>此</g>三身，一切諸<g>佛説无</g>住處
+<lb n="T16n0664_0363b10"/><g>涅槃</g>。何以故？<supplied reason="lost">為</supplied>二<supplied reason="lost">身故，</supplied>不住涅<supplied reason="lost">槃；</supplied>離<g>扵</g>法<g>身</g>，
+<lb n="T16n0664_0363b11"/><g>无</g>有<g>别佛</g>。何故二身不住<g>涅槃</g>？二身<g>假</g>名不
+<lb n="T16n0664_0363b12"/>實，念念滅不住故，數數出現以不<g>定</g>故，法<g>身</g>
+<lb n="T16n0664_0363b13"/>不<g>尒</g>。<g>是</g>
+<lb n="42"/>故二<g>身</g>不住<g>涅</g><g>槃</g>；法<g>身</g>者不二，是故
+<lb n="T16n0664_0363b14"/>不住<g>扵般涅槃</g>；依三<g>身</g>故，<g>説无</g>住<g>涅槃</g>。 <g>善男</g>
+<lb n="T16n0664_0363b15"/>子！一<supplied reason="lost">切</supplied><g>凡</g>夫<g>為</g> 三相故，有<supplied reason="lost">縛</supplied>有<g>障</g>，遠離三<g>身</g>，
+<lb n="T16n0664_0363b16"/>不至三身。何者<g>為</g>三？一者思惟<g>分别</g>相，二者
+<lb n="T16n0664_0363b17"/>依他<g>起</g>相，三者成就相。如<g>是</g>諸相不<g>能解</g>故、
+<lb n="T16n0664_0363b18"/>不 
+<lb n="43"/><g>能滅</g>故、不<g>能浄故</g>，<g>是</g>不<g>得</g>至<g>扵</g>三<g>身</g>；<g>是此</g>三相<g>能解</g>、<g>能滅</g>、<g>能浄</g>故，<g>是</g>故諸<g>佛</g>如<g>来</g>具<g>足</g>
+<lb n="T16n0664_0363b20"/> 三<g>身</g>。<g>善男</g>子！<g>凡</g>夫人未<g>能</g>拔除<g>扵</g>三心故，
+<lb n="T16n0664_0363b21"/><g>遠離</g>三<supplied reason="lost">身</supplied>不<g>能</g>至故。何者<g>為</g>三？一者<g>起事</g>心，
+<lb n="T16n0664_0363b22"/>二者依根<g>本</g>心，三者<g>根本</g>心。<g>依</g>諸伏<g>道</g>，<g>起事</g>
+<lb n="44"/>
+<lb n="T16n0664_0363b23"/>心<g>盡</g>；依法<g>斷道</g>，依<g>根本心盡</g>；依<g>勝拔道</g>，<g>根本</g>
+<lb n="T16n0664_0363b24"/>心<g>盡</g>。<g>起事</g>心<g>滅</g>故，得<g>顯</g>化<g>身</g>；依<g>根本</g>心<g>滅</g><supplied reason="lost">故，</supplied>
+<lb n="T16n0664_0363b25"/>得<g>顯</g>應<g>身</g>；<g>根本</g>心<g>滅故</g>，得至身身。是故一切
+<lb n="T16n0664_0363b26"/>如<g>来</g>具<g>足</g>三身。<g>善男子</g>！一<g>切</g>諸<g>佛扵第</g>一身
+<lb n="T16n0664_0363b27"/><g>與</g><g>佛</g>同事， <g>扵第</g>二身與<g>佛</g>同意，<g>扵第</g>三
+<lb n="45"/>
+<lb n="T16n0664_0363b28"/><g>身與</g><g>佛同體</g>。<g>善男子</g>！<g>是</g>初<g>佛身</g>，<g>随衆</g>生意
+<lb n="T16n0664_0363b29"/>有<g>多</g>種故，<g>現</g>種種之相，<g>是</g>故<g>説</g>多；<g>是第</g>二<g>佛</g>，
+<lb n="T16n0664_0363c01"/><g>弟子</g>一意故現一相，<g>是</g>故<g>説</g>一；<g>是第</g>三<g>佛</g>，過一<g>切</g>種相，非執相境<g>界</g>，是故<g>説</g>不一
+<lb n="T16n0664_0363c03"/>不二。<g>善男</g>子！<g>是第</g>一身<g>依于</g>應身，<g>是</g>故得
+<lb n="T16n0664_0363c04"/><g>顯</g>；<g>是</g>諸應身依<g>扵</g>
+<lb n="46"/><g>法身</g>故<g>顯現</g>；<g>是</g>得法<g>身</g>
+<lb n="T16n0664_0363c05"/>者，<g>是真實</g>有，<g>无</g>依<g>處</g>故。<g>善男</g>子！如<g>是</g>三<g>身</g>，以
+<lb n="T16n0664_0363c06"/>有<g>義</g>故而<g>説扵</g>常，以有<g>義</g>故<g>説</g><supplied reason="lost">扵</supplied><g>无</g>常。化<g>身</g>
+<lb n="T16n0664_0363c07"/>者，恒轉輪，<g>是</g>故<g>處處</g>如如，方便相<g>續</g>不<g>斷</g>故，<g>是</g>
+<lb n="T16n0664_0363c08"/>故<g>説</g>常；非<g>是本</g>故，<g>是</g><g>足</g>之用不<g>顯</g>現是，故
+<lb n="T16n0664_0363c09"/><g>説无</g>常。應<g>身</g>者，<g>從无</g>始生死 
+<lb n="47"/>相續<g>不斷</g>故，一<g>切</g>
+<lb n="T16n0664_0363c10"/>諸<g>佛</g>不<g>共</g>法<g>能攝持故</g>，<g>衆</g>生<g>未盡</g>、用不
+<lb n="T16n0664_0363c11"/><g>盡故</g>，<g>是故説</g>常；非<g>是本故</g>，以<g>具足用</g>不<g>顯</g>
+<lb n="T16n0664_0363c12"/>現<g>故</g>，<g>故説无</g>常。法<g>身</g>者，非行法<g>故</g>，<g>異異无</g>有<g>故</g>，是自<g>本故</g>猶如<g>虚</g>空，<g>是故説</g>常。<g>善男子</g>！
+<lb n="T16n0664_0363c14"/><g>離无</g>分<g>别</g>智更<g>无勝</g>智，<g>離</g>法如如，<g>无勝</g>境<g>界</g>。 
+<lb n="48"/>
+<lb n="T16n0664_0363c15"/><g>是法</g>如如，<g>是慧</g>如如，<g>是</g>二如如，如如
+<lb n="T16n0664_0363c16"/>不<g>異</g>。<g>是故</g>，<g>法身慧</g>清<g>浄故</g>，<g>滅清浄故</g>，<g>是</g>二
+<lb n="T16n0664_0363c17"/>清<g>浄</g><g>故</g>。<g>是故</g>，<g>法身具足</g>清<g>浄</g>。<g>善男子</g>！分
+<lb n="T16n0664_0363c18"/><g>别</g>有四種<g>身</g>：有<g>化</g>身非應<g>身</g>、有應身非<g>化身</g>、
+<lb n="T16n0664_0363c19"/>有<g>化</g><g>身</g>亦應<g>身</g>、有非<g>化身亦</g>非應<g>身</g>。何者有<g>化</g>
+<lb n="T16n0664_0363c20"/><g>身</g>非應<g>身</g>？如<g>来已般</g>
+<lb n="49"/><g>涅槃</g>，以<g>願</g>自在<g>故</g>，<g>是身</g><g>即是</g><g>化身</g>。何者應<g>身</g>非<g>化身</g>？<g>是地</g>前
+<lb n="T16n0664_0363c22"/><g>身</g>。何者化<g>身亦</g>應<g>身</g>？住有<g>餘涅槃</g>如<g>来</g>之<supplied reason="lost">身。</supplied>
+<lb n="T16n0664_0363c23"/>何者非<g>化身</g>非應<g>身</g>？<g>是</g>如<g>来</g>法<g>身</g>。<g>是</g>
+<lb n="T16n0664_0363c24"/>法<g>身</g>者，二<g>无所</g>有顯現<g>故</g>。何者二<g>无所</g>
+<lb n="T16n0664_0363c25"/>有？<g>扵</g><g>此</g>法<g>身</g>相及相<g>處</g>。二<g>皆</g>是<g>无</g>，非有、非<g>无</g>，
+<lb n="T16n0664_0363c26"/>非一、
+<lb n="50"/>非二，非<g>數</g>、非非<g>數</g>，非明、非暗“暗”，《大正藏》本作“闇”字，此二字相通。以下不再贅述。。如是，如如
+<lb n="T16n0664_0363c27"/>智不<g>見</g>相及<g>相處</g>，不<g>見</g>非有、非<g>无</g>，不<g>見</g>非一、 <g>異</g>，不<g>見</g>非<g>數</g>、非非<supplied reason="lost">數，</supplied>不<g>見</g>非<g>明</g>、非暗。是故，
+<lb n="T16n0664_0363c29"/>境<g>界</g>清<g>浄</g>，智<g>慧</g>清<g>浄</g>，不可<g>分别</g>，<g>无</g>有中<g>間</g>。<g>為</g>
+<lb n="T16n0664_0364a01"/>滅道<g>本</g>，<g>扵此</g>法身<g>顯</g>現如<g>来</g>。<g>善男</g>子！<g>是</g>身
+<lb n="T16n0664_0364a02"/><g>囙</g><g>緣</g>境<g>界</g>處<g>所</g>，果 
+<lb n="51"/>依<g>本難</g>思<g>量故</g>，<g>若</g>了<g>義</g>，<g>是身即是</g>大<g>乘</g>，<g>是</g>如<g>来性</g>，<g>是</g>如<g>来</g><g>藏</g>。依<g>扵</g>得<g>發</g>初心，<g>脩</g>行中心而得顯<supplied reason="lost">現，不</supplied><g>退</g>地
+<lb n="T16n0664_0364a05"/>心亦皆得見“見”，《大正藏》本作“現”字，此二字相通。，一生補<g>處</g>心、金剛之心、如<g>来</g>
+<lb n="T16n0664_0364a06"/>之心而悉顯現，<g>无</g>量<g>无</g>邊如<g>来</g>妙法皆悉
+<lb n="T16n0664_0364a07"/>顯現，依<g>此</g>法身不可思議摩訶三 
+<lb n="52"/>昧而得<g>顯</g>
+<lb n="T16n0664_0364a08"/>現，<g>依此</g>法身得現一<g>切</g>大智，<g>是故</g>二<g>身依扵</g>
+<lb n="T16n0664_0364a09"/>三昧，<g>扵</g>智<g>慧</g>而<g>得顯</g>現。如<g>此</g>法<g>身</g>依<g>扵</g>自
+<lb n="T16n0664_0364a10"/><g>體</g>説<supplied reason="lost">常説</supplied>實，依大三昧<g>故説扵</g>樂，依<g>扵</g>大智
+<lb n="T16n0664_0364a11"/><g>故</g><g>説</g>清<g>浄</g>，<g>是</g>故如<g>来</g>常住自在安樂清<g>浄</g>。依
+<lb n="T16n0664_0364a12"/>大三昧一<g>切</g>禪<g>定</g>首楞嚴<g>等</g>、一<g>切</g>念<g>處</g>大法 
+<lb n="53"/>
+<lb n="T16n0664_0364a13"/><g>念等</g>、大慈大悲、一<g>切陁</g>羅<g>尼</g>、一<g>切</g>六神<g>通</g>、一
+<lb n="T16n0664_0364a14"/><g>切</g>自在、一<g>切法</g>平<g>等攝</g>受，<g>佛</g>法<g>皆悉</g>出
+<lb n="T16n0664_0364a15"/>現。<g>依此</g>大智，<g>佛</g>大<supplied reason="lost">十力、</supplied>四<g>无所畏</g>、四<g>无㝵辯</g>、
+<lb n="T16n0664_0364a16"/>一百八十不<g>共</g>之<g>法</g>、一<g>切</g>希有不可思議法
+<lb n="T16n0664_0364a17"/><g>皆悉顯</g>現。<g>譬</g>如<g>依</g>如意寳珠，出<g>无</g><g>量无</g>邊種
+<lb n="T16n0664_0364a18"/>種諸寳<g>悉皆</g>
+<lb n="54"/><g>得</g>現。如<g>是</g>，<g>依</g>大三<g>昧寳</g>，<g>依</g>大智
+<lb n="T16n0664_0364a19"/><g>慧寳</g>，<g>出</g>種種<g>无</g><g>量无邊</g>諸<g>佛妙法</g>之<g>寳</g>。<g>善男</g>
+<lb n="T16n0664_0364a20"/>子！<g>是此</g><g>法身</g>三<g>昧</g>智<g>慧</g>過<supplied reason="lost">一切</supplied>相，不<g>著扵</g>相、
+<lb n="T16n0664_0364a21"/>不可<g>分别</g>，<g>非</g>常、<g>非</g><g>斷</g>，<g>是</g>名中道。雖有<g>分别，无</g>
+<lb n="T16n0664_0364a22"/>體<g>分别</g>；<g>雖</g>有三<g>數</g>，而<g>无</g>三體。不<g>增</g>、不減，猶如
+<lb n="T16n0664_0364a23"/>夢<g>幻</g>，亦<g>无所執亦无</g>
+<lb n="55"/><g>能執</g>。<g>法軆</g>如如，<g>是解脫</g>
+<lb n="T16n0664_0364a24"/><g>處</g>。<g>過</g>死王境界，<g>過</g>生死暗，一<g>切衆</g>生不<g>能</g>
+<lb n="T16n0664_0364a25"/><g>脩</g>行<g>所</g>不<g>能</g>至，一<g>切</g>諸<g>佛菩薩</g>之<g>所</g><supplied reason="lost">住處。</supplied>善 
+<lb n="T16n0664_0364a26"/><g>男</g>子！<g>譬</g>如有人<g>能</g><g>欲得</g>金，<g>處處</g>求<g>覓即</g>見<g>金</g>
+<lb n="T16n0664_0364a27"/><g>鑛</g>，<g>既</g>得見<g>已即</g>便<g>破鑛</g>，<g>選擇取金</g>内以<g>爐</g>中， 
+<lb n="T16n0664_0364a28"/>加以<g>銷</g>治，乃<g>得浄金</g>，<g>随</g>意<g>迴轉</g>
+<lb n="56"/>作諸<g>鐶</g>、<g>釧</g>、種 
+<lb n="T16n0664_0364a29"/>種<g>嚴</g><g>具</g>，<g>雖復</g>諸用，金<g>性</g>不<g>改</g>。<g>善男</g>子！<g>若善男子</g>、<g>善女</g>
+<lb n="T16n0664_0364b01"/>人<g>求勝解脫</g>，<g>脩</g>行世<g>善</g>，得<g>見</g>如<g>来</g>及<supplied reason="lost">弟子</supplied><g>衆</g>， 
+<lb n="T16n0664_0364b02"/>得<g>近親</g><g>已</g>， 白<g>佛</g>言：‘世<g>尊</g>！何者<g>為善</g>？何者不
+<lb n="T16n0664_0364b03"/><g>善</g>？何者<g>正脩</g>行，<g>為</g>得清<g>浄</g>、<g>離扵</g>不<g>浄</g>？’諸<g>佛</g>如
+<lb n="T16n0664_0364b04"/><g>来</g>及<g>弟</g>子<g>衆</g>如<g>是</g>思惟：<g>是善男子</g>、
+<lb n="57"/><g>善</g>女人欲
+<lb n="T16n0664_0364b05"/>求清<g>浄</g>，欲<g>聽正</g>法。如<g>是</g>知<g>已，即説正法</g>。<g>是善</g>
+<lb n="T16n0664_0364b06"/><g>男</g>子、<g>善女</g>人<g>已聞正法</g>，<g>正念</g>憶持，<g>發</g>心<g>脩</g>行，
+<lb n="T16n0664_0364b07"/>得<supplied reason="lost">精進力，</supplied><g>破</g><g>懶</g><g>惰</g><g>鄣</g>。<g>破惰鄣已</g>，及<g>滅</g>一<g>切</g>
+<lb n="T16n0664_0364b08"/>罪鄣；破罪<g>鄣已</g>，<g>扵</g><g>菩薩</g>學<g>處破</g><g>无尊</g>重<g>鄣</g>；<g>破</g>
+<lb n="T16n0664_0364b09"/><g>无尊</g>重<g>障已</g>，<g>破掉悔</g>心；破<g>掉悔</g>心<g>已</g>，入<g>扵</g>
+<lb n="58"/>初
+<lb n="T16n0664_0364b10"/>地。<g>依扵初</g>地<g>拔</g>利<g>益障</g>，<g>拔</g>利<g>益障已</g>得入二
+<lb n="T16n0664_0364b11"/>地；<g>依扵</g>二地<g>破</g>不逼<g>惱</g>困<g>苦障</g>，<g>破此鄣已</g>入
+<lb n="T16n0664_0364b12"/><g>扵</g>三地；依<supplied reason="lost">此三地</supplied><g>破</g>心<g>軟浄鄣</g>，<g>破</g>心<g>軟浄</g>入<g>扵</g>四地；依此四地<g>破善</g>方<g>便鄣</g>，<g>破善</g>
+<lb n="T16n0664_0364b14"/>方便<g>鄣已</g>入<g>扵</g>五地；依<g>此</g>五地 <g>破見</g>真<g>俗</g><g>鄣</g>，
+<lb n="T16n0664_0364b15"/><g>破見真</g>
+<lb n="59"/><g>俗障已</g>入<g>扵</g>六地；<g>依此</g>六地<g>破見</g>行
+<lb n="T16n0664_0364b16"/>相<g>鄣</g>，<g>破見</g>行相<g>鄣</g><g>已</g>入<g>扵</g>七地；<g>依此</g>七地<g>破</g>
+<lb n="T16n0664_0364b17"/>不<g>見滅</g>相<g>鄣</g>，<g>破</g>不<g>見</g><supplied reason="lost">滅相障</supplied><g>已</g>入<g>扵</g>八地；<g>依</g>
+<lb n="T16n0664_0364b18"/><g>此</g>八地<g>破</g>不<g>見</g>生相<g>鄣</g>，<g>破</g>不<g>見生</g>相<g>鄣已</g>入
+<lb n="T16n0664_0364b19"/><g>扵</g>九地；<g>依此</g>九地<g>破</g>六通<g>鄣</g>，<g>破</g>六<g>通障已</g>入
+<lb n="T16n0664_0364b20"/><g>扵</g>十地；<g>依此</g>十 
+<lb n="60"/>地<g>破</g>一<g>切所</g>知<g>鄣</g>，<g>破</g>一<g>切所</g>
+<lb n="T16n0664_0364b21"/>知<g>鄣已拔除本</g>心入如<g>来</g>地。如<g>来</g>地者，<g>為</g>三
+<lb n="T16n0664_0364b22"/>種<g>浄</g><g>故</g>，得<g>極</g>清<g>浄</g>。何者<g>為</g>三？<supplied reason="lost">一者煩</supplied><g>惱</g><g>浄</g>，二
+<lb n="T16n0664_0364b23"/>者<g>苦浄</g>，三者相<g>浄</g>。<g>譬</g>如有金，<g>鎔</g>消“消”，《大正藏》本作“銷”字，此二字相通。<g>練</g>“<g>練</g>”，《大正藏》本作“鍊”字，此二字相通。<g>治</g>，<g>既燒</g>
+<lb n="T16n0664_0364b24"/>打<g>已</g><g>无復</g>塵<g>垢</g>，<g>為</g>顯金體<g>本</g>清<g>浄故</g>，<g>是</g>金清
+<lb n="T16n0664_0364b25"/><g>浄</g>，不<g>為无</g>金。<g>譬</g>如水<g>界</g>，
+<lb n="61"/><g>澄</g><g>停</g>《大正藏》本作“渟”字，通“停”。《康熙字典》第633頁。清<g>浄</g>，<g>无復穢濁</g>，
+<lb n="T16n0664_0364b26"/><g>為顯</g>水性清<g>浄</g>，不<g>為无</g>水；如<g>是法身煩</g><g>惱本</g>清<g>浄</g>。<g>是</g>法<g>身</g>清<g>浄</g>不<g>為无</g><g>體</g>。<g>譬</g><supplied reason="lost">如</supplied>空
+<lb n="T16n0664_0364b28"/>中<g>煙</g>、<g>雲</g>、<g>塵</g>、<g>霧皆悉已浄</g>，<g>是空</g><g>界</g>清<g>浄</g>，不<g>為</g><g>无空</g>。
+<lb n="T16n0664_0364b29"/>如<g>是法身</g>一<g>切</g>諸<g>苦悉皆滅盡</g>，<g>故説</g>清<g>浄</g>，不
+<lb n="T16n0664_0364c01"/><g>為无</g><g>體</g>。<g>譬</g>如有人<g>扵卧寐</g>
+<lb n="62"/>中<g>夢見</g>大水<g>流泛</g>
+<lb n="T16n0664_0364c02"/>其<g>身</g>，<g>運</g>手<g>動足逆流</g>而<g>去</g>，<g>從扵此</g>岸得至<g>彼</g>岸，以其心力不<g>懈退</g>
+<lb n="T16n0664_0364c03"/><g>故</g>。<g>從</g><g>夢</g><g>覺已</g>，不見有<supplied reason="lost">水，彼此</supplied>之岸。<g>生</g>死<g>妄</g>想<g>既滅盡已</g>，<g>是覺</g>清<g>浄</g>不
+<lb n="T16n0664_0364c05"/><g>為</g><g>无覺</g>。如<g>是</g>法界一<g>切妄</g>想不更<g>生</g><g>故</g>，<g>故説</g>
+<lb n="T16n0664_0364c06"/>清<g>浄</g>，不<g>為</g><g>无軆</g>，<g>扵</g>清<g>浄</g>。<g>復次</g>，<g>善男</g>
+<lb n="63"/>子！<g>是法</g>
+<lb n="T16n0664_0364c07"/><g>身</g>者，<g>業障</g>清<g>浄故能</g>現化<g>身</g>，<g>煩惱鄣</g>清<g>浄故</g>應<g>身</g>，智<g>障</g>清<g>浄故能現法身</g>。<g>譬</g>如<g>依空</g>
+<lb n="T16n0664_0364c09"/><g>出電</g>，依<supplied reason="lost">電出光，</supplied><g>如是依扵法身故</g><g>出</g>應<g>身</g>，<g>依</g>
+<lb n="T16n0664_0364c10"/><g>扵</g>應<g>身故出</g>化<g>身</g>。<g>是</g>性<g>極</g>清<g>浄攝</g>受法<g>身</g>，
+<lb n="T16n0664_0364c11"/>智<g>慧</g>清<g>浄攝</g>受<g>應身</g>，三<g>昧</g>清<g>浄攝</g>受化身，<g>是</g>
+<lb n="T16n0664_0364c12"/>三 
+<lb n="64"/>清<g>浄是</g>法如如、不<g>異</g>如如、一<g>味</g>如如、<g>脫解</g>如如、究<g>竟</g>如如。<g>是故</g>，諸<g>佛軆</g>一不<g>異</g>。<g>善男</g>
+<lb n="T16n0664_0364c14"/><g>子</g>！<g>若</g>有<g>善男子</g>、<g>善</g><g>女</g><supplied reason="lost">人説</supplied>扵如<g>来</g>是我大<g>師</g>，
+<lb n="T16n0664_0364c15"/>當知<g>是善男子</g>、<g>善女</g>人<g>悉</g><g>知悉見</g>如<g>来</g>之<g>身</g>，
+<lb n="T16n0664_0364c16"/><g>无</g>有<g>别身</g>。<g>善男子</g>！<g>是故扵</g>一<g>切境</g>界不<g>正</g>思
+<lb n="T16n0664_0364c17"/>惟<g>悉除斷故</g>，
+<lb n="65"/>而<g>扵此法无</g>有二相，<g>无</g>有<g>分别</g>。
+<lb n="T16n0664_0364c18"/>聖<g>所脩</g>行<g>扵</g>如如<g>无</g>二相<g>法</g>中，以<g>脩</g>行<g>故</g>，如
+<lb n="T16n0664_0364c19"/><g>是</g>如<g>是</g>一<g>切</g>種<g>障悉皆除</g><g>滅</g>；如如一<g>切障滅</g>，
+<lb n="T16n0664_0364c20"/>如<g>是</g>如<g>是</g>法如如、如如智<g>最</g>得<g>清浄</g>；如如法
+<lb n="T16n0664_0364c21"/><g>界</g>智<g>慧清浄</g>，如是如是一<g>切</g>自在<g>具足攝</g>受，<g>得</g>一<g>切</g>自在者一
+<lb n="66"/><g>切</g>諸<g>鄣悉滅除故</g>，一<g>切</g>
+<lb n="T16n0664_0364c23"/><g>種清浄故</g>，是如如智相。如如<g>是見者</g><g>是</g>名聖<g>見</g>，
+<lb n="T16n0664_0364c24"/><g>是則</g>名<g>為真實</g>見<g>佛</g>。何以<g>故</g>？如如得見如如
+<lb n="T16n0664_0364c25"/><g>故</g>。<g>是故</g>，如<g>来</g>見一<g>切</g>如<g>来</g>。何以<g>故</g>？<g>聲聞緣覺</g>
+<lb n="T16n0664_0364c26"/><g>已</g>出三<g>界</g>，覓<g>扵</g>真境不<g>能</g>知<g>見</g>。如<g>是</g>聖人<g>所</g>
+<lb n="T16n0664_0364c27"/>不知<g>見</g>，一<g>切凡</g>夫<g>皆</g>生<g>疑</g>
+<lb n="67"/><g>惑</g>，<g>顛倒分别</g>，不<g>能</g>
+<lb n="T16n0664_0364c28"/>得<g>度</g>。<g>譬</g>如<g>兔</g>子<g>欲度</g>大<g>海</g>。何以故？不<g>能通達</g>
+<lb n="T16n0664_0364c29"/>法如如<g>故</g>。一<g>切</g>如<g>来无分别</g>
+<lb n="T16n0664_0365a01"/>心，<g>扵</g>一<g>切</g>法得大自在，<g>无㝵</g>清<g>浄</g>智<g>慧見故</g>，
+<lb n="T16n0664_0365a02"/><g>是</g>自境界不<g>共</g>他<g>故</g>。<g>是故</g>，<g>无</g>量<g>无</g>邊<g>阿</g>僧
+<lb n="T16n0664_0365a03"/><g>祇劫</g>不<g>惜身</g>命，難行<g>能</g>行，<g>為</g>得<g>此身</g>。如<g>此</g>之
+<lb n="T16n0664_0365a04"/><g>身最上</g>
+<lb n="68"/><g>无比</g>，<g>是處最勝</g>不可<g>思議</g>，<g>過</g>言<g>説</g>
+<lb n="T16n0664_0365a05"/><g>界</g>，<g>是</g><g>方寂</g><g>靜過一切</g>怖<g>畏</g>。<g>善男子</g>！如知
+<lb n="T16n0664_0365a06"/>見如如，不<g>生</g>不<g>老</g>不<g>死</g>，<g>壽</g>命<g>无限</g>，<g>无</g>有<g>寢</g>卧，
+<lb n="T16n0664_0365a07"/><g>无</g>有<g>食</g>，<g>身</g>心常在<g>定</g>，<g>无</g>有<g>散動</g>。<g>若扵</g>如<g>来起</g>心，則不<g>能</g>得見<g>扵</g>如<g>来</g>。如<g>来所説</g>，<g>皆能</g>
+<lb n="T16n0664_0365a09"/>利<g>益</g>，有<g>聽聞</g>者，<g>皆蒙解</g>
+<lb n="69"/><g>脫</g>。<g>若</g>有<g>悪</g>人、<g>悪象</g>、<g>悪</g>
+<lb n="T16n0664_0365a10"/><g>禽獸等</g>，不相<g>逢值</g>，<g>扵佛起業</g>，<g>果報</g><g>无邊</g>。一<g>切</g>
+<lb n="T16n0664_0365a11"/>如<g>来</g><g>无記事</g>，一<g>切</g>境界，<g>无</g>欲知心；生<g>死涅</g>
+<lb n="T16n0664_0365a12"/><g>槃</g>，<g>无</g>有<g>異</g>心；如<g>来所記</g>，<g>无</g>不<g>決定</g>；諸<g>佛</g>如<g>来</g>
+<lb n="T16n0664_0365a13"/>四<g>威儀</g>中，<g>无</g>非智<g>攝</g>；一<g>切</g>諸法，<g>无</g>有不<g>為</g>慈
+<lb n="T16n0664_0365a14"/>悲<g>所攝</g>，<g>无</g>有不<g>為</g>利<g>益</g>一<g>切</g>諸<g>衆</g>
+<lb n="70"/>生者。
+<lb n="T16n0664_0365a15"/><g>善男子</g>！<g>若</g>有<g>善男子</g>、<g>善</g>女人，<g>扵此</g>《<g>金</g>光明<g>經</g>》，
+<lb n="T16n0664_0365a16"/><g>聽聞</g>信<g>解</g>，不<g>墮</g>地<g>獄</g>、<g>餓鬼</g>、畜生、<g>阿脩</g>羅<g>道</g>，常
+<lb n="T16n0664_0365a17"/>生天人，不<g>為</g>下<g>劣</g>。恒得親近諸<g>佛</g>如<g>来</g>，<g>聽</g>受
+<lb n="T16n0664_0365a18"/><g>正</g>法，常生<g>諸佛</g>清<g>浄國土</g>。何以<g>故</g>？<g>是甚</g>深法
+<lb n="T16n0664_0365a19"/>得入<g>扵</g>耳，<g>是善男</g>子，如<g>来已</g>見<g>已記</g>，常得不
+<lb n="T16n0664_0365a20"/>退<g>阿</g>
+<lb n="71"/><g>耨</g>多羅三<g>藐</g>三<g>菩提</g>。<g>是善男子</g>如<g>是甚</g>
+<lb n="T16n0664_0365a21"/>深之法得<g>經扵耳</g>，當知是人不<g>謗</g>如<g>来</g>，不<g>謗</g>
+<lb n="T16n0664_0365a22"/><g>正法</g>，不<g>謗</g>聖<g>僧</g>。一<g>切衆</g>生，<g>未</g>種<g>善根</g>，令<g>得</g>種
+<lb n="T16n0664_0365a23"/><g>故</g>；<g>已</g>種<g>善根</g>，<g>令增</g>長成<g>熟故</g>。一<g>切世界所</g>有
+<lb n="T16n0664_0365a24"/><g>衆</g>生，<g>皆悉能</g>行六<g>波</g>羅<g>蜜</g>。”
+<lb n="T16n0664_0365a25"/><g>是</g>時，<g>虚空藏菩薩</g>、梵<g>釋</g>四王諸 
+<lb n="72"/>天<g>衆等</g>，<g>即從</g>
+<lb n="T16n0664_0365a26"/><g>座起</g>，偏<g>袒</g>右肩，合掌<g>恭敬</g>，<g>頂礼佛足</g>，而白<g>佛</g>
+<lb n="T16n0664_0365a27"/>言：“世<g>尊</g>！<g>若</g>有<g>處</g><g>處國土講説是</g>《<g>金</g>光<g>明</g>》<g>微妙</g>
+<lb n="T16n0664_0365a28"/><g>經典</g>，<g>扵</g>其<g>國</g>邑四種利<g>益</g>。何者<g>為</g>四？一者、<g></g>王<g>軍衆强盛</g>，<g>无</g>諸<g>怨敵</g>，<g>无</g>諸疾<g>惱</g>，<g>壽</g>命得長，<g>吉</g><g>祥安樂</g>；<g>正法興隆</g>。二者、<g>輔</g>相大<g>臣</g>和 
+<lb n="73"/><g>悅</g>
+<lb n="T16n0664_0365b02"/><g>无諍</g>，王<g>所敬愛</g>。三者、<g>沙</g>門、<g>婆</g>羅<g>門</g>及諸<g>國邑</g>人
+<lb n="T16n0664_0365b03"/><g>民</g>，<g>脩</g>行<g>正法</g>，利<g>益</g><g>无</g>量，<g>年</g>命<g>長遠</g>，<g>富逸安樂</g>，
+<lb n="T16n0664_0365b04"/><g>扵</g>諸<g>福</g>田<g>悉得脩</g>立。四者、三時之中四大平<g>等</g>，是諸人天<g>增</g>加<g>守護</g>，<g>慈</g>悲平<g>等</g>心<g>无傷</g>
+<lb n="T16n0664_0365b06"/><g>害</g>，令一<g>切衆</g>生，<g>皆悉脩</g>行<g>菩提</g>之
+<lb n="T16n0664_0365b07"/>行。如<g>是</g>四種 <g>誠</g>
+<lb n="74"/><g>心歸仰</g><g>利益功德</g>，我<g>等皆</g><g>悉</g><g>處處</g><g>安置</g>。”<g>佛</g>言：“<g>善哉</g>！<g>善男子</g>！如<g>是</g>，汝
+<lb n="T16n0664_0365b09"/><g>等</g>應當<g>脩</g>行如<g>是</g><g>經典</g>，<g>則法久</g>住<g>扵</g>
+<lb n="T16n0664_0365b10"/>世。
+<lb n="T16n0664_0365b19"/>《金光明經•懺悔品•第四》
+<lb n="T16n0664_0365b20"/><g>尒</g>時，信相<g>菩薩</g><g>即扵</g>其<g>夜夢</g>見金<g>鼓</g>，其<g>狀姝</g>
+<lb n="T16n0664_0365b21"/>大，其<g>明</g>普<g>照</g>，<g>喻</g>如日光。<g>復扵</g>光中得見十
+<lb n="T16n0664_0365b22"/>方<g>无量无</g>
+<lb n="75"/><g>邊</g>諸<g>佛</g>世<g>尊</g>，<g>衆寳樹</g>下<g>坐琉</g><g>瑀</g><g>座</g>，
+<lb n="T16n0664_0365b23"/><g>與无量</g>百千<g>眷屬圍遶</g>而<g>為説法</g>。見有一人
+<lb n="T16n0664_0365b24"/>似 <g>婆</g>羅門，以<g>桴擊鼓</g>出大音<g>聲</g>，<g>法説懺悔音聲</g><g>偈頌</g>。信相<g>菩</g><g>薩從夢寤已</g>，至<g>心憶</g>
+<lb n="T16n0664_0365b26"/><g>念夢</g>中<g>所聞懺悔偈頌</g>，<g>過夜</g>至<g>旦</g>出王<g>舍城</g>。
+<lb n="T16n0664_0365b27"/><g>尒</g>時，亦有<g>无</g>量<g>无邊</g>百千 
+<lb n="76"/><g>衆</g>生<g>與菩薩俱往</g>山至<g>扵佛所</g>。至<g>佛所已</g>，<g>頂礼佛足</g>，右
+<lb n="T16n0664_0365b29"/><g>遶</g>三<g>匝</g>，<g>却坐</g>一面，<g>敬</g>心合掌，<g>瞻</g>仰<g>尊顏</g>，以
+<lb n="T16n0664_0365c01"/>其<g>夢</g>中<g>所見金鼓及懺悔偈</g>向如<g>来</g><g>説</g>：
+<lb n="T16n0664_0365c02"/>“昨<g>夜所夢</g>，至<g>心</g>憶<g>持</g>，<g>夢見</g>金<g>鼓</g>， 
+<lb n="T16n0664_0365c03"/><g>妙</g>色晃耀。其光大<g>盛</g>，明<g>喻</g><g>扵</g>日，
+<lb n="T16n0664_0365c04"/><g>遍照</g>十方，恒<g>沙</g>世<g>界</g>。又 
+<lb n="77"/><g>囙此</g>光，
+<lb n="T16n0664_0365c05"/><g>得見</g>諸<g>佛</g>，<g>衆寳樹</g>下， <g>坐琉</g><g>瑀</g><g>座</g>，
+<lb n="T16n0664_0365c06"/><g>无量</g>大<g>衆</g>，<g>圍遶説法</g>。見<g>婆</g>羅<g>門</g>，
+<lb n="T16n0664_0365c07"/><g>擊是</g>大<g>鼓</g>，其<g>鼓音</g>中，<g>説</g>如<g>是偈</g>。
+<lb n="T16n0664_0365c08"/><g>是</g>大<g>金鼓</g>，<g>所</g>出<g>妙音</g>，<g>悉能</g><g>除滅</g>，
+<lb n="T16n0664_0365c09"/>三世諸<g>苦</g>，地<g>獄</g>、<g>餓鬼</g>、畜生<g>等苦</g>，
+<lb n="T16n0664_0365c10"/><g>貧</g><g>窮</g>困厄，及諸有<g>苦</g>。是<g>鼓所</g>出，
+<lb n="T16n0664_0365c11"/><g>微妙</g>之音， <g>能除衆</g>生 諸<g>煩惱</g>逼 ，
+<lb n="T16n0664_0365c12"/><g>斷</g>
+<lb n="78"/><g>衆怖畏</g>，令得<g>无</g>懼，猶如諸<g>佛</g>，
+<lb n="T16n0664_0365c13"/>得<g>无所畏</g>。  如<g>是衆</g>生，
+<lb n="T16n0664_0365c15"/><g>所</g>得<g>功德</g>，<g>定</g>及<g>助道</g>，<g>猶</g>如大<g>海</g>。
+<lb n="T16n0664_0365c16"/><g>是鼓所</g>出，如<g>是妙音</g>，<g>令衆</g>生<g>得</g>，
+<lb n="T16n0664_0365c17"/>梵<g>音深遠</g>； <g>證佛无</g>上，<g>菩提勝果</g>，
+<lb n="T16n0664_0365c18"/><g>轉无</g>上<g>輪</g>，<g>微妙清浄</g>；<g>住壽无</g>量，
+<lb n="T16n0664_0365c19"/>不<g>思議劫</g>，<g>演説正</g>法，利益<g>衆</g>生；
+<lb n="T16n0664_0365c20"/><g>能害煩惱</g>，消<g>除</g>諸<g>苦</g>，<g>貪</g>、
+<lb n="79"/><g>瞋</g>、<g>癡等</g>，
+<lb n="T16n0664_0365c21"/><g>悉令寂滅</g>。<g>若</g>有<g>衆生</g>，<g>處</g>在地<g>獄</g>，
+<lb n="T16n0664_0365c22"/>大火<g>熾</g><g>燃</g>，<g>燒炙</g>其身，<g>若聞</g>金<g>鼓</g>，
+<lb n="T16n0664_0365c23"/><g>微妙音聲</g>，<g>所</g>出言<g>教</g>，<g>即尋</g><g>礼佛</g>；
+<lb n="T16n0664_0365c24"/>亦<g>令衆生</g>，得 智 宿命，百生、千生、
+<lb n="T16n0664_0365c25"/>千<g>万</g>億生；<g>令</g>心<g>正念</g>，諸<g>佛</g>世<g>尊</g>，
+<lb n="T16n0664_0365c26"/><g>亦聞无</g>上<g>微妙</g>之言。<g>是</g>金<g>鼓</g>中，
+<lb n="T16n0664_0365c27"/><g>所出妙</g>音， <g>復</g>令<g>衆</g>生，<g>值</g>遇諸<g>佛</g>，
+<lb n="T16n0664_0365c28"/><g>遠</g>
+<lb n="80"/><g>離</g>一<g>切</g>諸<g>悪業等</g>，<g>善脩无量</g>
+<lb n="T16n0664_0365c29"/>白<g>浄之業</g>。諸天、世人，及<g>餘衆</g>生，
+<lb n="T16n0664_0366a01"/><g>随</g>其<g>所思</g>，諸<g>所願</g>求，如<g>是金鼓</g>，
+<lb n="T16n0664_0366a02"/><g>所</g>出<g>之</g><g>音</g>，<g>皆悉能令</g>，<g>成就具足</g>。
+<lb n="T16n0664_0366a03"/><g>若</g>有<g>衆生</g>，<g>墮</g>大地<g>獄</g>，<g>猛</g>火<g>炎</g><g>熾</g>，
+<lb n="T16n0664_0366a04"/>焚<g>燒</g>其<g>身</g>，<g>无</g>有<g>救護</g>，<g>流轉</g>諸<g>難</g>，
+<lb n="T16n0664_0366a05"/>當<g>令是等</g>，<g>悉滅</g>諸<g>苦</g>；<g>若</g>有<g>衆</g>生，
+<lb n="T16n0664_0366a06"/>諸<g>苦所切</g>，三 
+<lb n="81"/><g>悪道報</g>，及以人中，
+<lb n="T16n0664_0366a07"/>如<g>是</g>金<g>鼓</g>，<g>所</g>出<g>之音</g>，<g>悉能滅除</g>。
+<lb n="T16n0664_0366a08"/>一<g>切</g>諸<g>苦</g>，<g>无依</g>、<g>无歸</g>、 <g>无</g>有<g>救護</g>，
+<lb n="T16n0664_0366a09"/><g>我為是等</g>，作<g>歸</g><g>依處</g>。<g>是</g>諸世<g>尊</g>，
+<lb n="T16n0664_0366a10"/><g>今當證</g>知，<g>久已</g><g>為</g><g>我</g>，<g>生</g>大悲心。
+<lb n="T16n0664_0366a11"/><g>在在處處</g>，十<g>方</g>諸<g>佛</g>、<g>現在</g>世<g>雄</g>、
+<lb n="T16n0664_0366a12"/><g>兩足之尊</g>，<g>我本所</g>作，<g>悪</g>、不<g>善業</g>， 
+<lb n="T16n0664_0366a13"/><g>今</g>者<g>懺</g><g>悔</g>。諸十力<g>前</g>，不
+<lb n="82"/><g>識</g>諸<g>佛</g>
+<lb n="T16n0664_0366a14"/>及<g>父母</g><g>報</g>，不<g>解善法</g>，造作<g>衆悪</g>，
+<lb n="T16n0664_0366a15"/>自恃種<g>性</g>，及諸<g>財寳</g>，<g>盛年放逸</g>，
+<lb n="T16n0664_0366a16"/>作諸<g>悪</g>行，心<g>念</g>不<g>善</g>，口作<g>悪業</g>，
+<lb n="T16n0664_0366a17"/><g>随</g>心<g>所</g>作，不<g>見</g>其<g>過</g>，凡夫<g>愚</g>行， 
+<lb n="T16n0664_0366a18"/><g>无</g>知<g>闇覆</g>，<g>親近悪友</g>，<g>煩惱亂</g>心，
+<lb n="T16n0664_0366a19"/>五<g>欲囙緣</g>，心生<g>忿恚</g>， 不知<g>厭足</g>，
+<lb n="T16n0664_0366a20"/><g>故</g>作<g>衆悪</g>，<g>親近</g>非聖，<g>囙</g>生<g>慳嫉</g>，
+<lb n="T16n0664_0366a21"/><g>貧</g>
+<lb n="83"/><g>窮囙緣</g>，<g>奸諂</g>作<g>悪</g>，<g>繫屬扵</g>他， 
+<lb n="T16n0664_0366a22"/>常有<g>怖畏</g>，不<g>得</g>自在，而<g>造</g>諸<g>悪</g>，
+<lb n="T16n0664_0366a23"/><g>貪欲恚癡</g>，<g>擾動</g>其心，<g>渴愛所逼</g>，
+<lb n="T16n0664_0366a24"/><g>造</g>作<g>衆</g><g>罪</g>，依<g>囙</g>飲食，及以<g>女</g>色，
+<lb n="T16n0664_0366a25"/>諸<g>結惱熱</g>，造作<g>衆悪</g>，身口<g>意</g><g>業</g>，
+<lb n="T16n0664_0366a26"/><g>所集</g>三<g>業</g>，如<g>是衆</g>罪，<g>今悉懺悔</g>。
+<lb n="T16n0664_0366a27"/><g>或</g>不<g>恭敬</g>，<g>佛法</g>聖<g>衆</g>，<g>如是</g><g>衆</g>罪，
+<lb n="T16n0664_0366a28"/><g>今悉懺悔</g>。<g>或</g>
+<lb n="84"/>不<g>恭敬</g>，<g>緣覺、菩薩</g>，
+<lb n="T16n0664_0366a29"/>如<g>是衆</g>罪，<g>今悉懺悔</g>。 <g>以无</g>智<g>故</g>，
+<lb n="T16n0664_0366b01"/><g>誹謗正法</g>，不知<g>恭敬</g>，<g>父母尊長</g>，
+<lb n="T16n0664_0366b02"/>如<g>是衆</g>罪，<g>今悉懺悔</g>。<g>愚惑所覆</g>，
+<lb n="T16n0664_0366b03"/><g>憍慢放逸</g>，<g>囙貪恚癡</g>，造作<g>衆</g><g>悪</g>，
+<lb n="T16n0664_0366b04"/>如<g>是衆</g>罪，<g>今悉懺悔</g>。我<g>今供養</g>，
+<lb n="T16n0664_0366b05"/><g>无量无邊</g>，三千大千，世<g>界</g>諸<g>佛</g>，
+<lb n="T16n0664_0366b06"/>我當<g>拔濟</g>，十<g>方</g>一<g>切</g>，<g>无</g>
+<lb n="85"/><g>量衆生</g>，
+<lb n="T16n0664_0366b07"/><g>所</g>有諸<g>苦</g>，我當<g>安止</g>，不可<g>思議</g>，
+<lb n="T16n0664_0366b08"/><g>阿僧祇衆</g>，<g>令</g>住十地，<g>已</g>得<g>安止</g>，
+<lb n="T16n0664_0366b09"/><g>住</g>十地者，<g>悉令具足</g>。 如<g>来正覺</g>，
+<lb n="T16n0664_0366b10"/><g>為</g>一<g>衆</g>生，億<g>劫脩</g>行，<g>使</g><g>无量衆</g>，
+<lb n="T16n0664_0366b11"/><g>令度苦海</g>。我當<g>為是</g>，<g>諸衆</g>生<g>等</g>，
+<lb n="T16n0664_0366b12"/><g>演説微妙</g>，<g>甚深</g><g>海</g><g>法</g>，<g>所</g>謂金光，
+<lb n="T16n0664_0366b13"/><g>滅除</g>諸<g>悪</g>。千<g>劫所</g>作，<g>極</g>重<g>悪業</g>，
+<lb n="T16n0664_0366b14"/><g>若</g>
+<lb n="86"/><g>能</g>至心，一<g>懺悔</g>者， 如<g>是衆</g>罪，
+<lb n="T16n0664_0366b15"/><g>悉皆滅盡</g>。<g>今</g>我<g>已説</g>，<g>懺悔之法</g>，
+<lb n="T16n0664_0366b16"/><g>是</g>《<g>金</g>光<g>明</g>》，清<g>浄微妙</g>，<g>速能</g><g>除滅</g>，
+<lb n="T16n0664_0366b17"/>一切<g>業障</g>。我當安止，住<g>扵</g>十地，
+<lb n="T16n0664_0366b18"/>十種<g>珍寳</g>，<g>以為脚足</g>，<g>成佛无</g>上， 
+<lb n="T16n0664_0366b19"/><g>功德</g>光<g>明</g>，<g>令諸衆生</g>，<g>度</g>三有<g>海</g>；
+<lb n="T16n0664_0366b20"/>諸<g>佛所</g>有，<g>甚深</g>法<g>藏</g>，不可思<g>議</g>，
+<lb n="T16n0664_0366b21"/><g>无量功德</g>，一 
+<lb n="87"/><g>切</g>種智，<g>願悉</g>具<g>足</g>；
+<lb n="T16n0664_0366b22"/>百千<g>禪</g><g>定</g>，根、力、<g>覺</g>、<g>道</g>，不可思<g>議</g>，
+<lb n="T16n0664_0366b23"/>諸<g>陁羅尼</g>，十力世<g>尊</g>，<g>我</g>當<g>成就</g>。
+<lb n="T16n0664_0366b24"/>諸<g>佛</g>世<g>尊</g>，有大<g>慈悲</g>，當<g>證微</g><g>妙</g>，
+<lb n="T16n0664_0366b25"/><g>哀受</g>我<g>悔</g>。<g>若</g>我百<g>劫</g>，<g>所</g>作<g>衆悪</g>，
+<lb n="T16n0664_0366b26"/><g>以是囙緣</g>，生大<g>憂苦</g>，<g>貧窮困乏</g>，
+<lb n="T16n0664_0366b27"/><g>愁恐驚懼</g>，<g>怖畏悪業</g>， 心常<g>怯劣</g>，
+<lb n="T16n0664_0366b28"/><g>在在處處</g>，<g>暫</g><g>无歡樂</g>。十 
+<lb n="88"/>方<g>現</g>在，
+<lb n="T16n0664_0366b29"/>大悲世<g>尊</g>， <g>能除衆</g>生，一切<g>怖畏</g>。
+<lb n="T16n0664_0366c01"/><g>願</g>當<g>愛</g><g>我</g>，<g>誠心懺悔</g>，<g>令</g>我<g>功</g><g>懼</g>，
+<lb n="T16n0664_0366c02"/><g>悉</g>得消<g>除</g>。我<g>之</g><g>所</g>有，<g>煩惱業垢</g>，
+<lb n="T16n0664_0366c03"/><g>唯願</g>現在，諸<g>佛</g> 世<supplied reason="lost">尊，</supplied>以大<supplied reason="lost">悲</supplied>水，
+<lb n="T16n0664_0366c04"/>洗<g>除令浄</g>。<g>過</g>去諸<g>悪</g>， <g>今悉悔過</g>，
+<lb n="T16n0664_0366c05"/><g>現所作</g><g>業</g>，<g>誠</g>心<g>發露</g>，<g>所未</g>作者，
+<lb n="T16n0664_0366c06"/>更不<g>敢</g>作，<g>已</g>作之<g>業</g>，不敢<g>覆藏</g>。
+<lb n="T16n0664_0366c07"/><g>身</g>
+<lb n="89"/><g>業</g>三種，口<g>業</g>有四，<g>意</g>三<g>業</g>行，
+<lb n="T16n0664_0366c08"/>今<g>悉懺悔</g>。身口<g>所</g>作，及<g>以意</g>思，
+<lb n="T16n0664_0366c09"/>十種<g>悪業</g>，一<g>切懺悔</g>。 <g>遠離</g>十<g>悪</g>，<g></g>行十<g>善</g>，<g>安止</g>十<g>住</g>，<g>逮</g>十力<g>尊</g>。
+<lb n="T16n0664_0366c11"/><g>所造悪業</g>，應受<g>悪報</g>，<g>今扵佛</g>前， 
+<lb n="T16n0664_0366c12"/><g>誠</g>心<g>懺悔</g>。<g>若此國</g><g>土</g>，及<g>餘</g>世<g>界</g>， 
+<lb n="T16n0664_0366c13"/><g>所</g>有<g>善法</g>，<g>悉以迴</g>向，<g>我所脩</g>行，
+<lb n="T16n0664_0366c14"/><g>身</g>、口、<g>意善</g>，<g>願</g>
+<lb n="90"/><g>扵来</g>世，<g>證无</g>上<g>道</g>。<g></g>在諸有，六<g>趣</g><g>險</g><g>難</g>，<g>愚癡无</g>智，
+<lb n="T16n0664_0366c16"/><g>造</g>作<g>衆</g><g>悪</g>，<g>今扵</g><g>佛</g>前，<g>皆悉懺悔</g>。
+<lb n="T16n0664_0366c17"/>世<g>間所</g>有，<g>生死</g><g>險</g><g>難</g>，種種<g>婬欲</g>，<g>遇</g><g>煩惱難</g>，如是諸<g>難</g>，及三<g>毒難</g>，
+<lb n="T16n0664_0366c19"/>心<g>輕躁難</g>，<g>近</g><g>悪</g>友<g>難</g>，三有<g>嶮難</g>， 
+<lb n="T16n0664_0366c20"/>及三<g>毒難</g>，遇<g>无難難</g>，<g>值</g>好<g>時難</g>， 
+<lb n="T16n0664_0366c21"/><g>脩功德難</g>，<g>值佛亦難</g>，如 
+<lb n="91"/><g>是</g>諸<g>難</g>，
+<lb n="T16n0664_0366c22"/><g>今悉懺悔</g>。<g>諸佛</g>世<g>尊</g>，我<g>所</g>依<g>止</g>， 
+<lb n="T16n0664_0366c23"/><g>是故我今</g>，<g>敬礼</g><g>佛海</g>，<g>金</g>色<g>晃耀</g>，
+<lb n="T16n0664_0366c24"/><g>猶</g>如<g>須弥</g>，<g>是故</g>我<g>今</g>，<g>頂</g><g>礼最勝</g>。
+<lb n="T16n0664_0366c25"/>其色<g>无</g>上，<g>猶</g>如<g>真</g><g>金</g>，眼<supplied reason="lost">目</supplied>清<g>浄</g>，
+<lb n="T16n0664_0366c26"/>如<g>紺琉</g><g>瑀</g>，<g>功德</g>、<g>威神</g>，名<g>稱顯著</g>。
+<lb n="T16n0664_0366c27"/><g>佛</g>日大<g>悲</g>，<g>滅</g>一<g>切闇</g>，<g>善浄</g><g>无垢</g>，
+<lb n="T16n0664_0366c28"/><g>離</g>諸塵<g>翳</g>，无上<g>佛</g>日，大光<g>普照</g>。
+<lb n="T16n0664_0366c29"/><g>煩</g>
+<lb n="92"/><g>惱</g>大<g>熾</g>，<g>令</g>心<g>燋熱</g>，<g>唯佛能除</g>，
+<lb n="T16n0664_0367a01"/>如月清<g>浄</g>。三十二相、八十種好，
+<lb n="T16n0664_0367a02"/><g>莊嚴</g>其身，<g>視之无厭</g>。 <g>功德巍巍</g>，
+<lb n="T16n0664_0367a03"/>明<g>網顯</g><g>曜</g>，<g>安</g>住三<g>界</g>，如日<g>照</g>世。
+<lb n="T16n0664_0367a04"/><g>猶</g>如<g>琉</g><g>瑀</g>，<g>浄无</g><g>瑕穢</g>，<g>妙</g>色<g>廣</g>大，
+<lb n="T16n0664_0367a05"/><g>種種</g>各<g>異</g>。其色<g>紅赤</g>，如日<g>初</g>出，
+<lb n="T16n0664_0367a06"/><g>頗梨</g>、白<g>銀</g>，<g>挍飾</g>光<g>網</g>，如<g>是</g>種種，
+<lb n="T16n0664_0367a07"/><g>莊嚴佛</g>日。三 
+<lb n="93"/>有之中，生死大河 ， <g>老</g> 水波<g>蕩</g>，<g>惱亂</g>我心。其味<g>苦毒</g>，
+<lb n="T16n0664_0367a09"/><g>最為麁</g><g>淴</g>，如<g>来</g><g>網明</g>，<g>能</g>令<g>枯涸</g>。
+<lb n="T16n0664_0367a10"/><g>妙</g>身<g>端嚴</g>，相好<g>殊</g>特，金<g>色</g>光明，
+<lb n="T16n0664_0367a11"/><g>遍照</g>一切。 <g>智慧</g>大海，<g>弥滿</g>三<g>界</g>，
+<lb n="T16n0664_0367a12"/><g>是故</g>我<g>今</g>， <g>稽</g>首<g>敬礼</g>。如大<g>海</g>水，
+<lb n="T16n0664_0367a13"/>其量<g>難</g>知；大地<g>微塵</g>， 不可<g>稱</g>計；
+<lb n="T16n0664_0367a14"/>諸<g>須弥</g>山，<g>難</g>可度<g>量</g>；<g>虚</g>
+<lb n="94"/><g>空邊際</g>，
+<lb n="T16n0664_0367a15"/><g>亦</g>不可得；<g>諸佛亦尔</g>，<g>功</g>德<g>无量</g>，
+<lb n="T16n0664_0367a16"/>一<g>切</g>有心，<g>无能</g>知者。<g>扵</g><g>无量劫</g>，
+<lb n="T16n0664_0367a17"/><g>極</g>心思惟，<g>不能</g>得知，<g>佛功德邊</g>。
+<lb n="T16n0664_0367a18"/>大地諸山，尚不可<g>量</g>；毛<g>渧海</g>水，
+<lb n="T16n0664_0367a19"/><g>亦</g>可知<g>數</g>；諸<g>佛功德</g>，<g>无能</g>知者。
+<lb n="T16n0664_0367a20"/>相好<g>莊嚴</g>，名<g>稱讚</g><g>嘆</g>，如<g>是功德</g>，
+<lb n="T16n0664_0367a21"/><g>令衆</g><g>皆</g>得。我以<g>善業</g>，諸<g>囙緣故</g>，
+<lb n="T16n0664_0367a22"/><g>来</g>
+<lb n="95"/>世不<g>久</g>，<g>成扵佛道</g>。 <g>講</g>宣<g>妙法</g>，
+<lb n="T16n0664_0367a23"/>利<g>益衆</g>生，<g>度脫</g>一<g>切</g>，<g>无量</g>諸<g>苦</g>。
+<lb n="T16n0664_0367a24"/><g>摧</g>伏諸魔，及其<g>眷屬</g>，<g>轉扵无</g>上
+<lb n="T16n0664_0367a25"/>清<g>浄法輪</g>，住<g>壽</g><g>无量</g>，不思議<g>劫</g>，<g>无</g><g>足衆</g>生，<g>甘露</g>法味。我當<g>具足</g>，
+<lb n="T16n0664_0367a27"/>六波羅<g>蜜</g>，<g>猶</g>如<g>過佛</g>，<g>之所成就</g>。
+<lb n="T16n0664_0367a28"/><g>斷</g>諸<g>煩惱</g>， <g>除一切苦</g>，<g>悉滅貪欲</g>，
+<lb n="T16n0664_0367a29"/>及<g>恚</g>、<g>癡等</g>。我 
+<lb n="96"/>當憶<g>念</g>，宿命<g>之事</g>，
+<lb n="T16n0664_0367b01"/>百生、千生、百千億生。常當至心，
+<lb n="T16n0664_0367b02"/><g>正念</g>諸<g>佛</g>，<g>聞説微妙</g>，至上之<g>法</g>。
+<lb n="T16n0664_0367b03"/>我<g>囙</g><g>善業</g>，常值<g>諸佛</g>，<g>遠離</g>諸<g>悪</g>，
+<lb n="T16n0664_0367b04"/><g>脩</g>諸<g>善業</g>。一<g>切</g>世<g>界</g>，<g>所</g>有<g>衆</g>生， 
+<lb n="T16n0664_0367b05"/><g>无</g>量<g>苦</g><g>惱</g>，我當<g>悉滅</g>。<g>若</g>有<g>衆</g>生，
+<lb n="T16n0664_0367b06"/>諸<g>根毀壞</g>，不具<g>足</g>者，<g>悉</g><g>令具足</g>；
+<lb n="T16n0664_0367b07"/>十方世界，<g>所</g>有 <g>疾</g><g>苦</g>，<g>羸</g>
+<lb n="97"/><g>瘦頓乏</g>，
+<lb n="T16n0664_0367b08"/><g>无救護</g>者，<g>悉令解脫</g>；如<g>是</g>諸<g>苦</g>，
+<lb n="T16n0664_0367b09"/><g>還</g>得<g>勢</g>力，平<g>復</g>如<g>本</g>； <g>若犯</g>王<g>法</g>，
+<lb n="T16n0664_0367b10"/><g>臨</g>當刑<g>戮</g>，<g>无</g><g>量怖畏</g>、<g>愁憂</g>、<g>苦惱</g>， 
+<lb n="T16n0664_0367b11"/>如<g>是</g>之人，<g>悉令解脫</g>；<g>若</g>受<g>鞭撻</g>、
+<lb n="T16n0664_0367b12"/><g>繫縛</g><g>枷鎖</g>、 種種<g>苦事</g>，<g>逼切</g>其<g>身</g>，
+<lb n="T16n0664_0367b13"/><g>无</g><g>量百千</g>，<g>愁憂</g>、<g>驚畏</g>、種種<g>恐懼</g>，
+<lb n="T16n0664_0367b14"/><g>擾亂</g>其心， 如<g>是</g><g>无</g><g>邊</g>， 諸<g>苦惱</g>等，
+<lb n="T16n0664_0367b15"/><g>願</g>
+<lb n="98"/>使一<g>切</g>，<g>悉</g>得<g>解脫</g>。<g>若</g>有<g>衆</g>生， 
+<lb n="T16n0664_0367b16"/><g>飢渴所惱</g>，<g>令</g>得種種， 甘<g>美飲</g>食；
+<lb n="T16n0664_0367b17"/>盲者得視，<g>聾</g> 者得<g>聽</g>，<g>啞</g>者得<g>語</g>， 
+<lb n="T16n0664_0367b18"/><g>裸</g>者得衣；<g>貧窮</g>之者，即得<g>寳藏</g>，
+<lb n="T16n0664_0367b19"/><g>倉庫</g>盈<g>溢</g>，<g>无所乏少</g>。一<g>切</g>皆受，
+<lb n="T16n0664_0367b20"/>安<g>隱快樂</g>，乃至<g>无</g>有，一人受<g>苦</g>。
+<lb n="T16n0664_0367b21"/><g>衆</g>生相<g>視</g>，和<g>顏悅</g>色，<g>形貌端嚴</g>，
+<lb n="T16n0664_0367b22"/>人<g>所喜見</g>，心 
+<lb n="99"/><g>常</g>思<g>念</g>，他人<g>善事</g>， 
+<lb n="T16n0664_0367b23"/><g>飲食</g><g>飽滿</g>，<g>功</g>德<g>具足</g>。<g>随</g>諸<g>衆</g>生，
+<lb n="T16n0664_0367b24"/><g>之所</g>思<g>念</g>，<g>皆願</g>令得種種<g>伎樂</g>。
+<lb n="T16n0664_0367b25"/><g>箜篌</g>、<g>箏</g>、<g>笛</g>、<g>琴</g>、<g>瑟</g>、<g>鼓吹</g>， 如<g>是</g>種種
+<lb n="T16n0664_0367b26"/><g>微妙</g>音<g>聲</g>；<g>江</g>、河、池<g>沼</g>、<g>流泉</g>、諸水，
+<lb n="T16n0664_0367b27"/><g>金華遍</g>布，及<g>優</g><g>鉢羅</g>；<g>随</g>諸<g>衆</g>生，
+<lb n="T16n0664_0367b28"/><g>之所</g>思<g>念</g>，<g>即</g>得種種<g>衣服</g>、<g>飲食</g>、
+<lb n="T16n0664_0367b29"/><g>錢財</g>、<g>珍寳</g>、金、<g>銀</g>、<g>琉璃</g>、<g>真</g>
+<lb n="100"/>珠、<g>璧</g>玉、
+<lb n="T16n0664_0367c01"/><g>雜廁瓔珞</g>。<g>願</g>諸<g>衆</g>生，不<g>聞悪聲</g>，
+<lb n="T16n0664_0367c02"/>乃至<g>无</g>有，可<g>悪</g><g>見</g>者。<g>願</g>諸<g>衆</g>生，
+<lb n="T16n0664_0367c03"/><g>色貌微妙</g>，各各相<g>扵</g>，<g>共</g>相<g>愛念</g>；
+<lb n="T16n0664_0367c04"/>世<g>間</g><g>所</g>有， <g>資</g>生之具，<g>随</g>其<g>所念</g>，
+<lb n="T16n0664_0367c05"/><g>悉令</g>具<g>足</g>。<g>願</g>諸<g>衆</g>生，諸<g>所</g>求索，
+<lb n="T16n0664_0367c06"/>如其<g>所須</g>，<g>應念即</g>得；<g>香華</g>諸<g>樹</g>，
+<lb n="T16n0664_0367c07"/>常<g>扵</g>三<g>時</g>，<g>雨細末</g>香，<g>及塗</g>身<g>香</g>，
+<lb n="T16n0664_0367c08"/><g>衆</g>
+<lb n="101"/>生<g>受</g>者，<g>歡喜快樂</g>。<g>願諸衆</g>生， 
+<lb n="T16n0664_0367c09"/>常得<g>供養</g>，不可思<g>議</g>，十方諸<g>佛</g>，
+<lb n="T16n0664_0367c10"/><g>无</g>上<g>妙</g>法，<g>清浄无</g><g>垢</g>，及諸<g>菩薩</g>、
+<lb n="T16n0664_0367c11"/><g>聲聞</g>大<g>衆</g>。<g>願</g>諸<g>衆</g>生，常得<g>遠離</g>，
+<lb n="T16n0664_0367c12"/>三<g>悪</g>、八<g>難</g>，<g>值无</g><g>難處</g>，<g>覲覩</g>諸<g>佛</g>， 
+<lb n="T16n0664_0367c13"/><g>无</g>上之王。<g>願諸衆</g>生，常生<g>尊貴</g>，
+<lb n="T16n0664_0367c14"/>多<g>饒財寳</g>，<g>安隱豐樂</g>，上<g>妙</g>色<g>像</g>，
+<lb n="T16n0664_0367c15"/><g>莊嚴</g>其<g>身</g>，<g>功</g>
+<lb n="102"/><g>德成就</g>，有名名<g>稱</g>。
+<lb n="T16n0664_0367c16"/><g>願</g>諸女人，<g>皆</g><g>成男子</g>，具<g>足</g>智<g>慧</g>，
+<lb n="T16n0664_0367c17"/>精<g>勤</g>不<g>懈</g>；一<g>切皆行</g>，<g>菩薩</g>之<g>道</g>，
+<lb n="T16n0664_0367c18"/><g>懃</g>心<g>脩集</g>，六<g>波羅蜜</g>，常<g>見</g>十<g>方</g>，
+<lb n="T16n0664_0367c19"/><g>无量</g>諸<g>佛</g>，<g>坐寳樹</g>下，<g>琉璃</g><g>座</g>上， 
+<lb n="T16n0664_0367c20"/><g>安</g>住<g>禪定</g>，自在<g>快樂</g>，<g>演説正</g>法，
+<lb n="T16n0664_0367c21"/><g>衆</g>生<g>樂聞</g>。<g>若</g>我<g>現</g>在，及<g>過</g>去世，
+<lb n="T16n0664_0367c22"/><g>所</g>作<g>悪業</g>，諸有<g>嶮難</g>，<g>應</g>
+<lb n="103"/><g>得悪</g>果，
+<lb n="T16n0664_0367c23"/>不<g>適意</g>者，<g>願</g><g>悉盡</g>滅，令<g>无</g>有<g>餘</g>。
+<lb n="T16n0664_0367c24"/><g>若諸衆</g>生，三有<g>繫縛</g>，生<g>死羅網</g>，
+<lb n="T16n0664_0367c25"/><g>弥密牢</g>固， <g>願以</g>智<g>刀</g>，<g>割斷破裂</g>，
+<lb n="T16n0664_0367c26"/><g>除諸苦惱</g>，早成<g>菩提</g>。<g>若此閻浮</g>，
+<lb n="T16n0664_0367c27"/>及<g>餘</g>他<g>方</g>，<g>无</g>量世<g>界</g>，<g>所</g>有<g>衆</g>生，
+<lb n="T16n0664_0367c28"/><g>所</g>作種種，<g>善妙功德</g>，<g>我今深</g>心，
+<lb n="T16n0664_0367c29"/><g>随</g>其<g>歡喜</g>。我<g>今以</g><g>此</g>， <g>随喜功德</g>，
+<lb n="T16n0664_0368a01"/><g>及</g>
+<lb n="104"/><g>身</g>、口、<g>意</g>，<g>所</g>作<g>善業</g>，<g>願扵</g><g>来</g>世，
+<lb n="T16n0664_0368a02"/><g>成无</g>上<g>道</g>，得<g>浄</g><g>无垢</g>， <g>吉祥果報</g>。
+<lb n="T16n0664_0368a03"/><g>若</g>有<g>敬礼</g>、<g>讚嘆</g>十力，信心<g>清浄</g>，
+<lb n="T16n0664_0368a04"/><g>无諸疑網</g>，<g>能</g>作如<g>是</g>，<g>所説懺悔</g>，
+<lb n="T16n0664_0368a05"/>便得<g>超越</g>六十<g>劫罪</g>。諸<g>善男子</g>，
+<lb n="T16n0664_0368a06"/>及<g>善</g>女人，諸王<g>剎利</g>，<g>婆羅</g>門<g>等</g>，
+<lb n="T16n0664_0368a07"/><g>若</g>有<g>恭敬</g>，合<g>掌</g>向<g>佛</g>，<g>稱嘆</g>如<g>来</g>，
+<lb n="T16n0664_0368a08"/><g>并讚此偈</g>，<g>在</g>
+<lb n="105"/><g>在</g><g>處</g><g>處</g>，常<g>識</g>宿命，
+<lb n="T16n0664_0368a09"/>諸<g>根</g>具足，清<g>浄端嚴</g>，種種<g>功德</g>，
+<lb n="T16n0664_0368a10"/><g>悉皆成就</g>；<g>在在處處</g>，常<g>為國</g>王，
+<lb n="T16n0664_0368a11"/>輔相大<g>臣</g>，之<g>所恭敬</g>。非<g>扵</g>一<g>佛</g>、
+<lb n="T16n0664_0368a12"/>五<g>佛</g>、十<g>佛</g>，種諸<g>功德</g>， 聞<g>是懺悔</g>；
+<lb n="T16n0664_0368a13"/><g>若扵</g><g>无量</g>，百千<g>万</g>億，諸<g>佛</g>、如<g>来</g>，
+<lb n="T16n0664_0368a14"/>種諸<g>善根</g>，<g>然後</g>乃得<g>聞</g><g>此</g><g>懺悔</g>。”《金光明經•卷第一》
+<lb n="106"/>
+<lb n="T16n0664_0368a15"/>《金光明經•業障滅品•第五》二
+<lb n="T16n0664_0368a17"/><g>尔</g><g>時</g>，世 <g>尊善正分别</g>入<g>扵深</g>法<g>妙</g>有名<g>禪</g>，<g>從</g>
+<lb n="T16n0664_0368a18"/><g>扵</g>毛<g>孔放</g>種種光，<g>无量</g>百千種<g>色皆從身出</g>，
+<lb n="T16n0664_0368a19"/><g>囙此光内</g>一<g>切</g>諸<g>佛</g><g>剎</g>土<g>悉現光</g>中，<g>扵</g>十方
+<lb n="T16n0664_0368a20"/>恒河<g>沙譬喻</g><g>笇</g><g>數所</g>不<g>能及</g>。五<g>濁悪</g>世為<g>光</g>
+<lb n="T16n0664_0368a21"/><g>所</g><g>照</g>，<g>是</g>諸<g>衆</g>生<g>所</g>作十<g>悪</g>、五<g>无間業</g>、<g>誹謗</g>三
+<lb n="T16n0664_0368a22"/><g>寳</g>、不孝父<g>母</g>及<g>沙</g>門、<g>婆羅</g>門、<g>輕慢尊長</g>，<g>應</g>
+<lb n="T16n0664_0368a23"/><g>墮</g>地 
+<lb n="107"/><g>獄</g>、<g>餓鬼</g>、畜生，各各<g>蒙光</g>至<g>扵</g>住<g>處</g>。<supplied reason="lost">是</supplied>諸
+<lb n="T16n0664_0368a24"/><g>衆</g>生<g>見斯光已</g>，<g>應念安樂</g>。<g>囙光</g>力故，是諸<g>衆</g>
+<lb n="T16n0664_0368a25"/>生端正<g>微妙</g>、<g>色</g>相具<g>足</g>、<g>福德莊嚴</g>，<g>皆</g>得<g>親近</g>
+<lb n="T16n0664_0368a26"/>諸<g>佛</g><g>世尊</g>。
+<lb n="T16n0664_0368a27"/>是諸大<g>衆與</g>天<g>帝釋</g>及<g>恒</g>水女<g>神皆</g><g>集</g> 會<g>所</g>，
+<lb n="T16n0664_0368a28"/><g>却坐</g>一面。
+<lb n="T16n0664_0368a29"/><g>扵是</g>，天<g>帝釋</g>承<g>佛</g>神力<g>即從坐起</g>，偏<g>袒</g>右<g>肩</g>，
+<lb n="T16n0664_0368b01"/>右<g>膝著</g>地，合<g>掌</g>向<g>佛</g>而白<g>佛</g>言：“世<g>尊</g>！云何<g>善</g>
+<lb n="T16n0664_0368b02"/><g>男</g>子、<g>善女</g>人<g>願</g>求阿<g>耨</g>
+<lb n="108"/>多羅三<g>藐</g>三<g>菩提</g>，<g>脩</g>
+<lb n="T16n0664_0368b03"/>行大<g>乘</g>，<g>攝</g>受一切衆生？是<g>諸業障</g>云何<g>懺悔</g>
+<lb n="T16n0664_0368b04"/>而得<g>解脫</g>？”
+<lb n="T16n0664_0368b05"/><g>佛</g>言：“<g>善哉</g><g>善哉</g>！<g>善男</g>子！<g>汝今脩</g>行<g>欲</g>為<g>无</g>
+<lb n="T16n0664_0368b06"/>量<g>无數</g><g>无邊衆</g>生<g>令</g>得清<g>浄解脫</g>，<g>安樂哀愍</g>
+<lb n="T16n0664_0368b07"/>世<g>間</g>。<g>善男</g>子！一<g>切衆</g>生<g>為</g><g>業鄣</g>故墮多種罪，
+<lb n="T16n0664_0368b08"/>應當日夜六時<g>偏袒</g>右<g>肩</g>，右<g>膝著</g>地，合<g>掌恭</g>
+<lb n="T16n0664_0368b09"/><g>敬</g>，一心一意口自<g>説</g>言：‘<g>歸</g>命<g>頂礼</g>一<g>切</g>諸<g>佛</g>世
+<lb n="T16n0664_0368b10"/><g>尊</g>，<g>現</g>在十方世 
+<lb n="109"/><g>界</g>，<g>已</g>得<g>阿</g><g>耨多羅</g>三<g>藐</g>三<g>菩</g>者，<g>轉法輪</g>、<g>照</g><g>法輪</g>、<g>持法輪</g>、<g>雨</g>大<g>法</g><g>雨</g>、<g>擊</g>大
+<lb n="T16n0664_0368b12"/><g>法鼓</g>、吹大<g>法</g><g>蝝</g>、出<g>微妙聲</g>、<g>竪</g>大<g>法幢</g>、<g>秉</g>大<g>法</g>
+<lb n="T16n0664_0368b13"/><g>炬</g>，<g>為欲</g>利<g>益安樂衆</g>生故；行<g>法</g>施<g>誘接荷負</g>
+<lb n="T16n0664_0368b14"/>一切<g>衆</g>生，<g>為令</g><g>无量无</g><g>邊</g><g>衆</g>生得清<g>浄</g>故、<g>得</g>
+<lb n="T16n0664_0368b15"/><g>安樂</g>故，<g>欲令</g>大<g>衆</g>得大<g>果</g>故，<g>為</g>諸天人<g>得</g>清
+<lb n="T16n0664_0368b16"/><g>浄故</g>，如<g>是</g>世<g>尊</g>故<g>應</g><g>礼敬</g>。<g>以身</g>、口、意頂<g>礼歸</g>
+<lb n="T16n0664_0368b17"/><g>誠</g>。<g>是</g>諸世<g>尊</g>以<g>真</g>
+<lb n="110"/><g>實慧</g>、<g>以</g>真<g>實眼</g>、真<g>實證明</g>、
+<lb n="T16n0664_0368b18"/>真<g>實平等</g>，<g>悉</g>知<g>悉</g>見一<g>切衆</g>生<g>善悪之</g>業。我
+<lb n="T16n0664_0368b19"/><g>從无</g>始<g>随</g>生<g>死流</g>，<g>與一切衆</g>生<g>已造業障</g>，<g>為貪</g>、
+<lb n="T16n0664_0368b20"/>瞋、<g>癡</g> 之<g>所纏縛</g>，<g>未</g>識<g>佛時</g>、<g>未識法時</g>、<g>未識</g>
+<lb n="T16n0664_0368b21"/><g>僧</g>、<g>時未識善</g><g>悪</g>，<g>為身</g>、口、意得<g>无量罪</g>。<g>以悪</g>心
+<lb n="T16n0664_0368b22"/>故，出<g>佛身血</g>，<g>誹謗正法</g>，<g>破</g>和合<g>僧</g>，<g>煞</g>“<g>煞</g>”，《大正藏》本作“殺”字，此二字相通。<g>阿羅漢</g>，
+<lb n="T16n0664_0368b23"/><g>煞</g>同上。<g>害</g>父<g>母</g>，十不<g>善</g>法，自作教他，見作<g>随</g>喜，身
+<lb n="T16n0664_0368b24"/>三，73號窟<foreign xml:lang="en">e</foreign> 壁 <foreign xml:lang="en">Cave 73, wall e</foreign>……元……廿…………□一人得丁……若有□生□元月□□……開元廿一年五月廿九日記鎸，王先書。
+<lb n="1"/>口四，意三<g>業</g>行，<g>扵</g>諸<g>衆</g>生<g>横</g>生<g>毀呰</g>，<g>斗</g><g>稱</g>
+<lb n="T16n0664_0368b25"/><g>欺誑</g>，以<g>偽為</g>真，<g>不浄飲食</g>以<g>施衆</g>生，<g>扵</g>生<g>死</g>
+<lb n="T16n0664_0368b26"/>六<g>道所</g>有<g>父母</g>更相<g>觸惱</g>，<g>塔物</g>、<g>僧物</g>、四方<g>僧</g>
+<lb n="T16n0664_0368b27"/><g>物</g>，心生偷<g>奪</g>，自在而用，如<g>佛所説</g>言<g>教</g><g>律</g>
+<lb n="T16n0664_0368b28"/><g>過分謬</g>學，<g>師長教</g>示不相<g>随從</g>，有行<g>聲聞</g>者、
+<lb n="T16n0664_0368b29"/>行<g>緣</g>覺者、行大<g>乘</g>者，<g>喜</g>“<g>喜</g>”，《大正藏》本作“憙”字，此二字相通。生<g>罵辱</g>，令諸行人心
+<lb n="T16n0664_0368c01"/><g>退愁恨</g>，見有<g>勝己</g>便
+<lb n="2"/><g>懷</g><g>嫉妬</g>，法<g>施</g>、<g>財施</g>而生
+<lb n="T16n0664_0368c02"/><g>鄣㝵</g>，<g>无明所覆</g>，<g>耶</g>“<g>耶</g>”，《大正藏》本作“邪”字，此二字相通。<g>見疑</g><g>或</g>“<g>或</g>”，《大正藏》本作“惑”字，此二字相通。，使<g>悪增</g>長，<g>扵</g>諸<g>佛</g>
+<lb n="T16n0664_0368c03"/><g>所</g>而<g>起</g>言<g>悪</g>，法<g>説</g>非法、<g>非</g>法<g>説</g>法。如<g>是衆罪</g>，
+<lb n="T16n0664_0368c04"/><g>齊</g>如諸<g>佛</g>，真<g>實慧</g>、真<g>實眼</g>、真<g>實</g>證<g>明</g>、真<g>實</g>平
+<lb n="T16n0664_0368c05"/><g>等悉知</g><supplied reason="lost">悉</supplied>見，<g>奉對懺悔皆悉</g>發露，不敢<g>覆藏</g>，
+<lb n="T16n0664_0368c06"/><g>未</g>作之<g>罪</g>不<g>敢復</g>作，<g>已</g>作<g>之罪今悉懺悔</g>。<g>所</g>
+<lb n="T16n0664_0368c07"/>作<g>鄣業</g>，應<g>墮</g><g>悪</g>道，地<g>獄</g>、畜生、餓鬼、阿<g>脩</g>
+<lb n="3"/><g>羅</g>，生十
+<lb n="T16n0664_0368c08"/>二<g>難處</g>，<g>願</g>我<g>此</g>生所有<g>業鄣皆悉滅盡</g>，<g>未</g>来
+<lb n="T16n0664_0368c09"/>不<g>受</g>。<g>猶</g>如<g>過</g>去諸大<g>菩薩</g>之<g>所脩</g>行三<g>菩提道</g>，
+<lb n="T16n0664_0368c10"/><g>所</g>有<g>業鄣</g><g>悉已懺悔</g>；如我<g>業鄣今亦懺悔</g>，<g>皆</g>
+<lb n="T16n0664_0368c11"/><g>悉發露</g>，不敢<g>覆藏</g>，<g>已</g>作<g>之罪願得除滅</g>，<g>未</g><g>来</g>
+<lb n="T16n0664_0368c12"/>之<g>悪</g><supplied reason="lost">更不敢作。</supplied><g>亦</g>如未<g>来</g>諸大<g>菩薩脩</g>三<g>菩</g>
+<lb n="T16n0664_0368c13"/><g>提</g>行，<g>所</g>有<g>業鄣</g><g>悉已懺悔</g>；如我<supplied reason="lost">業</supplied><g>鄣今</g>亦<g>懺</g>
+<lb n="T16n0664_0368c14"/><g>悔</g>，<g>皆悉發露</g>，不敢
+<lb n="4"/><g>覆</g><g>藏</g>，<g>已</g>作<g>之</g><g>罪願</g><g>得除滅</g>，
+<lb n="T16n0664_0368c15"/><g>未</g><g>来之悪</g>不<g>敢復</g>作。<g>亦</g>如<g>現</g>在十方世界<g>菩</g>
+<lb n="T16n0664_0368c16"/><g>薩</g><g>摩</g><g>訶薩脩</g>三<g>菩提</g>行，<g>所</g>有<g>業障悉已懺悔</g>；
+<lb n="T16n0664_0368c17"/>如我<g>業鄣今亦懺悔</g>，<g>皆悉發露</g>，不<g>敢覆藏</g>， <g>已</g>
+<lb n="T16n0664_0368c18"/>作<g>之</g>罪<g>願</g><supplied reason="lost">得除</supplied><g>滅</g>，未<g>来</g>之<supplied reason="lost">悪</supplied>不敢<supplied reason="lost">復作。亦如過去、</supplied>未<g>来</g>、<g>現</g>在三世諸大<g>菩薩</g><g>摩訶薩</g>如<g>是業</g><supplied reason="lost">悔；我</supplied>亦如<g>是</g>，<g>所</g>有<g>業鄣今</g>亦<supplied reason="lost">懺悔，</supplied>
+<lb n="5"/>
+<lb n="T16n0664_0368c21"/><g>皆</g><g>悉發露</g>，<g>不敢覆藏</g>，<g>已</g>作<g>之罪願得除滅</g>，<g>未</g>
+<lb n="T16n0664_0368c22"/><g>来之悪</g>不<g>敢復</g>作。’<g>是故</g>，<g>善男子</g>！<g>若</g>有<g>罪過</g>，一
+<lb n="T16n0664_0368c23"/><g>剎那</g>中不得<g>覆藏</g>，何<g>況</g>一日一<g>夜</g>？<g>善男</g>子！<g>若</g>
+<lb n="T16n0664_0368c24"/>有<g>犯罪</g>，<g>願</g>得清<g>浄</g>而懷羞愧，<g>信扵</g>未<g>来</g>必<supplied reason="lost">有果報，生大恐怖，如</supplied>是<g>脩</g>行。<g>譬</g>如<g>男女</g>如火<g>燒</g>
+<lb n="T16n0664_0368c26"/><g>頭</g>、如火<g>燒</g>衣，<g>救令速滅</g>，火<g>若</g>不<g>滅</g>心不<g>得安</g>。
+<lb n="T16n0664_0368c27"/><g>是善男子若</g>已 
+<lb n="6"/><g>犯</g><g>罪</g>，<g>亦復</g>如<g>是</g>，<g>即應懺悔</g>使
+<lb n="T16n0664_0368c28"/><g>令滅除</g>，<g>扵</g>一<g>切</g>法<g>欲</g>令<g>清浄</g>，<g>无</g>諸<g>鄣㝵</g>。如<g>是</g>
+<lb n="T16n0664_0368c29"/><g>懺悔</g>，<g>未</g><g>来之罪</g>不<g>敢復</g>作。<g>若欲</g>生<g>富樂之家</g>，
+<lb n="T16n0664_0369a01"/><g>金</g>、<g>銀</g>、穀米，<g>倉庫盈滿</g>，<g>發</g>大<g>乘</g>行，<g>亦</g> 應<supplied reason="lost">懺</supplied>悔，<supplied reason="lost">滅</supplied>
+<lb n="T16n0664_0369a02"/>除業<supplied reason="lost">障；</supplied><g>若</g>欲生<supplied reason="lost">豪</supplied>貴<supplied reason="lost">婆羅門家，七寳具足，</supplied><g>亦</g>
+<lb n="T16n0664_0369a03"/>應<g>懺悔</g>，<g>滅除業障</g>；<g>若欲</g>生<g>剎</g>利大<g>富</g><g>之家及</g>
+<lb n="T16n0664_0369a04"/><g>轉輪聖</g>王，<g>亦</g><supplied reason="lost">應</supplied><g>懺悔</g>，<g>滅除業鄣</g>；<g>若欲</g>生四天
+<lb n="T16n0664_0369a05"/>王 
+<lb n="7"/><g>天</g>，<g>亦應懺悔</g>，<g>滅除業障</g>；若<g>欲</g>生<g>卅</g>三天、
+<lb n="T16n0664_0369a06"/><g>夜摩</g>天、<g>兜率陁</g>天、<g>化樂</g>天、他化自在天，<g>亦</g>
+<lb n="T16n0664_0369a07"/><g>應懺悔</g>，<g>滅除業障</g>；<g>若欲</g>生<g>梵輔</g>、梵<g>浄</g>、大梵
+<lb n="T16n0664_0369a08"/>天，<g>亦應懺悔</g>，<g>滅除業鄣</g>；<g>若欲</g>生少 <supplied reason="lost">光、</supplied>无量<supplied reason="lost">光、</supplied>
+<lb n="T16n0664_0369a09"/><supplied reason="lost">浄光天，亦應</supplied>懺悔，<supplied reason="lost">滅除業障；若欲生少</supplied><g>浄</g>、<g>无</g>
+<lb n="T16n0664_0369a10"/>量<g>浄</g>、<g>遍浄</g>天，<g>亦應懺悔</g>，<g>滅除業障</g>；<g>若欲</g>生
+<lb n="T16n0664_0369a11"/><g>无欲</g><supplied reason="lost">天、无熱</supplied>天、<g>善現</g>天、<g>善</g>見天、阿<supplied reason="lost">迦</supplied>尼<supplied reason="lost">吒</supplied>
+<lb n="8"/>天，
+<lb n="T16n0664_0369a12"/><g>亦應懺悔</g>，<g>滅除業鄣</g>；<g>若欲</g>求<g>須陁洹果</g>、<g>斯陁</g>
+<lb n="T16n0664_0369a13"/><g>含果</g>、<g>阿那含果</g>、<g>阿羅漢果</g>，<g>亦應懺悔</g>，<g>滅除業</g>
+<lb n="T16n0664_0369a14"/><g>鄣</g>；<g>若</g>欲<g>願求</g>三明、六<g>通</g>、<g>菩提</g>自在、<g>聲聞</g>力<g>究</g>
+<lb n="T16n0664_0369a15"/><g>竟</g>、<g>聲聞</g>大自在、辟支<g>菩提</g>自在地，<supplied reason="lost">亦應懺</supplied>
+<lb n="T16n0664_0369a16"/><g>悔</g>，<g>滅除業</g><supplied reason="lost">障；若</supplied>欲<supplied reason="lost">願求一切智</supplied><g>智</g>、<g>浄智</g>、不思
+<lb n="T16n0664_0369a17"/><g>議智</g>、不<g>動智</g>、三<g>藐</g>三<g>菩</g>提<g>正遍</g>智，亦<supplied reason="lost">應</supplied><g>懺</g><supplied reason="lost">悔，滅</supplied>除<g>業鄣</g>。何<g>以故</g>？<g>善男</g>子！一<g>切</g>諸
+<lb n="9"/>法<g>從囙緣</g>
+<lb n="T16n0664_0369a19"/>生。如<g>来所説異</g>相生、<g>異</g>相<g>滅</g>，以<g>異囙緣故</g>，是
+<lb n="T16n0664_0369a20"/>時<g>過</g>去<g>諸</g>法<g>已滅</g>、<g>已盡</g>、<g>已轉</g>，如是<g>業障</g><g>无復</g>
+<lb n="T16n0664_0369a21"/><g>遺餘</g>；是諸行<g>法未得現</g>生而<g>今得</g>生，<g>未</g><g>来業</g>
+<lb n="T16n0664_0369a22"/><g>鄣</g>更不<g>復</g> 起。何以故？善男子！一切法空如<g>来</g>
+<lb n="T16n0664_0369a23"/><g>所</g>説，<supplied reason="lost">亦无衆生、亦无</supplied><g>壽</g>者、亦<g>无我</g>人、亦<g>无</g>生
+<lb n="T16n0664_0369a24"/><g>滅</g>、亦<g>无</g>行<g>法</g>。<g>善男子</g>！一<g>切</g>諸<g>法皆</g>依<g>扵本</g>，亦不可<g>説</g>。何以故？<g>過</g>一<g>切</g>相故。
+<lb n="10"/><g>若</g>有
+<lb n="T16n0664_0369a26"/><g>善男子、善女人</g>如<g>是</g>入<g>扵真</g>理、生<g>扵</g>信<g>敬</g>，<g>是</g>
+<lb n="T16n0664_0369a27"/><g>名无</g><g>衆</g>生而有<g>扵本</g>。以<g>是義故</g>，説<g>扵懺悔</g>， <g>除</g>。<g>善男子</g>！有四種法<g>成就</g>，<g>善男子</g>、<g>善</g>
+<lb n="T16n0664_0369a29"/><g>女</g>人<g>滅除</g><g>業鄣</g>，永<g>得</g>清 <g>浄</g>。何者<g>為</g>四？一者、<g>正</g>
+<lb n="T16n0664_0369b01"/>心成<supplied reason="lost">就。</supplied>二者、<supplied reason="lost">念</supplied>扵甚 <g>深</g><g>經</g>義不生<g>誹謗</g>。三者、
+<lb n="T16n0664_0369b02"/><g>扵</g>初<g>發</g>心<g>菩薩起一切</g> 智心。四者、<g>扵</g>一<g>切</g><g>衆</g>
+<lb n="T16n0664_0369b03"/>生起<g>无</g>量□□成就如是四種之法， 
+<lb n="11"/>
+<lb n="T16n0664_0369b04"/><g>懺</g><g>悔業障永得除滅</g>。”<g>尒</g>時世<g>尊</g>而説<g>偈言</g>：
+<lb n="T16n0664_0369b05"/>“<g>專</g>心<g>護</g>三<g>業</g>，不<g>誹謗</g><g>深經</g>，
+<lb n="T16n0664_0369b06"/>作一<g>切</g>智心，<g>慈</g>心<g>浄業障</g>。
+<lb n="T16n0664_0369b07"/><g>善男子</g>！<g>以</g>有四種<g>最</g>大<g>業障</g>難可清<g>浄</g>。何者
+<lb n="T16n0664_0369b08"/><g>為</g>四？一者、<g>扵</g><g>菩薩</g>律儀<g>犯</g>極重<g>悪</g>。二者、<g>扵</g>大
+<lb n="T16n0664_0369b09"/>乘十二<supplied reason="lost">部</supplied>經心生<g>誹謗</g>。三者、<g>扵</g>自<g>身</g>中不能 
+<lb n="T16n0664_0369b10"/><g>增長</g>一<g>切</g><g>善</g>根。四者、<g>貪著</g>有<supplied reason="lost">心。又有</supplied>四種<supplied reason="lost">對治</supplied><g>滅業鄣</g>法。何者<g>為</g>四？
+<lb n="12"/>一者、<g>扵</g>十方世<g>界</g>一
+<lb n="T16n0664_0369b12"/><g>切如来</g>至心親<g>近</g>、<g>懺</g>一<g>切罪</g>。二者、<g>為</g>十方
+<lb n="T16n0664_0369b13"/>一<g>切衆</g>生<g>勸</g>請諸<g>佛説</g>諸妙法。三者、<supplied reason="lost">随喜</supplied>十
+<lb n="T16n0664_0369b14"/>方一切<g>衆</g>□□<g>就功德</g>。四者、<g>所</g>有一<g>切</g><g>悉</g>以迴<g>向阿耨多羅</g>三<g>藐</g>三<g>菩提</g>。”
+<lb n="T16n0664_0369b16"/>是時，天帝<g>釋</g>白<g>佛</g>言：“世尊！<g>云</g>何<g>善男子</g>、<g>善女</g>
+<lb n="T16n0664_0369b17"/>人<g>扵</g>大<g>乘</g> 行？<supplied reason="lost">其</supplied>有行者、有不行者，<g>云</g>何而<g>得</g>
+<lb n="T16n0664_0369b18"/><g>随喜</g>一<g>切衆</g>生<g>功德</g>善根？”
+<lb n="T16n0664_0369b19"/><g>佛</g>言：“<g>善男</g>子！ <supplied reason="lost">復次，</supplied>《大正藏》本無“復次”字。窟壁此處尚有兩個字的位置，但風化嚴重無法辨識文字，本録文以佛經中佛陀宣講時的慣用語補充。<g>若</g>有<supplied reason="lost">善男子、</supplied><g>善女</g>人日夜六
+<lb n="13"/>時
+<lb n="T16n0664_0369b20"/><g>偏</g>袒右肩，右<g>膝著</g>地，合<g>掌恭敬</g>，一心一意口
+<lb n="T16n0664_0369b21"/><supplied reason="lost">自</supplied>説言：‘十方世<g>界</g>一<g>切衆</g>生<g>脩</g>施、<g>脩</g>戒、<g>脩</g><supplied reason="lost">定，</supplied>
+<lb n="T16n0664_0369b22"/>我今皆<g>悉随喜</g>，以如前<g>随喜故</g>，尊勝可愛， <g>无</g>
+<lb n="T16n0664_0369b23"/>上<g>无等並皆</g><supplied reason="lost">随喜；</supplied>如是，過<supplied reason="lost">去、</supplied>未<g>来</g>所有善<supplied reason="lost">根</supplied>
+<lb n="T16n0664_0369b24"/><g>皆</g>悉<g>随</g>喜。<g>扵</g>現在世中<supplied reason="lost">初發</supplied>心<g>菩薩所</g>有發
+<lb n="T16n0664_0369b25"/>菩提心<g>功德</g>，過百千劫行菩<supplied reason="lost">薩</supplied>行，<g>所</g>有大<supplied reason="lost">功德聚，得无</supplied>生法<supplied reason="lost">忍，得</supplied>不退地，<g>功德</g>之聚，
+<lb n="14"/><g>得</g>一
+<lb n="T16n0664_0369b27"/>生<g>補處</g>，如<g>是</g>一<g>切功德悉以随喜</g>，<g>讚嘆</g><supplied reason="lost">皆如</supplied>
+<lb n="T16n0664_0369b28"/>上 <g>説</g>，過去、未<g>来</g>一<g>切菩薩</g><g>功德</g>，<g>随喜</g><g>讚</g><supplied reason="lost">嘆，亦</supplied>
+<lb n="T16n0664_0369b29"/>復如是。現在十方世<supplied reason="lost">界</supplied>一切諸<g>佛</g>，如<g>来</g>、<g>應供</g>、
+<lb n="T16n0664_0369c01"/><g>正</g><supplied reason="lost">遍</supplied>知<g>已</g><supplied reason="lost">具</supplied>三<g>菩提</g>道，<g>為</g><supplied reason="lost">度脫一切</supplied><g>衆</g>生
+<lb n="T16n0664_0369c02"/>轉<g>无</g>上法<supplied reason="lost">輪、</supplied>行<g>无</g><supplied reason="lost">㝵</supplied>法施、<g>然</g>大法<g>炬</g>、<g>擊</g>大
+<lb n="T16n0664_0369c03"/><g>鼓</g>、吹大法<g>蠡</g>、出<g>微</g>妙聲、竪大法幢，<supplied reason="lost">一</supplied>切<supplied reason="lost">衆生</supplied>
+<lb n="T16n0664_0369c04"/><g>皆蒙</g>法施 <supplied reason="lost">悉</supplied>得<g>飽滿</g>，<g>勸化衆</g>
+<lb n="15"/>生<g>皆</g>令信<g>受</g>。<g>為</g>
+<lb n="T16n0664_0369c05"/><g>欲安樂</g>一<g>切衆</g>生、<g>哀</g>念一<g>切衆</g>生，一<g>切</g>天人
+<lb n="T16n0664_0369c06"/><g>皆蒙安樂</g>，聲聞、辟支、<g>菩薩功德善</g>根<g>皆已</g>
+<lb n="T16n0664_0369c07"/><g>脩</g>立，<g>若</g>有<g>衆</g>生未具如是諸<g>功德</g>者悉令<supplied reason="lost">具</supplied>
+<lb n="T16n0664_0369c08"/>足，我<supplied reason="lost">皆随</supplied>喜而<g>讚嘆</g>之；如是 <g>所</g>説，<supplied reason="lost">亦</supplied>如三世
+<lb n="T16n0664_0369c09"/>諸<g>佛</g>、<g>菩薩</g>、<g>聲聞</g>之<g>衆所</g>有功德<g>皆</g>生<g>随</g>喜而
+<lb n="T16n0664_0369c10"/>讚<g>嘆</g><g>之</g>。’如<g>是</g>，<g>善男</g>子！<g>随</g><supplied reason="lost">喜无量无數</supplied><g>功德</g>
+<lb n="T16n0664_0369c11"/>之聚。<g>譬</g>如三千大千及
+<lb n="16"/>恒河<g>沙等</g>世<g>界，所有</g>
+<lb n="T16n0664_0369c12"/>一<g>切衆</g>生<g>悉</g>成<g>阿</g><g>耨</g>，<g>滅</g>一<g>切</g>諸<g>漏</g>，<g>是善男</g>
+<lb n="T16n0664_0369c13"/><g>子</g>、<g>善女</g>人<g>盡形</g>壽以衣服、飲食、卧具、<g>醫</g><supplied reason="lost">藥</supplied>四
+<lb n="T16n0664_0369c14"/>事<g>供養</g>，如<g>是功德</g><supplied reason="lost">不</supplied>及<supplied reason="lost">随</supplied>喜<g>脩</g><g>功</g><supplied reason="lost">德</supplied>者。何以
+<lb n="T16n0664_0369c15"/>故？<supplied reason="lost">是</supplied>前功德有數有<g>量</g>，<supplied reason="lost">不攝</supplied>一<g>切</g>諸<g>功德故</g>；
+<lb n="T16n0664_0369c16"/>是<g>随</g>喜<g>功德无</g><g>量</g><g>无</g>數，<supplied reason="lost">能</supplied>攝三<supplied reason="lost">世一</supplied><g>切</g><supplied reason="lost">功德故。</supplied>是<g>故</g>，<g>善男子</g>！<g>若</g>有<g>善男</g>
+<lb n="17"/><g>子</g>、<g>善女</g>人<g>欲增長</g>
+<lb n="T16n0664_0369c18"/><g>自善根</g>者，應如<g>是</g>者；<g>若</g>有<g>女</g>人
+<lb n="T16n0664_0369c19"/>欲轉<g>女</g>身<g>以為男</g>身，應當<g>随</g>喜如是<g>脩功</g>
+<lb n="T16n0664_0369c20"/><g>德</g>者。”是時，帝<g>釋</g>白<g>佛</g>言：“世<g>尊</g>！<g>願為</g>更説<supplied reason="lost">勸請</supplied>功德，<supplied reason="lost">為令</supplied><g>未来</g><g>菩薩</g><supplied reason="lost">得</supplied>大光明，現在<g>菩薩</g>
+<lb n="T16n0664_0369c22"/><g>願脩</g>行故。”
+<lb n="T16n0664_0369c23"/><supplied reason="lost">佛</supplied>言：“<g>善男</g>子！<supplied reason="lost">若有善男子、善女</supplied>人<g>願</g>求<g>阿耨</g>
+<lb n="T16n0664_0369c24"/>多<g>羅</g>三<g>藐</g>三 
+<lb n="18"/><g>菩</g><g>提</g>者，<g>應</g><g>脩</g>行<g>聲聞</g>、<g>緣覺</g>、大
+<lb n="T16n0664_0369c25"/><g>乘之</g>道。<g>若</g>有<g>衆</g>生<g>未得脩</g>行，日夜六時<g>偏袒</g>
+<lb n="T16n0664_0369c26"/>右<supplied reason="lost">肩，</supplied>右膝<g>著</g>地，合掌<g>恭敬</g>，一心一意，口自<g>説</g>
+<lb n="T16n0664_0369c27"/>言：‘頂<g>礼</g>十方一<g>切</g>諸<g>佛</g>世<g>尊</g>，現已<supplied reason="lost">得</supplied>阿<g>耨</g>多
+<lb n="T16n0664_0369c28"/><g>羅</g>三<g>藐</g>三<g>菩</g><g>提</g>、<supplied reason="lost">轉輪</supplied>窟壁此處僅有二字的位置，風化後似乎能辨識“轉輪”二字，《大正藏》本則作“能轉無上法輪”六字。者，我<g>今皆悉</g>
+<lb n="T16n0664_0369c29"/>頂<g>礼</g>，<g>勸</g>請轉<supplied reason="lost">无</supplied>上法輪、<supplied reason="lost">然</supplied>大<supplied reason="lost">法燈、持法道</supplied>理
+<lb n="T16n0664_0370a01"/><g>无</g>㝵法施、<g>秉</g>大法<g>炬</g>、<g>雨</g>
+<lb n="19"/>大<g>法雨</g>、<g>擊</g>大<g>法鼓</g>、<g>吹</g>
+<lb n="T16n0664_0370a02"/>大法<g>螺</g>、出<g>微</g>妙<g>聲</g>、<g>竪</g>大法<g>憧</g>，<g>為度脫</g>一<g>切衆</g>
+<lb n="T16n0664_0370a03"/>生<g>故</g>，<g>悉</g>如上<g>説</g>，乃至人天<g>皆</g><supplied reason="lost">蒙</supplied><g>安樂</g>。
+<lb n="T16n0664_0370a04"/>’<g>復</g>次，<g>善</g><supplied reason="lost">男子！若</supplied>有<g>善男子</g>、<supplied reason="lost">善</supplied><g>女</g>人<g>欲</g>得阿<supplied reason="lost">耨多</supplied><g>羅</g><supplied reason="lost">三</supplied><g>藐</g>三<supplied reason="lost">菩</supplied>提者，應<g>脩聲聞</g>、<g>緣</g><supplied reason="lost">覺、</supplied>大乘之
+<lb n="T16n0664_0370a06"/>行。其有<g>未脩</g>行者，日夜六時偏袒<supplied reason="lost">右</supplied>肩，右<g>膝</g>
+<lb n="T16n0664_0370a07"/><supplied reason="lost">著地，合掌恭</supplied><g>敬</g>，一心一意口自説言：‘<g>頂</g>
+<lb n="20"/><g>礼</g>十
+<lb n="T16n0664_0370a08"/><g>方</g>世<g>界</g>一<g>切</g>諸<g>佛</g>世<g>尊欲捨</g> 應身入<g>涅槃</g>者，
+<lb n="T16n0664_0370a09"/>我<g>今稽</g>首<g>莫般</g><g>涅槃</g>，<g>久</g>住<supplied reason="lost">扵</supplied>世，<supplied reason="lost">度</supplied>脫安樂一
+<lb n="T16n0664_0370a10"/><g>切衆</g>生，如前<supplied reason="lost">所説，</supplied>乃至人天<g>皆</g><supplied reason="lost">蒙安樂。我今以</supplied>窟壁此處僅有大約4字的位置，風化嚴重無法辨識内容，《大正藏》本則有六字經文。爲使行文流暢，本録文根據《大正藏》本悉數補充。此勸<supplied reason="lost">請善</supplied>根功德，<g>悉</g> 以<g>迴</g>向阿<supplied reason="lost">耨</supplied>多<g>羅</g>三
+<lb n="T16n0664_0370a12"/><g>藐</g>三<g>菩</g><supplied reason="lost">提，亦如</supplied>過去、未<g>来</g>、現在諸大<g>菩薩所</g>
+<lb n="T16n0664_0370a13"/>有 <supplied reason="lost">功</supplied>德，皆<supplied reason="lost">悉迴向阿耨</supplied>多<g>羅</g>三<g>藐</g>三<g>菩提</g>。我 
+<lb n="21"/>
+<lb n="T16n0664_0370a14"/>亦如<g>是</g>，<g>所</g>有<g>勸請</g>一<g>切功德皆悉</g>迴向<g>阿</g><g>耨</g>
+<lb n="T16n0664_0370a15"/><g>多羅</g>三<g>藐</g>三<g>菩</g>提。’<g>善男</g>子！<g>譬</g>如<g>善男子</g>、<g>善</g>
+<lb n="T16n0664_0370a16"/>女人三千大千世界滿中七<g>寳</g>供<g>養</g>如<g>来</g>，
+<lb n="T16n0664_0370a17"/>若<supplied reason="lost">有</supplied>善男<supplied reason="lost">子、善女</supplied>人<g>勸</g>請如<g>来</g>轉大<g>法輪</g>，<g>勸</g>
+<lb n="T16n0664_0370a18"/>請<supplied reason="lost">功</supplied>德<supplied reason="lost">其</supplied>福<g>勝</g>彼。何以<g>故</g>？是上<g>善根</g>即是財
+<lb n="T16n0664_0370a19"/><supplied reason="lost">施，勸</supplied>請<g>功</g><supplied reason="lost">德即是法</supplied>施。<g>善</g><g>男子</g>！且<g>置</g>三千
+<lb n="T16n0664_0370a20"/>大 
+<lb n="22"/>千世<g>界</g>七<g>寳</g>。如是恒河<g>沙數</g>世<g>界</g>，<g>若</g>有<g>善</g>
+<lb n="T16n0664_0370a21"/><g>男</g>子、<g>善</g>女人<g>以</g>七<g>寳滿</g>恒河<g>沙數</g>世<g>界</g>而用
+<lb n="T16n0664_0370a22"/>供<g>養</g>一<g>切</g>諸<g>佛</g>，<g>若善男</g>子、<g>善</g><g>女</g>人<g>勸請</g>如<g>来</g>
+<lb n="T16n0664_0370a23"/>轉大法<supplied reason="lost">輪，其福</supplied><g>勝彼</g>。何以<g>故</g>？其法<g>施</g>者，有<supplied reason="lost">五種事。</supplied>何者<g>為</g>五？一者、法施<g>彼我兼</g>利，財施不
+<lb n="T16n0664_0370a25"/><supplied reason="lost">尒。二者、法</supplied><g>施</g>能 <supplied reason="lost">令衆生出</supplied><g>扵</g>三<g>界</g>，<g>財施</g>不<g>出</g>三<g>界</g>。三 
+<lb n="23"/>者、法<g>施</g>利<g>益法</g>身，<g>財施</g><g>增</g>長
+<lb n="T16n0664_0370a27"/><g>色</g>身。四者、<g>法</g>施<g>增</g>長<g>无窮</g>，<g>財施必</g>有<g>竭</g>。五
+<lb n="T16n0664_0370a28"/>者、法施<g>能斷无明</g>，<g>財施止</g>伏<g>貪</g>心。是<g>故</g>，<g>善男</g>
+<lb n="T16n0664_0370a29"/><g>子</g>！勸請<g>功德无</g>量<g>无</g>數，<g>難</g>可<supplied reason="lost">譬</supplied><g>喻</g>。如我昔行<supplied reason="lost">菩薩</supplied>行時，如<supplied reason="lost">前，</supplied>諸<g>佛世</g><supplied reason="lost">尊勸</supplied>請轉大法<g>輪</g>。<g>是</g>，一<g>切</g>帝釋<supplied reason="lost">及大梵</supplied>王<supplied reason="lost">勸請扵我</supplied>轉大
+<lb n="T16n0664_0370b03"/>法<g>輪</g>：‘世<g>尊</g>！請<g>轉</g>法 
+<lb n="24"/><g>輪</g>，<g>為度脫安樂</g>一<g>切衆</g>生
+<lb n="T16n0664_0370b04"/><g>及</g>諸人天。’我<g>扵往</g>昔<g>為菩提</g>行，<g>勸請</g>如<g>来久</g>
+<lb n="T16n0664_0370b05"/><g>住扵</g>世、<g>莫般涅槃</g>，<g>依</g>諸<g>功德</g>，我得十
+<lb n="T16n0664_0370b06"/>力、<supplied reason="lost">四无</supplied><g>所畏</g>、四<g>无</g><g>㝵</g>辯、大慈大悲，<g>得无</g><supplied reason="lost">量</supplied><g>无</g>
+<lb n="T16n0664_0370b07"/><g>數</g>不<g>共</g>之法。<supplied reason="lost">我</supplied>已入<g>扵无</g>餘<g>涅槃</g>，<supplied reason="lost">而我正法</supplied>
+<lb n="T16n0664_0370b08"/>久住<g>扵</g>世。我法身者，<g>无比</g>清<g>浄</g>，種種<supplied reason="lost">相貌、无量智慧、无量</supplied><g>自在</g>、<g>難</g>可思<g>議</g><g>无量</g>
+<lb n="25"/><g>福</g><g>德</g>，一<g>切</g>
+<lb n="T16n0664_0370b10"/><g>衆</g>生<g>深蒙</g><g>滋</g><g>潤</g>，百千<g>万</g>億劫<g>説</g>不可盡。
+<lb n="T16n0664_0370b11"/>法<g>身</g><g>能攝藏</g>一<g>切</g>之法，一<g>切</g>之法不<g>能攝藏</g>
+<lb n="T16n0664_0370b12"/>法身。法身常住，不<supplied reason="lost">墮常</supplied>見，<g>雖復斷滅</g>，不墮<g>斷</g>
+<lb n="T16n0664_0370b13"/><g>見</g>。<g>破</g>一<g>切</g><supplied reason="lost">衆</supplied>生種種妄<g>見</g>，<supplied reason="lost">能</supplied>生一<g>切</g>種種<supplied reason="lost">真</supplied>
+<lb n="T16n0664_0370b14"/>見，<supplied reason="lost">能解一切衆生</supplied>之縛與<g>縛</g>不<g>異</g>，能種一<g>切</g>
+<lb n="T16n0664_0370b15"/><g>衆</g><supplied reason="lost">生諸善根本，能成熟一切</supplied><g>衆</g>生，<g>已</g>諸<g>善根</g>， <g>能</g>令解
+<lb n="26"/><g>脫</g>，<g>无</g>作、<g>无動</g>、<g>无為寂靜</g>，<g>安</g>樂自
+<lb n="T16n0664_0370b17"/>在、<g>遠離</g>憒<g>閙</g>，<g>過扵</g>三世、<g>能</g><g>現</g>《大正藏》本作“見”字，通“現”。三世，<g>過扵聲聞</g>、
+<lb n="T16n0664_0370b18"/><g>緣覺境界</g>，大地<g>菩薩</g>之<supplied reason="lost">所脩行，</supplied>一<g>切</g>如<g>来皆</g>
+<lb n="T16n0664_0370b19"/><g>无</g><g>異</g><g>體</g>。<g>勸請</g>功德善<g>根</g>力故，如是法身我今
+<lb n="T16n0664_0370b20"/><g>已</g>得。是<g>故</g>，<supplied reason="lost">善男子！</supplied>若有<g>善男子</g>、<g>善女</g>人<g>為</g>
+<lb n="T16n0664_0370b21"/><g>得阿</g><g>耨</g><supplied reason="lost">多羅三藐</supplied>三菩<supplied reason="lost">提，一句一偈</supplied>以持勸
+<lb n="T16n0664_0370b22"/>化，<g>為</g>人<g>解説</g>，<g>功德</g>
+<lb n="27"/><g>善</g><g>根難</g>可<g>限量</g>，何<g>況勸</g>請
+<lb n="T16n0664_0370b23"/>如<g>来</g>轉大法輪，<g>久</g>住<g>扵</g>世，莫般<g>涅槃</g>？
+<lb n="T16n0664_0370b24"/>”是時帝<g>釋</g>白<g>佛</g>言：“世<g>尊</g>！云何<g>善男</g>子、<g>善</g>女人
+<lb n="T16n0664_0370b25"/><g>為</g>阿<g>耨</g>多羅三<g>藐</g>三<g>菩</g>提，<g>脩</g>行<g>聲聞</g>、緣<g>覺</g>、
+<lb n="T16n0664_0370b26"/>大<g>乘</g>之道？若有<g>衆</g>生<g>未得</g><supplied reason="lost">脩</supplied>行<supplied reason="lost">功</supplied>德善<g>根</g>，云
+<lb n="T16n0664_0370b27"/>何<g>悉</g>以<g>迴</g>向<g>為</g>一<g>切智</g>？
+<lb n="T16n0664_0370b28"/>”<g>佛</g>言：“<supplied reason="lost">善男</supplied>子！<g>若</g>有<supplied reason="lost">善男子、</supplied><g>善女</g>人<g>欲</g>求阿<g>耨</g>
+<lb n="T16n0664_0370b29"/>多<g>羅</g>三 
+<lb n="28"/><g>藐</g>三<g>菩提</g>，<g>脩</g>行<g>聲聞</g>、緣覺、大乘之道；
+<lb n="T16n0664_0370c01"/><g>若</g>有<g>衆</g>生未<g>得脩</g>行，一日一<g>夜</g>一心一意口
+<lb n="T16n0664_0370c02"/><supplied reason="lost">自</supplied><g>説</g>言：‘我<g>從无</g>始 已<g>来所</g>有<g>善</g>根<supplied reason="lost">皆</supplied><g>已</g>
+<lb n="T16n0664_0370c03"/><g>成就</g>，<g>扵</g>三<g>寳所</g>、<g>若扵</g>他所，乃至畜生、人、非人
+<lb n="T16n0664_0370c04"/><g>等</g>，乃至升<g>撮</g>以<supplied reason="lost">施一切，兼以</supplied>善言和<g>解鬪</g>，
+<lb n="T16n0664_0370c05"/>三<g>歸學戒</g>，一<supplied reason="lost">切</supplied><g>功德</g><supplied reason="lost">善根，皆由懺悔而得、</supplied><g>皆</g>
+<lb n="T16n0664_0370c06"/>由<g>随</g>喜而<g>得</g>、<g>皆</g>由<g>勸</g>
+<lb n="29"/><g>請</g>而<g>得</g>。<g>是</g>諸<g>善根安置</g>
+<lb n="T16n0664_0370c07"/>一<g>處</g>，<g>攝受</g>同時，合集<g>稱量</g>，<g>皆</g>以迴向<g>施</g>一<g>切衆</g>
+<lb n="T16n0664_0370c08"/>生，<g>永</g>已<supplied reason="lost">捨施，更无奪</supplied>心，解<g>脫</g>不<g>攝</g>。由如諸<supplied reason="lost">佛</supplied>
+<lb n="T16n0664_0370c09"/>世尊<supplied reason="lost">知</supplied>者見者，不可思量，<g>无</g>㝵<g>无垢佛</g>智慧
+<lb n="T16n0664_0370c10"/><supplied reason="lost">故，</supplied>如是一<g>切功德善根</g>悉 <supplied reason="lost">以迴施一</supplied><g>切衆</g>生，
+<lb n="T16n0664_0370c11"/>不住相心，不<g>捨</g>相心。我亦如是，<supplied reason="lost">功德、善</supplied>根<supplied reason="lost">悉</supplied>
+<lb n="T16n0664_0370c12"/>以<supplied reason="lost">迴</supplied>施一<g>切</g><supplied reason="lost">衆生，</supplied><g>願</g>一切<g>衆</g>生皆得<g>寳</g>手，
+<lb n="30"/><g>破</g>
+<lb n="T16n0664_0370c13"/><g>空出寳</g>，<g>滿衆</g>生<g>願</g>，<g>富樂无盡</g>、<g>福德无盡</g>、妙法
+<lb n="T16n0664_0370c14"/><g>无盡</g>、自在<g>无盡</g>、四<g>辯</g><g>无盡</g>。<g>為</g>得<supplied reason="lost">阿</supplied><g>耨</g><supplied reason="lost">多</supplied><g>羅</g>三
+<lb n="T16n0664_0370c15"/><g>藐</g>三<g>菩提</g>故，<supplied reason="lost">為得</supplied>一切<supplied reason="lost">智</supplied><g>智故</g>，我<supplied reason="lost">今</supplied>施與一
+<lb n="T16n0664_0370c16"/><g>切衆</g>生功<g>德善</g>根；<g>從</g>此善<g>根復更</g><supplied reason="lost">獲</supplied><g>无</g>量一
+<lb n="T16n0664_0370c17"/>切善根，合集<g>稱量悉以迴</g>向<g>阿耨</g>多羅<supplied reason="lost">三藐</supplied>
+<lb n="T16n0664_0370c18"/>三<supplied reason="lost">菩提，</supplied>是<supplied reason="lost">善根</supplied><g>故</g>，<g>悉</g>與<g>衆</g>生，共至阿<g>耨</g>多羅 
+<lb n="31"/>
+<lb n="T16n0664_0370c19"/>三<g>藐</g>三<g>菩提</g>一<g>切</g>智。 如<g>昔菩薩摩訶</g>薩
+<lb n="T16n0664_0370c20"/><g>脩</g>行菩<g>提之道</g>，<g>功德</g>、<g>善根悉皆迴</g>向<g>為</g>一切
+<lb n="T16n0664_0370c21"/>種智；我亦如是，功<g>德</g>、<g>善</g>根<supplied reason="lost">悉</supplied>皆迴向阿<g>耨</g>多
+<lb n="T16n0664_0370c22"/>羅三藐三<g>菩</g>提，<g>是善</g>根故，亦與<supplied reason="lost">衆生</supplied>之共，同
+<lb n="T16n0664_0370c23"/><g>共</g>一時<g>得</g><g>阿耨</g><supplied reason="lost">多羅</supplied>三<g>藐</g>三<g>菩提</g>，<g>為得</g>一切
+<lb n="T16n0664_0370c24"/>智 <g>故</g>。<g>猶</g>如<supplied reason="lost">未来菩薩摩訶薩功</supplied>德、<supplied reason="lost">善</supplied><g>根</g>亦
+<lb n="T16n0664_0370c25"/>應<g>迴</g>向，共一切<g>衆</g>生 
+<lb n="32"/><g>得</g><g>阿耨</g>多<g>羅</g>三<g>藐</g>三<g>菩</g>
+<lb n="T16n0664_0370c26"/><g>提</g>；我<g>亦</g>如<g>是</g>，<g>所</g>有<g>功</g><supplied reason="lost">德、</supplied>善<g>根</g>亦以迴向，如
+<lb n="T16n0664_0370c27"/>上<g>廣説</g>。<g>猶</g>如<g>現</g>在<g>菩薩</g><supplied reason="lost">摩訶</supplied>薩功德、善根迴
+<lb n="T16n0664_0370c28"/>向阿<supplied reason="lost">耨</supplied>多羅三藐三菩<g>提</g>，與一<g>切</g>衆生<supplied reason="lost">共</supplied><g>得</g>
+<lb n="T16n0664_0370c29"/>阿耨<supplied reason="lost">多</supplied>羅三<g>藐</g>三<g>菩提</g>；我亦如是，所有功德
+<lb n="T16n0664_0371a01"/><g>善根</g>亦<g>與衆</g>生<g>共之</g>，如上廣説。如<supplied reason="lost">餘諸佛坐扵道場</supplied>菩<g>提樹</g>下，不可<supplied reason="lost">思議</supplied><g>无</g>垢 
+<lb n="33"/><g>清</g><g>浄</g>，住<g>扵</g>
+<lb n="T16n0664_0371a03"/><g>无盡</g>法<g>藏陁</g>羅<g>尼</g>首<supplied reason="lost">楞</supplied><g>嚴</g>三昧，破魔波旬、<g>无</g>
+<lb n="T16n0664_0371a04"/><g>量兵衆</g>、<g>魔</g><g>見</g>，<g>應</g>知、<g>應覺</g>、<g>應</g>可通達，如是一<g>切</g>
+<lb n="T16n0664_0371a05"/>一<supplied reason="lost">剎</supplied>那中<g>皆悉</g> 照了，<g>扵後</g>夜中證甘<g>露</g><supplied reason="lost">道，</supplied><g>得</g>
+<lb n="T16n0664_0371a06"/>甘<g>露</g>法；<supplied reason="lost">我</supplied>亦如<g>是</g>，一<g>切衆</g>生共同<g>善根</g>，<supplied reason="lost">是</supplied>
+<lb n="T16n0664_0371a07"/><g>善根故</g>，<g>得阿耨</g>多<g>羅</g>三<g>藐</g>三<supplied reason="lost">菩提道，同得一切智智。猶</supplied>如
+<lb n="T16n0664_0371a09"/><g>无量壽佛</g>、 勝光<g>佛</g>、妙光<g>佛</g>、
+<lb n="34"/>
+<lb n="T16n0664_0371a10"/><g>阿</g><g>閦佛</g>、<g>功德善光佛</g>、<g>師</g>子光<g>明佛</g>、
+<lb n="T16n0664_0371a11"/><supplied reason="lost">百</supplied>光<g>明佛</g>、網光<g>明佛</g>、<g>寳</g>相<g>佛</g>、
+<lb n="T16n0664_0371a12"/>寳炎<g>佛</g>、炎光<g>明佛</g>、炎<supplied reason="lost">盛</supplied>光<g>明佛</g>、
+<lb n="T16n0664_0371a13"/><g>安</g>上<g>佛</g>、<supplied reason="lost">微妙聲</supplied><g>佛</g>、妙莊<g>嚴佛</g>、
+<lb n="T16n0664_0371a14"/>法幢<g>佛</g>、上勝身<g>佛</g>、遍可<g>愛</g>色<g>佛</g>、
+<lb n="T16n0664_0371a15"/>光<g>明遍</g>照<g>佛</g>、梵<g>浄</g>王<g>佛</g>、上<supplied reason="lost">性</supplied><g>佛</g>，
+<lb n="T16n0664_0371a16"/>如<g>是</g>諸如<g>来</g>、應供、<g>正遍</g>知，<g>過</g>去、<supplied reason="lost">未来、現在皆悉示現</supplied>應化，<g>得阿</g><g>耨</g>多<supplied reason="lost">羅</supplied>三藐三 
+<lb n="35"/><g>菩</g><g>提</g>，<g>轉无</g>
+<lb n="T16n0664_0371a18"/>上法<g>輪</g>，<g>為</g><g>度脫</g>安樂一<g>切衆</g>生，廣<g>説</g>如
+<lb n="T16n0664_0371a19"/>上；我亦如<g>是</g>，同<g>共衆</g>生<g>得</g>阿<g>耨</g>多羅三<g>藐</g>三
+<lb n="T16n0664_0371a20"/><g>菩提</g>，<g>轉</g>大法<supplied reason="lost">輪，廣説</supplied>如上。’<g>若善男</g>子、<g>善女</g>人，
+<lb n="T16n0664_0371a21"/><g>是</g>《金光明》<g>衆經</g>之王，《業<g>障</g>滅品》，汝當<g>受</g>持、讀
+<lb n="T16n0664_0371a22"/>誦、憶念不<g>忘</g>、<g>為</g>他廣<g>説</g>，<g>无</g>量<g>无</g>數廣<supplied reason="lost">大功德之聚。猶如三</supplied>千大千世<g>界</g><g>所</g>有一<g>切衆</g>生 <g>无</g>
+<lb n="36"/>
+<lb n="T16n0664_0371a24"/>有前<g>後皆得成就</g>人身，得人身已，得緣覺道。
+<lb n="T16n0664_0371a25"/><g>若</g>有<g>善男</g>子、<g>善</g>女人<g>盡</g>形壽<g>恭敬</g><g>礼</g><g>拜</g>、四<g>事</g>
+<lb n="T16n0664_0371a26"/><g>供養</g>，一一<supplied reason="lost">緣</supplied>覺<supplied reason="lost">各各</supplied>供給七寳，如<supplied reason="lost">須彌</supplied>山以
+<lb n="T16n0664_0371a27"/>用供養；如是一一緣覺皆入<g>涅槃</g>，<g>起</g>七<g>寳塔</g>。
+<lb n="T16n0664_0371a28"/>是一一塔皆<g>悉</g>七<g>寳</g>。何者<g>為</g>七？<g>金</g>、<g>銀</g>、琉璃、<supplied reason="lost">頗梨、馬瑙、車磲、青黃</supplied><g>寳等</g>。其塔高廣十<supplied reason="lost">二由旬，</supplied><g>扵</g>
+<lb n="37"/>此<g>塔處以諸華香</g>、<g>寳幢</g>、<supplied reason="lost">幡蓋，</supplied>一一供具<g>皆</g>
+<lb n="T16n0664_0371b02"/>以<g>供</g>養。<g>善男</g>子！<g>扵</g>意云何？是<g>善男子</g>、<g>善女</g>人
+<lb n="T16n0664_0371b03"/><g>得福</g>多不？”“<g>甚</g>多，世<supplied reason="lost">尊！”</supplied><g>佛</g><supplied reason="lost">言：“善</supplied><g>男子</g>！<g>是</g>《金光明》
+<lb n="T16n0664_0371b04"/>微<g>妙</g>經<g>典</g>，<g>衆</g>經之王，《<g>業鄣</g><supplied reason="lost">滅</supplied>品》，汝<g>當</g>受持、讀
+<lb n="T16n0664_0371b05"/><g>誦</g>、<g>憶念</g>不妄、<g>為</g>他廣説，如前<g>功德善根扵</g><supplied reason="lost">後</supplied>
+<lb n="T16n0664_0371b06"/><g>所</g><supplied reason="lost">得功德聚</supplied>百<g>分</g>不<g>及</g>一、百千<g>万</g>億<supplied reason="lost">分、算數</supplied>
+<lb n="T16n0664_0371b07"/><supplied reason="lost">譬喻</supplied>
+<lb n="38"/><g>所</g>不<g>能</g>及。何以<g>故</g>？<g>是善男</g>子、<g>善女</g>人住
+<lb n="T16n0664_0371b08"/>正行中，<g>勸</g>請十方<g>佛</g>土<g>正覺</g>世<g>尊</g>轉<g>无</g>上法
+<lb n="T16n0664_0371b09"/><g>輪</g>，<g>皆令</g>如<g>来歡喜</g><g>讚嘆</g>。 <g>善男</g><supplied reason="lost">子！</supplied>如我<g>所説</g>，一
+<lb n="T16n0664_0371b10"/><g>切施</g>中，法<g>施為</g>勝。是故，<g>善男</g>子！<g>扵</g>三<g>寳所所</g>，不可<g>為</g>比；<g>受持</g>三<g>歸</g>一<g>切</g>諸<g>戒</g>，不可
+<lb n="T16n0664_0371b12"/><g>為</g>比；<supplied reason="lost">三</supplied><g>寳</g>不<supplied reason="lost">空，</supplied>不可<g>為</g>比；一比世<g>界</g>，三世三
+<lb n="T16n0664_0371b13"/><g>寳</g><g>勸</g>請<supplied reason="lost">久住，不可</supplied><g>為</g>
+<lb n="39"/><g>比</g>；三世一<g>切</g>世<g>界</g>，<g>扵无</g>
+<lb n="T16n0664_0371b14"/>量劫<g>勸請</g>如<g>来</g>説<g>深正</g>法，不<supplied reason="lost">可為</supplied>比；一切世
+<lb n="T16n0664_0371b15"/><g>界</g>一<g>切衆</g>生，<g>随</g>力<g>随</g>能<g>随</g>心，扵三<g>乘</g>中勸發
+<lb n="T16n0664_0371b16"/><g>菩提</g>心，不可<g>為比</g>；三世一<g>切</g>世<g>界衆</g>生，皆令
+<lb n="T16n0664_0371b17"/><g>无㝵速得成就功德滿</g>足，不可<g>為</g>比；三世一
+<lb n="T16n0664_0371b18"/>切世<g>界所</g>有<g>衆</g>生，<g>勸</g>令<g>无</g>㝵得三<g>菩提</g>，<supplied reason="lost">不</supplied>可
+<lb n="T16n0664_0371b19"/><g>為</g>比；三世一<g>切</g>世<g>界衆</g>生，勸<supplied reason="lost">令出四悪道，</supplied>
+<lb n="40"/><g>不</g>
+<lb n="T16n0664_0371b20"/>可<g>為比</g>；三世一<g>切</g>世<g>界衆</g>生，<g>勸</g>令滅深<g>悪</g>業，
+<lb n="T16n0664_0371b21"/>不可<g>為比</g>；一<supplied reason="lost">切</supplied>苦<g>惱</g>勸令<g>得</g>解脫，不可<g>為</g>比；
+<lb n="T16n0664_0371b22"/>一<g>切</g>怖畏、困<g>苦</g>、<g>逼</g>切勸令得解<g>脫</g>不，不可<g>為</g>比；<supplied reason="lost">三</supplied>世<g>佛</g>前一切<g>衆</g>生<g>所</g>有<g>功德</g>善<g>根</g>，<g>勸</g>令<g>皆</g>
+<lb n="T16n0664_0371b24"/>以<g>随喜</g>三世自<g>發菩提願</g>，不可<g>為比</g>；<g>悪</g>行、<g>罵</g>
+<lb n="T16n0664_0371b25"/><g>辱</g>、<g>悪</g>業<supplied reason="lost">道除，一</supplied>切功<g>德善根</g><g>皆願攝</g>持，生生
+<lb n="T16n0664_0371b26"/>世世<supplied reason="lost">勸請</supplied>
+<lb n="41"/><g>恭</g><g>敬</g>供<g>養</g>一<g>切</g>三<g>寳</g>，<g>勸</g>請皆清
+<lb n="T16n0664_0371b27"/><g>浄福</g>行成<g>滿</g>三<g>菩提</g><supplied reason="lost">道，</supplied><g>勸請</g><g>滿</g>足<g>具</g>六波<supplied reason="lost">羅</supplied>
+<lb n="T16n0664_0371b28"/>蜜，<g>勸</g>請<g>轉</g><g>无</g>上法<g>輪</g>，<g>勸請</g>住<g>无</g>量劫<g>説无</g>量
+<lb n="T16n0664_0371b29"/>甚深<g>妙</g>法，不可<g>為</g>比。”是<g>時</g>，帝釋、恒水女神、<g>无</g>
+<lb n="T16n0664_0371c01"/>量<g>諸梵</g>王及四天王從坐而<g>起</g>，各<g>偏袒</g>右
+<lb n="T16n0664_0371c02"/>肩，右<g>膝</g>著<g>地</g>，合掌<supplied reason="lost">頂</supplied><g>礼</g>而白<g>佛</g>言：“世<g>尊</g>！我<g>等</g>
+<lb n="T16n0664_0371c03"/>一<g>切</g>得<supplied reason="lost">聞是《金</supplied>
+<lb n="42"/><g>光</g>明》<g>衆經</g>之王。<g>今</g>當受持、讀
+<lb n="T16n0664_0371c04"/>誦、<g>為</g>他<g>廣説</g>，<g>廣</g>當<g>依此</g>法住。何以故？世尊！我
+<lb n="T16n0664_0371c05"/><g>等欲</g>求阿<g>耨</g>多<g>羅</g>三<g>藐</g>三<g>菩提</g>，<g>随此義</g>故，種
+<lb n="T16n0664_0371c06"/>種之相<g>正</g>法行<g>故</g>。
+<lb n="T16n0664_0371c07"/>”是<g>時</g>，梵王及天帝釋等<g>皆悉</g>雲集<g>扵説</g>法之
+<lb n="T16n0664_0371c08"/><g>處</g>，以種種<g>曼陁羅華</g>而<g>散佛</g>上。三千大千<supplied reason="lost">世界</supplied>地皆大動，一<g>切</g>天<g>鼓</g>及諸音<supplied reason="lost">樂</supplied>不<supplied reason="lost">鼓</supplied>自<supplied reason="lost">鳴，</supplied>
+<lb n="43"/>
+<lb n="T16n0664_0371c10"/><g>放</g><g>金色</g>光<g>遍滿</g>世<g>界</g>，<g>所</g>出言音：“是《<g>金</g>光<g>明</g>》<g>微</g>
+<lb n="T16n0664_0371c11"/><g>妙經典</g>慈<g>恩</g>普被種種利<supplied reason="lost">益，</supplied>種種增長<supplied reason="lost">菩</supplied><g>薩</g>
+<lb n="T16n0664_0371c12"/><g>善根</g>，滅諸<g>業障</g>。”
+<lb n="T16n0664_0371c13"/><g>佛</g>言：“如是如是！如汝<g>所説</g>。何以<g>故</g>？<g>善男</g>子！
+<lb n="T16n0664_0371c14"/>我憶往昔至于<g>此</g>生<g>扵</g>百千阿僧祇<g>劫</g>，<g>寳</g>王
+<lb n="T16n0664_0371c15"/>大炎<g>照</g>如<g>来</g>、<g>應供</g>、<g>正遍</g>知出<supplied reason="lost">現</supplied><g>扵</g>世，六百八
+<lb n="T16n0664_0371c16"/>十億劫<g>住扵</g>世<g>界</g>。初<g>集會所</g>， 百千億億 
+<lb n="44"/><g>万</g>
+<lb n="T16n0664_0371c17"/><g>衆皆得</g>阿<g>羅漢</g>，諸<g>漏</g>已<g>盡</g>、具六神<g>通</g>、自在<g>无</g>
+<lb n="T16n0664_0371c18"/><g>㝵</g>；<g>第</g>二集<g>會</g>，九十千<supplied reason="lost">億</supplied>億<g>万衆</g>得<supplied reason="lost">阿</supplied><g>羅漢</g>，皆
+<lb n="T16n0664_0371c19"/><g>悉</g>漏<g>盡</g>，三<g>明</g>、六通<g>皆</g><supplied reason="lost">得</supplied>自在；<g>第</g>三大<g>會</g>，九十
+<lb n="T16n0664_0371c20"/>八千億億<g>万</g>衆皆得<g>阿羅漢</g>，三<g>明</g>、六通自在
+<lb n="T16n0664_0371c21"/><g>无</g><g>㝵</g>。是<g>時</g>，<g>寳</g>王大炎<g>照</g>如<g>来</g>，<g>與</g>諸天人、<g>梵</g>王、
+<lb n="T16n0664_0371c22"/><g>沙</g>門、 <g>婆羅</g>門及諸人<g>民</g><g>為欲度脫</g>安樂一切
+<lb n="T16n0664_0371c23"/><g>故</g>，<supplied reason="lost">出</supplied>
+<lb n="45"/><g>現</g><g>扵</g>世。<g>是</g><g>善男</g>子！我<g>扵尒時</g><supplied reason="lost">作女</supplied>人身，
+<lb n="T16n0664_0371c24"/>名<g>福寳</g>光<g>明</g>，<g>第</g>三<supplied reason="lost">集</supplied><g>會</g>扵<g>會</g>座 《大正藏》本作“坐”字，通“座”。 <g>所</g><supplied reason="lost">親近</supplied>世尊，
+<lb n="T16n0664_0371c25"/>受持<g>讀誦</g>是《金光<g>明經</g>》，<g>為</g>他<g>廣説</g>，<g>為</g>得阿<g>耨</g>
+<lb n="T16n0664_0371c26"/>多羅三<g>藐</g>三菩<g>提</g>故。是故，世尊<g>為</g><supplied reason="lost">我授</supplied><g>記</g>：是
+<lb n="T16n0664_0371c27"/>福寳<g>光明女</g>人<g>扵</g>未<g>来</g>世當得作<g>佛</g>，號<g>釋迦</g>
+<lb n="T16n0664_0371c28"/><g>牟尼</g>如<g>来</g>，應供、<supplied reason="lost">正</supplied><g>遍</g>知、<g>明</g>行<g>足</g>、<g>善逝</g>、世<g>間解</g>、<g>无</g>
+<lb n="T16n0664_0371c29"/>上士、<supplied reason="lost">調御丈</supplied>
+<lb n="46"/>夫、天人<g>師</g>、<g>佛</g>、世<g>尊</g>。<g>捨</g>女身<g>後</g>，<g>從</g>
+<lb n="T16n0664_0372a01"/><g>是</g><g>已</g>“<g>已</g>”，《大正藏》本作“以”字，此二字相通。<g>来</g>，<g>度</g>四<g>悪</g>道，生天人中受上妙之樂，八
+<lb n="T16n0664_0372a02"/>十四百千反作<supplied reason="lost">轉</supplied>輪王，至于<supplied reason="lost">今</supplied>日得作<g>扵佛</g>，
+<lb n="T16n0664_0372a03"/>名稱普聞遍滿世<g>界</g>。
+<lb n="T16n0664_0372a04"/>”時會乃見<g>寳</g>王大炎照<supplied reason="lost">如</supplied><g>来</g>轉<g>无</g>上法輪説
+<lb n="T16n0664_0372a05"/>微妙法，<g>從此</g>娑婆去彼<supplied reason="lost">東方</supplied>過百千恒河<g>沙</g>
+<lb n="T16n0664_0372a06"/><g>數佛土</g>有世<g>界</g>名<g>寳莊嚴</g>，<g>今</g>猶<g>現</g>在，<g>未般涅</g>
+<lb n="T16n0664_0372a07"/><g>槃</g>，<supplied reason="lost">説</supplied>微妙 
+<lb n="47"/>法<g>廣</g>化<g>衆</g>生。
+<lb n="T16n0664_0372a08"/><g>復次</g>，<g>善男子</g>、<g>善女</g>人聞<g>是寳</g>王大<g>炎</g>照
+<lb n="T16n0664_0372a09"/>如<g>来</g>名<g>号</g>，<g>得</g>不<g>退</g>轉<g>扵菩薩</g>地至般涅<g>槃</g>。若
+<lb n="T16n0664_0372a10"/>有女人聞是寳王大炎照如<g>来</g>名<g>号</g>，<g>臨命</g>終
+<lb n="T16n0664_0372a11"/>時得<supplied reason="lost">見</supplied>世尊<g>来</g><supplied reason="lost">至其</supplied><g>所</g>，得見<g>佛</g>已，究竟不<g>復</g>
+<lb n="T16n0664_0372a12"/>更<g>受女</g>身。<g>善男子</g>！<g>是</g>《金光<g>明</g>》<g>微妙經典</g>，種種
+<lb n="T16n0664_0372a13"/>利<g>益</g>、種種<g>增</g>長<g>菩薩善根</g>，滅諸業<supplied reason="lost">障。</supplied>善 
+<lb n="48"/><g>男</g>
+<lb n="T16n0664_0372a14"/><g>子</g>！<g>若</g>有<g>比丘</g>、<g>比丘尼</g>、<g>優婆塞</g>、<g>優婆</g>夷在在<g>處</g>
+<lb n="T16n0664_0372a15"/><g>處為</g>人<g>講</g><g>説</g>是《金光<g>明</g>》<g>微妙</g>經<g>典</g>，在<g>所國</g>土
+<lb n="T16n0664_0372a16"/><g>皆獲</g>四種<g>功德</g><g>善根</g>。何<supplied reason="lost">等</supplied><g>為</g>四？一者、<g>國</g>王<g>无</g>
+<lb n="T16n0664_0372a17"/>諸<g>疾惱</g>，一<g>切</g><supplied reason="lost">災</supplied>厄。二者、壽命<supplied reason="lost">長遠，</supplied><g>无</g>有<g>障㝵</g>。
+<lb n="T16n0664_0372a18"/>三者、<g>无</g>諸<g>怨</g>敵，兵<g>衆</g>勇<g>健</g>，<g>无</g>能勝者。四者、<g>安</g>
+<lb n="T16n0664_0372a19"/><g>隱快樂</g>，<g>妙</g>法常<g>興</g>。何以故？如是人王，<g>釋</g>、梵、四
+<lb n="T16n0664_0372a20"/>王、夜叉之<g>衆</g>
+<lb n="49"/><g>常</g><g>来守護</g>。<g>善男</g>子！有如<g>是事</g>
+<lb n="T16n0664_0372a21"/>不？”此諸<g>无</g>量<g>釋</g>、梵、四王及<g>夜</g>叉<g>衆</g>俱<g>時</g>同<g>聲</g>
+<lb n="T16n0664_0372a22"/><g>答</g>世<g>尊</g>言：“如<g>是</g>如<g>是</g>！<g>若</g>在<g>所國</g>土<g>講説</g>此<g>經</g>，是
+<lb n="T16n0664_0372a23"/>諸<g>國</g>王我<g>等</g>四王常<g>来</g><g>擁護</g>，行住<g>共</g>俱。 其
+<lb n="T16n0664_0372a24"/>王若有一<g>切灾鄣</g>、<g>怨敵</g>，我等四王<g>皆能</g>禳
+<lb n="T16n0664_0372a25"/>却；若有<g>疾</g><g>惱</g>、諸不<g>適</g>意，<g>悉</g><g>皆</g><g>除愈</g>，增長壽
+<lb n="T16n0664_0372a26"/>命；<g>扵</g>吉祥法，<g>扵</g>愛敬法，
+<lb n="50"/>我力<g>能</g>令生<g>歡喜</g>
+<lb n="T16n0664_0372a27"/><g>心</g>；<g>我等</g>亦<g>所</g> 其兵<g>衆</g>皆<g>悉</g>勇<g>健</g>。
+<lb n="T16n0664_0372a28"/>”<g>佛</g>言：“<g>善哉</g><g>善哉</g>！<g>善男</g>子！如汝<g>所説</g>，汝當<g>脩</g>行。
+<lb n="T16n0664_0372a29"/>何以故？<g>是</g>諸<g>國</g>王如法<g>脩</g>行，一<g>切</g>人<g>民随</g>王
+<lb n="T16n0664_0372b01"/><g>脩習</g>。若有人民<supplied reason="lost">能</supplied>如法<g>脩</g>行，汝<g>等</g>皆<g>蒙色</g>力
+<lb n="T16n0664_0372b02"/><g>勝</g>利，宮殿光華眷屬强<g>盛</g>。”諸<g>梵</g>王等白<g>佛</g>
+<lb n="T16n0664_0372b03"/>言：“如<g>是</g>。世<g>尊</g>！”
+<lb n="T16n0664_0372b04"/><g>佛</g>言：“<g>扵此國</g>土<g>處處</g>講説是《金光<g>明</g>》微妙 
+<lb n="51"/><g>經</g>
+<lb n="T16n0664_0372b05"/><g>典</g>，<g>扵</g>諸<g>國土</g>、大<g>臣、宰</g>相<g>蒙</g>四種之恩：一者、更
+<lb n="T16n0664_0372b06"/>相親睦尊重，愛<g>念安忍</g>。二者、<g>常為</g>人王心<g>所</g>
+<lb n="T16n0664_0372b07"/><g>敬</g>重，<g>亦</g><g>為沙</g>門、<g>婆羅</g>門、大國、小國之<g>所愛</g>
+<lb n="T16n0664_0372b08"/><g>護</g>。三者、輕財重法，不求勝利，聲名遍<supplied reason="lost">布</supplied>人 <g>所</g>
+<lb n="T16n0664_0372b09"/><g>讚仰</g>。四者、壽命脩<g>長</g>，<g>安</g> 隱快樂，如是四<g>種</g>恩
+<lb n="T16n0664_0372b10"/>德。若有國土宣<g>説</g>是<g>經</g>，<g>沙</g>門、婆<supplied reason="lost">羅門等得</supplied>四
+<lb n="T16n0664_0372b11"/>種功德。何者 
+<lb n="52"/><g>為</g>四？一者、<g>夜</g><g>服</g>、<g>飲食</g>、<g>卧</g>具、<g>醫藥</g>。
+<lb n="T16n0664_0372b12"/>二者、皆得<g>安</g>心坐禪、<g>讀</g>誦。三者、依<g>扵</g>山林得
+<lb n="T16n0664_0372b13"/><g>安樂</g>住。四者、依心<g>皆得</g>如意<g>滿足</g>，是名四種
+<lb n="T16n0664_0372b14"/><g>功</g>德。<g>若</g>有<g>國土講宣是</g>經，一<g>切</g>人民皆得<g>豐</g>
+<lb n="T16n0664_0372b15"/><supplied reason="lost">樂，</supplied><g>无</g>諸<g>疾疫</g>，<g>商</g>估<g>往</g>還，多獲寳貨，具足四福。
+<lb n="T16n0664_0372b16"/>是名種種功德。
+<lb n="T16n0664_0372b17"/>”是時，<g>釋</g>、梵、四天王及此會大<supplied reason="lost">衆</supplied>白<supplied reason="lost">佛</supplied>言：“世尊！ 
+<lb n="53"/>
+<lb n="T16n0664_0372b18"/>如<g>是經典甚</g>深之<g>義</g>，如<g>来</g>三十七
+<lb n="T16n0664_0372b19"/><g>助</g>道品等住世未<g>滅</g>，<g>若</g>是<g>經典滅盡</g>之時，正
+<lb n="T16n0664_0372b20"/>法亦滅，<g>佛</g>世未<g>滅</g>。“若是經典滅盡之時正法亦滅”應是衍文。“<g>佛</g>世未<g>滅</g>”，《大正藏》本及其列出的校本，僅《聖語藏》本有此四字。去掉上註中石刻本之衍文，此句經文則爲“如是經典甚深之義，如來三十七助道品等住世未滅，佛世未滅”。經義完整明瞭。《聖語藏》本此句與之稍有不同，即句前有“若現在世”。關於這些版本之間的關係，參見本卷何書群（<foreign>Michael Radich</foreign>）《卧佛院本〈金光明經〉》一文。<g>若</g>是<g>經典滅盡</g>之時，正法亦<g>滅</g>。 
+<lb n="T16n0664_0372b21"/><g>佛</g>言：“是故，<g>善男</g>子！如<supplied reason="lost">是</supplied>相貌，如是《金光明<g>經</g>》
+<lb n="T16n0664_0372b22"/>一句、一<g>偈</g>、一品、一<g>部</g>，一心<g>正聞</g>、一心 <g>持</g>、一
+<lb n="T16n0664_0372b23"/><g>心正思</g>惟、一心<g>正</g>讀誦、一心<g>為</g>他<g>廣説</g>，<g>長夜</g>
+<lb n="T16n0664_0372b24"/>安樂。”
+<lb n="54"/>《金 光明經•讚嘆品•第六》 
+<lb n="T16n0664_0378b07"/><supplied reason="lost">尒時，佛告地神堅牢善</supplied>女天：“<g>過</g>去有王，<supplied reason="lost">名金龍</supplied>尊，常以讚<g>嘆</g> 去、<g>来</g>、現在諸<g>佛</g>：
+<lb n="T16n0664_0378b09"/>我<g>今</g>尊重， <g>敬礼</g><g>讚嘆</g>，去、<g>来</g>、<g>現</g>在，
+<lb n="T16n0664_0378b10"/>十方諸<supplied reason="lost">佛。</supplied> 諸佛<supplied reason="lost">清</supplied><g>浄</g>，<supplied reason="lost">微妙寂</supplied><g>滅</g>，
+<lb n="T16n0664_0378b11"/>色中上色，金光照<g>曜</g>。<g>扵</g>諸聲中，
+<lb n="T16n0664_0378b12"/><g>佛聲最</g>上，猶如大梵，深<g>遠</g>雷音。
+<lb n="T16n0664_0378b13"/><supplied reason="lost">其</supplied><g>髮</g>紺<g>黑</g>，光<supplied reason="lost">螺</supplied>炎“炎”，《大正藏》本作“焰”字，此二字相通。起，蜂翠孔雀，
+<lb n="T16n0664_0378b14"/>色不
+<lb n="55"/><g>得</g><g>喻</g>。其<g>齒鮮</g>白，猶如珂<g>雪</g>，
+<lb n="T16n0664_0378b15"/>顯發金<supplied reason="lost">顏，分齊分明。</supplied>其<supplied reason="lost">目</supplied>脩<supplied reason="lost">廣，</supplied>
+<lb n="T16n0664_0378b16"/>清<g>浄无</g>垢，如青<supplied reason="lost">蓮</supplied>華，<supplied reason="lost">映水</supplied>開敷。
+<lb n="T16n0664_0378b17"/><supplied reason="lost">舌相廣</supplied>長，形色紅暉， 光<g>明</g>照耀，
+<lb n="T16n0664_0378b18"/>如<g>華初</g>生。<g>眉間</g><g>豪</g>“<g>豪</g>”，《大正藏》本作“毫”字，此二字相通。相，白<g>如</g><supplied reason="lost">珂</supplied>月，
+<lb n="T16n0664_0378b19"/>右旋潤澤，如<g>浄琉璃</g>。眉細脩<supplied reason="lost">楊，</supplied>
+<lb n="T16n0664_0378b20"/><g>形</g>如月初，其色黑曜，過<g>扵</g>蜂王。
+<lb n="T16n0664_0378b21"/><g>鼻</g>高<g>貟</g>直，如鑄金<supplied reason="lost">鋌，</supplied>微妙<g>柔濡</g>，
+<lb n="T16n0664_0378b22"/>當<g>于面</g>門。如<g>来</g>勝相，次第<g>最</g>
+<lb n="56"/>上，
+<lb n="T16n0664_0378b23"/><g>得味</g>真<g>正</g>，<g>无與等</g>者。 一一<supplied reason="lost">毛孔，一毛旋生，軟細</supplied>紺青，<supplied reason="lost">猶孔</supplied>雀項。
+<lb n="T16n0664_0378b25"/>即<g>扵</g><supplied reason="lost">生時，身放</supplied>大光，普照十方，
+<lb n="T16n0664_0378b26"/><g>无</g>量國土。 <g>滅盡</g>三界，一<g>切</g>諸<g>苦</g>，
+<lb n="T16n0664_0378b27"/>令諸<g>衆</g>生，<g>悉受快樂</g>。地<supplied reason="lost">獄</supplied>畜生，
+<lb n="T16n0664_0378b28"/>及以<g>餓</g>鬼，諸人、天<g>等</g>，<g>安隱无</g><supplied reason="lost">患；</supplied>
+<lb n="T16n0664_0378b29"/><g>悉滅</g>一<g>切</g>，<g>无</g>量<g>悪</g>趣。 身色<g>微妙</g>，
+<lb n="T16n0664_0378c01"/>如<g>融</g>金<g>聚</g>；面<g>貌</g>清<g>浄</g>，如月<g>盛滿</g>。<g>脩</g>臂下垂，立<g>過</g>于<g>膝</g>，
+<lb n="57"/>
+<lb n="T16n0664_0378c04"/>猶如<g>風動</g>，<g>娑</g>羅<g>樹枝</g>；<g>貟</g>光<supplied reason="lost">一尋，能照无量，猶如</supplied>聚集，百千日月。 
+<lb n="T16n0664_0378c06"/><supplied reason="lost">佛身</supplied><g>浄</g><supplied reason="lost">妙，</supplied><g>无</g>諸垢穢，其明普照，
+<lb n="T16n0664_0378c07"/>一<g>切佛剎</g>。<g>佛</g>光<g>巍巍</g>，<g>明</g>炎大<g>盛</g>，
+<lb n="T16n0664_0378c08"/><g>悉能隱蔽</g>，<g>无量</g><supplied reason="lost">日</supplied>月。<g>佛</g>日燈炬，
+<lb n="T16n0664_0378c09"/><supplied reason="lost">照</supplied><g>无</g>量<g>界</g>，<g>皆令衆</g>生，尋光見<g>佛</g>。
+<lb n="T16n0664_0378c10"/><supplied reason="lost">本</supplied>所脩集，百千行業，<g>聚集功</g>德，
+<lb n="T16n0664_0378c11"/><g>莊嚴佛</g>身。<g>臂傭纖</g><g>貟</g>，如象王鼻，
+<lb n="T16n0664_0378c12"/>手<g>足浄</g>
+<lb n="58"/><g>濡</g>“<g>濡</g>”，《大正藏》本作“軟”字，此二字相通。，<g>敬</g><g>愛</g><g>无厭</g>。<g>去</g>、<g>来</g>諸<g>佛</g>，
+<lb n="T16n0664_0378c13"/>數<supplied reason="lost">如微塵，現在諸佛， 亦</supplied><g>復</g>如是。
+<lb n="T16n0664_0378c14"/>如是如<g>来</g>，我<supplied reason="lost">今</supplied><g>悉礼</g>，身口清<g>浄</g>，
+<lb n="T16n0664_0378c15"/><supplied reason="lost">意</supplied>亦如<g>是</g>。以好華香，供養奉<g>獻</g>，
+<lb n="T16n0664_0378c16"/>百千<g>功德</g>，<g>讚詠歌</g><supplied reason="lost">嘆。</supplied><g>設</g>以百舌，
+<lb n="T16n0664_0378c17"/>扵千<supplied reason="lost">劫</supplied>中，<g>嘆佛</g>功<g>德</g>，不<g>能</g>得<g>盡</g>。
+<lb n="T16n0664_0378c18"/>如<g>来所</g>有，現世<g>功德</g>，種種<g>深</g>固，
+<lb n="T16n0664_0378c19"/><g>微妙第</g>一。<g>設復</g>千舌， <g>欲</g>讚一<g>佛</g>，
+<lb n="T16n0664_0378c20"/>尚<supplied reason="lost">不</supplied>能<g>盡</g>，<g>功德少</g>
+<lb n="59"/><g>分</g>。<g>況欲</g><g>嘆</g>“<g>嘆</g>”，《大正藏》本作“歎”字，此二字相通。<g>美</g>，
+<lb n="T16n0664_0378c21"/>諸<g>佛功德</g>，大地及<supplied reason="lost">天，</supplied> 以<supplied reason="lost">為</supplied>大海，
+<lb n="T16n0664_0378c22"/><supplied reason="lost">乃至有頂，</supplied>滿其中水。尚可以毛， 
+<lb n="T16n0664_0378c23"/><supplied reason="lost">知其渧</supplied>數，<g>无</g>有能<supplied reason="lost">知，</supplied>佛一<g>功德</g>。
+<lb n="T16n0664_0378c24"/>我今以<g>礼</g>，讚<supplied reason="lost">嘆</supplied>諸<g>佛</g>，身、口、言業，
+<lb n="T16n0664_0378c25"/><g>悉皆清浄</g>。一切<g>所脩</g>，<g>无</g>量<g>善</g>業，
+<lb n="T16n0664_0378c26"/>與諸衆生，諸<g>无</g>上道，如是人王，
+<lb n="T16n0664_0378c27"/><g>讚</g><g>嘆</g>“<g>嘆</g>”，《大正藏》本作“歎”字，此二字相通。佛已，<g>復</g>作如是<g>无量誓願</g>：
+<lb n="T16n0664_0378c28"/><g>若</g>我<g>来</g>世，<g>无量</g><g>无邊</g>，阿<supplied reason="lost">僧</supplied>祇劫，
+<lb n="T16n0664_0378c29"/>在在 
+<lb n="60"/><g>處</g><g>處</g>，常<g>扵夢</g>中，<g>見妙金鼓</g>，
+<lb n="T16n0664_0379a01"/>得<supplied reason="lost">聞懺悔， 深奧之聲。今所</supplied>讚<g>嘆</g>，
+<lb n="T16n0664_0379a02"/><supplied reason="lost">面貌</supplied>清<g>浄</g>， <supplied reason="lost">願</supplied>我<g>来</g>世，亦得如是。
+<lb n="T16n0664_0379a03"/><supplied reason="lost">諸</supplied><g>佛</g>功德，不可思<g>議</g>，扵百千<g>劫</g>，
+<lb n="T16n0664_0379a04"/><g>甚難得</g>值，<g>願</g>我當<g>来</g>，<g>无</g>量之世，
+<lb n="T16n0664_0379a05"/>夜則夢見，晝如實<g>説</g>。我當具<g>足</g>，
+<lb n="T16n0664_0379a06"/><supplied reason="lost">脩</supplied>行六<g>度</g>，濟<g>拔</g>衆生，<g>越扵</g>苦<g>海</g>，
+<lb n="T16n0664_0379a07"/>然<g>後</g>我身，成<g>无</g>上<g>道</g>，令我世<g>界</g>， 
+<lb n="T16n0664_0379a08"/><g>无</g>與<g>等</g>者。<g>奉</g>
+<lb n="61"/><g>貢</g><g>金鼓</g>，<g>讚佛囙緣</g>，
+<lb n="T16n0664_0379a09"/>以<g>此</g>果<g>報</g>，<supplied reason="lost">當来之</supplied>世，值<g>釋</g><supplied reason="lost">迦佛，</supplied>
+<lb n="T16n0664_0379a10"/>得<supplied reason="lost">授</supplied>記莂。 <supplied reason="lost">并令二子，</supplied>金<g>龍</g>、金光，
+<lb n="T16n0664_0379a11"/>常生我家，同共<supplied reason="lost">授</supplied><g>記</g>。<g>若</g>有衆生，
+<lb n="T16n0664_0379a12"/><g>无救護</g>者，<g>衆苦逼切</g>， <g>无所依</g>止。
+<lb n="T16n0664_0379a13"/>我<g>扵</g>當<g>来</g>，<g>為</g>是<g>等</g><g>輩</g>，作大救護，
+<lb n="T16n0664_0379a14"/>及依<g>止處</g>。<g>能</g>除<g>衆苦</g>，<g>悉</g>令<g>滅盡</g>，
+<lb n="T16n0664_0379a15"/>施與<g>衆</g>生，諸<g>善安</g>樂。我<g>未来</g>世，
+<lb n="T16n0664_0379a16"/>行<g>菩</g><g>薩</g>道，不計<g>劫數</g>，
+<lb n="62"/> 如<g>盡本際</g>。
+<lb n="T16n0664_0379a17"/>以<g>此</g>金光，<g>懺悔囙緣</g>，<supplied reason="lost">使我</supplied><g>悪</g>海， 
+<lb n="T16n0664_0379a18"/><supplied reason="lost">及</supplied>以<supplied reason="lost">業海，</supplied><g>煩惱</g>大<g>海</g>，悉 <supplied reason="lost">竭</supplied><g>无</g><supplied reason="lost">餘。</supplied>我<supplied reason="lost">功德</supplied>海，願<g>悉</g>成就，智慧大海，
+<lb n="T16n0664_0379a20"/>清<g>浄</g>具<g>足</g>。<g>无</g>量<g>功德</g>，<g>助菩提道</g>，
+<lb n="T16n0664_0379a21"/>猶如大海，<g>珍寳</g>具<g>足</g>。以<supplied reason="lost">此</supplied>金光，
+<lb n="T16n0664_0379a22"/><g>懺</g>悔力<g>故</g>，<g>菩提功德</g>，光明<g>无㝵</g>，
+<lb n="T16n0664_0379a23"/><g>慧</g>光<g>无垢</g>，<g>照徹清浄</g>，我當<g>来</g>世， 
+<lb n="T16n0664_0379a24"/>身光<g>普照</g>。<g>功德威</g>神， 光明炎“炎”，《大正藏》本作“焰”字，此二字相通。<g>盛</g>，
+<lb n="63"/>
+<lb n="T16n0664_0379a25"/><g>扵</g>三<g>界</g>中，<g>最勝殊特</g>。諸<g>功德</g><supplied reason="lost">力，无所</supplied>減少，當度<g>衆</g>生，<supplied reason="lost">越</supplied><g>扵苦海</g>， 
+<lb n="T16n0664_0379a27"/><supplied reason="lost">并復安置，</supplied> 功德大<supplied reason="lost">海。</supplied><g>来</g>世多劫，
+<lb n="T16n0664_0379a28"/>行菩<g>提</g>道，如<g>昔</g>諸<g>佛</g>， 行<g>菩提道</g>。
+<lb n="T16n0664_0379a29"/>三世諸<g>佛</g>，<g>浄妙</g>國土，諸佛世<supplied reason="lost">尊，</supplied>
+<lb n="T16n0664_0379b01"/><g>无</g>量<g>功德</g>。令我<g>来</g>世，<g>得此</g>殊<g>異</g>，
+<lb n="T16n0664_0379b02"/><g>功德浄土</g>，如<g>佛</g>世<g>尊</g>。信相當知：
+<lb n="T16n0664_0379b03"/><g>尒</g>時國王，金<g>龍尊</g>者，則汝身是， 
+<lb n="T16n0664_0379b04"/><g>尒</g>
+<lb n="64"/>時二子，金<g>龍</g>、金<g>光</g>，<g>今</g>汝二子，
+<lb n="T16n0664_0379b05"/><supplied reason="lost">銀</supplied>相等<supplied reason="lost">是。”</supplied>das Ende von Kapitel 7 bei Taisho. Es ist nicht leichtfestzustellen, ob Sutra noch weiter läuft. Es besteht noch zweiZeichen in der letzten Zeile, die aber in Taisho nicht zu findensind.
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

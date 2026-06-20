@@ -1,0 +1,417 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Introduction to volume Shandong 3</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shandong_volume3" xml:lang="en">Shandong Volume 3</title>
+                <title n="shandong_volume3" xml:lang="zh">山東省第三卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="1"/>
+            </seriesStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>May 8, 2014</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>file created </item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Intro_vol3">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">山東省境内由北至南分佈的刻經山</head>
+                <head type="author">雷<space no="1"/>德<space no="1"/>侯</head>
+                <p>本卷爲《中國佛教石經·山東省》第三卷。山東省佛教摩崖刻經的刊刻年代往往認定在6世紀，即北齊至北周晚期之間。但是，並非所有刻銘都有明確紀年，因此，本叢書不按時間先後，而以地理分佈爲序。</p>
+                <p>《中國佛教石經·山東省》第一卷記録了環繞東平湖四周的八座刻經山。<note>這些刻銘上石時，東平湖尚未形成。根據一幅德國人繪製於1907年的地圖，當時這裏還是一大片沼澤地。見《直隷與山東地圖》<ref type="biblio" target="Karte_Tschili1907"/>，第E15幀和第E16幀。1958年以後爲控制洪水，人工開掘東平湖。見<ref type="biblio" target="WuZhiYao1989">第396－398頁</ref>。</note>這一地區最大也最重要的刻經址爲洪頂山，刻有23條刻銘。其中有明確紀年的刻經爲二鼓山的562年刻經（司里山的紀年甚至早於561年）和洪頂山的564年刻經。</p>
+                <p>《中國佛教石經·山東省》第二卷研究鄒城市附近六座山中四座現存的刻銘。這四座山與東平湖同樣位於山東中央高地西麓，但較前者更往南100公里。這四座山的摩崖刻銘均有具體紀年，按時間先後依序爲564年的嶧山刻經、579年的鐵山刻經，580年的葛山和崗山刻經。</p>
+                <div>
+                    <head>空間</head>
+                    <p>本卷内容涵蓋山東省境内除泰山經石峪以外的其他刻經址。泰山經石峪爲山東省乃至中國境内最大的佛教摩崖刻經址，將於《中國佛教石經·山東省》第四卷整卷作介紹。本卷涉及的區域爲山東高地北端的黄石崖至東南端的龍山，兩地南北相距150多公里（見封二地圖）。</p>
+                    <p>本卷首先介紹此地區中部的尖山和陽山。此二山雖屬鄒城市周邊六座摩崖刻經山，但其刻銘因體量頗大且開山採石而破壞殆盡，因此未收入《中國佛教石經·山東省》第二卷。本卷首先延續此卷的討論，由此以鄒城六山爲一體的調查研究漸臻完整。</p>
+                    <p>尖山曾有至少16則刻銘，其中3條有575年紀年。這些刻銘不僅有傳世拓本，還有許多相關的金石學文獻。學者據此作出數種尖山刻銘的復原圖。本卷提供了新的復原圖。</p>
+                    <p>1974年亦毀於採石的陽山刻經則鮮爲人知，既没有著録紀年，也未留下拓片。僅知此處刊刻的是著名的《文殊師利所説摩訶般若波羅蜜經》九十八字節文。這是山東省境内最常見的佛經節文，見於八處摩崖和三通完整的刻經碑，以及多件刻經碑殘塊。<note>列表見下文，<ptr type="infra" target="JS_6_intro_zh"/>與<ptr type="infrafootnote_zh" target="list98characters_zh"/>列出所有刻有該段節文的地點。《中國佛教石經·山東省》第一卷<ref type="biblio" target="Shandong_1">第11頁，註104</ref>有一個更早的列表，不過未包含新發現的龍山。</note>
+                    </p>
+                    <p>其餘各刻經址按地理分佈從北至南依序論述。最北邊的是濟南市黄石崖，其上有山東省境内年代最早的刻經，時間在526年前後。這條刻經鑿於一排造像龕之間，不過今亦不存。</p>
+                    <p>接續的四座刻經山各有特色，每座山上都有數條刻銘。山東省最東邊的佛教刻經山是新泰市徂徠山，凡兩處佛經節文，一處在山頂，一處位於山谷靠近寺院的一塊大石。這兩處刻銘的紀年均爲570年。自宋朝始，金石學研究已著録這兩處刻銘，遠早於山東省其他刻經山的研究。</p>
+                    <p>鳳凰山坐落於徂徠山西南方。該址不同他處，除了數條6世紀的佛名刻銘，還有5條10世紀的題刻，其中最長的一條銘文刻於921年。題刻記録了當地人以此山爲軍事據點的歷史事件，此事也見於正史。<!--地方誌亦有“避兵亂”的記載。--></p>
+                    <p>水牛山地處這三座山中最西邊。因石質極佳，水牛山上未紀年的佛教摩崖刻銘爲山東省境内保存最好的刻銘之一。但出於同樣的理由，這裏仍在大規模採石。大的鑽孔已經打入刻銘附近的山體並危及刻經址。現收藏於汶上市博物館的一通6世紀的刻經碑，可能原立於此山上。若證據所示該碑刻於558年至561年間無誤，那麼此碑可能是山東省境内最早的佛經刻銘之一。</p>
+                    <p>由此山往南，下一座刻經山是嵫陽山。山上的刻銘亦因採石而佚失，時間可能在20世紀50年代。僅一幅分爲三段的拓本傳世。因此，迄今提到的七座山中有四座已無刻經遺存。</p>
+                    <p>嵫陽山位於古兗州府治之西。6世紀時，府治稱瑕丘，後改爲嵫陽（<ptr target="ZYS_old_map.jpg"/>），是今兗州市的一部分。位於魯中丘陵東南部中心地帶的古兗州府治是當時的佛教中心。隋文帝（581－604年在位）於仁壽年間（601－604）分封佛舍利時，瑕丘普樂寺是山東省地區得到佛舍利的15座寺院之一。東平湖附近的崇梵寺是另一座得到舍利的寺院。<note>關於舍利的頒發和崇梵寺，見《中國佛教石經·山東省》第一卷<ref type="biblio" target="Shandong_1">第311頁地圖，圖123和第312－313頁</ref>。</note>兗州也有自己的尼寺，即瑕丘尼寺。<note>關於該尼寺，見尤麗和魯大東<ref type="biblio" target="Jung_Lu2006_07"/>。</note>兗州泗河金口壩中所發現的刻經碑殘塊證實了此地區於6世紀的重要性。直至今日，這些刻經碑殘塊仍不時被發現。</p>
+                    <p>兗州以南，越過鄒城市的六座刻經山群再往南50公里，坐落着兩座孤立的刻經山，陶山和龍山。陶山刻經的佈局饒富意趣，“般若波羅蜜”幾個大字並列兩則佛名之側。陶山還有一條題記，不過無法辨識紀年。</p>
+                    <p>山東省境内刻有6世紀佛教刻銘的所有刻經山中，龍山位於最南端。其上可辨識出選自《文殊師利所説摩訶般若波羅蜜經》九十八字節文的三個字。此銘文發現於2008年。</p>
+                    <p>本卷所及的刻經山，僅徂徠山的570年刻銘和尖山的575年刻銘有明確紀年。不過，其他未留下明確年代的刻銘，由其内容和書法風格推斷，應該也完成於這一時期。</p>
+                </div>
+                <div>
+                    <head>參與者</head>
+                    <p>山東省刻經提及的幾十位刻經者，僅極少數見諸史籍。最令人困惑的就是僧人書法家僧安道壹（活動於562－579年）。他應該是山東省三處面積最大的刻經址的核心人物。他與法洪（活動於564年左右）共同主持了洪頂山刻經，<note>《中國佛教石經·山東省》第一卷<ref type="biblio" target="Shandong_1">第50－308頁</ref>。</note>並且獨自主持鐵山<note>《中國佛教石經·山東省》第二卷<ref type="biblio" target="Shandong_2">第84－189頁</ref>。</note>和尖山刻經。僧安道壹的名字還見於其他幾處刻經址。他從不羞於誇耀自己的功績。然而儘管如此，史籍和佛教史書中却毫無與其相關的記載。山東省刻經所提其他名聲不甚顯赫的僧人，也不見於史籍。</p>
+                    <p>同樣，供養人的名字幾乎不見於史料。不過，我們能從供養人的頭銜推測其社會地位，有時還能追查出其先祖和族人。本卷著名的供養人有資助尖山刻經的韋子深家族和資助徂徠山刻經的王子椿家族。他們的生卒年不詳，僅能藉由他們知名的親人約略推測其年代。</p>
+                    <p>其中一個例外是尖山刻經提及的唐邕（約532－581年）妻趙妃（卒於575或576年）。唐邕是北齊時期有名的政治人物，也是佛教有力的推動者，多部史書都有他的傳記。<note>有關唐邕事迹，見《中國佛教石經·山東省》第一卷<ref type="biblio" target="Shandong_1">第4頁</ref>和本卷尖山“相關人物”部分，<ptr type="infra" target="JS_RP_zh_start JS_RP_zh_end"/>。</note>尖山刻經提到的趙妃是唯一可以證明山東省刻經和如今河北省境内刻經<note>在北齊都城鄴及其周邊，太行山麓以西250公里處。</note>之關聯的可靠證據。</p>
+                    <p>另一個見於正史的供養人是斛律武都將軍（卒於572年；嶧山3號）。他之所以名列正史，與他和皇室的關係密不可分。斛律武都是目前所知山東省刻經中職位最高的參與者。<note>見《中國佛教石經·山東省》第二卷<ref type="biblio" target="Shandong_2">第46－48頁和第75－83頁</ref>。</note>
+                    </p>
+                    <p>本卷所討論的刻銘中，有一則亦記録了一個載於正史的事件。此刻銘成於6世紀佛教摩崖刻經活動結束數百年後。銘文所載即上文提到的921年當地人佔領鳳凰山爲山寨之事件。<note>見下文“鳳凰山”部分，<ptr type="infra" target="FHS_conquest_start_zh FHS_conquest_end_zh"/>。</note>像這樣由當地人留下的歷史事件評述，在山東省境内的摩崖石刻十分罕見。不過，16世紀後於泰山經石峪的佛教刻經旁留下題刻的50多名文人墨客，其生平則幾乎都有迹可尋。<note>見《中國佛教石經·山東省》第四卷。</note>
+                    </p>
+                    <p>但傳統金石學家對早期刻經者生平事迹闕如的情况並不滿足。阮元（1764－1849）與其後大多數的學者致力於追查和蒐集刻經題銘中所提及人物的零星資料。他們對這些人物的研究甚至超過了對刻經本身的探索。</p>
+                    <p>這一傳統在一定程度上延續至今。再以僧安道壹爲例。僧安道壹在尖山刻經中的作用舉足輕重。但有學者僅根據風格分析認爲，即使鳳凰山刻經（鳳凰山1號）和陶山刻經（陶山1號）没有提到僧安道壹的名字，他也是這兩處刻經的書丹者。<note>見下文“鳳凰山”部分，<ptr type="infra" target="FHS_SenganDaoyi_zh"/>；“陶山”部分，<ptr type="infra" target="TS_SenganDaoyi_zh"/>。而另一處刻經者的歸屬則遭撤回（《中國佛教石經·山東省》第二卷<ref type="biblio" target="Shandong_2"/>，嶧山2號）。</note>爲了勾畫出僧安道壹的生平輪廓，學者們做出了不懈的努力，依照他書法風格演變將他的生平分成數個階段，並認爲他中年時曾短暫旅居河北響堂山。刻於響堂山的“大空王佛”佛名（無落款）據説體現出他的書風（見<ptr target="NXT_cave_east_G7SB0374.jpg"/>）。近期在洪頂山山谷入口處院牆上鎸刻其畫像，是一個具化這位書法僧的不慎之舉。他被描繪成揮毫的瘦弱苦行僧。在没有提供任何根據和解釋的情况下，即將其生卒年代標爲504－586年。</p>
+                </div>
+                <div>
+                    <head>其他論題</head>
+                    <p>年代最早的刻經址黄石崖，可資洞察山東省佛教刻經的淵源。這段簡短的刻銘結合了三段引文。它不是獨立的摩崖刻銘，而是隱匿地刻在岩石立面上的造像龕間。鄭岩從基本術語概念、風格和類型分析了此刻經址的發展起源，從而將其與宏偉的皇家佛教龍門石窟聯繫在一起。他還發現了此刻經址供養人的生平活動與都城洛陽的關聯。<note>見本卷鄭岩《黄石崖<hi rend="dash">──</hi>佛教石窟在山東地區的傳播》一文。</note>
+                    </p>
+                    <p>地方誌爲《中國佛教石經·山東省》第一和第二卷的研究提供了有價值的參考，對本卷更是頗有益處。一般而言，地方誌不會記録刻銘録文，但可能包含刻經址的地理位置和歷史信息，以及與刻經址有關的寺院和人物等。《寧陽縣誌》有許多版本，這些版本年代各異，資料豐富。該誌記録了水牛山和鳳凰山。本卷中，蔡穗玲比對了萬曆、康熙、乾隆、咸豐和光緒諸本，以及1994年版《寧陽縣誌》關於鳳凰山的記載。其中，咸豐版對鳳凰山的調查最完整、記録最詳細，後世學者多引之。1857年，其編纂者陳紀勛（活動於1850－1857年）曾在泰山經石峪留下一條題刻。《中國佛教石經·山東省》第四卷將詳細討論這條題刻。</p>
+                    <p>地方誌所記地名與今名往往難以對應，如鳳凰山的名稱就幾經更改。這個現象饒富趣味，可以幫助我們推論出斷代，同時也反映了相關人物的態度。</p>
+                    <p>在查閲年代較早的地方誌時，蔡穗玲見到一套不爲人知的嵫陽山刻銘拓本。這套拓本此前誤作尖山刻經，因此爲當今學界所忽視。此卷將這座新發現的山納入山東省刻經山的整體佈局。</p>
+                    <p>本叢書各卷介紹各刻經址時，皆含“研究史”一節。這一節旨在闡釋人們對各刻經址的認識如何發展、研究視角和觀點如何隨着時間改變，先前的研究如何影響和形成我們目前對刻經址的認知和推論。</p>
+                    <p>王平國（<foreign xml:lang="en">Manuel
+                        Sassmann</foreign>）在本卷探討徂徠山一文中提出了一個特别引人深思的案例。最早關於徂徠山刻銘的討論紀年爲1192年，遠早於金石學家對其他刻經址的關注。當地學者聶鈫（1711－1796？）對該址的研究作出了巨大的貢獻，超乎18世紀末的著名金石學家，如黄易（1744－1802）、段松苓（1745－1800）和阮元（1764－1849）。不同於其他學者，聶鈫實地考察，並自豪地指出這樣做的益處。他在早先做出的風格分析中指出，泰山《金剛經》的書法與徂徠山王子椿的書風十分相似。雖然現代學者已不再將王子椿視爲《金剛經》的書丹者，聶鈫的方法至少駁斥了更早的明顯錯誤，並且將《金剛經》的刊刻斷代定爲6世紀。</p>
+                    <p>另一個貫穿本卷的議題是，確認一些佛教關鍵概念及其涵義。我們將探究刻經僧的觀點和意圖，而不是僅僅追究如僧安道壹那樣的神秘人物。當然這並不意味着否定其他關注僧安道壹的學者曾對其書法内容的研究做出的諸多貢獻。</p>
+                    <p>兩類刻銘引人注目。一類由佛名組成，見於尖山、鳳凰山、徂徠山和陶山。前三座山的佛名包括大空王佛。這是山東省最常見的佛名刻銘，共出現了十五次。<note>列表見本卷<ptr type="infrafootnote_zh" target="occurence_Dakongwangfo_zh"/>。關於其涵義之討論見《中國佛教石經·山東省》第一卷<ref type="biblio" target="Shandong_1">第60－63頁</ref>。</note>《文殊師利所説摩訶般若波羅蜜經》九十八字節文同樣值得注意，這段闡述般若波羅蜜的佛經節文在山東省刻經址出現了十二次。<note>列表見下文“尖山6號”<ptr type="infra" target="JS_6_intro_zh"/>。</note>
+                    </p>
+                    <p>關於徂徠山和陶山，温狄婭（<foreign xml:lang="en">Claudia
+                        Wenzel</foreign>）指出佛名藴含的宇宙空間和時間概念的重要性。她還提出一條綫索，即山東省刻銘的關鍵在於“般若波羅蜜”這一概念。它與成佛聯繫在一起，從而近似於“空”的認識。</p>
+                    <p>這些術語的地理分佈表明了他們之間的關聯。其中特别的是，陶山上“般若波羅蜜”緊靠兩則佛名而刻。從而成爲“般若波羅蜜”即佛的明確視覺證據，並亦可視爲祈福的對象。由此衍生出對山東省摩崖刻經意義的更深入、全面的理解。</p>
+                    <p>最後一則議題有關銘文遭受的持續破壞。本卷收録的刻經山中，四座的刻銘已破壞殆盡。自然環境中的刻銘向來處境堪憂。早在清代道光年間，縣令馮雲鵷就記載了嵫陽山的採石活動，並下令禁止開採。<note>見下文嵫陽山“研究史”，<ptr type="infra" target="ZY_RH_zh_start"/>。</note>李佐賢（1807－1876）於1839年考察尖山時，發現採石已經破壞了部分刻銘。<note>《石泉書屋金石題跋》<ref type="biblio" target="SQSW">第14194a頁</ref>，提述尖山14號和尖山15號。</note>而20世紀40年代初，道端良秀也記録了因採石而遭到破壞的一條刻銘，<note>即尖山15號。見下文“討論”部分。</note>不過當時大部分的銘文尚完好無損。此刻經址完全被破壞的時間是20世紀60年代，當時爲修建西葦水庫，用爆破法在尖山取石。<note>見本卷<ptr type="infra" target="XiweiReservoir_zh"/>。</note>20世紀90年代學者開始在此考察時，所有刻銘已毀失無存。<note>王鈞和阿濤<ref type="biblio" target="Wang_A1990">第1－34頁</ref>。</note>道端良秀的一張照片可以佐證，20世紀上半葉水牛山已進行採石。如今挖掘機已經挖空了周圍的地區；鳥瞰此山猶如地獄一景（<ptr target="SNS_google-earth.jpg"/>）。半山處，第一個刻字已毀的水牛山1號刻銘雖仍存原址，但文物保護部門却無法説服開發商，讓他們明白這些文化遺迹必須與其原生環境共存，如同魚離不開水一樣。</p>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">Engraved Mountain Sites from North to South</head>
+                <head type="author">Lothar Ledderose</head>
+                <p>This is the third volume in the series on Buddhist sutra inscriptions engraved on
+                    rock cliffs under the open sky in Shandong province. All the inscriptions are
+                    thought to have been produced in the sixth century, during the Northern Qi
+                        <foreign xml:lang="zh">北齊</foreign> (550–577) and the last period of the
+                    Northern Zhou <foreign xml:lang="zh">北周</foreign> (557–581) dynasties, but not
+                    all bear a precise date. Therefore, in our volumes, they have been arranged not
+                    chronologically, but geographically.</p>
+                <p>The first volume dealt with the eight inscribed mountains around Lake Dongping
+                        <foreign xml:lang="zh">東平湖</foreign> at the northwestern edge of the central
+                        highlands.<note>When the inscriptions were engraved, the lake did not yet
+                        exist. On a German map of 1907 the area is generally marked as marshland.
+                        See <ref type="biblio" target="Karte_Tschili1907"/>, leaves E15, Dung a
+                        hsiën, and E16, Yen dschóu fu. In its present form, Lake Dongping was
+                        created after 1958 to control flooding. See <ref type="biblio" target="WuZhiYao1989">396–398</ref>.</note> The largest and most
+                    important site there is Mount Hong­ding <foreign xml:lang="zh">洪頂山</foreign>,
+                    with 23 separate inscriptions. The secure dates in the area begin with 562 at
+                    Mount Ergu <foreign xml:lang="zh">二鼓山</foreign> (and even before 561, at Mount
+                    Sili <foreign xml:lang="zh">司里山</foreign>), and end with 564 at Mount Hongding. </p>
+                <p>The second volume deals with the extant inscriptions on four of the six mountains
+                    near the city of Zoucheng <foreign xml:lang="zh">鄒城</foreign>. The mountains are
+                    situated on the western slopes of the central highlands, about one hundred
+                    kilometers to the south of Lake Dongping. The inscriptions on these mountains
+                    with secure dates range from 564 on Mount Yi <foreign xml:lang="zh">嶧山</foreign>, to 579 on Mount Tie <foreign xml:lang="zh">鐵山</foreign>, and 580
+                    on Mounts Ge <foreign xml:lang="zh">葛山</foreign> and Gang <foreign xml:lang="zh">崗山</foreign>.</p>
+                <div>
+                    <head>Space</head>
+                    <p>The present volume includes all the other mountains with sutra inscriptions
+                        in Shandong, with one exception: Sutra Stone Valley (Jingshiyu <foreign xml:lang="zh">經石峪</foreign>) on Mount Tai <foreign xml:lang="zh">泰山</foreign>. This monumental site, the largest in Shandong and,
+                        indeed, in China, warrants an entire volume of its own: Shandong, volume 4.
+                        The area covered by the present volume extends from Yellow Stone Cliff
+                        (Huangshiya <foreign xml:lang="zh">黄石崖</foreign>) in the north to Mount Long
+                            <foreign xml:lang="zh">龍山</foreign> in the southwestern highlands of the
+                        province, over a distance north to south of more than 150 kilometers (see
+                        map in front end paper).</p>
+                    <p>The volume begins with two sites in the middle of this area, Mount Jian
+                            <foreign xml:lang="zh">尖山</foreign> and Mount Yang <foreign xml:lang="zh">陽山</foreign>. On these two of the six mountains around
+                        Zoucheng, the inscriptions have been lost through quarrying and were not
+                        included in <ref type="biblio" target="Shandong_2"/>. The discussion in that
+                        volume continues here, and the treatment of all six mountains in the
+                        vicinity of Zoucheng is thus brought to a conclusion.</p>
+                    <p>Formerly, Mount Jian had more than sixteen separate texts, three of them
+                        dated to 575. Rubbings still exist, and the site is extensively discussed in
+                        epigraphic literature. Several reconstructions have already been made. Here,
+                        we offer a new reconstruction.</p>
+                    <p>By contrast, little is known about the single engraving on Mount Yang, which
+                        was destroyed in 1974. No date is recorded, nor are rubbings preserved. It
+                        is known, however, that the text was the celebrated passage of 98 characters
+                        from the <hi rend="italic">Sutra on the Great Perfection of Wisdom Spoken by
+                                <foreign xml:lang="sa">Mañjuśrī</foreign>
+                        </hi> (<hi rend="italic">
+                            <foreign xml:lang="sa">Saptaśatikāprajñāpāramitā-sūtra</foreign>
+                        </hi>, <hi rend="italic">Wenshushili suo shuo mohe bore boluomi jing </hi>
+                        <foreign xml:lang="zh">文殊師利所説摩訶般若波羅蜜經</foreign>). This passage was the most frequently
+                        engraved text in Shandong, and appears eight times on mountains and three
+                        times on complete stelae; it is also seen on various stelae
+                            fragments.<note>For a list, see below, p. <ptr type="infra" target="JS_6_intro_start JS_6_intro_end"/> and <ptr type="infrafootnote" target="list98characters"/>. The earlier list
+                            in <ref type="biblio" target="Shandong_1">35, note 278</ref>, did not
+                            include the more recently discovered Mount Long.</note>
+                    </p>
+                    <p>Following the two mountains near Zoucheng, all the other remaining sutra
+                        sites in Shandong are treated in a geographical sequence from north to
+                        south. The northernmost site, Yellow Stone Cliff, contained the earliest
+                        sutra inscription in Shandong, dating from around 526. It was integrated
+                        with an array of niches filled with sculptures, but this sutra engraving,
+                        too, no longer exists.</p>
+                    <p>Next follows a chain of four mountains, each with distinct features, and each
+                        with several inscriptions. At Mount Culai <foreign xml:lang="zh">徂徠山</foreign>, the easternmost of all inscribed Shandong mountains,
+                        sutra passages were engraved at two locations, one on a peak, and the other
+                        in a valley, on a boulder near a monastery. Both engravings are dated by
+                        colophons to 570. Epigraphic research on these inscriptions began in the
+                        twelfth century, before any studies on the other mountains in Shandong.</p>
+                    <p>To the southwest lies Mount Fenghuang <foreign xml:lang="zh">鳳凰山</foreign>.
+                        It is unique in Shandong because, in addition to some sixth century Buddha
+                        names, about half a dozen tenth century inscriptions are found there, among
+                        them a lengthy account of 921. They record an episode, also known from the
+                        dynastic histories,<!-- and often alluded to in later local gazetteers,-->
+                        when the mountain was used as a stronghold by the locals. </p>
+                    <p>The westernmost of the three mountains is Mount Shuiniu <foreign xml:lang="zh">水牛山</foreign>. Because of the superb quality of the stone,
+                        the undated inscription on the cliff face is one of the most pristine in
+                        Shandong. For the very same reason, there is now extensive quarrying. Huge
+                        cavities have been bored into the surrounding ground and encroach on the
+                        inscription site. An engraved stele, also dating from the sixth century, is
+                        preserved in the nearby museum in Wenshang City <foreign xml:lang="zh">汶上市</foreign>. There is some evidence that it was produced in the years
+                        558–561, which would make it one of the earlier sutra inscriptions in
+                        Shandong.</p>
+                    <p>On the next site to the south, Mount Ziyang <foreign xml:lang="zh">嵫陽山</foreign>, the inscriptions have been lost, again through
+                        quarrying, probably in the 1950s. Only one rubbing in three parts is known.
+                        Thus, no inscriptions survive on four of the seven mountains mentioned so
+                        far.<!--</p>
+                    <p>--> Mount Ziyang lies west of the capital of Yan
+                        Prefecture <foreign xml:lang="zh">兗州</foreign>, which in the sixth century
+                        was called Xiaqiu <foreign xml:lang="zh">瑕丘</foreign> and later Ziyang
+                            <foreign xml:lang="zh">嵫陽</foreign> (see map, fig. <ptr target="ZYS_old_map.jpg"/>). Today it is part of Yanzhou City <foreign xml:lang="zh">兗州市</foreign>. It was the hub of the southwestern part of
+                        the highlands and a Buddhist center. Its Pule Monastery <foreign xml:lang="zh">普樂寺</foreign> was one of the 15 monasteries in Shandong to
+                        which Emperor Wen of Sui <foreign xml:lang="zh">隋文帝</foreign> (r. 581–604)
+                        had the Buddha’s relics distributed during the <hi rend="italic">renshou
+                            </hi>
+                        <foreign xml:lang="zh">仁壽</foreign> era (601–604). In the area
+                        around Lake Dongping, it was Chongfan Monastery <foreign xml:lang="zh">崇梵寺</foreign> that received relics.<note>For the relic distribution and
+                            Chongfan Monastery in particular, see <ref type="biblio" target="Shandong_1">311, map, fig. 123, and 318–320</ref>.</note>
+                        Yanzhou also had its own nunnery, the Xiaqiu Nunnery <foreign xml:lang="zh">瑕丘尼寺</foreign>.<note>For this nunnery see <ref type="biblio" target="Jung_Lu2006_07"/>.</note> The importance of these
+                        monasteries in the sixth century is confirmed by dozens of fragments of
+                        engraved stelae, which are still coming to light from a dam on the Si River
+                            <foreign xml:lang="zh">泗河</foreign> in Yan Prefecture, called Jinkou ba
+                            <foreign xml:lang="zh">金口壩</foreign>, for whose construction many of
+                        them were used.</p>
+                    <p>South of Yanzhou, and some 50 kilometers south of the cluster of inscriptions
+                        around Zoucheng, lie two more isolated mountains, Mount Tao <foreign xml:lang="zh">陶山</foreign> and Mount Long <foreign xml:lang="zh">龍山</foreign>. In an intriguing layout on Mount Tao, the characters <hi rend="italic">bore boluomi </hi>
+                        <foreign xml:lang="zh">般若波羅蜜</foreign>
+                        (Perfection of Wisdom) are engraved alongside two Buddha names. There is
+                        also a colophon, but without a recognizable date.</p>
+                    <p>On Mount Long, the southernmost of the mountains in Shandong with sixth
+                        century Buddhist rock inscriptions, all that one can now make out are three
+                        characters from the passage of 98 characters from the <hi rend="italic">Sutra on the Great Perfection of Wisdom Spoken by <foreign xml:lang="sa">Mañjuśrī</foreign>
+                        </hi>. They were only discovered in
+                        2008.</p>
+                    <p>Thus the only secure dates on the mountains in this volume are 570 on Mount
+                        Culai and 575 on Mount Jian. Yet the other, undated inscriptions must also
+                        have been made in this period, as can be deduced from their content and
+                        their calligraphic style. </p>
+                </div>
+                <div>
+                    <head>Actors</head>
+                    <p>It is surprising, how very few of the several dozen individuals, who are
+                        named as actors in the Shandong sutra engravings, are known from other
+                        historical sources. Especially baffling is the case of the monk calligrapher
+                        Seng’an Daoyi <foreign xml:lang="zh">僧安道壹</foreign> (fl. 562–579). He
+                        appears to have masterminded the three most extensive clusters of
+                        inscriptions, which are at Mount Hongding (where he worked together with
+                        Monk Fahong <foreign xml:lang="zh">法洪</foreign>, fl. 564),<note>
+                            <ref type="biblio" target="Shandong_1">50–308</ref>. </note> at Mount
+                                Tie,<note>
+                            <ref type="biblio" target="Shandong_2">84–189</ref>.
+                        </note> and at Mount Jian.<note>Present volume.</note> In addition, his name
+                        appears at some other sites, and he was never shy to boast of his
+                        achievements. Nevertheless, the historic sources and also the Buddhist ones,
+                        are completely silent about him. This applies also to the other, less
+                        prominent, monks, whose names we find engraved. </p>
+                    <p>The same is true of most of the donors. Almost none of them is named in any
+                        other historical document. For many, however, their social status can be
+                        inferred from their titles, and sometimes their ancestors and other family
+                        members can be traced. Prominent donors in the present volume are Wei Zishen
+                            <foreign xml:lang="zh">韋子深</foreign> with his family mentioned on Mount
+                        Jian, and Wang Zichun <foreign xml:lang="zh">王子椿</foreign> with his family
+                        recorded on Mount Culai. Yet their dates are unknown, and only through their
+                        known relatives are they tenuously connected to the maze of secure
+                        historical data. </p>
+                    <p>An exception, on Mount Jian, is Lady Zhao <foreign xml:lang="zh">趙</foreign>
+                        (died 575 or 576), the wife of Tang Yong <foreign xml:lang="zh">唐邕</foreign>
+                        (before 532–581). Tang Yong was an eminent political figure in the Northern
+                        Qi dynasty, and a forceful supporter of the Buddhist cause. His biography is
+                        known from several historical texts.<note>For Tang Yong, see <ref type="biblio" target="Shandong_1">24–25</ref>, and below, pp. <ptr type="infra" target="JS_RP_start JS_RP_end"/>, Mount Jian, Related
+                            Persons.</note> The name of Lady Zhao engraved on Mount Jian is the only
+                        authoritative evidence for a connection between the sutras found in the
+                        Shandong mountains and those at the erstwhile Northern Qi capital, Ye
+                            <foreign xml:lang="zh">鄴</foreign>, and its surroundings, some 250
+                        kilometers to the west on the slopes of the Taihang mountain range <foreign xml:lang="zh">太行山脈</foreign> in present Hebei province.</p>
+                    <p>Only one other individual named in a colophon is to be found in the dynastic
+                        histories, the reason certainly being his connections to the imperial house.
+                        This is General Hulü Wudu <foreign xml:lang="zh">斛律武都</foreign> (died 572;
+                        Yi 3), the highest ranking individual whom we encounter in the Shandong
+                        sutra inscriptions.<note>See <ref type="biblio" target="Shandong_2">55–58;
+                                75–83</ref>.</note>
+                    </p>
+                    <p>Also in the present volume, we see—long after the sixth century Buddhist
+                        engravings had been made—a single case, where later inscriptions at a
+                        Buddhist site record a specific incident that is also treated in official
+                        historic sources. These describe the conquest in 921 of the above-mentioned
+                        stronghold on Mount Fenghuang.<note>See below, Mount Fenghuang, pp. <ptr type="infra" target="FHS_conquest FHS_conquest_end"/>.</note> Very
+                        much later, from the sixteenth century onwards, there are some fifty
+                        inscriptions by individuals, who left engravings next to the Buddhist sutra
+                        in Sutra Stone Valley <foreign xml:lang="zh">經石峪</foreign>, and about these
+                        figures there is an abundance of biographical information.<note>See
+                            Shandong, volume 4.</note>
+                    </p>
+                    <p>Yet traditional epigraphers were never satisfied with the dearth of
+                        biographical information for the early periods. Ruan Yuan <foreign xml:lang="zh">阮元</foreign> (1764–1849) and most later scholars strove to
+                        trace and assemble, as best they could, the meagre data on the figures named
+                        in the colophons. They were more interested in these than in the sutra texts
+                        themselves.</p>
+                    <p>This tradition still lingers. We find it, for instance, in recent treatments
+                        of Seng’an Daoyi. In the present volume he figures prominently at Mount
+                        Jian, but it has also been suggested, on stylistic grounds alone, that he
+                        wrote inscriptions on Mount Fenghuang (FHS 1) and on Mount Tao (Tao 1),
+                        although his name is not mentioned there.<note>See below, Mount Fenghuang,
+                            p. <ptr type="infra" target="FHS_SenganDaoyi"/>, and Mount Tao, p. <ptr type="infra" target="TS_SenganDaoyi"/>. Another such attribution was
+                            recently retracted (<ref type="biblio" target="Shandong_2">Yi
+                            2</ref>).</note>
+                        <hi rend="nh"> Relentless</hi> efforts have been made to
+                        give contours to his biography. His development as a calligrapher has been
+                        divided into phases, and it has been suggested that he sojourned for a time
+                        in his middle years at Mount Xiangtang <foreign xml:lang="zh">響堂山</foreign>
+                        in Hebei. The name “Buddha King of Great Emptiness” (Da kong wang fo
+                            <foreign xml:lang="zh">大空王佛</foreign>) engraved there (without a
+                        signature) allegedly shows his style (see fig. <ptr target="NXT_cave_east_G7SB0374.jpg"/>). A preposterous attempt to
+                        visualize the monk is a recent engraving of his likeness on a plaque made of
+                        concrete at the entrance to the valley of Mount Hongding. It shows him as a
+                        lean ascetic wielding a brush, and unabashedly gives his dates as 504–586,
+                        without any foundation.</p>
+                </div>
+                <div>
+                    <head>More Issues</head>
+                    <p>The earliest site, Yellow Stone Cliff, gives us insights into the origins and
+                        the rise of sutra inscriptions in Shandong. The principal text was an
+                        amalgam of three quotations. It was not yet an engraving in its own right on
+                        a cliff under the open sky, but tucked away on a vertical rock face among
+                        niches with many sculptures. Zheng Yan has traced and analyzed the
+                        terminological, stylistic, and typological sources of the site and has
+                        established connections to the great imperial cave complex at Longmen
+                            <foreign xml:lang="zh">龍門</foreign>. He has also uncovered biographical
+                        details about the donors that tie them to the capital Luoyang <foreign xml:lang="zh">洛陽</foreign>.<note>See the article “Yellow Stone Cliff:
+                            Buddhist Cave Temples in Shandong” by Zheng Yan in the present
+                            volume.</note>
+                    </p>
+                    <p>Local gazetteers (<hi rend="italic">difang zhi </hi>
+                        <foreign xml:lang="zh">地方誌</foreign>) provided useful information for the two preceding
+                        volumes, but surveying them for this volume has yielded a wealth of new
+                        material. Gazetteers normally do not record the engraved texts, yet they may
+                        contain geographical and historical data about the sites, the monasteries,
+                        and the individuals who figure in the inscriptions. The various editions of
+                        the <hi rend="italic">Gazetteer of Ning­yang County</hi> (<hi rend="italic">Ningyang xianzhi </hi>
+                        <foreign xml:lang="zh">寧陽縣誌</foreign>), which
+                        treat Mounts Shuiniu and Fenghuang and were compiled at different times, are
+                        especially rich.</p>
+                    <p>For the present volume, Tsai Suey-Ling has compared the information on Mount
+                        Fenghuang in the editions from the Wanli <foreign xml:lang="zh">萬曆</foreign>
+                        (1573–1620), the Kangxi <foreign xml:lang="zh">康熙</foreign> (1662–1722), the
+                        Qianlong <foreign xml:lang="zh">乾隆</foreign> (1736–1795), the Xianfeng
+                            <foreign xml:lang="zh">咸豐</foreign> (1851–1861), and the Guangxu
+                            <foreign xml:lang="zh">光緒</foreign> (1875–1908) eras, as well as a
+                        modern edition of 1994. The version from the Xianfeng era has turned out to
+                        be the most detailed and well-researched and was much quoted by later
+                        writers. Its compiler, Chen Jixun <foreign xml:lang="zh">陳紀勛</foreign>
+                        (active 1850–1857) engraved a colophon on Mount Tai in 1857, which will be
+                        discussed in Shandong, volume 4. </p>
+                    <p>Place names in gazetteers are often difficult or impossible to associate with
+                        present-day locations, because, as on Mount Fenghuang, names have been
+                        changed. This is an interesting phenomenon in itself, which allows
+                        conclusions about dating and may reveal the attitudes of the people
+                        involved.</p>
+                    <p>During her work on early editions of gazetteers, Tsai Suey-Ling came across a
+                        so far unknown set of rubbings of engravings on Mount Ziyang. They had been
+                        misattributed to Mount Jian and all but escaped modern scholarship. As a
+                        result, an entirely new mountain has been added to our array of engraved
+                        mountains in Shandong.</p>
+                    <p>In our discussions of the sites we always include a section entitled
+                        “Research History.” Its purpose is to elucidate how the understanding of a
+                        site developed; how viewpoints and arguments changed over time; and how,
+                        today, our knowledge and our assumptions depend on and are prefigured by
+                        earlier scholars.</p>
+                    <p>In the present volume, Manuel Sassmann presents a particularly
+                        thought-provoking case, in his discussion of Mount Culai. The first comment
+                        on its inscriptions dates from 1192, long before any of the other engraved
+                        mountains attracted the attention of epigraphers. A local scholar, Nie Wen
+                            <foreign xml:lang="zh">聶鈫</foreign> (1711–1796), made remarkable
+                        contributions, thus preceding the prominent epigraphers at the end of the
+                        eighteenth century, such as Huang Yi <foreign xml:lang="zh">黄易</foreign>
+                        (1744–1802), Duan Songling <foreign xml:lang="zh">段松苓</foreign> (1745–1800),
+                        and Ruan Yuan. Unlike many other authors, Nie Wen went to the field himself,
+                        and he proudly points out the benefits of so doing. In a remarkable early
+                        example of stylistic analysis, he argued that, the calligraphy of the <hi rend="italic">Diamond Sutra</hi> on Mount Tai was the same as that by
+                        Wang Zichun on Mount Culai. Although modern scholarship no longer supports
+                        Nie Wen’s suggestion of Wang Zichun’s authorship of the <hi rend="italic">Diamond Sutra</hi> calligraphy, Nie’s method refuted an earlier,
+                        obviously wrong, attribution and established a sixth century date for the
+                            <hi rend="italic">Sutra</hi>.</p>
+                    <p>Another issue that pervades this volume is the identification and
+                        significance of various key Buddhist concepts. The quest for understanding
+                        the outlook and intention of the monks who engraved the sacred texts has to
+                        begin here, rather than in pursuit of elusive figures like Seng’an Daoyi.
+                        Yet this is not to deny that scholars who have focused on Seng’an Daoyi have
+                        not also contributed much valuable work on significance and content.</p>
+                    <p>Two groups of engraved texts are particularly conspicuous. One is made up of
+                        Buddha names; they appear on Mounts Jian, Fenghuang, Culai, and Tao. On the
+                        first three mountains, they include the Buddha King of Great Emptiness, the
+                        name engraved most frequently in Shandong—fifteen times!<note>For a list see
+                            the present volume, <ptr type="infrafootnote" target="occurence_Dakongwangfo"/>. For a discussion of its meaning
+                            see <ref type="biblio" target="Shandong_1">82–87</ref>.</note> As
+                        remarkable is the group of passages with 98 characters, expounding on the
+                        Perfection of Wisdom (<hi rend="italic">
+                            <foreign xml:lang="sa">prajñāpāramitā </foreign>
+                        </hi>
+                        <foreign xml:lang="zh">般若波羅蜜</foreign>). These occur about a dozen times in the Shandong
+                            mountains.<note>For a list see below, JS 6, p. <ptr type="infra" target="JS_6_intro_start JS_6_intro_end"/>.</note>
+                    </p>
+                    <p>With regard to Mounts Culai and Tao, Claudia Wenzel has pointed out the
+                        importance of concepts of cosmic space and time engendered by the Buddha
+                        names. She further puts forward the claim that the focal point of the
+                        Shandong engravings is the notion of the Perfection of Wisdom. This is
+                        associated with the realization of Buddhahood and akin to the knowledge of
+                        Emptiness. </p>
+                    <p>The topographical placement of these terms makes their interrelation visible.
+                        In particular, the layout on Mount Tao, where “Perfection of Wisdom” is
+                        engraved alongside two Buddha names, is striking visual evidence that the
+                        Perfection of Wisdom was equated with a Buddha and could be invoked as one.
+                        These observations have far reaching ramifications.</p>
+                    <p>Finally, there is the unfortunate issue of the ongoing destruction of texts.
+                        The engravings on four mountains in this volume have been completely
+                        destroyed. Inscriptions in the landscape have always been in danger. When
+                        the County Magistrate, Feng Yunyuan <foreign xml:lang="zh">馮雲鵷</foreign>
+                        (1779–1857), noted in the early 1820s that quarrying had impinged on the
+                        engravings at Mount Ziyang, he issued an order halting further
+                            activity.<note>See below, Mount Ziyang, Research History, p. <ptr type="infra" target="ZY_RH"/>.</note> Li Zuoxian <foreign xml:lang="zh">李佐賢</foreign> (1807–1876) visited Mount Jian in 1839 and
+                        saw that quarrying had obliterated some inscriptions.<note>
+                            <ref type="biblio" target="SQSW">14194a</ref>, referring to JS 14 and JS
+                            15.</note> In the early 1940s, Michihata <foreign xml:lang="ja">Ryōshū
+                            </foreign>
+                        <foreign xml:lang="zh">道端良秀</foreign> also not­ed damage done
+                        to one inscription there by quarrying,<note>Referring to JS 15. See below,
+                            Discussion.</note> but the bulk of the engravings was then still intact.
+                        The complete destruction took place in the 1960s, when the site was blown up
+                        and the rock used in the construction of the Xiwei reservoir (Xiwei shuiku
+                            <foreign xml:lang="zh">西葦水庫</foreign>).<note>See also p. <ptr type="infra" target="XiweiReservoir"/> in the present volume.</note>
+                        When contemporary research on the site began in earnest in 1990, all
+                        inscriptions had disappeared.<note>
+                            <ref type="biblio" target="Wang_A1990">1–34</ref>.</note> On Mount Shuiniu quarrying took place in the
+                        <!--Minguo period (1911–1949)-->the first half of the twentieth century, as
+                        testified by a photograph taken by Michihata. Today, machines have dug up so
+                        much of the surrounding area that a view from space looks like a view into
+                        hell (fig. <ptr target="SNS_google-earth.jpg"/>). In its midst, the original
+                        inscription, SNS 1, with the first character chipped off, is still in place,
+                        but the authorities responsible for the preservation of cultural monuments
+                        have not been able to convince the developers that these monuments must live
+                        in their original surroundings, like fish in water.</p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LYS_SurangamaSutra">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">靈岩寺刻經6號:《大佛頂如來密因修證了義諸菩薩萬行首楞嚴經》</title>
+                <title xml:lang="en">LYS 6: Sutra of the Heroic March</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">LYS_SurangamaSutra</idno>
+                        <idno type="EDEp">LYS_SurangamaSutra</idno>
+                        <idno type="jinshi">sutra-000232</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>LYS 6: Sutra of the Heroic March</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-siteoflingyanmonastery"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="LYS_6_Segmenteinteilung.tif">LYS 6; photographs taken in 2023</ref></bibl>
+                        <bibl><ref target="LYS_6_1-2_s.tif">LYS 6, section 1 and 2; photograph taken in 2023</ref></bibl>
+                        <bibl><ref target="LYS_6_3-4_s.tif">LYS 6, section 3 and 4; photograph taken in 2023</ref></bibl>
+                        <bibl><ref target="LYS_6_5-6_s.tif">LYS 6, section 5 and 6; photograph taken in 2023</ref></bibl>
+                        <bibl><ref target="LYS_6_7-8_s.tif">LYS 6, section 7 and 8; photograph taken in 2023</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:LYS_SurangamaSutra"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《大佛頂如來密因修證了義諸菩薩萬行首楞嚴經》The  Sutra of the Heroic March第一石板
+<lb n="01"/>一
+<lb n="02"/> 覺海性澄圓， 圓澄覺 
+<lb n="03"/> 元妙； 元明照生所， 所立照 
+<lb n="04"/> 性亡。 迷妄有虛空，依空 
+<lb n="05"/> 立世界。 想澄成國土， 知 
+<lb n="06"/> 覺乃眾生。 空生大覺中， 
+<lb n="07"/> 如海一漚發；有漏微塵 
+<lb n="08"/> 國， 皆從空所生。 漚滅空 
+<lb n="09"/> 本無， 況復諸三有？ 歸元 
+<lb n="10"/> 性無二，方便有多門。 聖 
+<lb n="11"/> 性無不通， 順逆皆方便； 
+<lb n="12"/> 初心入三昧， 遲速不同倫： 
+<lb n="13"/>色想結成塵， 精了不能 
+<lb n="14"/> 徹， 如何不明徹， 於是獲 
+<lb n="15"/> 圓通？ 音聲雜語言， 但 
+<lb n="16"/> 伊名句味， 一非含一切， 云何 
+<lb n="17"/> 獲圓通？ 香以合中知， 離則 
+<lb n="18"/> 元無有， 不恒其所覺， 云何
+<lb n="19"/> 獲圓通？ 味性非本然， 要以 
+<lb n="20"/> 味時有， 其覺不恒一， 云何獲 
+<lb n="21"/>圓通？ 觸以所觸明， 無所不 
+<lb n="22"/> 明觸， 合離性非定， 云何獲 
+<lb n="23"/> 圓通？ 法稱為內塵： 憑塵 
+<lb n="24"/> 必有所， 能所非遍涉， 云何 
+<lb n="25"/> 獲圓通？ 見性雖洞然， 明 
+<lb n="26"/> 前不明後，四維虧一半，云何 
+<lb n="27"/> 獲圓通？ 鼻息出入通， 現 
+<lb n="28"/> 前無交氣， 支離匪涉 
+<lb n="29"/> 入，云何獲圓通？ 舌非入無 
+<lb n="30"/> 端， 因味生覺了， 味亡了無 
+<lb n="31"/> 有， 云何獲圓通？ 身與所觸 
+<lb n="32"/> 同， 各非圓覺觀， 涯量不 
+<lb n="33"/> 冥會， 云何獲圓通？ 知根 
+<lb n="34"/> 雜亂思，湛了終無見， 想 
+<lb n="35"/> 念不可脫， 云何獲圓通？ 識 
+<lb n="36"/> 見雜三和， 詰本稱非相， 自 
+<lb n="37"/> 體先無定， 云何獲圓通？ 
+<lb n="38"/> 心聞洞十方， 生于大因力， 初 
+<lb n="39"/> 心不能入， 云何獲圓通？ 鼻 
+<lb n="40"/> 想本權機， 秖令攝心住， 
+<lb n="41"/> 住成心所住， 云何獲圓通？ 說 
+<lb n="42"/> 法弄音文，開悟先成者， 第二石板
+<lb n="01"/>二
+<lb n="02"/> 名句非無漏， 云何獲圓通？ 
+<lb n="03"/> 持犯但束身， 非身無所 
+<lb n="04"/> 束， 元非遍一切，云何獲圓 
+<lb n="05"/> 通？ 本宿因， 何關法分別， 
+<lb n="06"/> 念緣非離物， 云何獲圓通？ 
+<lb n="07"/> 若以地性觀， 堅礙非通達， 
+<lb n="08"/> 有為非聖性， 云何獲圓 
+<lb n="09"/> 通？ 若以水性觀， 想念非 
+<lb n="10"/> 真實， 如如非覺觀，云何獲 
+<lb n="11"/> 圓通？ 若以火性觀， 厭有 
+<lb n="12"/> 非真離， 非初心方便， 云何 
+<lb n="13"/> 獲圓通？若以風性觀， 動 
+<lb n="14"/> 寂非無對， 對非無上覺， 
+<lb n="15"/> 云何獲圓通？ 若以空性 
+<lb n="16"/> 觀。昏鈍先非覺， 無覺異 
+<lb n="17"/> 菩提， 云何獲圓通？ 若以 
+<lb n="18"/> 識性觀， 觀識非常住， 存心 
+<lb n="19"/> 乃虛妄， 云何獲圓通？ 諸 
+<lb n="20"/> 行是無常， 念性元生滅， 因 
+<lb n="21"/> 果今殊感， 云何獲圓通？ 我 
+<lb n="22"/> 今白世尊： 佛出娑婆界， 
+<lb n="23"/> 此方真教體， 清淨在音 
+<lb n="24"/> 聞； 欲取三摩提，實以聞中 
+<lb n="25"/> 入。 離苦得解脫， 良哉觀 
+<lb n="26"/> 世音！ 於恒沙劫中， 入微塵 
+<lb n="27"/> 佛國，得大自在力， 無畏施 
+<lb n="28"/> 眾生。 妙音、觀世音、 梵音、海 
+<lb n="29"/> 潮音， 救世悉安寧， 出世 
+<lb n="30"/> 獲常住。 我今啟如來， 如觀 
+<lb n="31"/> 音所說。 譬如人靜居， 十 
+<lb n="32"/> 方俱擊皷，十處一時聞， 此 
+<lb n="33"/> 則圓真實。 目非觀障外， 
+<lb n="34"/> 口、鼻亦復然。 身以合方知， 心 
+<lb n="35"/> 念紛無緒； 隔垣聽音響， 
+<lb n="36"/> 遐邇俱可聞； 五根所不齊， 
+<lb n="37"/> 是則通真實。 音聲性 
+<lb n="38"/> 動靜， 聞中為有無； 聲 
+<lb n="39"/> 號無聞， 非實聞無性。 聲 
+<lb n="40"/> 無既無滅， 聲有亦非生； 生第三石板
+<lb n="01"/>三
+<lb n="02"/> 滅二圓離， 是則常真實。 
+<lb n="03"/> 縱令在夢想， 不為不思 
+<lb n="04"/> 無， 覺觀出思惟，身心不 
+<lb n="05"/> 能及。 今此娑婆國， 聲論 
+<lb n="06"/> 得宣明， 眾生迷本聞， 循 
+<lb n="07"/> 聲故流轉。阿難縱強 
+<lb n="08"/> 記， 不免落邪思， 豈非隨 
+<lb n="09"/> 所淪， 旋流獲無妄？ 阿難 
+<lb n="10"/> 汝諦聽：我承佛威力， 宣 
+<lb n="11"/> 說金剛王、 如幻不思議、 佛 
+<lb n="12"/> 母真三昧。 汝聞微塵佛 
+<lb n="13"/>一切祕密門， 欲漏不先除， 
+<lb n="14"/> 畜聞成過誤。 將聞持 
+<lb n="15"/> 佛佛， 何不自聞聞？ 聞非 
+<lb n="16"/> 自然生， 因聲有名字。 旋 
+<lb n="17"/> 聞與聲脫， 能脫欲誰 
+<lb n="18"/> 名？ 一根既返源， 六根成 
+<lb n="19"/> 解脫。 見、聞如幻翳， 三界 
+<lb n="20"/> 若空花。 聞復翳根除， 
+<lb n="21"/> 塵銷覺圓淨； 淨極光
+<lb n="22"/> 通達， 寂照含虛空。 却 
+<lb n="23"/> 來觀世間， 猶如夢中 
+<lb n="24"/> 事。 摩登伽在夢，誰能 
+<lb n="25"/> 留汝形？ <supplied reason="lost">如</supplied>世巧幻師， 幻作諸 
+<lb n="26"/> 男女， 雖見諸根動，要以 
+<lb n="27"/> 一機抽。 息機歸寂然， 
+<lb n="28"/> 諸幻成無性。 六根亦如是， 
+<lb n="29"/> 元依一精明，分成六和 
+<lb n="30"/> 合， 一處成休復， 六用皆不 
+<lb n="31"/> 成。 塵垢應念銷， 成圓明 
+<lb n="32"/> 淨妙，餘塵尚諸學， 明極 
+<lb n="33"/> 即如來。 大眾及阿難！ 旋 
+<lb n="34"/> 汝倒聞機， 反聞聞自性， 
+<lb n="35"/>性成無上道， 圓通實如 
+<lb n="36"/> 是。 此是微塵佛， 一路涅 
+<lb n="37"/> 槃門。 過去諸如來， 斯門 
+<lb n="38"/> 已成就； 現在諸菩薩， 今 
+<lb n="39"/> 各入圓明； 未來修學人， 
+<lb n="40"/> 當依如是法。 我亦從中 
+<lb n="41"/> 證， 非唯觀世音。 誠如佛 
+<lb n="42"/> 世尊， 詢我諸方便， 以救 
+<lb n="43"/> 諸末劫，求出世間人。 成就第四石板
+<lb n="01"/>四
+<lb n="02"/> 涅槃心， 觀世音為<supplied reason="lost">最</supplied>。 自 
+<lb n="03"/> 餘諸方便， 皆是佛威神。
+<lb n="04"/> 即事捨塵勞， 非是長 
+<lb n="05"/> 修學， 淺深同說法。 頂禮 
+<lb n="06"/> 如來藏，無漏不思議， 願 
+<lb n="07"/> 加被未來， 於此門無惑。 
+<lb n="08"/> 方便易成就， 堪以教阿 
+<lb n="09"/> 難，及末劫沈淪， 但以此根 
+<lb n="10"/> 修， 圓通超餘者， 真實 
+<lb n="11"/> 心如是。」(CBETA 2024.R1, T19,no. 945, pp. 130a17-131b22)[1] 從【大】，依【宋】【元】【明】　[2]元【CB】【磧-CB】【宋】【元】【明】，無【大】(cf. Q13_p0470a05; T39n1799_p0910a20;X11n0268_p0484a02)　[＊7-1] 提【大】＊，地【元】＊　[1] 返【大】＊，反【元】＊　 卷6：「第六」 
+<lb n="12"/> 元符二年十二月十三 
+<lb n="13"/> 日莆陽蔡卞書，凝 
+<lb n="14"/> 寒筆凍，殊不能工也。 《大佛頂如來密因修證了義諸菩薩萬行首楞嚴經》卷3：「 
+<lb n="15"/>「 妙湛總持不動尊， 
+<lb n="16"/>首楞嚴王世希有！ 
+<lb n="17"/> 銷我億劫顛倒想， 不 
+<lb n="18"/> 歷僧祇獲法身。 願今 
+<lb n="19"/> 得果成寶王，還度如 
+<lb n="20"/> 是恒沙眾； 將此深心 
+<lb n="21"/> 奉塵剎， 是則名為 
+<lb n="22"/> 報佛恩。 伏請世尊
+<lb n="23"/> 為證明， 五濁惡世誓 
+<lb n="24"/> 先入， 如一眾生未成佛， 
+<lb n="25"/> 終不於此取泥洹。大雄 
+<lb n="26"/> 大力大慈悲！ 希 
+<lb n="27"/> 更審除微細惑； 令我 
+<lb n="28"/>蚤登無上覺， 於十方 
+<lb n="29"/> 界坐道場。 舜若 
+<lb n="30"/> 多性可銷亡， 爍迦囉心 
+<lb n="31"/>無動轉！ 」」(CBETA 2024.R1, T19, no. 945, p. 119b12-20)[7] 寶【大】，實【元】　[A4]銷【CB】，鎖【大】　[8] 囉【大】，羅【宋】【元】【明】　 第三 
+<lb n="32"/>建中靖國元年冬
+<lb n="33"/>十一月五日池陽慧日
+<lb n="34"/>院南軒續此偈。
+<lb n="35"/>崇寧元年十一月鄱陽齊迅施刻于
+<lb n="36"/>靈巖寺 
+<lb n="37"/>住持傳法淨照大師賜紫仁$$$立石，
+<lb n="38"/>匠人牛誠刊。明石九奏$$$$汪坦觀
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

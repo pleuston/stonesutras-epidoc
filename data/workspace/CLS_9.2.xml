@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="CLS_9.2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">光化寺“阿彌陀佛”刻銘</title>
+                <title xml:lang="en">Buddha Amitābha” on the Boulder at Guanghua Monastery</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>CLS（摩崖原石）</repository>
+                        <idno type="inventory">CLS_9.2</idno>
+                        <idno type="EDEp">CLS_9.2</idno>
+                        <idno type="jinshi">sutra-000011</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Buddha Amitābha” on the Boulder at Guanghua Monastery</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0570" n="武平元年" when-custom="天統:6" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">武平元年</origDate>
+                            <origPlace corresp="place-culaishan"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>Rubbing of CLS 9.1, 9.2 and 9.3. The Library of Beijing. Published in 8: 17.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Dailan_b"/><citedRange unit="page">4: 481</citedRange></bibl>
+                        <bibl><ref target="#Taishantuzhi"/><citedRange unit="page">5: 215</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Jinshicuibian"/><citedRange unit="page">1, 1: 598</citedRange></bibl>
+                        <bibl><ref target="#Qianyantangjinshiwenbawei"/><citedRange unit="page">1, 25: 18767–18768</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">1, 19: 14477–14478</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">2, 12:9071</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">1, 26: 19871</citedRange></bibl>
+                        <bibl><ref target="#Taishanzhi"/><citedRange unit="page">7: 365</citedRange></bibl>
+                        <bibl><ref target="#Taishandaoliji"/><citedRange unit="page">9: 67</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="">rubbing</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:CLS_9.2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><persName>阿弥陁佛</persName>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Buddha Amitābha</p>
+            </div>
+        </body>
+    </text>
+</TEI>

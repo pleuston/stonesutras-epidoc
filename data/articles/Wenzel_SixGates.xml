@@ -1,0 +1,510 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+    
+    <seriesStmt>
+        <!-- Titel und Kürzel des Bandes in @n -->
+        <title n="sichuan_volume2" xml:lang="en">Sichuan Volume 2</title>
+        <title n="sichuan_volume2" xml:lang="zh">四川省第二卷</title>
+        <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+        <biblScope unit="chapter" n="4"/>
+    </seriesStmt> <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>2012-11-29</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>file created</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Wenzel_SixGates">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">《佛說六門陀羅尼經》</head>
+                <head type="author">王平國  溫狄婭</head>
+                <p/><!--<div>
+                    <p>從標題來看，篇幅短小的《佛說六門陀羅尼經》（<hi rend="italic">
+                            <foreign xml:lang="sa">Ṣaṇmukhī-dhāraṇī</foreign>
+                        </hi>）<note>《大正藏》本無經名“佛說”二字。《六門陀羅尼經》T#1360, 21: 878a2－28。</note>宣揚借助咒語或陀羅尼求得保護和精進。由音譯的梵文音節構成的咒語是這部佛經的核心，經文就此作簡短敘述，標題中的“六門”指的是敘述文中列舉的六願。
+                    </p>
+                </div>
+                <div>
+                    <head>經文提要</head>
+                    <p>此經開篇照例交代佛陀說法的場所，這次是在淨居天，此為色界中的最高天。佛陀依空而住，向無數菩薩說法，指導如何普濟眾生。隨後以明確的願文形式闡說“六門”，
+                        供欲修成菩薩的信徒發願所用。六願包括從苦難中解脫，使眾生得幸福，覺悟和悔改自己的惡業，以及為度眾生而培植善根。
+                        有關儀軌的敘述文部分，置於陀羅尼咒符（<foreign xml:lang="sa">mantradhāraṇī</foreign>）之前，陀羅尼咒符是梵文音節的漢文音譯。在講授這些陀羅尼咒符之後，佛陀開示所有居士菩薩，即“清信善男子、善女人”，讓他們日夜誦讀此經各三遍，
+                        如依法而行，一切業障將消滅，可疾悟最高菩提。經文結尾肯定一切菩薩和天眾歡喜接受此經並奉行。</p>
+                    <p>一般而言，陀羅尼和語境密切相關，具有多重功能。
+                        <note>例如<ref type="biblio" target="Davidson2009">第117－118頁</ref>解釋的五種功能：陀羅尼是記憶的載體、是咒語聲音力量的載體、是蘊藏經文之處、是承載深層顯示結構的容器和有效舉行儀式的方法。</note>
+                        六門陀羅尼可以算是佛教修行之路的一個總結，以六願為大綱。在這裡，不能將梵文音節理解為幫助記憶的手段。<note>
+                            <ref type="biblio" target="Davidson2009">第107頁</ref>。</note>
+                        要想見證六門陀羅尼救世的效力，一天必須誦讀六次。佛陀向聽眾保證，倘若如法奉行，將證得最高覺悟。
+                        這部經要求信眾反覆念誦咒語，並大聲發六願，屬於帶有踐行性質的文本。</p>
+                </div>
+                <div>
+                    <head>起源與流傳</head>
+                    <p>簡短的《佛說六門陀羅尼經》以梵、藏、漢三種語言流傳於世。
+                        梵文原本由御牧克己根據七個已知寫本中的三本編輯而成。
+                        御牧採納印度佛經註疏者覺賢（<foreign xml:lang="en">Bodhibhadra</foreign>，10至11世紀）的意見，認為此經源自印度佛教思想中的經量部傳統。
+                        <note>御牧克己<ref type="biblio" target="Mimaki1977a">第970頁和972頁</ref>。</note>
+                        原始文本年代無考，但一定早於最著名的印度釋經家和長老世親（或名天親，<foreign xml:lang="en">Vasubandhu</foreign>，約320－400）撰寫該經第一篇論疏之時。
+                        <note>御牧克己<ref type="biblio" target="Mimaki1977b">第9頁</ref>。</note>
+                        保存於藏文《大藏經》和敦煌寫本中的藏文譯本，頗忠實於梵文原本。<note>有一些例外，其中藏文翻譯更接近漢文譯本，這表明可能當時還有另一個梵文本，今已佚失，
+                            見御牧克己<ref type="biblio" target="Mimaki1977a">第967頁</ref>。</note>
+                        撰寫於公元812年的一份藏文目錄已收錄該譯本。<note>御牧克己<ref type="biblio" target="Mimaki1977a">第968頁</ref>。</note>
+                    </p>
+                    <p>除刊刻於臥佛院<hi rend="bold">33</hi>號窟以外，該經的漢文本還三次見於房山雲居寺的石經版上，敦煌也有六個寫本。在這些文本證據中，房山8號窟的44號石版、
+                        <note>房山0050號。《房山石經》<ref type="biblio" target="FS_SJ2000">第2冊: 第407頁</ref>，左側拓片，右數第15－19行。</note>
+                        房山雲居寺南塔旁地穴中的1565號和1697號石版<note>房山0595號。《房山石經》<ref type="biblio" target="FS_SJ2000">第13冊: 第548b頁</ref>，右數第9行至549a頁右數第8行。刻鑿於1093－94年。</note>
+                        以及敦煌寫本中的S.609、S.4925和S.5503均註明譯者為玄奘（約 602－664）。房山8號窟中的138號石版
+                        <note>房山0060號。《房山石經》<ref type="biblio" target="FS_SJ2000">第2冊: 第429頁</ref>，左側拓片，石版下部隔開的部分。</note>
+                        以及保留了經文全文，編號為S.1513和P.2404的寫本並未說明譯者，
+                        <note>佛經殘文S.6317的正面僅保留了該經的背題，因而不清楚這個寫本是否提到了譯者。</note>
+                        臥佛院刻經也是如此。但一般認為譯者是玄奘。道宣（596－667）編撰於664年的《大唐內典錄》，<note>《大唐內典錄》T#2149, 55: 282b25。</note>把《六門陀羅尼經》列為玄奘奉詔於弘福寺翻譯的經文之一。</p>
+                    <p>《六門陀羅尼經》現存最早的本子是刊刻於房山8號窟石版上的兩篇經文和臥佛院的刻經。只有房山8號窟的44號石版上有明確紀年，石上有一通題記，將該經的刊刻時間定為長壽三年（694），
+                        <note>8號窟44號石版上的《六門陀羅尼經》後續刻一段向過去七佛、未來佛彌勒佛（“弥勒尊佛”）和八方佛祈禱的文字，因而涵蓋了宇宙的一切時空。其後是一小段帶有紀年的還願文。</note>
+                        138號石版上雖無紀年，但顯然刻於唐代，8號窟不乏類似的情況。</p>
+                    <ab>
+                        <abbr>王平國 溫狄婭</abbr>
+                    </ab>
+                </div>-->
+                <div>
+                    <p>如經名所示，篇幅短小的佛經《佛說六門陀羅尼經》（<hi rend="italic">
+                            <foreign xml:lang="sa">Ṣaṇmukhī-dhāraṇī</foreign>
+                        </hi>）<note>T#1360, 21: 878a2－28。《大正藏》本經名無“佛說”二字。</note>旨在傳播咒語或魔法（dhāraṇī 陀羅尼），以求得護佑和精進修行。其中的咒語由音譯梵文組成，是這部佛經的核心。咒語前後還有簡短敘述。經名中的“六門”指敘事文列舉的六願。
+                    </p>
+                </div>
+                <div>
+                    <head>提要</head>
+                    <p>該經開篇照例交代佛陀說法的場所，此次為色界中最高的淨居天。佛陀依空而住，向各菩薩衆說法，教導他們如何普濟衆生。隨後以明確的願文形式闡說“六門”，
+                        以供願成菩薩道的信徒持修。六願包括從苦難中解脫，使衆生得幸福，認識和懺悔自己的惡業，以及為度衆生而培植善根。
+                        此經的敘事文部分介紹了儀軌的表現形式，置於陀羅尼咒（<foreign xml:lang="sa">mantradhāraṇī</foreign>）之前，該咒是對靈驗的梵文音節的漢語音譯。傳授完此陀羅尼，佛陀開示所有居士菩薩，即“清信善男子、善女人”，須日夜各三次誦讀此經。如依法而行，即可消滅一切業障，證得最高覺悟。經文以“一切菩薩摩訶薩及諸天衆，聞佛所說，皆大歡喜，信受奉行”作結。</p>
+                    <p>一般而言，陀羅尼和現實情況密切相關，具有多重功能。
+                        <note>例如，<ref type="biblio" target="Davidson2009">第117－118頁</ref>論述了陀羅尼的五種功能：記憶的載體、真言聲音法力的載體、經文的載體、現實深層結構的載體，以及儀式中行之有效的手段。</note>
+                        此《六門陀羅尼》是對以“六願”為大綱的佛乘所做的精要總結。這裡不應將梵文音節理解為幫助記憶的手段。<note>
+                            <ref type="biblio" target="Davidson2009">第107頁</ref>。</note>
+                        試圖見證《六門陀羅尼》的救世功效，須每日誦讀。佛陀向聽衆保證，倘若如法奉行，將證得最高覺悟。
+                        這部經要求信衆反覆念誦咒語，並大聲發願。這使得此經不同於著重教義的佛經，為帶有踐行性質的文本。</p>
+                </div>
+                <div>
+                    <head>經本源流</head>
+                    <p>《佛說六門陀羅尼經》以梵、藏、漢三種語言傳世。梵文本有七個見於著錄的寫本，御牧克己根據其中三個本子編輯而成。御牧採納印度佛經註疏家覺賢（<foreign xml:lang="en">Bodhibhadra</foreign>，10至11世紀）的意見，認為此經源自印度佛教思想中的經量部傳統。<note>御牧克己<ref type="biblio" target="Mimaki1977a">第970頁和972頁</ref>。</note>
+                        此經祖本年代無考，著名的印度註疏家和瑜伽行派創始人世親（或名天親，<foreign xml:lang="en">Vasubandhu</foreign>，約320－400）曾為該經撰寫第一篇論疏，此經當在此之前面世。<note>御牧克己<ref type="biblio" target="Mimaki1977b">第9頁</ref>。</note>藏文《大藏經》和敦煌寫本所見藏文譯本，與現存梵文本頗為接近。<note>事實上，有的藏文譯本更接近漢文譯本。這些例外表明，當時可能存有另一個今已佚失的梵文本。
+                            見御牧克己<ref type="biblio" target="Mimaki1977a">第967頁</ref>。</note>此譯本見於812年撰寫的藏文目錄。<note>御牧克己<ref type="biblio" target="Mimaki1977a">第968頁</ref>。</note>
+                    </p>
+                    <p>該經的漢文本除刊刻於臥佛院<hi rend="bold">33</hi>號窟外，在房山雲居寺的石經版刊刻了三次，敦煌遺書存有六個抄本。在這些版本中，房山石經山8號窟經版<note>房山0050號。《房山石經》<ref type="biblio" target="FS_SJ2000">第2冊: 第407頁</ref>，左側拓片，右數第15－19行。</note>
+                        和房山雲居寺南塔旁地穴中分刻於兩塊經版上的本子，<note>房山0595號。《房山石經》<ref type="biblio" target="FS_SJ2000">第13冊: 第548b頁</ref>，右數第9行至549a頁右數第8行。刻於1093－1094年。</note>
+                        以及敦煌卷子S. 609、S. 4925和S. 5503均註明譯者為玄奘（約 602－664）。房山8號窟另一經版、<note>房山0060號。《房山石經》<ref type="biblio" target="FS_SJ2000">第2冊: 第429頁</ref>，左側拓片，石版下部隔開的部分。</note>敦煌卷子S. 1513和P. 2404存有經文全帙，未註明譯者。
+                        <note>第六個敦煌寫本S. 6317號為殘片，正面僅保留了該經卷末經名，因此該寫本是否提到譯者不得而知。</note>
+                        臥佛院刻經也無譯者署名。但是，普遍認可該經的譯者是玄奘。道宣（596－667）編撰於664年的《大唐內典錄》<note>《大唐內典錄》T#2149, 55: 282b25。</note>將《六門陀羅尼經》列為玄奘於弘福寺奉詔翻譯的經文之一。</p>
+                    <p>房山8號窟石版上的兩個經本和臥佛院所刻經本可以看作《六門陀羅尼經》現存最早的本子。其中只有房山8號窟經版有確切紀年。這條長壽三年（694）的題記確定了該經的刊刻時間。<note>此經版上的《六門陀羅尼經》後有過去七佛、未來佛彌勒佛（“弥勒尊佛”）和八方佛等佛名，因此，涵蓋整個宇宙。最後是帶有紀年的供養人題記。《房山石經》<ref type="biblio" target="FS_SJ2000">第2冊: 第407頁</ref>。</note>房山8號窟另一塊經版雖無紀年，但應當刻於唐代，窟內其他類似經版亦是如此。</p>
+                    <ab>
+                        <abbr>王平國  溫狄婭</abbr>
+                    </ab>
+                </div><!--<div>
+                    <head>翻譯和註疏</head>
+                    <p>漢文本《六門陀羅尼經》今見於《漢文大正藏》。（T#1360, 21: 878a2－28），該經文採用了《高麗藏》再雕本，即所謂的《高麗大藏經》本。<note>
+                            <ref type="biblio" target="Mimaki1977a">966</ref>頁。</note>
+                        梵文本由御牧克己譯成法文。<note>御牧克己<ref type="biblio" target="Mimaki1977b">第10－11頁</ref>。</note>
+                        下文是玄奘漢文譯本的第一個英文譯本，它在兩個方面與現在熟知的梵文本有顯著差異。
+                        <note>見下文英譯本的腳註，<ptr type="infrafootnote_zh" target="instance1"/>，以及<ptr type="infrafootnote_zh" target="instance2"/>。</note>
+                    </p>
+                    <p>《六門陀羅尼經》現存三種註疏。其中兩種印度經註僅保存於漢文譯本，見《大正藏》（T#1361, 21: 878b2－881b31）。
+                        一種是《六門陀羅尼經論》，被歸為世親（<foreign xml:lang="en">Vasubandhu</foreign>）所作，
+                        另一種是對此經論的註釋《六門陀羅尼經論廣釋》，作者智威（<foreign xml:lang="sa">*Jñānadatta</foreign>）於800年前後從克什米爾來到西藏。
+                        <note>關於智威的資料，見戴密微<ref type="biblio" target="Demieville1970">第54頁</ref>。</note>
+                        世親的經論譯者的名字已經佚失，但在智威的論疏中有一條書末題署，上面寫著“癸丑年十月上旬八日於沙州永康寺集譯訖故□之也”（T#1331, 21: 881b30）。
+                        <note>
+                            <ref type="biblio" target="Davidson2009">第140頁，註134</ref>將智威（<foreign xml:lang="sa">Jñānadatta</foreign>）
+                                完成註釋的時間斷定為653年，該年亦為癸丑年。看來他將書末題署提到的年份當作玄奘於645年譯成此經之後的下一個甲子的癸丑年。</note>-\->
+                                有人認為翻譯此經論廣釋的是精通漢藏雙語的僧侶法成（活動於833－859年），他亦以其藏文名<foreign xml:lang="en"> 'Gos Chos-grub</foreign>聞名，
+                        當時活躍於敦煌的永康寺和修多寺。<note>密微<ref type="biblio" target="Demieville1970">第55頁</ref>。</note>
+                        若果真如此，則智威所作的經論廣釋當譯於癸丑年，即833年。<note>
+                            <ref type="biblio" target="Davidson2009">第140頁，註134</ref>將智威（<foreign xml:lang="sa">*Jñānadatta</foreign>）
+                            完成註釋的時間斷定為653年，該年亦為癸丑年。由此看來，他將書末題署提到的年份當作玄奘於645年譯成此經之後的下一個甲子的癸丑年。戴密微（<foreign xml:lang="fr">Demiéville</foreign>）提到另一個敦煌寫本，即P.2794保留了法成的一個註解，該寫本有一條書末題署，可與《大正藏》版本和寫本P.2404上的記錄相比較，但他誤將833年寫作933年。見戴密微<ref type="biblio" target="Demieville1970">第55頁</ref>。</note>
+                        僧人法成的生平和著作僅通過敦煌寫本而為人所知，<note>上山大峻對法成做出了開創性的研究，他的兩篇文章發表於1967和1968年的《東方學報》，見上山大峻<ref type="biblio" target="Ueyama1967"/>和<ref type="biblio" target="Ueyama1968"/>。
+                            對這一研究的詳細綜述見戴密微<ref type="biblio" target="Demieville1970">第47－62頁</ref>。</note>
+                        他用中文對該經及其印度論疏作了註疏，名為《六門陀羅尼經論並廣釋開決記》。與法成的其他作品一樣，這些註疏僅見於鈔本，從未收入經藏。
+                        <note>P.2165正面、P.2256反面與P.2861反面，三者皆已由國際敦煌項目數字化處理（<foreign xml:lang="en">http://idp.bl.uk/</foreign>）。引人注目的是法成註疏的三個版本都寫於舊寫本的背面，這些寫本上皆有開元（713－741）年號。P.2256上寫的是開元二年（714），而P.2861上寫的是開元六年（718）。P.2165的一面上有開元四年（716）和開元十二年（724）兩則書末題署，這一面今天被稱作“背面”（<foreign xml:lang="en">verso</foreign>），因為法成的註釋位於“正面”（<foreign xml:lang="en">recto</foreign>）。在此例中，反面是較老的文本，而正面的則較新。不僅如此，在常用的參考書《敦煌遺書總目》中，P.2165這個條目錯誤地將法成注釋標題之下帶有年代的書末題署標作屬於正面（見<ref type="biblio" target="DH_yishuzongmu2000">第227頁</ref>），而實際上屬於背面。</note>
+                    </p>
+                </div>
+                <div>
+                    <head>
+                        <hi rend="bold">33</hi>號窟中的《六門陀羅尼經》</head>
+                    <p>
+                        <anchor xml:id="SSG_zh"/>《六門陀羅尼經》刊刻於<hi rend="bold">33</hi>號窟<foreign xml:lang="en">e</foreign>壁，共四行。
+                        它是<foreign xml:lang="en">e</foreign>壁的第二篇經文，緊接著右邊《灌頂經》卷十一（T#1331, 21: 495－536）的最後六行。
+                        在它左邊刻有《佛臨般涅槃略說教誡經》（T#389, 12: 1110c－1112b），共二十三行。除此之外，再無其他經文。
+                        壁面中央和左側的岩石潮溼，石質不佳，這很可能是沒有進一步刊刻的原因。</p>
+                    <p>在刻於該窟的佛經中，《六門陀羅尼經》因其踐行性而引人注目。它主要針對行菩薩道的居士，教導他們每天誦經，使其早日修成正果。
+                        刻於<foreign xml:lang="en">d</foreign>壁和<foreign xml:lang="en">e</foreign>壁的兩卷《灌頂經》，教導信眾如何使亡故的親人得到解脫，
+                        《六門陀羅尼經》則針對生者，提供簡單易行而又強有力的方法，幫助信徒增進修行。</p>
+                    <ab>
+                        <abbr>溫狄婭</abbr>
+                    </ab>
+                </div>-->
+                <div>
+                    <head>譯註</head><!--<p>漢文本《六門陀羅尼經》今見於印刷版《大藏經》。梵文本由御牧克己譯成法文。<note>御牧克己<ref type="biblio" target="Mimaki1977b">第10－11頁</ref>。</note>
+                        本卷首次提供玄奘漢文譯本的英文譯本，<note>見本卷第<ptr type="infra" target="sixGatestrans sixGatestransend"/>頁。</note>玄奘漢文譯本在兩個方面與現在熟知的梵文本有顯著差異。
+                        <note>見本卷英譯本的腳註，<ptr type="infrafootnote_zh" target="instance1"/>，以及<ptr type="infrafootnote_zh" target="instance2"/>。</note>
+                    </p>-->
+                    <p>漢文本《六門陀羅尼經》今見於刷印的《大藏經》。此本有兩處迥異於梵文本。
+                        <note>見本卷腳註，<ptr type="infrafootnote_zh" target="instance1"/>，以及<ptr type="infrafootnote_zh" target="instance2"/>。</note>
+                        梵文本已由御牧克己譯成法文，<note>御牧克己<ref type="biblio" target="Mimaki1977b">第10－11頁</ref>。</note>而玄奘譯漢文本至今未迻譯為西文。有鑒於此，本卷英譯如後。<note>見本卷第<ptr type="infra" target="sixGatestrans sixGatestransend"/>頁。</note>
+                    </p><!--<p>《六門陀羅尼經》現存三種註疏。其中兩種印度經註僅存漢文譯本，見於《大正藏》。<note>T#1361, 21: 878b2－881b31。《大正藏》的底本並未採用《高麗藏》再雕本，而是兩部敦煌寫本。《大正藏》的編者僅註明其為唐代寫本，一部取自斯坦因文庫，另一部取自伯希和文庫。</note>
+                        第一種是《六門陀羅尼經論》，被歸為世親（<foreign xml:lang="en">Vasubandhu</foreign>）所作。<note>T#1361, 21: 878b2－878c23</note>其中文譯者失佚。
+                        第二種是對此經論的註釋《六門陀羅尼經論廣釋》，<note>T#1361, 21: 878c23－881b29</note>其作者被認為是智威。<note>
+                            <ref type="biblio" target="Davidson2009">第140頁，註134</ref>將作者定為智威（？－680），他在志磐（1220－1275）的《佛祖統紀》中被視為天台宗的六祖，其傳記見《大正藏》T#2035, 49: 187b6－c28。這一不正確的身份判斷導致<foreign xml:lang="en">Davidson</foreign>假定在玄奘645年翻譯該經後，智威旋即於653年撰寫了上述註疏。其依據應為註疏題記中的“癸丑”紀年。</note>此《廣釋》中有一條卷末題署：“癸丑年十月上旬八日於沙州永康寺集譯訖故□之也。”<note>T#1361, 21: 881b30－31。</note></p>
+                            <p>這則題記可能出自精通漢藏雙語的僧侶法成（活動於約833－859年）。他亦以其藏文名字<foreign xml:lang="en"> 'Gos Chos-grub</foreign>著稱，活躍於敦煌的永康寺和修多寺。作為漢藏翻譯的法成於此生活，正值土蕃統治的後半葉。
+                        他的生平和著作僅通過敦煌寫本為人所知，<note>上山大峻的兩篇論文對法成做出了開創性的研究，見上山大峻<ref type="biblio" target="Ueyama1967"/>和<ref type="biblio" target="Ueyama1968"/>。
+                            這一研究的詳細綜述見戴密微<ref type="biblio" target="Demieville1970">第47－62頁</ref>。</note></p>
+                    <p>許多附有題記的寫本都可歸於法成之作。其中一部《大乘四法經》的輯註上確有他的名字，此本還附有一篇他所作的論疏，其題記措辭與《大正藏》收錄的《六門陀羅尼經論廣釋》題記非常相近：“癸丑年十月下旬九日於沙州永康寺集畢記。” <note>參見敦煌P.2794號寫本背面，由“國際敦煌項目”（<foreign xml:lang="en">http://idp.bl.uk/</foreign>）數字化。關於法成的《大乘四法經論及廣釋開決記》，參見戴密微<ref type="biblio" target="Demieville1970">第54－55頁</ref>。 </note>因此，這兩則題記中的癸丑年都被定為833年。</p>-->
+                    <p>《六門陀羅尼經》現存三種註本。
+                        其中兩種出自印度，第一種傳為世親<!-- （<foreign xml:lang="en">Vasubandhu</foreign>） -->所作。此書及其箋疏一併流存。這部箋疏的作者名為<foreign xml:lang="sa">*Jñānadatta</foreign>。第三種疏是由居住在敦煌的中國僧侶法成（活動於約833－859年）對兩部印度箋疏所做的註釋。</p>
+                    <p>兩種印度註疏的漢文本見《大正藏》。<note>T#1361, 21: 878b2－881b31。《大正藏》本的底本未採用《高麗藏》再雕本，而是兩種敦煌寫本。《大正藏》的編者僅註明其為唐代寫本，一部取自斯坦因藏品，另一部取自伯希和藏品。</note>
+                        第一種是《六門陀羅尼經論》，傳為世親<!-- （<foreign xml:lang="en">Vasubandhu</foreign>） -->所作。<note>T#1361, 21: 878b2－878c23。</note>《經論》的漢文譯者失佚名。
+                        此經註的箋疏名為《六門陀羅尼經論廣釋》，<note>T#1361, 21: 878c23－881b29。</note>作者傳為智威。<note>
+                            <ref type="biblio" target="Davidson2009">第140頁，註134，和第144頁</ref>將作者歸為智威（？－680），志磐（1220－1275）《佛祖統紀》尊為天台宗的六祖，其傳記見《大正藏》T#2035, 49: 187b6－c28。這一誤斷導致<foreign xml:lang="en">Davidson</foreign>氏假定在玄奘645年翻譯該經後，智威旋即於653年撰寫了上述註疏。他的依據應為註疏題記中的“癸丑”紀年。</note>
+                    </p>
+                    <p>《廣釋》卷末題記：“癸丑年十月上旬八日於沙州永康寺集譯訖，故□之也。”<note>T#1361, 21: 881b30－31。</note>這則題記可能出自法成。這位精通漢藏雙語的僧侶曾活躍於敦煌的永康寺和修多寺。他的藏文名字為<foreign xml:lang="en"> 'Gos Chos-grub</foreign>。吐蕃統治敦煌的後半期，法成以翻譯的身份在此供職。</p>
+                    <p>他的生平和著作僅見於敦煌寫本<note>上山大峻的兩篇論文對法成做出了開創性的研究，見上山大峻<ref type="biblio" target="Ueyama1967"/>和<ref type="biblio" target="Ueyama1968"/>。
+                        這一研究的詳細綜述見戴密微<ref type="biblio" target="Demieville1970">第47－62頁</ref>。</note>許多附有題記的寫本都可歸於法成名下。其中一部《大乘四法經》的經註上確有他的名字，此本還附有一篇他為傳疏所作的註釋，其題記措辭與《大正藏》收錄的《六門陀羅尼經論廣釋》題記非常相近：“癸丑年十月下旬九日於沙州永康寺集畢記。” <note>見敦煌寫本P. 2794背面，其圖像見數據庫“國際敦煌項目”（<foreign xml:lang="en">http://idp.bl.uk/</foreign>）。關於法成的《大乘四法經論及廣釋開決記》，見戴密微<ref type="biblio" target="Demieville1970">第54－55頁</ref>。 </note>因此，這兩則題記中的癸丑年皆為833年。</p>
+                    <p>《六門陀羅尼經論廣釋》卷末題記還提到“集譯訖”，這表明法成在從藏文譯成漢文時，纂集了世親和智威的註疏。就此而言，智威應是一個藏名的漢譯，該藏名則由梵文轉譯。此經的箋疏藏文寫本署作者名為<foreign xml:lang="en">Ye shes byin</foreign>，這個名字可復原成梵文<foreign xml:lang="sa">*Jñānadatta</foreign>。 <note>戴密微<ref type="biblio" target="Demieville1970">第55頁</ref>，記錄這部藏文箋疏收藏於倫敦印度事務部圖書館（<foreign xml:lang="en">India Office Library</foreign>　#430），其作者為<foreign xml:lang="sa">Yajñadatta</foreign>。近期出版的藏文敦煌寫本目錄將此本編碼錄作IOL TIB J 430，並將註疏者的梵文名字復原為<foreign xml:lang="sa">*Jñānadatta</foreign>，見<ref type="biblio" target="Dalton_vanSchaik2006">第174頁</ref>。感謝歐銳恩（<foreign xml:lang="en">Ryan R. Overbey</foreign>）襄助確定智威身份。</note>
+                    </p>
+                    <p><!--在完成翻譯世親和智威的經注之後，法成-->法成翻譯完成世親和智威的註疏以後，又將自己為之所做的漢文註釋編入集註中，並名之為《六門陀羅尼經論並廣釋開決記》。與法成其他作品一樣，這些註釋僅見於寫本，而從未收入刷印的《大藏經》中。
+                        <note>敦煌寫本P. 2165正面、P. 2256背面與P. 2861背面，其圖像見數據庫“國際敦煌項目”（<foreign xml:lang="en">http://idp.bl.uk/</foreign>）。法成為之作註的三個版本都抄錄於舊寫本的背面，這些寫本皆有開元（713－741）年號。P. 2256寫本為開元二年（714），P. 2861號寫本為開元六年（718）。P. 2165號寫本有開元四年（716）和開元十二年（724）兩則題記，位於所謂的“背面”（<foreign xml:lang="en">verso</foreign>），而法成的經註則位於“正面”（<foreign xml:lang="en">recto</foreign>）。在此例中，背面是較老的文本，正面的則較新。此外，常用的參考書《敦煌遺書總目》P. 2165條將這兩則紀年題記的位置紀錄成在法成經註標題之後，位於正面（見<ref type="biblio" target="DH_yishuzongmu2000">第227頁</ref>），它們實則在背面。</note>
+                    </p>
+                </div>
+                <div>
+                    <head>
+                        見於<hi rend="bold">33</hi>號窟的《六門陀羅尼經》</head>
+                    <p>
+                        <anchor xml:id="SSG_zh"/>《六門陀羅尼經》刊刻於<hi rend="bold">33</hi>號窟<foreign xml:lang="en">e</foreign>壁，共四行，是<foreign xml:lang="en">e</foreign>壁的第二篇經文，緊接在右邊六行《佛說灌頂隨願往生十方淨土經》之後；其左邊刻有《佛臨般涅槃略說教誡經》，凡二十三行。除此之外，該壁再無其他經文。
+                        此壁中央和左側的岩石潮溼，且石質不佳，這很可能導致無法繼續刊刻。</p>
+                    <p>在刻於該窟的諸佛經中，《六門陀羅尼經》因其踐行性而引人注目。此經主要針對行菩薩道的居士，教導他們每天誦經，以早日修成正果。</p>
+                    <p>刻在<foreign xml:lang="en">d</foreign>壁和<foreign xml:lang="en">e</foreign>壁的兩卷《灌頂經》教導信衆如何使亡故的親人得到解脫的需求，
+                        《六門陀羅尼經》則不然，而是針對生者，提供簡單而有效的方法，助其修行。</p>
+                    <ab>
+                        <abbr>溫狄婭</abbr>
+                    </ab>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The <title>
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates Spoken by the Buddha</hi>
+                    </title>
+                </head>
+                <head type="author">Manuel Sassmann and Claudia Wenzel</head>
+                <p>The very short <hi rend="italic">
+                        <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates Spoken by the Buddha</hi> (<hi rend="italic">
+                        <foreign xml:lang="sa">Ṣaṇmukhī-dhāraṇī</foreign>
+                    </hi>, <hi rend="italic">Fo shuo liumen tuoluoni jing</hi>
+                    <foreign xml:lang="zh">佛說六門陀羅尼經</foreign>)<note>T#1360, 21: 878a2–28. The title of the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> edition lacks the first two characters,
+                        “Spoken by the Buddha” (<hi rend="italic">fo shuo </hi>
+                        <foreign xml:lang="zh">佛說</foreign>).</note> belongs, as indicated by its title, to the category of sutras propagating
+                   a spell or a magic formula (<hi rend="italic">
+                        <foreign xml:lang="sa">dhāraṇī</foreign>
+                    </hi>, <hi rend="italic">tuoluoni </hi>
+                    <foreign xml:lang="zh">陀羅尼</foreign>) for protection
+                    and smooth advancement on the Buddhist way.
+                    Such a spell, composed of transliterated Sanskrit syllables, forms the sutra’s core. A short narrative is constructed around it.
+                    The Six Gates in the title refer to six vows (<hi rend="italic">
+                        <foreign xml:lang="sa">praṇidhāna</foreign>
+                    </hi>, <hi rend="italic">yuan </hi>
+                    <foreign xml:lang="zh">願</foreign>) that are listed in the main part of the narrative text. 
+                </p>
+                <div>
+                    <head>Outline of the Sutra</head>
+                    <p>The sutra opens, as usual, with the setting of the Buddha’s teaching, in this case
+                        in the Heaven of the Pure Abode (Jingjutian <foreign xml:lang="zh">淨居天</foreign>),
+                        the highest heaven in the World of Form (<hi rend="italic">sejie </hi>
+                        <foreign xml:lang="zh">色界</foreign>). Hovering in mid-air, the
+                        Buddha preaches to countless bodhisattvas, revealing to them how to benefit
+                        living beings. Then he expounds the Six Gates, which are explicitly formulated
+                        as vows to be taken by people who aspire to become bodhisattvas. These include the wish for
+                        relief from suffering and for granting well-being to all creatures, as well as realization and repentance 
+                         of one’s own bad deeds, and the cultivation of good roots for the
+                        sake of the liberation of all beings. This prose part of the sutra, which gives instructions for ritual performances,
+                        precedes the actual <hi rend="italic">
+                            <foreign xml:lang="sa">mantra­dhāraṇī</foreign>
+                        </hi>, a Chinese transliteration of efficacious Sanskrit syllables. After
+                        having taught this <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>, the Buddha instructs all lay bodhisattvas,
+                        “good men and good women of pure faith,” to recite the sutra three times during
+                        the day and three times during the night. As a result, all karmic obstacles will be
+                        eliminated and perfect awakening can be attained quickly.
+                        The sutra closes with the affirmation that all bodhisattvas and heavenly beings
+                        joyously accept and practice it.</p>
+                    <p>In general, 
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇīs</foreign>
+                        </hi> are regarded as context-sensitive, performing manifold functions.<note>See, for example, the five functions
+                            explained by <ref type="biblio" target="Davidson2009">117–118</ref>: <hi rend="italic">
+                                <foreign xml:lang="sa">Dhāraṇīs</foreign>
+                            </hi> as vehicles for memory, as vehicles for the
+                            sonic power of mantras, as store of scriptures, as container of the deep
+                            structure of reality, and as ritually efficacious means.</note> The <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> of the Six Gates, in particular, may be understood as a
+                        summary of the Buddhist path, outlined in the six prose vows. In this case, it is
+                        not possible to understand the Sanskrit syllables as a mnemonic aide.<note>
+                            <ref type="biblio" target="Davidson2009">107</ref>.</note> To unfold the soteriological efficacy of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> of the Six Gates, daily recitations are needed, and the Buddha assures his
+                        listeners that they will attain perfect awakening if they practice
+                        accordingly. The call for repeated recitation of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>, as well as the taking of the six vows,
+                    which implies speaking them out loud, classify the sutra as a performative text, in contrast to sutras with a focus on doctrine.</p>
+                </div>
+                <div>
+                    <head>Origin and Transmission</head>
+                    <p>The text of the <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates</hi> was transmitted in three languages, Sanskrit, Tibetan, and Chinese. The
+                    Sanskrit version has been edited by Mimaki Katsumi <foreign xml:lang="zh">御牧克己</foreign> on the basis of three out of seven known manuscripts.
+                        Following the Indian commentator Bodhibhadra (Jue­xian <foreign xml:lang="zh">覺賢</foreign>, 10th–11th century), Mimaki believes that the
+                    sutra has its origins in the <foreign xml:lang="sa">Sautrāntika</foreign>
+                    tradition of Indian Buddhist thought.<note>
+                            <ref type="biblio" target="Mimaki1977a">970 and 972</ref>.</note> The dating
+                    of the original text is still open, but it must have been in existence before the renowned Indian commentator and patriarch, Vasubandhu
+                    (Tianqin <foreign xml:lang="zh">天親</foreign> or Shiqin <foreign xml:lang="zh">世親</foreign>, ca. 320–400), wrote a first commentary on the text.<note>
+                            <ref type="biblio" target="Mimaki1977b">9</ref>.
+                        </note> The Tibetan translation, which is preserved in the Tibetan canon as well
+                    as in manuscripts from Dunhuang <foreign xml:lang="zh">敦煌</foreign>, follows the extant Sanskrit version closely.<note>Some
+                        exceptions—where the Tibetan translation is closer to the
+                        Chinese translation—suggest that there was probably another Sanskrit
+                        version which is no longer extant; see <ref type="biblio" target="Mimaki1977a">967</ref>.</note>
+                        It was already listed in a Tibetan catalog
+                    composed in 812.<note>
+                            <ref type="biblio" target="Mimaki1977a">968</ref>.</note>
+                    </p>
+                    <p>Apart from the version carved in cave <hi rend="bold">33</hi> at the Grove of the Reclining Buddha, the Chinese text is
+                    engraved three times on the stone slabs of the lithic canon at Cloud Dwelling Monastery
+                       (Yunju Si <foreign xml:lang="zh"> 雲居寺</foreign>) in Fangshan <foreign xml:lang="zh">房山</foreign>,
+                            and preserved in six manuscripts from Dunhuang.
+                            Among these textual witnesses, the recension on another slab from cave 8 at Fangshan,<note>Fangshan no. 0050.
+                            <ref type="biblio" target="FS_SJ2000">2: 407</ref> left rubbing,
+                                columns 15–19 from the right.</note> the recension spread over two slabs from the pit
+                        close to the southern pagoda in the monastery at Fangshan,<note>Fangshan no. 0595.
+                            <ref type="biblio" target="FS_SJ2000">13: 548b</ref>, column 9 from the
+                            right to 549a, column 8 from the right. Carved in 1093–94.</note> as well as
+                       the manuscripts S. 609, S. 4925 and S. 5503 from Dunhuang, name Xuanzang <foreign xml:lang="zh">玄奘
+                       </foreign>(ca. 602–664) as translator. The recension on a slab from cave 8 at Fangshan,<note>Fangshan no. 0060.
+                            <ref type="biblio" target="FS_SJ2000">2: 429</ref> left rubbing,
+                        separate section on the lower part of the slab.</note> as well as the manuscripts
+                    S. 1513 and Pelliot chinois 2404, which preserve the text in its entirety, do
+                    not give the name of a translator.<note>The fragment S. 6317 recto preserves only
+                        the sutra’s end title; therefore it is not known whether this manuscript
+                        mentioned a translator.</note> Neither does
+                    the text at the Grove of the Reclining Buddha. However, it is generally accepted that Xuanzang was the translator. The <title>
+                            <hi rend="italic">Records of the Inner Canon (Buddhist Works) of the Great Tang</hi> (<hi rend="italic">Da Tang nei­dian lu</hi>
+                            <foreign xml:lang="zh">大唐內典錄</foreign>
+                        </title>, T#2149, 55: 282b25), compiled by Daoxuan <foreign xml:lang="zh">道宣</foreign> (596–667) in 664, lists the <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates</hi>
+                        </title> among the works translated, at imperial command, by Xuanzang’s bureau at
+                    Hongfu Monastery <foreign xml:lang="zh">弘福寺</foreign>.</p>
+                    <p>Together with the two texts carved on stone slabs in cave 8 at Fangshan, the
+                    version in the Grove of the Reclining Buddha can be counted as among the earliest surviving copies of the <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates</hi>
+                        </title>. A precise date is only provided for one of the slabs from cave 8. It carries a colophon dating the carving of the sutra
+                    to the third year of the <hi rend="italic">changshou</hi> era <foreign xml:lang="zh">長壽三年</foreign>
+                    (694).<note>The <title>
+                                <hi rend="italic">
+                                    <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates</hi>
+                            </title> on this slab is followed by an invocation of the seven
+                        Buddhas of the past and the future Buddha Maitreya (as “Buddha Honored Maitreya”, Mile zun fo <foreign xml:lang="zh">弥勒尊佛</foreign>), and the Buddhas of the
+                        eight directions, thus covering all cosmic time and space. Then
+                        follows a short votive inscription with the date. <ref type="biblio" target="FS_SJ2000">2: 407</ref>.</note> The second slab from cave 8 is
+                    undated, but was certainly carved during the Tang
+                    dynasty, like similar slabs in this cave.
+                    </p>
+                    <ab>
+                        <abbr>MS, CW</abbr>
+                    </ab>
+                </div><?pb?>
+                <div>
+                    <head>Translations and Commentaries</head>
+                    <p>Today, the Chinese <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates</hi>
+                        </title> is found in the printed Buddhist Canon. In two instances, it differs significantly from the Sanskrit edition
+                        of the text.<note>See below, <ptr type="infrafootnote" target="instance1"/> and <ptr type="infrafootnote" target="instance2"/>.</note>
+                        
+                        
+                        While the Sanskrit text has been translated into French by Mimaki,<note>
+                            <ref type="biblio" target="Mimaki1977b">10–11</ref>.</note> Xuanzang’s Chinese version was so far never translated into any Western
+                        language. For this reason, an English translation is provided below.<note>See pp. <ptr type="infra" target="sixGatestrans sixGatestransend"/>.</note>
+                    </p>
+                    <p>Three commentaries on the <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates</hi>
+                        </title> are known. 
+                        These include two Indian commentaries, of which the first is attributed to Vasubandhu. It was transmitted along with a sub-commentary by a
+                        certain <foreign xml:lang="sa">*Jñānadatta</foreign>. The third commentary is a sub-sub-commentary to both Indian works by a Chinese monk
+                        from Dunhuang, Facheng <foreign xml:lang="zh">法成</foreign> (fl. 833–859).</p>
+                    <p>The Chinese translations of both Indian commentaries are found under the same number in the modern <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> edition
+                        at T#1361, 21: 878b2–881b31.<note>The source of the Chinese text of T#1361 is not
+                            a wood-block canon (like the Second Goryeo blocks), but two Dunhuang manuscripts, of which the
+                            <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi> edition only says that both are from the Tang
+                            dynasty, and that one is kept in the Stein collection, and one in the Pelliot collection.</note>
+                        The title of the first work attributed to Vasubandhu is <title>
+                            <hi rend="italic">Treatise on the                            
+                                <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates</hi> (<hi rend="italic">
+                                <foreign xml:lang="sa">Ṣaṇmukhī-dhāraṇī-vyākhyāna</foreign>
+                            </hi>, <hi rend="italic">Liumen tuoluoni jing lun </hi>
+                            <foreign xml:lang="zh">六門陀羅尼經論</foreign>
+                        </title>).<note>T#1361, 21: 878b2–878c23.</note> It is not known who translated this <hi rend="italic">Treatise</hi> into Chinese.
+                        Its sub-commentary is entitled <title>
+                            <hi rend="italic">Extensive Explanations to the Treatise on the <foreign xml:lang="sa">Dhāraṇī</foreign>
+                            Sutra of the Six Gates</hi> (<hi rend="italic">
+                                <foreign xml:lang="sa">Ṣaṇmukhī-dhāraṇī-vyākhyāna-tīkā</foreign>
+                            </hi>, <hi rend="italic">Liumen tuoluoni jing lun
+                            guangshi </hi>
+                            <foreign xml:lang="zh">六門陀羅尼經論廣釋</foreign>
+                        </title>).<note>T#1361, 21: 878c24–881b29.</note> It was written by a certain 
+                        Zhiwei<foreign xml:lang="zh">智威</foreign>.<note>
+                            <ref type="biblio" target="Davidson2009">140, note 134, and 144</ref>,
+                            identifies this person as Zhiwei<foreign xml:lang="zh">智威</foreign> (?–680), who was inaugurated as sixth
+                            patriarch of the Tiantai school in the <title>
+                                <hi rend="italic">Chronicle of the Buddha
+                            and the Patriarchs</hi>
+                            </title> (<hi rend="italic">Fo zu tong ji</hi>
+                            <foreign xml:lang="zh">佛祖統紀</foreign>) by Zhipan <foreign xml:lang="zh">志磐</foreign> (1220–1275),
+                            and whose biography is found at T#2035, 49:187b6–c28. This incorrect identification leads Davidson to assume that
+                            Zhiwei wrote the above sub-commentary in the year 653,
+                            soon after Xuanzang had translated the sutra in 645. He must have come to this conclusion
+                            because the date of the colophon to the sub-commentary does not mention any reign era,
+                            but gives only the characters <hi rend="italic">guichou</hi>
+                            <foreign xml:lang="zh">癸丑</foreign> for the 60-year cycle, and 653 was a <hi rend="italic">guichou</hi> year.</note>
+                    </p>
+                    <p>A colophon is appended to the sub-commentary, reading: “Compiled on [the occasion of] the
+                        completion of the translation on the eight day of the
+                        tenth month of the <hi rend="italic">guichou</hi> year, at Yongkang Monastery at Sha­zhou.”<note>T#1361, 21: 881b30–31:
+                        “<foreign xml:lang="zh">癸丑年十月上旬八日於沙州永康寺集譯訖故□之也</foreign>”.</note>
+                    This colophon can be assigned to Facheng, a bilingual monk active in Yongkang Monastery <foreign xml:lang="zh">永康寺</foreign> and
+                    Xiuduo Monastery <foreign xml:lang="zh">修多寺</foreign> in Dunhuang. His
+                        Tibetan name was 'Gos Chos-grub, and
+                   he served as a translator 
+                        during the second half of the Tibetan rule over Dunhuang.
+                    </p>
+                    <p>Facheng’s life and works are only known from the manuscripts found in Dunhuang;<note>The groundbreaking research
+                        on Facheng was done by Ueyama Daishun <foreign xml:lang="zh">上山大峻</foreign>
+                        in two articles, <ref type="biblio" target="Ueyama1967"/> and <ref type="biblio" target="Ueyama1968"/>.
+                        Detailed summary of this research in <ref type="biblio" target="Demieville1970">47–62</ref>.</note> many manuscripts with colophons can be attributed to him.
+                        One of the works that actually carries his name, a compilation of commentaries on the 
+                        <title>
+                            <hi rend="italic">Mahayana Sutra of the Four Dharmas</hi>
+                        </title> (<hi rend="italic">Dasheng sifa jing </hi>
+                        <foreign xml:lang="zh">大乘四法經</foreign>)
+                        with an additional sub-sub-commentary by himself, has a colophon that is very close to the one at the end of T#1361. It reads:
+                        “Written on [the occasion of] the completion of the compilation on the twenty-ninth day of the
+                        tenth month of the <hi rend="italic">guichou</hi> year at Yongkang Monastery at Sha­zhou.”<note>
+                            “<foreign xml:lang="zh">癸丑年十月下旬九日於沙州永康寺集畢記</foreign>”; see Pelliot chinois 2794 verso, digitised by the International Dunhuang Project (http://idp.bl.uk/). On Facheng’s <hi rend="italic">Notes for Opening and Dividing the Treatise and the Extensive Explanations
+                                on the Mahayana Sutra of the Four Dharmas</hi> (<hi rend="italic">Dasheng sifa jing lun ji guangshi kaijue ji </hi>
+                            <foreign xml:lang="zh">大乘四法經論及廣釋開決記</foreign>) see
+                            <ref type="biblio" target="Demieville1970">54–55</ref>.</note> The dating to the <hi rend="italic">guichou</hi> year in both colophons thus corresponds 
+                        to the year 833.</p>
+                    <p>The colophon following the sub-commentary to the
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates</hi>
+                        further indicates a “compilation on [the occasion of] the
+                        completion of the translation”. That means that Facheng compiled the commentaries by Vasubandhu
+                        and Zhiwei at the time when he translated them from the Tibetan into Chinese. In this respect, the name
+                        <hi rend="nh">Zhiwei</hi> must be a sinicization of a Tibetan name, which was in turn a translation from the Sanskrit.
+                        The Tibetan manuscript of the sub-commentary gives Ye shes byin as the name of its author; this name can be
+                        reconstructed in Sanskrit as <foreign xml:lang="sa">*Jñānadatta</foreign>.<note>
+                            <ref type="biblio" target="Demieville1970">55</ref>
+                            notes the Tibetan manuscript of this sub-commentary in the India Office Library #430, and transcribes the name of its author as
+                            <foreign xml:lang="sa">Yajñadatta</foreign>.
+                            The recently published catalog of Tibetan manuscripts from Dunhuang lists this work as
+                            IOL TIB J 430, and reconstructs the Sanskrit name of the commentator as <foreign xml:lang="sa">*Jñānadatta</foreign>, see <ref type="biblio" target="Dalton_vanSchaik2006">174</ref>. 
+                            I thank Ryan R. Overbey for his help in clarifying the question of the identity of Zhiwei.</note>
+                    </p>
+                    <p>After he had finished his translation work on the commentaries by Vasubandhu and <foreign xml:lang="sa">*Jñānadatta</foreign>, Facheng then compiled
+                        his collected notes into his own Chinese sub-sub-commentary, entitled <title>
+                            <hi rend="italic">Notes for Opening and Dividing the Treatise and the Extensive Explanations
+                             on the <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates</hi> (<hi rend="italic">Liumen tuoluoni jing lun guangshi kaijue ji</hi>
+                            <foreign xml:lang="zh">六門陀羅尼經論並廣釋開決記</foreign>
+                        </title>). Like all of his works, these <hi rend="italic">Notes</hi>
+                        are only preserved in manuscripts and never found their way into the printed canon.<note>Pelliot chinois
+                        2165 recto, Pelliot chinois 2256 verso, Pelliot chinois 2861 verso, have all been
+                        digitised by the International Dunhuang Project (http://idp.bl.uk/). These three versions of the Facheng commentary were all written
+                        on the reverse sides of older manuscripts carrying dates from the
+                        <hi rend="italic">kaiyuan</hi> era (713–41). In the case of Pelliot chinois 2256, this is the second year of the <hi rend="italic">kaiyuan</hi>
+                        era (714), and for Pelliot chinois 2861 the sixth year of the <hi rend="italic">kaiyuan</hi> era (718). Pelliot chinois 2165
+                        carries two colophons from the fourth (716) and twelfth year of the <hi rend="italic">kaiyuan</hi>
+                            era (724), respectively, on what is named today the “verso” side, while the
+                        Facheng commentary is located on the “recto” side. In this case, the verso
+                        is the older text, while the recto is more recent. Moreover, the entry on Pelliot chinois
+                        2165, in the much used reference work <ref type="biblio" target="DH_yishuzongmu2000">227</ref>, mistakenly reproduces the
+                        colophons with dates beneath the title of Facheng’s commentary for the
+                        recto, while they actually belong to the verso.</note>
+                    </p>
+                </div>
+                <div>
+                    <head>The Sutra in Cave <hi rend="bold">33</hi>
+                    </head>
+                    <p>
+                        <anchor xml:id="SSG"/>The <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates</hi>
+                        </title> was carved in four
+                            columns on wall e of cave <hi rend="bold">33</hi>. It
+                            is the second text on this wall, immediately following the last six
+                            columns of the <title>
+                            <hi rend="italic">Consecration Sutra Spoken by the Buddha
+                                    Concerning Rebirth in the Pure Lands of the Ten Directions
+                                    According to One’s Wish</hi> (<hi rend="italic">Fo shuo
+                                        guanding suiyuan wangsheng shifang jingtu jing</hi>
+                            <foreign xml:lang="zh">佛說灌頂隨願往生十方淨土經</foreign>
+                        </title>) to its right. To its left, the <hi rend="italic">Sutra of the Deathbed Injunction Briefly Spoken by the Buddha on the Point of
+                                <foreign xml:lang="sa">Parinirvāṇa</foreign>
+                        </hi>
+                        (<hi rend="italic">Fo lin boniepan lüeshuo yijiao jing </hi>
+                        <foreign xml:lang="zh">佛臨般涅槃略說遺教經</foreign>)
+                        was carved in 23 columns. No more texts were carved on this wall e; the poor quality of the damp
+                            rock in the central and left part of the wall probably inhibited any further carving.</p>
+                    <p>Among the sutras carved in this cave, the <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates</hi>
+                        </title> stands out because of its performative quality. It addresses in particular lay
+                    followers of the bodhisattva path, teaching them a recitation practice for every-day life
+                    to enable them speedily to attain their religious goals.</p>
+                    <p>Whereas the two
+                    scrolls of the <title>
+                            <hi rend="italic">Consecration Sutra</hi>
+                        </title> carved on walls d and e taught lay people how to provide for the soteriological
+                    needs of their deceased relatives, the <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates</hi>
+                        </title> was carved for the benefit of the living, offering an easy but powerful method to take
+                    care of one’s own spiritual advancement.</p>
+                    <ab>
+                        <abbr>CW</abbr>
+                    </ab>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

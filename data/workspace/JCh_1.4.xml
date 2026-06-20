@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JCh_1.4">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">般若波羅蜜多心經</title>
+                <title xml:lang="en">Heart of the Perfection of Wisdom Sutra</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">JCh_1.4</idno>
+                        <idno type="EDEp">JCh_1.4</idno>
+                        <idno type="jinshi">sutra-000122</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Heart of the Perfection of Wisdom Sutra</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Ge_Zhang2022"/><citedRange unit="page">24</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Kamata1991"/><citedRange unit="page">27–28</citedRange></bibl>
+                        <bibl><ref target="#Ge_Zhang2022"/><citedRange unit="page">21; 24</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Taikun-Si_stele_rechte-Seite_oben_HeartSutra.jpg">stone</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JCh_1.4"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《般若波羅蜜多心經》
+<lb n="1"/><g>般</g><g>若</g>波羅<g>蜜</g>多<g>心经</g>録文根據碑刻抄録，并以《大正藏》本《般若波羅蜜多心經》（T#251，8：848b22－848c22）對勘出校。碑刻經題後空格，録文以墨釘（■）標示。
+<lb n="2"/> <g>觀</g>自在菩<g>薩</g>行<g>深般</g><g rend="specialfont">𠰥</g>波<g>羅蜜</g>多時，<g>照</g>見五藴<g rend="specialfont">𣅜</g><g>空</g>，<g>度</g>一<g>切</g><g>苦厄</g>。<g>舎利</g>子！<g>色</g>不<g>異</g>
+<lb n="3"/> <g>空</g>，<g>空</g>不<g>異色</g>。<g>色</g>即是<g>空</g>，<g>空</g>即是<g>色</g>。<g>受</g>、<g>想</g>、行、<g>識</g>，亦復如是。<g>舎利</g>子！是諸法<g>空相</g>，不<g>生</g>
+<lb n="4"/>不<g>㓕</g>，不垢不<g>淨</g>，不<g>増</g>不减。是故，<g>空</g>中<g>無色</g>，<g>無</g>受、<g>想</g>、行、識。<g>無眼</g>、耳、<g>鼻</g>、舌、身、<g>意</g>。<g>無色</g>、<g>聲</g>、
+<lb n="5"/>香、味、<g>觸</g>、法。<g>無</g><g>眼</g>界，乃至<g>無意</g>識界。<g>無無眀</g>，亦<g>無無</g><g>眀</g><g rend="specialfont">𥁞</g>，乃至<g>無</g>老死，亦<g>無</g>老<g>死</g><g rend="specialfont">𥁞</g>。
+<lb n="6"/><g>無苦</g>、集、<g>㓕</g>、道。<g>無</g>智，亦<g>無</g>得，以<g>無</g><g rend="specialfont">𠩄</g><g>淂</g>故。菩<g>提</g><g>薩埵</g><g>依般</g><g rend="specialfont">𠰥</g>波<g>羅蜜</g>多故，心<g>無</g><g rend="specialfont">𦊱</g><g>礙</g>。 
+<lb n="7"/><supplied reason="lost">無</supplied><g rend="specialfont">𦊱</g><g>礙</g>故，<g>無</g>有<g rend="specialfont">𢙢</g>怖，<g>逺離</g><g>㒹</g>倒<g>夢想</g>，究竟<g rend="specialfont">𣵀</g><g>槃</g>。三世諸佛<g>依般</g><g rend="specialfont">𠰥</g>波羅<g>蜜</g>多故，得 
+<lb n="8"/> <g>阿耨</g>多羅三<g rend="specialfont">𦴭</g>三菩提。故知<g>般</g><g rend="specialfont">𠰥</g>波羅<g>蜜</g>多，是大神<g>呪</g>，是大<g>眀</g><g>呪</g>，是<g>無</g>上<g>呪</g>，是<g>無</g>
+<lb n="9"/>等等<g>呪</g>，<g>能除</g>一切苦 <g>厄</g>，<g>真</g>實不<g>虛</g>。故<g>說</g><g>般</g><g rend="specialfont">𠰥</g>波羅<g>蜜</g>多<g>呪</g>，即<g>說</g><g>呪</g>曰： 
+<lb n="10"/><g>掲</g>諦《大正藏》本作“帝”字，其校勘本宋本、元本和明本均作“諦”字。下文三處“諦”字皆同，不另出校。<g>掲</g>諦■波《大正藏》本作“般”字，其校勘本宋本、元本和明本均作“波”字。下文“波”字亦同，不另出校。羅<g>掲</g>諦■波羅<g>僧掲</g>諦■菩提莎婆《大正藏》本作“僧莎”，其校勘本宋本、元本和明本作“薩婆”。訶。■<g>般</g><g>若</g>波羅<g>蜜</g>多心<g>经</g>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The Heart of the Perfection of Wisdom Sutra was translated into Western languages many times. Two recent recommendable translations from Chinese into English are 113–116, and 263–264.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

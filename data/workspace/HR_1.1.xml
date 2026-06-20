@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HR_1.1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">慧日寺“真言”石壁之殘序</title>
+                <title xml:lang="en">Preface to the “Words of Truth” Stone Wall of Huiri Monastery</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">HR_1.1</idno>
+                        <idno type="EDEp">HR_1.1</idno>
+                        <idno type="jinshi">sutra-000097</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Preface to the “Words of Truth” Stone Wall of Huiri Monastery</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Xianbeilin_qj"/><citedRange unit="page">2: 2409</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2013"/><citedRange unit="page">184–185</citedRange></bibl>
+                        <bibl><ref target="#MuramatsuKoichi2019"/><citedRange unit="page">34</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Huirisi_shibi_zhenyan_einleitung_foto.jpg">Preface to the “words of truth” stone wall fragment of Huiri Monastery; photograph taken in 2023</ref></bibl>
+                        <bibl><ref target="Huirisi_shibi_zhenyan_einleitung_rubbing.jpg">Rubbing of the preface to the “words of truth” stone wall fragment of Huiri Monastery; photograph taken in 2019</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HR_1.1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>……□□□撰。■■■■■登仕郎試太常寺奉禮郎趙<g>従</g>師書。■■中書省<g>刻</g>。■玉<g>冊</g>官<g>賜緑強</g><g>瓊刻</g>■■■■■
+<lb n="2"/>……慈巨魔干其至正，我雖無<g>害</g>，彼<g>亦</g>可哀。故大聖<g>設</g>閟<g>法以</g>制<g>之</g>，<g rend="specialfont">𨼆</g><g rend="specialfont">𢕄</g>其詞，<g>謂</g>之<g>真</g>言。<g>真</g>言者，詞不可<g>詰</g>，理不可推。
+<lb n="3"/>……■舉天下之大，則立《<g>尊勝</g>》<g>為</g><g rend="specialfont">𢿙</g>。 尋之幢小，則略《大悲》<g>扵</g>咫尺<g>之版</g>。<g>猶</g>期<g>豊</g>福，<g>以報将来慧</g>日寺石<g rend="specialfont">𨐧</g><g>真</g>言者， 試右金吾<g>衛</g>……
+<lb n="4"/>……□且曰：<g>勤</g>其道不如聞其<g>事</g>，聞其<g>事</g>不如質諸詞。彼金口十二部，<g>寳裝</g>千<g>万</g>軸，<g>深</g><g>蔵</g>閟<g>蔵</g>。誰得恣討，必使<g>来</g>瞻去仰，不<g>煩卷</g>……
+<lb n="5"/>……<g>刻</g>其<g rend="specialfont">𩔖</g><g rend="specialfont">𨐧</g><g>扵脩廊</g>。<g>堅</g>是<g rend="specialfont">𠷰</g>久<g>之㓛</g>，闡其<g>𢮋物之</g>道。仁人<g>之</g>績，<g>不</g>其<g>偉歟</g>？弘止女<g>弟</g>、<g>釋</g>子也。其師<g>㳺</g>兵<g>曺之</g>門，<g>假</g>予<g>賛云</g>：■■
+<lb n="6"/>……有大士<g>謀</g>彼<g>勝緣</g>，盡<g>勒</g><g>扵</g>石，如日斯懸。■■■皇都福地，憧憧闐闐。瞻<g>敬</g><g rend="specialfont">𠩄</g>在，<g rend="specialfont">𢕄</g>妙<g>以</g>宣。地<g>獄</g>登仙，火宅生<g>蓮</g>同。■■■■
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>. . . Composed by . . .. [Calligraphy] written by the Court Gentleman for Promoted Service and Probationary Vice Director for Ceremonials in the Court of Imperial Sacrifices, Zhao Congshi. Carving executed by the Secretariat. Carved by the Official of the [Bureau] of Nomination Bestowed with the Green Ribbon, Qiang Qiong. . . . feeling compassion because the numerous demons interfere with their attainment of the rectitude; although [he him]self was not harmed, [he] nonetheless [felt that] others were pitiable. Therefore, the Great Sage [i.e., the Buddha] set up secret methods in order to rule them. Making the wording subtle and inscrutable, he called [the resulting formulae] “true words” (mantra/dhāraṇī ). In such “true words,” the wording cannot be plumbed, and the meaning cannot be determined. . . . In [view of] the vastness of all under Heaven, numerous [pillars with] the Glorious [Buddha Crown Dhāraṇī ]An abbreviation for the Sutra of the Glorious Buddha Crown Dhāraṇī ( Uṣṇīṣavijayādhāraṇī ; Foding zunsheng tuoluoni 佛頂尊勝陀羅尼). were erected. In the small space offered by a dhāraṇī pillar of one xun,One xun corresponds to eight chi 尺, and thus to about about 240 cm., the brief Dhāraṇī of the Great Compassionate [Guanyin] Da bei 大悲 is an abbreviation for the Spell of the Great Compassionate Thousand-Armed and Thousand-Eyed [ Avalokiteśvara Bodhisattva] (Qianshou qianyan dabei zhou 千手千眼大悲咒), see 357. was carved on the confined space of the side panels. Arranging for the abundant merit as a reward for those who put in place the stone wall “words of truth” of Huiri Monastery, the Probationary Imperial Insignia Guard to the Right . . . . . . and says: Vigorously [practicing] the [Buddha’s] Way is not as good as hearing about his acts; hearing about his acts is not as good as substantiating them in words. The twelve divisions [of the texts taught by] his [Buddha’s] golden mouth, a precious ornament [amounting to] thousands and thousands of scrolls, is a profound store [of teachings], a secret treasury [of teachings] . Who has their petition granted [to access the texts] must go back and forth, craning to look up at them, without violating the scrolls. . . . . . carving walls of this kind in long passageways, in order to fix the enduring merit of these written signs, and open up a path for the salvation of beings. Are the accumulated accomplishments of the humane person not great? It even extends to female disciples and sons of the Buddha (* śākyaputra ). When that master [once] frequented the premises of Military Service Section, [I] took the opportunity to bestow a laudation, which reads: . . . there was a great man (* mahāpuruṣa ) who, seizing this excellent occasion, had [the text] completely carved in stone, like the sun that hangs in the sky. The grounds of merit [i.e., monasteries] in the imperial capital are prospering vigorously, and in places for reverence, the subtle truth is displayed. At the same time, [beings in] hell ascend [to the realm of] immortals, and lotuses spring up in the house of fire.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

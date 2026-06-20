@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Essay · Stone Sutras</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js"></script>
+</head>
+<body>
+  <main class="wrap" id="app">
+    <div class="breadcrumb" id="crumb"></div>
+    <div id="hd"></div>
+    <div id="body"><div class="spinner">…</div></div>
+  </main>
+
+  <script>
+  SS.ready(async () => {
+    const { el, T, fetchJSON, fetchText, onLang, param, esc, DATA } = SS;
+    const id = param('id');
+    const app = document.getElementById('body');
+
+    if (!id) {
+      app.innerHTML = `<p class="notice">${T('No essay selected.', '未選擇論文。')} <a href="research.html">${T('Browse research →', '瀏覽研究 →')}</a></p>`;
+      return;
+    }
+    document.title = id + ' · Stone Sutras';
+
+    // type -> label map (mirrors research.html)
+    const TYPE = {
+      article:      ['Essay', '論文'],
+      intro:        ['Introduction', '導論'],
+      'site-intro': ['Site introduction', '遺址導論'],
+      preface:      ['Preface', '前言'],
+      conventions:  ['Conventions', '凡例'],
+      impressum:    ['Impressum', '版權頁'],
+      teaser:       ['Teaser', '簡介']
+    };
+    const typeLabel = t => { const e = TYPE[t]; return e ? T(e[0], e[1]) : (t || ''); };
+
+    // load index record + both fragments
+    let index = [], enHtml = null, zhHtml = null;
+    try {
+      [index, enHtml, zhHtml] = await Promise.all([
+        fetchJSON(`${DATA}/articles/index.json`),
+        fetchText(`${DATA}/articles/fragments/${id}.en.html`).catch(() => null),
+        fetchText(`${DATA}/articles/fragments/${id}.zh.html`).catch(() => null)
+      ]);
+    } catch (e) {
+      console.error(e);
+      app.innerHTML = `<p class="notice">${T('Could not load the essay data.', '無法載入論文資料。')} <a href="research.html">${T('Back to research →', '返回研究 →')}</a></p>`;
+      return;
+    }
+
+    const rec = (index || []).find(r => r.id === id) || { id, type: 'article', title: id };
+    const title = rec.title || id;
+    document.title = title + ' · Stone Sutras';
+
+    const frags = { en: enHtml, zh: zhHtml };
+    const langName = { en: ['English', '英文'], zh: ['Chinese', '中文'] };
+
+    // Parse a fragment: lift its own first heading out (the authoritative, per-language
+    // article title) so we can show it as the page <h1> without duplicating it in the body.
+    // The index `title` is only a fallback (for ~15/256 it is just the volume name).
+    function parseFrag(htmlStr) {
+      const doc = new DOMParser().parseFromString(htmlStr, 'text/html');
+      const article = doc.querySelector('article') || doc.body;
+      const h = article.querySelector('h1, h2, h3');
+      const heading = h ? h.textContent.trim() : '';
+      if (h) h.remove();
+      return { heading, node: article };
+    }
+
+    function render() {
+      const hasText = frags.en || frags.zh;
+      const want = SS.lang();
+      const useLang = frags[want] ? want : (frags.en ? 'en' : 'zh');
+      const parsed = hasText ? parseFrag(frags[useLang]) : null;
+      const pageTitle = (parsed && parsed.heading) || title;
+      document.title = pageTitle + ' · Stone Sutras';
+
+      // breadcrumb
+      document.getElementById('crumb').innerHTML =
+        `<a href="index.html">${T('Home', '首頁')}</a> › <a href="research.html">${T('Research', '研究')}</a> › ${esc(pageTitle)}`;
+
+      // header
+      const hd = document.getElementById('hd'); hd.innerHTML = '';
+      hd.append(el('div', { class: 'reading-header' },
+        el('h1', { text: pageTitle }),
+        el('div', { class: 'pill-row' },
+          el('span', { class: 'badge gold', text: typeLabel(rec.type) }),
+          rec.volume ? el('span', { class: 'badge', text: SS.prettyVolume(rec.volume) + (rec.chapter ? ' · ' + rec.chapter : '') }) : null
+        )));
+
+      // body
+      app.innerHTML = '';
+      if (!hasText) {
+        app.append(el('p', { class: 'notice', text: T('The text of this essay was not found.', '未找到本論文的正文。') }));
+        return;
+      }
+
+      const view = el('div', { class: 'reading-view' });
+      if (useLang !== want) {
+        const onName = T(langName[useLang][0], langName[useLang][1]);
+        view.append(el('p', { class: 'small muted', text: T('Only available in ' + onName, '僅提供' + onName + '版本') }));
+      }
+      view.append(parsed.node); // heading lifted to the page <h1>; trusted build output
+      app.append(view);
+    }
+
+    onLang(render);
+  });
+  </script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HSY_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">法義兄弟姊妹等正光四年造像題記</title>
+                <title xml:lang="en">Votive Inscription of 523 by the Brethren and Sisters of a Buddhist Association</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>HSY（摩崖原石）</repository>
+                        <idno type="inventory">HSY_2</idno>
+                        <idno type="EDEp">HSY_2</idno>
+                        <idno type="jinshi">sutra-000100</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Votive Inscription of 523 by the Brethren and Sisters of a Buddhist Association</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0523" when-custom="正光:4" period="sino:dynasty:beiwei" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-huangshicliff"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：黄石崖2號和9號拓於同一紙。中國國家圖書館藏品，繆荃孫舊藏。刊於《北京圖書館藏中國歷代石刻拓本匯編》第4册：第147 頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Lichengjinshixukao"/><citedRange unit="page">395</citedRange></bibl>
+                        <bibl><ref target="#Sekino_Tokiwa1925_31"/><citedRange unit="page">Text 2: 160</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong1996"/><citedRange unit="page">43</citedRange></bibl>
+                        <bibl><ref target="#Okada1997"/><citedRange unit="page">37</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">6</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="HSY_2and9_stone_DSC3038.jpg">Yellow Stone Cliff, votive inscriptions HSY 2 and HSY 9; photograph taken in 2012</ref></bibl>
+                        <bibl><ref target="HSY_2_9.jpg">Rubbing A of HSY 2 and HSY 9 on one sheet of paper</ref></bibl>
+                        <bibl><ref target="HSY_2_9_Kyoto_440.jpg">Rubbing D of HSY 2 and HSY 9 on one sheet of paper</ref></bibl>
+                        <bibl><ref target="HSY_2_9_Kyoto_503.jpg">Rubbing E of HSY 2 and HSY 9 on one sheet of paper</ref></bibl>
+                        <bibl><ref target="HSY_r_niche10_IMG_0217-1.JPG">Niche 10 at Yellow Stone Cliff, with votive inscriptions HSY 2 and HSY 9 in the center; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HSY_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>大<g>魏</g><g>正</g>光四<g>年</g>七月廿九日，
+<lb n="2"/>法<g>義</g>兄弟<g>姊</g>妹<g>等</g><g>敬</g>造
+<lb n="3"/>石窟像廿四軀。<g>悉</g><g>以</g>成
+<lb n="4"/>就，<g>歷</g>名<g>提</g><g>記</g>。
+<lb n="5"/><g>釋</g>伏宋同心<g>鋤</g>。
+<lb n="6"/>維<g>那</g>主<g>劉</g><g>愛</g>女、
+<lb n="7"/>維<g>那</g>主沐瓫<g>姬</g>、賈<g>篋</g>、
+<lb n="8"/><g>劉</g>法<g>香</g>、王<g>寳</g><g>姬</g>、<g>劉</g><g>阿</g><g>香</g>、
+<lb n="9"/><g>劉</g>阿思、<g>劉</g><g>勝</g>王、胡<g>阿</g><g>嬪</g>、
+<lb n="10"/>王犁姜、<g>呼</g>延伏<g>姬</g>、賈阿<g>妃</g>、
+<lb n="11"/><g>劉</g><g>桃</g><g>姬</g>、王<g>足</g>、<g>孫</g><g>敬</g><g>嬪</g>、
+<lb n="12"/><g>趙</g><g>妃</g>姜、張<g>勝</g><g>男</g>、張<g>英</g>仁、
+<lb n="13"/><g>紀</g>姜女、□此字在石刻上只能認出右邊的部首“示”字，《歷城金石續考》第395頁，因此僅録出此部首。其餘學者及本録文對此字存疑，故作缺字。<g>骨</g>子、<g>徐</g>清女、
+<lb n="14"/><g>維</g><g>那</g>主張半女、維<g>那</g>主
+<lb n="15"/><g>呼</g>延摩<g>香</g>、白<g>齊</g>姜、
+<lb n="16"/>石<g>桃</g>女、<g>趙</g><g>義</g>姜、
+<lb n="17"/>張道女。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>On the twenty-ninth day of the seventh month of the fourth year of the zhengguang era of the Great Wei [August 25, 523], the brethren and sisters of the Buddhist association respectfully made 24 stone cave images. When all were completed, the following names were recorded, one after the other:Monk Fusong, together with [Monk] Xinchu.Overseer, Donor Liu Ainü; Overseer, Donor Mu Fenji; Jia Qie, Liu Faxiang, Wang Baoji, Liu Axiang, Liu Asi, Liu Shengwang, Hu Apin, Wang Lijiang, Huyan Fuji, Jia Afei, Liu Taoji, Wang Zu, Sun Jingpin, Zhao Feijiang, Zhang Shengnan, Zhang Yingren, Ji Jiangnü, [...] Guzi, Xu Qingnü; Overseer, Donor Zhang Bannü; Overseer, Donor Huyan Moxiang, Bai Qijiang, Shi Taonü, Zhao Yijiang, Zhang Daonü.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

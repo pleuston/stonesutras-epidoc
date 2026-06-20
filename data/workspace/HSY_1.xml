@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HSY_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《大般涅槃經》偈和《妙法蓮華經》觀世音菩薩名號節文</title>
+                <title xml:lang="en">Combined text of Two Verses from the Great Parinirvāṇa Sutra and One Passage from the Lotus Sutra on the Name of the Bodhisattva Perceiver of the World’s Sounds</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>HSY（摩崖原石）</repository>
+                        <idno type="inventory">HSY_1</idno>
+                        <idno type="EDEp">HSY_1</idno>
+                        <idno type="jinshi">sutra-000099</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Combined text of Two Verses from the Great Parinirvāṇa Sutra and One Passage from the Lotus Sutra on the Name of the Bodhisattva Perceiver of the World’s Sounds</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="41"/>
+                                        <height quantity="38"/>
+                                    </dimensions>
+                                </support>
+                                <condition>佚失 / stone lost</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0526" n="約526年" when-custom="孝昌:2" period="sino:dynasty:beiwei" cert="low" datingMethod="#gregorian-converted">約526年</origDate>
+                            <origPlace corresp="place-huangshicliff"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：黄石崖1號拓片。中國國家圖書館藏品，繆荃孫舊藏。刊於《北京圖書館藏中國歷代石刻拓本匯編》第5册：第203頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">6</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 34</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21101</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeichaoshicunmu"/><citedRange unit="page">3a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">9055</citedRange></bibl>
+                        <bibl><ref target="#Lichengjinshixukao"/><citedRange unit="page">397</citedRange></bibl>
+                        <bibl><ref target="#Drake1936"/><citedRange unit="page">197–202</citedRange></bibl>
+                        <bibl><ref target="#Jingsanlin1955"/><citedRange unit="page">24</citedRange></bibl>
+                        <bibl><ref target="#BJTSG1989"/><citedRange unit="page">5: 203</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong1998a"/><citedRange unit="page">33–36</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4–5, 41–42</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">10</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">5–7</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 34</citedRange></bibl>
+                        <bibl><ref target="#Li_Hou2015"/><citedRange unit="page">61</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="HSY_1.jpg">Rubbing A of HSY 1</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HSY_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>大<g>般</g><g>涅</g><g>槃</g><g>經</g>偈。
+<lb n="2"/>諸行<g>无</g>常，是生滅法；生滅
+<lb n="3"/>滅<g>巳</g>，<g rend="standard">寂</g>滅爲樂。<persName>如来</persName>證<g rend="variant">涅</g>
+<lb n="4"/><g rend="variant">槃</g>，永<g rend="variant">断</g><g>扵</g>生<g rend="variant">死</g>；<g rend="variant">若</g><g rend="standard">能</g>至心
+<lb n="5"/><g>聴</g>，常得<g>无</g>量樂。<g>尒</g>時<persName>无盡意 菩薩</persName>即<g rend="variant">従</g><g rend="standard">坐</g><g>起</g>，<g>徧</g>袒右肩，合掌
+<lb n="7"/>向<persName>佛</persName>而作是言：“<persName>世尊</persName>，<persName>觀世音菩 薩</persName>以何<g>囙</g><g rend="variant">緣</g>名<g rend="variant">觀</g>世音？”<persName>佛</persName>告<persName>无盡 意菩薩</persName>：“<g rend="variant">善</g><g rend="variant">男</g>子， <g rend="variant">若</g>有<g>无</g>量百千
+<lb n="10"/><g>万</g>億<g rend="variant">衆</g>生，受諸苦<g>惚</g>，聞是<persName>觀世 音菩薩</persName>，一心<g rend="variant">稱</g>名。 <persName>觀世音菩薩</persName>
+<lb n="12"/>即時<g rend="variant">觀</g>其音聲，皆得解<g>脫</g>。”
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Verses from the Great Parinirvāṇa SutraAll conditioned phenomena are impermanent; this is the Law of birth and extinction. After birth and extinction have been extinguished, tranquil extinction is bliss.When the Thus-Come One witnessed nirvana, he forever cut off life and death; whoever can understand [this] with a perfected mind, will in perpetuity obtain immeasurable bliss. At that time, Bodhisattva Akṣayamati rose from his seat, bared his right shoulder, and, putting his palms together, turned toward the Buddha and said: “World-Honored One, on account of which causes and conditions is Bodhisattva Perceiver of the World’s Sounds called ‘Perceiver of the World’s Sounds’?” The Buddha said to Bodhisattva Akṣayamati: “Good man, when the hundred thousand ten thousand million beings, who endure suffering and confusion, hear about this Bodhisattva Perceiver of the World’s Sounds, and wholeheartedly call upon his name, then Bodhisattva Perceiver of the World’s Sounds will perceive their voices, and they will all be liberated. ”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

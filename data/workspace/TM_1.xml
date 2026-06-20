@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="TM_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">天明寺碑１號：《維摩詰所說經》節文</title>
+                <title xml:lang="en">Chapter Twelve on the Vision of Buddha Akṣobhya from the Vimalakīrti Sutra</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>TM（摩崖原石）</repository>
+                        <idno type="inventory">TM_1</idno>
+                        <idno type="EDEp">TM_1</idno>
+                        <idno type="jinshi">sutra-000277</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Chapter Twelve on the Vision of Buddha Akṣobhya from the Vimalakīrti Sutra</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="54.5"/>
+                                        <height quantity="114"/>
+                                    </dimensions>
+                                </support>
+                                <condition>good (rubbing)</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tianmingmonasterystele"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>拓本A：中國國家圖書館藏。高114厘米，寬55厘米。刊於《北京圖書館藏中國歷代石刻拓本匯編》第7册：第104頁；賴非《山東北朝佛教摩崖刻經調查與研究》第157頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Fushimi1969"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#Nishibayashi1972"/><citedRange unit="page">87</citedRange></bibl>
+                        <bibl><ref target="#Luxun1987"/><citedRange unit="page">6: 1125–1126</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">156</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 68 $$$</citedRange></bibl>
+                        <bibl><ref target="#Weijiasun_qj"/><citedRange unit="page">1: 142–143</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="TM_1_CUT.jpg">Rubbing A of TM 1, National Library of China 中國國家圖書館</ref></bibl>
+                        <bibl><ref target="TM_1_Sekino-Tokiwa-1940_gray.jpg">Rubbing B of TM 1; after 11: pl. 77.1</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:TM_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>維摩<g>經</g>見<persName>阿門佛</persName> 品<g>弟</g>十二 
+<lb n="2"/><g>尒</g>時<persName>世尊</persName>問<persName>維摩 詰</persName>：“汝欲見<persName>如来</persName>，為以何<g rend="standard">等</g>葛山刻經添入“相”一字。《大正藏》本則無，見上文。 觀<persName>如来</persName>乎？”<persName>維摩 詰</persName>言：”如自<g rend="variant">觀</g>身實相，<g rend="variant">觀</g><g>佛</g>亦<g rend="variant">然</g>。我<g>觀</g><persName>如来</persName>，前<g rend="variant">際</g>不 生，<g rend="variant">後</g><g rend="variant">際</g><supplied reason="lost">不</supplied>
+<lb n="4"/><g>来，</g><g rend="variant">今</g>則不住。不<g rend="variant">觀</g><g rend="variant">色，</g>不<g rend="variant">觀</g><g rend="variant">色</g>如，不觀<g rend="variant">色</g><g>性</g>，不<g rend="variant">觀</g><g rend="variant">受</g>想行識，不 
+<lb n="5"/><g rend="variant">觀</g><g>識</g>如，不<g rend="variant">觀</g>識<g>性</g>。非四大<g rend="variant">起</g>，同<g>扵</g><g rend="variant">虛</g>空，六入<g>无</g>積，<g>眼耳鼻</g><g>舌</g>
+<lb n="6"/>身心<g>已</g>過不在三<g>界</g>，三<g rend="variant">垢</g>已離順三<g rend="variant">脫</g>門，具<g rend="standard">足</g>三<g>眀</g>与无<g>眀</g>
+<lb n="7"/><g rend="standard">等</g>。不一相不<g>異</g>相，不自相<supplied reason="lost">不他</supplied>相，非<g>无</g>相非<g rend="variant">取</g>相。<g rend="variant">不</g><g rend="variant">此</g><g rend="variant">堓，</g>不
+<lb n="8"/> 佊<g rend="variant">堓，</g> 不中<g>流</g>。 雖化<g rend="variant">衆</g>生， 而<g>觀</g><g rend="variant">寂</g>滅亦不永滅。不<g rend="variant">此</g>不佊，不 在
+<lb n="9"/><g rend="variant">此</g>不 在<supplied reason="lost">佊</supplied>。不可以智知，不可以識識。<g>无</g>晦<g>无</g><g rend="variant">眀</g><g>无</g>名<g>无</g>相，<g>无</g>
+<lb n="10"/><g>强</g><g>无</g>弱非<g>淨</g>非<g>穢</g>。不在方<g rend="variant">不</g>離方，非有<supplied reason="lost">為</supplied>非<g>无為</g>，<g>无示</g><g>无</g><g rend="variant">說</g>，
+<lb n="11"/>不施不<g>慳</g>，不<g rend="variant">戒</g>不<g>犯</g>，不<g>忍</g>不恚，不進不<g>怠</g>。<supplied reason="lost">不</supplied><g rend="standard">定</g>不<g>乱</g>，不<g>智</g>不 
+<lb n="12"/><g rend="variant">愚</g>，不<g>誠</g>不欺，<supplied reason="lost">不来</supplied>不去，不<supplied reason="lost">出</supplied>不入。一切言語<supplied reason="lost">道</supplied><g>断</g>，非<g rend="variant">福</g>田非現存拓本上的文字於此截止。其餘文字與英文翻譯參見《中國佛教石經•山東省•第二卷》第210－211頁。
+<lb n="13"/><supplied reason="lost">不福田。非應供養，非不應供養。非取非捨。非有相，非無相。同</supplied>
+<lb n="14"/><supplied reason="lost">真際，等法性。不可稱，不可量，過諸稱量。非大非小，非見非聞，</supplied>
+<lb n="15"/><supplied reason="lost">非覺非知，離眾結縛。等諸智，同眾生，於諸法無分別。一切無</supplied>
+<lb n="16"/><supplied reason="lost">失，無濁無惱，無作無起，無生無滅。無畏無憂，無喜無厭 無著 。無已</supplied>
+<lb n="17"/><supplied reason="lost">有，無當有，無今有。不可以一切言說分別顯示。世尊！如來身</supplied>
+<lb n="18"/><supplied reason="lost">為若此，作如是觀。以斯觀者，名為正觀，若他觀者，名為邪觀。”</supplied>
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="R1 LF">生，</lem><rdg wit="T_475_1">来</rdg><rdg wit="T_475_2">去</rdg></app>
+<app><lem wit="R1 LF T_475_3">来，</lem><rdg wit="T_475_1">去</rdg></app>
+<app><lem wit="R1 LF">雖</lem><rdg wit="T_475_4">而</rdg></app>
+<app><lem wit="R1 LF">而</lem><rdg wit="T_475_4"/></app>
+<app><lem wit="R1 LF"/><rdg wit="T_475_4">於</rdg></app>
+<app><lem wit="R1 LF">在</lem><rdg wit="T_475_5">以</rdg></app>
+<app><lem wit="R1 LF">在</lem><rdg wit="T_475_5">以</rdg></app>
+</ab>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tai_27">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">孔聞詩《冷然清韻刻銘》，1634年</title>
+                <title xml:lang="en">Kong Wenshi, Cool Pure Harmony, 1634</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tai（摩崖原石）</repository>
+                        <idno type="inventory">Tai_27</idno>
+                        <idno type="EDEp">Tai_27</idno>
+                        <idno type="jinshi">sutra-000311</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Kong Wenshi, Cool Pure Harmony, 1634</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="175"/>
+                                        <height quantity="39"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="5" writtenLines="1" style="writing-mode: vertical-rl">
+                                    <ab>“U”形刻法和“凵”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="7" max="34"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D27_r_C09_total_1749.jpg">Mount Tai, rock carving Tai 27; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D27_DSC_0582_cut.jpg">Rubbing of Tai 27 in Tai’an bowuguan (?XX); photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="Tai_D27_r_C09_part_5997.jpg">Date of Tai 27; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D27_r_C11_12_13_ov_0997.jpg">Location of Tai 27 in the row of inscriptions on the rocky shelf below the waterfall; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tai_27"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>明崇<supplied reason="lost">禎</supplied>七年
+<lb n="2"/>甲戌季春吉。
+<lb n="3"/>冷
+<lb n="4"/>然
+<lb n="5"/>清
+<lb n="6"/><g>韻</g>。
+<lb n="7"/><supplied reason="lost">禮科右給事中</supplied>
+<lb n="8"/><supplied reason="lost">闕里孔聞詩書。</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>On an auspicious [day] in the third month of spring, in the jiaxu year, the seventh year of the Chongzhen era of the Ming Dynasty [1634],</p>
+                <p>COOL AND PURE HARMONY</p>
+                <p>Written by the Right Supervising Secretary in the Office of Scrutiny for Rites Kong Wenshi from Que Village.XX（待補充英文翻譯）本刻銘下款被西鄰的泰山39號打破，并磨平殆盡。孫星衍《泰山石刻記》第17b頁録全文，本録文據此補充。</p>
+            </div>
+        </body>
+    </text>
+</TEI>

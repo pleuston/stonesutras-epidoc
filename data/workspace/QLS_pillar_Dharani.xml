@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="QLS_pillar_Dharani">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">QLS_pillar_Dharani</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">QLS_pillar_Dharani</idno>
+                        <idno type="EDEp">QLS_pillar_Dharani</idno>
+                        <idno type="jinshi">sutra-000258</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>QLS_pillar_Dharani</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#ZGKXYKGYJS_XiAn1964"/><citedRange unit="page">348 and fig. 3</citedRange></bibl>
+                        <bibl><ref target="#MaDezhi1989"/><citedRange unit="page">258–260</citedRange></bibl>
+                        <bibl><ref target="#LiuShufen2008b"/><citedRange unit="page">97–98</citedRange></bibl>
+                        <bibl><ref target="#Jing_Yao2013"/><citedRange unit="page">180</citedRange></bibl>
+                        <bibl><ref target="#GongGuoqiang2019"/><citedRange unit="page">245, fig. 12.7, and 247, fig. 12.7</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:QLS_pillar_Dharani"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+第一面
+<lb n="01"/><supplied reason="lost">《佛說施燈功德經》</supplied>本録文根據西安青龍寺陀羅尼經幢石刻排印，以《大正藏》本《佛說施燈功德經》（T#702，16：0803c19－808b15）對勘補充。石刻本多有刪減及調整文字前後順序，不另出校。關於字形與補充文字的處理，詳見本卷“凡例”。
+<lb n="02"/><supplied reason="lost">如是我聞：一時，佛在舍衛國祇</supplied> 樹給孤獨園。爾時世尊告舍利弗： 若我滅後有比
+<lb n="03"/><supplied reason="lost">丘、比丘尼、優婆塞、優婆夷於塔廟</supplied>前，而設供養，奉施燈明，乃至以少燈炷，或<g>蘇</g>油塗第二面
+<lb n="04"/><supplied reason="lost">然，持以奉施，其明唯照道之一</supplied>階，福德尚多不可<g>算</g><g>數</g>，何況多燈！舎利弗！<g>扵</g>佛塔 
+<lb n="05"/><supplied reason="lost">廟施燈明，死便生於三十三天，</supplied>於五種事而得清淨。何者為五？一者、得清淨身。二
+<lb n="06"/><supplied reason="lost">者、於諸天中得殊勝威德。三者、</supplied>常得清淨念惠。四者、常得聞<g>攝</g>意之聲。五者、所得第三面
+<lb n="07"/><supplied reason="lost">眷屬常稱彼意，心得欣喜。此則</supplied>為五。舍利弗！佛塔廟中布施燈明彼善男子善女
+<lb n="08"/><supplied reason="lost">人於臨終時，更復得見四種光</supplied>明何等為四？一者、臨終明日輪圓滿涌出。此處脫文“二者、見淨月輪圓滿涌出(CBETA2023.Q1, T16, no. 702, p.805b5)。”三者、見
+<lb n="09"/><supplied reason="lost">諸天眾一處而坐。四者、見如來</supplied>正遍知坐菩提樹。<g>尒</g>時世尊而說偈言：第四面
+<lb n="10"/><supplied reason="lost">若人一燈奉施佛，得福過</supplied>前無量“得福過”處石刻本應有四字。《大正藏》本全句作“此福過前無有量。”燈油譬如大海水燈炷猶如須彌山 
+<lb n="11"/><supplied reason="lost">有人能然如是燈，遍照一切</supplied>諸世界於捨命時無苦<g>惱</g>彼覩十方皆大明 
+<lb n="12"/><supplied reason="lost">佛說施</supplied>燈功德經<g>然</g>燈陁羅尼唵<g>蘓</g>底惹仡哩第五面
+<lb n="13"/><supplied reason="lost">以此金剛燈供養，摩尼燈光</supplied>照法界。“照法界”三字明顯可辨，故推測該陀羅尼出自金剛智譯《金剛頂瑜伽修習毘盧遮那三摩地法》：“次以金剛燈明印，  普照佛會令光顯，禪智前逼金剛縛，  摩尼燈光照法界。 真言曰：‘唵(一)　蘇底惹仡哩(二合)。’以此金剛燈供養，  速具如來淨五眼。”(CBETA2023.Q1, T18, no. 876, p. 330c6-10)本錄文因此根據此文補充復原。
+<lb n="14"/><supplied reason="lost">加句靈驗佛頂尊勝陀羅尼記曩</supplied>謨(引)婆(去)誐嚩帝(一) 怛𡃤(二合) 路枳也(二合) 鉢囉(二合)底<g>尾</g>始瑟吒 
+<lb n="15"/><supplied reason="lost">野(三)沒馱(引)野婆(去)誐嚩帝(引四)怛儞</supplied>也(二合)他唵(引) <g>尾</g>戍(引) 䭾 野(六)娑(上)麼三滿多(去)嚩婆(去) 娑(七)第六面
+<lb n="16"/><supplied reason="lost">婆娑頗(二合)羅拏(鼻音)誐底誐賀</supplied>曩<supplied reason="lost">(八)</supplied> 娑嚩(二合)婆嚩秫第(九)阿(上)鼻詵(十)左<g rend="specialfont">𤚥</g>(引) 素誐多 
+<lb n="17"/><supplied reason="lost">嚩囉嚩左曩(引十一)阿蜜㗚(二合)多(去引)</supplied>鼻曬 (引)<g>罽</g>(引十二) 阿(去引)賀囉阿(去)賀囉(去)阿(去)欲散馱(引)囉 
+<lb n="18"/><supplied reason="lost">抳(十四)戍(引)馱野戍(引)馱野(十五)誐誐</supplied>曩<g>尾</g>秫弟(十六)鄔瑟抳(二合引)灑<g>尾</g>惹野秫第(十七)娑(上)賀第七面
+<lb n="19"/><supplied reason="lost">娑囉(二合)囉濕茗(二合)散祖儞帝(十八)薩嚩怛</supplied>他(去)誐多(十九)P4501and T. have more sentences.T.:&quot;嚩盧羯儞(寧碩反二十)娑吒波(二合)囉蜜多(引二十一)波唎布(引)囉抳(二十二)薩婆怛他[(薩-文+(立-一))/木]多纈哩(二合)馱野(引二十三)&quot;地瑟姹曩(引)地瑟恥(二合)多母捺<g>㘑</g>嚩<g>囉</g>(二合)迦(引)野(廿)僧(廿一)
+<lb n="20"/><supplied reason="lost">賀多曩尾秫第(廿二)薩嚩(引)嚩囉拏(引))波耶突㗚(二合)揭底跛唎</supplied>Thereare usually space for about 13 characters, but P4501 and T. haveboth about 25characters.秫(廿三)鉢囉(二合)底𩕳[革$$$]多(上)野阿(去)欲秫弟(廿四)三麼野地瑟<g>恥</g>(二合)帝(廿<supplied reason="lost">五</supplied>) 
+<lb n="21"/><supplied reason="lost">麼𩕳摩賀麼𩕳(廿六)怛闥多(去引)部(引)多(廿七)句(引)知跛哩秫</supplied>Thereare usually space for about 13 characters, but P4501 and T. haveboth about 23/24 characters.弟(廿八)<g>尾</g>娑普吒沒地秫弟(廿九))惹野惹野(卅一)娑麼(二合)<g>囉</g>娑麼<g>囉</g>(卅二)薩嚩第八面
+<lb n="22"/><supplied reason="lost">沒馱(引)地瑟恥(二合)多秫弟($$$四十)嚩曰𭋸(二合)嚩曰囉(二合)[(薩-文+(立-一))/木]陛(引$$$四十一)嚩</supplied>There are usually space for about 13 characters,but P4501 and T. have both about 23/24characters.曰覽(二合)婆嚩覩麼麼(名)薩嚩薩怛嚩 (二合)難左(卅六) 迦野 <g>尾</g> 秫第(卅七)薩嚩
+<lb n="23"/><supplied reason="lost">誐底跛哩秫第($$$)薩嚩怛他(去引)[(薩-文+(立-一))/木]多(去引)室者銘($$$)三(去)麼(引)濕嚩(二合)娑演覩($$$)薩嚩怛他(去引)[(薩-文+(立-一))/木]多($$$)三(去)麼(鼻引)濕</supplied>Thereare usually space for about 13 characters, but P4501 and T. haveboth about 42characters.嚩娑地瑟<g>恥</g>(二合)帝沒地野沒地(卌十一)冒馱野冒馱野(卌二)三滿多（上）跛哩秫第 
+<lb n="24"/><supplied reason="lost">(五十二)薩嚩怛他(去引)[(薩-文+(立-一))/木]多纈哩(二合)馱野(引五十三)地瑟姹(二合引)曩(引)地瑟恥(二合)多摩賀(引)母</supplied>捺<g>㘑</g>娑嚩賀(四十六)大（太）和五年杜<g>文</g>秀奉為國及法界衆生建燈臺一所，正月八日立。
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

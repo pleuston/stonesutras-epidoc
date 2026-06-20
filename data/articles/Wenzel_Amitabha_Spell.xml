@@ -1,0 +1,486 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="sichuan_volume3" xml:lang="en">Sichuan Volume 3</title>
+                <title n="sichuan_volume3" xml:lang="zh">四川省第三卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="8"/>
+            </seriesStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date/>
+                <respStmt>
+                    <name/>
+                </respStmt>
+                <item/>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Wenzel_Amitabha_Spell">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">《阿彌陀佛說咒》</head>
+                <head type="author">蔡穗玲  溫狄婭</head>
+                <p>臥佛院<hi rend="bold">46</hi>號窟窟口壁上刊有《阿彌陀佛說咒》（以下略稱《阿彌陀咒》），後有“沙門玄應”署名，是開元年間晚期刻銘。
+                        ，且無譯者名。<note>《阿彌陀佛說咒》T#369，12：352a22－b3。</note>《阿彌陀咒》全文由音譯梵文咒語的漢字以及音註構成。在《大正藏》版本中，此咒以獨立咒語的方式呈現，未附屬於其他佛經
+                    咒語結尾處，一段簡短的註語說明了持誦該咒的功效：“若能如法受持，決定得生彌陀佛國。”</p>
+                <div>
+                    <head>《阿彌陀咒》的版本</head>
+                    <p>《阿彌陀咒》不僅在淨土宗，而且在真言、天台和禪宗的分支曹洞宗等其他宗派也廣為使用。直到今天，此咒語一直是這些宗派安葬儀式的重要組成部分。<note>松本照敬<ref type="biblio" target="matsumoto_shokei2006">第1頁</ref>。佐々木大樹<ref type="biblio" target="Sasaki_Daiju2013">第25頁</ref>。</note>吟誦此咒可以為亡者消罪，以確保他們往生阿彌陀淨土。</p>
+                    <p>現有24部佛經收錄有《阿彌陀咒》，其中3部為梵文、5部為藏文、16部為漢文，這些佛經均講授持誦此咒的方法和功德。<note>完整的佛經名單見佐々木大樹<ref type="biblio" target="Sasaki_Daiju2013">第25－26頁</ref>。</note>然而，不同版本的《阿彌陀咒》名稱各不相同，長度和咒語音節數量也有出入。佐々木大樹將它們分為5類，還原了各個類型的梵文版本，並指出其特點。<note>佐々木大樹<ref type="biblio" target="Sasaki_Daiju2013">第27－35頁</ref>。</note>他的分類也兼論阿彌陀佛名稱的來源以及此咒的發展。<note>佐々木大樹<ref type="biblio" target="Sasaki_Daiju2013">第35－38頁</ref>。</note>本文將不繼續此相關討論，而是專注於臥佛院所刻的版本以及此咒在儀軌文集裡出現的情形。</p>
+                </div>
+                <div>
+                    <head>儀軌文集中的咒語</head>
+                    <p>《阿彌陀咒》收錄於三部儀軌文集中。第一部是道世（卒於681年）於664年不久前編纂的《法苑珠林》中“彌陀部”相關的儀軌部分。<note>索倫森<ref type="biblio" target="Soerensen2011b">第295頁</ref>。</note>此書記載：“此之神呪先已流行，功能利益不可說盡”。<note xml:id="IndianTradition_zh">《法苑珠林》T#2122，53：735c9。基於這段節文，索倫森<ref type="biblio" target="Soerensen2011a">第190頁，註35</ref>認為，《阿彌陀咒》“原為印度傳統的一部分”。 佐々木大樹<ref type="biblio" target="Sasaki_Daiju2013"/>所提到的最早梵文寫本年代為12世紀中葉。見 佐々木大樹<ref type="biblio" target="Sasaki_Daiju2013">第40頁，註5</ref>。</note>不過，《法苑珠林》中於《阿彌陀咒》全文之前亦警示，除非發音正確，否則《阿彌陀咒》不能發揮其救贖的功效。<note>《法苑珠林》T#2122，53：735c1－8。</note>
+                    </p>
+                    <p>緊隨《阿彌陀咒》音譯正文的，是關於何時和如何持誦此咒的儀軌說明，以及由此可獲得的福祉。越勤於念誦此咒，則所得福祉越大。不過念誦此咒終究是為求得阿彌陀佛感應，從而往生西方極樂淨土。儀軌說明的全文如下：</p>
+                    <quote>於晨朝時，用楊枝淨口，<note>在佛教律藏（<hi rend="italic">
+                                <foreign xml:lang="sa">vinaya</foreign>
+                            </hi>）中，“楊枝”意指印度語中的“潔牙木”。但楊枝是否曾作為潔牙工具並不可知。關於出家人與居士的口腔清潔準則，見安海漫和杜爾克<ref type="biblio" target="Heirman_Torck2013">第109－114頁，特別是第110頁</ref>。</note>散華燒香；佛像前胡跪合掌，口誦七遍，若二七、三七遍，滅四重、五逆等罪；<note>“四重”指違反寺院戒律的四種逆行，犯“四重”者會被逐出僧團。“五逆”指包括弑殺父母等五種最嚴重的罪行。貝萬合<ref type="biblio" target="Blum2002">第281－282頁，註46</ref>，寫到依《大般涅槃經》，淨土信仰的一個核心關懷是解救犯了這些罪行的惡人和解救“一闡提”。就此觀點，《阿彌陀咒》的儀軌背景與刻在<hi rend="bold">46</hi>號窟<foreign xml:lang="en">d</foreign>壁的《大般涅槃經》第二十二卷的內容相符。該段節文講到犯了“四重”、“五逆”罪行的人，乃至一闡提都俱有佛性。</note>現身不為諸橫所惱，命終生無量壽國。又此呪能轉女身，令成男子。今別勘梵本，并問真婆羅門僧等。此呪威力不可思議。但旦、暮、午時，各誦一百遍，能滅四重、五逆，拔一切罪根得生西方。若能精誠滿二十萬遍，則菩提芽生，得不退轉。<note>指在菩薩道上愈發精進不倒退，從而修成菩薩。</note>誦滿三十萬遍，則面見阿彌陀佛，決定得生安樂淨土。<note xml:id="note398_zh">《法苑珠林》T#2122，53：735c9－18。</note>
+                    </quote>
+                    <p>第二部收錄《阿彌陀咒》的文集是智昇（668－740）<note>智昇以《開元釋教錄》（T#2154，55：477－723）聞名。</note>的重要儀軌著作《集諸經禮懺儀》。<note>《集諸經禮懺儀》T#1982，47：456b2－474c15。此儀軌的英譯名參考史蒂文生<ref type="biblio" target="Stevenson2008">第167頁</ref>。</note>
+                                公元739年，智昇在長安西崇福寺完成此禮懺儀。這部入藏的懺悔儀軌集共兩卷，其中，第二卷專注於善導（613－681）主張的淨土儀軌。<note>史蒂文生<ref type="biblio" target="Stevenson2008">第166－167頁</ref>。</note>智昇引錄了《阿彌陀咒》，但未給予任何說明。<note>《集諸經禮懺儀》T#1982，47：463c24－29。</note>
+                    </p>
+                    <p>第三部收錄《阿彌陀咒》的典籍是淨土宗祖師法照（746/747－838/839）<note>法照的主要生平見《高僧傳》T#2059，50：389a17－b22。有關其生平的陳述，見史蒂文生<ref type="biblio" target="Stevenson1996"/>。</note>所撰的《淨土五會念佛誦經觀行儀》。<note>《淨土五會念佛誦經觀行儀》T#2827，85：1242c3－1255c15。《大正藏》中的版本依據的是敦煌寫本：第二卷依據<foreign xml:lang="en">P </foreign>2066；第三卷依據<foreign xml:lang="en">P
+                                </foreign>2250和<foreign xml:lang="en">P
+                                </foreign>2963；第一卷則失佚。這部儀軌文集是法照《淨土五會念佛略法事儀讚》（T#1983，47：474c18－482a7）的擴充本，是他於774年前後在長安為京城及各州寺院的淨土儀式法會所作。見史蒂文生<ref type="biblio" target="Stevenson2008">第163－164頁</ref>。</note>此處，《阿彌陀咒》緊接在短篇版《佛說阿彌陀經》<note>《佛說阿彌陀經》T#366，12：346b24－348b18。</note>（以下略稱《阿彌陀經》）全本之後。
+                            <note>《淨土五會念佛誦經觀行儀》T#2827，85：1244a12－20。</note>
+                            在《阿彌陀咒》之後的咒語發音和儀軌形式說明與《法苑珠林》裡的體式很相近。法照還加了一段《法苑珠林》中沒有的解說：“此陀羅尼及功德能作法事時，不須誦之”。<note>《淨土五會念佛誦經觀行儀》T#2827，85：1244b2－3。“不須誦之”的“之”指的是《阿彌陀經》。</note>
+                    </p>
+                    <p>接著，法照在“往生西方記”中記述通過持誦《阿彌陀經》和《阿彌陀咒》而得以往生西方淨土的淨土宗高僧，其中包括曇鸞（476－572）和道綽（562－645）等祖師。法照還詳細描述了盧山慧遠（334－416）謝世時發生的靈驗故事以及他往生淨土的事跡。</p>
+                </div>
+                <div>
+                    <head>《阿彌陀咒》作為《阿彌陀經》的附文</head>
+                    <p>法照所撰《淨土五會念佛誦經觀行儀》清楚表明，《阿彌陀咒》以《阿彌陀經》附文的形式流傳。此經為鳩摩羅什（344－413）所譯，在中國廣為流傳。<!--<note>《佛說阿彌陀經》T#366，12：346b24－348b18。</note>-->房山石經FS
+                                0074號是《阿彌陀咒》作為《阿彌陀經》附文的早期例證。<note>《房山石經》<ref type="biblio" target="FS_SJ2000">第2冊：
+                                第484頁</ref>。</note>大部分含有《阿彌陀咒》的敦煌寫本<note>《大正蔵·敦煌出土仏典対照目録》<ref type="biblio" target="Taisho_Dunhuang_Concordance2015">第116－117頁</ref>列出23例對應於《大正藏》版《阿彌陀咒》（T#369）的敦煌寫本。不過，這份清單並不完整，因為它只包括那些接在《阿彌陀經》經尾標題後的《阿彌陀咒》。而很多情況下，《阿彌陀咒》緊隨《阿彌陀經》正文，尾題則在咒語之後；如<foreign xml:lang="en">P </foreign>2226-2號。</note>也顯示，《阿彌陀咒》是《阿彌陀經》的附文。
+                            <note>收錄於《大正藏》的《阿彌陀經》版本不含《阿彌陀咒》（如此可避免重覆），而是包括另一部短小篇咒語《無量壽佛說往生淨土呪》（T#366，12：348b2－18），此咒據傳為淨土宗初祖龍樹菩薩（2至3世紀）於夢中所得的。</note>
+                    </p>
+                    <p>最初，《阿彌陀咒》並不是《阿彌陀經》的一部分。但它似乎很早就出現在中國佛教中，而且是為密教信徒使用而增補的。
+                                根據一則細微證據顯示，《阿彌陀咒》源於印度。<note>索倫森<ref type="biblio" target="Soerensen2011a">第190頁，註35</ref>。亦見上文註<ptr type="footnote" target="IndianTradition_zh"/>。</note>
+                            另一部祈願往生淨土的早期咒語《拔一切業障根本得生淨土神咒》，<note>《拔一切業障根本得生淨土神咒》T#368，12：351c－352a。</note>在5世紀就已流傳。當開元年間（713－741）密教興盛時，咒語同淨土三經（《無量壽經》、《觀無量壽佛經》和《阿彌陀經》）的聯繋已成固定形式，並形成了一種特定的體系。<note>索倫森<ref type="biblio" target="Soerensen2011b">第294－295頁</ref>。索倫森<ref type="biblio" target="Soerensen2011a">第190頁，註
+                            35</ref>。</note>鑒於此歷史背景，<hi rend="bold">46</hi>號窟窟口<foreign xml:lang="en">h</foreign>壁的《阿彌陀咒》可能是作為窟內<foreign xml:lang="en">f</foreign>壁的《阿彌陀經》的補充或校正。</p>
+                </div>
+                <div>
+                    <head>
+                        <hi rend="bold">46</hi>號窟的咒語</head>
+                    <p>臥佛院<hi rend="bold">46</hi>號窟入口<foreign xml:lang="en">h</foreign>壁的《阿彌陀咒》緊隨獨立成篇的《佛頂尊勝陀羅尼咒》刊刻於石上。但《阿彌陀咒》並未完成，壁上僅有此咒不同部分的18個刻字。不過，佚失的文字可以通過房山石經中所保存的版本（<foreign xml:lang="en">FS </foreign>0074）或《大正藏》中的版本（T#369）而得以復原 。復原結果見<ptr target="Dharani_Tablegrey.svg"/>。<note>亦見本卷<ptr type="infra" target="transcriptionAmitabhaSpell"/>，“隷定錄文”。</note>臥佛院的刻本似乎與房山本較接近，如現存可辨的最後一字“跛”，與房山本一致，而異於《大正藏》本中的“跢”字。<note>《阿彌陀佛說咒》T#369，12：352b2。</note>
+                    </p>
+                    <p>
+                            根據房山石經本《阿彌陀咒》的題記判斷，其刊刻時間下限是711年。題記記載瀛洲任丘縣的女尼供養刊刻了《阿彌陀經》和《大通方廣懺悔滅罪莊嚴成佛經》。<note>《大通方廣懺悔滅罪莊嚴成佛經》T#2871，85：1338c21－1355c7。</note>根據《太平寰宇記》，任丘縣於622至711年間屬瀛洲。<note>《太平寰宇記》<ref type="biblio" target="Taiping_hyj2007">第3冊：
+                            第1341頁</ref>。衷心感謝陳婷婷提供此一信息。</note>
+                    </p>
+                    <p>上述三部儀軌文集中，法照《淨土五會念佛誦經觀行儀》裡的《阿彌陀咒》也與臥佛院的石刻本非常接近。此版本中的“跛”字保存完好。相反，《法苑珠林》和《集諸經禮懺儀》收錄的《阿彌陀咒》篇幅較短小且缺失不少文字。因此，臥佛院的刻經也可依法照的版本復原。
+                            <note>根據法照本作出的復原與根據房山石經本作出的復原有四處不同，見本卷隷定錄文的註釋。</note>由於法照曾活躍於四川地區<note>史蒂文生<ref type="biblio" target="Stevenson2008">第163頁</ref>。</note>而且大力推動了咒語的念誦，因此關於這一點推測還值得進一步考證。不過，臥佛院的《阿彌陀咒》刻於733年或稍後，<note>關於該斷代的討論，見本卷王平國和蔡穗玲“《佛頂尊勝陀羅尼經》”一文。</note>很可能未受到法照的影響。</p>
+                    <p>實際上，臥佛院的《阿彌陀咒》帶有玄應的署名。玄應是安岳棲巖寺的上座，本地區另兩條題記亦由他書丹。<note>更多關於玄應的信息，見本卷雷德侯“安岳縣臥佛院<foreign xml:lang="en">C</foreign>區概覽”一文中“參與者”部分。</note>基於書法風格，<foreign xml:lang="en">h</foreign>壁上的兩條佛咒應均由玄應書丹。</p>
+                    <p>《阿彌陀咒》於<hi rend="bold">46</hi>號窟窟口<foreign xml:lang="en">h</foreign>壁的位置，與《佛頂尊勝陀羅尼咒》一起增強了由<foreign xml:lang="en">i</foreign>壁上的續命幡、前廊盡頭的千手千眼觀音像和刻經窟內在聖室所形成的儀式區的救贖潛能。<note>更多細節見本卷馬本漢“<hi rend="bold">46</hi>號窟<foreign xml:lang="en">i</foreign>壁浮雕佛幡研究”一文。</note>《佛頂尊勝陀羅尼咒》避免早亡和往生苦難道，《阿彌陀咒》則確保了往生阿彌陀佛西方極樂淨土。
+                    </p>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The <hi rend="italic">Spell Spoken by Buddha <foreign xml:lang="sa">Amitābha</foreign>
+                    </hi>
+                </head>
+                <head type="author">Tsai Suey-Ling and Claudia Wenzel</head>
+                <p>The <hi rend="italic">Spell Spoken by Buddha <foreign xml:lang="sa">Amitābha</foreign>
+                    </hi> (<hi rend="italic">Amituo fo shuo zhou
+                        </hi>
+                    <foreign xml:lang="zh">阿彌陀佛說咒</foreign>; hereafter: <hi rend="italic">
+                        <foreign xml:lang="sa">Amitābha</foreign> Spell</hi>) is engraved on an
+                    entrance wall of cave <hi rend="bold">46</hi> at the Grove of the Reclining
+                    Buddha (Wofoyuan <foreign xml:lang="zh">臥佛院</foreign>). A signature by a certain
+                    “Renunciant Xuanying <foreign xml:lang="zh">沙門玄應</foreign>” follows the spell
+                    and enables it to be dated to the last decade of the <hi rend="italic">kaiyuan
+                        </hi>
+                    <foreign xml:lang="zh">開元</foreign> era (713–741). In the <hi rend="italic">
+                        <foreign xml:lang="ja">Taishō</foreign>
+                    </hi> edition, the
+                    spell is presented as an autonomous scripture, which is not included within any
+                    sutra. No translator is named.<note>T#369, 12: 352a22–b3.</note>
+                </p>
+                <p>The spell (<hi rend="italic">zhou </hi>
+                    <foreign xml:lang="zh">咒</foreign>)
+                    consists of seemingly meaningless Chinese characters that transliterate a <hi rend="nh">Sanskrit</hi> spell, interspersed with instructions on the correct
+                    pronunciation of the foreign Sanskrit syllables. At the end of the
+                    transliteration, a short note indicates the purpose of reciting the spell: “If
+                    you can receive and uphold [this spell] according to instruction, you will be
+                    destined for rebirth in the Buddha-land of <foreign xml:lang="sa">[A]mitābha
+                        </foreign>
+                    <foreign xml:lang="zh">若能如法受持，決定得生彌陀佛國</foreign>.”</p>
+                <div>
+                    <head>Versions of the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi>
+                    </head>
+                    <p>The <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi>
+                        has been widely practiced, not only in the Pure Land <foreign xml:lang="zh">淨土</foreign> School, but in other schools as well, such as the
+                        Zhenyan/Shingon <foreign xml:lang="zh">真言</foreign>, Tiantai/Tendai <foreign xml:lang="zh">天台</foreign>, and the Caodong/<foreign xml:lang="ja">Sōtō</foreign>
+                        <foreign xml:lang="zh">曹洞</foreign> branch of the
+                        Chan/Zen <foreign xml:lang="zh">禪</foreign> School. The <hi rend="italic">Spell</hi> was an important part of the funeral rituals practiced by
+                        these schools, and is so still today.<note>
+                            <ref type="biblio" target="matsumoto_shokei2006">1</ref>; <ref type="biblio" target="Sasaki_Daiju2013">25</ref>.</note> The recitation of the <hi rend="italic">Spell</hi> removes the sins of the deceased, to ensure
+                        that they will be reborn in <foreign xml:lang="sa">Amitābha</foreign>’s Pure
+                        Land. </p>
+                    <p>Twenty-four texts, three in Sanskrit, five in Tibetan, and sixteen in
+                        Chinese, include the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi>. All set out the methods and merits
+                        of reciting the <hi rend="italic">Spell</hi>.<note>For a complete list of
+                            the texts see <ref type="biblio" target="Sasaki_Daiju2013">25–26</ref>.</note> The versions of the <hi rend="italic">Spell</hi>,
+                        however, carry different titles, and are of diverse lengths and vary in the
+                        number of syllables. Sasaki Daiju <foreign xml:lang="zh">佐々木大樹</foreign>
+                        classifies them into five types, gives a reconstruction of the respective
+                        Sanskrit texts, and identifies their features.<note>
+                            <ref type="biblio" target="Sasaki_Daiju2013">27–35</ref>.</note> He also shows that his
+                        classification bears on the origin of the name of Buddha <foreign xml:lang="sa">Amitābha</foreign> as well as the evolution of the <hi rend="italic">Spell</hi>.<note>
+                            <ref type="biblio" target="Sasaki_Daiju2013">35–38</ref>.</note> The present discussion
+                        will not deal with the whole genre nor with the debate over the definition
+                        of the Buddha’s name. Instead, we focus on the version carved at the Grove
+                        of the Reclining Buddha and its appearance in collections of ritual
+                        texts.</p>
+                </div>
+                <div>
+                    <head>The Spell in Collections of Ritual Texts</head>
+                    <p>The <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi>
+                        was incorporated in three collections of ritual practices. The first of
+                        these is found in a section on rituals relating to <foreign xml:lang="sa">Amitābha</foreign> (Mituo bu <foreign xml:lang="zh">彌陀部</foreign>) in
+                        the encyclopedia, <hi rend="italic">Pearl Grove in the Garden of the
+                            Law</hi> (<hi rend="italic">Fayuan zhulin </hi>
+                        <foreign xml:lang="zh">法苑珠林</foreign>),<note>
+                            <ref type="biblio" target="Soerensen2011b">295</ref>.</note> compiled by Daoshi <foreign xml:lang="zh">道世</foreign> (d. 681) shortly before 664. The reader is told that “this
+                        divine spell already circulated in ancient times; its efficacy and benefits
+                        can never be fully expressed.”<note xml:id="IndianTradition">T#2122, 53:
+                            0735c9: “<foreign xml:lang="zh">此之神呪先已流行，功能利益不可說盡。</foreign>” Based on
+                            this text passage, <ref type="biblio" target="Soerensen2011a">190, note
+                                35</ref>, suggests that the <hi rend="italic">
+                                <foreign xml:lang="sa">Amitābha</foreign> Spell</hi> was “originally part of the
+                            Indian tradition.” The earliest manuscript in Sanskrit mentioned by <ref type="biblio" target="Sasaki_Daiju2013"/> dates from the mid-twelfth
+                            century. <ref type="biblio" target="Sasaki_Daiju2013">40, note
+                            5</ref>.</note> But before quoting the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi> in full,<note>T#2122,
+                            53: 735c1–8.</note> the <hi rend="italic">Pearl Grove in the Garden of
+                            the Law</hi> cautions that, unless the pronunciation is correct, the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi>
+                        cannot unfold its salvific qualities.</p>
+                    <p>Following the complete transliteration of the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi>, the reader finds ritual
+                        instructions about when and how to recite the <hi rend="italic">Spell</hi>,
+                        and the benefits that will be received. Such benefits increase in proportion
+                        to the number of complete recitations. The ultimate goal of reciting the <hi rend="italic">Spell</hi> is, however, to forge ties with Buddha <foreign xml:lang="sa">Amitābha</foreign>, and thus secure rebirth in his Pure
+                        Land in the West. The ritual instructions read in full:</p>
+                    <quote>In the morning, clean your mouth [by chewing] a tooth
+                            wood,<note>Literally, a willow branch (<hi rend="italic">yangzhi
+                                </hi>
+                            <foreign xml:lang="zh">楊枝</foreign>). The term ‘willow branch’
+                            is a standard interpretation of the Indian word for ‘tooth wood’ in the
+                                <hi rend="italic">vinaya</hi> rules. However, it is unclear whether
+                            willow branches were ever used as tooth wood. On oral hygiene practiced
+                            by the ordained and the lay, see <ref type="biblio" target="Heirman_Torck2013">109–114, especially 110</ref>.</note>
+                        scatter flowers and burn incense; then kneel down upright in front of the
+                        Buddha image, put your palms together, and recite [this spell] seven times,
+                        two times seven times, or three times seven times. [In this way], the
+                        transgressions of the Four Grave Acts and the Five Heinous Crimes<note>The
+                            Four Grave Acts (<hi rend="italic">si zhong </hi>
+                            <foreign xml:lang="zh">四重</foreign>) are transgressions of the monastic discipline leading
+                            to expulsion from the sangha; the Five Heinous Crimes (<hi rend="italic">wu ni </hi>
+                            <foreign xml:lang="zh">五逆</foreign>) refer to the most
+                            severe crimes that can be committed, including matricide and patricide.
+                                <ref type="biblio" target="Blum2002">281–282, note 46</ref>, says
+                            that one main concern of the Pure Land movement, drawing on the <hi rend="italic">
+                                <foreign xml:lang="sa">Mahāparinirvāṇasūtra</foreign>
+                            </hi>, was to save sinners who had
+                            committed these crimes, as well as saving <hi rend="italic">icchantikas</hi> (<hi rend="italic">yichanti </hi>
+                            <foreign xml:lang="zh">一闡提</foreign>). In this respect, the ritual context of
+                            the <hi rend="italic">
+                                <foreign xml:lang="sa">Amitābha</foreign>
+                                Spell</hi> accords with the contents of scroll 22 of the <hi rend="italic">
+                                <foreign xml:lang="sa">Mahāparinirvāṇasūtra</foreign>
+                            </hi>, which is carved on wall d in
+                            cave <hi rend="bold">46</hi>. There it is stated that those who have
+                            committed the Four Grave Acts and the Five Heinous Crimes, as well as
+                            icchantikas, all possess Buddha-nature (<hi rend="italic">you foxing
+                                </hi>
+                            <foreign xml:lang="zh">有佛性</foreign>).</note> will be
+                        eliminated. Your present body will no longer be injured by all the
+                        calamities [of illness and untimely death], and, when your life comes to an
+                        end, you will achieve rebirth in the Land of Immeasurable Life. Further,
+                        this <hi rend="italic">Spell</hi> can transform the body of a woman [in this
+                        life] into a body of a man [in the next life]. Now, apart from examining the
+                        Sanskrit text [of the spell], we have, among others, consulted a true
+                        Brahman monk. The power of this <hi rend="italic">Spell</hi> is
+                        inconceivable. Moreover, if it is recited one hundred times every day in the
+                        morning, in the evening, and at noon, it eliminates the Four Grave Acts and
+                        the Five Heinous Crimes, and pulls out the root of all transgressions
+                        without exception, granting you rebirth in the West. If you can faithfully
+                        recite it two hundred thousand times, then you will grow the seedlings of
+                            <hi rend="italic">bodhi</hi>, and attain Non-Regression (<hi rend="italic">bu tuizhuan </hi>
+                        <foreign xml:lang="zh">不退轉</foreign>).<note>Refers to not going back on the bodhisattva path,
+                            so that bodhisattvahood is achieved.</note> If you recite it three
+                        hundred thousand times, then you will meet Buddha <foreign xml:lang="sa">Amitābha</foreign> face-to-face, and will be destined to achieve
+                        rebirth in the Pure Land of Bliss.<note xml:id="note398">T#2122, 53:
+                            735c9–18: “<foreign xml:lang="zh">於晨朝時，用楊枝淨口，散華燒香；佛像前胡跪合掌，口誦七遍，若二七、三七遍，滅四重、五逆等罪；現身不為諸橫所惱，命終生無量壽國。又此呪能轉女身，令成男子。今別勘梵本，并問真婆羅門僧等。此呪威力不可思議。但旦、暮、午時，各誦一百遍，能滅四重、五逆，拔一切罪根得生西方。若能精誠滿二十萬遍，則菩提芽生得不退轉。誦滿三十萬遍，則面見阿彌陀佛，決定得生安樂淨土。</foreign>”</note>
+                    </quote>
+                    <p>The second collection that included the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi> is the main liturgical
+                        work by Zhisheng <foreign xml:lang="zh">智昇</foreign> (668–740), who is best
+                        known as the compiler of the <hi rend="italic">Kaiyuan Era Catalog of
+                                <foreign xml:lang="sa">Śākyamuni</foreign>’s Teachings</hi> (<hi rend="italic">Kaiyuan shijiao lu </hi>
+                        <foreign xml:lang="zh">開元釋教錄</foreign>; T#2154, 55: 477–723). In 739, Zhisheng completed his
+                            <hi rend="italic">Assembled Rites for Veneration and Confession based on
+                            the Sutras</hi> (<hi rend="italic">Ji zhu jing lichan yi </hi>
+                        <foreign xml:lang="zh">集諸經禮懺儀</foreign>)<note>T#1982, 47: 456b2–474c15.
+                            Translation of the title after <ref type="biblio" target="Stevenson2008">167</ref>.</note> at the Western Chongfu Monastery <foreign xml:lang="zh">西崇福寺</foreign> in Chang’an <foreign xml:lang="zh">長安</foreign>. This work is a collection of canonical repentance
+                        liturgies in two scrolls, of which the second scroll is dedicated
+                        exclusively to Pure Land liturgies proclaimed by Shandao <foreign xml:lang="zh">善導</foreign> (613–681).<note>
+                            <ref type="biblio" target="Stevenson2008">166–167</ref>.</note> Zhi­sheng quotes the
+                            <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi>
+                        without any comments.<note>T#1982, 47: 463c24–29. </note>
+                    </p>
+                    <p>A third work incorporating the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi> is the <hi rend="italic">Rite
+                            Involving Intonation of the Buddha’s Name and Recitation of Sutras
+                            According to the Five Tempos of the Pure Land</hi> (<hi rend="italic">Jingtu wu hui nianfo songjing guanxing yi </hi>
+                        <foreign xml:lang="zh">淨土五會念佛誦經觀行儀</foreign>; T#2827, 85: 1242c3–1266a7)<note>The text printed
+                            in the modern <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi> edition is based on Dunhuang manuscripts: The
+                            edition of the second scroll reflects P. 2066, and that of the third
+                            scroll P. 2250 and P. 2963. The first scroll is lost. This work is an
+                            expanded version of Fazhao’s <hi rend="italic">Hymns for the Abbreviated
+                                Rite Involving Intonation of the Buddha’s Name According to the Five
+                                Tempos of the Pure Land</hi> (<hi rend="italic">Jingtu wuhui nianfo
+                                lue fashi yi zan </hi>
+                            <foreign xml:lang="zh">淨土五會念佛略法事儀讚</foreign>;
+                            T#1983, 47: 474c18–482a7), which was written by him around 774 in
+                            Chang’an for Pure Land ritual worship in monasteries in the capital as
+                            well as in the provinces. See <ref type="biblio" target="Stevenson2008">163–164</ref>.</note> by the Pure Land patriarch <hi rend="nh">Fazhao</hi>
+                        <foreign xml:lang="zh">法照</foreign>
+                            (746/747–838/839).<note>His main biography is found in the <hi rend="italic">Biographies of Eminent Monks</hi> (<hi rend="italic">Gaoseng zhuan </hi>
+                            <foreign xml:lang="zh">高僧傳</foreign>); T#2059,
+                            50: 389a17–b22. For a reflection on Fazhao’s biography see <ref type="biblio" target="Stevenson1996"/>.</note> Here, the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign>
+                            Spell</hi>
+                        <note>T#2827, 85: 1244a12–20.</note> follows immediately after
+                        a complete copy of the shorter <hi rend="italic">
+                            <foreign xml:lang="sa">Sukhāvatīvyūha-sūtra</foreign>
+                        </hi>, the <hi rend="italic">Sutra
+                            Spoken by the Buddha on <foreign xml:lang="sa">Amitābha</foreign>
+                        </hi>
+                            (<hi rend="italic">Fo shuo Amituo jing </hi>
+                        <foreign xml:lang="zh">佛說阿彌陀經</foreign>; T#366, 12: 346b24–348b18, that is: <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Sutra</hi>). After the
+                            <hi rend="italic">
+                            <foreign xml:lang="sa">Amitā­bha</foreign> Spell</hi>,
+                        instructions on its pronunciation and ritual performance are given in a
+                        fashion very similar to those in the <hi rend="italic">Pearl Grove in the
+                            Garden of the Law</hi>. Fazhao adds an explanation not found in the <hi rend="italic">Pearl Grove</hi>, saying: “When this <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> with [its inherent]
+                        meritorious virtue is performed in ritual, it is not necessary to recite
+                        [the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Sutra</hi>]
+                            <foreign xml:lang="zh">此陀羅尼及功德能作法事時，不須誦之</foreign>.”<note>T#2827, 85:
+                            1244b2–3.</note><!--  (this is again one of the shortcuts). -->
+                    </p>
+                    <p>Fazhao then continues with “Accounts of Rebirths in the West (<hi rend="italic">wangsheng xifang ji </hi>
+                        <foreign xml:lang="zh">往生西方記</foreign>)”, in which he names prestigious Pure Land masters who,
+                        on account of the recitation of the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Sutra</hi> and the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi>, achieved rebirth in the
+                        Pure Land of the West. Fazhao mentions, among others, the patriarchs Tanluan
+                            <foreign xml:lang="zh">曇鸞</foreign> (476–572) and Daochuo <foreign xml:lang="zh">道綽</foreign> (562–645), and gives a long account of the
+                        marvellous incidents surrounding the death of Huiyuan <foreign xml:lang="zh">慧遠</foreign> of Mount Lu <foreign xml:lang="zh">盧山</foreign> (334–416)
+                        and his transfer to the Pure Land of the West.</p>
+                </div>
+                <div>
+                    <head>The Spell as an Appendix to the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Sutra</hi>
+                    </head>
+                    <p>As Fazhao’s liturgical work clearly shows, the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi> was transmitted as an
+                        appendix to the popular Chinese translation by <foreign xml:lang="sa">Kumārajīva</foreign> (344–413) of the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign>
+                        Sutra</hi>.<!--<note>T#366, 12: 346b24–348b18. </note>--> An early text <hi rend="nh">witness</hi> of the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi> following the <hi rend="italic">
+                            <hi rend="nh">
+                                <foreign xml:lang="sa">Amitābha</foreign>
+                            </hi> Sutra</hi>
+                        is the stone-carved sutra FS 0074 from the Fangshan canon.<note>
+                            <ref type="biblio" target="FS_SJ2000">2: 484</ref>. </note> Most
+                        manuscripts from Dunhuang reproducing the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi>
+                        <note>
+                            <ref type="biblio" target="Taisho_Dunhuang_Concordance2015">116–117</ref>, lists 23
+                            such manuscripts that correspond to T#369. However, this list cannot be
+                            considered complete, as it includes only manuscripts that have the <hi rend="italic">
+                                <foreign xml:lang="sa">Amitābha</foreign> Spell</hi>
+                            after the end title of the <hi rend="italic">
+                                <foreign xml:lang="sa">Amitābha</foreign> Sutra</hi>. In many cases, the <hi rend="italic">
+                                <foreign xml:lang="sa">Amitābha</foreign> Spell</hi>
+                            follows immediately after the main text of the <hi rend="italic">
+                                <foreign xml:lang="sa">Amitābha</foreign> Sutra</hi>, and the
+                            end title is written only after the spell has been quoted; see, for
+                            example, P. 2226-2.</note> also show it as an appendix to the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign>
+                            Sutra</hi>.<note>The version of the <hi rend="italic">
+                                <foreign xml:lang="sa">Amitābha</foreign> Sutra</hi> that is contained in
+                            the modern printed <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi> edition, however, is followed not by the
+                                <hi rend="italic">
+                                <foreign xml:lang="sa">Amitābha</foreign>
+                                Spell</hi> (this would result in an undesirable double entry of
+                            T#369), but by another, shorter spell, the <hi rend="italic">Spell
+                                Spoken by the Buddha of Immeasurable Life on Rebirth in the Pure
+                                Land</hi> (<hi rend="italic">Wuliangshou fo shuo wangsheng jingtu
+                                zhou </hi>
+                            <foreign xml:lang="zh">無量壽佛說往生淨土呪</foreign>; T#366, 12:
+                            348b2–18), attributed to the first Pure Land Patriarch <foreign xml:lang="sa">Nāgārjuna</foreign>
+                            <foreign xml:lang="zh">龍樹菩薩</foreign> (second to third century), who is said to have
+                            received it in a dream.</note>
+                    </p>
+                    <p>Originally, the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign>
+                            Spell</hi> was not part of the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Sutra</hi>. However, it seems to have appeared
+                        quite early in Chinese Buddhism, and was added for use in Esoteric Buddhism.
+                        A small piece of evidence even suggests that the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi> was already part of the
+                        Indian tradition.<note>
+                            <ref type="biblio" target="Soerensen2011a">190, note
+                                35</ref>. See also above, footnote <ptr type="footnote" target="IndianTradition"/>.</note>
+                    </p>
+                    <p>Another early spell for achieving rebirth in the Pure Land, the <hi rend="italic">Divine Spell for Weeding Out all Obstructive Karmic Roots
+                            for Obtaining Rebirth in the Pure Land</hi> (<hi rend="italic">Ba yiqie
+                            yezhang genben desheng jingtu shenzhou </hi>
+                        <foreign xml:lang="zh">拔一切業障根本得生淨土神咒</foreign>; T#368, 12: 351c–352a), was already in use in
+                        the fifth century. When Esoteric Buddhism flourished in the <hi rend="italic">kaiyuan </hi>
+                        <foreign xml:lang="zh">開元</foreign> era
+                        (713–741), spells were regularly associated with the three Pure Land sutras,
+                        and a certain systematization took place.<note>
+                            <ref type="biblio" target="Soerensen2011b">294–295</ref>, and <ref type="biblio" target="Soerensen2011a">190, note 35</ref>.</note> In this context,
+                        the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi>
+                        may have been carved on wall h of cave <hi rend="bold">46</hi> as an
+                        addition or even correction to the already completed carving of the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Sutra</hi> on
+                        wall f.</p>
+                </div>
+                <div>
+                    <head>The Text of the Spell as Carved in Cave <hi rend="bold">46</hi>
+                    </head>
+                    <p>The <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi> on
+                        the entrance wall h of cave <hi rend="bold">46</hi> in the Grove is carved
+                        immediately after the <hi rend="italic">Spell of the Glorious Buddha Crown
+                                <foreign xml:lang="sa">Dhāraṇī</foreign>
+                        </hi> (<hi rend="italic">Fo­ding zunsheng tuoluoni zhou </hi>
+                        <foreign xml:lang="zh">佛頂尊勝陀羅尼咒</foreign>). The carving of the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi> is unfinished; only
+                        eighteen characters from different parts of the spell have been engraved.
+                        The missing characters can be reconstructed (fig. <ptr target="Dharani_Tablegrey.svg"/>) with reference to the version
+                        preserved in the Fangshan canon (FS 0074), and the canonical version found
+                        in the modern <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi>
+                        edition (T#369).<note>For the reconstructed text, see the transcription
+                            below on p. <ptr type="infra" target="transcriptionAmitabhaSpell"/>.
+                        </note> The version carved at the Grove seems to be closer to the Fangshan
+                        version, as the last extant character, <hi rend="italic">bo </hi>
+                        <foreign xml:lang="zh">跛</foreign>, is identical with the same character of the
+                        Fangshan version, while a different character, <hi rend="italic">duo
+                            </hi>
+                        <foreign xml:lang="zh">跢</foreign>, is in the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> edition.<note>T#369,
+                            12: 352b2.</note>
+                    </p>
+                    <p>Judging from the colophon of the Fangshan version, its <hi rend="italic">terminus post quem</hi> is 711. The colophon records that nuns from
+                        Renqiu County <foreign xml:lang="zh">任丘縣</foreign> of Yingzhou Prefecture
+                            <foreign xml:lang="zh">瀛洲</foreign> donated the carving of the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Sutra</hi>,
+                        along with the <hi rend="italic">Great Penetrating Broad Expansive Sutra on
+                            Repentance, Eliminating Sins, [Attaining] the Adornments and
+                            [Eventually] Becoming a Buddha</hi> (<hi rend="italic">Datong fangguang
+                            chanhui miezui zhuangyan chengfo jing </hi>
+                        <foreign xml:lang="zh">大通方廣懺悔滅罪莊嚴成佛經</foreign>; T#2871, 85: 1338c21–1355c7). According to the
+                            <hi rend="italic">Taiping Record on the Universe</hi> (<hi rend="italic">Taiping huanyu ji </hi>
+                        <foreign xml:lang="zh">太平寰宇記</foreign>), Renqiu
+                        County belonged to Yingzhou Prefecture from 622 to 711.<note>
+                            <ref type="biblio" target="Taiping_hyj2007">vol. 3, 1341</ref>. We are
+                            grateful to Chen Tingting <foreign xml:lang="zh">陳婷婷</foreign> for this
+                            information.</note>
+                    </p>
+                    <!--Among the versions in the three ritual collections mentioned above, the one in the Rite Involving Intonation of the Buddha’s Name According to the Five Tempos of the Pure Land by Fazhao (746/747–838/839) is very close to the version in the Grove, too. The character, “<hi rend="italic">bo </hi>
+                        <foreign xml:lang="zh">跛</foreign>”, is preserved here as well. By contrast, the versions in the other two collections are shorter and lack many characters. The text in the Grove can thus also be reconstructed on the basis of Fazhao’s version.<note>For four differences from the reconstruction based on the Fangshan version, see the notes in the transcription.</note> This possibility deserves further consideration, as it is known that Fazhao was active in Sichuan<note/>
+                    </p> 
+                    
+                    
+                    <p>The Fangshan version of the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi> is followed by a colophon recording certain nuns from the Renqiu County <foreign xml:lang="zh">任丘縣</foreign> of Yingzhou Prefecture <foreign xml:lang="zh">瀛洲</foreign> donated the carving of the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Sutra</hi>, along with the <hi rend="italic">Great Penetrative Broad Expansive Sutra on Repentance, Eliminating Sins, [Attaining] the Adornments and [Eventually] Becoming a Buddha</hi> (<hi rend="italic">Datong fangguang chanhui miezui zhuangyan chengfo jing </hi>
+                        <foreign xml:lang="zh">大通方廣懺悔滅罪莊嚴成佛經</foreign>, T#2871, 85: 1338c21–1355c7).<note>
+                            <ref type="biblio" target="FS_SJ2000">2: 484</ref>.</note> According to the <hi rend="italic">Taiping Record on the Universe</hi> (<hi rend="italic">Taiping huanyu ji </hi>
+                        <foreign xml:lang="zh">太平寰宇記</foreign>), Renqiu County belonged to Yingzhou Prefecture from 622 to 711.<note>
+                            <foreign xml:lang="zh">欽定四庫全書　太平寰宇記卷六十六    宋　樂史　撰　河北道十五</foreign>. I am very grateful to Chen Tingting <foreign xml:lang="zh">陳婷婷</foreign> for this information.</note> The Fangshan version thus was produced before 711. As we know that the version of the Grove was carved in 733 or slightly later,<note>For a discussion of the date, see the article by Sassmann and Tsai in the present volume, p. xx.</note> the Fangshan version turns out to be earlier than the Grove version. Yet both versions testify of the wider diffusion of the spell in North and South China by the first half of the eighth century.</p>-->
+                    <p>Among the versions in the three ritual collections mentioned above, the one
+                        in the <hi rend="italic">Rite Involving Intonation of the Buddha’s Name and
+                            Recitation of Sutras According to the Five Tempos of the Pure Land</hi>
+                        by Fazhao is very close to the version in the Grove, too. The character, <hi rend="italic">bo </hi>
+                        <foreign xml:lang="zh">跛</foreign>, is preserved
+                        here as well. By contrast, the versions in the other two collections are
+                        shorter and lack many characters. The text in the Grove can thus also be
+                        reconstructed on the basis of Fazhao’s version.<note>The reconstruction
+                            based on Fazhao’s version differs in four instances from the
+                            reconstruction based on the Fangshan version, see the notes to the
+                            transcription.</note> This possibility deserves further consideration,
+                        as it is known that Fazhao was active in Sichuan<note>
+                            <ref type="biblio" target="Stevenson2008">163</ref>.</note> and strongly promoted the
+                        recitation of the <hi rend="italic">Spell</hi>. Nevertheless, the carving of
+                        the <hi rend="italic">Spell</hi> in the Grove took place in 733 or slightly
+                            later<note>For a discussion of the date, see the article “The <hi rend="italic">Sutra of the Glorious Buddha Crown <foreign xml:lang="sa">Dhāraṇī</foreign>
+                            </hi>” by Manuel Sassmann and
+                            Sueyling Tsai in the present volume.</note> and was most likely not
+                        executed under Fazhao’s influence.</p>
+                    <p>Instead, the spell at the Grove bears the signature of Monk Xuanying
+                        <!-- <foreign xml:lang="zh">玄應</foreign> -->. He was the abbot of Qiyan
+                        Monastery <foreign xml:lang="zh">棲巖寺</foreign> in Anyue and is famous as
+                        calligrapher of two more colophons in the
+                            county<!--, one in Qianfozhai <foreign xml:lang="zh">千佛寨</foreign>, and the other in Yuanjue Cave <foreign xml:lang="zh">圓覺洞</foreign>-->.<note>
+                            For more about Xuanying see “Actors” in the article “The Central Section
+                            C at the Grove of the Reclining Buddha” by Lothar Ledderose in the
+                            present volume.</note> Based on the style of the calligraphy, it appears
+                        that Xuanying wrote both spells on the entrance wall h.</p>
+                    <p>The position of the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi> on the entrance wall h of cave <hi rend="bold">46</hi>, together with the <hi rend="italic">Spell of the
+                            Glorious Buddha Crown <foreign xml:lang="sa">Dhāraṇī</foreign>
+                        </hi>,
+                        reinforces the potential for salvation in the ritual area between the Life
+                        Prolonging Banner on wall i, the image of a Thousand Armed Thousand Eyed
+                        Perceiver of the World’s Sounds Bodhisattva at the end of the passage way,
+                        and the inner sanctuary of the cave.<note>For more details see “The Banner
+                            Carved on Wall i of Cave <hi rend="bold">46</hi>” by Martin Bemmann in
+                            the present volume.</note> While the <hi rend="italic">Spell of the
+                            Glorious Buddha Crown <foreign xml:lang="sa">Dhāraṇī</foreign>
+                        </hi>
+                        prevents untimely death and unfortunate rebirth, the <hi rend="italic">
+                            <foreign xml:lang="sa">Amitābha</foreign> Spell</hi> ensures
+                        rebirth in the Western Pure Land of Buddha <foreign xml:lang="sa">Amitābha</foreign>.</p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

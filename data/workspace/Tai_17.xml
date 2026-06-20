@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tai_17">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">萬恭《聽泉枕》刻銘，1572－1573年</title>
+                <title xml:lang="en">Wan Gong, Pillow for Listening to the Water from the Spring, 1572–1573</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tai（摩崖原石）</repository>
+                        <idno type="inventory">Tai_17</idno>
+                        <idno type="EDEp">Tai_17</idno>
+                        <idno type="jinshi">sutra-000301</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Wan Gong, Pillow for Listening to the Water from the Spring, 1572–1573</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="1" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_postcard_03_20cm.jpg">Photograph of 1924 showing the original position of Tai 17 north of the Lofty Mountain and Flowing Water Pavilion</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tai_17"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>萬恭《聽泉枕》刻銘，1572－1573年
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Written by the Superintendent of the Grand CanalIn Tai 12, Wan Gong refers to this position as Zongli hedao 總理河道, which is the title also found in the Veritable Records of the Ming Dynasty: see 65: 1568. 19a has zong總, 17a (12: 29b) does not. in charge of Military Affairs, Left Vice Minister of War Wan Gong [1515-1591].</p>
+                <p>PILLOW FOR LISTENING TO WATER FROM THE SPRING</p>
+                <p>Director of the Bureau of Irrigation and Transportation in the Ministry of Works工部都水 is an abbreviation for 工部都水清吏司, see 7279. 19a omits the four characters 工部都水, but they appear in 17a (12: 29b) and in Tai 13. Wang Shen, Secretary Zhang Kewen, and Subprefectural Magistrate of Tai’an Li Fengyang carved the stone.19a has “stone” (shi 石), as has Tai 13. 17a (12: 29b) does not.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

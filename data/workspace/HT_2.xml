@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HT_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">海檀寺碑陰題記</title>
+                <title xml:lang="en">Votive Inscription on the Rear of the Haitan Monastery Stele</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>HT（摩崖原石）</repository>
+                        <idno type="inventory">HT_2</idno>
+                        <idno type="EDEp">HT_2</idno>
+                        <idno type="jinshi">sutra-000492</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Votive Inscription on the Rear of the Haitan Monastery Stele</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="90"/>
+                                        <height quantity="178"/>
+                                    </dimensions>
+                                </support>
+                                <condition>差 / poor</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0560" when-custom="武成:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-haitanmonasterystele"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of HT 2. Fu Sinian Library of the Academia Sinica (Taibei), published in 172.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">162</citedRange></bibl>
+                        <bibl><ref target="#YenChuanying2008"/><citedRange unit="page">173</citedRange></bibl>
+                        <bibl><ref target="#HT_zaojingbei"/><citedRange unit="page">中央研究院數位典藏目錄</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#"/></bibl>
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">175, 178</citedRange></bibl>
+                        <bibl><ref target="#ZhongChonglin2006"/><citedRange unit="page">298</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">162</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="HT_2_rub_JN__DSC3934.JPG">Rubbing B of HT 2 and HT 3</ref></bibl>
+                        <bibl><ref target="HT_2_rub_Sinica.jpg">Rubbing A of HT 2. Courtesy of the Institute of History and Philology, Academia Sinica</ref></bibl>
+                        <bibl><ref target="HT_r_2_DSC_0053.JPG">Rear of the Haitan Monastery stele. Photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HT_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><g rend="variant">大</g><g rend="variant">亝</g><g rend="variant">東</g><unclear>平</unclear><unclear>郡</unclear><g rend="variant">須</g><g rend="variant">昌</g><g rend="variant">縣</g><g rend="variant">海</g><g rend="variant">檀</g><g rend="variant">寺</g><g rend="variant">碑</g>
+<lb n="2"/><unclear>夫</unclear><unclear>門</unclear>旨理<unclear>淵</unclear><g rend="standard">寂</g>，<unclear>疑</unclear><unclear>凝</unclear><g rend="variant">然</g>澄湛。百非不<unclear>能</unclear><unclear>然</unclear>非其非，千是無
+<lb n="3"/>以是其是。形言絕相，万<g rend="variant">像</g>無<unclear>能</unclear><unclear>比</unclear><unclear>化</unclear>其色。十<unclear>住</unclear>猶<g rend="variant">疑</g>，
+<lb n="4"/>豈<unclear>凡</unclear><unclear>□</unclear><unclear>風</unclear>情之<g rend="variant">所</g><g rend="variant">觀</g>也？自非應說教門，<g rend="variant">真</g>常叵顯。是以
+<lb n="5"/><unclear>降神</unclear>閻<unclear>浮</unclear>，曜靈光扵<g rend="variant">羅</g>衛，<g rend="standard">戒</g>風<unclear>吹</unclear>扵大<unclear>千</unclear><unclear>于</unclear>，<unclear>慈</unclear><g rend="variant">海</g><g rend="variant">流</g>
+<lb n="6"/>扵十<unclear>域</unclear>。慧鏡<g rend="variant">照</g><unclear>愚</unclear>，若琉<g rend="standard">璃</g>之<unclear>現</unclear><unclear>忍</unclear>色<unclear>影</unclear><unclear>彩</unclear>。<unclear>魔</unclear>道廻<unclear>心</unclear><unclear>正</unclear>，有
+<lb n="7"/><g rend="variant">緣</g>皆<g rend="variant">益</g>。<unclear>攝</unclear><unclear>捐</unclear>影雙林，息障邁<g>於</g>千<unclear>□</unclear>，<unclear>□</unclear>不疏□五住
+<lb n="8"/>之蹤，何能信矣！□此處應為一空格，表示對佛的尊敬。162；173及讀□。<persName>佛</persName><unclear>弟子</unclear><unclear>□乎</unclear><persName>比丘 法 慧 ，</persName>欲<unclear>使</unclear><unclear>發</unclear><unclear>聖</unclear><unclear>心</unclear>教<unclear>再</unclear>
+<lb n="9"/><g rend="variant">彰</g>，<g rend="variant">神</g>暉重<unclear>朗</unclear><unclear>明</unclear>，<g rend="variant">遠</g><unclear>召</unclear><unclear>沼</unclear><unclear>□</unclear>工，奉<g rend="variant">剛</g>彫玉，<g rend="variant">置</g>靈<unclear>尊</unclear><unclear>馬</unclear>扵<g rend="variant">上</g>堪；
+<lb n="10"/>剟<g rend="variant">觀</g>音經扵下<unclear>□</unclear>。<g rend="standard">願</g><unclear>使</unclear><unclear>發</unclear>皇道<unclear>□</unclear><unclear>竄</unclear><unclear>□</unclear><unclear>興</unclear><unclear>其</unclear>，父師常<unclear>樂</unclear>，<g rend="variant">邑</g>
+<lb n="11"/><g rend="variant">儀</g>諸<unclear>人</unclear>，<g rend="variant">龍</g><g rend="variant">華</g><g rend="variant">初</g>會，法<unclear>界</unclear><unclear>有</unclear>形，<g>等</g>成正覺。其頌曰：
+<lb n="12"/>真趣幽微，<unclear>弗</unclear><unclear>可言宣</unclear>。<unclear>大慈垂訓</unclear>，<unclear>以教流</unclear>傳。<unclear>初演</unclear>鹿
+<lb n="13"/>苑，靈<g rend="variant">鷲</g>陳<g rend="variant">章</g>。摧魔伏道，如日<g rend="variant">照</g>霜。<unclear>敬</unclear>造<unclear>□</unclear><unclear>形</unclear>，<g rend="variant">置</g>于
+<lb n="14"/><unclear>巖</unclear><unclear>壑</unclear>。刊<g rend="standard">經</g>揚<g rend="variant">義</g>，法<g rend="variant">流</g><unclear>□固</unclear><unclear>枯涸</unclear>。
+<lb n="15"/>大齊皇建<supplied reason="lost">元年庚</supplied>辰歲，<supplied reason="lost">九</supplied>月己酉<supplied reason="lost">朔</supplied>三<supplied reason="lost">日辛</supplied>亥造<unclear>經</unclear>碑。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Now, purport and principle are deep and quiescent, firmly clear and transparent. The hundred negations cannot negate its negation; none of the thousand affirmations can affirm its affirmation. Devoid of attributes in appearance and language, none of the ten thousand images can compare to its form. Even tenth-stage [bodhisattvas] still doubt it; [how could it] be contemplated by ordinary beings? If [the Buddha] had not responded to expound the Gate of the Teaching, the True Constant could not have manifested. Therefore, [the Buddha] sent down his spirit to Jambu[dvīpa], [where] his numinous light shone forth in [Kapila]vastu. The wind of precepts blew across chiliocosms, the ocean of compassion flew to the ten regions. The mirror of wisdom illumined the foolishness just as beryl reveals form and shadow. [Followers] of Māra and of [non-Buddhist] ways repented [since] those who are influenced by and responsive to the Buddha all benefit. Taking up the shade [under] the twin trees, his breath stopped and he stepped into the thousand […] […]. If one does not clear away and realize the traces of the five entrenchments, how could one have faith?</p>
+                <p>The Buddha’s disciple, bhikṣu Fahui, wishing to cause the holy teachings to appear again and the divine glory to be bright once more, summoned […] artisans from afar, and offered hard jade to carve it. He placed numinous images in the top niches, and had a Guanyin Sutra carved […] below. He prays that the Imperial Way […] flourishes, that father and teacher always be happy, that members of the Buddhist association [take part in] the first assembly under the dragon-flower tree, and that the beings in the Dharma Realm all achieve correct awakening.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

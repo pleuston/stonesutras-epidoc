@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="XL_3">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">貞觀十三年齊士圓等造佛殿像刻經題記</title>
+                <title xml:lang="en">Votive Inscription of 639 by Qi Shiyuan and Others on the Making of a Buddhist Shrine and the Carving of Sutras</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">XL_3</idno>
+                        <idno type="EDEp">XL_3</idno>
+                        <idno type="jinshi">sutra-000403</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Votive Inscription of 639 by Qi Shiyuan and Others on the Making of a Buddhist Shrine and the Carving of Sutras</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                                <condition>保存狀況良好，上方數排中幾字損壞 / good; in the upper rows some characters damaged</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Weijiasun_qj"/><citedRange unit="page">1: 189–191</citedRange></bibl>
+                        <bibl><ref target="#Tangwenshiyi"/><citedRange unit="page">10499</citedRange></bibl>
+                        <bibl><ref target="#Jinshicuibianbuyi"/><citedRange unit="page">1526</citedRange></bibl>
+                        <bibl><ref target="#Guanzhongshikewenzixinbian"/><citedRange unit="page">16910–16911</citedRange></bibl>
+                        <bibl><ref target="#Tanaka_Ichimatsu1926"/><citedRange unit="page">47a–47b</citedRange></bibl>
+                        <bibl><ref target="#NakamuraJihe1986"/><citedRange unit="page">525–526</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2000fID"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#Hirata2018"/><citedRange unit="page">59–60</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#BuHuanyufangbeilu"/><citedRange unit="page">20268a</citedRange></bibl>
+                        <bibl><ref target="#Weijiasun_qj"/><citedRange unit="page">1: 189–196</citedRange></bibl>
+                        <bibl><ref target="#Tangwenshiyi"/><citedRange unit="page">10498–10499</citedRange></bibl>
+                        <bibl><ref target="#Jinshicuibianbuyi"/><citedRange unit="page">1526–1527</citedRange></bibl>
+                        <bibl><ref target="#Guanzhongshikewenzixinbian"/><citedRange unit="page">16910–16914</citedRange></bibl>
+                        <bibl><ref target="#Guanzhongjinshiwenzicunyikao"/><citedRange unit="page">10519–10520</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">311</citedRange></bibl>
+                        <bibl><ref target="#Omura1915"/><citedRange unit="page">1: 542</citedRange></bibl>
+                        <bibl><ref target="#Matsumoto1919"/><citedRange unit="page">256–257</citedRange></bibl>
+                        <bibl><ref target="#Sugiyama1924"/><citedRange unit="page">16</citedRange></bibl>
+                        <bibl><ref target="#Tanaka_Ichimatsu1926"/><citedRange unit="page">47a–49b</citedRange></bibl>
+                        <bibl><ref target="#Ikeda1932"/><citedRange unit="page">1301</citedRange></bibl>
+                        <bibl><ref target="#Horyuji_okagami1933"/><citedRange unit="page">6–7 (Japanese section); 3 (English section)</citedRange></bibl>
+                        <bibl><ref target="#Suwa1941"/><citedRange unit="page">40–41</citedRange></bibl>
+                        <bibl><ref target="#Fujiwara1982"/><citedRange unit="page">text volume: 120</citedRange></bibl>
+                        <bibl><ref target="#NakamuraJihe1986"/><citedRange unit="page">525–526</citedRange></bibl>
+                        <bibl><ref target="#LiuHui1990"/><citedRange unit="page">35</citedRange></bibl>
+                        <bibl><ref target="#Otagi1997"/><citedRange unit="page">505–506</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2000fID"/><citedRange unit="page">3–4</citedRange></bibl>
+                        <bibl><ref target="#Shaanxi_KGYJY2013"/><citedRange unit="page">38–39</citedRange></bibl>
+                        <bibl><ref target="#Hirata2018"/><citedRange unit="page">59–66</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Xianling_shrine_rub_DSC_8724_cut1.jpg">Rubbing of the Votive Inscription of 639 by Qi Shiyuan and Others on the Making of a Buddhist Shrine and the Carving of Sutras taken from the south side of the shrine’s stone base; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="Xianling-3.jpg">Votive Inscription of 639 by Qi Shiyuan and Others on the Making of a Buddhist Shrine and the Carving of Sutras on the south side of the shrine’s stone base; photograph taken in 2018</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:XL_3"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><supplied reason="lost">貞觀</supplied>十三<g>秊嵗</g>次 <g>巳</g>亥<g>正</g>月乙巳<g rend="specialfont">𦙚</g>一日，右監門中郎<g>將</g>、<g rend="specialfont">𨒂</g>
+<lb n="2"/><supplied reason="lost">陵</supplied>子<g>齊</g>士<g>貟</g>，恒<g>州</g>行<g>唐</g>人也。王保府折衝都尉<g>趙</g>伽，<g>頻</g>陽府 
+<lb n="3"/>田<g>阿</g>女，<g>懐</g>信府果<g>䝘</g>都尉獨<g>孤範</g>，天<g>齊</g>府 <g>㪶</g> 律瓌，長<g>豊</g>府王 
+<lb n="4"/><g>仁</g>感，頻陽府<g>閞</g>文瓚，左右監門<g>挍尉</g>、三原縣令、撿<g>挍</g>陵署令
+<lb n="5"/>崔 <g>毉</g>王，署丞裴<g>珉</g>，内省<g>禦</g>侮<g>尉郭</g>元宗，■■■陵<g rend="specialfont">𥨊</g>二<g rend="specialfont">𠩄</g>宿
+<lb n="6"/><g>衛</g>人，吕村、任村、王村、<g>劉</g>村、朱村、<g>唐</g>禄村、房村、<g rend="specialfont">𡊮</g>吕村、謝村宿
+<lb n="7"/><g rend="specialfont">𦒳</g><g>䒭</g>。<g>但</g>士<g>貟</g>奉■■■<g>詔</g>，賜以<g>终</g>身供奉■■陵<g rend="specialfont">𥨊</g>，許生<g>死</g>
+<lb n="8"/>不<g>離</g>宫<g rend="specialfont">𨶔</g>，<g>縱</g>令<g>灰骨</g><g>喪</g>軀，無<g>能報國</g>。今<g>分㓣䆠</g>禄之資，<g>爲</g>■
+<lb n="9"/>太<g>武</g>皇帝、太<g rend="specialfont">𥡆</g>皇<g>后</g>，<g>敬</g>造石佛<g>殿</g>一<g rend="specialfont">𠩄</g>，并造 <g>弥</g><g>陁</g>像、二<g>菩薩</g>、 
+<lb n="10"/><g>師</g>子、香<g>爐</g>座，<g>四</g>面<g>為</g>宫内存<g>亡</g>寫《金<g>㓻</g>波<g rend="specialfont">𠰥</g>》、《<g>觀</g>世音<g rend="specialfont">𦀇</g>》各一
+<lb n="11"/>部，及《一<g>切</g><g rend="specialfont">𦀇</g>目》。<g>昔</g>前<g>漢</g><g rend="specialfont">𢿙</g>終□運，長安<g>絕跡</g>三<g>秊</g>。<g>後</g>随<g>暦</g>季 
+<lb n="12"/>之期，天下分<g>崩</g>累載。軍兵<g>萁斂</g>而給，<g rend="specialfont">𪏭</g><g>庶</g>㭊 骸而食。<g rend="specialfont">𣅜</g>悲杼 
+<lb n="13"/>柚之<g>空</g>，咸<g>結</g>傾 <g>匡</g>之恨。金<g>苻</g>去其王室，玉帛出自<g rend="specialfont">𥝠</g>門。<g>四</g>國 
+<lb n="14"/>是遑，三川<g rend="specialfont">𠰥</g>沸。■■■太上皇 膺天順命，伐罪 弔<g>民</g>。<g rend="specialfont">𤼲</g>義晉
+<lb n="15"/>陽，<g>除</g>凶<g>亰</g>輔。八<g>荒懐</g>服，萬<g>國</g>朝宗。率<g>圡</g>來穌，群生<g>再</g>造。荷斯
+<lb n="16"/>極□，建<g>此</g>神<g>㓛</g>。託聖<g>徳</g><g>扵</g>渡 横流，仰<g>慈</g>悲而登<g>佊岸</g>。 <g>設</g>使<g>髙</g>
+<lb n="17"/>山 銷<g>隟</g>，大<g>谷</g>陵移，<g rend="specialfont">兾</g><g>䒭</g>日月而長懸，同天地之永固。■■■ 
+<lb n="18"/><g>此報</g>■聖上之<g>㤙</g>，<g rend="specialfont">兾</g>存萬代，但<g rend="specialfont">𢙢</g>無識之<g>徒</g>，<g>輒</g>有<g>輕</g><g rend="specialfont">𣪷</g>。<g>後</g><g rend="specialfont">𠰥</g>
+<lb n="19"/>有人<g rend="specialfont">𩫈</g>打佛像，破<g>㓕經</g>字者，<g>願</g>當<g>〃来</g>世恒<g>堕</g>三塗地<g>獄</g>，世 
+<lb n="20"/><g>〃</g>不<g>復</g>人身，常<g>值灾窮</g>之<g>報</g>。 
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="rub">巳</lem><rdg wit="ZhangZong2000fID">乙</rdg></app>
+<app><lem>㪶</lem><rdg wit="Mao Wei">[百+升]</rdg></app>
+<app><lem wit="ZhangZong2000fID">瓌</lem><rdg wit="Tangwenshiyi Mao Wei Hirata">瓌</rdg></app>
+<app><lem wit="ZhangZong2000fID">仁</lem><rdg wit="Tangwenshiyi Mao Wei">仁</rdg></app>
+<app><lem wit="Tangwenshiyi Wei">毉王</lem><rdg wit="ZhangZong2000fID Hirata">璧玉</rdg></app>
+<app><lem wit="rub ZhangZong2000fID">弥</lem><rdg wit="Tangwenshiyi Mao Hirata">彌</rdg></app>
+<app><lem wit="rub Wei">波</lem><rdg wit="Tangwenshiyi">般</rdg></app>
+<app><lem wit="rub">三</lem><rdg wit="Mao">之</rdg></app>
+<app><lem>随</lem><rdg wit="Mao">陏</rdg></app>
+<app><lem wit="rub">㭊</lem><rdg wit="Tangwenshiyi Wei ZhangZong2000fID Hirata">折</rdg></app>
+<app><lem wit="rub Tangwenshiyi Wei Hirata">傾</lem><rdg wit="ZhangZong2000fID">頤</rdg></app>
+<app><lem wit="rub Tangwenshiyi Hirata">王</lem><rdg wit="Mao">主</rdg></app>
+<app><lem wit="rub Tangwenshiyi Wei Hirata Mao">膺</lem><rdg wit="ZhangZong2000fID">應</rdg></app>
+<app><lem wit="ZhangZong2000fID">弔</lem><rdg wit="Tangwenshiyi Wei Mao Hirata">弔</rdg></app>
+<app><lem wit="Wei ZhangZong2000fID">群</lem><rdg wit="Tangwenshiyi Mao Hirata">羣</rdg></app>
+<app><lem wit="Tangwenshiyi">扵渡</lem><rdg wit="Mao Wei ZhangZong2000fID Hirata">以濟</rdg></app>
+<app><lem wit="Wei Hirata">銷隟</lem><rdg wit="ZhangZong2000fID">鎖鏁</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>[Dedicated] on the first day, an yisi day, of the first month of the thirteenth year, a jihai year, of the zhenguan era [February 9, 639], [by] the Commandant to the Right of Gate Surveillance,This military rank is part of a system of central military units stationed at the capital for the defense of the city, the palace, and the emperor. Gate Surveillance (jianmen 監門) is one unit of the Sixteen Guards (shiliu weifu 十六衛府) system, which was reorganized from the former Twelve Guards (shi’er weifu 十二衛府) system in 636, see 424 and 427. In a rotating system, militiamen quartered at the capital’s Five Garrisons (wufu 五府) provided service in the Sixteen Guards. the [Dynasty Founding] Viscount of Yanling [County],This title of Qi Shiyuan is spelled out in full (延陵縣開國子) at the end of column 7 of the text of the Stele of Emperor Taiwu and Empress Mu Making Offerings to the Stone Images. Qi Shiyuan, a native of Xingtang in Hengzhou;Qi Shiyuan’s native place must have been close to present Xingtang County 行唐縣, Hebei Province. [together with] the Assault-Resisting Commandant of Wangbao Garrison,Like Pinyang, Huaixin, Tianqi, and Changfeng Garrisons named in the inscription further below, Wangbao Garrison is one of the Assault-resisting Garrisons (zhechong fu 折衝府) of the Garrison Militia (fu bing 府兵) system, a peculiarity of the Tang military system. The Assault-resisting Garrisons were affiliated with the Sixteen Guards, see 119–120. 505–506 explained that all of the above five garrisons were located close to the Metropolitan Prefecture (Jingzhao fu 京兆府), i.e., the capital Chang’an, and he identified the former locations of Pinyang and Tianqi Garrisons. For an overview of the Tang military system, see 44–48, who translates fu bing as “regimental army.” Zhao Jia; Tian A’nü of Pinyang Garrison; the Adjutant 61, note 6, classifies the position of guoyi duwei 果毅都尉 as that of a fuguan 副官, an aide, assistant, or, in a military context, an adjutant. of Huaixin Garrison, Commandant Dugu Fan; Hulü Huan of Tianqi Garrison; Wang Xiugan of Changfeng Garrison; Guan Wenzan of Pinyang Garrison; the Commandant of the Gate Guards to the Right and Left, Magistrate of Sanyuan District Acting as Director of the Mausoleum, Cui Biyü; the Aide to the Director, Pei Min; the Defender Against Invaders of the Inner [Palace] Department, Guo Yuanzong; the Imperial Bodyguards of two offices of the Imperial Mausoleum, [namely,] the elders of the guards of Lü Village, Ren Village, Wang Village, Liu Village, Zhu Village, Tanglu Village, Fang Village, Yuanlü Village, and Xie Village.These guards were recruited from military households of the aforementioned villages as part of the rotating Garrison Militia system, see note above.</p>
+                <p>[Among these men], only [Qi] Shiyuan received an imperial command conferring attendance to the mausoleum upon him till the end of his life, and allowing him not to leave the palace gates in life and death. Even if his bones burned to ashes and his body was annihilated, he could not repay his country [for the honor so done to him].</p>
+                <p>Now, [the above men] have partitioned their income from their salaries as officials, and reverently had constructed a stone Buddha hall for Emperor Taiwu and Empress Taimu, as well as images of Amitābha, two bodhisattvas, lions, and a base [decorated with] an incense burner. On the four sides [of the stone Buddha hall] will be copied two individual texts, viz. the Diamond [Perfection of] Wisdom [Sutra], and the Sutra on the Perceiver of the World’s Sounds respectively; and the Catalog of All Scriptures for the sake of the living and deceased of the inner palace.</p>
+                <p>Long ago, when the Former Han [dynasty] came to an end and its fortune [declined], Chang’an was wiped out for three years. Later, during the final phase of the Sui [dynasty], the empire fell to pieces year by year. Extortionate taxes squeezed [the folk] to supply the troops, and commoners split bones for food. All lamented the ruin of common industry; Zhuyou zhi kong 杼柚之空 is an allusion to the ode titled Da dong 大東 in the Book of Odes (Shi jing 詩經) under the rubric Xiao ya 小雅. The respective phrase of the ode reads: “In the Smaller East and in the Greater East, the shuttles and warp-cylinders are empty 小東、大東，杼柚之空.” According to 61, note 16, this phrase describes the suffering of the commoners who make a living by weaving. For a transcription and translation of the ode, see 154. and everyone was heartsore to distraction for loved ones lost in battle. Qingkuang zhi hen 傾匡之恨 is an allusion to the “slanting basket” (qingkuang 頃筐) of the ode titled Juan’er 卷耳 under the rubric Zhou nan 周南 in the Book of Odes (Shi jing 詩經). 61, note 17, points out that, out of weariness and distress, the woman waiting for her beloved one who has gone to war can not fill her slanting basket with the juan’er plants she collects. For a transcription and translation of the ode, see 3. The Golden Tally [bestowed by Heaven upon an emperor] had forsaken the imperial family; jade and silk [as tokens for peace] fled from private households. Such was the chaos in the four regions [of China], and the three rivers [of China] were aseething.</p>
+                <p>[Then] the father of the reigning emperor [i.e., Gaozu] responded to Heaven and accepted the Mandate [of Heaven]; he punished the criminals and he brought prosperity to the people. He manifested righteousness in Jinyang and rooted out evil from the capital and officialdoms. The lands of the eight cardinal directions submitted, and the ten thousand countries flocked to him in tribute. All the land breathed easy again, and all creatures were brought back to life. [In this way, the emperor] conferred this extremely [. . .] blessing, and generated this spiritual merit. He leaned upon his sagely virtue to ford the savage flood, and looked to compassion to light upon the further shore. Even were the mountains to crumble and crack, and great valleys and peaks to shift, we hope that [Gaozu’s mausoleum] may equal the sun and the moon as they are suspended forever [in the sky], and may it, like Heaven and Earth, persist steadfast for eternity!</p>
+                <p>With this [donation], we repay Your Majesty’s grace, hoping that [the donation] may last ten thousand generations; but we [also] fear that it may be easily disrespected and broken by some ignorant people. If, in later times, someone smashes the Buddhist images or defaces the words of the scriptures, may [such a person] in future, for incarnation after incarnation, constantly fall into the three evil paths of rebirth and into hell, and may [such a person] persistently not return to rebirth in human form, but receive the retribution of being burned to ashes!</p>
+            </div>
+        </body>
+    </text>
+</TEI>

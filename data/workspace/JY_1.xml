@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JY_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">巨野碑1號：《佛說父母恩重經》</title>
+                <title xml:lang="en">JY 1: Sutra on the Profound Kindness of Parents Spoken by the Buddha</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">JY_1</idno>
+                        <idno type="EDEp">JY_1</idno>
+                        <idno type="jinshi">sutra-000203</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JY 1: Sutra on the Profound Kindness of Parents Spoken by the Buddha</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Arai2002dID"/><citedRange unit="page">20–21</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="JY_1_IMG_8013_DxO_bearb.jpg">JY on the front side of the stele; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="JY_1_rubbing_stitch_CUT.jpg">Rubbing of JY 1; photograph taken in 2023</ref></bibl>
+                        <bibl><ref target="JY_1_Milchglas.tif">Location of JY 1; photograph taken in 2023</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JY_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>如是我聞：一時，佛在王舎城𦒿闍崛山中，與大比丘衆三萬八千人俱，及諸菩<g>薩</g>無量無 
+<lb n="2"/>邊八部四衆圍<g>遶</g>𠀍<g>尊</g>。時有聖者名曰阿<g>難</g>問於如來：「父母<g>㤙</g>者，其事云何？」彼諸菩<g>薩</g>咸 
+<lb n="3"/>共讃言：「善哉！」尒時如來告阿<g>難</g>曰：「汝今諦<g>聽</g>！諦<g>聽</g>！父母<g>㤙</g>德有其十種。」阿難曰：「何者 
+<lb n="4"/>名為十種<g>㤙</g>？」 一者<g>懷</g>胎守護<g>㤙</g> 二者臨産受苦<g>㤙</g>
+<lb n="5"/>三者生子忘憂<g>㤙</g> 四者迴<g>乾</g>就濕<g>㤙</g> 五者𠰸苦吐甘<g>㤙</g>
+<lb n="6"/>六者乳哺養育<g>㤙</g> 七者洗濯不淨<g>㤙</g> 八者<g>遠</g>行<g>憶</g>𫝹<g>㤙</g>
+<lb n="7"/>九者<g>為</g>造𢙣<g>業</g><g>㤙</g> 十者究<g>竟</g><g>憐</g>𢚓<g>㤙</g>
+<lb n="8"/>佛言：「善男子、善女人為於父母，能造父母<g>㤙</g>重之經，𠰥是造此經者，是真報父母<g>㤙</g>也。能 
+<lb n="9"/>造一卷，得見一佛；能造十卷，得見十佛；𠰥造百卷、<g>万</g>卷，得見百、<g>万</g>佛。緣此人造經力，故是 
+<lb n="10"/>諸佛等常當擁護，令其▢父母速得生天，離地獄苦。」尔時阿難<g>及</g>諸大衆、天、龍<g>鬼</g>、神、夜叉、 
+<lb n="11"/>羅<g>剎</g>、人、非人等，聞佛所<g>說</g>身毛皆豎，悲泣哽𠰸不能自裁，同發誓願言：「我等從今向盡扵 
+<lb n="12"/>未來際，<g>寧</g>碎此身，由如<g>微</g>塵，誓不違於如來聖教。」阿難從㘴而起，白佛言：「世尊！此經當何 
+<lb n="13"/>名之？云何奉持？」佛告阿難：「此經名為《父母<g>㤙</g>重之經》，以是名字，汝當奉持。尔時大衆聞 
+<lb n="14"/>佛所<g>說</g>，皆大歡喜，信受奉行。佛說父母<g>㤙</g>重經
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Thus I have heard. At one time the Buddha was staying at Mt. Gṛdhrakūṭa in the city of Rājagṛha, with a crowd of great bhikṣus numbering 38,000 people. In addition, bodhisattvas and incalculable and unlimited [numbers] of the eight sorts of beings, as well as of the four groups [of disciples],The “four groups” of disciples are bhikṣus , bhikṣuṇīs , upāsakas , and upāsikās . In the “Old Edition” of the sutra preserved in Dunhuang manuscripts, the four groups are enumerated in full. surrounded the World-Honored One.</p>
+                <p>Then there was a sage named Ānanda, who asked the Thus-Come One, “What sort of thing is the kindness of parents?”</p>
+                <p>All those bodhisattvas together praised him, saying “Excellent!” At that time the Thus-Come One told Ānanda, “Now you should listen carefully! Listen carefully! I will explain it to you. The virtues of the kindness of parents have ten types.”</p>
+                <p>Ānanda said, “What are the ten types of kindness?”</p>
+                <p>The Buddha said, “If a son or daughter of a good family can reproduce the Sutra on the Profound Kindness of Parents, then if they reproduce this sutra, this truly will repay the deep kindness of their parents. If they can reproduce one scroll, they will see one Buddha. If they can reproduce ten scrolls, they will see ten Buddhas. If they reproduce one hundred scrolls or ten thousand scrolls, they will see one hundred or ten thousand Buddhas. Because of the power of these people reproducing sutras, all those Buddhas will always protect them, and cause the parents of those people to quickly attain rebirth as gods, free from the suffering of the hells.”</p>
+                <p>At that time, Ānanda and the great assembly of gods, dragons, demons, yakṣas , rākṣasas , humans, nonhumans, and so on heard what the Buddha said, and their body hairs all stood on end. They wept in sorrow and were choked with sobbing, unable to stop themselves. Together they made a vow, saying “From now until the end of time, we would rather swear to pulverize our bodies into fine dust than to disobey the sagely teaching of the Thus-Come One.”</p>
+                <p>Ānanda rose from his seat and addressed the Buddha, saying, “World-Honored One, what shall we call this sutra? How should we reverently maintain it?”</p>
+                <p>The Buddha told Ānanda, “This sutra is called the Sutra on the Profound Kindness of Parents. With this name you should reverently maintain it.”</p>
+                <p>At that time, the great assembly heard what the Buddha said, and they were greatly delighted. They accepted it faithfully, and they reverently practiced it.</p>
+                <p>Sutra on the Profound Kindness of Parents Spoken by the Buddha Translation by Richard Ryan Overbey.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

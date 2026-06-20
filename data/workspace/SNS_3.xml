@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="SNS_3">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">水牛山《文殊師利所説般若波羅蜜經》碑側題記</title>
+                <title xml:lang="en">Colophon on the Narrow Sides of the Stele from Mount Shuiniu</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>SNS（摩崖原石）</repository>
+                        <idno type="inventory">SNS_3</idno>
+                        <idno type="EDEp">SNS_3</idno>
+                        <idno type="jinshi">sutra-000269</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Colophon on the Narrow Sides of the Stele from Mount Shuiniu</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="34"/>
+                                        <height quantity="202"/>
+                                    </dimensions>
+                                </support>
+                                <condition>劣 / poor</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notBefore="0558" notAfter="0661" n="公元五五八到六六一年" period="sino:dynasty:sui" cert="low" datingMethod="#gregorian-converted">公元五五八到六六一年</origDate>
+                            <origPlace corresp="place-shuiniu"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：水牛山3號拓片。汶上縣中都博物館藏品。2009年拍攝</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LaiFei1994"/><citedRange unit="page">33</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">168–169</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 75–76</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14843</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">1, 19: 14484</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21151</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4353</citedRange></bibl>
+                        <bibl><ref target="#Beitie_xulu"/><citedRange unit="page">38–39</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">168</citedRange></bibl>
+                        <bibl><ref target="#MuseumKoeln_HAW2009"/><citedRange unit="page">52</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="SNS_3_rub_G7SB7211_bw.jpg">Rubbing A of SNS 3</ref></bibl>
+                        <bibl><ref target="SNS_3_left_side_G7SB7027.jpg ">Narrow side of the stele in the Museum in Wenshang County; photograph taken in 2007</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:SNS_3"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><g rend="standard">經</g>主白石寺比丘<unclear>□□、□□</unclear>，仙<unclear>郞□□</unclear><persName>髙万太</persName>，石窟寺<persName>法嵩</persName>。邑人<persName>兗州主簿羊穆</persName>，邑人<persName>羊釋子</persName>。
+<lb n="2"/><persName>經主厲威將軍、兗州東陽平太守、 義州五城 上郡太守太山羊鍾</persName>。<persName>郡功曹束市貴</persName>。邑人<persName>奉朝請羊善</persName>，邑人<persName>羊萬歳</persName>。 
+<lb n="1"/><persName>白石寺沙門都 明建</persName>、比丘<unclear>□□</unclear>、比丘<g>僧</g>□、比丘□了、<supplied reason="lost">比</supplied>丘<unclear>□□， □□□□□</unclear>宋許□，<persName>郡中正束扈姜</persName>，□□□□□□□□□□束遠□……
+<lb n="2"/><g>龍</g>華寺<persName>曇超</persName>，<persName>束靈珎</persName>寺□□，大<unclear>□□□□□□□□</unclear>，中和寺<unclear>□□□□</unclear>，□□束□□□，<persName>郡中正束願</persName>，<persName>郡功曹束□□</persName>……
+<lb n="3"/><persName>都維那桒眀逹</persName>，<persName>都維那束</persName><unclear>□□□□□□□□□□</unclear>……
+<lb n="4"/>都維<g>那</g><unclear>□□</unclear>……
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Sutra Donors, Monk (bhikṣu) […][…] and […][…] from Baishi Monastery; the Reclusive [...],His title may have been Reclusive Gentleman (xianlang 仙郞). Gao Wan­tai from […][…];The two missing characters may have been a place name. Fasong from Shiku Monastery. The association member, Yang Mu, Recorder of Yan­zhou; the association member Yang Shizi, son of Śākya.</p>
+                <p>Sutra Donor Yang Zhong from Mount Tai, General Formidable and Powerful,This title is mentioned several times in the History of the Northern Dynasties (Beishi 北史). Governor of East Yang­ping, Yan­zhou, and Governor of the upper Commandery of Wucheng in Yizhou.Yizhou was established under the Northern Wei dynasty. The seat of this prefecture was located in today’s Weihui 衛輝 in Henan Province, about 240 km to the west of Mount Shuiniu. According to 7: 2486–2487, it was subdivided into seven commanderies and nineteen counties. The Commandery of Wucheng was established in 547, the fifth year of the wuding era of the Eastern Wei dynasty. Shu Shigui of the Commandery Personal Evaluation Section. The association member, Audience Attendant,According to 212, an “official designation of numerous low-ranking members of the Department of Scholarly Counselors.” Yang Shan. The association member Yang Wansui.</p>
+                <p>The Superintendent of Monks,The Superintendent of Monks (shamen du沙門都) is subordinated to General Superintendent of Monks (shamen tong沙門統). Both are supervised by the Great General Superintendent of Monks (da shamen tong大沙門統), the highest administrative position in the state. For more details see 51–86. Mingjian, Monk (bhikṣu) […][…], Monk (bhikṣu) Seng[…], Monk (bhikṣu) […]liao, and Monk (bhikṣu) […][…] from Baishi Monastery. […][…][…][…][…] Song Xu[…]. Commandery Rectifier, Shu Hujiang. […][…][…][…][…][…][…][…][…][…] Shu Yuan[…] ...</p>
+                <p>Tanchao of Longhua Monastery. […][…] from Shu Lingzhen Monastery. Great […][…][…][… ][…][…][…][…]. […][…] […][…] […][…] from Zhonghe Monastery. Commandery Rectifier, Shu Yuan. Shu […][…] of the Commandery Personal Evaluation Section.</p>
+                <p>Great Chief Overseer, Sang Mingda. Great Chief Overseer, Shu […][…][…][…][…][…][…][…][…][…]. Great Chief Overseer, […][…] ...</p>
+            </div>
+        </body>
+    </text>
+</TEI>

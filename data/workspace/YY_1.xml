@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="YY_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《阿彌陀佛龕贊并序》</title>
+                <title xml:lang="en">Praise of the Buddha Amitābha Niche with Preface</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">YY_1</idno>
+                        <idno type="EDEp">YY_1</idno>
+                        <idno type="jinshi">sutra-000411</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Praise of the Buddha Amitābha Niche with Preface</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Guangyuan_huangzesi_bwg2001"/><citedRange unit="page">511</citedRange></bibl>
+                        <bibl><ref target="#Guangyuan_huangzesi_bwg2004b"/><citedRange unit="page">46</citedRange></bibl>
+                        <bibl><ref target="#Sichuan_wenwu_kaogu_yjy2018"/><citedRange unit="page">124</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Guangyuan_huangzesi_bwg2001"/><citedRange unit="page">510–511</citedRange></bibl>
+                        <bibl><ref target="#Guangyuan_huangzesi_bwg2004b"/><citedRange unit="page">45–46</citedRange></bibl>
+                        <bibl><ref target="#Lei_Fan2016"/><citedRange unit="page">399</citedRange></bibl>
+                        <bibl><ref target="#Sichuan_wenwu_kaogu_yjy2018"/><citedRange unit="page">123–124</citedRange></bibl>
+                        <bibl><ref target="#Huangxia2018"/><citedRange unit="page">38–39</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="YYS_DSC06250_cut.jpg">Inscription YY 1; photograph taken in 2022</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:YY_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>阿弥陁佛龕讚并序■■弟子□□□□□□□養。出於若干原因，本文所提供的録文仍需暫視爲一種初步嘗試。特別是銘文的開頭部分，由於刻鑿較淺、照片相應區域模糊不清，以及石料本身的嚴重缺損，使得可辨性不佳。雖然銘文的第二部分（作側）保存狀況較好，但字符高度參差不齊，有時會給單字的辨識帶來困難。此前另有兩種早期録文（《廣元蒼溪陽岳寺摩崖石刻造像調查簡報》第511頁和《蒼溪縣陽岳寺摩崖石刻造像調查簡報》第46頁），可能并非依據攝影資料製作，而是現場完成。它們與本録文存在顯著差異，這或許是由於銘文所處位置臨近危險懸崖，難以接近所致。
+<lb n="02"/>佛以無爲，而爲紛然，利於法界。聖□□□，□□□□，普導群生。所以
+<lb n="03"/>而猶無常，虛空□靈，常□□□，□□□□，□□□□，□靈異識。所樂
+<lb n="04"/>殊涂，聖應多方，擁機非二，或爲慈□，□□□□，□□□良，或於周帝
+<lb n="05"/>之□，光大無乎老子。老子者，教□□□，□□□□，□之至歿，皆隨事而
+<lb n="06"/>制宜。誘何多乎，必歸一乘，一切□念，劫□興□，□能此□，異緣機降，殊方假往
+<lb n="07"/>來之處所。阿弥陁佛者，應乎□□之王，□布流名，德列□識，於迷方設教，弥
+<lb n="08"/>輪接蒼生於火宅。今大石寺□□□□者，俗姓蒲氏也，落綵之歲，早學無生、受
+<lb n="09"/>心，即於先師傳妙軌，於今際歷尋峯至此巖泉，瞻眺煙霞，忻然斯住。霜鐘
+<lb n="10"/><g>寂</g>梵聲溢谷，而長令鳥泣寒林，□悲音於遠壑。松途寂迩，攀紫藹於重
+<lb n="11"/>喦；草路萋於□□籠於石室。今有崇法弟子王戒度者，遠世間之非固，
+<lb n="12"/>知幻境之浮虛，適愛俗之華因，仰真乘之大益，忻正法之幽妙。念報佛恩，
+<lb n="13"/>建淨土於鴻崖，以酬師德。尔乃霊龕赫<g>然</g>，真相悕怡。浄眾仙僮，具如經
+<lb n="14"/>之所載。寶樓寶殿，暎珠網而昤曨；玉樹金柯，韻香風而念佛。清波鳧鷹呤七
+<lb n="15"/>覺之妙音，嘉陵頻伽引八真之道響，演斯妙相，普<g>爲</g>蒼生尅石銘心焉。乾
+<lb n="16"/>坤而永固，其贊曰：■大悲主兮，天中天！來寶化兮，應機權！起慈雲兮，陰火宅；澍
+<lb n="17"/>法雨兮，除五燃！（其一）妙樂土兮，理雑心；導群品兮，懸感兹！風樹響兮，稱般若；水
+<lb n="18"/>流動兮，唱毗尼！□□□□□□□□□十五日弟子王戒度表，慶訖歷代供養 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>A secure translation of the inscription was not possible because the transcription of the text had to remain tentative for several reasons. In particular the introductory part of the text has suffered from a combination of shallow carving, blurriness of that part of the photograph, and a considerable loss of stone. While the inscribed characters are better preserved in the second (right-hand) part of the text, they nevertheless display a considerable variation in height that sometimes causes problems in identifying individual characters. Two earlier transcriptions that were probably not made from a photograph, but on-site, 511, and 46, differ significantly from the present transcription, probably due to the difficult access to the inscription that is located next to a dangerous drop-off.</p>
+                <p>Selective translations of the inscription’s clearer portions are given in the introduction to this site.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

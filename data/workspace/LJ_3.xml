@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LJ_3">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">六井村碑3號：題記</title>
+                <title xml:lang="en">LJ 3: Colophon</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">LJ_3</idno>
+                        <idno type="EDEp">LJ_3</idno>
+                        <idno type="jinshi">sutra-000216</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>LJ 3: Colophon</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="NY_3-2b_tp29317_bw.jpg">Rubbing of LJ, left side with third part of colophon, Beijing University Library, Rare Book Collection 21488. Courtesy of Beijing University Library</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:LJ_3"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="33"/>上<g>報</g><g>四</g><g>恩</g>下<g>資</g>三有奉為 皇<g>帝</g>萬歲重<g>臣</g>千秋國界安寧法<g>輪</g>當轉一切眾生同盛？佛？果經<g>社</g>眾善持善？善？善清善明等<g>頓</g>首 
+<lb n="34"/>佛說<g>報</g>父母<g>恩</g>重經善俸王文昌王？耷成王俸旧文義？？張仙姚玉□□□□□□□□□慶年關歲曹秀曹佶？？成刘玉善？善<g>榮</g>？德成？文秀王能善成寫造人劉珣羅氏<g></g>
+<lb n="1"/>大宋<g>洽</g>平四年正月中奉 
+<lb n="2"/>英宗<g>皇</g><g>恩</g>勑應天下<g>州</g><g>府</g>軍監縣鎮鄉村無名寺院宮觀<g>蓋</g>及三 
+<lb n="3"/>十間<g>已</g>上與壽聖<g>為</g>額今六井村只有唐來古碑上標真<g>緣</g>寺名 
+<lb n="4"/>當村張元昌諸姓肆伯餘家各？亡祖父之良<g>緣</g>重以增成得□□ 
+<lb n="5"/>諸<g>佛</g><g>菩</g><g>薩</g>殿堂行廊空門計柒<g>拾</g>餘間元昌等於本<g>屬</g>有狀元奏名額於 
+<lb n="6"/><g>熙</g>寧二年三月二十六日<g>蒙</g>今 
+<lb n="7"/>皇勑賜壽聖寺為額交昌与曹<g>玘</g>等皆一<g>族</g>之信士志心共造碑<g>碣</g>將一件 
+<lb n="8"/><g>勑</g><g>黃</g>一<g>道</g>標題在於此<g>碑</g>慮思後代難知故記之<g>耳</g>
+<lb n="9"/><g>熙</g>寧三<g>年</g>六月四日 開字人梁玉記 
+<lb n="1"/>造碑施主諸姓記 曹<g>玘</g><g>梁</g>田成 張稹 曹允恭 石近 <g>梁</g>志成 
+<lb n="2"/>張元窖 張際 張？ 張政 張覺 張仙 張請 張濟 張倫 張傑 張成 張弼 張渐 
+<lb n="3"/>曹秀 曹濟 曹遇 曹再？王昌 曹化成 曹積 曹信 曹柋 曹文 曹用曹文信 曹？ 
+<lb n="4"/><g>梁</g>？ <g>梁</g>？ <g>梁</g>貴 <g>梁</g>玉 劉<g>宗</g> 劉貴 劉志 劉張 劉文 劉大 郭成郭瑞 李戒 
+<lb n="5"/>王衛 王詮 王用成 王清 王宗 王証 段遠 段<g>真</g> 段過 田文義 ？王 唐昌 李顏 
+<lb n="6"/>弥？ 党超 党文分党傅成 党王 弥<g>真</g><g>左</g>成 嚴能 劉？成 弥瞻 
+<lb n="7"/>本寺行者 曹善？ 
+<lb n="8"/>亡遏<g>施</g>主張文昌<g>梁</g>？ 曹堃 王昱 刘斌勑正 王<g>晟</g>
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,1174 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shaanxi_volume3" xml:lang="en">Shaanxi Volume 3</title>
+                <title n="shaanxi_volume3" xml:lang="zh">陜西省第三卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="x"/>
+            </seriesStmt>
+
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>18.09.2024</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>file created</item>
+            </change>
+            <change>
+                <date>03.04.2025</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>starting to insert Chinese translation</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Brandstadt_FamenSi">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">《惠恭碑》、信行與“三階教”</head>
+                <head type="author">白<!--<space n="1"/>-->偉<!--<space n="1"/>-->泉</head>
+                <div>
+                    <head>惠恭是三階教僧人嗎？</head>
+                    <p>楊維中在1999年發表的一篇文章中，稱其重讀了《禪師惠恭［大］德之碑》（以下簡稱《惠恭碑》。<ptr target="FMS_Huigong_Stele_Vorderseite_Rubbing.tif"/>），確信“惠恭乃是一位三階教僧人”，<note>楊維中<ref type="biblio" target="YangWeizhong1999">第81頁</ref>。</note>楊維中的論斷基於惠恭的若干生平事迹，尤其是惠恭與慈門寺（長期以來被視作三階教活動中心）的關聯，以及他“别立禪院”之舉（寺院分立是三階教的顯著特徵之一）。楊氏還認爲碑文中的一些詞語和概念爲三階教所獨有。雖然楊維中分析《惠恭碑》的一些細節受到了其他學者的質疑，<note>對照沈海波<ref type="biblio" target="ShenHaibo1998"/>。</note>但其惠恭乃“三階教僧人”的觀點得到了學界的認同。因此，在後來的三階教研究中，<note>對照張總<ref type="biblio" target="ZhangZong2013">第224－227頁</ref>；楊學勇<ref type="biblio" target="YangXueyong2017">第70、136頁</ref>。</note>惠恭被列爲三階教創始人信行（540－594）的“第二代或第三代信徒”。《惠恭碑》隨之被公認爲與7世紀三階教有關的史料。楊氏將惠恭判定爲三階教徒的觀點，如今已成爲解讀《惠恭碑》的導向，形成了一個解釋學循環，爲復原碑文殘缺文字及分析難解之處奠定了基礎。<note>例如，推斷碑文第7行的“三”字後爲“階佛法”。</note>楊氏的判定是否正確？根據新發現的信行及其信徒的相關資料，我們應如何解讀《惠恭碑》中的三階教内容？</p>
+                    <p>本文將就《惠恭碑》與所謂三階教之間的關係提出己見。而本文基本贊同楊維中的論斷，這個貌似簡單易了的任務隨著以下進展而變得複雜：在過去三十年中，有關三階教材料的數量、質量，以及對這些材料的理解均有改觀，特别是在金川灣石窟發現并發布信行撰述之後；<note>見白偉泉<ref type="biblio" target="Brandstadt2020"/>。</note>對這些材料的調查研究表明，三階教的史料編纂需要修正，以往判定屬於三階教的人物、經本及機構組織之間的聯繫遠不如之前所認爲的那般緊密。假如存在一個具有凝聚力、類似教派、符合通常認知的三階教面貌的團體，那不過是仰慕或參與信行活動的隋唐佛教徒鬆散群體中的一個小規模教團組織。需要明確的是，除了唐代朝廷出於政治意圖的揣測與净土宗經論的异見，三階教的實際影響力可能并不如文献中描述的那么顯著。筆者認爲，將聯繫鬆散的信行的信徒、讀者一同歸爲一個統一的“三階教”形象，歪曲了我們對隋唐佛教的認知。</p>
+                    <p>這一費解的史學議題主要從以下兩個方面影響我們分析《惠恭碑》。</p>
+                    <p>其一，此議題要求我們在閲讀碑文時要牢記，惠恭受到信行影響的證據并不能直接證明惠恭是“三階教僧人”。惠恭熟悉信行的教義和著述，這一點證據確鑿。碑文中流露出的“信行派”思想，甚至有助於解釋惠恭在此碑發現地法門寺重修中扮演的角色。自楊維中起，許多學者已經辨識出一些重要證據，可證明惠恭與信行教義之間的聯繫，并且將這種聯繫作爲判定惠恭爲三階教僧人的理由。史料編纂的更新使得我們應用這一標籤時更加謹慎。正如下文所言，很難證明惠恭是一位自覺自願的信行教義追隨者，即真正的“三階教僧人”。</p>
+                    <figure xml:id="FMS_Huigong_Stele_Vorderseite_Rubbing.tif" rend="center">
+                        <head>Rubbing of the <hi rend="italic">recto</hi> side of the <hi rend="italic">Stele of the Dhyāna
+                            Master Huigong, Bhadanta</hi>; after <ref type="biblio" target="Famensi_kaogufajue_baogao2007">p. 49, fig. 37</ref>
+                        </head>
+                        <head xml:lang="zh">《禪師惠恭［大］德之碑》碑陽拓本。采自《法門寺考古發掘報告》<ref type="biblio" target="Famensi_kaogufajue_baogao2007">第49頁，圖版37</ref>
+                        </head>
+                        <graphic url="FMS_Huigong_Stele_Vorderseite_Rubbing.tif"/>
+                    </figure>
+                    <p>其二，信行派或三階教的特質要求我們密切關注碑文中無法納入信行教義的術語和思想。正如下文所示，碑文中的諸多内容不見於信行教義，乍看之下甚至與之相左。通篇流露信行派思想的碑文中夾帶非此類者，這是反映信行信徒在7世紀下半葉唐代佛教中真實地位的重要例證。惠恭未受到其他宗派排斥，也不是教條的排他主義者。我們拋開“三階教”概念的束縛時，可以看到惠恭是一位靈活且適應性强的宗教思想家，他視情况需要借鑒多種傳統。信行一脉即其一端，并自由地將信行派思想同與之有别的内容結合起來，這表明至少在某些時候、對於某些人來説，信行教義是隋唐主流佛教的一部分。</p>
+                    <p>一旦將注意力從惠恭是否爲“三階教僧人”轉移到《惠恭碑》如何調和信行派與非信行派思想的問題上，我們就能更加明確《惠恭碑》是怎樣適應7世紀漢地佛教形勢的。該碑展現了一位深諳信行教義的僧人形象。以信行教義爲修習基礎，在修辭方面同時借鑒了佛教傳統的多個分支，碑文中的惠恭在主流佛教界開創了一條政治上頗爲成功的路徑。從傳統三階教研究史來看，這樣的形象令人深感訝异。《惠恭碑》由此極大地豐富了我們對7世紀信行教義接受、承襲情况的理解。</p>
+
+                </div>
+                <div>
+                    <head>“宗派運動”還是信行其人？</head>
+                    <p>我目前的研究試圖解釋爲何“三階教”這一史學概念具有誤導性，并認爲應當以更靈活、細緻的方式來分析衆多以往被打上此標籤的人物、經本及機構組織。<note>我的博士論文使用了此種方法，但未作詳細説明。見白偉泉<ref type="biblio" target="Brandstadt2022">第102－141頁</ref>。
+                    </note>我將闡述對三階教運動這一歷史叙事的批判性觀點，作爲分析《惠恭碑》之基礎。</p>
+                    <p>正如其他學者所説，“三階教”是一個學術新詞，幾乎没有歷史文獻使用“三階教”這一術語，以及用此術語指代一個宗派或制度化團體。<note>西本照真<ref type="biblio" target="Nishimoto1998">第6－11頁</ref>。</note>日本佛教學者於20世紀初創造了這一術語，用以關聯兩組材料。第一組是唐代的文獻記載，涉及與信行有關聯的佛教修行群體。這些記載出自群體外部甚至敵對方觀察者。第二組是新發現的直接或間接與信行及其信徒相關的寫本，最早源自敦煌，其後出自中國考古遺址和日本寺院收藏。并非所有寫本都自稱“三階教”典籍，甚至有些并未提及“三階”一詞。其内容有時與第一組材料，即來自團體外部的同時代人所述教義非常相似。除此之外，二者幾乎無相似之處。</p>
+                    <p>日本佛教學者將教團外部記述與内部寫本這兩組材料聚合在“三階教”這一標籤下時，他們在中國佛教史學觀中植入了一個持久的形象，即一個由信行創立、凝聚力頗强的教派興盛於隋開皇十年（590）至唐開元十八年（730）左右，最終遭朝廷下令禁斷。因此，一旦學術研究將某一材料認定屬於三階教，這一材料便又被用於闡述和打磨此教派先前合成的形象。這一形象反過來用於解釋所引材料，以填補論證中的缺環，并就文獻所述人物和活動做出推斷。楊維中對《惠恭碑》的解釋正是這種寬泛的史學史研究實例之一。</p>
+                    <p>我認爲，隨着越來越多有關信行及三階教資料的出現，這種方法越來越經不起推敲，誤導將所有與信行及其信徒相關的資料揉合在“三階教”這一單一標籤下，這些資料的内容和形式往往不一致；其作者有時互相貶低和否認，表明這一群體并不統一，在自我認知上顯然各不相同，并不認可同屬一個“教派”。<note>關於信行信徒中不同派别的討論，見白偉泉<ref type="biblio" target="Brandstadt2022">第102－141頁</ref>。
+                    </note>確實有個别作者將自己與“三階”這一標志聯繫起來，而相當數量的作者并未提及這一術語。因此，現代學術研究構建的“三階教”形象其實是一個幻象，即多種資料拼凑而成的混合體，這些資料并非完全源自單一的教派，因此在相互解釋时必須極其謹慎。可能有一小部分唐代佛教徒自以爲屬於一個忠於信行且具有凝聚力的教派，而教外文獻使用“三階”這一標籤時指的正是這一群體。但外部文獻在論戰中可能誇大了這一群體的凝聚力，將一個遠未定型的現象具體化了。<note>西本照真<ref type="biblio" target="Nishimoto1998">第78頁</ref>，提出了五項識别“三階教徒”的標凖：一，直接師從信行或其直系弟子；二，修習《三階佛法》；三，踐行“常不輕行”；四，在化度寺三階院或其他三階寺院出家爲僧；五，在終南山信行墓園施行露屍葬。這些標凖選擇得非常精準，幫助我們識别出衆多忠誠且具影響力的信行弟子。然而，依照西本的標凖選出的人物在許多情况下存在矛盾。一些人與非“三階”教團有密切聯繫，這削弱了“教派”這一概念的效用。此外，這些標準未能涵蓋信行更爲廣泛的影響範圍，許多不符合這些標凖的人物也接受了信行思想。《惠恭碑》就是一個典型的例子，這些識别標凖無一適用於惠恭，但惠恭顯然非常熟悉信行的教義。</note>這一群體即便存在，也隸屬於一個更龐大的、連結更爲鬆散的經本、信衆與制度網絡，即由信行撰寫的經本及以某種方式尊信行爲權威的修行者組成。這種與信行及其教義相關聯的判定標凖，應當作爲分析通常稱爲“三階教”現象的指導原則。</p>
+                    <p>以尊崇信行作爲標準來分析隋唐佛教文獻，則可以甄别出一組聯繫鬆散的經本和修行者群體，而無需過於僵化地預設其實踐、信仰和機制運作。“信行”標凖的主要優勢在於，它使我們能够辨識出聯繫的不同梯度。在梯度一端，我們發現了一些似乎將信行視爲唯一權威的文本和歷史人物，對於這些人物而言，信行的權威壓倒一切。<note>信行的一些信徒視其爲佛陀般的人物，通常用一個半專有的頭銜“四依菩薩”來稱呼他。雖然并非總是如此，但使用這一稱呼的人似乎將信行視爲唯一權威。《窮詐辯惑論》的作者（參照白偉泉<ref type="biblio" target="Brandstadt2022">第125－136頁</ref>）即屬此群體，懷感在論戰中提到的無名“三階師”（參照西本照真<ref type="biblio" target="Nishimoto1998">第137－141頁</ref>）也是如此。</note>其中有些人似乎認爲信行著作已完全取代漢地佛典之主流傳播，有些人則從制度上與那些不承認或明確拒絶信行獨有權威的佛教徒劃清界限。如果確實存在一個凝聚力强、自我意識明確的“三階教”，則由這一梯度端的佛教徒組成。</p>
+                    <p>在梯度的另一端，我們發現一些作者則視信行爲杰出僧人或值得尊敬的學者，而非唯一權威。這其中包括許多通常不被視爲“三階教僧人”的作者，如道宣（596－667）和法藏（643－712），他們均在各自的判教典籍與文獻匯編中援引信行。<note>道宣《續高僧傳》（T#2060，50：559c18－560b10）有信行傳記。法藏以中立的態度討論了信行的教義，視其爲判教（T#1866，45：481a6－13）。</note>
+                    </p>
+                    <p>許多在現代學術研究中被認爲屬於“三階教”的人物和文本實際上處於這兩端之間。敦煌文獻P.2550記述的無名禪師似乎即屬此類，其修行實踐應以信行爲榜樣，其教義借鑒了信行的獨到見解，乃至一些專用術語。顯而易見，這位無名禪師將信行及其教義視爲權威。但無名禪師的教義中有許多内容與信行及其信徒無關，這表明對於無名禪師來説，信行并非唯一權威。<note>
+                                相關討論參照白偉泉<ref type="biblio" target="Brandstadt2022">第123－125頁</ref>。</note>
+                    </p>
+                    <p>“信行”標凖還使我們能够敏鋭地察覺到那些視信行爲權威的信仰者在思想與實踐上的多樣。信行宣揚的教義是多方面的，甚至有自相矛盾之處。在宣教生涯中，他的思想顯然處於變化之中，有時甚至相當劇烈。後來那些信行的“追隨者”往往會選擇其教義中的部分内容，并大力弘揚。不同信徒以不同的方式與信行權威産生關聯，有時甚至彼此衝突。有些人完全忽視信行教義，而將信行看作符號或屬像，借此宣揚他們自己全然有别的觀念。“三階教”的形象使我們傾向於尋找信行信徒的統一性、標凖性和機制運作，而淡化或忽視他們之間的分歧。“信行”標凖則促使我們去尋找這些分歧，使我們能够清楚地描述它們。像《三階佛法密記》的作者强調了信行後期更爲激進的著作。<note>參照白偉泉<ref type="biblio" target="Brandstadt2022">第111－123頁</ref>。</note>而設計和建造金川灣石窟的群體對這些後期著作毫無興趣，注重信行較爲温和的中期著作，并將這些著作與信行文集以外的其他佛教文本聯繫起來。<note>參照白偉泉<ref type="biblio" target="Brandstadt2020"/>。值得注意的是，信行中期著作并未提及“三階”分類法。因此，將金川灣稱爲“三階教”遺址有些過於草率。金川灣顯然與信行有密切聯繫，但似乎并未强調“三階”概念，甚至可能全然摒弃了這一分類法。</note>這些對比表明，信行的教義在他去世後得到了不同程度的認可，不同的信衆群體之於他的教義各有側重。我們分析《惠恭碑》時，應當牢記信行教義接受過程中的多樣性。<note>例如，楊維中假定可以利用信行弟子裴玄證（卒於657年左右）的行爲來推斷《惠恭碑》之樹立，畢竟裴氏與惠恭都是“三階教”信徒（楊維中<ref type="biblio" target="YangWeizhong1999">第86頁</ref>）。我認爲，從裴玄證跳躍至惠恭是有問題的，此二人皆支持信行教義，但方式和程度不同，裴玄證的行爲并不能作爲推斷惠恭行爲的可靠依據。</note>
+                    </p>
+                    <p>我們應如何評定某一文本、人物或機構與信行教義的關係呢？有諸多特徵供我們評估此種聯繫。這些特徵分爲幾類：與信行直接、明確的聯繫；<note xml:id="note17_zh">一小部分具體特徵可以讓我們凖確地將某個文本或歷史人物歸入這一網絡中：直接提及曾跟隨信行學習，提及學習或尊崇信行的著作，葬於信行在終南山的埋葬地，將信行尊爲佛陀般的人物，如“四依菩薩”。這些特徵，以及注<ptr type="footnote" target="note18_zh"/>、<ptr type="footnote" target="note19_zh"/>和<ptr type="footnote" target="note20_zh"/>描述的特徵，是當前研究之主題，我將撰文詳細討論。</note>對信行派獨特思想的認可；<note xml:id="note18_zh">有一小部分特徵反映了將信行及其教法視作唯一權威，包括拒絶閲讀或接觸主流佛教經典而偏愛信行著作，以及拒絶與排斥信行教法的僧人同住（即僧團分離主義）。更多的特徵則幾乎可以確證對信行教法的虔敬，包括承認佛性普遍性，不區分僧侣地位或社會等級敬拜一切衆生，即“普敬”或“常不輕行”；以“根”爲中心對衆生分類，致力於將修行實踐和經典段落與“根”相匹配；通過多層推理試圖將此分類法建立在佛經文本基礎之上（例如：“佛經A説X；佛經B將X等同於Y；佛經C提到Y，但我們可以合理地解讀爲X”；或“佛陀説X某一天會轉生爲Y；因此，每當佛陀討論X時，我們也可以理解爲Y”）；异常關注佛經文本，尤其是佛典原文，將其視作通向佛陀并因此獲得解脱的主要途徑；對“誹謗”這一罪過有特殊的、擴展性的理解（在信行的成熟著作中，“誹謗”可能僅僅指的是對佛經文本的誤解；它甚至延伸到閲讀與自身根性不“匹配”的段落這一行爲本身）。</note>表明某一思想家已在某種程度上受到信行及其信徒影響的證據；<note xml:id="note19_zh">影響的證據可能包括：使用信行著作中的專業術語，如“啞羊僧”（更爲詳盡的術語列表見西本照真
+                                            <ref type="biblio" target="Nishimoto1998">第299－385頁</ref>）；與化度寺或其他與信行及其信徒相關的寺院有聯繫；與名爲“無盡藏”的慈善機構有關聯；認爲“魔”會阻礙讀者正確理解佛典；過分關注“善友”或“善知識”概念；强調修復舊寺院，而非建造新寺院。</note>某一文本表現出對信行所强調的主流佛教主題的興趣；<note xml:id="note20_zh">這些主題包括：主動乞食；過分熱衷極端苦行；施行林葬（見劉淑芬
+                                                    <ref type="biblio" target="LiuShufen2000"/>和劉淑芬<ref type="biblio" target="LiuShufen2008"/>的研究，她認爲林葬與三階教有關，我并不贊同這種解釋，林葬流行於6、7世紀的漢地，信行及其信徒推廣了此種葬法，但并未壟斷它）；廣義的末法思想；以往生净土爲主要修行目標，排除此生覺悟的可能性；認爲《大般涅槃經》超越了其他經典，或認爲該經爲隋唐佛教徒提供了修行的關鍵；專注於繞塔禮拜；以布施爲修行之根本；極度關注戒律，防止世俗權力處罰僧人，無論戒行是否清净。</note>在判教典籍與著述中簡單提及信行思想。<note>參照法藏關於判教的論述，見《華嚴一乘教義分齊章》T#1866，45：481a10，以及智昇（669－740）關於懺儀的論述，見《集諸經禮懺儀》T#1982，47：465b10－c13。</note>其中的一些特徵是全盤或部分認可信行教義的决定性證據（如踐行“常不輕行”這一信行派特有的修行方式），有些衹提供了間接證據（比如極度關注“苦行”），有些則僅僅表明被動接受信行影響。還有一小部分特徵表明了一種獨特的態度，即認爲信行是佛陀般的救世主，是末法時代修行佛法的唯一權威。這種態度主要通過以下方式體現：拒絶在没有信行獨特注釋的情况下閲讀佛典，或因懼怕“誹謗”之罪而不與非信徒交往。倘若在信行信徒中存在一個真正的三階教派，那麼很可能就是持有此種極端、排他性信仰的人。</p>
+                    <p>綜合來看，這一組特徵爲我們提供了靈活、多元的方法，<note>我使用的“多元”（polythetic）一詞來自司空竺<ref type="biblio" target="Silk2002"/>，其研究涉及大乘佛教史若干問題。圍繞三階教史學的諸多問題與早期大乘佛教研究中的問題頗爲相似。</note>用於分析與信行之間的聯繫。此種方法可避免誇大對信行接受程度的一致性及其信徒内部的凝聚力。</p>
+                </div>
+                <div>
+                    <head>《惠恭碑》碑文</head>
+                    <div>
+                        <head>碑文中的信行教義</head>
+                        <p>惠恭和《惠恭碑》在這一影響、宗派認同和隸屬關係的網絡中所處位置值得探討。我們將從重新審視楊維中用來認定惠恭爲三階教僧人的證據開始，當然，需要暫時拋開構成其解釋基礎的三階教單一化形象。楊氏指出了《惠恭碑》中的兩組證據來支持他的觀點。第一組是惠恭的制度性隸屬關係及其活動的地域範圍，第二組是楊氏認爲的與三階教“核心思想内容”相關的特定術語和概念。<note>楊維中<ref type="biblio" target="YangWeizhong1999">第84頁</ref>。</note>
+                        </p>
+                        <p>活動地域方面的證據：正如楊氏指出，《惠恭碑》記載惠恭在長安慈門寺師從審禪師學習，後遷至岐州法門寺。他注意到慈門寺是長安城内與信行密切相關的五所寺院之一，同時也是信行已知弟子的活動中心。<note>楊維中<ref type="biblio" target="YangWeizhong1999">第84頁</ref>。</note>岐州也是信行最爲著名的弟子僧邕（542－631）的活動地。顯然，這些地點確實是信行信徒曾經活動過的地方。<note>參照西本照真<ref type="biblio" target="Nishimoto1998">第128－129頁</ref>。</note>然而根據我們的標凖，上述并不是惠恭熟知信行教義的確鑿證據，更毋庸説證明他是“三階教僧人”了。慈門寺雖然是信行弟子的重要活動場所，但并没有證據表明該寺僅同信行教派有關聯。隋及唐初佛教寺院没有排他性的宗派歸屬。信行和他的一些弟子之所以提出建立“别院”，正是因爲缺乏一種制度化的機制来强制推行全寺院範圍的宗派認同。<note>需要注意的是，西本照真認爲居住在寺院内“三階院”中可視爲與三階教有關聯的證據，但僅居住在寺院中則不能作爲此類證據（西本照真<ref type="biblio" target="Nishimoto1998">第78頁</ref>）。</note>從惠恭在岐州的活動來推斷他所謂的三階教身份則更加牽强。惠恭在慈門寺和岐州的活動充其量有助於解釋惠恭如何熟知信行教義的間接證據及背景，需結合其他事實予以綜合考量。</p>
+                        <p>楊維中的第二組證據是碑文中某些段落出現的術語和概念性内容。他關注了《惠恭碑》第八行“心遠七憎”之後的四句話：<note xml:id="fn15_zh">楊維中<ref type="biblio" target="YangWeizhong1999">第84頁</ref>。需要注意的是，楊維中轉録碑文作“心遠七憎”（楊維中<ref type="biblio" target="YangWeizhong1999">第82頁</ref>），而正文引作“心遠七僧”（楊維中<ref type="biblio" target="YangWeizhong1999">第84頁</ref>），尚不清楚這是有意修改還是筆誤。“七憎”可能是在信行某些信徒中使用的術語（參照懷感 [卒於699年]
+                            對三階教的描述，《釋净土群疑論》T#1960，47：44c7－14）；在没有相反證據的情况下，應維持原狀，不宜修改。</note>
+                        </p>
+                        <quote>心遠七憎，<note>“七憎”很可能是在信行信徒中使用的一個術語。見注<ptr type="footnote" target="fn15_zh"/>。</note>以果收因，<note>“以果收因”這一短語有些不尋常，但這句話的邏輯顯然類似於信行及其信徒關於“普敬”和將一切衆生視爲如來的論述：因衆生未來皆可成佛，故當現就應將其視作如來藏佛加以敬拜（見霍巴德
+                            <ref type="biblio" target="Hubbard2001">第254－255頁</ref>）。我們在信行的諸多文本中發現了類似推論，衹是表述方式略有不同，如“以因驗果，以果驗因”（參見日本所傳《三階佛法》卷3，載矢吹慶輝<ref type="biblio" target="Yabuki1927"/>，别篇，第343頁）。事實上，與信行表述類似的句式也出現在《惠恭碑》下一句中，即第8行的“將時驗質”。我認爲，句中不甚常見的短語“以果收因”是爲了避免“驗”字的不當重複，因此作者用了“收”字。信行的著作刻意追求技術性且缺乏詩意，這一特點導致當有人試圖以文學化方式來表述信行教義時，會出現扭曲和奇怪的措辭，正如在這塊碑文中所見。</note>則含生𣅜佛；將時驗質，則以位獨凡；<note>“將/以X驗Y”這種語法結構僅偶見於隋唐學術著作中，但在信行及其信徒著作中却非常常見，以至於成爲了一種標志性表述。字面意思是“我們用X來證明Y”。更功能性的解釋是“X使我們能够推斷出Y”。這種表述在信行著作中很常見，因爲他熱衷於將自己的教義建立在佛經和“佛語”基礎之上。“X使我們能够推斷出Y”的結構使他能够創建一系列推論鏈，最終回溯至佛經文本（見白偉泉<ref type="biblio" target="Brandstadt2022">第58頁</ref>）。信行教義的核心在於根據衆生的根器（在本句中即爲
+                                “質”）對其進行分類。然而，對信行來説，一個人的根器并不明顯<hi rend="dash">──</hi>我們需要一些綫索來推斷自己屬於何種類别。碑文暗示，“時”使我們能够推斷自己的“質”或“位”。將此句話的邏輯稍加擴展：我們顯然處於一個佛法衰敗的時代；根據佛經中對這個時代的描述，其時大多數衆生都是墮落凡夫，即“凡”。“凡”衹能修習最簡單的佛法，即“普法”（之所以稱爲“普”，是因爲它可以在任何地方被任何人所修習）。因此，最穩妥的做法是假設我們的“位”乃“凡”。</note>上根下根，洞悟其指；真學妄學，究竟其門。<note>這兩句話表達了信行教法中的普遍觀點：我們无法假設自己能够做出正確的概念區分，無論是關於我們自身還是關於佛法修行。因此，當世最殊勝的教法是不依靠成功判别衆生根機、并將之與針對不同根機所設“别法”相匹配的教法。從碑文來看，審禪師教法符合這一標凖，無論根機高低，其皆可適用。我對“真學妄學”這一组相互矛盾的概念不甚了解，無論是出現於信行文本還是其他隋唐文獻。不過該句的邏輯顯然與前句類似，即教法適用於所有人。隱含的意思是，審禪師所授爲“普法”，而非特定的“别法”。關於“普法”及信行更廣泛的思想，見白偉泉<ref type="biblio" target="Brandstadt2022"/>，“第三章：信行的思想與著作”，特别是第87－96頁。</note>
+                        </quote>
+                        <p>楊維中認爲這一節的形式和内容頗具暗示性，指向信行教義，這一點是正確的。</p>
+                        <p>根據我對隋唐佛教思想史的理解，此處所述觀點若非源自信行，將顯得極不尋常。與純屬間接的地理證據不同，這段碑文是惠恭熟知信行及其信徒教義的確鑿證據。現存碑文使我們無法明確惠恭與此段的關係，大概記述了惠恭之師審禪師的教義。惠恭是否認可這些教義？這些語句在碑文中的突出地位表明，至少惠恭并未否定這些教義。碑文中的其他段落也表明惠恭對信行派思想持贊同態度。下文按照這些段落與信行及其教義聯繫的緊密程度，由高到低，依次討論。楊維中<ref type="biblio" target="YangWeizhong1999"/>提到了其中一些内容，但有些并未涉及。此外，部分證據較爲模糊，我會在必要時指出。</p>
+                        <list type="bullet">
+                            <item>上引段落（從“心遠七憎”到“究竟其門”）<note>《惠恭碑》，第8行。</note>體現了信行派核心内容。“以果收因，則含生𣅜佛”這一表述暗指“常不輕行”（參照注<ptr type="footnote" target="note18_zh"/>）。“將時驗質，則以位獨凡”則間接指向信行式的修行者分類法，并通過一種極具信行及其信徒特色的推論形式，隱晦地爲此種分類法提供合理性。“上根下根，洞悟其指；真學妄學，究竟其門”的邏輯基礎是衆生無論根機高低皆可修習教法之理念<hi rend="dash">──</hi>這與信行獨特的“普法”思想相呼應。相關討論，參見注<ptr type="footnote" target="note17_zh"/>－<ptr type="footnote" target="note20_zh"/>。</item>
+                            <item>“正象既遷，二階無實”<note>《惠恭碑》，第25行。</note>應確指信行後期著作中的三階劃分。信行似乎并未直接將這一劃分與佛法衰落的三個階段（即正法、像法、末法）聯繫起來，這一關聯更可能是後世信徒逐步建立的。</item>
+                            <item>對“四依”的兩次引用：<note>《惠恭碑》，第11、26行。</note>“四依”的具體内容并不確定；鑒於碑文的文體風格，不宜堅持認爲其含義單一明確。相反，此詞很可能有多重含義：既指代作爲指導佛典闡釋和佛教修行的四種依止（對於漢地佛教徒而言，以在《大般涅槃經》中的出現最爲突出），同時象徵着末法時代衆生追求佛典闡釋清晰性的理想（這一用法同樣源自《涅槃經》），還特指信行，對於某些信徒而言，信行乃此種詮釋清晰性的化身，即“四依菩薩”。<!--<note>見本卷《惠恭碑》譯文<ptr
+                                type="infrafootnote"
+                                target="note29"/>。</note>-->“四依”這一術語并非爲信行所獨有，但將其提升爲核心綱領，用以在末法時代尋求（特别是經典詮釋層面上的）確定性，却是他們的獨特創見。《惠恭碑》中“四依”的突出地位表明其與信行的聯繫。它在碑文末尾第四段銘文中的使用尤爲明顯：“四依”與“正法”“像法”以及“佛日再明”并列。<note>《惠恭碑》，第26行。</note>在碑文語境中，“四依”標志着有效佛教思想及修行實踐於末法時代的再度出現，此用法與信行有着非常緊密的聯繫。</item>
+                            <item>碑文開頭阿育王故事中引入“誹謗”概念<note>《惠恭碑》，第3行。</note>，儘管并非决定性證據，但該詞的使用暗示了對信行教義的贊同，信行將“誹謗”視爲深重且普遍存在的罪業。<note>“誹謗”這一概念并未出現在中古漢地佛教徒依據的關於阿育王叙事的主要經典《阿育王經》（T#2043）。《惠恭碑》碑文撰寫者重述阿育王故事時插入該詞，應視作與信行派有密切關聯的間接證據。</note>
+                            </item>
+                            <item>第六段碑文中并列的“魔”與“百部”：<note>《惠恭碑》，第27行。</note>本文認爲，整個第六段碑文反映了對文本和文字地位的深刻反思，這種反思深受信行對相關問題處理方式的影響。信行將書寫經典視爲接觸佛陀教法進而獲得解脱的唯一途徑。他在其著作中似乎并未認識到文本權威性有賴於傳承的忠實性，而漢地佛典傳承在許多情况下是可疑、禁不起推敲的。相反，信行信徒對此問題頗爲敏感，無疑是因信行教義之連貫性正依賴於此。他們竭力闡明文本傳承的地位，有時對這一問題的回應頗具創造性，甚至怪异。<note>見白偉泉<ref type="biblio" target="Brandstadt2022">第125－136</ref>頁關於《窮詐辨惑論》的討論。</note>《惠恭碑》第六段碑文試圖在這複雜的情境中開闢一條道路。它敏鋭地意識到碑文即一種文字記録（其上有“字”）。此文本的起源和功能是神聖且神秘的。在初看生硬的轉折中，第六段碑文隨即敦促讀者通過歸依佛典來降服四魔。我認爲，這兩句話之間的聯繫是作者對文字權威性的防禦性反應。作者堅稱文字具有神聖特質。所幸確實如此，因爲衹有具備超自然的效力和起源，書面經典（“百部”）纔能實現信行教義所預設的功能：提供權威且有效的防禦，以對抗魔障迷惑，忠實地傳承佛陀教誨。</item>
+                            <item>碑文“遂别安禪院，清凈住持”句，<note>《惠恭碑》，第12行。</note>其廣義含義模糊。楊維中等學者認爲，“别安禪院”同“不與非信行信徒雜住”這一頗具争議性的做法有關，此規定爲信行的一些信徒所推崇，唐代詔令却對其加以貶斥。確實，有一些解讀方式使此句的意思看起來與此做法相符：“他於是建立/安設（‘安’）了一所獨立（‘别’）的禪院，并［因此］得以保持清净。”信行派内部關於“别居”的主要文獻是一部僧團規制，即《制法》；如果信行信徒主要將“别居”視爲僧團制度問題，那麼將這種隔離與“清净”聯繫起來也是順理成章的。與此同時，此句之前的碑文提到“静亂殊學”，<note>《惠恭碑》，第11行。</note>可能指隋唐時期關於禪修適宜場所的論辯，即應在荒野的寧静中還是在城鎮的喧囂中禪修。結合這一背景，惠恭“别安禪院”應當是在一所原本没有禪院的寺院中設立的專用禪堂，由此可以把“清净住持”作爲後一句話的開頭，將整句理解爲：“他於是設立了一座專門的堂室以供禪修。清净住持，他……”還有第三種可能性，即碑文此處的表述可能是有意含混不清的。這種模糊性處理的動機或許是惠恭希望在信行派思想與其他教義（可能與禪宗思想有關，詳見下文）之間進行調和。相應的模糊化解讀應爲：“他於是建立了一座獨立的禪院。他清净住持。”碑文并未提供足够的上下文來做出明確判斷，所以我傾向於這種解讀。</item>
+                            <item>碑文强調惠乘作爲“善友”<note>《惠恭碑》，第18行。</note>的地位，這與信行的主張和用語一致，儘管這一措辭并非其獨有。</item>
+                            <item>碑文反復强調“戒”<note>如“終揚戒風”（《惠恭碑》，第26行）。</note>與“苦行”<note>如“苦行精誠”（《惠恭碑》，第8行）。</note>：此二者皆應視作信行及其信徒頗爲關注的隋唐主流佛教要素，因而可作爲惠恭與信行派有聯繫的間接證據。</item>
+                            <item>整篇碑文貫穿了“末法”思想：明確引用包括第六段碑文提到的“正法”和“像法”<note>《惠恭碑》，第25行。</note>，以及采用“五濁”一詞。<note>《惠恭碑》，第11行。</note>儘管時值末法濁世，碑文仍樂觀地認爲能够重獲有效佛陀教法（“法眼恒□”<note>《惠恭碑》，第27－28行。</note>“佛日再明”<note>《惠恭碑》，第26行。</note>）。這種對末法的全然確信與某種末世樂觀主義的結合，是信行及其信徒的典型特徵。</item>
+                            <item>碑文包含《佛垂般涅槃略説教誡經》節文，或許反映了其在信行教義中的突出地位。</item>
+                            <item>最後，立碑背景暗含信行派之關注點。在金川灣刻經中，信行特别强調修繕舊寺院。他解釋説，修葺殘舊寺院（而非建造新寺院）是一項頗爲適合下等根機衆生的任務。<note>見金川灣石窟《大集月藏分經略抄出》，録文和英譯文見《中國佛教石經·陝西省第一卷》<ref type="biblio" target="Shaanxi_1">第536－543、619－632頁</ref>。</note>《惠恭碑》聚焦於法門寺之重修，契合信行著作中的這一主題。</item>
+                        </list>
+                        <p>正如上文所述，《惠恭碑》呈現諸多特徵，將碑文及其主旨與信行及其教義聯繫起來。這些證據有間接的（惠恭在慈門寺學習的經歷、對戒律和苦行的重視），有暗示性的（“四依”多義但核心的使用），也有非常確鑿的（最早由楊維中<ref type="biblio" target="YangWeizhong1999"/>指出、上文標記爲第一項的核心段落，以及具有信行派含義的“二階”一詞的明確使用）。總體而言，這些特徵給人一種强烈的印象，即惠恭曾修習信行教法，且終其一生推崇教義中的某些思想。但是我們在認定惠恭的“三階僧”身份時仍需謹慎，碑文中的部分元素令這一判定變得頗爲複雜。下文作簡要探討。
+                        </p>
+                    </div>
+                    <div>
+                        <head>《惠恭碑》碑文中的非信行派材料</head>
+                        <p>《惠恭碑》碑文充斥着信行教義元素，但其中一些觀念和表述很少或從未出現在信行著作中，明顯具有其他來源。這些元素的存在表明，即使惠恭自視爲信行教義的追隨者，他也不屬於信行關係網絡中最極端的群體，即那些完全忠於信行權威的人。《惠恭碑》的許多材料無法僅通過信行著作得到合理解釋。</p>
+                        <p>碑文中的“非信行派”材料可大致分兩類：一是以“空”爲中心的論述，與般若波羅蜜多（簡稱“般若”）經論相關；二是與禪法修習和禪宗思想相關的術語及思維模式。<note>我在此無意討論非漢文佛典的相關典故，而這些典故也體現了對信行及其最核心信衆原本固守的文獻體系的偏離。</note>信行現存著述通常不引用般若經典，亦不引用中古時期漢地極爲流行的佛教論書《大智度論》（T#1509），後者是對《摩訶般若波羅蜜經》（T#223）的百科全書式注釋。同這一顯著遺漏相呼應，信行很少討論“空”。<note>信行現存撰述并未解釋他爲何回避這些話題。我們可以推測，信行認爲“空”這一主題對於他那個時代的下等根機之人來説過於深奥，但在没有發現新材料的情况下，這種推測衹能停留在假設層面。</note>相比之下，《惠恭碑》有幾處明確提到“空”。<note>如“惠空七覺，境智□□；□□度者，實無衆生”（第24－25行）；“般若實性，尸羅妙迹；化城屢遷，真空不□”（第24行）；“心相不□，國土皆空”（第26行）；“包含色聲。惠空無際，福盡有情”（第29行）。</note>相關論述的語氣，乃至僅僅提及“空”，皆與信行撰述格格不入。碑文所附《心經》也不在信行所用和所引的有限佛典範圍内。</p>
+                        <p>除了討論“空”，《惠恭碑》還多次提到禪修，并始終强調其在佛法修習道路上的重要性。<note>如“我執斷滅，明性起於禪枝”（第20行）。</note>此種對禪修的强調或可解釋碑文所述惠恭“别安禪院”（第12行）。此外，碑文中似乎還有幾處引用，其主題和範疇源自禪宗之意識形態（即最早出現於7世紀的禪宗派系），包括“頓漸宗印，終始住持”（第20行）、“觀義忘言”（第20行）、“定鏡流輝”（第22行），以及描述惠恭師從審禪師時“稽首接足，親承問道”（第9行）。這些禪宗術語及推崇禪修實踐在信行撰述中頗爲少見。信行的活動時代顯然早於禪宗文獻的出現，其撰述并未提及個人傳承、頓漸分類或對文字的否定。儘管信行通常被歸爲禪師，但他的撰述和生平顯示，他對我們通常認爲的禪修實踐并未表現出關注或興趣。因此，《惠恭碑》中的這些“禪宗”元素應視爲對信行思想的偏離。它們在碑文中的出現證明惠恭願意依賴信行以外的其他權威。</p>
+                    </div>
+                </div>
+                <div>
+                    <head>小結</head>
+                    <p>綜上所述，本文試圖厘清惠恭、“三階教”與信行教義之間的關係。我曾指出“三階教”這一概念是史學建構的産物，其實用性值得懷疑。當將其應用於惠恭和《惠恭碑》時，會導致對這一複雜文本的解讀過於簡單化，并誘使我們過度釋讀模糊的措辭（如“别院”），甚至毫無根據地補全碑文缺失部分。相反，我主張通過“信行標凖”來解讀惠恭，即評估他對信行教義的熟悉程度及聯繫緊密程度。依此標凖，我們可以確認，惠恭及碑文顯示出對信行教義的深刻瞭解。事實上，大部分碑文内容源自信行撰述或暗示信行派思想中的主題。與此同時，我們發現這些思想與禪宗和般若元素交織在一起，而後者基本不見於信行撰述。那麽應當如何理解這種糅合呢？我們對此應避免得出不恰當的結論，同時可從中獲得兩個積極的啓示。</p>
+                    <p>一個吸引人但在我看來具有誤導性的結論是，<!--<hi
+                        rend="dash">──</hi>-->惠恭乃三階教的調和者或折衷者。<note>此結論見楊維中<ref type="biblio" target="YangWeizhong1999">第90－91頁</ref>。</note>如果從傳統的三階教史學視角來理解碑文，那麼自然而然就會形成這一判斷。此視角首先會將惠恭標記爲三階教僧人，然後將碑文中出現的禪宗和般若主題視爲來自三階教外部的“污染”。由此我們不得不認爲，惠恭代表了信行的第二代或第三代部分信徒對突破初創教派的纯粹性的一種嘗試。正如筆者所論證的，這種解釋的問題在於，并不存在一個統一的三階教可供退化或偏離。信行教義確實頗爲獨特，但幾乎没有證據表明信行主張唯一權威性或要求其信徒絶對服從。最終，是信行的部分激進信徒開始將其教義視爲唯一權威，而此變化發生在他去世之後。將惠恭視爲三階教的調和者，意味着已假定他是此激進群體中的一員。但這一預設過於草率。惠恭或許（甚至可以説很有可能）是信行教義的衆多受衆之一，此類受衆樂於同時從信行教義與其他來源中汲取養分。</p>
+                    <p>我認爲，與其將《惠恭碑》看作三階教融合的證據，不如視爲信行教法同漢地主流佛教緊密聯繫的證明，至少對一些唐代僧人而言應是如此。從這一角度來看，惠恭糅合信行思想與禪宗及般若思想，反映出他缺乏三階教宗派意識，而非退化或污染。<note>碑文中各種宗派傳統的交織，爲重新解讀“别安禪院”這一模糊表述提供了依據。楊維中等學者力圖將此句解釋爲三階教分離主義的反映。正如前文所述，信行撰述中確實可見此種分離主義之迹象，并有證據表明他的一些信徒參與其中。而信行派分離主義具有高度的意識形態性，其目標是區分“普法”的追隨者與那些堅持修習更專門教法的人。無論是意識形態化的禪宗，還是般若系的哲學空性，對於信行的忠實追隨者來説，顯然都屬於專門教法。惠恭在《惠恭碑》中納入禪宗和般若主題，强烈表明他并不支持信行派的分離主義。</note>惠恭作爲政治活動家和宗教事務管理者似乎取得了成功，這還證明在7世紀中葉，信行教法并不一定視爲偏離主流佛教的异端，對於一些像惠恭這樣的僧人，是有可能將信行思想與其他佛教宗派相結合，并在其僧侣生涯取得成功的。因此，《惠恭碑》使我們能够對7世紀信行教法的承襲情况做出一些重要推斷。</p>
+                    <p>後一則啓示更偏向個人而非社會層面，《惠恭碑》中多種佛教傳統相糅合，表明惠恭是一位機敏的革新者和宗教實踐者。儘管碑文不完整，但仍清楚顯示惠恭在引用不同經典教義和靈活運用不同修辭手法方面的能力，從而爲一些難以完成或不尋常的項目賦予合法性。法門寺的修繕和擴建是此類項目中尤爲明顯的。暫且不論實現這一項目所需的幕後政治操作，碑文巧妙運用了多種合法化來源來解釋和捍衛法門寺的修繕，阿育王傳説、信行派末法思想、禪宗主題及帝王歷史，這些交織在一起，爲惠恭的活動提供了理論依據。</p>
+                    <p>拋開法門寺重修不談，碑文也來自於對權威先例的巧妙融合。此前大多數學者已指出，碑文并不完全符合“行狀”體例。正如海德堡科學院石經項目組提出的，碑似乎樹立於惠恭尚在世時（見本卷<ptr type="infra" target="alive_zh"/>），這與沈海波的觀點有所不同。<note>沈海波<ref type="biblio" target="ShenHaibo1998"/>。</note>碑文暗含支持此新觀點的證據。特别明顯的是，惠恭將碑文與《遺教經》刻經并置（<ptr target="FM-1_2_rubbing_2020.jpg"/>）。我們可以推斷，碑文的最後七段代表了惠恭對佛陀最後教誨的重現。海德堡科學院石經項目組在本卷導論中指出（見<ptr type="infra" target="maxims_zh"/>），傳爲僧璨（卒於606年）所撰《信心銘》（T#2010）即爲七段銘文之先例。此外，項目組還提出（見本卷<ptr type="infra" target="shanyou_zh"/>），可以將關於“善友”惠乘的記述視作對此不尋常立碑計劃的合理解釋。惠乘的相關記述後即關於立碑的描述；從修辭上來説，惠乘的早逝是推動并正當化立碑事件的契機<hi rend="dash">──</hi>惠恭不能讓自己的教誨像惠乘那樣在去世前未記録下來。</p>
+                    <p>總之，《惠恭碑》見證了一位深諳信行教義的僧人，他從多種傳統中汲取養分，以推動法門寺復興，并成就自己的僧侣生涯。在我看來，無法把惠恭簡單歸入某一宗派，更不用説現代學術界構想出的“三階教”那種狹隘教條化的教派了。</p>
+
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The <hi rend="italic">Huigong Stele</hi>, Xinxing, and the
+                    “Three Levels Movement”</head>
+                <head type="author">Maxwell Joseph Brandstadt</head>
+                <div>
+                    <head><!--Was Huigong a Three Levels Monk?-->A Three Levels Monk?</head>
+                    <p>In a 1999 article, Yang Weizhong <foreign xml:lang="zh">楊維中</foreign>
+                        declares that, upon rereading the <hi rend="italic">Stele of the <foreign xml:lang="sa">Dhyāna</foreign> Master Huigong, Bhadanta</hi> (below,
+                            <hi rend="italic">Huigong Stele</hi>; fig. <ptr target="FMS_Huigong_Stele_Vorderseite_Rubbing.tif"/>), he has become
+                        convinced that “Huigong was a Three Levels monk” (<foreign xml:lang="zh">惠恭乃是一位三阶教僧人</foreign>).<note>
+                            <ref type="biblio" target="YangWeizhong1999">81</ref>.</note> Yang substantiates this
+                        claim by pointing to several facts from Huigong’s life, particularly
+                        Huigong’s association with the Cimen Monastery <foreign xml:lang="zh">慈門寺</foreign> (long held to be a center of Three Levels activity) and
+                        his establishment of a “separate meditation cloister” (monastic separatism
+                        being an outstanding feature of the Three Levels Movement). He also
+                        identifies several phrases and concepts in the stele text that he considers
+                        distinctive of Three Levels thought. Although some details of Yang’s
+                        analysis of the stele have been disputed by other scholars,<note>Cf. <ref type="biblio" target="ShenHaibo1998"/>.</note> his identification of
+                        Huigong as a “Three Levels monk” has remained unchallenged. As a result, in
+                        subsequent scholarship on the Three Levels Movement,<note>Cf. <ref type="biblio" target="ZhangZong2013">224–227</ref>; <ref type="biblio" target="YangXueyong2017">70, 136</ref>.</note> Huigong
+                        has been entered into the roster of ‘second- and third-generation followers’
+                        of Xinxing <foreign xml:lang="zh">信行</foreign> (540–594), the putative
+                        founder of the movement. In tandem with this development, the <hi rend="italic">Huigong Stele</hi> has become an accepted source of
+                        historical information about the Three Levels Movement during the seventh
+                        century. Yang’s interpretation of Huigong as a member of the Three Levels
+                        has now itself become a guiding fact for interpreting the <hi rend="italic">Huigong Stele</hi>, looping around in the hermeneutic circle to serve
+                        as grounds for reconstructing missing and damaged characters in the
+                        inscription and resolving curious features of the text.<note>E.g., inferring
+                            the characters “<hi rend="italic">jie Fo fa </hi>
+                            <foreign xml:lang="zh">階佛法</foreign>” following “<hi rend="italic">san </hi>
+                            <foreign xml:lang="zh">三</foreign>” in line 7.</note> Is Yang’s
+                        identification correct? Given newly discovered sources on Xin­xing and his
+                        followers, what can we say about “Three Levels” content in the <hi rend="italic">Huigong Stele</hi>? </p>
+                    <p>Below, I will offer my own explanation of the relationship between the <hi rend="italic">Huigong Stele</hi> and the so-called Three Levels
+                        Movement. This would seem to be a straightforward project, particularly
+                        since I agree with much of Yang’s analysis. However, the task is complicated
+                        by the following development: sources on the “Three Levels Movement” have
+                        increased in number and quality over the past three decades; our
+                        understanding of these sources has also expanded, particularly since the
+                        discovery and publication of Xinxing’s texts at the Jinchuanwan <foreign xml:lang="zh">金川灣</foreign> shrine;<note>See <ref type="biblio" target="Brandstadt2020"/>.</note> a survey of these sources suggests
+                        that the historiography of the Three Levels requires modification—the
+                        network of people, texts, and institutions traditionally considered part of
+                        the “Three Levels Movement” was much less cohesive than previously thought.
+                        If there was a cohesive, sect-like group that fits the popular
+                        historiographical image of the “Three Levels Movement,” that group was a
+                        small subset of the loose group of Sui-Tang Buddhists who admired or engaged
+                        with the works of the putative Three Levels founder, Xinxing. (And to be
+                        clear: it is not obvious that such a group was prominent outside of the
+                        politically-motivated imaginings of the Tang court and Pure Land
+                        polemicists.) I believe that assimilating the loose network of followers and
+                        readers of Xinxing under the image of a monolithic “Three Levels Movement”
+                        has distorted our view of Sui-Tang Buddhism. </p>
+
+                    <p>How does this recondite historiographical issue bear on our analysis of the
+                            <hi rend="italic">Huigong Stele</hi>? There are two main consequences. </p>
+                    <p>First, it requires that, as we read the inscription, we keep in mind that
+                        evidence of Xinxing’s influence on Huigong is not immediate evidence of
+                        Huigong’s status as a “Three Levels Monk.” The evidence that Huigong was
+                        familiar with Xinxing’s teachings and writings is indeed overwhelming.
+                        “Xinxing-ite” ideas pervade the inscription and even help explain Huigong’s
+                        role in renovating Famen Monastery <foreign xml:lang="zh">法門寺</foreign>,
+                        where the stele was found. Previous scholars, beginning with Yang, have
+                        already identified some of the most important pieces of evidence for
+                        Huigong’s connection to Xinxing’s teachings. However, again beginning with
+                        Yang, they take these points of connection as grounds for labelling Huigong
+                        a member of the Three Levels Movement. Our historiographical reframing leads
+                        us to be more cautious in applying this label. Indeed, as I show below, it
+                        is difficult to prove the case that Huigong was a self-conscious, sectarian
+                        adherent of Xinxing’s teachings (i.e., a proper “Three Levels monk”).</p>
+                    <p>Second, the Xinxing-ite/Three Levels distinction requires us to attend
+                        closely to terminology and ideas in the stele that <hi rend="italic">cannot</hi> be traced to the teachings of Xinxing. As I show below,
+                        there is much in the stele that is absent in Xinxing’s teachings and even
+                            <hi rend="italic">prima facie</hi> contradicts them. The presence of
+                        non-Xinxing-ite ideas in an inscription otherwise suffused with them is
+                        important evidence for the <hi rend="italic">real</hi> position of Xinxing’s
+                        followers in the landscape of Tang Buddhism in the second half of the
+                        seventh century. Huigong was not a sectarian outcaste, nor was he a dogmatic
+                        exclusivist. When we set aside the blinders of the “Three Levels” concept,
+                        we can see that Huigong was a supple and flexible religious thinker who drew
+                        on several traditions as circumstance required. The fact that one of these
+                        traditions was Xinxing’s—and the fact that Huigong <hi rend="nh">freely</hi>
+                        combines Xinxing-ite ideas with themes quite <hi rend="nh">foreign</hi> to
+                        them—suggests that, at least for some people, some of the time, Xinxing’s
+                        teachings were part and parcel of mainstream Sui-Tang Buddhism.</p>
+                    <p>Once we orient ourselves <hi rend="italic">away</hi> from the question of
+                        whether Huigong was a “Three Levels monk” and <hi rend="italic">toward</hi>
+                        the issue of how the <hi rend="italic">Huigong Stele</hi> modulates between
+                        Xinxing-ite and non-Xinxing-ite ideas, we can come to a clearer picture of
+                        how the <hi rend="italic">Huigong Stele</hi> fit into the landscape of
+                        seventh-century Chinese Buddhism. It presents a portrait of a monk deeply
+                        steeped in Xinxing’s teachings. And with his training in those teachings as
+                        a foundation, the Huigong of the stele inscription charts a politically
+                        successful path through mainstream Buddhist circles, drawing rhetorically on
+                        many branches of Buddhist tradition simultaneously. From the point of view
+                        of traditional historiography on the Three Levels, such a portrait is deeply
+                        surprising. The <hi rend="italic">Huigong Stele</hi> thus greatly enriches
+                        our understanding of the reception and legacy of Xinxing’s teachings in the
+                        seventh century. </p>
+
+                </div>
+                <div>
+                    <head><!--The “Three Levels Movement” Versus Xinxing-->“Movement” or
+                        Xinxing?</head>
+                    <p>In currently ongoing research, I undertake to explain why the
+                        historiographical concept of a “Three Levels Movement” is misleading, and I
+                        argue that many of the people, texts, and institutions that are
+                        traditionally subsumed under this label should be analyzed in a more
+                        flexible, nuanced way.<note>I apply this approach, without giving an
+                            exhaustive defense of it, in my dissertation. See <ref type="biblio" target="Brandstadt2022"/>, “Chapter Four: Xinxing’s Followers and
+                            the Afterlife of Xinxing’s Project,” 102–141.
+                            <!--For the full critique, see Brandstadt Forthcoming.-->
+                        </note> In
+                        order to lay the groundwork for our analysis of the <hi rend="italic">Huigong Stele</hi>, I will briefly outline my critique of the
+                        historiography of the Three Levels Movement here. </p>
+                    <p>As other scholars have pointed out, <hi rend="italic">san jie jiao
+                            </hi>
+                        <foreign xml:lang="zh">三階教</foreign> is a scholarly
+                        neologism—almost no premodern source uses the term “teaching of the Three
+                        Levels” and no source uses the term to refer to a movement or
+                        institutionalized group.<note>
+                            <ref type="biblio" target="Nishimoto1998">6–11</ref>.</note> Early twentieth-century Japanese Buddhologists
+                        coined this term in order to connect two sets of evidence. The first
+                        consists of Tang-era references to a group of Buddhist practitioners
+                        associated with the figure of Xinxing. These references come from observers
+                        who are external to—even hostile to—the group they are describing. The
+                        second set consists of newly discovered manuscripts—originating first from
+                        Dunhuang, and later from Chinese archaeological sites and Japanese monastic
+                        collections—that explicitly or implicitly stem from Xinxing and his
+                        followers. Not all of these texts refer to themselves as “Three Levels”
+                        texts or even include the term “Three Levels.” The contents of these texts
+                        are, in some cases, very similar to the teachings described in the first set
+                        of evidence, the external contemporaneous descriptions. In other cases,
+                        however, they bear very little resemblance to those descriptions.</p>
+
+                    <p>When Japanese Buddhologists aggregated these two sets of sources—the external
+                        descriptions and the internal manuscripts—under the label “Three Levels
+                        Movement,” they implanted an enduring image in the historiography of Chinese
+                        Buddhism: an image of a cohesive <hi rend="italic">sect</hi>, founded by
+                        Xinxing, that flourished between 590 and roughly 730 before ultimately being
+                        suppressed by imperial decree. Consequently, once scholarship identifies a
+                        source as belonging to the “Three Levels Movement,” this source is used to
+                        further elaborate and embellish the aggregate image of the Movement. This
+                        image, in turn, is used to interpret the sources adduced to it—to fill in
+                        hermeneutic gaps and draw inferences about the figures and practices these
+                        sources describe. (We will recognize that Yang’s interpretation of the <hi rend="italic">Huigong Stele</hi> is an instance of this broader
+                        historiographical tendency.)</p>
+                    <p>I would suggest that, as more and more sources related to Xinxing and the
+                        “Three Levels Movement” have emerged, this approach has become untenable. It
+                        is misleading to aggregate all sources related to Xinxing and his devotees
+                        under the single label of the “Three Levels Movement”—the sources are often
+                        at odds, both in their content and their form; their authors occasionally
+                        disparage and disavow one another, making clear that this group was not
+                        unified; and the sources clearly vary in their self-awareness of belonging
+                        to a “movement.”<note>For a discussion of the various strands among
+                            Xinxing’s followers, see <ref type="biblio" target="Brandstadt2022"/>,
+                            “Chapter Four: Xinxing’s Followers and the Afterlife of Xinxing’s
+                            Project,” 102–141.</note> Indeed, a small subset of these writers seem
+                        to associate themselves with the emblem of the “Three Levels.” A substantial
+                        number, however, do not mention this term. Thus, the image of a “Three
+                        Levels Movement” built up in modern scholarship is a chimera—an amalgamation
+                        of sources that do not really emerge from a singular movement and should be
+                        used to interpret one another only with extreme caution. It may be that
+                        there was a small group of Tang-era Buddhists who considered themselves part
+                        of a cohesive movement devoted to Xinxing, and it is this group to which
+                        external sources refer when they use the label “Three Levels.” It may be,
+                        however, that the external sources are polemically exaggerating the
+                        cohesiveness of this group, reifying a much less formalized
+                            phenomenon.<note>Nishimoto gives five criteria for identifying
+                            “disciples of the Three Levels Movement” <foreign xml:lang="zh">三階教徒</foreign>. These criteria are: 1) studying directly under
+                            Xinxing or one of his direct disciples; 2) studying the <hi rend="italic">Buddha-dharma of the Three Levels</hi>; 3) engaging in
+                            the practice of never-disparaging; 4) being a monk at the Three Levels
+                            Cloister at the Huadu Monastery <foreign xml:lang="zh">化度寺</foreign> or
+                            another Three Levels Cloister; 5) corpse exposure and burial at
+                            Xinxing’s necropolis at Mount Zhongnan (Zhongnan Shan <foreign xml:lang="zh">終南山</foreign>; <ref type="biblio" target="Nishimoto1998">78</ref>.) These criteria are astutely
+                            chosen, and help us identify many of Xinxing’s most devoted and
+                            influential disciples. However, it remains the case that the figures
+                            selected by Nishimoto’s rubric are, in many cases, at odds with one
+                            another. Some are well-integrated into non-“Three Levels” Buddhist
+                            circles, which undermines the utility of the “movement” concept. In
+                            addition, the rubric fails to capture the broader scope of Xinxing’s
+                            influence—many figures who do not fit these criteria were receptive to
+                            Xinxing’s ideas. The <hi rend="italic">Huigong Stele</hi> is a case in
+                            point—none of these rules of recognition apply to Huigong, but Huigong
+                            is clearly deeply familiar with Xinxing’s teachings. </note> Even if
+                        this group existed, it was a subset of larger, more loosely affiliated
+                        network of texts, practitioners, and institutions—namely, texts written by
+                        Xinxing, and people who, in some way, deferred to Xinxing as authoritative.
+                        It is this criterion—affiliation with Xin­xing and his teachings—that should
+                        serve as the guiding principle for analyzing the phenomenon usually called
+                        the “Three Levels Movement.” </p>
+
+                    <p>Using deference to Xinxing as a criterion for analyzing sources on Sui-Tang
+                        Buddhism allows us to discern a loosely affiliated group of texts and
+                        practitioners without making overly rigid presuppositions about their
+                        practices, beliefs, and institutional coordination. A major advantage of the
+                        “Xinxing” criterion is that it allows us to discern a gradient of
+                        affiliation. At one end of the gradient, we find texts and historical
+                        figures who seem to consider Xinxing <hi rend="italic">uniquely</hi>
+                        authoritative—for such figures, Xinxing’s authority outweighs all
+                            others.<note>Some of Xinxing’s followers consider Xinxing a Buddha-like
+                            figure (often referring to him by a semi-technical title, “the
+                            bodhisattva of the four reliances,” <hi rend="italic">siyi pusa
+                                </hi>
+                            <foreign xml:lang="zh">四依菩薩</foreign>). Often, though not
+                            always, those who use this term seem to take Xinxing as uniquely
+                            authoritative. The author(s) of the <hi rend="italic">Treatise on
+                                Investigating Falsehoods and Resolving Delusions</hi> (<hi rend="italic">Qiong zha bianhuo lun </hi>
+                            <foreign xml:lang="zh">窮詐辯惑論</foreign>; cf. <ref type="biblio" target="Brandstadt2022">125–136</ref>) fall(s) into this camp, as do the nameless “Three
+                            Levels Masters” (<hi rend="italic">san jie shi </hi>
+                            <foreign xml:lang="zh">三階師</foreign>) who appear in Huaigan’s polemics (cf.
+                                <ref type="biblio" target="Nishimoto1998">137–141</ref>).</note>
+                        Some seem to have treated Xinxing’s writings as if they had completely
+                        supplanted the mainstream transmission of Buddhist scriptures in China, and
+                        some seem to have institutionally segregated themselves from Buddhists who
+                        failed to recognize (or explicitly rejected) the unique authority of
+                        Xinxing. If there <hi rend="italic">was</hi> a cohesive, self-conscious
+                        “Three Levels Movement,” it would have comprised Buddhists from this end of
+                        the gradient.</p>
+                    <p>At the other end of the spectrum, we find writers who treat Xinxing like an
+                        eminent monk or worthy scholiast, but not as a uniquely authoritative one.
+                        This would include many figures who are not normally considered “Three
+                        Levels Monks,” like Dao­xuan <foreign xml:lang="zh">道宣</foreign> (596–667)
+                        and Fazang <foreign xml:lang="zh">法藏</foreign> (643–712), both of whom cite
+                        Xinxing in doxographies and compendia.<note>Daoxuan includes a biography of
+                            Xinxing in the <hi rend="italic">Sequel to the Biographies of Eminent
+                                Monks</hi> (<hi rend="italic">Xu gaoseng zhuan </hi>
+                            <foreign xml:lang="zh">續高僧傳</foreign>; T#2060, 50: 559c18–560b10). Fazang
+                            discusses Xinxing’s teachings, in neutral terms, as a form of <hi rend="italic">panjiao </hi>
+                            <foreign xml:lang="zh">判教</foreign>
+                            (T#1866, 45: 481a6–13).
+                            <!--See Brandstadt Forthcoming for a discussion of these figures.-->
+                        </note>
+                    </p>
+                    <p>Many of the figures and texts that modern scholarship considers part of the
+                        “Three Levels Movement” proper in fact fall between these two poles. The
+                        unnamed Chan Master described in Pelliot 2550 appears to belong to this
+                        class—his practice seems to presuppose Xinxing as a model, and his teachings
+                        borrow some of Xinxing’s unique ideas, and even some of his unique
+                        terminology. Clearly, the unnamed Chan Master looked to Xinxing and his
+                        teachings as authoritative. But there is much in the unnamed Chan Master’s
+                        teachings that has nothing to do with Xinxing, and nothing to do with other
+                        followers of Xinxing—evidence that Xinxing was not <hi rend="italic">uniquely</hi> authoritative for the unnamed Chan Master.<note>For
+                            discussion, cf. <ref type="biblio" target="Brandstadt2022">123–125</ref>.</note>
+                    </p>
+                    <p>The “Xinxing” criterion also allows us to remain sensitive to the diversity
+                        of thought and practice among those who looked to Xinxing as an authority.
+                        Xinxing’s own teachings were multifarious and sometimes self-contradictory.
+                        Over the course of his teaching career, Xinxing’s thought clearly evolved,
+                        sometimes quite radically. Later “affiliates” of Xinxing would often pick
+                        and choose which parts of his teachings to emphasize. Obviously, different
+                        affiliates related to the authority of Xinxing in different ways, and
+                        sometimes clashed with one another. Some even ignored the content of
+                        Xinxing’s teachings altogether, and instead made Xinxing himself an icon or
+                        emblem under which they promulgated their own quite distinct ideas. The
+                        image of a “Three Levels Movement” predisposes us to look for unity,
+                        conformity, and institutional coordination between Xinxing’s followers and,
+                        in tandem, to downplay or ignore the fractures between them. The “Xinxing”
+                        criterion primes us to look for these disjunctures and allows us to describe
+                        them clearly. For example, the author of the <hi rend="italic">Sanjie Fo fa
+                            miji </hi>
+                        <foreign xml:lang="zh">三階佛法密記</foreign> emphasized Xinxing’s
+                        later, more radical writings.<note>Cf. <ref type="biblio" target="Brandstadt2022">111–123</ref>.</note> The group that
+                        designed and constructed the Jinchuanwan cave shrine, in contrast, gives no
+                        indication of interest in these later writings. Instead, the design of
+                        Jinchuanwan emphasizes Xinxing’s less strident middle period writings, and
+                        places these writings in relation to other Buddhist texts from outside the
+                        Xinxing corpus.<note>Cf. <ref type="biblio" target="Brandstadt2020"/>.
+                            Notably, Xinxing’s middle writings make no reference to the “Three
+                            Levels” taxonomy. It is overhasty, therefore, to call Jinchuanwan a
+                            “Three Levels” site—it is clearly strongly affiliated with Xinxing, but
+                            its authors seem not to have emphasized the concept of the “Three
+                            Levels,” and perhaps rejected the taxonomy entirely.</note> These
+                        contrasts suggest that Xinxing’s teachings had a varied reception after his
+                        death, with different groups of followers emphasizing different elements of
+                        his teachings. We would do well to keep in mind this apparent diversity in
+                        the reception of Xinxing as we analyze the <hi rend="italic">Huigong
+                            Stele</hi>.<note>Yang, for example, assumes that we can use the actions
+                            of Xinxing’s disciple Pei Xuanzheng <foreign xml:lang="zh">裴玄證</foreign>
+                            (died ca. 657) to make inferences about the erection of Huigong’s
+                            stele—both, after all, are adherents of the “Three Levels Movement”
+                                (<ref type="biblio" target="YangWeizhong1999">86</ref>). In my view,
+                            the leap from Pei to Huigong is problematic. The two figures both
+                            endorsed Xinxing’s teachings, but they did so in different ways and to
+                            different degrees. Pei’s actions are not secure evidence for those of
+                            Huigong.</note>
+                    </p>
+                    <p>How do we assess the relationship between Xinxing’s teachings and a given
+                        text, person, or institution? There are a variety of characteristics that
+                        allow us to gauge this affiliation. These fall into several categories:
+                        direct, explicit connections to Xinxing’s person;<note xml:id="note17">A
+                            small set of concrete attributes allows us to securely place a text or
+                            historical figure in this network: direct reference to studying with
+                            Xinxing; reference to study or veneration of Xinxing’s writings; burial
+                            at Xinxing’s necropolis at Mount Zhong­nan (Zhongnan shan <foreign xml:lang="zh">終南山</foreign>); or veneration of Xinxing as a
+                            Buddha-like figure, e.g., the bodhisattva of the four reliances (<hi rend="italic">si yi pusa </hi>
+                            <foreign xml:lang="zh">四依菩薩</foreign>). These characteristics (and the features described in
+                            notes <ptr type="footnote" target="note18"/>, <ptr type="footnote" target="note19"/>, and <ptr type="footnote" target="note20"/>,
+                            below) are the subject of ongoing research, and will be discussed in
+                            full in a future publication.</note> endorsement of unique Xinxing-ite
+                            ideas;<note xml:id="note18">There is a small set of characteristics that
+                            indicate an acceptance of Xinxing and his teachings as uniquely
+                            authoritative. These include a refusal to read or engage with mainstream
+                            Buddhist texts in favor of Xinxing’s writings and a refusal to live
+                            together with monks who reject Xinxing’s teachings (i.e., monastic
+                            separatism). A larger set provides almost dispositive evidence for a
+                            devotion to Xinxing’s teachings. They include the practice of
+                            acknowledging the universality of buddha-nature by bowing to all people
+                            without distinguishing any gradation of monastic status or social
+                            rank—“universal reverence” (<hi rend="italic">pujing </hi>
+                            <foreign xml:lang="zh">普敬</foreign>) or “the practice of never despising”
+                                (<hi rend="italic">chang bu qing xing </hi>
+                            <foreign xml:lang="zh">常不輕行</foreign>); taxonomies of beings that center on their
+                            “faculties” (<hi rend="italic">gen </hi>
+                            <foreign xml:lang="zh">根</foreign>) and focus on matching practices and scriptural
+                            passages to faculties; attempts to ground these taxonomies in the text
+                            of Buddhist sutras by using elaborate chains of inference (e.g., “Sutra
+                            A says X; Sutra B equates X with Y; Sutra C reads Y, but we are
+                            justified in reading X”; or, “The Buddha says being X will one day be
+                            reborn as being Y; therefore, every time the Buddha discusses X, we can
+                            also read Y”); unusual interest in sutra texts (particular the bare text
+                            of scripture) as the primary means of access to the Buddha, and hence to
+                            liberation; and an idiosyncratic, expansive understanding of the sin of
+                            “slander/maligning” (<hi rend="italic">feibang </hi>
+                            <foreign xml:lang="zh">誹謗</foreign>) (in Xinxing’s mature writings,
+                            “maligning” can consist in mere misinterpretation of sutraic texts; it
+                            even extends to the bare act of reading passages that are not “matched”
+                            to one’s faculties). </note> evidence that a thinker is influenced to
+                        some degree by Xinxing and his followers;<note xml:id="note19">Evidence of
+                            influence might include use of technical jargon from Xinxing’s writings,
+                            e.g., mute-sheep monk (<hi rend="italic">yayang seng </hi>
+                            <foreign xml:lang="zh">啞羊僧</foreign>) (for an extensive list of jargon, see
+                                <ref type="biblio" target="Nishimoto1998">299–385</ref>);
+                            association with Huadu Monastery (Huadu Si <foreign xml:lang="zh">化度寺</foreign>) or other monastic sites affiliated with Xinxing and
+                            his followers; association with the charitable institution known as the
+                            Inexhaustible Storehouse (Wujin zang <foreign xml:lang="zh">無盡藏</foreign>); the idea that demons (<hi rend="italic">mo
+                                </hi>
+                            <foreign xml:lang="zh">魔</foreign>) intervene to confuse
+                            readers attempting to understand scripture; inordinate interest in the
+                            concept of a <hi rend="italic">
+                                <foreign xml:lang="sa">kalyāṇamitra</foreign>
+                            </hi> (<hi rend="italic">shanyou </hi>
+                            <foreign xml:lang="zh">善友</foreign> / <hi rend="italic">shan zhishi </hi>
+                            <foreign xml:lang="zh">善知識</foreign>); and an emphasis on the restoration of old temples, as
+                            opposed to constructing new ones. </note> a text’s interest in
+                        mainstream Buddhist themes that were particularly emphasized by
+                            Xinxing;<note xml:id="note20">Such themes include actively begging for
+                            alms, as well as an inordinate interest in the other canonical
+                            austerities (<hi rend="italic">kuxing </hi>
+                            <foreign xml:lang="zh">苦行</foreign>); the practice of corpse exposure (<hi rend="italic">linzang </hi>
+                            <foreign xml:lang="zh">林葬</foreign>; see <ref type="biblio" target="LiuShufen2000"/> and <ref type="biblio" target="LiuShufen2008"/>; Liu takes corpse exposure to indicate
+                            affiliation with the Three Levels Movement, but I disagree with this
+                            interpretation—corpse exposure was “in the water” in sixth- and
+                            seventh-century China; Xinxing and his followers promoted the practice,
+                            but did not monopolize it); <hi rend="italic">mofa </hi>
+                            <foreign xml:lang="zh">末法</foreign> ideology, broadly construed; rebirth in
+                            the Pure Land as the main goal of practice, to the exclusion of
+                            awakening in this lifetime; belief that the <hi rend="italic">
+                                <foreign xml:lang="sa">Mahāparnirvāṇa</foreign> Sutra</hi> supersedes
+                            other scriptures, or provides the key to practice for Sui-Tang
+                            Buddhists; intensive practice of circumambulation; focus on giving (<hi rend="italic">
+                                <foreign xml:lang="sa">dāna</foreign>
+                            </hi>) as the
+                            foundation of practice; and inordinate interest in precepts (<hi rend="italic">jie </hi>
+                            <foreign xml:lang="zh">戒</foreign>), and
+                            preventing secular authorities from punishing monks, regardless of
+                            preceptural purity.</note> and mere mention of Xinxing’s ideas in
+                        doxography and compendia.<note>Cf. Fazang <foreign xml:lang="zh">法藏</foreign> on <hi rend="italic">panjiao </hi>
+                            <foreign xml:lang="zh">判教</foreign>, T#1866, 45: 481a10. Cf. also Zhisheng
+                                <foreign xml:lang="zh">智昇</foreign> (669–740) on repentance rites,
+                            T#1982, 47: 465b10–c13.</note> Some of these characteristics are
+                        dispositive evidence of endorsement of Xinxing’s teachings, in whole or in
+                        part (e.g., the practice of never-disparaging <hi rend="italic">chang bu
+                            qing xing </hi>
+                        <foreign xml:lang="zh">常不輕行</foreign>, a unique Xinxing-ite practice). Some
+                        provide merely circumstantial evidence (e.g., an inordinate interest in the
+                        austerities <hi rend="italic">kuxing </hi>
+                        <foreign xml:lang="zh">苦行</foreign>). Some indicate no more than passive
+                        receptiveness to Xinxing’s influence. Finally, a small subset of attributes
+                        are evidence of a unique attitude: the belief that Xinxing was a buddha-like
+                        savior figure, the sole authority on Buddhist practice in our degraded age.
+                        This attitude is indicated, mainly, by a refusal to read Buddhist scriptures
+                        without Xinxing’s unusual interpretive apparatus or to associate with
+                        non-followers out of fear of the sin of maligning (<hi rend="italic">feibang
+                            </hi>
+                        <foreign xml:lang="zh">誹謗</foreign>). If any of Xinxing’s followers
+                        constituted a <hi rend="italic">bona fide</hi> Three Levels Movement, it
+                        would likely be those who subscribed to this extreme, exclusionary belief. </p>
+                    <figure xml:id="FM-1_2_rubbing_2020.jpg" rend="center">
+                        <head>Rubbing of the <hi rend="italic">verso</hi> side of Huigong’s Stele with the <hi rend="italic">Deathbed Injunction Sutra</hi>, stored in the Famen
+                            Monastery Museum; photograph taken in 2020</head>
+                        <head xml:lang="zh">法門寺博物館藏《遺教經》碑碑陰拓片; 2020年拍攝</head>
+                        <graphic url="FM-1_2_rubbing_2020.jpg"/>
+                    </figure>
+                    <p>In combination, this rubric of features gives us a flexible, polythetic
+                            approach<note>I take “polythetic” from <ref type="biblio" target="Silk2002"/>, who is dealing with issues in the history of
+                            Mahayana. Many of the issues surrounding the historiography of the Three
+                            Levels Movement are parallel to issues in the study of early
+                            Mahayana.</note> for analyzing affiliation with Xin­xing—an approach
+                        that avoids overstating the unity of Xinxing’s reception and the
+                        cohesiveness of his followers. </p>
+                    <p/>
+
+                </div>
+                <div>
+                    <head>The Stele Text</head>
+                    <div>
+                        <head>Xinxing’s Teachings in the Stele</head>
+                        <p>Where then, do Huigong and the <hi rend="italic">Huigong Stele</hi> fit
+                            into this network of influence, endorsement, and affiliation? We will
+                            begin by reexamining the evidence used by Yang to identify Huigong as a
+                            Three Levels monk—putting aside, of course, the monolithic image of a
+                            Three Levels Movement that forms the background of Yang’s
+                            interpretation. Yang points to two sets of evidence in the <hi rend="italic">Huigong Stele</hi> to make his case. The first
+                            consists of Huigong’s institutional affiliations and the geographic
+                            areas where he was active. The second comprises specific terminology and
+                            concepts that Yang considers linked to the “core intellectual content”
+                            of the Three Levels.<note>
+                                <ref type="biblio" target="YangWeizhong1999">84</ref>.</note>
+                        </p>
+                        <p>The geographic evidence: As Yang notes, the <hi rend="italic">Huigong
+                                Stele</hi> reports that Huigong studied at Cimen Monastery <foreign xml:lang="zh">慈門寺</foreign> in Chang’an under the tutelage of a Chan
+                            Master Shen <foreign xml:lang="zh">審禪師</foreign> before moving
+                            eventually to Famen Monastery <foreign xml:lang="zh">法門寺</foreign> in
+                            Qizhou <foreign xml:lang="zh">岐州</foreign>. Yang notes that Cimen
+                            Monastery was one of five monasteries in Chang’an closely associated
+                            with Xinxing and was the home of known disciples of Xinxing.<note>
+                                <ref type="biblio" target="YangWeizhong1999">84</ref>.</note>
+                            Likewise, Qizhou was home to one of Xinxing’s most prominent disciples,
+                            Sengyong <foreign xml:lang="zh">僧邕</foreign> (542–631). It is obviously
+                            correct that these locales were sites in which Xinxing’s followers are
+                            known to have been active.<note>Cf. <ref type="biblio" target="Nishimoto1998">128–129</ref>.</note> However, by our
+                            rubric, neither observation is incontrovertible evidence that Huigong
+                            was familiar with Xinxing’s teachings, let alone that he was a “Three
+                            Levels monk.” Cimen Monastery was apparently a noted site of activity
+                            for Xinxing’s followers, but there is no indication that it was <hi rend="italic">exclusively</hi> associated with them (indeed, <hi rend="italic">no</hi> Buddhist monastery during the Sui and early
+                            Tang had exclusive sectarian affiliations; the lack of an institutional
+                            mechanism for enforcing a monastery-wide sectarian identity is precisely
+                            why Xinxing and some of his followers broached the possibility of
+                            setting up “separate cloisters,” [<hi rend="italic">bieyuan
+                            </hi>
+                            <foreign xml:lang="zh">别院</foreign>]).<note>Note that Nishimoto
+                                considers residence in a monastery’s “Three Levels cloister” (<hi rend="italic">san jie yuan </hi>
+                                <foreign xml:lang="zh">三階院</foreign>) to be evidence of Three Levels affiliation—but
+                                    not residence in a monastery writ large
+                                    (<ref type="biblio" target="Nishimoto1998">78</ref>).</note> The
+                            inference from Huigong’s activity in Qizhou to his putative Three Levels
+                            identity is even more tenuous. At best, Huigong’s presence at Cimen and
+                            then in Qizhou is circumstantial evidence—information to be combined
+                            with other facts, and background that might help explain how Huigong became familiar with Xinxing’s
+                            teachings.</p>
+                        <p>Yang’s next set of evidence consists of the terminology and conceptual
+                            content in certain passages in the stele inscription. He focuses on the
+                            “four phrases following ‘the mind distances itself from the Seven
+                                Detestations’”:<note xml:id="fn15">
+                                <ref type="biblio" target="YangWeizhong1999">84</ref>. Note that Yang’s
+                                transcription of the stele text reads <hi rend="italic">xin yuan qi
+                                    zeng </hi>
+                                <foreign xml:lang="zh">心远七憎</foreign> (<ref type="biblio" target="YangWeizhong1999">82</ref>). In the body
+                                of his article, however, he quotes this line as <hi rend="italic">xin yuan qi seng </hi>
+                                <foreign xml:lang="zh">心远七僧</foreign>
+                                    (<ref type="biblio" target="YangWeizhong1999">84</ref>). It is
+                                unclear if this is an intentional emendation or a typo. <hi rend="italic">Qi zeng </hi>
+                                <foreign xml:lang="zh">七憎</foreign>
+                                is likely a technical term among some of Xinxing’s followers (cf.
+                                Huaigan’s <foreign xml:lang="zh">懷感</foreign> [died 699] description
+                                of Three Levels teachings, T#1960, 47: 44c7–14.); barring
+                                countervailing evidence, it should remain unemended.</note><!--</p>-->
+                            <quote>
+                                <foreign xml:lang="zh">心遠七憎，以果收因，則含生𣅜佛；將時驗質，則以位獨凡；上根下根，洞悟其指；真學妄學，究竟其門。</foreign>
+                                <note>
+                                    <hi rend="italic">Huigong Stele</hi>, column 8.</note>
+                            </quote>
+                            <!--<p>-->Yang is correct that this section, in both form and content,
+                            is extremely suggestive of Xinxing’s teachings. I would translate this
+                            passage as follows:</p>
+                        <quote>
+                            <anchor target="someone_teaches"/>[Someone teaches that] . . . the
+                            mind distancing itself from the Seven Detestations;<note>
+                                <hi rend="italic">Qi zeng </hi>
+                                <foreign xml:lang="zh">七憎</foreign>
+                                is likely a technical term among Xinxing’s followers. See note
+                                    <ptr type="footnote" target="fn15"/> above.</note> [that] we use the
+                            effect to subsume the cause, so that all living beings are
+                                Buddhas;<note>The phrase <hi rend="italic">yi guo shou yin
+                                    </hi>
+                                <foreign xml:lang="zh">以果收因</foreign> is curious, but the
+                                logic of this sentence is clearly parallel to reasoning in texts by
+                                Xinxing and his followers about Universal Reverence and treating all
+                                beings as if they are Buddhas: because beings <hi rend="italic">will</hi> be Buddhas, they are to be treated as such now (cf.
+                                    <ref type="biblio" target="Hubbard2001">254–255</ref>). We find
+                                similar reasoning expressed in a slightly different locution in many
+                                of Xinxing’s texts: “We take the cause as evidence for the effect,
+                                and we take the effect as evidence for the cause <foreign xml:lang="zh">以因驗果，以果驗因</foreign>” (cf. <foreign xml:lang="zh">卷</foreign> 3 of the of Japanese <foreign xml:lang="zh">三階佛法</foreign>, <ref type="biblio" target="Yabuki1927"/>, <hi rend="italic">betsuhen </hi>
+                                <foreign xml:lang="zh">别篇</foreign>,
+                                343). Indeed, a formulation parallel to Xinxing’s occurs in the
+                                following sentence in the <hi rend="italic">Huigong Stele</hi>: <hi rend="italic">jiang shi yan zhi </hi>
+                                <foreign xml:lang="zh">將時驗質</foreign> (column 8). I would suggest
+                                that the curious phrasing in this sentence (<hi rend="italic">yi guo
+                                    shou yin </hi>
+                                <foreign xml:lang="zh">以果收因</foreign>) represents
+                                an attempt to avoid infelicitous repetition of <hi rend="italic">yan </hi>
+                                <foreign xml:lang="zh">驗</foreign>—the author has used <hi rend="italic">shou </hi>
+                                <foreign xml:lang="zh">收</foreign> to avoid duplication. Xinxing’s
+                                writings are deliberately technical and unpoetic—a feature that
+                                leads to distortions and strange phrasing when someone attempts to
+                                express Xinxing’s teachings in a more literary register, as in this
+                                stele.</note> that we use the time period to prove the character [of
+                            the practitioner], so we take our rank to be solely [the rank of] the
+                                worldling.<note>The construction <hi rend="italic">jiang
+                                    </hi>
+                                <foreign xml:lang="zh">將</foreign>/<hi rend="italic">yi
+                                    </hi>
+                                <foreign xml:lang="zh">以</foreign> X <hi rend="italic">yan
+                                    </hi>
+                                <foreign xml:lang="zh">驗</foreign> Y occasionally appears
+                                in Sui-Tang scholastic writing, but it is so common in the writings
+                                of Xinxing and his followers that it amounts to a calling card.
+                                Literally, “we take X to evidence Y.” More functionally: “X allows
+                                us to infer Y.” The locution is common in Xinxing’s writings because
+                                he is obsessed with grounding his doctrines in scripture and <hi rend="italic">buddhavacana</hi>. The “X allows us to infer Y”
+                                construction allows him to create chains of inference leading back
+                                to the text of scripture (see <ref type="biblio" target="Brandstadt2022">58</ref>). Xinxing’s teachings center on
+                                taxonomizing beings according to their faculties (in the present
+                                sentence, this would be the “character” or “substance” <hi rend="italic">zhi </hi>
+                                <foreign xml:lang="zh">質</foreign>). But,
+                                for Xinxing, a person’s character is not obvious—we require some
+                                clue in order to infer where we belong in the taxonomy. The stele
+                                suggests that the time period (<hi rend="italic">shi </hi>
+                                <foreign xml:lang="zh">時</foreign>) allows us to infer our nature (<hi rend="italic">zhi </hi>
+                                <foreign xml:lang="zh">質</foreign>) or
+                                rank (<hi rend="italic">wei </hi>
+                                <foreign xml:lang="zh">位</foreign>). To expand the logic of the sentence a bit: we are
+                                manifestly in an era of dharmic degradation; per descriptions of
+                                this age in the text of Buddhist scripture, most beings during this
+                                age are degraded worldlings <hi rend="italic">fan </hi>
+                                <foreign xml:lang="zh">凡</foreign>. The worldling can only practice the
+                                simplest form of Buddhism, the Universal Dharma (<hi rend="italic">pufa </hi>
+                                <foreign xml:lang="zh">普法</foreign>; so called
+                                because it can be practiced anywhere, by anyone). So the safest
+                                thing to do is to assume that our rank <hi rend="italic">wei
+                                    </hi>
+                                <foreign xml:lang="zh">位</foreign> is that of the worldling
+                                    <hi rend="italic">fan </hi>
+                                <foreign xml:lang="zh">凡</foreign>.</note> Whether of higher or lower faculties, [all]
+                            understood his point. Whether of true learning or false learning, [all
+                            successfully] completed his method.<note>These two sentences express the
+                                idea, pervasive in Xinxing’s teachings, that we cannot assume we are
+                                the kind of beings who are capable of making correct conceptual
+                                discriminations, either about ourselves or about Buddhist practice,
+                                and therefore the supreme kind of teaching for our era is one that
+                                does not depend on successfully diagnosing our capabilities and
+                                matching it to a specific teaching (<hi rend="italic">biefa
+                                </hi>
+                                <foreign xml:lang="zh">别法</foreign>) designed for those
+                                capabilities. Per the stele, the teachings of Chan Master Shen fit
+                                the bill: they work for both those of higher faculties and lower
+                                faculties. I am not familiar with the antinomy <hi rend="italic">zhenxue wangxue </hi>
+                                <foreign xml:lang="zh">真學妄學</foreign>,
+                                either from Xinxing’s texts or other Sui-Tang writings. However, the
+                                logic of the clause is clearly parallel to the previous phrase: it
+                                works for everyone. Implicitly, Shen is teaching the universal
+                                dharma (<hi rend="italic">pufa </hi>
+                                <foreign xml:lang="zh">普法</foreign>) rather than the
+                                specific/particular <hi rend="italic">biefa </hi>
+                                <foreign xml:lang="zh">别法</foreign>. For discussion of the universal
+                                dharma and Xinxing’s broader project, see <ref type="biblio" target="Brandstadt2022"/>, “Chapter Three: Xinxing’s Thought and
+                                Writings,” especially 87–96.</note>
+                        </quote>
+                        <p>On my reading of the intellectual history of Sui-Tang Buddhism, it would
+                            be unprecedented for the views expressed here <hi rend="italic">not</hi>
+                            to derive from Xin­xing. Unlike the geographic evidence, which on my
+                            reading is purely circumstantial, this section of the stele is
+                            conclusive evidence for Huigong’s familiarity with the teachings of
+                            Xinxing and his followers. Admittedly, the condition of the inscription
+                            leaves us unclear as to how Huigong himself relates to this passage. It
+                            appears to describe the teaching of Huigong’s master, <hi rend="italic">
+                                <foreign xml:lang="sa">Dhyāna</foreign>
+                            </hi> Master Shen. Did
+                            Huigong himself endorse these teachings? Their prominence in the text of
+                            the inscription suggests that, at the very least, Huigong did not reject
+                            them. And other passages in the inscription leave little doubt that
+                            Huigong remained sympathetic to Xinxing-ite ideas. I discuss these
+                            passages below, in descending degree of affiliation with Xin­xing and
+                            his teachings. (Note that some of these items are identified in <ref type="biblio" target="YangWeizhong1999"/>, but several are not.
+                            Note, too, that some of this evidence is ambiguous; I flag such
+                            ambiguity as needed.)</p>
+                        <list type="bullet">
+                            <item><!--A) -->The passage quoted above (from <foreign xml:lang="zh">心遠七憎</foreign> to <foreign xml:lang="zh">究竟其門</foreign>)<note>
+                                    <hi rend="italic">Huigong Stele</hi>,
+                                    column 8.</note> represents core Xinxing-ite content. The phrase
+                                    <foreign xml:lang="zh">以果收因，則含生𣅜佛</foreign> is an oblique
+                                reference to the practice of never-disparaging (cf. note <ptr type="footnote" target="note18"/> above). The phrase <foreign xml:lang="zh">將時驗質，則以位獨凡</foreign> is an oblique reference to a
+                                Xinxing-style taxonomy of practitioners, and implicitly justifies
+                                the taxonomy through a form of inference that is very characteristic
+                                of Xinxing and his followers. The phrase <foreign xml:lang="zh">上根下根，洞悟其指；真學妄學，究竟其門</foreign> relies, in its logic, on the idea
+                                of a teaching that can be practiced by anyone, regardless of their
+                                faculties—a parallel to Xinxing’s distinctive idea of a universal
+                                teaching (<foreign xml:lang="zh">普法</foreign>).<note>See also discussion
+                                in notes <ptr type="footnote" target="note17"/>–<ptr type="footnote" target="note20"/>, above.</note>
+                            </item>
+                            <item><!--B) -->The appearance of the phrase <foreign xml:lang="zh">正象既遷，二階無實</foreign>
+                                <note>
+                                    <hi rend="italic">Huigong Stele</hi>,
+                                    column 25.</note> clearly seems to reference the Three Levels
+                                taxonomy found in Xinxing’s later writings. Xinxing himself seems
+                                not to have tied this taxonomy directly to the three stage scheme of
+                                Dharmic decline (i.e., <hi rend="italic">zhengfa, xiangfa, mofa
+                                    </hi>
+                                <foreign xml:lang="zh">正法、像法、末法</foreign>) but later
+                                followers may have done so.</item>
+                            <item><!--C) -->The two references to the “Four Reliances” (<hi rend="italic">siyi </hi>
+                                <foreign xml:lang="zh">四依</foreign>):<note>
+                                    <hi rend="italic">Huigong Stele</hi>,
+                                    columns 11, 26.</note> The content of this term is not
+                                specified; given the literary register of the stele, it is of course
+                                imprudent to insist that the term is being used univocally here.
+                                Instead, the term is likely being used polyvalently: at once as a
+                                reference to the four reliances that serve as guides to scriptural
+                                interpretation and Buddhist practice, and appear most prominently
+                                for Chinese Buddhists in the <hi rend="italic">
+                                    <foreign xml:lang="sa">Mahā­para­nirvāṇa Sūtra</foreign>
+                                </hi>; as an
+                                emblem of the ideal of hermeneutic clarity for beings in a degraded
+                                age (a usage that derives, again, from the <hi rend="italic">Nirvana
+                                    Sutra</hi>); and as a specific reference to Xinxing, who for
+                                some followers became the embodiment of that hermeneutic clarity,
+                                the “bodhisattva of the four reliances” (<foreign xml:lang="zh">四依菩薩</foreign>).<note>See <ptr type="infrafootnote" target="note29"/> in our translation of the <hi rend="italic">Huigong Stele</hi>.</note> “Four Reliances” as a term is not unique to
+                                Xinxing and his followers. They were unique, however, in taking this
+                                term as a central slogan or emblem for what they were trying to do:
+                                achieve some sort of certainty (specifically <hi rend="italic">exegetical</hi> certainty) in an age of Dharmic decline. The
+                                prominence of the term in the <hi rend="italic">Huigong Stele</hi>
+                                is a mark of affiliation with Xin­xing. Its use in the fourth maxim
+                                at the end of the stele is a particularly clear tell: the Four
+                                Reliances are placed in relation to the Correct and Semblance
+                                Dharmas and to the renewed illumination of the “Buddha-sun”
+                                    (<foreign xml:lang="zh">再明佛日</foreign>).<note>
+                                    <hi rend="italic">Huigong Stele</hi>, column 26.</note> In the con­text of
+                                the stele inscription, the Four Re­liances signal the re­emer­gence
+                                of effec­tive Buddhist thought and practice in an otherwise degraded
+                                age—a usage with very strong connections to Xinxing.</item>
+                            <item><!--D) -->The introduction of the concept of “maligning/slander”
+                                    (<hi rend="italic">feibang </hi>
+                                <foreign xml:lang="zh">誹謗</foreign>)<note>
+                                    <hi rend="italic">Huigong
+                                        Stele</hi>, column 3.</note> into the story of <foreign xml:lang="sa">Aśoka</foreign> that opens the inscription. While
+                                by no means conclusive, the use of this term is suggestive of
+                                sympathy with Xinxing’s teachings, which made “maligning” a
+                                foundational and omnipresent sin.<note>The concept of <hi rend="italic">feibang </hi>
+                                    <foreign xml:lang="zh">誹謗</foreign> does not appear in the
+                                    primary source for the <foreign xml:lang="sa">Aśoka</foreign>
+                                    narrative for medieval Chinese Buddhists, the <hi rend="italic">
+                                        <foreign xml:lang="sa">Aśoka</foreign> Sutra</hi> (<hi rend="italic">
+                                        <foreign xml:lang="sa">Aśokāvadāna</foreign>
+                                    </hi>; <hi rend="italic">Ayu wang jing
+                                        </hi>
+                                    <foreign xml:lang="zh">阿育王經</foreign>; T#2043). The
+                                    fact that the authors of the <hi rend="italic">Huigong
+                                        Stele</hi> have inserted the term into their retelling of
+                                    the <foreign xml:lang="sa">Aśoka</foreign> cycle should be
+                                    considered strong circumstantial evidence of affiliation with
+                                    the Xinxing movement.</note>
+                            </item>
+                            <item><!--E) -->The juxtaposition of demons (<hi rend="italic">mo
+                                    </hi>
+                                <foreign xml:lang="zh">魔</foreign>) and scripture (<hi rend="italic">bai bu </hi>
+                                <foreign xml:lang="zh">百部</foreign>)
+                                in the sixth maxim.<note>
+                                    <hi rend="italic">Huigong Stele</hi>,
+                                    column 27.</note> I would argue that the entire sixth maxim
+                                represents an intriguing reflection on the status of text and the
+                                written word, heavily inflected by Xinxing’s approach to these
+                                issues. Xinxing treats written scripture as if it is the sole means
+                                of access to the Buddha’s teaching, and hence to liberation. In his
+                                own writings, he seems not to have recognized that the authority of
+                                text depends on the fidelity of the transmission, and the
+                                trans­mission in China is, in many cases, dubious and tenuous. In
+                                contrast, Xinxing’s followers evince great sensitivity to this
+                                issue, no doubt because the coherence of their master’s teachings
+                                depends on it. They are at pains to clarify the status of textual
+                                transmission; sometimes, their responses to this problem become
+                                inventive and bizarre.<note>See discussion of the <hi rend="italic">Treatise on Investigating Falsehoods and Resolving
+                                        Delusions</hi> in <ref type="biblio" target="Brandstadt2022">125–136</ref>.</note> The sixth maxim in the <hi rend="italic">Huigong Stele</hi> is trying to chart a path
+                                through these dangerous waters. It expresses an acute awareness that
+                                the inscription itself is a written document (it has <hi rend="italic">zi </hi>
+                                <foreign xml:lang="zh">字</foreign>). But
+                                the origin and function of this written text is numinous and
+                                mysterious. In what at first seems an awkward transition, the sixth
+                                maxim then urges the reader to conquer the <hi rend="italic">
+                                    <foreign xml:lang="sa">māra</foreign>
+                                </hi>s by taking
+                                refuge in scripture—I suggest that the link between these two
+                                sentences is a defensiveness on the part of the author about the
+                                authority of the written word. Written words, the author insists,
+                                have a numinous quality. And thank goodness they do, for a
+                                supernatural efficacy and origin are necessary in order for written
+                                scripture (<hi rend="italic">bai bu </hi>
+                                <foreign xml:lang="zh">百部</foreign>) to accomplish what Xinxing’s teachings presuppose
+                                they are capable of: provide authoritative and effective defense
+                                against demonic confusion, and faithfully transmit the teachings of
+                                the Buddha.</item>
+                            <item><!--F) -->The stele contains the following phrase: <foreign xml:lang="zh">遂别安禪院，清凈住持</foreign>.<note>
+                                    <hi rend="italic">Huigong Stele</hi>, column 12.</note> In my view, the
+                                broader significance of this sentence is ambiguous and difficult to
+                                specify. Yang and others suggest that the phrase <foreign xml:lang="zh">别安禪院</foreign> relates to the notorious practice,
+                                endorsed by some of Xinxing’s followers and targeted in a Tang
+                                edict, of dwelling separately from those who do not follow Xinxing’s
+                                teachings. There are indeed ways of interpreting this sentence that
+                                make it consonant with this practice: “He thereupon
+                                established/settled (<hi rend="italic">an </hi>
+                                <foreign xml:lang="zh">安</foreign>) a separate (<hi rend="italic">bie
+                                    </hi>
+                                <foreign xml:lang="zh">别</foreign>) <hi rend="italic">
+                                    <foreign xml:lang="sa">dhyāna</foreign>
+                                </hi> cloister (<hi rend="italic">chanyuan </hi>
+                                <foreign xml:lang="zh">禪院</foreign>)
+                                and [thus] maintained purity.” The primary source, internal to
+                                Xinxing’s movement, that deals with “dwelling separately” is a code
+                                of monastic regulations (the <hi rend="italic">Institutions</hi>,
+                                    <hi rend="italic">zhi fa </hi>
+                                <foreign xml:lang="zh">制法</foreign>); if Xinxing’s followers saw “dwelling separately”
+                                as primarily a matter of monastic regulation, then it would be
+                                natural to connect such segregation with the idea of ritual purity
+                                (<hi rend="italic">qingjing </hi>
+                                <foreign xml:lang="zh">清净</foreign>). At the same time, a sentence shortly preceding
+                                this statement refers to the “studies distinct to stillness and
+                                distraction” (<hi rend="italic">jing luan shuxue </hi>
+                                <foreign xml:lang="zh">静亂殊學</foreign>).<note>
+                                    <hi rend="italic">Huigong
+                                        Stele</hi>, column 11.</note> This likely refers to Sui-Tang
+                                debates about the proper context of meditation (i.e., should it be
+                                performed in the quiet of the wilderness or the hustle and bustle of
+                                settled towns?). This context, combined with the fact that Huigong
+                                specifically establishes a <hi rend="italic">meditation</hi>
+                                cloister, suggests that Huigong may simply have set up a dedicated
+                                meditation hall in a monastery where one had not existed before. On
+                                this view, we might read the sen­tence in question as follows, with
+                                    <hi rend="italic">qing­jing zhu­chi </hi>
+                                <foreign xml:lang="zh">清凈住持</foreign> leading into the next episode: “He thereupon
+                                established a dedicated cloister for <hi rend="italic">
+                                    <foreign xml:lang="sa">dhyāna</foreign>
+                                </hi>. Maintaining purity,
+                                he…” There is a third possibility: it may be that the phraseology of
+                                the stele here is deliberately ambiguous. This ambiguity might be
+                                moti­vated by the desire of Huigong to modulate between
+                                Xinxing-inflected ideas and other teachings (perhaps teachings
+                                related to Chan ideology; more on this possibility below). A
+                                deliberately vague reading might be as follows: “He thereupon
+                                established a separate <hi rend="italic">
+                                    <foreign xml:lang="sa">dhyāna</foreign>
+                                </hi> cloister. He maintained purity.” I
+                                would prefer this reading, as the inscription does not give us
+                                enough context to make a decisive determination.</item>
+                            <item><!--G) -->The fact that the inscription emphasizes Huicheng’s
+                                status as a <hi rend="italic">
+                                    <foreign xml:lang="sa">kalyāṇamitra</foreign>
+                                </hi> (<hi rend="italic">shan­you
+                                    </hi>
+                                <foreign xml:lang="zh">善友</foreign>)<note>
+                                    <hi rend="italic">Huigong Stele</hi>, column 18.</note> is consonant with
+                                Xin­xing’s interests and jargon, although it is not phraseology
+                                unique to Xinxing.</item>
+                            <item><!--H) -->The inscription repeatedly emphasizes the precepts (<hi rend="italic">jie </hi>
+                                <foreign xml:lang="zh">戒</foreign>)<note>E.g., <foreign xml:lang="zh">終揚戒風</foreign> (<hi rend="italic">Huigong
+                                        Stele</hi>, column 26).</note> and austerities (<hi rend="italic">kuxing </hi>
+                                <foreign xml:lang="zh">苦行</foreign>).<note>E.g., <foreign xml:lang="zh">苦行精誠</foreign>
+                                        (<hi rend="italic">Huigong Stele</hi>, column 8).</note>
+                                Both should be seen as elements of mainstream Sui-Tang Buddhism to
+                                which Xinxing and his followers were particularly attracted, and
+                                hence as circumstantial evidence of Huigong’s affiliation with
+                                Xin­xing’s movement.</item>
+                            <item><!--I) -->The entire text is shot through with the ideology of <hi rend="italic">mofa </hi>
+                                <foreign xml:lang="zh">末法</foreign>. Explicit references include the
+                                mention of <hi rend="italic">zhengfa </hi>
+                                <foreign xml:lang="zh">正法</foreign> and <hi rend="italic">xiangfa </hi>
+                                <foreign xml:lang="zh">像法</foreign> in the sixth maxim,<note>
+                                    <hi rend="italic">Huigong Stele</hi>, column 25.</note> as well
+                                as use of the term “fivefold muck <foreign xml:lang="zh">五濁</foreign>.”<note>
+                                    <hi rend="italic">Huigong Stele</hi>,
+                                    column 11.</note> Despite the manifest deficiency of our age,
+                                the text is optimistic that we <hi rend="italic">can</hi> restore
+                                access to effective Buddhist teachings (“The dharma eye perpetually
+                                [sees? illuminates?] <foreign xml:lang="zh">法眼恒□</foreign>”;<note>
+                                    <hi rend="italic">Huigong Stele</hi>,
+                                    columns 27–28.</note> “The Buddha-sun shines once more” <foreign xml:lang="zh">再明佛日</foreign>
+                                <note>
+                                    <hi rend="italic">Huigong
+                                        Stele</hi>, column 26.</note>). The mixture of total
+                                confidence in degradation with a sort of chiliastic optimism is
+                                typical of Xinxing and his followers.</item>
+                            <item><!--J) -->The fact that the stele includes an inscription of the
+                                abbreviated <hi rend="italic">Nirvana Sutra</hi> may reflect the
+                                preeminent place of the <hi rend="italic">Nirvana Sutra</hi> proper
+                                in Xinxing’s teachings.</item>
+                            <item><!--K) -->Finally, the very context of the stele’s erection
+                                suggests Xinxing-ite concerns. In the Jinchuanwan texts, Xinxing
+                                places great emphasis on the repair of old monasteries. He explains
+                                that renovating damaged monasteries (as opposed to building new
+                                ones) is a task perfectly suited to the spiritual capacities of
+                                lesser beings.<note>See the <hi rend="italic">Brief Excerpts from
+                                        the Moon-store Section</hi>
+                                    <foreign xml:lang="zh">大集月藏分經略抄出</foreign>, transcribed and
+                                    translated in <ref type="biblio" target="Shaanxi_1">536–543,
+                                        619–632</ref>.</note> The fact that the <hi rend="italic">Huigong Stele</hi> focuses on the renewal of Famen Monastery is
+                                consonant with this theme in Xinxing’s writings.</item>
+                        </list>
+                        <p>As we can see, there are many features of the <hi rend="italic">Huigong
+                                Stele</hi> that affiliate the text and its subject with Xinxing and
+                            his teachings. These range from circumstantial (the fact that Huigong
+                            trained at Cimen Monastery; the interest in precepts and austerities) to
+                            suggestive (the polyvalent but central usage of “Four Reliances”) to
+                            very secure (the core passage, listed as the first item above, that was
+                            first identified in <ref type="biblio" target="YangWeizhong1999"/>; the
+                            apparent use of “two levels” [<hi rend="italic">er jie </hi>
+                            <foreign xml:lang="zh">二階</foreign>] in its technical Xinxing-ite meaning).
+                            In aggregate, these characteristics create an overwhelming impression
+                            that Huigong was trained in Xinxing’s teachings and endorsed some
+                            elements of these teachings throughout his career. Nevertheless, we must
+                            still remain cautious in our assessment of Huigong as a “Three Levels
+                            monk.” There are elements of the inscription that complicate such an
+                            identification. I discuss them briefly below.</p>
+                    </div>
+
+
+
+                    <div>
+                        <head>Non-Xinxing Materials in the Stele</head>
+                        <p>While the inscription is suffused with elements from Xinxing’s teachings,
+                            there are some ideas and phrases that are clearly drawn from somewhere
+                            else—elements that rarely or never appear in Xinxing’s writings. The
+                            presence of these elements suggests that, even if Huigong saw himself as
+                            a devotee of Xinxing’s teachings, he did <hi rend="italic">not</hi>
+                            belong to the most extreme subset of the Xinxing network, namely, those
+                            devoted exclusively to the authority of Xinxing. There is too much
+                            material in the <hi rend="italic">Huigong Stele</hi> that simply could
+                            not have been reasonably justified by reference only to Xinxing’s
+                            writings.</p>
+                        <p>The “non-Xinxing” material in the inscription can be sorted into two
+                            rough categories: rhetoric centering on emptiness, related to <hi rend="italic">
+                                <foreign xml:lang="sa">Prajñāparamitā</foreign>
+                            </hi>
+                            (PP) literature; and jargon and patterns of thought related to the
+                            practice of <hi rend="italic">
+                                <foreign xml:lang="sa">dhyāna</foreign>
+                            </hi> and ideological Chan/Zen.<note>I do not
+                                discuss allusions to non-Buddhist Chinese literature, although these
+                                allusions, too, represent modulations away from the narrow canon of
+                                literature to which Xinxing and his most fervent followers
+                                restricted themselves.</note> In extant works, Xinxing as a rule
+                            does not cite PP sutras, nor does he cite one of the most popular
+                            scholastic Buddhist texts in medieval China, the <hi rend="italic">Da
+                                zhidu lun </hi>
+                            <foreign xml:lang="zh">大智度論</foreign> T#1509, an
+                            encyclopedic commentary on the <hi rend="italic">
+                                <foreign xml:lang="sa">Larger Prajñāparamitā</foreign>
+                            </hi>
+                            <foreign xml:lang="zh">摩訶般若波羅蜜經</foreign> T#223. In tandem with this
+                            striking omission, Xinxing rarely discusses emptiness (<hi rend="italic">kong </hi>
+                            <foreign xml:lang="zh">空</foreign>, <hi rend="italic">
+                                <foreign xml:lang="sa">śūnyatā</foreign>
+                            </hi>).<note>There is
+                                no explanation of Xinxing’s aversion to these topics in his extant
+                                texts. We can infer that Xinxing felt emptiness to be too advanced a
+                                topic for his degraded contemporaries, but barring the discovery of
+                                new material, this inference must remain speculative.</note> In
+                            contrast, there are several remarks in the <hi rend="italic">Huigong
+                                Stele</hi> that foreground emptiness.<note>For example: <foreign xml:lang="zh">惠空七覺，境智□□；□□度者，實無衆生</foreign> (columns 24–25).
+                                    <foreign xml:lang="zh">般若實性，尸羅妙迹；化城屢遷，真空不□</foreign> (column
+                                24). <foreign xml:lang="zh">心相不□，國土皆空</foreign> (column 26).
+                                    <foreign xml:lang="zh">包含色聲。惠空無際，福盡有情</foreign> (column 29).
+                            </note> The tone of these remarks—indeed, the mere mention of
+                            emptiness—is deeply at odds with Xinxing’s writings. The inclusion of
+                            the <hi rend="italic">Heart Sutra</hi> alongside the stele inscription
+                            is, likewise, a departure from the narrow canon of scriptures used and
+                            cited by Xinxing.</p>
+                        <p>Alongside discussions of emptiness, the <hi rend="italic">Huigong
+                                Stele</hi> includes several references to the practice of <hi rend="italic">
+                                <foreign xml:lang="sa">dhyāna</foreign>
+                            </hi>, and
+                            consistently emphasizes the importance of <hi rend="italic">
+                                <foreign xml:lang="sa">dhyāna</foreign>
+                            </hi> as an element of the
+                            Buddhist Path.<note>E.g., <foreign xml:lang="zh">我執斷滅，明性起於禪枝</foreign>
+                                (column 20).</note> This emphasis on <hi rend="italic">
+                                <foreign xml:lang="sa">dhyāna</foreign>
+                            </hi> practice may explain the
+                            remark that Huigong “set up a separate <hi rend="italic">
+                                <foreign xml:lang="sa">dhyāna</foreign>
+                            </hi> cloister” (<foreign xml:lang="zh">别安禪院</foreign>, column 12). It seems that there are
+                            also several allusions to themes and categories derived from ideological
+                            Chan (i.e., the Chan/Zen lineages that first began to appear in the
+                            seventh century). Such allusions include the phrase, he “holds to the
+                            seals of the principles of Sudden and Gradual” (<foreign xml:lang="zh">頓漸宗印，終始住持</foreign>, column 20); the reference to the deeply
+                            un-Xinxing-ite idea of “observing the meaning while forgetting the
+                            words” (<foreign xml:lang="zh">則觀義忘言</foreign>, column 20); the
+                            reference to the “mirror of absorption” (<foreign xml:lang="zh">定鏡流輝</foreign>, column 22); and the characterization of Huigong’s
+                            tutelage under Master Shen as
+                            <!--“asking for personal instruction in the Path” -->“making obeisance
+                            by prostrating and touching [Master Shen’s] feet and being blessed with
+                            [the opportunity of] asking about the Way (path) in person” (<foreign xml:lang="zh">稽首接足，親承問道</foreign>, column 9). Both the valorization
+                            of <hi rend="italic">
+                                <foreign xml:lang="sa">dhyāna</foreign>
+                            </hi>
+                            practice and the Chan/Zen terminology are foreign to Xinxing’s corpus.
+                            Xinxing, obviously, predates the emergence of Chan/Zen literature; his
+                            writings include no reference to personal transmission, to the
+                            sudden/gradual doxography, or to a rejection of words. And despite the
+                            fact that Xinxing is usually categorized as a <hi rend="italic">
+                                <foreign xml:lang="sa">dhyāna</foreign>
+                            </hi> master (<hi rend="italic">chan shi </hi>
+                            <foreign xml:lang="zh">禪師</foreign>), his writings
+                            and accounts of his life evince very little interest in what we would
+                            normally consider Chan practice. Thus, these “Chan” elements in the <hi rend="italic">Huigong Stele</hi> should be seen as departures from
+                            Xinxing’s ideology. Their presence in the inscription is further
+                            evidence that Huigong was willing to rely on authorities other than
+                            Xinxing.</p>
+                    </div>
+                </div>
+                <div>
+                    <head>Conclusion</head>
+                    <p>Above, I have tried to flesh out the relationship between Huigong, the “Three
+                        Levels Movement,” and the teachings of Xinxing. Elsewhere, I have argued
+                        that the “Three Levels Movement” is a historiographical construct of dubious
+                        utility. When applied to Huigong and the <hi rend="italic">Huigong
+                            Stele</hi>, it prejudices us toward a simplistic reading of a complex
+                        text. It also invites us to overinterpret ambiguous phrases (e.g., the issue
+                        of the “separate cloister”) and groundlessly fill in damaged parts of the
+                        inscription. I have argued, instead, for reading Huigong through the lens of
+                        a “Xinxing criterion”—for assessing his familiarity and affiliation with the
+                        teachings of Xin­xing. Using this criterion, we can confirm that Huigong and
+                        the stele inscription evince deep familiarity with Xinxing’s teachings.
+                        Indeed, a large proportion of the text is drawn from Xinxing’s writings or
+                        alludes to Xinxing-ite themes. At the same time, we find this ideology
+                        intertwined with Chan and PP elements—ideas that are completely foreign to
+                        Xinxing’s own writings. What are we to make of this intertwining? There is
+                        one conclusion we should avoid, and two positive takeaways.</p>
+                    <p>One conclusion, which is tempting but in my view misleading, is that Huigong
+                        is a Three Levels syncretizer or moderator.<note>This is Yang’s conclusion.
+                                <ref type="biblio" target="YangWeizhong1999">90–91</ref>.</note>
+                        This is the natural judgment if we read the text from the perspective of the
+                        traditional historiography on the Three Levels Movement. That perspective
+                        would, first, label Huigong a Three Levels monk. Next, it would take the
+                        presence of Chan and PP themes in the text as evidence of contamination from
+                        sources outside of the Three Levels Movement. Consequently, we would have to
+                        judge that Huigong represents an attempt on the part of Xinxing’s second or
+                        third generation followers to move away from the purity of the movement as
+                        originally founded by Xinxing. The problem with this interpretation is that,
+                        as I have argued, there was no unitary Three Levels Movement to corrupt or
+                        fall away from. Xinxing’s teachings are indeed distinctive, but there is
+                        little evidence that Xinxing himself asserted unique authority or demanded
+                        complete deference from his followers. Eventually, a radical subset of his
+                        followers began to treat Xinxing’s teachings as uniquely authoritative—a
+                        development that occurred after his death. Treating Huigong as a Three
+                        Levels syncretizer presumes that he was a member of this radical group. But
+                        this presupposition is overhasty. It may be (indeed, it seems likely) that
+                        Huigong was part of a much broader audience for Xinxing’s teachings, one
+                        that would have happily drawn both from Xinxing’s teachings and from
+                        others.</p>
+                    <p>Rather than frame the <hi rend="italic">Huigong Stele</hi> as evidence of
+                        Three Levels syncretization, I urge that we instead interpret the stele as
+                        evidence that, for at least some Tang monks, Xinxing’s teachings were seen
+                        as contiguous with mainstream Chinese Buddhism. On this view, the fact that
+                        Huigong mixes Xinxing-ite themes with Chan and PP material attests to
+                        Huigong’s <hi rend="italic">lack</hi> of Three Levels sectarian
+                        consciousness, rather than a degradation or contamination.<note>The
+                            intertwining of traditions in the stele provides grounds for
+                            reinterpreting the ambiguous line, <foreign xml:lang="zh">别安禪院</foreign>. Yang and others want to interpret this statement as an
+                            expression of Three Levels sectarian separatism. As we have discussed,
+                            there <hi rend="italic">are</hi> grounds for such separatism in
+                            Xinxing’s writings, and there <hi rend="italic">is</hi> evidence that
+                            some of his followers engaged in such separatism. But Xinxing-ite
+                            separatism is highly ideological—its goal is to separate followers of
+                            the “universal dharma” from those who insist on practicing more
+                            specialized teachings. Both ideological Chan and PP-style philosophical
+                            emptiness would clearly count as specialized teachings for Xinxing’s
+                            hardline followers. Huigong’s inclusion of Chan and PP themes in the <hi rend="italic">Huigong Stele</hi> strongly contra-indicates his
+                            endorsement of Xinxing-ite separatism.</note> The fact that Huigong
+                        seems to have had success as a political operator and religious entrepreneur
+                        is further evidence that, in the mid-seventh century, Xinxing’s teachings
+                        were not <hi rend="italic">necessarily</hi> seen as radically divorced from
+                        mainstream Buddhism—it was possible for someone like Huigong to blend
+                        Xinxing’s ideas with other strands of Buddhism and still have a successful
+                        monastic career. Thus, the <hi rend="italic">Huigong Stele</hi> allows us to
+                        make some important inferences about the legacy and reception of Xinxing’s
+                        teachings during the seventh century.</p>
+                    <p>Our final takeaway is less sociological and more individual: the blending of
+                        traditions in the <hi rend="italic">Huigong Stele</hi> suggests that Huigong
+                        was, himself, an astute innovator and religious operator. Although damaged,
+                        the stele inscription clearly attests to Huigong’s skill at gesturing toward
+                        different forms of authority and modulating between different rhetorical
+                        registers in order to legitimize difficult and unusual projects. The
+                        renovation and expansion of Famen Monastery is the most obvious such
+                        project. Setting aside the backroom political maneuvering required to bring
+                        this project to fruition, the stele inscription skillfully marshals a wide
+                        array of sources of legitimation in order to explain and defend the
+                        renovation of Famen Monastery—the legend of <foreign xml:lang="sa">Aśoka</foreign>, Xinxing-ite <hi rend="italic">mofa</hi> ideology, Chan
+                        themes, and imperial history are all woven together to provide a rationale
+                        for Huigong’s activities. </p>
+                    <p>Putting aside the Famen Monastery renovation, the stele inscription itself
+                        emerges from a skillful blending of authoritative precedents. As most
+                        previous scholars have noted, the inscription fits uneasily within the
+                        conventions of the “Account of Conduct” <foreign xml:lang="zh">行狀</foreign>
+                        genre. As the Heidelberg team has noted, contra Shen Haibo,<note>
+                            <ref type="biblio" target="ShenHaibo1998"/>.</note> the stele <hi rend="italic">does</hi> appear to have been erected when Huigong was
+                        alive.<note>See p. <ptr type="infra" target="alive"/> in the present volume. </note>
+                        Throughout the in­scrip­tion, we find implicit justifications for this
+                        innovation. Most obviously, Huigong pairs his own inscription with an
+                        inscription of the <hi rend="italic">Deathbed Injunction Sutra</hi> (fig.
+                            <ptr target="FM-1_2_rubbing_2020.jpg"/>). We might infer that the seven
+                        maxims at the end of the inscription represent Huigong’s reenactment of the
+                        final injunctions of the Buddha. As the Heidelberg team’s introduction notes,<note>See p. <ptr type="infra" target="maxims"/> in the present volume.</note> there is
+                        also a precedent for a sevenfold set of maxims in the <hi rend="italic">Faith-Mind Maxim</hi> (<hi rend="italic">Xin xin ming </hi>
+                        <foreign xml:lang="zh">信心銘</foreign>; T#2010) attributed to Sengcan<foreign xml:lang="zh">僧璨</foreign> (d. 606). Again, as the Heidelberg team has
+                        noted,<note>See p. <ptr type="infra" target="shanyou"/> in the present volume.</note>
+                        we can also read the discussion of Huigong’s “good friend” (<hi rend="italic">shanyou </hi>
+                        <foreign xml:lang="zh">善友</foreign>) Huicheng
+                        as an excuse for the unusual stele project. The discussion of Huicheng
+                        immediately precedes the stele’s discussion of its own erection;
+                        rhetorically, Huicheng’s untimely death is the incident that spurs and
+                        justifies the stele project—Huigong cannot allow his own teachings to go
+                        unrecorded before his death, as Huicheng’s evidently have. Thus, the action
+                        of erecting the stele itself attests to Huigong’s skill as a weaver of
+                        tradition and precedent. </p>
+                    <p>In sum, the <hi rend="italic">Huigong Stele</hi> bears witness to a monk
+                        steeped in the teachings of Xinxing—but one who, nevertheless, drew on many
+                        varied traditions to shepherd the revival of Famen Monastery and chart his
+                        own successful monastic career. On my reading, Huigong was not a man to be
+                        pigeonholed in one tradition, let alone one so narrow and dogmatic as the
+                        “Three Levels Movement” of modern scholarly imaginings. </p>
+                </div>
+
+
+
+
+
+            </div>
+        </body>
+    </text>
+</TEI>

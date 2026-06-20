@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LYS_Buddhanames">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">靈岩寺刻經１號：燈柱廿五佛名刻銘</title>
+                <title xml:lang="en">LYS 1: Lantern Carved with 25 Buddhanames</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">LYS_Buddhanames</idno>
+                        <idno type="EDEp">LYS_Buddhanames</idno>
+                        <idno type="jinshi">sutra-000228</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>LYS 1: Lantern Carved with 25 Buddhanames</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-siteoflingyanmonastery"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="LYS_1_Segmenteinteilung.tif">EN caption</ref></bibl>
+                        <bibl><ref target="LYS_1_1_s.tif">EN caption</ref></bibl>
+                        <bibl><ref target="LYS_1_2_s.tif">EN caption</ref></bibl>
+                        <bibl><ref target="LYS_1_3_s.tif">EN caption</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:LYS_Buddhanames"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+第一面
+<lb n="01"/><supplied reason="lost">《》</supplied>本録文根據濟南靈岩寺陀羅尼經幢石刻排印，石刻本多有刪減及調整文字前後順序，不另出校。關於字形與補充文字的處理，詳見本卷“凡例”。損壞而無一字可讀，LMY。第二面
+<lb n="05"/>
+<lb n="06"/>
+<lb n="07"/>
+<lb n="08"/>第三面
+<lb n="09"/>
+<lb n="10"/>
+<lb n="11"/>
+<lb n="12"/>第四面
+<lb n="13"/>□聞佛眼佛智，無上無<g>為</g>。而薩婆若光照生死夜(CBETA 2023.Q4, T09, no. 278, p. 723c1)，可謂□<g>苦</g>海□。
+<lb n="14"/>溺沉淪斯由本葉燈明施也□□□靈智，清信士劉善行、張志章□
+<lb n="15"/>世師等□妙□空有體會，真□□彼群□仰□覺路□使慈光海照。
+<lb n="16"/>□炬恒燃建長明燈領□供養□一光一□□明十方□一焰一□第五面
+<lb n="17"/>□流暉永劫於是佛幢更與慧□□開憂鑄生靈，網羅法界三有□
+<lb n="18"/><g>苦</g>不□不行，十地<g>万</g>□長□長步，□呼醉士，速曉衣珠。□此字忄+史。LMY哉狂子，早
+<lb n="19"/>知□藥見聞□此字上面兩個口，下面一個田。LMY念盡入<g>无</g>盡之燈隨喜經心共燃不共之慧□<g>湏</g>回？
+<lb n="20"/>□爲□風□滅而鎸石以梵句，莫虧傳之後際續者同果<g>湏</g>曰□第六面
+<lb n="21"/>□□慈□□空□□□□□□慈燈慧明□□□□十方□□見□
+<lb n="22"/>
+<lb n="23"/>□□□□南<g>无</g>□□□南<g>无</g>□□□南<g>无</g>盧舍那□□□
+<lb n="24"/>□□□□□□南<g>无</g>□□□南<g>无</g>大光明佛南<g>无</g>□□如來第七面該面上半部損毀，無法看清刻字。參考《一切佛菩薩名集》卷11 (CBETA 2024.R1, F28, no. 1072)，但改動過多，無法確認藍本一定爲此經文
+<lb n="21"/>大□佛南<g>无</g>寶光明佛，南<g>无</g>□大□□佛
+<lb n="26"/>南<g>无</g><g>无</g>邊<g>无</g>垢佛，南<g>无</g><g>无</g>邊離垢佛(CBETA 2024.R1, F28, no. 1072, p. 379b20) 。
+<lb n="27"/>南<g>无</g>日月光明世尊此處後跟兩個小字但無法辨認，唱□，lmy。，南<g>无无</g>垢光明佛。
+<lb n="28"/>南<g>无</g>□光明佛，南<g>无无</g>邊寳佛，南<g>无</g>□華□佛。第八面
+<lb n="29"/>□<g>无</g>□□佛，南<g>无</g>□光明清净開敷□業佛
+<lb n="30"/>□師□□皇帝，師僧父母，□界□靈，敬□□佛名。
+<lb n="31"/>永徽元年。合有三百廿二□
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tie_4">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">鐵山4 號：李巨敖題記</title>
+                <title xml:lang="en">Tie 4: Colophon by Li Ju’ao</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tie（摩崖原石）</repository>
+                        <idno type="inventory">Tie_4</idno>
+                        <idno type="EDEp">Tie_4</idno>
+                        <idno type="jinshi">sutra-000354</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Tie 4: Colophon by Li Ju’ao</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="4" writtenLines="6" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="12" max="27"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0579" n="皇周大像元年" when-custom="宣政:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted">皇周大像元年</origDate>
+                            <origPlace corresp="place-tie"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Reconstruction of Tie 4 made from rubbings mounted as album leaves. Zoucheng Museum; photographs taken in 2005.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">469</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">136</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9245</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14844</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1989"/><citedRange unit="page">45</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">250</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">48</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">301</citedRange></bibl>
+                        <bibl><ref target="#ZhangGuangcun2006b"/><citedRange unit="page">225</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">120</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Xuzhai_Mingshu_Lu"/><citedRange unit="page">4: 2073–2074</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14844a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14485b–14486a</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19873b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">469b</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14195</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 39</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21153a</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">136b</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">9089a</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9245b</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">296</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">15–17</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1989"/><citedRange unit="page">45</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">2, 4</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">17</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">250</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">198</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">48</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">300–301</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">123</citedRange></bibl>
+                        <bibl><ref target="#ZhangGuangcun2006b"/><citedRange unit="page">225</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">120</citedRange></bibl>
+                        <bibl><ref target="#Harrist2008"/><citedRange unit="page">163–164</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Tie_6.jpg">Rubbing A of Tie 4</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tie_4"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<persName>齊 任城郡 功曹 周 南 平 陽 縣 功曹 大都維那 趙郡 李 巨 敖 教</persName>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Great Chief Overseer Li Ju’ao of Zhao Commandery, the Qi dynasty Officer on Duty of Rencheng Commandery; the Zhou dynasty Officer on Duty of Pingyang County .</p>
+            </div>
+        </body>
+    </text>
+</TEI>

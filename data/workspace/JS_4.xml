@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JS_4">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">僧安與韋興祖題記</title>
+                <title xml:lang="en">Colophon by Seng’an and Wei Xingzu</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JS（摩崖原石）</repository>
+                        <idno type="inventory">JS_4</idno>
+                        <idno type="EDEp">JS_4</idno>
+                        <idno type="jinshi">sutra-000493</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Colophon by Seng’an and Wei Xingzu</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="104"/>
+                                        <height quantity="596"/>
+                                    </dimensions>
+                                </support>
+                                <condition>佚失 / stone lost</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="32" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法和“U”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="4" max="25"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0575" when-custom="建德:4" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-jian"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of JS 4. Shandong Museum in Jinan (set A); photograph taken in 2005. Characters are clear against a dark background.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14482</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">468</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">135</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9247–9248</citedRange></bibl>
+                        <bibl><ref target="#LuoChenglie1991"/><citedRange unit="page">395</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">253</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">14</citedRange></bibl>
+                        <bibl><ref target="#AnQi1991"/><citedRange unit="page">120</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">287–288</citedRange></bibl>
+                        <bibl><ref target="#XuHongguo2003"/><citedRange unit="page">247</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">83</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 53</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Xuzhai_Mingshu_Lu"/><citedRange unit="page">4: 2077</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14843b</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14482b</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19872b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">468b</citedRange></bibl>
+                        <bibl><ref target="#Jinshisuo"/><citedRange unit="page">4: 771–772</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14194a</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 35</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21152b</citedRange></bibl>
+                        <bibl><ref target="#BaoShichen_Yizhoushuangji"/><citedRange unit="page">79</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19551a</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">135b</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9247b－9248a</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">294</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">31</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">253</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">203－204</citedRange></bibl>
+                        <bibl><ref target="#LuoChenglie1991"/><citedRange unit="page">395</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">14, 16</citedRange></bibl>
+                        <bibl><ref target="#XuHongguo2003"/><citedRange unit="page">247</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">112－113</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">83</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2015a"/><citedRange unit="page">53</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="JS_4_rub_ABC.jpg">From left to right: Rubbings A, B and C of JS 4</ref></bibl>
+                        <bibl><ref target="JS_4_E.jpg">Rubbing E of JS 4, woodcut reproduction</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JS_4"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/><persName>大沙門僧安</persName>與<persName>漢大丞相亰兆韋賢</persName>十七此字在現存拓本上及其他録文皆作“九”字 (; 第14482頁; 第135頁; 第9247頁; 第53頁)。此字根據韋氏家族的譜系，作“七”字。詳情見上文導論“刻銘•尖山４號、11號”部分以及下文“討論•清原実門”部分。<g rend="variant">世</g><g>孫</g>，<persName>州主薄兼治中、鎮軍將軍、膠州□諸長史、北行肆睢 州刺□史興祖</persName>弟<persName>子深</persName>，妻<persName>徐，泠</persName>息<persName>欽之</persName>、<persName>伏休兒</persName><g rend="standard">等</g>同刊<g rend="standard">經</g>佛<g>扵</g>昌邑之<g>西</g><g>繹</g>嶺
+<lb n="03"/><g rend="standard">嵾</g>山里。于時天降車<g>跡</g><g>四</g><g rend="variant">轍</g>，地出踊泉一<g rend="variant">所</g>，故記。大<g>齊</g><g>武</g>平六<g>年</g><g>嵗</g><g>乙</g>未六月一日。
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem>弟</lem><rdg wit="ZX"/></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>The Great Renunciant (śramaṇa) Seng’an with [Wei] Zishen, the descendant in the seventeenth generation of Wei Xian from Jingzhao, who was Great Minister of the Han, and younger brother of [Wei] Xingzu, the Recorder and concurrently Assistant Magistrate of the Region, General Commander of the Garrison, Administrator of Jiao [Region] and Regional Inspector of Northern Sizhou, [Zishen’s] wife [Lady] Xu and his sons, Qinzhi and Fu’er, and so forth, together carved sutra [passages] and a Buddha [name] at Mount Jian in the ranges of Mount Yi, west of Changyi.</p>
+                <p>At the time, heaven had sent down traces of a cart with four ruts, and from the ground gushed forth a spring. Therefore [this] was recorded. The first day of the sixth month of the sixth year of the wuping era [June 24, 575] , a yiwei year, of the Great Qi dynasty.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

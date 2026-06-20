@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_23">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪23號：錢岱《天門梵石》刻銘，明萬曆七至八年</title>
+                <title xml:lang="en">JSY 23: Qian Dai, Heavenly Gate and Brahmanic Rock, 1579–1580</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_23</idno>
+                        <idno type="EDEp">JSY_23</idno>
+                        <idno type="jinshi">sutra-000165</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 23: Qian Dai, Heavenly Gate and Brahmanic Rock, 1579–1580</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="16"/>
+                                        <height quantity="153"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="6" style="writing-mode: vertical-rl">
+                                    <ab>凵形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="3" max="20"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notBefore="1579" notAfter="1580" n="明萬曆七至八年" period="sino:dynasty:ming" cert="low" datingMethod="#gregorian-converted">明萬曆七至八年</origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="JSY_23_Tai_r_32_33_34_35__ov_2415-1.jpg">Mount Tai, inscription JSY 23 on the two front pillars of the Lofty Mountain Flowing Water Pavilion; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D15_rub_C33_detail_1301.jpg">JSY 23, rubbing of Qian Dai’s signature; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_23"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>天門倒<g>瀉</g>一<g>簾</g>雨，
+<lb n="2"/><g>梵</g><g>䂖</g>靈呵千載文。
+<lb n="3"/>海虞<persName>錢岱</persName>書。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>From the Heavenly Gate pours down in torrents a single curtain of rain, The Brahmanic rock numinously protects a text of a thousand years. Written by Qian Dai of Haiyu.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="GS_E">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">崗山E號：雞嘴石題記</title>
+                <title xml:lang="en">GS E: Colophon on Chicken Beak Rock</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>GS（摩崖原石）</repository>
+                        <idno type="inventory">GS_E</idno>
+                        <idno type="EDEp">GS_E</idno>
+                        <idno type="jinshi">sutra-000488</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>GS E: Colophon on Chicken Beak Rock</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="128"/>
+                                        <height quantity="153"/>
+                                    </dimensions>
+                                </support>
+                                <condition>完好 / very good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="7" writtenLines="9" style="writing-mode: vertical-rl">
+                                    <ab>“凵”形刻法、“V”形刻法和“U”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="8" max="27"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0580" when-custom="大象:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-gang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of GS D1 and GS E. Shandong Stone Carving Art Museum in Jinan; photograph taken in 2005. Published in Mount Gang: 51; Mount Gang: 51; 241.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14843/4</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14486</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14195</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4364–4365</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9248</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">51</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">305</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">150–151</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14844a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14486a</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19873b</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14195b</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 39</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21153a</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4364b–4365a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">9089a</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9253b</citedRange></bibl>
+                        <bibl><ref target="#Shanzuonanbeichaoshikecunmu"/><citedRange unit="page">14887b</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1989"/><citedRange unit="page">45–46</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">3–4</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">18</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991b"/><citedRange unit="page">453</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">200</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">250–251</citedRange></bibl>
+                        <bibl><ref target="#LuoChenglie1991"/><citedRange unit="page">396</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">304–305</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">132</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">150–151</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="GS_E1.jpg">Rubbing A of GS D1 and GS E</ref></bibl>
+                        <bibl><ref target="GS_r_D-E_part_DSC3092.jpg">Mount Gang, Chicken Beak Rock, northern side, rock carving GS D1 and GS E; photograph taken in 2007</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:GS_E"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>二郎，
+<lb n="02"/><persName>比丘惠 暉 暉量 暈</persName>，
+<lb n="03"/><persName>比丘尼法會</persName>。
+<lb n="04"/>大象二<g>年</g>七月三
+<lb n="05"/>日。<persName>比丘道成</persName>、<persName>僧岸</persName>、<persName>唐章</persName>。
+<lb n="06"/><persName>像主朝思和</persName>，
+<lb n="07"/><persName>韋傳竹妃</persName>。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Second Son. Monk (bhikṣu) Huihui and Nun (bhikṣuṇī) Fahui. Third day of the seventh month of the second year of the daxiang era (July 29, 580). Monk Daocheng, Seng’an, Tang Zhang. The image donor Chao Sihe, the wife of Wei Chuanzhu.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

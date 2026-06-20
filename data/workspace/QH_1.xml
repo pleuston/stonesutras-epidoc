@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="QH_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">清河郡碑1號：《佛說父母恩重經》</title>
+                <title xml:lang="en">QH 1: Sutra on the Profound Kindness of Parents Spoken by the Buddha</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">QH_1</idno>
+                        <idno type="EDEp">QH_1</idno>
+                        <idno type="jinshi">sutra-000249</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>QH 1: Sutra on the Profound Kindness of Parents Spoken by the Buddha</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="2" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#SunXiushen1997"/><citedRange unit="page">128–129</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="QH_1_Segmenteinteilung_2024-10-16.tif">Location of sections of QH 1; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="QH_1_1A_s.jpg">Section 1A; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="QH_1_1B_s.jpg">Section 1B; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="QH_1_2A_s.jpg">Section 2A; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="QH_1_2B_s.jpg">Section 2B; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="QH_1_Milchglas.tif">Location of QH 1 on the front side of the stele; photograph taken in 2015</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:QH_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>如是我聞。一時佛在王<g>舍</g>城<g>耆闍崛</g>山中，與大菩<g>薩</g>摩訶<g>薩</g>及聲聞<g>眷屬俱</g>，亦與比丘、比丘尼、優婆塞、<g>優</g>婆夷，諸天、人民？及<g>龍</g>、<g>鬼</g>、神，
+<lb n="2"/><g>皆</g><g>来</g>集<g>會</g>，<g>聽</g>佛所<g>說</g>。<g>瞻</g>仰<g>尊</g>顏，目不暫<g>捨</g>。佛言：“人生在世，父<g>母為</g>親。非父不生，非<g>母</g>不育。是以<g>寄</g>託<g>母</g>胎<g></g>，<g>懷</g><g>脤</g>十月。<g>歲</g>滿月<g>充</g>，母<g>懷</g><g>啝啝</g>“啝”，《龍龕手鑑》:小兒啼。第xx頁。
+<lb n="3"/><g>哢</g><g>聲</g>。含<g>笑</g>未語。飢時<g>須</g>食，非<g>母不</g>乳。渴時，非<g>母</g>不哺。<g>母</g>中飢時<g>咽</g>苦吐甘，<g>推乾就</g>濕。慈<g>母</g>養<g>児</g>，去<g>離</g>蘭車，十<g>指</g>甲<supplied reason="lost">中</supplied>，食子不
+<lb n="4"/>淨，應各八斛<supplied reason="lost">四斗。計</supplied>論<g>恩</g>，昊天<g>罔極</g>。<g>呼</g><g>嗚</g>！慈<g>母</g>云何可報？<g>若</g>有<g>孝順</g>之子，<g>為</g>父母作<g>福</g>，或以七月十五日造<supplied reason="lost">佛經</supplied>名曰<g>盂</g>蘭<g>盆</g>，<g>獻</g>佛 
+<lb n="5"/>及<g>僧</g>得果無量，能<g>報</g>父母之恩。但父母恩，云何可報？至<supplied reason="lost">於</supplied>行<g>来</g>，東<g>西</g>隣<g>里</g>碓磑，不<g>時還</g>家。<g>即</g>知□□我<g>兒</g>憶<g>母</g>，□心<g>驚</g>懼，乳汁出□，□□
+<lb n="6"/>速來還家。<g>或</g>在蘭車，<g>搖頭</g>弄腦。<g>或復</g><g>曳腹</g>隨行，<g>呼</g><g>嗚</g>向<g>母</g>。<g>母為</g>其子屈<g>身</g>下就<g>長</g>，<g>舒</g>兩手<g>拂拭塵</g>土。<g>呼</g>和石上作“[口和]”。其口，<g>開懷出</g>乳， 
+<lb n="7"/><supplied reason="lost">以</supplied>乳<g>與</g>之。兒見母<g>歡</g>，<g>母</g>見子<g>喜</g>。二<g>情</g>恩<g>重</g>，莫不過是。二<g>歲</g>三<g>歲</g>，<g>挊</g>意<supplied reason="lost">始</supplied>行。扵<supplied reason="lost">其</supplied><g>食時</g>，非<g>母不</g>知。但父 <g>母</g>行<g>值</g>他座席，或得餅<g>宍</g>，<supplied reason="lost">不</supplied><g>噉</g>餟味。 
+<lb n="8"/><g>懷</g>挾來<supplied reason="lost">歸</supplied>，向其<g>與</g>子。十<g>来</g>九得<g>恒</g>常<g>歡</g>喜。一<g>過</g>不<g>得</g>，<g>矯</g><g>啼</g>佯<g>哭</g>。<g>矯</g><supplied reason="lost">子</supplied>不<g>孝</g>，<supplied reason="lost">必有</supplied>五樀。遂至長大，首立朋友，梳<g>頭</g>摩<g>髮</g>。欲<g>得</g>好衣，覆蓋 
+<lb n="9"/>身<supplied reason="lost">體。弊衣破故，</supplied>父<g>母</g>自著。新好綿帛，<g>先與</g>其子。至<g>扵</g>行<supplied reason="lost">來，</supplied>官司急疾，<g>逐</g>子東<g>西</g>。橫<g>簪</g>頭<g>上</g>，<g>取</g>他女子。私房屋室，共<g>相</g>語<g>樂</g>。父<g>母年</g>
+<lb n="10"/>高，氣 <supplied reason="lost">力衰老。終</supplied>朝至暮，不<g>来</g>借問。<supplied reason="lost">或復</supplied>父<g>孤</g>母寡，猶如客人，<g>寄</g><g>扵</g>他<g>舎</g>。□復<g>无 襦被</g>，寒苦厄<g>難</g>。年<g>老</g>色<g>衰</g>，<g>多饒</g>蟣<g>虱</g>。夙<g>夜</g>不<g>卧</g>，長<g>吟</g>
+<lb n="11"/>歎息：何罪<g>宿愆</g>生不<supplied reason="lost">孝</supplied>之子！ 十<supplied reason="lost">喚</supplied>九違，並不<g>従</g>順<g>妻復</g>不孝，子<g>復</g>五<g>樀</g>。夫<g>婦</g>合和同作五<g>逆</g>。彼<g>時呼</g><g>喚</g>，急疾取使。罵詈 瞋恚，不如早死。父<g>母</g>聞
+<lb n="12"/>之，<supplied reason="lost">悲哭懊惱。流淚雙</supplied>下，<g>啼</g>哭目腫。汝<supplied reason="lost">初</supplied>小時，非吾<supplied reason="lost">不</supplied>長。但吾生汝，不如<g>夲</g><g>无</g>，量量<g>无</g>盡。佛告阿<g>難</g>：“<g>若</g><g>善</g><g>男</g> 子、<g>善</g>女人<g>為</g>父<g>母</g>受持讀<g>誦</g>大<g>乘</g>摩 
+<lb n="13"/>訶般若波羅蜜、父母恩重<g>經</g><supplied reason="lost">一句一偈，</supplied>所有五逆重罪<g>悉得</g>消<g>滅</g>，常<g>得</g>見<g>佛聞</g>法，速<g>得解</g><g>脫</g>。”阿<g>難従座</g>而<g>起</g>，長<g>跪</g>合掌，前白佛言：“世<g>尊</g>，此 
+<lb n="14"/>經當<supplied reason="lost">何名之？□□□</supplied><supplied reason="lost">云何奉</supplied>持？”<g>佛</g>告<g>阿難</g>：“<g>此經</g>名父<g>母</g>恩重<g>經</g>。<g>若</g>有一<g>切衆</g>生，<g>或能飯</g>食精心用<g>意</g>供<g>養</g>十<supplied reason="lost">方</supplied><g>衆</g><g>僧</g>，當知是人報父<g>母</g>恩。”帝釋、梵王 
+<lb n="15"/>諸天、人民聞經歡喜，<g>悉</g><g>發</g>菩提心。啼<g>哭</g>動地，<g>淚</g>下如雨。頂<g>礼</g>佛<g>足</g>，<g>歡</g><g>喜</g>奉行，作<g>礼</g>而去。佛<g>說</g>父<g>母恩重</g><g>經</g> 一卷Transcription after 128-129. $$$ (is thattrue?)
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Thus have I heard. At one time the Buddha was staying at Mt. Gṛdhrakūṭa in the city of Rājagṛha, with a retinue of great bodhisattva mahāsattvas and voice-hearers, as well as bhikṣus , bhikṣuṇīs , upāsakas , and upāsikās . All the gods and humans, as well as dragons and demons all came to the assembly. They listened to what the Buddha said, and gazed up at his venerable face, their eyes not leaving him for a moment.</p>
+                <p>The Buddha said, “People are born into the world with a father and a mother as their parents. Without our father, there is no birth; without our mother there is no nurturing. Therefore, we rely on our mother, who carries our flesh in her womb for ten months. When her term is complete, our mother cherishes our babbling and sing-song, as we smile without speaking.</p>
+                <p>“When we are hungry, we must eat, yet without our mother there is no nursing. When we are thirsty, without our mother there is no feeding. When our mother is hungry, she swallows the bitter and spits out the sweet. She places us in the dry spot and stays in the wet spot. The compassionate mother raises the child. When she takes them from the orchid cart,Yifa and Romaskiewicz take this to refer to the child’s crib. See $$$TODO INSERT REF TO YIFA AND ROM p. 29 HERE$$$ she gets bits of food and excrement in her ten fingernails. Each and every kindness is equivalent to the eight bushels and four pecks,The relics recovered from the cremated body of Śākyamuni are sometimes said to measure eight bushels and four pecks. The argument here is that each of the kindnesses of parents is as meritorious as the sum total of Śākyamuni Buddha’s relics. For an example of this usage of “eight bushels and four pecks,” see T#201, 4:347c17–19. $$$TODO: ADD T201 TO BIBLIO AND MAKE REFERENCE HERE $$$ boundless as the vast sky. Aah! How could we repay our compassionate mother?</p>
+                <p>“If there were a filial and obedient child who, for the sake of their parents made merit, or who on the fifteenth day of the seventh month sponsored the Buddhist sutra called the Rice Bowl,For the reading of the Chinese yulan pen 盂蘭盆 as “bowl of rice” or “bowl of boiled rice,” see Seishi Karashima, “The Meaning of Yulanpen 盂蘭盆 — 'Rice Bowl' on Pravāraṇa Day.” Annual Report of The International Research Institute for Advanced Buddhology 16 (2013): 288–305. $$$TODO: ADD THIS SOURCE TO BIBLIO $$$ offering it to the Buddha and the saṅgha , the merit they attain would be incalculable, and they would be able to repay the kindness of their parents.</p>
+                <p>“Furthermore, how can you repay the kindness of your parents? When she goes out to neighboring villages to pound or mill, and she does not return home on time, then she thinks [. ­. ­.] [. ­. ­.] ‘My child is thinking of their mother!’ [. ­. ­.] and her mind is terrified. Her breastmilk [. ­. ­.] out, [. ­. ­.] [. ­. ­.] she will quickly come back home.</p>
+                <p>“Or [the child] is in the orchid cart, shaking and bouncing their head. Or they crawl on their belly following her, crying out for their mother. The mother, for the sake of her child, bends her body down towards them, extending her two hands to wipe away the dirt. Softly humming with her mouth, she takes out her breast to nurse them. When the child sees the mother, they are happy. When the mother sees the child, she is delighted. Nothing surpasses the profound kindess of their mutual feeling.</p>
+                <p>“At two or three years old, [the child] with playful thoughts begins to walk. Without their mother, they would not know their time to eat. Yet the parents go to sit at the mats of others, and sometimes they get cakes and meat, but they do not eat them or taste their flavors. They carry them back home for their child. Nine times out of ten, [the child] will get them and be constantly delighted, but the one time they do not get them, they will imperiously wail and pretend to cry. Imperious children are not filial. They will certainly possess the five shortcomings.The translation reads 謫 instead of 樀 here.</p>
+                <p>“As the child grows older, they place importance on their friends. They comb and smooth their hair. They want to get nice clothes to cover their bodies. Because their tattered clothes are worn out, their parents wear them themselves. When there are new and beautiful cottons and silks, they give them first to their child.</p>
+                <p>“When time comes [for the child] to go out and about on urgent business for their public position, [the parents] pursue their child east and west, preventing the ornamentation of their coming-of-age ceremony.</p>
+                <p>“They take the daughter of another, and they take pleasure in mutual conversation in their private rooms. As the parents’ years advance, the power of their pneuma weakens. From morning to night [their child] does not come to ask about them.</p>
+                <p>“Furthermore, if their father is alone or their mother is a widow, like a guest lodging at someone else’s home, [. ­. ­.] and even without a quilt [to keep away] the damp, they suffer in the cold. When they get old, their color fades, and they infested with abundant lice. Morning and night they do not sleep, and with long moans they sigh, ‘What crimes or sins of past lives made us give birth to such an unfilial son?’</p>
+                <p>“Nine times out of ten, when [the parents] call for them, [the child] rejects them and does not obey. The wife is also unfilial, and the child also has the five shortcomings. The husband and wife together both commit the the five heinous crimes.The five heinous crimes (Skt. ānantarya ) are sins which lead to immediate retribution in hell. These are: matricide, patricide, killing an arhat, wounding a Buddha, and sowing dissent in the saṅgha .</p>
+                <p>“Sometimes they call [for the child], and [the child] takes on their duties with urgency. But [the child] abuses them angrily, asking why they don’t die sooner. When the parents hear this, they are agonized with grief. Tears stream down both sides of their face, and they cry until their eyes are swollen. [They say], ‘When you were small, if not for us you would not have grown. Though we gave birth to you, perhaps you should have never been.’ They think [these things] over and over without end.”</p>
+                <p>The Buddha told Ānanda, “If a gentleman or lady, for the sake of their parents, receives and retains or reads and recites a single passage or a single verse of this Great Vehicle Mahāprajñāpāramitā Sutra on the Profound Kindness of Parents, then whatever grave sins or five heinous crimes belong to them will all be eliminated. They will always encounter Buddhas and hear their teachings, and quickly they will attain liberation.”</p>
+                <p>Ānanda rose from his seat, knelt tall, pressed his palms together, came forward, and adressed the Buddha, saying, “World Honored One, what should we call this sutra? [. ­. ­.] [. ­. ­.] [. ­. ­.] How should we reverently maintain it?”</p>
+                <p>The Buddha told Ānanda, “This Sutra is called the Sutra on the Profound Kindness of Parents. If there are any sentient beings who can, with purified mind and careful intention, give offerings of food to the saṅgha of the ten directions, you should know that those people will repay the kindness of their parents.”</p>
+                <p>Lord Śakra and the kings of the Brahmā Heavens, and all the gods and humans heard the sutra and were delighted, and they all sparked the mind of awakening. Their cries shook the earth, and their tears fell like rain. They prostrated at the Buddha’s feet, and with delight they reverently practiced, and making obeisance they departed.</p>
+                <p>Sutra on the Profound Kindness of Parents Spoken by the Buddha, in one scroll.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

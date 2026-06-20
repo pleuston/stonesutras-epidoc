@@ -1,0 +1,402 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title/>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>N.N.</publisher>
+      </publicationStmt>
+      <seriesStmt>
+        <!-- Titel und Kürzel des Bandes in @n -->
+        <title n="shaanxi_volume3" xml:lang="en">Hebei Volume 5</title>
+        <title n="shaanxi_volume3" xml:lang="zh">河北省第五卷</title>
+        <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+        <biblScope unit="chapter" n="5"/>
+      </seriesStmt>
+      <sourceDesc>
+        <p/>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc>
+      <change>
+        <date>24.07.2025</date>
+        <respStmt>
+          <name>WT</name>
+        </respStmt>
+        <item>File created</item>
+      </change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="YangXiao_ZHS">
+    <front/>
+    <body>
+      <div xml:lang="zh">
+        <head type="subtitle">河北省涉縣中皇山佛教遗址的調查與分析</head>
+
+        <head type="author">楊筱</head>
+        <p>中皇山石刻佛經位於河北省涉縣西北索堡鎮媧皇宫景區（<ptr target="YangXiao_ZHS_1_AerialView.jpg"/>），東倚太行山脉，西臨清漳河，地理座標爲東經113°37′2″，北緯36°38′37″，海拔756米。主體開鑿於北齊時期，刊刻有《思益梵天所問經》《十地經》《佛垂般涅槃略説教戒經》《佛説盂蘭盆經》《深密解脱經》《妙法蓮華經·觀世音菩薩普門品》等佛教經典。與新近確認的《楞伽阿跋多羅寶經》殘片合計，原初應有17.3萬字左右，是我國現存規模最大、字數最多的北朝石刻佛經。經國家文物局批准，2024年9月至10月，河北省文物與古建築保護研究院與德國海德堡科學院對中皇山石刻佛經進行了聯合調查，中國社會科學院考古研究所石窟寺考古研究室參與工作。此次調查較爲全面地考察了遺址整體及刻經情况，討論了窟前建築遺迹、岩壁裂縫修補、宋代仿木構磚作窟門等以往較少關注的問題，以厘清原初建築形制及後代修繕工程。 </p>
+        <div>
+          <head>基本情况</head>
+          <p>中皇山佛教遺址曾多次修繕，與媧皇閣明清建築群互相嵌套，是一處典型的“古今重疊型”遺址。自南向北，依次爲南洞、南刻經龕、中洞、北洞、北刻經龕、摩崖碑、三聯龕（<ptr target="YangXiao_ZHS_2_PlanOverview.jpg"/>）。其中，中洞與北洞爲成組設計（<ptr target="YangXiao_ZHS_3_CentralNouthCaveFront.jpg"/>）。工匠先依山體自然形態修整中洞、北洞兩側壁面，形成圍合的窟前空間，以窟檐、廊柱等木構件營建共用前廊。窟檐與廊柱現已無存，中洞兩側壁面及前廊南壁殘損嚴重，而北洞兩側壁面及前廊北壁保存較好。</p>
+
+
+          <p>現存石刻佛經主要集中在中洞、北洞内外及南、北刻經龕，總計10個壁面。絶大多數佛經爲統一規劃刊刻，界格寬3.5－3.8厘米左右，高3－4.3厘米左右，字徑爲2.5－3厘米左右。爲改善刻經壁面，先對裂紋較多的岩壁進行了修補。先鑿去裂紋密集處的表層岩體，以岩片卡嵌壁面，再統一打磨壁面，刻劃界格，依規劃刊刻經文。岩片形狀、尺寸依實際需要而定，多爲條形、方形或長方形，部分岩片於岩壁脱落留下幾何形凹槽。</p>
+          <figure xml:id="YangXiao_ZHS_1_AerialView.jpg" rend="center">
+            <head xml:lang="en">Aerial view of the Empress Wa Palace scenic area; photograph taken
+              in 2024</head>
+            <head xml:lang="zh">河北省涉縣西北索堡鎮媧皇宫景區俯拍圖。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_1_AerialView.jpg"/>
+          </figure>
+          <figure xml:id="YangXiao_ZHS_2_PlanOverview.jpg" rend="center">
+            <head xml:lang="en">Ground and section plan of the site; rendered in 2024</head>
+            <head xml:lang="zh">中皇山佛教遺址平、剖面圖。2024年繪製</head>
+            <graphic url="YangXiao_ZHS_2_PlanOverview.jpg"/>
+          </figure>
+          <figure xml:id="YangXiao_ZHS_3_CentralNouthCaveFront.jpg" rend="center">
+            <head xml:lang="en">Aerial view of the Central and Northern Cave; photograph taken in
+              2024</head>
+            <head xml:lang="zh">中洞與北洞俯拍圖。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_3_CentralNouthCaveFront.jpg"/>
+          </figure>
+        </div>
+        <div>
+          <head>南洞</head>
+          <p>位於媧皇閣建築群内，前部以石砌拱券連接，券前增建三層木構樓閣。平面横長方形，平頂，無前壁。高392厘米（距現地面），寬841厘米，進深336厘米，方向約270°。南、東、北三壁布滿縱向鑿痕，下部皆鑿通壁石臺。石臺爲晚期石供桌遮擋，形制不詳。東壁前設3張石供桌，具順治十五年（1658）題記；南壁前設2張，具順治十八年（1661）題記；北壁因條件限制，未能核查，推測與南壁相似。各壁上部均有一排長方孔：東壁5個，尺寸約高10厘米、寬6厘米、深7厘米，孔間距約134厘米，距地面約315厘米；南壁3個，尺寸約高5厘米、寬4.5厘米、深4厘米，自東向西孔間距分别爲60厘米、93厘米，距地面270厘米；北壁3個，尺寸約高7厘米、寬5厘米、深4厘米，自東向西孔間距分别爲89厘米、72厘米，距地面270厘米。洞内地坪後部有4個帶提環的横長方形凹槽，自南向北尺寸（長×寬×深）爲39×18×10厘米、42×17×10厘米、41×24×8厘米、39×21×8厘米。</p>
+        </div>
+        <div>
+          <head>南刻經龕</head>
+          <p>該龕南端被媧皇閣北側石梯掩壓，西面110－280厘米處爲梳妝樓（<ptr target="YangXiao_ZHS_4_SouthShrineNorthEnd.jpg"/>和<ptr target="YangXiao_ZHS_5_SouthShrineSorthEnd.jpg"/>）。平面横長方形，平頂，敞口。外露部分高480厘米，寬1285厘米，龕頂進深57厘米，龕底進深97厘米，距現今地面152厘米。東壁（<ptr target="YangXiao_ZHS_6_SouthShrineEastWall_105mm"/>）依山體略呈弧形，南側朝向250°，北側朝向260°。前部鑿有低矮石臺，僅存北端（<ptr target="YangXiao_ZHS_7_SouthShrineEastWallNorthEnd.jpg"/>），殘長211厘米，寬34厘米，高31厘米。南壁情况不明。北壁自崖壁向内鑿出，表面密布斜向鑿痕，中下部前端殘損。</p>
+          <figure xml:id="YangXiao_ZHS_4_SouthShrineNorthEnd.jpg" rend="center">
+            <head xml:lang="en">View from the southern to the northern end of the Southern Sutra
+              Niche; photograph taken in 2024</head>
+            <head xml:lang="zh">南刻經龕南端望向北端。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_4_SouthShrineNorthEnd.jpg"/>
+          </figure>
+
+          <figure xml:id="YangXiao_ZHS_5_SouthShrineSorthEnd.jpg" rend="center">
+            <head xml:lang="en">View from the northern to the southern end of the Southern Sutra
+              Niche; photograph taken in 2024</head>
+            <head xml:lang="zh">南刻經龕北端望向南端。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_5_SouthShrineSorthEnd.jpg"/>
+          </figure>
+
+          <figure xml:id="YangXiao_ZHS_6_SouthShrineEastWall_105mm" rend="center">
+            <head xml:lang="en">Rear (east) wall of the Southern Sutra Niche; rendered in
+              2024</head>
+            <head xml:lang="zh">南刻經龕東壁示意圖。2024年繪製</head>
+            <graphic url="YangXiao_ZHS_6_SouthShrineEastWall_105mm.jpg"/>
+          </figure>
+
+          <figure xml:id="YangXiao_ZHS_7_SouthShrineEastWallNorthEnd.jpg" rend="center">
+            <head xml:lang="en">Northern end of the Southern Sutra Niche; photograph taken in
+              2024</head>
+            <head xml:lang="zh">南刻經龕北端。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_7_SouthShrineEastWallNorthEnd.jpg"/>
+          </figure>
+
+          <p>東壁現存經文348行，滿行120字，上緣距龕頂9－13厘米，下緣距石臺約25厘米。前308行刊刻《思益梵天所問經》全本，共計四卷。根據《大正藏》本經文推算，南側應另有2600字，寬度約77厘米，占22行。第308行以後接續刊刻《十地經》第一品。中段與南段壁面下緣岩體剥落嚴重，多行經文被水垢覆蓋。東壁外露部分的南側有一組刻經前修補壁面的痕迹，多數岩片已脱落，留下幾何形凹槽。爲便於尺寸記録，依輪廓對凹槽進行劃分，從南向北、從上向下編號(<ptr target="YangXiao_ZHS_8_EasternWallRecesses.jpg"/>)。最上部多個凹槽合并，1－3、5號爲横長方形，尺寸（高×寬）分别爲37×57厘米、19×41厘米、19×46厘米、28×38厘米；4號爲竪長方形，高46厘米，寬17厘米。中部6號凹槽近似方形，高32厘米，寬28厘米。下部7號爲竪長方形，高35厘米，寬23厘米。5號凹槽下方的1號岩片未脱落，爲竪長方形，高33厘米，寬9厘米；6、7號凹槽之間卡嵌的2號岩片爲横長方形，高31厘米，寬23厘米。</p>
+
+          <figure xml:id="YangXiao_ZHS_8_EasternWallRecesses.jpg" rend="center">
+            <head xml:lang="en">Recesses in the rear (east) wall of the Southern Sutra Niche;
+              rendered in 2024</head>
+            <head xml:lang="zh">南刻經龕東壁凹槽示意圖。2024年繪製</head>
+            <graphic url="YangXiao_ZHS_8_EasternWallRecesses.jpg"/>
+          </figure>
+
+          <p>北壁有一綫刻後代題記碑，上部爲圓拱形碑身，内部磨光，刊刻順治十八年《金妝聖母記》；下部爲梯形基座，綫刻一曲足几，上覆方形桌布，空白處密刻斜綫。碑身高86厘米，寬52厘米；基座上寬54厘米，下寬60厘米，高25厘米。</p>
+          <p>龕底部殘存一圓形柱孔，周圍有一圈打鑿痕迹，外徑55厘米，孔徑16厘米，深8厘米。 </p>
+        </div>
+        <div>
+          <head>中洞、北洞</head>
+
+          <p>如上所述，中洞與北洞爲統一設計，原設前廊（<ptr target="YangXiao_ZHS_9_CentralNorthCaveFront.jpg"/>），詳情如下。</p>
+
+          <figure xml:id="YangXiao_ZHS_9_CentralNorthCaveFront.jpg" rend="center">
+            <head xml:lang="en">Front view of the Central and Northern Caves; model rendered in
+              2024</head>
+            <head xml:lang="zh">中洞、北洞洞前示意圖。2024年繪製</head>
+            <graphic url="YangXiao_ZHS_9_CentralNorthCaveFront.jpg"/>
+          </figure>
+
+        </div>
+        <div>
+          <head>共用前廊</head>
+          <p>北洞上部有一横槽（<ptr target="YangXiao_ZHS_10_NorthCaveGroove.jpg"/>），北抵前廊北壁，南接中洞南側岩體上部横槽，應爲安置中洞、北洞共用前廊的窟檐脊檁所鑿。横槽高54厘米，通寬1686厘米，深44厘米，距地面约565厘米。</p>
+          <figure xml:id="YangXiao_ZHS_10_NorthCaveGroove.jpg" rend="center">
+            <head xml:lang="en">Horizontal groove above the Northern Cave; photograph taken in
+              2024</head>
+            <head xml:lang="zh">北洞上部横槽。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_10_NorthCaveGroove.jpg"/>
+          </figure>
+
+          <p>北洞上部横槽寬970厘米，萬曆四十三年改鑿爲一横長方形匾額（<ptr target="YangXiao_ZHS_11_RenChengqing.jpg"/>），任澄清書勒“天造地設之境”六個大字。匾額長386厘米，寬90厘米，進深7厘米。北洞外側南部岩體大片脱落，北部有一竪長方形壁面，高590厘米，寬212厘米。壁前開出低矮石臺，延伸至窟門北側力士大龕下部，石臺長348厘米，寬33厘米，高33厘米。</p>
+          <figure xml:id="YangXiao_ZHS_11_RenChengqing.jpg" rend="center">
+            <head xml:lang="en">Groove above the Northern Cave; photograph taken in 2024</head>
+            <head xml:lang="zh">北洞上部横槽。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_11_RenChengqing.jpg"/>
+          </figure>
+
+          <p>北洞外側北壁刊刻《深密解脱經》第一至七品，高度472厘米，寬185厘米，上緣留白约23厘米，下緣留白38厘米，共計49行，滿行146字。經文結尾處有一内凹小龕，帶尖拱形龕楣，高9厘米，寬10厘米，深2厘米。龕内爲一結跏趺禪定小佛，龕下綫刻折枝花朵。壁面中部兩道斜向横槽打破刻經，延伸至前廊北壁，應爲後代於窟前搭建卷棚一類建築遺留的痕迹。</p>
+          <p>前廊南壁已被後代改鑿，現有一圓拱形龕，龕内粗坯形態不明，寬106厘米，高151厘米，進深35厘米。此龕北側下部有一綫刻圓拱形碑，“碑記”二字可見，寬54厘米，殘高85厘米。該碑上部被一三角形小龕打破，小龕寬29厘米，高59厘米，深20厘米。</p>
+          <p>前廊北壁（<ptr target="YangXiao_ZHS_12_CentralNorthCavePorticoNorth.jpg"/>），自山體向内開鑿而成，近似三角形，密布斜向鑿痕，高647厘米，進深80－155厘米。前廊北壁上部有一方圓形孔洞，直徑23厘米，進深19厘米。孔洞下方另有兩方槽，尺寸(長×寬×深)爲10×5×13厘米、8×10×6厘米。下部爲後代綫刻圓拱龕，龕内爲長方形碑，帶圓拱形碑首，綫刻猛虎下山圖案，高220厘米，寬107厘米。</p>
+          <figure xml:id="YangXiao_ZHS_12_CentralNorthCavePorticoNorth.jpg" rend="center">
+            <head xml:lang="en">North wall of the portico; photograph taken in 2024</head>
+            <head xml:lang="zh">共用前廊北壁。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_12_CentralNorthCavePorticoNorth.jpg"/>
+          </figure>
+          <p>前廊地面凹凸不平，北洞之前零星分布5個柱洞。這些柱洞過於靠近岩壁，與立面遺迹不對應，應與原始的窟前建築無關，而是後代修造、規模已明顯縮小的廊柱遺存。北洞窟門前1個，直徑26厘米，深5厘米；稍外側4個，部分有改鑿痕迹，略似方形，尺寸（直徑x深）爲23×7厘米、23×8厘米、22×9厘米、26×4.8厘米。</p>
+          <p>附：小山梁位於鼓樓對面，爲北洞與北刻經龕之間斜坡。上部靠近北洞前廊横槽處有一排4個小方孔（<ptr target="YangXiao_ZHS_13_SquareHoles.jpg"/>），尺寸（長×深）分别爲13×10厘米、13×10厘米、15×10厘米、15×15厘米。中部有一竪長方形槽，長26厘米、寬18厘米、深15厘米。</p>
+          <figure xml:id="YangXiao_ZHS_13_SquareHoles.jpg" rend="center">
+            <head xml:lang="en">Four small square holes above the Northern Cave; photograph taken in
+              2024</head>
+            <head xml:lang="zh">北洞前廊横槽處4個小方孔。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_13_SquareHoles.jpg"/>
+          </figure>
+        </div>
+
+        <div>
+          <head>中洞</head>
+          <p>又稱眼光洞，南刻經龕以北200厘米，北洞以南420厘米（<ptr target="YangXiao_ZHS_14_CentralCaveFront.jpg"/>）。與北洞形制接近，共用前廊，應爲統一規劃。平面呈長方形，縱券頂，敞口，高450厘米，寬369厘米，深319厘米，方向爲265°<!--（<ptr target="YangXiao_ZHS_13_SquareHoles.jpg"/>）-->。洞窟兩側立柱尚存殘痕，南側僅見地面殘石，北側已爲後代改刻爲覆蓮，中部凸起即原礎石基部，礎石直徑93厘米，改刻覆蓮直徑114厘米（<ptr target="YangXiao_ZHS_16_CentralCaveNorthLotusBase.jpg"/>）。窟口南、北壁下部對稱分布竪長方形鑿痕（<ptr target="YangXiao_ZHS_17_CentralCaveRectangularChiselMarksNorth.jpg"/>），長23.5厘米，寬19厘米，明顯區别於上部磨光壁面，推測原初窟口設有門檻但爲後代移除。</p>
+          <figure xml:id="YangXiao_ZHS_14_CentralCaveFront.jpg" rend="center">
+            <head xml:lang="en">Front view of the Central Cave; photograph taken in 2024</head>
+            <head xml:lang="zh">中洞前立面。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_14_CentralCaveFront.jpg"/>
+          </figure>
+
+          <!--<figure xml:id="YangXiao_ZHS_13_SquareHoles.jpg" rend="center">
+            <head>Four small square holes above the Northern Cave; photograph taken in 2024</head>
+            <head xml:lang="zh">北洞前廊横槽處4個小方孔。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_13_SquareHoles.jpg"/>
+          </figure>-->
+
+          <figure xml:id="YangXiao_ZHS_16_CentralCaveNorthLotusBase.jpg" rend="center">
+            <head xml:lang="en">Fragments of a reversed lotus on the base of the northern column,
+              Central Cave; photograph taken in 2024</head>
+            <head xml:lang="zh">中洞北側立柱殘存覆蓮。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_16_CentralCaveNorthLotusBase.jpg"/>
+          </figure>
+
+          <figure xml:id="YangXiao_ZHS_17_CentralCaveRectangularChiselMarksNorth.jpg" rend="center">
+            <head xml:lang="en">Rectangular chisel marks on the lower part of the north wall of the
+              Central Cave; photograph taken in 2024</head>
+            <head xml:lang="zh">中洞北壁下部竪長方形鑿痕。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_17_CentralCaveRectangularChiselMarksNorth.jpg"/>
+          </figure>
+          <p>現存窟門爲後代修建（<ptr target="YangXiao_ZHS_18_CentralCaveFront2.jpg"/><!--和<ptr target="YangXiao_ZHS_14_CentralCaveFront.jpg"/>-->），采用條石墻基與方磚墻體組合結構，整體向窟内後移。基本爲平磚順砌錯縫，所用磚塊大小相同，長32厘米，寬15厘米，厚5厘米。墻體下部九層磚爲隔堿，略厚於上部墻體。居中壘砌圓拱形券門，外置一圈抱框，内嵌於墻體之内。拱門高233厘米，寬149厘米，進深28厘米。南、北各一直欞窗，竪磚作破子欞。南直欞窗高68厘米，殘寬62厘米。北直欞窗高69厘米，寬86厘米。墻體上部設内凹闌額和外凸普柏枋，枋上承托3朵一斗三升式枓拱，頂部殘存5朵山花蕉葉（<ptr target="YangXiao_ZHS_20_CentralCaveFrontUpper.jpg"/>）。枓拱單朵高42厘米，寬93厘米。山花蕉葉單朵殘高15厘米，寬30厘米。</p>
+          <figure xml:id="YangXiao_ZHS_18_CentralCaveFront2.jpg" rend="center">
+            <head xml:lang="en">Front view of the Central Cave; photograph taken in 2024</head>
+            <head xml:lang="zh">中洞窟門立面。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_18_CentralCaveFront2.jpg"/>
+          </figure>
+          <!--<figure xml:id="YangXiao_ZHS_17_CentralCaveRectangularChiselMarksNorth.jpg" rend="center">
+            <head>Rectangular chisel marks on the North of the Central Cave; photograph taken in 2024</head>
+            <head xml:lang="zh">中洞北壁下部竪長方形鑿痕。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_17_CentralCaveRectangularChiselMarksNorth.jpg"/>
+          </figure>-->
+          <figure xml:id="YangXiao_ZHS_20_CentralCaveFrontUpper.jpg" rend="center">
+            <head xml:lang="en">Upper part of the entrance to the Central Cave; photograph taken in
+              2024</head>
+            <head xml:lang="zh">中洞窟門頂部。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_20_CentralCaveFrontUpper.jpg"/>
+          </figure>
+
+          <p>窟門磚作及周圍岩壁曾有兩次修葺。一者，南直欞窗南端及枓拱南側上部，條磚尺寸較大、質地粗糲，與主體差距較大，爲二次修補。條磚長29厘米，寬度不明，厚6.8厘米。直欞窗上部有一長方形榜題框，内刊清代題刻，四周裝飾回形幾何紋，邊緣以石灰填充。高53厘米，寬70厘米。二者，洞窟以北岩壁爲條石壘砌，頂部疊壓於窟門上。岩壁與磚墻銜接處形態參差，與保存良好、嵌合嚴密的中洞窟門差异明顯。推測窟門與條石分屬不同工程，爲窟門建成後，北側岩壁曾塌毁，後以規格各异的條石壘砌。壁面嵌有凹陷長方形碑記，鎸刻民國時期重修記，高30厘米、寬69厘米。</p>
+          <p>窟内南壁、東壁、北壁，接續南刻經龕刊刻《十地經》第2－7品。南壁殘寬328厘米，通高378厘米。刻經寬215厘米，高349厘米，下緣留白29厘米。經文内露59行，爲窟門掩壓18行，外露4行，共計81行，滿行102字。壁面西側有一組岩片修補壁面痕迹<!--（<ptr target="YangXiao_ZHS_20_CentralCaveFrontUpper.jpg"/>）-->。現存5塊岩片，上小下大，連續疊壓，卡嵌於壁面凹槽。岩片厚6－7厘米，凹槽進深8厘米。上部岩片1－4號，分别（高×寬）爲17×21、23×25、25×28、23×28厘米。下部僅存東側岩片5號，直角梯形，高15厘米，上寬21、下寬23厘米。脱落區域輪廓，可分爲4塊。1、2號爲横長方形，分别爲18×25、23×35厘米。3號竪長方形，爲41×9厘米。4號近似梯形，邊緣破損，高30厘米，上寬16、下寬49厘米。</p>
+          <!--<figure xml:id="YangXiao_ZHS_20_CentralCaveFrontUpper.jpg" rend="center">
+            <head>Upper part of the entry, Central Cave; photograph taken in 2024</head>
+            <head xml:lang="zh">中洞入口頂部。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_20_CentralCaveFrontUpper.jpg"/>
+          </figure>-->
+          <p>東壁上部呈弧狀，面寬386厘米，通高443厘米。刻經面寬362厘米，高419厘米，下緣留白24厘米。共刻99行，中間較高，滿行刻122字（119？），兩側字數减少。壁面下部有一横向裂紋，自南向北、折向底部。以條形岩片修補，局部脱落露出凹槽（<ptr target="YangXiao_ZHS_22_CentralCaveEastWallRecessesSouth.jpg"/>）。岩片厚5－6厘米，進深9－10厘米。岩片1、2號共同卡嵌於同一凹槽，分别高13、寬34厘米；高13、寬14厘米；岩片3號位於最北側，高9、寬14.6厘米。凹槽1號位於最南側，爲10
+            ×49厘米；2、3、4號連續，分别爲7×13、11×21、8×13厘米。</p>
+          <figure xml:id="YangXiao_ZHS_22_CentralCaveEastWallRecessesSouth.jpg" rend="center">
+            <head xml:lang="en">Recesses on the south side of the rear (east) wall of the Central
+              Cave; photograph taken in 2024</head>
+            <head xml:lang="zh">中洞東壁南側凹槽。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_22_CentralCaveEastWallRecessesSouth.jpg"/>
+          </figure>
+          <p>北壁殘寬318厘米。刻經殘寬234厘米、高355厘米，下緣留白20.8厘米。經文内露62行，磚墻掩壓18行，外露2行，共計82行，滿行122字（104？）。東壁裂縫延續至北壁下部，自東向西由水准折向底部。岩片已經脱落，僅存長條形凹槽，可分爲3塊（<ptr target="YangXiao_ZHS_23_CentralCaveNorthWallRecesses.jpg"/>），分别爲17×53、19×104、26×106厘米。</p>
+          <figure xml:id="YangXiao_ZHS_23_CentralCaveNorthWallRecesses.jpg" rend="center">
+            <head xml:lang="en">Recesses on the north wall of the Central Cave; photograph taken in
+              2024</head>
+            <head xml:lang="zh">中洞北壁凹槽。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_23_CentralCaveNorthWallRecesses.jpg"/>
+          </figure>
+
+          <p>地坪凹凸不平，南、北兩側後轉角各有一方槽，用途不明。南側方槽長11厘米，寬12厘米，深11厘米；北側方槽長12厘米，寬11厘米，殘深5厘米。</p>
+
+        </div>
+        <div>
+          <head>北洞</head>
+          <p>又稱蠶姑洞，位於中洞與小山梁之間。平面略呈長方形，縱券頂，敞口，高472厘米，寬360厘米，深339厘米，方向爲248°（<ptr target="YangXiao_ZHS_24_NorthCaveFront.jpg"/><!--和<ptr target="YangXiao_ZHS_22_CentralCaveEastWallRecessesSouth.jpg"/>-->）。圓拱形窟門下部設一長條形石檻，後代壘砌仿木作磚墻新作窟門。兩側束蓮柱、力士大龕尚存（<ptr target="YangXiao_ZHS_26_NorthCaveFrontNorthGuardian.jpg"/>）。束蓮柱南側殘毁，北側大部尚存（<ptr target="YangXiao_ZHS_27_NorthCaveFrontNorthLotus.jpg"/>）。柱礎爲寶裝覆蓮，柱頭爲覆蓮，柱身雕出六面，帶仰覆蓮花束腰。柱礎高22厘米，直徑87厘米；柱頭残高43厘米，覆莲高28厘米；柱身殘高317厘米，直徑35－53厘米。力士大龕爲方形，亦以北側保持較完整。居中力士左手置於胸前，右手伸向外側，跣足，立於層層壘砌的山石形狀臺座上。頭戴寶冠，寶繒飄飛，上身裸露，下著長裙，裙腰外翻，披帛繞手部於身側下垂。南側大龕殘高287厘米，寬131厘米，殘深21.5厘米；力士像高233厘米，寬92厘米；臺座高54厘米，寬109厘米，深47厘米。北側大龕高299厘米，寬115厘米，深32厘米；力士像高248厘米，寬102厘米；臺座高51厘米，寬115厘米，深58厘米。</p>
+          <figure xml:id="YangXiao_ZHS_24_NorthCaveFront.jpg" rend="center">
+            <head xml:lang="en">Front view of the Northern Cave; photograph taken in 2024</head>
+            <head xml:lang="zh">北洞正立面。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_24_NorthCaveFront.jpg"/>
+          </figure>
+          <figure xml:id="YangXiao_ZHS_26_NorthCaveFrontNorthGuardian.jpg" rend="center">
+            <head xml:lang="en">Lotus-based columns and large guardian niches on both sides of the
+              Northern Cave; photograph taken in 2024</head>
+            <head xml:lang="zh">北洞兩側束蓮柱及力士大龕。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_26_NorthCaveFrontNorthGuardian.jpg"/>
+          </figure>
+          <figure xml:id="YangXiao_ZHS_27_NorthCaveFrontNorthLotus.jpg" rend="center">
+            <head xml:lang="en">Lotus-based column on the north side of the Northern Cave;
+              photograph taken in 2024</head>
+            <head xml:lang="zh">北洞北側束蓮柱。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_27_NorthCaveFrontNorthLotus.jpg"/>
+          </figure>
+          <p>北洞窟口後代新建窟門<!--（<ptr target="YangXiao_ZHS_26_NorthCaveFrontNorthGuardian.jpg"/>）-->，以條石擴寬原有門檻作墻基，於上以條磚壘砌墻體，形制與中洞一致，且保持更爲完整。居中圓拱形券門，兩側直欞窗，上部裝飾3朵枓拱、11朵山花蕉葉（<ptr target="YangXiao_ZHS_29_NorthCaveFrontUpper.jpg"/>）。拱門高232厘米，寬154厘米，進深28厘米。南直欞窗高70厘米，寬87厘米。北直欞窗高69厘米，寬87厘米。枓拱單朵高42厘米，寬93厘米。山花蕉葉單朵高18.5厘米，寬30厘米。</p>
+          <!--<figure xml:id="YangXiao_ZHS_26_NorthCaveFrontNorthGuardian.jpg.jpg" rend="center">
+          <head>Lotus-based columns and large guardian niches on both sides of the Northern Cave; photograph taken in 2024</head>
+          <head xml:lang="zh">北洞兩側束蓮柱及力士大龕。2024年拍攝</head>
+          <graphic url="YangXiao_ZHS_26_NorthCaveFrontNorthGuardian.jpg.jpg"/>
+        </figure>-->
+          <figure xml:id="YangXiao_ZHS_29_NorthCaveFrontUpper.jpg" rend="center">
+            <head xml:lang="en">Decoration on the upper part of the entrance to the Northern Cave;
+              photograph taken in 2024</head>
+            <head xml:lang="zh">北洞窟門頂部裝飾。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_29_NorthCaveFrontUpper.jpg"/>
+          </figure>
+          <p>窟内南壁、東壁、北壁，接續中洞刊刻《十地經》第7－10品，北壁最後31行刻《佛垂般涅槃略說教戒經》《佛說盂蘭盆經》。南壁、北壁西端部分刻經爲後代壘砌磚墻掩壓。南壁現露經文72行，磚墻壓住13行，共刻85？行，滿行106字（105？）。自窟頂向下有多處大裂紋，但壁面本身未見修補情况。</p>
+          <p>東壁面寬379厘米，刻經殘寬358厘米、通高439厘米，下緣留白40厘米。與中洞形制相同，共刻97行，正中每行滿行128字，兩側隨券頂弧度變化字數减少。南壁面寬336厘米，刻經殘寬266厘米、通高385厘米，下緣37厘米。北壁面寬342厘米，刻經殘寬258厘米、通高405厘米，下緣留白39厘米。刻經現露71行，磚墻疊壓12行，共計83行，滿行106字（104？）。</p>
+          <p>地坪中部爲凹凸不平，靠近南、東、北壁有修整地坪留下的斜綫鑿痕，寬約80－100厘米左右。南、北兩側後轉角各有一方槽，用途不明。南側邊長12厘米、深10厘米，北側邊長約12厘米、深12厘米。</p>
+
+        </div>
+        <div>
+          <head>北刻經龕</head>
+          <p>位於中洞、北洞前廊以北276厘米，摩崖碑龕以南238厘米。横長方形龕（<ptr target="YangXiao_ZHS_30_NorthSutraShrine.jpg"/>），寬717厘米，高468厘米，深268厘米，方向230°。東壁（<ptr target="YangXiao_ZHS_31_NorthSutraShrineEastWall.jpg"/>和<ptr target="YangXiao_ZHS_32_NorthSutraShrineEastWallStone.jpg"/>）下部鑿出通壁低矮石臺，長717厘米，寬33厘米，現高8－17厘米。東壁刊刻《深密解脱經》第八至十一品，刻經區域高434厘米，寬677厘米，上緣留白10－16厘米，下緣留白11－18厘米，共計192行，滿行130字。此經末行北側，有唐大中十三年五月三日（859年6月7日）朱書題記，行書字體8行，每行13－19字。</p>
+
+          <figure xml:id="YangXiao_ZHS_30_NorthSutraShrine.jpg" rend="center">
+            <head xml:lang="en">Front view of the Northern Sutra Niche; photograph taken in
+              2024</head>
+            <head xml:lang="zh">北刻經龕立面。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_30_NorthSutraShrine.jpg"/>
+          </figure>
+          <figure xml:id="YangXiao_ZHS_31_NorthSutraShrineEastWall.jpg" rend="center">
+            <head xml:lang="en">Rear (east) wall of the Northern Sutra Niche; photograph taken in
+              2024</head>
+            <head xml:lang="zh">北刻經龕東壁。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_31_NorthSutraShrineEastWall.jpg"/>
+          </figure>
+          <figure xml:id="YangXiao_ZHS_32_NorthSutraShrineEastWallStone.jpg" rend="center">
+            <head xml:lang="en">Stone platform of the rear (east) wall of the Northern Sutra Niche;
+              photograph taken in 2024</head>
+            <head xml:lang="zh">北刻經龕東壁石臺。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_32_NorthSutraShrineEastWallStone.jpg"/>
+          </figure>
+
+          <p>南、北壁由向内斬切山體形成。南壁（<ptr target="YangXiao_ZHS_33_NorthSutraShrineSouthWall.jpg"/>）即小山梁北側，大部壁面未經修整，高
+            469厘米，寬215厘米。南壁中上部有一長方形淺龕，高174厘米，寬129厘米，深9.7厘米。上部居中開一圓拱形龕，帶拱形龕楣。龕内正中爲一菩薩立像，兩側各一脅侍菩薩。龕高66厘米，面闊50厘米，進深10厘米。龕楣高12.7厘米，寬53厘米。龕西有一方形造像記，長43厘米，寬34厘米。龕東及下方爲《妙法蓮華經·普門品》，上部經文刊刻完畢，下部已丹書文本，僅刊刻少數單字。</p>
+
+          <figure xml:id="YangXiao_ZHS_33_NorthSutraShrineSouthWall.jpg" rend="center">
+            <head xml:lang="en">South wall of the Northern Sutra Niche; photograph taken in
+              2024</head>
+            <head xml:lang="zh">北刻經龕南壁。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_33_NorthSutraShrineSouthWall.jpg"/>
+          </figure>
+          <p>南壁長方形淺龕下方10厘米、距東壁約90厘米處有一圓拱形小龕，帶尖拱形龕楣。居中佛陀，結跏趺坐於蓮花座上。左右各有一菩薩，立於帶莖蓮花上。小龕高58厘米，寬47厘米，深10厘米。龕楣高21厘米，寬48厘米。其東側有一方形題刻，寬20，高29厘米。東側下方另有一小龕，内置一坐佛，僅鑿出身體輪廓。龕高12厘米，面寬11厘米，進深0.5厘米。</p>
+
+          <p>北壁（<ptr target="YangXiao_ZHS_34_NorthSutraShrineNorthWall.jpg"/>）壁面經簡單整飭，密布斜向鑿痕，高472厘米，寬265厘米。北壁距東壁9厘米、距現今地面11厘米，有一圓拱形龕，帶尖拱形龕楣。居中主尊爲一坐佛，兩側各一菩薩立像。龕高62厘米，面寬48厘米，進深4厘米。龕楣高23厘米，寬53厘米。</p>
+          <figure xml:id="YangXiao_ZHS_34_NorthSutraShrineNorthWall.jpg" rend="center">
+            <head xml:lang="en">North wall of the Northern Sutra Niche; photograph taken in
+              2024</head>
+            <head xml:lang="zh">北刻經龕北壁。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_34_NorthSutraShrineNorthWall.jpg"/>
+          </figure>
+
+          <p>此外，南、北壁另有一些槽口、孔洞，應爲成組開鑿，但年代不明。二者上部與東壁銜接處，各有一方形横槽。北壁高26厘米，寬38厘米，深17厘米，距東壁10厘米，距地面412厘米。南壁高24厘米，寬34厘米，深23厘米，距東壁39厘米，距地面422厘米。南壁下部有修鑿痕迹，形成一小平臺，檯面寬7－15厘米，長102厘米。西端有一方孔，長13厘米，寬9厘米，深7厘米。北壁對應位置亦有一道鑿痕，檯面寬4厘米，長45厘米，距地面54厘米。</p>
+        </div>
+        <div>
+          <head>摩崖碑龕</head>
+          <p>位於北刻經龕北側，平面近似半圓形，頂部殘損，高436厘米，前寬266厘米，深205厘米，方向爲275°（<ptr target="YangXiao_ZHS_35_Stele.jpg"/>）。碑首爲六龍盤繞，居中有一圓拱形龕，帶尖拱形龕楣。龕中雕刻一坐佛、二立姿菩薩。碑身爲竪長方形，表面磨光，現刻“古中皇山”四字（<ptr target="YangXiao_ZHS_36_SteleInscription.jpg"/>）。下部高浮雕一贔屭，頭部殘損，雙足抻地，立於一近圓形平臺上。碑首高114厘米，寬156厘米，厚40厘米。碑身高235厘米，寬157厘米，厚42厘米。贔屭高67厘米，寬234厘米，殘深127厘米。頭部斷裂處平整，中間殘存榫孔，榫孔高11厘米，寬16厘米，深16厘米。頭部正下方有一圓形凸起，原爲頭部支撑，直徑20厘米。</p>
+          <figure xml:id="YangXiao_ZHS_35_Stele.jpg" rend="center">
+            <head xml:lang="en">Niche with cliff stele; photograph taken in 2024</head>
+            <head xml:lang="zh">摩崖碑龕。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_35_Stele.jpg"/>
+          </figure>
+          <figure xml:id="YangXiao_ZHS_36_SteleInscription.jpg" rend="center">
+            <head xml:lang="en">Inscription on the cliff stele; photograph taken in 2024</head>
+            <head xml:lang="zh">摩崖碑龕碑刻。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_36_SteleInscription.jpg"/>
+          </figure>
+
+
+        </div>
+        <div>
+          <head>三聯龕</head>
+          <p> 位於摩崖碑龕以北257厘米，距龕前地面781厘米（<ptr target="YangXiao_ZHS_37_ThreeChamberShrine.jpg"/>）。<note>三聯龕南側似另有一斬山斷面，高度與其外龕頂部齊平，左下部爲摩崖碑龕，然具體性質不明。</note> 爲雙層龕（<ptr target="YangXiao_ZHS_37_ThreeChamberShrine2.jpg"/>），外龕呈横長方形，高131厘米，寬796厘米，進深39厘米。内龕并列開鑿的三個方形窟室，窟室之間間隙較大，北側四分之一空白，或爲題刻位置。自南向北第一間小室，未開鑿完畢，高103、寬103、深41厘米；第二間小室高105、寬110，深155厘米；第三間小室高105、寬106、深135厘米。
+                <note>賴非<ref type="biblio" target="LaiFei2016">第129頁</ref>。</note>
+                    </p>
+          <figure xml:id="YangXiao_ZHS_37_ThreeChamberShrine.jpg" rend="center">
+            <head xml:lang="en">The three connected niches and their environment; photograph taken
+              in 2024</head>
+            <head xml:lang="zh">三聯龕及周圍環境。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_37_ThreeChamberShrine.jpg"/>
+          </figure>
+          <figure xml:id="YangXiao_ZHS_38_ThreeChamberShrine2.jpg" rend="center">
+            <head xml:lang="en">The three connected niches; photograph taken in 2024</head>
+            <head xml:lang="zh">三聯龕。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_38_ThreeChamberShrine2.jpg"/>
+          </figure>
+        </div>
+        <div>
+          <head>中洞、北洞的龕窟形制</head>
+          <p>李裕群指出此中洞、北洞爲一組雙窟，形制不見於同時期其他遺址，爲刻經所需特意開鑿。<note>李裕群<ref type="biblio" target="LiYuqun1997"/>。</note>從結構形式來說，中洞、北洞確實與同時期洞窟差异較大，反而更接近帶束蓮柱的圓拱形龕，如北刻經龕南壁、北壁所見小龕。中洞、北洞窟口全無前壁的痕迹，洞窟最初應完全向外展開。這種設計與中皇山刻經工程存在較高的適應性。一方面，敞口的結構使得洞窟内部光綫更爲充足。對字徑較小的刻經來說，無論是工匠刊刻還是觀者閲讀都更爲容易。另一方面，刻經并未按照龕窟區隔規劃，而是對遺址進行了統一規劃。《十地經》跨越了南刻經龕、中洞、北洞，《深密解脱經》跨越了北洞外側北壁、北刻經龕。敞口的結構使得洞窟内外壁互相連通，經文的刊刻、閲讀更爲連貫。 </p>
+          <p> 馬忠理等認爲從束蓮柱、力士大龕、蓮座等來看，南洞和北洞應與南響堂山的第1、2、7窟和北響堂山第3窟形制基本相同，洞窟外部原本應有窟檐及檐柱。<note>馬忠理<ref type="biblio" target="MaZhongli1995"/>。</note>中洞、北洞營建的同時代，流行於洞窟之前增設前廊。除去南北響堂山石窟，前廊後室亦見於太原天龍山北齊第16窟、天水麥積山石窟西魏43、49窟等。<note>李裕群<ref type="biblio" target="LiYuqun1992"/>。</note>從崖壁遺迹來看，中皇山北洞上部殘存一長方形横槽，南端與中洞崖壁南上部的凹槽連成一綫，北端抵住小山梁南壁，底部與小山梁上部一排4個小方孔齊平。據此推測，北洞、中洞之前存在過以木結構依附岩體營建的前廊。前廊北起小山梁，南至中洞南側山體，横槽爲脊檁所在，小方孔爲椽孔，小山梁即前廊北壁，在原本結構中應具有承重功能，用以支撑窟檐。中洞南部山體即前廊南壁，已大部破，原初情况不明。其現存岩體向前延伸有限，原初或無山體，另設立柱支撑窟檐。此外，北洞外側北壁刊刻《深密解脱經》起首於横槽下23厘米，明顯避讓了横槽的位置，預留了窟檐的安置空間。由此可知，北洞、中洞之前的前廊應爲原初規劃，與洞窟本體、各壁刻經統一開鑿。<note>李裕群<ref type="biblio" target="LiYuqun1997"/>。</note>
+          </p>
+        </div>
+        <div>
+          <head>岩壁修補與刻經殘石</head>
+          <p>與一般造像相比，在石窟中刊刻佛經，對於壁面及岩體要求更爲嚴苛。中皇山刻經多數字徑約爲2.5－3厘米，若岩體質地破碎、裂縫較多，會對刻經造成較大障礙。因此，南刻經龕、中洞窟内壁面裂縫較爲密集區域，出現了幾組修補壁面的岩片及岩片脱落後留下的凹槽。岩片、凹槽均爲較規範的幾何形，多數邊緣齊整，明顯經過了人工加工。少數單字横跨岩片和岩片卡嵌所壁面，表明壁面修補工作應完成於刻經之前。</p>
+          <p>南刻經龕的凹槽及岩片，應與其東璧南側上部向北、向下擴散的裂縫相關。現存凹槽、岩片位置都在裂紋彙聚、延長處，凹槽深度均爲7厘米左右。中洞南壁中上部的修補工程，旨在處理從壁面東側上部向下擴散的放射性裂紋。上部留存的多塊岩片，2號岩片爲凸字形，1、3、4皆有缺角，以便相互卡嵌。下部凹槽深度爲8－9厘米，最下部斜出部分邊緣不清晰，爲裂紋擴散、岩壁破損的結果。中洞東壁、南壁下部兩處修補痕迹，與貫穿中洞南、東、北三壁底部的一道横向裂紋有關。因裂紋深度較大，且爲横向發展，采用了條形岩片卡嵌的方式，凹槽深度約12厘米。</p>
+          <p>位於山脚的北齊石刻藝術館展出了四塊中皇山刻經殘石。 <list>
+            <item>殘石1近似平行四邊形，邊緣齊整，應爲修補壁面岩片。録文殘5行，共18字，出自《十地經》第1卷，可與中洞南壁下部凹槽拼合。</item>
+              <item>殘石2形制規整，近似缺角矩形，爲修補壁面岩片。經文出自《思益梵天所問經》卷1，殘存5行，共計34字。該段經文屬於南刻經龕爲媧皇閣石臺階所疊壓部分。</item>
+              <item>殘石3爲不規則四邊形，輪廓邊緣殘損，刻經下緣留白，推測爲刻經底緣、自然脱落岩片。經文出自《思益梵天所問經》卷2，殘存11行，共計64字，對應位置爲南刻經龕第？行至第？行底部。</item>
+            <item>殘石4爲不規則五邊形，輪廓邊緣殘損，或爲自然剥落岩片。刻經出自《楞伽阿跋多羅寶經》卷3［之三］，殘存9行，共計59字，不見於目前已知刻經。依據現有殘片推定，該刻經單行字數應爲107、108字，與中洞、北洞南、北壁刻經的單行字數相近。考慮到這部經典體量龐大，且殘存部分屬於經文後段，刊刻時需要較大的壁面空間。從遺址整體看，現已改作他用的南洞，空間足以容納整部經典刊刻，這些殘片或爲其刻經遺存。</item>
+            </list>
+          </p>
+        </div>
+        <div>
+          <head>宋代仿木建築磚作窟門</head>
+          <p>馬忠理等指出中洞、北洞窟門枓拱形制和斗的尺度較大，推測爲宋代加固石窟時所修補。北洞窟門所見游人題刻爲這一猜想提供了進一步佐證。窟門南側邊框刻劃行書三行，“涉尉武段康成/明古戊子三月十/九來此”。同窟北側束蓮柱上刻“涉尉滏陽段康成明古/同上党李奉先天育/戊子三月十九日來游。”此二則游記均從左向右刊刻，字體較大，符合宋人游記的題刻習慣。“涉尉”和“涉尉武”皆段氏所任官職。“涉尉”即涉縣縣尉，爲縣令佐官,掌治安捕盗之事。宋代推行“重文抑武”政策，縣尉多由文官擔任。然而，熙寧二年（1069）至元豐八年（1085）王安石變法期間，縣尉選拔制度進行了改革，邊塞及治安複雜地區選任“武臣縣尉”，簡稱“武尉”。<note>姜錫東和王鐘杰<ref type="biblio" target="Jiang_Wang2006"/>。</note>“涉尉武”爲段氏所任官職更准確的稱呼，即涉縣武尉的簡寫。因此，題刻中“戊子年”需推定爲11世紀晚期之後，或即宋徽宗大觀二年三月十九日（1108年5月1日）。這一紀年游記爲中洞、北洞磚砌窟門提供了年代下限。</p>
+          <p>利用磚石模仿木構建築是宋金時期磚作建築的典型特徵。在中洞和北洞的磚砌窟門上部，可以看到闌額、普拍枋以及上托枓拱的表現，這些元素在同時期中原北方的磚墓和磚塔中十分常見。居中券門、兩側直欞窗的設計，亦普遍流行於鄴城周圍的宋代磚塔，如妙覺寺舍利塔第2層、南響堂寺塔第5層、南崗塔第2、3層以及玉峰塔第1層。<note>張琦<ref type="biblio" target="ZhangQi2020">第29、33－36、68頁</ref>。</note>然而，中洞和南洞的磚砌窟門在造型和工藝上亦有其特殊性。枓拱之上還出現了一層向外斜出的山花蕉葉（<ptr target="YangXiao_ZHS_39_NorthCaveBracket.jpg"/>）。這種元素見於以正定隆興寺轉輪藏爲代表的小木作之中。中洞和北洞窟門上的山花蕉葉，區隔了上部半圓形和下部長方形，應爲依據窟門形狀加入的裝飾性結構。此外，墻體整體采用了絲縫工藝，即通過打磨磚的表面，减少磚與磚之間的縫隙，呈現出接近無縫的效果。這一工藝精美且費工，於同時期磚作建築中較爲少見，實屬宋代磚作之精品。</p>
+          <figure xml:id="YangXiao_ZHS_39_NorthCaveBracket.jpg" rend="center">
+            <head xml:lang="en">Brick-built brackets and banana-leaf in mountain-shape motif
+              decoration above the entrance to the Northern Cave; photograph taken in 2024</head>
+            <head xml:lang="zh">北洞磚砌窟門上部枓拱與山花蕉葉。2024年拍攝</head>
+            <graphic url="YangXiao_ZHS_39_NorthCaveBracket.jpg"/>
+          </figure>
+          <p>在營建方式上，中洞和北洞的磚砌窟門采用了部分模件化技術，即枓拱、門、窗等特殊構件預製化，同時標准化製作的條磚仍占較高比例。枓拱等構件的製作受到標准磚尺寸的限制，標准磚的長、寬、高構成了預製構件的基本模數單元（<ptr target="YangXiao_ZHS_40_Bracket.jpg"/>）。在垂直方向上，枓拱的材廣、材厚、栔高均與標准磚的厚度契合，分别爲4倍、2倍、2倍標准磚厚度，三者之比爲2:1:1。這一比例不同於《營造法式》中材廣、材厚、契高的模數（15:10:6），也不見於同時期的磚作木構墓室，又明顯受到標准磚厚度，屬於依磚材屬性限制而采用的權宜處理。在水准方向上，櫨斗平長與條磚磚長契合，櫨斗平長與散斗平長比爲3:2。泥道栱被華拱分爲左右兩個構件，單個構件高度與材廣一致，構件長度約爲兩倍材廣，分别爲4倍、8倍標准磚厚度。因此，櫨斗與散斗平長之比3:2、泥道栱構件長寬比爲2:1，這些比例在中原北方北宋至金代的仿木構磚室墓中較爲常見，<note>俞莉娜<ref type="biblio" target="YuLina2021"/>。</note>如禹縣白沙北宋晚期M2墓，井陘柿莊金代M2、3、7，以及洛陽七裏河雕磚墓，顯示了同時期仿木構磚作中共同的匠作傳統。</p>
+          <figure xml:id="YangXiao_ZHS_40_Bracket.jpg" rend="center">
+            <head xml:lang="en">Components of the brackets; rendered in 2024</head>
+            <head xml:lang="zh">枓拱示意圖。2024年繪製</head>
+            <graphic url="YangXiao_ZHS_40_Bracket.jpg"/>
+          </figure>
+        </div>
+
+
+        <div>
+          <head>結語</head>
+          <p>以上，對中皇山佛教刻經遺迹進行了較爲全面的考察，測繪了連續平面圖、連續立面圖。文中考察了窟前建築遺迹、壁面裂縫修補、宋代仿木磚作等問題，初步厘清了中皇山佛教刻經的原初營建和後代修繕的基本面貌。</p>
+          <p>1.北洞、中洞共同設有前廊，以窟檐、廊柱等木結構依附岩體營建。前廊北起小山梁，南至中洞南側山體。中洞、北洞上部横槽爲脊檁所在。小山梁在原本窟檐結構中應具有承重功能。中洞南側山體破壞嚴重，原初情况不明。</p>
+          <p>2.南刻經龕、中洞壁面，所見卡嵌於壁面的岩片及幾何形凹槽，爲工匠在工程之初爲改善岩壁進行的修補工作有關。先鑿去裂紋密集處的表層岩體，以岩片卡嵌壁面，再統一打磨壁面，刻劃界格，并刊刻經文。此外，北齊石刻藝術館所藏刻經殘石，殘石1和2爲修補岩片，3、4爲自然脱落。殘石4所刻《楞伽阿跋多羅寶經》不見於現存刻經。從現有遺存來看，需要考慮與南洞原初設計關聯。</p>
+          <p>3、從游人題記來看，中洞、北洞宋代磚砌窟門應不晚於宋徽宗大觀二年。枓拱之上的山花蕉葉，多見於轉輪藏等小木作。这一元素恰好划分了库圆拱形窟口上部的半圆形和下部的方形，或为特意设计。采用了部分模件化技術，枓拱的尺寸設計明顯受到了條磚尺寸的限制，但局部參數亦能反映了地域性工匠傳統的影響。</p>
+        </div>
+      </div>
+
+      <div xml:lang="en">
+        <head type="subtitle">An Investigation and Analysis of the Buddhist Remains on Mount
+          Zhonghuang in She County, Hebei</head>
+        <!--<head type="nonrepeat"></head>-->
+        <head type="author">Yang Xiao</head>
+        <p>Insert English abstract here</p>
+
+
+
+      </div>
+    </body>
+  </text>
+</TEI>

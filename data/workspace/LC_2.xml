@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LC_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">洛城村碑2號：題記</title>
+                <title xml:lang="en">LC 2: Colophon</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">LC_2</idno>
+                        <idno type="EDEp">LC_2</idno>
+                        <idno type="jinshi">sutra-000207</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>LC 2: Colophon</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="2" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Renxiaoxing2013"/><citedRange unit="page">quoted in Appendix 3E, p. 5</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Renxiaoxing2013"/><citedRange unit="page">8</citedRange></bibl>
+                        <bibl><ref target="#Xuhanjie2022"/><citedRange unit="page">50–51</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:LC_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+金鄉縣遵化鄉中樂城村魏郡□延朗聞開闢二儀 有孝道方生於五教□因夫子為曾參□孝為□行□源 上至□庶未有□行孝敬而成身者矣 延朗每恨少亡 （缺） 雖思侍養之心 鬱□晨昏之□抵□□侄目下同居一千餘載 今乃各思□□□路酬思 遂以共□丹 誠 建量石像啤銘 （缺） 一卷經文豎立在於墳前 承□燃香之所雍熙二年歲次乙酉二月丙朔九日甲申建鄉貢三 禮男道修書鄭守澄鐫
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>At Jinxiang County, Zunhua Settlement, Zhonglecheng Village, Wei Commandery, [. . .] Yanlang heard that the creation of primordial dualityLiterally, “opening up the Two [primordial] Patterns” (of Heaven and Earth, yin and yang, etc.) contained the way of filial piety and produced the Five Teachings.This is likely the Confucian teaching of the Five Constants, namely righteousness, compassion, friendship, respect, and filial piety. See HYDCD, s.v. 五教. Because the Master taught filial piety [. . .] to Zeng Shen, it is called [. . .] “the origin . . . of practice.” From the highest classes down to the [. . .] masses, nobody who has succeeded has [not] practiced filial respect. Yanlang always regretted that [his parents] passed away when he was young. . . . Even though he intended to look after them . . . dawn and dusk . . . earth god . . . . . . remain. From now on they will dwell together for more than a thousand years. So now every thought [. . .] [. . .] [. . .] in order to fulfill their intentions, accordingly they worked wholeheartedly together [. . .] to construct and measure out a stone image and inscription. . . . scripture text in one scroll, set it up in front of the tomb, and offered [. . .] a place to burn incense.</p>
+                <p>Erected on the ninth day (a jiashen day) of the second month (whose first day was a bing[zi] day) in the second year (an yiyou year) of the yongxi era (March 3, 985). The Prefectural Nominee Sanli Nandao crafted the calligraphy, and Zheng Shoucheng engraved it.</p>
+                <p>(The stele after this contains a long list of names, none of which have been transcribed in the secondary literature.)</p>
+            </div>
+        </body>
+    </text>
+</TEI>

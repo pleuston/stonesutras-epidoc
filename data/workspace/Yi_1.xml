@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Yi_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">嶧山1 號：《文殊師利所說般若波羅蜜經》九十八字節文</title>
+                <title xml:lang="en">Yi 1: Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Yi（摩崖原石）</repository>
+                        <idno type="inventory">Yi_1</idno>
+                        <idno type="EDEp">Yi_1</idno>
+                        <idno type="jinshi">sutra-000415</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Yi 1: Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="640"/>
+                                        <height quantity="340"/>
+                                    </dimensions>
+                                </support>
+                                <condition>尚可 / reasonable</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="11" writtenLines="10" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="9" max="30"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0564" n="河清三年" when-custom="河清:3" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">河清三年</origDate>
+                            <origPlace corresp="place-yi"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>Rubbing of Yi 1. Shandong Stone Carving Art Museum in Jinan; photograph taken in 2005. Published in Yishan: 18; Yishan: 18; 42.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">42–43</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">74</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">12–13</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991b"/><citedRange unit="page">418</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">255</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">5</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">42–43</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">286</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">9</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">53</citedRange></bibl>
+                        <bibl><ref target="#XuHongguo2003"/><citedRange unit="page">246–247</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">111–112</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">115</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">74–75</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Yi_1.jpg">Rubbing of Yi 1</ref></bibl>
+                        <bibl><ref target="Yi_r_WHFs_part_G7S99565.JPG">Mount Yi, rock carving Yi 1; photograph taken in 2005</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Yi_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>文殊<unclear>般</unclear>若
+<lb n="02"/>
+<lb n="T08n0232_0731a15"/><persName>文殊 師利 文殊師利 文殊</persName>白<persName>佛</persName>言：“<persName>世尊</persName>，何
+<lb n="03"/>故名<g rend="variant">般</g>
+<lb n="T08n0232_0731a16"/>若波<g rend="variant">羅</g><g>蜜</g>？”<persName>佛</persName>言：“<g rend="variant">般</g>
+<lb n="04"/>若波<g rend="variant">羅</g><g>蜜</g>，<g>無</g><g rend="variant">邊</g>、<g>無</g>際，<g>無</g>名、
+<lb n="05"/>
+<lb n="T08n0232_0731a17"/><g>無</g>相，非思<g rend="standard">量</g>、<g>無</g>歸依、<g>無</g><g>洲</g>
+<lb n="06"/>渚，無犯、<g>無</g>福，<g>無</g>晦、
+<lb n="T08n0232_0731a18"/><g>無</g><g>眀</g>，如
+<lb n="07"/>法<g rend="variant">界</g><g>無</g>有分齊，<supplied reason="lost">亦</supplied><g>無</g>限<unclear>數</unclear>。
+<lb n="08"/>是名<g rend="variant">般</g>
+<lb n="T08n0232_0731a19"/>若波<g rend="variant">羅</g><g>蜜</g>，<g>亦</g>名菩
+<lb n="09"/><supplied reason="lost">薩</supplied><supplied reason="lost">摩訶</supplied><unclear>薩</unclear><unclear>行</unclear>處。非行，非<unclear>不</unclear>
+<lb n="10"/>
+<lb n="T08n0232_0731a20"/><supplied reason="lost">行</supplied><unclear>處</unclear>，悉<supplied reason="lost">入</supplied><unclear>一</unclear><g>乗</g> ，名<unclear>非</unclear>行處。
+<lb n="11"/><supplied reason="lost">何以</supplied>故？<g>無</g><supplied reason="lost">念</supplied><g>無</g><g>作</g>
+<lb n="T08n0232_0731a21"/>故。”
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="R T_233_1 T_232_2"/><rdg wit="T_232_1">以</rdg></app>
+<app><lem wit="R T_233_3 T_232_4">如</lem><rdg wit="T_232_3">猶如</rdg></app>
+<app><lem wit="R T_232_6 T_233_2">行，</lem><rdg wit="T_232_5">處</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>Mañjuśrī addressed the Buddha, saying: “ World-Honored One , why is it named prajñāpāramitā ?” The Buddha said: “ Prajñāpāramitā is without boundary, without bourn; without name, without attributes; inconceivable, without refuge, without sandbank; without sin, without merit; without obscurity, without illumination. Like the Realm of the Law, it is without demarcation and also limitless in number. This is named prajñāpāramitā . It is also named the Site of Bodhisattva-Mahāsattva Practice. Since it is neither a site of practice nor of non-practice—all [Sites of Bodhisattva-Mahāsattva Practice] belonging to the One Vehicle—it is named the Site of Non-Practice. Why is this? Because it is unthought and unconditioned.”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

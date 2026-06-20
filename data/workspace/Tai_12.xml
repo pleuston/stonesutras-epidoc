@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tai_12">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">萬恭《高山流水亭石壁記》刻銘，1572年</title>
+                <title xml:lang="en">Wan Gong, The Lofty Mountain Flowing Water Pavilion Stone Wall Account, 1572</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tai（摩崖原石）</repository>
+                        <idno type="inventory">Tai_12</idno>
+                        <idno type="EDEp">Tai_12</idno>
+                        <idno type="jinshi">sutra-000296</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Wan Gong, The Lofty Mountain Flowing Water Pavilion Stone Wall Account, 1572</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="624"/>
+                                        <height quantity="364"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="4" writtenLines="13" style="writing-mode: vertical-rl">
+                                    <ab>U 形和V 形</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="15" max="85"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_r_22_total_2265.JPG">Mount Tai, rock carving Tai 12; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D12_r_20_22_ov_2263.jpg">Cliff wall behind the original position of the Lofty Mountain Flowing Water Pavilion with Tai 12; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tai_12"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+高山流水。兩溪山人書
+<lb n="1"/><g>髙</g>山流水<g>亭</g>石<g>壁</g>記
+<lb n="2"/><persName>賜進士苐、通議大夫、兵部左侍郎、兼都察院右僉都御史、奉勑總理河道、提督軍務、前大理寺左右少卿、南亰鴻臚寺卿、太僕、光祿少卿、吏部考功司郎中、南昌萬恭</persName>譔。
+<lb n="7"/>余既表泰山之巔，掠泰麓而南下，則<g>憩</g>
+<lb n="8"/>晒<g>經</g>之石。石廣可數<g>畝</g>，徧刻<g>梵</g><g>經</g>，皆八
+<lb n="9"/>分書，大如斗，不知何代<g>所</g>為。近有好<g>竒</g>
+<lb n="10"/> 者，則刻《大<g>學</g>》聖<g>經</g><g>扵</g>上端以勝之。余乃
+<lb n="11"/>大書“暴<g>經</g>石”，字皆博，可六七尺，刻深三
+<lb n="12"/>寸，<g>垂</g>不<g>磨</g>，以助其勝。北<g>聳</g>石<g>巖</g>，石<g>若</g>斬
+<lb n="13"/>截而成，澗泉漫石而下，以懸于空，<g>巌</g>若
+<lb n="14"/><g>垂</g>萬珠焉。<g>余輒</g>大書“水<g>簾</g>”字，深刻之，水
+<lb n="15"/>澌澌淅字上，字隱隱匿水中，斯泰山之
+<lb n="16"/>至竒觀也已。乃穿澗水而西<g>得</g>石<g>壁</g>，高
+<lb n="17"/> 約十五尺，廣約四十尺，<g>夷</g>出天成，下擁
+<lb n="18"/>石基。余東向而立，則水<g>簾</g>之泉冷冷出
+<lb n="19"/> 其左，而桃柳<g>数</g>十株蔚蔚繞其右，余遂
+<lb n="20"/>依石壁為之亭。亭悉以石，石柱四，直入
+<lb n="21"/> 石基，其深尺有咫；上覆以石板，令永久。
+<lb n="22"/>登泰山者得憩息萬<g>祀</g>焉。余嗜鼓琴，輒
+<lb n="23"/> 顧從者曰：“夫是<g>倚</g>泰麓之<g>壁</g>也，斯不亦
+<lb n="24"/>高山乎！夫是臨水<g>簾</g>之泉也，斯不亦流
+<lb n="25"/>水乎！為子援琴而絃之，邀泰山之神，聆
+<lb n="26"/> 廣陵之<g>散</g>。若將巍巍乎，志在<g>髙</g>山也。又
+<lb n="27"/>洋洋乎，志在流水也。是謂神品，亦謂神
+<lb n="28"/> 解。”<g>從</g>者悅，遂命之曰“<g>髙</g>山流水之亭”。
+<lb n="29"/>明隆慶六年壬申冬<persName>工部郎中金學曾</persName>，<persName>主事張克文</persName>、<persName>黃猷吉</persName>、<persName>張登雲</persName>，<persName>副使劉庠</persName>，<persName>參議蔡應陽</persName>、<persName>余立</persName>，<persName>僉事郭良</persName>、<persName>栗在庭</persName>。
+<lb n="32"/><persName>濟南府通判王之綱</persName>，<persName>泰安知州李逢暘</persName>刻石。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Stone Wall Account of the Lofty Mountain Flowing Water Pavilion.</p>
+                <p>Composed by the Metropolitan Graduate with Honors, Grand Master for Thorough Counsel, Left Vice Minister of War and concurrent Right Assistant Censor-in-chief of the Censorate, by imperial decree Superintendent of the Grand Canal and Military Superintendent, formerly Left and Right Vice Minister of the Court of Judicial Review, Chief Minister of the Court for Dependencies in Nanjing, Vice Minister of the Court of the Imperial Stud and Vice Minister of the Court of Imperial Entertainments, Director of the Bureau of Evaluations in the Ministry of Personnel, Wan Gong [1515–1591] from Nanchang.</p>
+                <p>After I had exposed the summit of Mount Tai, I took a shortcut down the southern slope and rested at Sutra-Basking Rock. The rock is several mu wide and completely engraved with a Buddhist sutra. All [the characters] are written in symmetrical clerical script, [each as] large as a peck. No one knows in which age it was done.</p>
+                <p>Recently, someone fond of the extraordinary carved the sacred scripture of The Great Learning, above [the Buddhist sutra] in order to gain supremacy over it. Thereupon I wrote the characters of “Sutra-Basking Rock” in large calligraphy, all about six to seven feet in length, and carved them to a depth of three inches, so that they will endure and never be worn away.</p>
+                <p>To the north a rocky cliff juts up. The stone appears to have been shaped by being cut. A mountain spring courses over the rock and comes down suspended in mid-air, as if the cliff were hung with myriad pearls. Thereupon I wrote the characters of “Water Curtain” in large calligraphy and carved them deep. As the water flows murmuring over the characters, one sees them only faintly through the water. This is the most extraordinary sight on Mount Tai.</p>
+                <p>Crossing over the mountain stream I reached a rock wall on its west-hand side, about 15 feet high and 40 feet across, its surface naturally flat and its foundation rooted in the rock below. As I [turned and] stood facing east, the water curtain spring emerged in all its coolness from the left, and dozens of peach and willow trees surrounded it luxuriantly to the right.</p>
+                <p>Therefore I erected a pavilion next to the rock wall, a pavilion entirely of stone, with four stone pillars, embedded in the rock to a depth of one foot eight inches. Above, I covered it with stone slabs to make it last for eternity. Those who ascend Mount Tai may take their ease here, for ten thousand years to come.</p>
+                <p>Being fond of strumming the zither, I then turned to my entourage and said: “Now, this wall leaning against the slope of Mount Tai, is it not also a ‘lofty mountain’? And this spring near the water curtain, is it not also ‘flowing water’? For you gentlemen, I take up my zither and string it. I invite the divinities of Mount Tai to listen to the Guangling Melody. As if soaring! I aspire to the lofty mountain! As if boundless! I aspire to the flowing water! This may be called the divine class, it may also be called divine realization.”</p>
+                <p>My followers were delighted. Thus I named the pavilion “Lofty Mountain Flowing Water”.</p>
+                <p>In winter of the renshen [year], the sixth year of the Longqing era of the Ming Dynasty [1572], Director in the Ministry of Works Jin Xuezeng, Secretaries Zhang Kewen, Huang Youji, and Zhang Dengyun, Assistant Commissioner Liu Xiang, Assistant Administration Commissioners Cai Yingyang and Yu Li, Assistant Surveillance Commissioners Guo Liang and Li Zaiting.</p>
+                <p>Assistant Prefect in Jinan Prefecture Wang Zhigang and Subprefectural Magistrate of Tai’an Li Fengyang carved the stone.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

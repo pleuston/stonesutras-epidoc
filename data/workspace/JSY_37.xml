@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_37">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪37號：帥衆《枕流漱石》刻銘，明天啓五年</title>
+                <title xml:lang="en">JSY 37: Shuai Zhong, Pillowing on the Stream and Rinsing with Rocks, 1625</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_37</idno>
+                        <idno type="EDEp">JSY_37</idno>
+                        <idno type="jinshi">sutra-000179</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 37: Shuai Zhong, Pillowing on the Stream and Rinsing with Rocks, 1625</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="276"/>
+                                        <height quantity="71"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="6" writtenLines="1" style="writing-mode: vertical-rl">
+                                    <ab>U形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="11" max="64"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1625" when-custom="天啟:5" period="sino:dynasty:ming" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D36_r_C15_part_IMG_5967.jpg">Mount Tai, inscription JSY 37; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D36_DSC_0611_cut.jpg">Rubbing of JSY 37, preserved in the Tai’an Municipal Museum; photograph taken in 2015</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_37"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><supplied reason="lost">天啓</supplied>“天啓”二字磨滅，此據孫星衍《泰山石刻記》第17頁，補。五年仲秋吉。“吉”可指每月的第一天。
+<lb n="2"/><g>枕</g>
+<lb n="3"/><g>流</g>
+<lb n="4"/>漱
+<lb n="5"/><g>石</g>。 
+<lb n="6"/>南州帥<g>衆</g>題。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>An auspicious day (ji ) in the second month of autumn, fifth year [of the Tianqi reign (1625)].</p>
+                <p>PILLOWING ON THE STREAM AND RINSING WITH ROCKS</p>
+                <p>Inscribed by Shuai Zhong from Nanzhou.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

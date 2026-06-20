@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tai_14">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">李邦珍《經正》刻銘，1579年</title>
+                <title xml:lang="en">Li Bangzhen, Scripture Corrected, 1579</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tai（摩崖原石）</repository>
+                        <idno type="inventory">Tai_14</idno>
+                        <idno type="EDEp">Tai_14</idno>
+                        <idno type="jinshi">sutra-000298</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Li Bangzhen, Scripture Corrected, 1579</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="303"/>
+                                        <height quantity="97"/>
+                                    </dimensions>
+                                </support>
+                                <condition>微損 / slightly damaged</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="9" writtenLines="1" style="writing-mode: vertical-rl">
+                                    <ab>“凵”形刻法和“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="15" max="99"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_r_D14_C07_part_0210.jpg">Mount Tai, rock carving Tai 14; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_r_D14_C07_part_G7SB3301.jpg">Detail of Tai 14; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D14_r_C01_07_17_5308.jpg">General view showing the position of Tai 14 on the angular rock that juts out to the east of the sutra field; photograph taken in 2015</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tai_14"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>經
+<lb n="2"/>正。
+<lb n="3"/>孟軻氏云：“君子
+<lb n="4"/>反<g>經</g>而<g>已</g>矣，<g>經</g>
+<lb n="5"/>正則<g>庶</g><g>民</g><g>興</g>。”《十三經註疏》下冊：第2780a頁。<g>䂖</g>
+<lb n="6"/>上之<g>經</g>亦<g>經</g>也，
+<lb n="7"/>今以聖<g>經</g>反之，
+<lb n="8"/>故曰<g>經</g>正。
+<lb n="9"/>萬曆六年三月
+<lb n="10"/><persName>都御史肥城</persName>
+<lb n="11"/><persName>李邦珍</persName>書。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>SCRIPTURE CORRECTED.</p>
+                <p>Master Meng Ke [Mencius 372–289 BC] said: “The superior man simply seeks to return to the standard. If the standard is correct, then the multitudes are roused to virtue.” This sutra on the rock is also a scripture. Now, it has been opposed by the Scripture of the Sage. Thus I say: “Scripture Corrected.”</p>
+                <p>In the third month of the sixth year of the Wanli era [1579], written by [Right Vice] Censor-in-chief Li Bangzhen [1515–1593] from Feicheng [County].</p>
+            </div>
+        </body>
+    </text>
+</TEI>

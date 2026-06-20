@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="QL_2.2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《佛頂尊勝陀羅尼》</title>
+                <title xml:lang="en">Victorious Uṣṇīṣa Dhāraṇī</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">QL_2.2</idno>
+                        <idno type="EDEp">QL_2.2</idno>
+                        <idno type="jinshi">sutra-000255</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Victorious Uṣṇīṣa Dhāraṇī</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#ZGKXYKGYJS_XiAn1964"/><citedRange unit="page">348 and fig. 3</citedRange></bibl>
+                        <bibl><ref target="#MaDezhi1989"/><citedRange unit="page">258–260</citedRange></bibl>
+                        <bibl><ref target="#LiuShufen1997"/><citedRange unit="page">691–692</citedRange></bibl>
+                        <bibl><ref target="#LiuShufen2008b"/><citedRange unit="page">97–98</citedRange></bibl>
+                        <bibl><ref target="#Jing_Yao2013"/><citedRange unit="page">180</citedRange></bibl>
+                        <bibl><ref target="#ChenHuaiyu2014"/><citedRange unit="page">62 and 69</citedRange></bibl>
+                        <bibl><ref target="#GongGuoqiang2019"/><citedRange unit="page">245, fig. 12.7, and 247, fig. 12.7</citedRange></bibl>
+                        <bibl><ref target="#Yangquan2020"/><citedRange unit="page">100</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="QL_2-2.jpg">Pillar faces 5–8 with the Victorious Uṣṇīṣa Dhāraṇī (QL 2.2) of the stone lantern stand of Azure Dragon Monastery; photographs taken in 2023</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:QL_2.2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+第五面
+<lb n="13"/>…… <g>照</g>法界。
+<lb n="14"/><supplied reason="lost">《佛頂尊勝陀羅尼》曩</supplied>謨(引)婆(去)<g>誐嚩</g>帝(一) 怛<g>𡃤</g>(二合) 路枳也(二合)<g>鉢囉</g>(二合)<g>底</g><g>尾</g>始瑟吒
+<lb n="15"/><supplied reason="lost">野(三)沒馱(引)野婆(去)誐嚩帝(引四)怛儞</supplied>也(二合)他(五)唵(引)<g>尾戍</g>(引)䭾野(六)娑(上)麼三<g>滿</g>多(去)<g>嚩</g>婆(去)娑(七)第六面
+<lb n="16"/><supplied reason="lost">婆娑頗(二合)羅拏(鼻音)誐底誐賀</supplied><g>曩</g><supplied reason="lost">(八)</supplied> 娑<g>嚩</g>(二合)婆<g>嚩秫</g>  <g>苐</g>(九)阿(上)鼻詵(十)左<g rend="specialfont">𤚥</g>(引) 素誐多
+<lb n="17"/><supplied reason="lost">(十)嚩囉嚩左曩(引十一)阿蜜㗚(二合)多(去引)</supplied>鼻曬(引)<g>罽</g>(引十二)阿(去引)賀<g>囉</g>阿(去)賀<g>囉</g>(去)阿(去)欲散<g>馱</g>(引)<g>囉</g>
+<lb n="18"/><supplied reason="lost">抳(十四)戍(引)馱野戍(引)馱野(十五)誐誐</supplied><g>曩尾</g><g>秫苐</g>(十六)<g>鄔</g>瑟抳(二合引)灑<g>尾惹</g>野秫<g>苐</g>(十七)娑(上)<g>賀</g>第七面
+<lb n="19"/><supplied reason="lost">娑囉(二合)囉濕茗(二合)散祖儞帝(十八)薩嚩怛</supplied>他(去)誐多(十九)P4501 and T. 974c (and T.967, 19: 350c6-8) have more phrases.T. 974c:&quot;嚩盧羯儞(寧碩反二十)娑吒波(二合)囉蜜多(引二十一)波唎布(引)囉抳(二十二)薩婆怛他[(薩-文+(立-一))/木]多纈哩(二合)馱野(引二十三)&quot;地瑟姹曩(引)地瑟恥(二合)多<g>母</g>捺<g>㘑</g><g>嚩囉</g>(二合)迦(引)野(廿)<g>僧</g>(廿一)
+<lb n="20"/><supplied reason="lost">賀多曩尾秫苐(廿二)薩嚩(引)嚩囉拏(引))波耶突㗚(二合)揭底跛唎</supplied>Usually, there is space for about 13 characters, but P4501 and T. have both about 25characters. T.967 has 19 characters.秫(廿三)<g>鉢囉</g>(二合)<g>底𩕳韈</g>多(上)<g>野</g>阿(去)欲<g>秫苐</g>(廿四)三麼野地瑟<g>恥</g>(二合)帝(廿<supplied reason="lost">五</supplied>)
+<lb n="21"/><supplied reason="lost">麼𩕳摩賀麼𩕳(廿六)怛闥多(去引)部(引)多(廿七)句(引)知跛哩秫</supplied>Usually, there is space for about 13 characters, but P4501 and T.967 have bothabout 23/24 characters.<g>苐</g>(廿八)<g>尾</g>娑普吒<g>沒</g>地<g>秫苐</g>(廿九)<g>惹</g>野<g>惹</g>野(卅一)<g>娑</g>麼(二合)<g>囉</g>娑麼<g>囉</g>(卅二)<g>薩嚩</g>第八面
+<lb n="22"/><supplied reason="lost">沒馱(引)地瑟恥(二合)多秫弟(四十)嚩曰𭋸(二合)嚩曰囉(二合)[(薩-文+(立-一))/木]陛(引四十一)嚩</supplied>Usually, there is space for about 13 characters, butP4501 and T. have both about 23/24 characters. T.967 has 17 characters plus some in brackets曰<g>覽</g>(二合)婆<g>嚩</g>覩麼麼(名)<g>薩</g><g>嚩薩</g>怛<g>嚩</g> (二合)<g>難</g>左(卅六) 迦野 <g>尾</g><g>秫苐</g>(卅七)<g>薩</g><g>嚩</g>
+<lb n="23"/><supplied reason="lost">誐底跛哩秫第薩嚩怛他(去引)[(薩-文+(立-一))/木]多(去引)室者銘三(去)麼(引)濕嚩(二合)娑演覩薩嚩怛他(去引)[(薩-文+(立-一))/木]多三(去)麼(鼻引)濕</supplied>Usually, there is space for about 13 characters, but P4501 and T. have both  about 42characters.<g>嚩</g>娑地瑟<g>恥</g>(二合)帝<g>沒</g>地野<g>沒</g>地(卌十一)冒馱<g>野</g>冒馱<g>野</g>(卌二)三<g>滿</g>多（上）跛哩秫<g>苐</g>
+<lb n="24"/><supplied reason="lost">(五十二)薩嚩怛他(去引)[(薩-文+(立-一))/木]多纈哩(二合)馱野(引五十三)地瑟姹(二合引)曩(引)地瑟恥(二合)多摩賀(引)母</supplied>捺<g>㘑</g>娑<g>嚩</g>賀(四十六)大（太）和<g>五</g>年杜<g>文</g>秀奉<g>為</g><g>國</g>及<g>法界衆生</g>建燈臺一<g rend="specialfont">𠩄</g>，<g>正</g>月八日立。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>. . . illuminating the Dharma-realm. Glorious Buddha Crown Dhāraṇī [The transliterated Sanskrit dhāraṇī can not be translated.] In the fifth year of the taihe era, Du Wenxiu, for the sake of the country and all beings in dharmadhatu, established a lantern stand, which was erected on the eighth day of the first month [February 23, 831].</p>
+            </div>
+        </body>
+    </text>
+</TEI>

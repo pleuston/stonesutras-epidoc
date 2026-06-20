@@ -1,0 +1,654 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Introduction to the Site of XY</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shaanxi_volume3" xml:lang="en">Shaanxi Volume 3</title>
+                <title n="shaanxi_volume3" xml:lang="zh">陜西省第三卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="11"/>
+            </seriesStmt>
+
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>24.12.2022</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>File created</item>
+            </change>
+            <change>
+                <date>15.11.2023</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>work on article started</item>
+            </change>
+            <change>
+                <date>3.6.2024</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>Michael finally send his copy-edits. I included them.</item>
+            </change>
+            <change>
+                <date>16.9.2024</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>CW started to include the Chinese translation</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Site_Beilin_Huirisi">
+        <front/>
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">慧日寺殘石壁<!--（847年左右）--></head>
+                <head type="nonrepeat">西安碑林博物館藏慧日寺殘石壁<!--（847年左右）--></head>
+                <head type="author">蔡穗玲  温狄婭</head>
+
+                <p>西安碑林博物館藏有一件殘石壁，壁面刻銘表明此石原爲唐代長安名寺慧日寺之物。刻銘存有刻工名强瓊，此名另見於其他三通有紀年的碑刻。捐造者選擇刊刻“真言”，以護衆生不受任何魔力叨擾。</p>
+
+                <div>
+                    <head>慧日寺</head>
+                    <p>慧日寺以名列五所三階教寺廟之一而聞名。三階教興盛於隋代京城大興，延續至唐代長安。隋開皇九年（589），三階教創始人信行（540－594）入京，住真寂寺（後更名化度寺），直至隋開皇十四年（594）信行圓寂。在這五年中，他在京城引領的三階教活動大獲成功。隨着門人越來越多，不得不在已有的光明寺、慈門寺、弘善寺和慧日寺這四所寺廟内增建獨立禪院。<note>張總<ref type="biblio" target="ZhangZong2013">第113－115頁</ref>，概述了這五所寺院，并在大興（長安）地圖上標識其位置。《續高僧傳》T#2060，50：560a18－20中信行的傳記也羅列了該五寺寺。</note>
+                    </p>
+                    <p>據韋述（卒於757年）《兩京新記》（722），慧日寺位於大興懷德坊東門之北，建於隋開皇三年（586），由富商張通宅邸改建而成，初名“陶寺”。唐貞觀三年（629），寺内起九級佛塔，高50米（150尺）。<note>張總<ref type="biblio" target="ZhangZong2013">第184頁</ref>引用《兩京新記》<ref type="biblio" target="Liangjing_xinji">第八十卷，第一秩，第三册：第19頁</ref>。</note>
+                    </p>
+                    <p>張通之妻陶氏（541－597）的墓志證實了以上部分資料。該墓志出土於清乾隆年間，原石已佚，但多次翻刻。中國國家圖書館藏有原石拓本。<note>墓志全稱爲《大將軍昌樂公府司士行參軍張通妻陶墓志》。另一件拓本見
+                            https://catalog.digitalarchives.tw/item/00/15/02/08.html。 </note>
+                    </p>
+                    <p>墓志載，陶氏“隋開皇十七年三月廿六日奄然長逝，春秋五十有五。”陶氏是富商張通之妻，張氏乃昌樂公門下小吏。至於昌樂公的身分，尚不得而知。墓志提及改張宅爲慧日寺一事，稱頌慷慨的陶氏虔信佛教。雖然陶氏逝世那年三階教已發展蓬勃，而墓志隻字未提三階教。<note>張總
+                                <ref type="biblio" target="ZhangZong2013">第184－185頁</ref>。</note>
+                    </p>
+                    <p>大約7世紀中葉，慧日寺聲名鵲起，從京城一衆寺廟中脱穎而出。時任慧日寺住持的法師玄楷，<note>道因傳稱玄楷爲“楷法師”，中亞僧人阿地瞿多傳有“玄楷”全名（《續古今譯經圖紀》T#2152，55：368a25－26）；見下文。《開元釋教録》T#2154，55：562c16－17“玄楷”作“玄揩”。</note>
+                        曾召集一個大型法會，“帝城緇俗，具来咨禀，欣焉相顧，得所未聞。” <note>《西安碑林全集》 <ref type="biblio" target="Xianbeilin_qj">第二册，713－714頁</ref>。</note>玄楷還邀當時聲名顯赫的益州（今四川）多寶寺法師道因（587－658）參與盛會。</p>
+                    <p>道因以二事享有盛譽，一是精通大乘經典，二是主持刊刻四川彭門山寺（又名彭門光化寺）刻經。今已確認彭門山寺在都江堰靈岩寺遺址，此地有二處藏經址，藏有若干刻經石板。<note>胡文和
+                                <ref type="biblio" target="Huwenhe1984">第34－35頁</ref>。</note>
+                        道因後來奉召離蜀入京，加入大慈恩寺玄奘法師新組譯場。</p>
+
+                    <p>後來道因奉詔自蜀地赴京師，參與玄奘（約602－664年）於大慈恩寺新設的譯經院譯事。道因入京後可能從未返蜀。他晚年入住慧日寺，於唐顯慶三年三月十一日（658年4月21日）圓寂，世壽72。次年，他的弟子將其骨灰携回蜀地，葬於藏經址一側的大型墓園内。
+                        <note>道因的傳記見《宋高僧傳》（T#2061，50：716c26－717b23）。西安碑林博物館藏有紀念道因的《大唐故翻經大德益州多寶寺道因法師碑文并序》，中臺司藩大夫李儼撰，著名書法家歐陽詢（557－641）之子歐陽通（625－691）書丹。此碑立於唐龍朔三年（663），即道因逝後五年。《宋高僧傳》有關道因生平的記載主要取材於此碑。因歐陽通書法精妙，此碑至今仍是書法範本。其拓本頻頻出版，如《西安碑林全集》
+                                <ref type="biblio" target="Xianbeilin_qj">第二册，第674－730頁</ref>。</note>
+                    </p>
+
+
+                    <p>道因居慧日寺期間，該寺承辦了另一件盛事：唐永徽三年（651）抵長安的中印度僧人阿地瞿多（*<foreign xml:lang="sa">Atikūṭa</foreign>？/*<foreign xml:lang="sa">Atigupta</foreign>？活動於651－654年）<note>
+                        印度僧人阿地瞿多的漢譯名爲無極高，見《續古今譯經圖紀》T#2152，55：368a19－b2；《大周刊定衆經目録》T#2153，55：379b1－4；《開元釋教録》T#2154，55：562c5－22；《貞元新定釋教目録》T#2157，55：862c18－863a7。</note>“於慧日寺浮圖院建陀羅尼普集會壇”。因法會現“靈异”，玄楷遂請阿地瞿多編纂儀文。唐永徽四年癸丑至五年甲寅（653年4月16日－654年5月6日），<note>此從《開元釋教録》T#2154，55：562c5－22。</note>阿地瞿多編成《陀羅尼集經》（T#901），玄楷等爲筆受。<note>智昇（669－740）編《續古今譯經圖紀》T#2152，55：368a19－b2記載了這些事件，《開元釋教録》（T#2154，55：562c5－22）和唐貞元十五年（799）圓照編《貞元新定釋教目録》（T#2157，55：862c18－863a7）也有載錄。《大周刊定衆經目録》所記翻譯時間同《開元釋教録》，見《大周刊定衆經目録》T#2153，55：379b1－4。《開元釋教録》T#2154，55：562c5－6還記玄楷爲筆授。</note>
+                    </p>
+                    <p>慧日寺由此與新涌入的（前）“密教”經本和代表7世紀主流佛教的相關傳承建立了連結。這種連結延續至9世紀上半葉，此時慧日寺聲望最高的僧人是惟謹（生卒年不詳）。唐大和八年（834）惟謹受青龍寺僧法潤之邀參加密教法會。<note>《大毗盧遮那經廣大儀軌》（T#851，18：108b6－14）記惟謹之前的法脉：“此法從摩訶毗盧遮那付屬金剛手，金剛手次傳付屬那爛陀寺達磨鞠多阿闍梨，達磨鞠多阿闍梨次付屬中天竺國王種釋迦善無畏三藏。善無畏三藏開元中來至此國，當玄宗朝爲大國師傳法灌頂。次付屬海東新羅國僧玄超阿闍梨，玄超阿闍梨次傳付屬京青龍寺僧慧果阿闍梨，慧果阿闍梨次傳付屬僧法潤阿闍梨。大和八年甲寅歲三月七日付屬慧日寺五部持念僧惟謹。”</note>9世紀上半葉，慧日寺和更大的密教中心青龍寺應當關係密切。此外，日本高僧圓仁（794－864）在長安期間向惟謹問道，隨後引薦入青龍寺。本卷收入青龍寺造像龕一座，刻有陀羅尼（見<ptr type="infra" target="azure_start_zh QLStexts_end_zh"/>）。</p>
+
+                </div>
+                <div>
+                    <head>殘石壁</head>
+                    <p>
+                        <anchor xml:id="HR_fragment_start_zh"/>慧日寺殘石壁高124厘米，寬52厘米，現藏於西安碑林博物館，嵌入其中一個展廳的墻上。石板頂部和左側被割損，上刻佛經二部，布局不一。</p>
+                    <p>石壁右側爲序文，六行通欄。序文首行開頭已佚，原本有標題和撰者名。首行殘存部分有書家、刻工的姓名和官銜。書家爲“登仕郎、試太常寺奉禮郎趙従師”，由中書省刊刻，刻工是中書省玉册院官員强瓊。 </p>
+                    <p>殘石壁左側刻陀羅尼經，排列成四欄，每欄從上至下刊刻。第一欄開頭損毁嚴重，餘下三欄排列整齊，每行11字。陀羅尼經開頭佚失部分無法復原，因而不知其原先共五欄還是六欄。假設序文首行已佚撰者名及其官銜的字數和書家的一樣，那麼，根據首行佚失文字的長度，陀羅尼經可能原有六欄。</p>
+                    <p>相比之下，可較確切推理石壁原有寬度。陀羅尼經原刻22行，現存11行。現存11行寬33厘米，説明已佚另11行的寬也是33厘米，因殘石壁寬52厘米，所以石壁總寬爲85厘米。因每欄高38厘米，若原共五欄，則原高182厘米；若原共六欄，則原高220厘米。</p>
+                    <figure xml:id="Huirisi_shibi_zhenyan_foto.jpg" rend="page">
+                        <head>Fragment of a “words of truth” stone wall of Huiri Monastery in the
+                            Forest of Steles Museum in Xi’an; photograph taken in 2020</head>
+                        <head xml:lang="zh">西安碑林博物館藏慧日寺殘石壁真言。2020年拍攝</head>
+                        <graphic url="Huirisi_shibi_zhenyan_foto.jpg"/>
+                    </figure>
+                </div>
+
+                <div>
+                    <head>刻銘</head>
+                    <div>
+                        <head>序文</head>
+                        <p>殘存序文贊頌捐造慧日寺石壁“真言”。序文撰者開篇向讀者保證“真言”傳自佛陀，意在使其控制惡魔。文中對“真言”的定義引人注意：“真言者，詞不可詰，理不可推。”這暗合現代學者的觀點。隨後，撰者提到刻文有“圖久之功”。</p>
+                        <p>殘石壁“真言”無紀年，但可由刻工强瓊推測年代。刻工名爲强瓊的碑文另有紀年爲唐元和元年（806）、唐長慶三年（823）和唐大中元年（847）等三方，可知其出自甘肅天水刻工强氏一族。<note>魏猷恩
+                                    <ref type="biblio" target="Weiyouen2019">第35、38頁</ref>。</note>
+                            他所刻現存最早的爲《唐故招聖寺大德慧堅禪師碑》（唐元和元年），題署僅記“天水强瓊刻字”。 <note>《西安碑林全集》<ref type="biblio" target="Xianbeilin_qj">第2册，第2056－2078頁</ref>;《北京圖書館藏中國歷代石刻拓本彙編》 <ref type="biblio" target="BJTSG1989">第29册，第16頁</ref>。</note>隨後是《梁守謙功德銘》（唐長慶三年），題署“天水强瓊摹勒并刻字”。<note>《西安碑林全集》
+                                        <ref type="biblio" target="Xianbeilin_qj">第2册，第2093－2104頁</ref>；《北京圖書館藏中國歷代石刻拓本彙編》
+                                        <ref type="biblio" target="BJTSG1989">第30册，第21頁</ref>。畢羅<ref type="biblio" target="deLaurentis2021">第183頁</ref>，解釋了摹勒上石的步驟。</note>
+                            最後是《劉公妻馬氏墓志》（唐大中元年），時爲强瓊的職業高峰期，題署職銜“中書玉册京兆府廉平府果毅强瓊刻并篆額”。<note>《隋唐五代墓志彙編》<ref type="biblio" target="SuiTangWudai_MuzhiHB1991_92">陜西卷第2册，第79頁</ref>。</note>
+                            此志表明，慧日寺殘石壁的鑿刻時間應在唐大中元年（847）左右，且強瓊提及自己曾任中書省官職。 。</p>
+
+                    </div>
+                    <div>
+                        <head>陀羅尼</head>
+                        <p>殘石壁所刻陀羅尼經爲<hi rend="italic">
+                                <foreign xml:lang="sa">Mahāpratisarā-Mahāvidyārājñī</foreign>
+                            </hi>漢譯本節文，此經要點爲應用於儀式的梵語韵文，<note>列維
+                                    <ref type="biblio" target="LewisTodd1995"/>簡要介紹此類經本。</note>
+                                最遲在6世紀晚期形成於北印度。<note>肥田路美 <ref type="biblio" target="Hidas2012">第21－22頁</ref>。</note> 除了散文和韵文，<hi rend="italic">
+                                <foreign xml:lang="sa">Mahāpratisarā-Mahāvidyārājñī</foreign>
+                            </hi>有二則陀羅尼主體部分廣爲使用。此經以九則故事説明這些陀羅尼的護身奇效，并指導如何將其做成護身符。<note>肥田路美
+                                    <ref type="biblio" target="Hidas2012">第13－19頁</ref>概述此經内容。</note>
+                            殘石壁所刻與此經第一則陀羅尼一致，措辭尤爲接近不空金剛（705－774）譯《普遍光明清净熾盛如意寶印心無能勝大明王大隨求陀羅尼經》（T#1153），<note>《普遍光明清净熾盛如意寶印心無能勝大明王大隨求陀羅尼經》T#1153，20：616－637。第一組陀羅尼位於T#1153，20：618b4－620b16。</note>
+                            但有出入。</p>
+                        <p>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Mahāpratisarā-Mahāvidyārājñī</foreign>
+                            </hi>是保護神大隨求菩薩的化身。大隨求菩薩崇拜遍布東亞、西藏、蒙古和印度尼西亞。<note>肥田路美
+                                    <ref type="biblio" target="Hidas2012">第21－24頁</ref>。</note>
+                            其第一則陀羅尼，即不空金剛譯本（T#1153，20：618b4－629b16）被推崇最有效力的避邪咒語。它被推薦背誦，用香、花、音樂供奉并且繞行。然而，該則陀羅尼頗爲廣泛的應用是寫在護身符上，戴在脖子或手臂上用來避邪，防早夭。<note>肥田路美
+                                    <ref type="biblio" target="Hidas2012">第25－28頁</ref>。柏剛 <ref type="biblio" target="Copp2014">第74－140頁</ref>討論了<hi rend="italic">
+                                    <foreign xml:lang="sa">Mahāpratisarā-Mahāvidyārājñī</foreign>
+                                </hi>用作護身符。</note>
+                        </p>
+
+                        <p>殘石壁所刻陀羅尼與傳世本T#1153多處不一致，因而不可能確切復原這個石刻本的原有布局。不過，陀羅尼因其效力，理應全文刊刻。殘石壁殘存刻經（對應T#1153，20：618b4－629b16）不及T#1153全文（T#1153，20：618c10－619a26）的四分之一。因此，原刻文的長度應是四欄殘文的四倍，即十六欄。由此可知，刊刻全文需三塊相同形制的石板，共十五欄，最多十八欄，取决於殘石壁原刻是五欄還是六欄。</p>
+
+                        <p>换言之，慧日寺“真言”石壁原由三塊石板組成，相續排列，供來訪者從右至左閲讀陀羅尼全文。將石板組合在一起，可擴展石壁面積，以刊刻更多經本。石板組成石壁的形制始用於9世紀初。最著名的例子是開成石經，共114塊石板，刊刻於833－837年，内容爲儒家經典，現藏於西安碑林博物館（見本卷<!--第569、591－593頁-->
+                            <ptr type="infra" target="multislab_zh"/>和<ptr type="infra" target="kaicheng_stone_classics_zh                                 kaicheng_stone_classics_end_zh"/>）。和慧日寺石壁一樣，開成石經也是分欄刊刻，碑石高215厘米左右，寬85－98厘米，共八欄。慧日寺石壁和開成石經板的寬度相合；其推算高度220厘米（六欄）同樣接近開成石經石板的高度。</p>
+                        <p>慧日寺石壁“真言”刊刻於唐大中元年（847）前後，是本卷所收三方碑石中的第一塊，或許是石壁刻經的代表。這表明，從9世紀起廣泛應用石板組成石壁的形制。<anchor xml:id="HR_fragment_end_zh"/>
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">Fragment of a Stone Wall from Huiri Monastery<!-- (Around
+                    847)--></head>
+                <head type="nonrepeat">Xi’an Beilin Museum</head>
+                <head type="author">Tsai Sueyling and Claudia Wenzel</head>
+
+                <p>The inscription carved on this fragment in the collection of the Forest of Steles
+                    Museum in Xi’an signifies the original monument as a stone wall (<hi rend="italic">shibi </hi>
+                    <foreign xml:lang="zh">石壁</foreign>) from Huiri
+                    Monastery, a well-known Buddhist institution in the capital of Chang’an. The
+                    inscription preserves the name of the carver, Qiang Qiong<foreign xml:lang="zh">強瓊</foreign>, who is known from
+                    three other dated works. The donors chose to have “words of truth” (<hi rend="italic">mantra</hi> or <hi rend="italic">
+                        <foreign xml:lang="sa">dhāraṇī</foreign>
+                    </hi>) carved, to protect beings from all kinds of
+                    malevolent powers.</p>
+                <div>
+                    <head>Huiri Monastery</head>
+                    <p>Huiri Monastery (Huiri Si <foreign xml:lang="zh">慧日寺</foreign>) is best known
+                        as one of five monasteries of the Three Levels (<hi rend="italic">sanjie
+                            </hi>
+                        <foreign xml:lang="zh">三階</foreign>) movement that flourished in
+                        the capital Da­xing <foreign xml:lang="zh">大興</foreign> under the Sui
+                            <foreign xml:lang="zh">隋</foreign> dynasty (581–618), and in Chang’an
+                            <foreign xml:lang="zh">長安</foreign> under the Tang <foreign xml:lang="zh">唐</foreign> dynasty (618–906). When the founder of the
+                        Three Levels movement, Xin­xing <foreign xml:lang="zh">信行</foreign>
+                        (540–594), came to the capital in 589, he took up residence in Zhenji
+                        Monastery (Zhenji Si <foreign xml:lang="zh">真寂寺</foreign>; later renamed
+                        Huadu Si <foreign xml:lang="zh">化度寺</foreign>). The <!--immense -->success
+                        of Xin­xing’s activities during the five years he was active in the capital
+                        until his early death in 594, and the constantly growing number of his
+                        followers necessitated the foundation of separate meditation cloisters
+                        within four already existing monasteries, namely: Guangming
+                            <!--Monastery -->
+                        <foreign xml:lang="zh">光明寺</foreign>, Cimen
+                            <!--Monastery -->
+                        <foreign xml:lang="zh">慈門寺</foreign>,
+                            Hongshan<!-- Monastery -->
+                        <foreign xml:lang="zh">弘善寺</foreign>, and
+                        Huiri Monastery.<note>
+                            <ref type="biblio" target="ZhangZong2013">113–115</ref>, compiles basic information on these five
+                            monasteries, and indicates their locations on a map of the capital
+                            Daxing/Chang’an. The five monasteries are named in the biography of
+                            Xinxing at T#2060, 50:
+                            560a18–20.<!--《續高僧傳》卷16〈3 習禪〉：「又於京師置寺五所。即化度光明慈門慧日弘善[2]等是也。」(CBETA 2023.Q3, T50, no. 2060, p. 560a18-20) [2] 等【大】，寺【宋】【元】【明】【宫】。　-->
+                        </note>
+                    </p>
+                    <p> The <hi rend="italic">New Record of the Two Capitals</hi> (<hi rend="italic">Liang jing xin ji </hi>
+                        <foreign xml:lang="zh">兩京新記</foreign>), compiled
+                        in 722 by Wei Shu <foreign xml:lang="zh">韋述</foreign> (died
+                        757),<!-- AC149.P3 P80::1,3 Minguo 54 (1965)--> provides additional
+                        information on Huiri Monastery. It reports that the monastery was located
+                        north of the eastern gate of Huaide Ward (Huaide fang <foreign xml:lang="zh">懷德坊</foreign>) of the Sui capital. Huiri Monastery was founded in 586
+                        <!--(<foreign xml:lang="zh">開皇三年</foreign>)-->by conversion of the private
+                        residence of the merchant Zhang Tong <foreign xml:lang="zh">張通</foreign>. It
+                        was initially known as Tao Monastery <foreign xml:lang="zh">陶寺</foreign>.<!--; see Xu Song <foreign xml:lang="zh">徐松</foreign> 1741-1848, <hi rend="italic">Investigation in the Wards of the Two Capitals of  the Tang</hi> (<hi rend="italic">Tang liang jingcheng fang kao</hi> <foreign xml:lang="zh">唐兩京城坊考</foreign>) 廣陵書社, Yangzhou, 2003. AC149.C66::3206. DS797.44.L84 X87 1985. 3 vols.-->
+                        During the early Tang dynasty, in
+                        629<!-- (<foreign xml:lang="zh">貞觀三年</foreign>)-->,
+                        <!--a <hi rend="italic"><foreign xml:lang="sa">śramaṇa
+                            </foreign></hi>
+                        <foreign xml:lang="zh">沙門</foreign> by the name of Dao[...] <foreign xml:lang="zh">道囗</foreign> is said to have erected -->a
+                        nine-storied pagoda was erected, which measured about 50 m (150 <hi rend="italic">chi </hi>
+                        <foreign xml:lang="zh">尺</foreign>) in height.<note>
+                            <ref type="biblio" target="ZhangZong2013">184</ref>, with reference to
+                                <!--<hi rend="italic">juan</hi> 3 of the <hi rend="italic">New Report on the
+                            Two Capitals</hi> -->
+                            <ref type="biblio" target="Liangjing_xinji">
+                                <hi rend="italic">juan </hi>80, <hi rend="italic">zhi </hi>1, <hi rend="italic">ce </hi>3:
+                            19</ref>.</note>
+                    </p>
+
+
+                    <p>Some of this information is confirmed by the text of the entombed epitaph of
+                        Lady Tao <foreign xml:lang="zh">陶</foreign> (541–597), wife of the
+                        afore-mentioned merchant Zhang Tong. This epitaph was already unearthed
+                        during the Qianlong <foreign xml:lang="zh">乾隆</foreign> reign (1736–1795).
+                        The original stone is now lost, but the epitaph has been recut several
+                        times. The National Library in Beijing <foreign xml:lang="zh">中國國家圖書館</foreign> holds a rubbing (no. 424) that was taken from the
+                        original stone.<note>The full title of the epitaph is <hi rend="italic">Da
+                                jiangjun Changle gongfu sishi xing canjun Zhang Tong qi Tao muzhi
+                                </hi>
+                            <foreign xml:lang="zh">大將軍昌樂公府司士行參軍張通妻陶墓志</foreign><!--General-in-chief of the Servicemen (司士) Carrying out the Duties of Adjutants (參軍) in the Changle Ducal Establishments -->.
+                            Another rubbing is available online at
+                            https://catalog.digitalarchives.tw/item/00/15/02/08.html.</note>
+                    </p>
+                    <!--(Da jiangjun changle gong fusi shixing canjun Zhang Tong qi Tao muzhi<foreign xml:lang="zh">大將軍昌樂公府司事行參軍張通妻陶墓志</foreign>) -->
+                    <!--The epitaph (??)-->
+
+
+                    <p>According to the text of her epitaph, Lady Tao died suddenly on April 18,
+                        597, at the age of
+                        55<!-- (<foreign xml:lang="zh">隋開皇十七年三月廿六日奄然長逝春秋五十有五</foreign>)-->. She was
+                        the wife of the merchant Zhang Tong, who also held a petty office in the
+                        service of the Duke of Changle <foreign xml:lang="zh">昌樂公</foreign>, who is
+                        yet unidentified. The epitaph inscription mentions the conversion of their
+                        residence into Huiri monastery, and, as befits a generous donor, the lady
+                        herself is praised for her Buddhist piety. However, the epitaph’s vocabulary
+                        does not betray any connection to the Three Levels movement, although the
+                        latter was already flourishing at the time of Lady Tao’s death in
+                                597.<note>
+                            <ref type="biblio" target="ZhangZong2013">184–185</ref>.</note>
+                    </p>
+                    <p>Around the middle of the seventh century, Huiri Monastery won fame among the
+                        metropolitan monasteries. At that time, Dharma Master Xuankai <foreign xml:lang="zh">玄楷法師</foreign> served as head of the monastery.<note>The
+                            biography of Daoyin <foreign xml:lang="zh">道因</foreign> (587–658) refers
+                            to this monk simply as “Dharma Master Kai <foreign xml:lang="zh">楷法師</foreign>,” while the full name, Xuankai <foreign xml:lang="zh">玄楷</foreign>, appears in the biography of the Central Asian monk
+                                <foreign xml:lang="sa">Atikūṭa </foreign>
+                            <foreign xml:lang="zh">阿地瞿多</foreign> at T#2152, 55: 368a25–26; see below. At T#2154, 55:
+                            562c16–17, Xuankai is also written <foreign xml:lang="zh">玄揩</foreign>.
+                        </note> He launched a large Dharma assembly, to which “the clerics and
+                        laypeople of the imperial city all came to consult each other, delighting in
+                        exchanging views and thereby obtaining previously unheard-of [knowledge]
+                            <foreign xml:lang="zh">帝城緇俗，具来咨禀，欣焉相顧，得所未聞</foreign>.”<note>
+                            <ref type="biblio" target="Xianbeilin_qj"><!--juan 6  -->2:
+                            713–714</ref>.</note> For this extraordinary event, Xuankai invited one
+                        of the most brilliant preachers of his times, Dharma Master Daoyin <foreign xml:lang="zh">道因</foreign> (587–658), originally from Duobao Monastery
+                            <foreign xml:lang="zh">多寶寺</foreign> in Yizhou <foreign xml:lang="zh">益州</foreign>, present-day Sichuan.</p>
+
+                    <p>Daoyin was most famous for his high erudition in Mahayana scriptures, and for
+                        a sutra carving project he had previously initiated in Sichuan at Pengmen
+                        Mountain Monastery <foreign xml:lang="zh">彭門山寺</foreign> (or Pengmen
+                        Guanghua Monastery <foreign xml:lang="zh">彭門光化寺</foreign>), which has been
+                        identified with the site of the present-day ruins of Lingyan Monastery
+                            <foreign xml:lang="zh">靈岩寺</foreign> in Dujiangyan <foreign xml:lang="zh">都江堰</foreign>, where two caches with sutra slabs were
+                                found.<note>
+                            <ref type="biblio" target="Huwenhe1984">34–35</ref>.</note>
+                    </p>
+
+                    <p>Later, Daoyin was ordered by imperial decree from Sichuan to the capital to
+                        join the newly established translation office of Xuanzang <foreign xml:lang="zh">玄奘</foreign> (600/602–664) at Da Ci’en Monastery <foreign xml:lang="zh">大慈恩寺</foreign>. Daoyin probably never returned to Sichuan.
+                        During the last years of his life, he found a home in Huiri Monastery, where
+                        he died at the age of 72 on April 21,
+                        658<!-- (<foreign xml:lang="zh">顯慶三年三月十一日</foreign>)-->. In the year
+                        following his death, his disciples transferred his ashes back to Sichuan and
+                        entombed them in a grand ceremony next to the stone scriptures he once had
+                            carved.<note>Daoyin’s biography is included in the <hi rend="italic">Song Biographies of Eminent Monks</hi> (<hi rend="italic">Song
+                                gaoseng zhuan </hi>
+                            <foreign xml:lang="zh">宋高僧傳</foreign> at T#2061,
+                            50: 716c26–717b23). The Forest of Steles Museum in Xi’an displays his
+                            memorial stele titled <hi rend="italic">Stele Text with Preface for the
+                                Late Sutra Translating Bhadanta of the Great Tang, Dharma Master
+                                Daoyin of Duobao Monastery in Yizhou</hi> (<hi rend="italic">Da Tang
+                                gu fanjing dade Yizhou Duobao Si Daoyin fashi beiwen bing xu
+                                </hi>
+                            <foreign xml:lang="zh">大唐故翻經大德益州多寶寺道因法師碑文并序</foreign>), the
+                            text of which was composed by the high Tang official Li Yan <foreign xml:lang="zh">李儼</foreign>, Director of the Bureau of Receptions of
+                            the Department of State Affairs <foreign xml:lang="zh">中臺司藩大夫</foreign>.
+                            The calligraphy was written by Ouyang Tong <foreign xml:lang="zh">歐陽通</foreign> (625–691), the son of the famous calligrapher Ouyang
+                            Xun <foreign xml:lang="zh">歐陽詢</foreign> (557–641). The date of the
+                            erection of the stele is given as 663, i.e., five years after the death
+                            of Daoyin. The biographical account given in this stele text obviously
+                            served as a main source for Daoyin’s life account in the <hi rend="italic">Song Biographies of Eminent Monks</hi>.
+                            <!--By contrast with the latter, the stele text contains more details of Daoyin’s life. -->Because
+                            of Ouyang Tong’s fine calligraphy, the stele text has served as a
+                            calligraphy model down to the present. For this reason, rubbings were
+                            continuously published; see, for example, <ref type="biblio" target="Xianbeilin_qj"><!--juan 6  -->2: 674–730</ref>.</note>
+                    </p>
+
+                    <p>During the time of Daoyin’s residence, Huiri Monastery hosted another
+                        spectacular event: The central Indian monk *<foreign xml:lang="sa">Atikūṭa</foreign>? (*Atigupta?) <foreign xml:lang="zh">阿地瞿多</foreign>
+                        (active 651–654),<note>The Indian name of this monk was translated as
+                            Wujigao <foreign xml:lang="zh">無極高</foreign>; see T#2152, 55: 368a19–b2;
+                            T#2153, 55: 379b1–4; T#2154, 55: 562c5–22; T#2157, 55:
+                            862c18–863a7.</note> who had arrived in Chang’an in 651, erected “an
+                        altar for a universal <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> assembly in Futu Cloister of Huiri Monastery
+                            <foreign xml:lang="zh">於慧日寺浮圖院建陀羅尼普集會壇</foreign>.” Because the rituals
+                        performed there effected “marvelous wonders <foreign xml:lang="zh">靈异</foreign>,” Master Xuankai asked the foreign monk to compile a
+                        scripture on the rites that had been used. From April 16, 653, to May 6,
+                            654,<note>Date after T#2154, 55: 562c5–22.</note> *<foreign xml:lang="sa">Atikūṭa</foreign> thus compiled the <hi rend="italic">Sutra of Collected <foreign xml:lang="sa">Dhāraṇīs</foreign>
+                        </hi> (<hi rend="italic">Tuoluoni ji jing </hi>
+                        <foreign xml:lang="zh">陀羅尼集經</foreign>; T#901), and Xuankai himself acted as
+                            amanuensis.<note>These events are reported in the <hi rend="italic">Sequel to the Illustrated Record of Translated Scriptures Past and
+                                Present</hi> (<hi rend="italic">Xu gujin yijing tuji </hi>
+                            <foreign xml:lang="zh">續古今譯經圖紀</foreign>) by Zhisheng <foreign xml:lang="zh">智昇</foreign> (669–740), see T#2152, 55:
+                            368a19–b2.<!--「沙門阿地瞿多。唐言無極高。中印度人。學窮滿字行潔圓珠。精練五明妙通三藏。以天皇永徽三年壬子正月廣將梵本來屆長安勅令慈恩寺安置。沙門大乘 琮 等一十六人。[3]英公 鄂公 等一十二人。請高於慧日寺浮圖院。建陀羅尼普 集會 壇。緣壇所須並皆供辦。法成之日屢降 靈異marvelous wonders。京中道俗咸歎:"希逢!"。沙門玄楷等遂固to accomplish solidification請翻其法本。後以四年癸丑至五年甲寅。於慧日寺從《金剛大道場經》中撮要鈔譯集成一部。名《陀羅尼集經》T#901(一十二卷)。沙門玄楷等筆受amanuensis。于時有中印度大菩提寺Mahabodhi Temple僧 阿難律Aniruddha木叉mokṣa師迦葉Kāśyapa師 等。於經行寺譯 功德天Lakṣmī法。編在集經第十卷内故。不别存也。」-->
+                            The same report is also included in the <hi rend="italic">Kaiyuan Era
+                                Catalog of <foreign xml:lang="sa">Śākyamuni</foreign>’s
+                                Teachings</hi> (<hi rend="italic">Kaiyuan shijiao lu </hi>
+                            <foreign xml:lang="zh">開元釋教録</foreign>), see T#2154, 55:
+                            562c5–22,<!--《開元釋教録》卷8〈1 總括群經録．之八〉：「陀羅尼集經十二卷(見大周録永微四年三月十四日(April 16, 653)於慧日寺譯至五年四月十五日(May 6, 654)畢沙門玄揩筆受)
+   右一部一十二卷其本見在。
+ 沙門阿地瞿多。唐言無極高。中印度人。學窮滿字行潔圓珠。精練五明妙通三藏。加以大士利生無悋鄉國。志弘像教罔懼艱險。遂西踰雪嶺東越沙河。載歷艱難來儀帝闕。以天皇永徽三年壬子正月。廣將梵本來屆長安。勅令慈恩寺安置。沙門大乘琮等一十六人。英公鄂公等一十二人。請高於慧日寺浮圖院。建陀羅尼普集會壇。緣壇所須並皆供辦。法成之日屢降靈異。京中道俗咸歎希逢。沙門玄揩等遂固請翻其法本。後以四年癸丑至五年甲寅於慧日寺。從金剛大道場經中撮要鈔譯。集成一十二卷。沙門玄揩[＊]等筆受。于時有中印度大菩提寺僧阿難律木叉師迦葉師等。於經行寺譯功德天法。編在集經第十卷内故不别存也。」　-->
+                            and in the <hi rend="italic">Newly Edited Catalog of <foreign xml:lang="sa">Śākyamuni</foreign>’s Teachings Compiled during
+                                the Zhenyuan Era</hi> (<hi rend="italic">Zhenyuan xinding shijiao
+                                mulu </hi>
+                            <foreign xml:lang="zh">貞元新定釋教目録</foreign>) of 799 by
+                            Yuanzhao <foreign xml:lang="zh">圓照</foreign>; see T#2157, 55:
+                            862c18–863a7. <!--《貞元新定釋教目録》卷12〈1 總録．2 總集群經録〉：「陀羅尼集經十二卷(見大周録永徽四年三月十四日於[＊]慧日寺譯至五年四月十五日畢沙門玄楷筆受) 右一部一十二卷其本見在。
+                            沙門阿地瞿多。唐言無極高。中印度[25]人。學窮滿字行潔圓珠。精練五明妙通三藏。加以大士利生無悋鄉國。志弘像教罔懼艱險。遂西踰雪嶺東越沙河。載歷[26]艱危來儀　帝闕。以　天皇永徽三年壬子正月。廣將梵本來屆長安　勅令慈[27]恩寺安置。沙門大乘琮等一十六人。英公鄂公等一十二人。請高於[＊]慧日寺浮圖院。建陀羅尼普集會壇。所須並皆供辦。法成之日屢降靈異。京中道俗咸歎希逢。沙門玄楷等遂固請翻其法本。後以四年癸丑至五年甲寅。於[＊]慧日寺從金剛大道場經中要鈔譯集成一十二卷。沙門玄楷等筆受。于時有中印度大菩提寺僧阿難律木叉師迦葉師等。於[1]經行寺譯功德天法。編在集經第十卷内。故不别存也。」　-->
+                            <!--DDB: Monk of central Indian origin, dates unknown. He arrived in Chang’an 常安 in 651 (var. 652), where he was installed by the emperor at Ci’ensi 慈恩寺. In response to an invitation from a group of 28 people led by the monk Yancong 彥悰 and the layman Li Shiji 李世勣, he built an altar for universal dhāraṇī assembly (? 陀羅尼普 集會 壇) in the Futu Cloister 浮圖院 of Huirisi 慧日寺. He was asked by the monk Xuankai 玄楷 and others to translate the texts describing the pertinent rites, and as a result, worked from 653–654 translating the Tuoluoni ji jing 陀羅尼集經 ( Dhāraṇī-samuccaya-sūtra; 'Scripture of Collected Dhāraṇīs' ; alternative title: 何耶揭唎婆觀世音菩薩法印咒品) T 901. 〔翻譯名義集 T 2131.54.1071b18〕 [Michael Radich; source(s): Hôbôgirin-Répertoire, FGD]-->
+                            The <hi rend="italic">Catalog of Sutras, Authorized by the Great
+                                Zhou</hi> (<hi rend="italic">Da Zhou kanding zhongjing mulu
+                                </hi>
+                            <foreign xml:lang="zh">大周刊定衆經目録</foreign>) supports the
+                            translation date given in the <hi rend="italic">Kaiyuan Era Catalog of
+                                    <foreign xml:lang="sa">Śākyamuni</foreign>’s Teachings</hi>, see
+                            T#2153, 55: 379b1–4. The latter source mentions Xuankai’s role as
+                            amanuensis, see T#2154, 55:
+                            562c5–6.<!--《大周刊定衆經目録》卷1〈大乘單譯經目〉：「陀羅尼集經一部十二卷(合三百五十紙) 右大唐永徽五年四月十五日(May 6, 654)中天竺國三藏阿地瞿多(此云無極高)於西京[＊]慧日寺譯。天册萬歲元年十月二十四日(December 5, 695)奉勅編行。」《開元釋教録》卷8〈1 總括群經録．之八〉：「陀羅尼集經十二卷(見大周録永微四年三月十四日於慧日寺譯至五年四月十五日
+　　畢沙門玄揩筆受)」(CBETA 2023.Q3, T55, no. 2154, p. 562c5-6)
+-->
+                        </note>
+                        <!--From the preface of T#901: 
+                            T#901, 18: 785a19–28《陀羅尼集經》卷1〈佛説陀羅尼集經翻譯序〉：「三月上旬赴慧日寺浮圖院内，法師自作普集會壇，大乘琮等一十六人，爰及英公、鄂公等一十二人，助成壇供，同願皇基永固，常臨萬國，庶類同沾，皆成大益，其中靈瑞恐繁不述(别在傳記)。 余慶逢此法，不勝[9]忻躍jump for joy，躬詣翻經，所悕翻廣本屢值事鬧，不及陳請，恐幻質遷謝失于大利，便請法師于慧日寺宣譯梵本，且翻要抄一十[10]二卷，竪興國之洪基、存[11]隆民之祕寶歟。」　-->
+                    </p>
+
+                    <p>The monastery thus had established ties with the new influx of
+                        (proto-)‘Esoteric’ texts, and associated lineages, which represented a
+                        significant current in the Buddhism of the seventh century. These ties
+                        persisted into the first half of the ninth century.
+                        <!--  The ties the monastery had established with the so-called Esoteric School (Mizong
+                            <foreign xml:lang="zh">密宗</foreign>) of Chinese Buddhism in the seventh century
+                        perpetuated into the first half of the ninth century. -->At
+                        that time, the most prominent figure at Huiri Monastery was Weijin <foreign xml:lang="zh">惟謹</foreign> (dates unknown). In 834, this monk received
+                        initiation into esoteric rites <!--of the garbhadhātu teachings 密教胎藏法-->
+                        from Fa­run <foreign xml:lang="zh">法潤</foreign> (dates unknown), a resident
+                        of Azure Dragon Monastery (Qinglong Si <foreign xml:lang="zh">靑龍寺</foreign>).<note> In the <hi rend="italic">Extended Ritual
+                            Commentary to the <foreign xml:lang="sa">Mahāvairocanâbhisaṃbodhi-sūtra</foreign>
+                            </hi> (<hi rend="italic">Da Piluzhena jing guangda yigui </hi>
+                            <foreign xml:lang="zh">大毗盧遮那經廣大儀軌</foreign>), see T#851, 18: 108b6–14, a
+                            transmission lineage down to Weijin is constructed from <foreign xml:lang="sa">Mahāvairocana</foreign> (Mohepiluzhena <foreign xml:lang="zh">摩訶毗盧遮那</foreign>), through <foreign xml:lang="sa">Vajrapāṇi</foreign> (Jingangshou <foreign xml:lang="zh">金剛手</foreign>), Dharmagupta (Damojuduo <foreign xml:lang="zh">達磨鞠多</foreign>; active seventh century), <foreign xml:lang="sa">Śubhakarasiṃha</foreign> (Shanwuwei <foreign xml:lang="zh">善無畏</foreign>; 637–735), the Silla monk Xuanchao <foreign xml:lang="zh">玄超</foreign> (dates unknown), Huiguo (<foreign xml:lang="sa">慧果</foreign>; 746–806), and Farun <foreign xml:lang="zh">法潤</foreign>.</note> Ties between Huiri Monastery and
+                        Azure Dragon Monastery, an even larger center for Esoteric Buddhism, must
+                        have been close during the first half of the ninth century. Weijin is also
+                        known as one of the teachers Ennin <foreign xml:lang="zh">圓仁</foreign>
+                        (794–864) consulted during his stay at the capital, which also brought him
+                        to Azure Dragon Monastery. The present volume documents a shrine-like
+                        artefact with carved <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> texts owned by Azure Dragon Monastery.<note>See pp. <ptr type="infra" target="azure_start QLStexts_end"/> in the present volume.</note>
+                    </p>
+
+
+                    <!--<p>T#851, 18: 108b6–14 <hi rend="italic">Extended Ritual Commentary to the <foreign xml:lang="sa">Mahāvairocanâbhisaṃbodhi-sūtra</foreign></hi> (<hi rend="italic">Da Piluzhena jing guangda yigui </hi><foreign xml:lang="zh">大毗盧遮那經廣大儀軌</foreign>  卷3：「此法從 摩訶毗盧遮那Mahāvairocana 付屬 entrusted to 金剛手 Vajrapāṇi，金剛手 次傳付屬 那爛陀寺Nālandā-saṃghârāma 達磨鞠多 Dharmagupta (7th c.) 阿闍梨，達磨鞠多 阿闍梨 次付屬 中天竺 國王 種 釋迦 善無畏 Śubhakarasiṃha (637–735)三藏。善無畏三藏開元中(716)來至此國，當玄宗朝，爲大國師，傳法灌頂abhiṣeka。次付屬海東新羅國僧玄超Xuanchao 阿闍梨，玄超 阿闍梨次傳付屬京青龍寺僧慧果Huiguo(746–806)阿闍梨，慧果 阿闍梨(preceptor; Ācārya)次傳付屬僧法潤Farun (dates unknown)阿闍梨。大和八年甲寅歲三月七日(April, 19, 834)付屬 慧日寺 五部(five groups of the Vajradhātu 金剛界 maṇḍala)持念remembrances 僧 惟謹Weijin。」
+                        DDB: (d.u.). A Tang-dynasty 唐代 monk and resident of Huirisi 慧日寺. In 834, he was initiated into the esoteric rites of the garbhadhātu teachings 密教胎藏法 from Farun 法潤 at Qinglongsi 靑龍寺. He was also one of Enninʼs 圓仁 instructors during his travels in China. Weijin is attributed authorship of Dasuiqiu jide datuoluoni mingwang chanhui fa 大隨求卽得大陀羅尼明王懺悔法 and Dapiluzhenajing asheli zhenshizhipinzhong ashelizhu azi guanmen 大毗盧遮那經阿闍梨眞實智品中阿闍梨住阿字觀門. 〔兩部大法相承師資付法記 T 2081.51.787a10〕 [Matthew McMullen; source(s): FGD]　</p>-->
+
+
+                    <!--<p>T#2064, DDB: A compilation of biographies in nine fascicles from the Yuan 元 (1271–1368) or early Ming 明 (1368–1644) by Chengzu 成祖. Contains biographies of 208 people from Kāśyapa Mātaṅga 迦葉摩騰 in the Han to Zhanba 瞻巴 (1230–1303) in the Yuan, focusing on figures known for their miracles. 
+                        T#2064, 50: 978a9–25《神僧傳》卷5〈法安〉：「釋法安姓彭氏。安定鶉孤人。少出家在太白山九隴精舍慕禪爲業。麁食弊衣卒于終老。開皇中來至江都(Yangzhou, Jiangsu)令通晉王(Sui Yangdi)。時以其形質矬陋言笑輕舉並不爲通。日到門首喻遣不去。試爲通之。王聞召入相見如舊。便住慧日寺。王所遊履，必齎隨從，及駕幸泰山。時遇渴乏，四顧唯巖，無由致水。安以刀刺，石引水崩注，用給帝王。時大嗟之，問何力耶。答王力也。及從王入沙磧達于泥海中應遭變。皆預避之得無損敗。後往泰山神通寺。僧來請檀越 dānapati [法]安爲達之to promote it?。王乃手書寺壁爲弘護也。初與王入谷。安見一僧着弊衣tattered robe/rags 乘白驢donkey而來。王問何人。安曰。斯朗公也。即創造神通，故來迎引。及至寺中。又見一神狀甚偉大。在講堂上，手憑鴟吻(Owl-like ornament on palace roof corners as a protection against fire.)，下觀人衆。王又問之。答曰。此太白山神，從王者也。爾後諸奇，不可廣録。至十一年春。四方多難。無疾而終所住。春秋九十八。」
+                    </p>-->
+                    <!--<p>T#2120, 52: 834c27《代宗朝贈司空大辨正廣智三藏和上表制集》卷2〈請抽化度寺萬菩薩堂三長月念誦僧制〉：「慧日寺大德義成」
+                    </p>-->
+
+                </div>
+                <div>
+                    <head>The Fragment</head>
+                    <p>
+                        <anchor xml:id="HR_fragment_start"/>The stone wall fragment from Huiri
+                        Monastery measures 124 cm in height, and 52 cm in width. At present, it is
+                        bricked into a wall in one of the exhibition halls of the Forest of Steles
+                        Museum. The slab has been cut on the top and the left-hand sides. Two texts
+                        were carved on the stone in different layouts:</p>
+                    <p>On the right-hand side, a preface runs in six vertical columns from top to
+                        bottom. The beginning of the first text column is lost. It originally gave
+                        the title of the text and the name of its composer. In the surviving part of
+                        the first column, the names and official titles of both the calligrapher and
+                        the carver are preserved. The Court Gentleman for Promoted Service <foreign xml:lang="zh">登仕郎</foreign> and Probationary Vice Director for
+                        Ceremonials in the Court of Imperial Sacrifices <foreign xml:lang="zh">試太常寺奉禮郎</foreign>, Zhao Congshi <foreign xml:lang="zh">趙<g>従</g>師</foreign>, signed as calligrapher. The slab was carved by
+                        the Secretariat <foreign xml:lang="zh">中書省</foreign>, and
+                        <!--In T'ang known as the nei-shu sheng till 620; into
+                        Sung the Secretariat together with the Chancellery and the
+                        Department of State Affairs were the Three Departments
+                        (san sheng) that were the predominant central government
+                        agencies-->the carver was Qiang Qiong <foreign xml:lang="zh">强瓊</foreign>, who held a post at the Bureau of Nomination
+                        Certificates <foreign xml:lang="zh">玉册院</foreign>, a unit attached to the
+                        Secretariat. </p>
+                    <p>On the left-hand side of the fragment, a <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> text is arranged in four
+                        horizontal registers. While the topmost register is severed, the following
+                        three registers are of equal height and comprise exactly eleven characters
+                        per column. We were unable to reconstruct the missing top part of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> text with
+                        absolute certainty. Thus it is unclear whether it originally had five or six
+                        horizontal registers in total. The first column of the damaged preface to
+                        the right seems to rather speak in favor of six registers. Assuming that the
+                        title in front of the now lost name of the composer was as long as that of
+                        the calligrapher, the total height of the inscription may easily have been
+                        six registers.</p>
+                    <p>The stone fragment’s original width can be reconstructed with more certainty.
+                        The registers with the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> text were originally comprised of 22
+                        columns, eleven of which have survived. Because the surviving eleven columns
+                        measure 33 cm in width, we have to add 33 cm to the extant width of 52 cm
+                        and thus arrive at a total width of 85 cm for the original slab. As one
+                        register <!--plus distance to the next -->measures 38 cm in height, the
+                        reconstructed height of the original slab yields to ca. 182 cm in the case
+                        of five text registers, and 220 cm in the case of six registers. </p>
+                </div>
+
+                <div>
+                    <head>Texts</head>
+                    <div>
+                        <head>Preface</head>
+                        <p>The fragmented preface praises the meritorious donation of the
+                            “words of truth” (<hi rend="italic">mantra</hi> or <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi>) stone wall of Huiri
+                            Monastery<!-- (<hi rend="italic">Huiri Si shibi zhenyan </hi> <foreign xml:lang="zh">慧日寺石壁真言</foreign>)-->.
+                            At first, the author assures his readers that “words of truth” (<hi rend="italic">zhenyan </hi>
+                            <foreign xml:lang="zh">真言</foreign>) have
+                            their origin in the Buddha himself, who taught them in order to control
+                            harmful demons. A striking definition is offered, which describes that
+                            “in such ‘true words’, the wording cannot be plumbed, and the meaning
+                            cannot be determined <foreign xml:lang="zh">真言者，詞不可詰，理不可推</foreign>.”
+                            Modern scholars have produced similar definitions for these words.
+                            Further down in the preface, the author speaks of “the enduring merit of
+                            these written signs” (<hi rend="italic">tu jiu zhi gong </hi>
+                            <foreign xml:lang="zh">啚久之功</foreign>, reading the carved character
+                                <foreign xml:lang="zh">啚</foreign> as a variant of <foreign xml:lang="zh">圖</foreign>).
+                            <!--In comparison with Buddhist scriptures written on paper or
+                            silk, which might be “stored away in hidden places <foreign xml:lang="zh">深蔵閟蔵</foreign>” like libraries, the carving of true words on the walls of
+                            “passageways for practice <foreign xml:lang="zh">脩廊</foreign>” benefits a wider
+                            range of beings, even “female disciples and children of the Buddha <foreign xml:lang="zh">女弟、釋子</foreign>.” -->
+                        </p>
+                        <p>Although the stone fragment has not preserved a date for the inscription
+                            of the stone wall “words of truth,” the name of the carver offers a clue
+                            to its production date. The signature of Qiang Qiong is found in three
+                            more inscriptions that were carved respectively in 806, 823, and 847.
+                            From Qiang Qiong’s signatures we know that he was a member of a carvers’
+                            guild of Tianshui <foreign xml:lang="zh">天水</foreign> in present
+                                    Gansu.<note>
+                                <ref type="biblio" target="Weiyouen2019">35,
+                                        38</ref>.</note> In the earliest inscription, the <hi rend="italic">Stele for the Late *<foreign xml:lang="sa">Dhyāna</foreign> Master, Bhadanta Huijian of Zhao­sheng Monastery of the Tang </hi> (<hi rend="italic">Tang gu Zhao­sheng Si
+                                dade Huijian chanshi bei </hi>
+                            <foreign xml:lang="zh">唐故招聖寺大德慧堅禪師碑</foreign>), which is dated to 806, the carver simply
+                            signs as “Qiang Qiong from Tianshui [who] carved the characters <foreign xml:lang="zh">天水强瓊刻字</foreign>.”<note>
+                                <ref type="biblio" target="Xianbeilin_qj">2: 2056–2078</ref>; <ref type="biblio" target="BJTSG1989">29: 16</ref>.</note> Dated to the year 823,
+                            we find the <hi rend="italic">Merit Inscription of Liang Shouqian</hi>
+                                (<hi rend="italic">Liang Shouqian gongde ming </hi>
+                            <foreign xml:lang="zh">梁守謙功德銘</foreign>), which reads: “Qiang Qiong from
+                            Tianshui transferred the characters onto the stone and carved them
+                                <foreign xml:lang="zh">天水强瓊摹勒并刻字</foreign>.”<note>
+                                <ref type="biblio" target="Xianbeilin_qj">2: 2093–2104</ref>; <ref type="biblio" target="BJTSG1989">30: 21</ref>. <ref type="biblio" target="deLaurentis2021">183</ref>, explains the <hi rend="italic">mole </hi>
+                                <foreign xml:lang="zh">摹勒</foreign>
+                                procedure of transferring a draft from a portable writing support
+                                onto the stone.</note> Finally, in 847, Qiang Qiong carved the <hi rend="italic">Entombed Inscription for Mrs. Ma, Wife of Mr. Liu</hi>
+                                (<hi rend="italic">Liu gong qi Ma shi muzhi </hi>
+                            <foreign xml:lang="zh">劉公妻馬氏墓志</foreign>). At the apex of his career, he
+                            proudly signs as “Qiang Qiong of the [Bureau of] Nomination Certificates
+                            of the Secretariat . . . who carved [the characters] and the stele head
+                            in seal script<foreign xml:lang="zh">中書玉册京兆府廉平府果毅强瓊刻并篆額</foreign>.”<note>
+                                <ref type="biblio" target="SuiTangWudai_MuzhiHB1991_92">Shaanxi <hi rend="italic">juan</hi> 2: 79</ref>.</note> The <hi rend="italic">Entombed Inscription for Mrs. Ma, Wife of Mr. Liu</hi> thus
+                            suggests a production date around the year 847 for the Huiri Monastery
+                            stone wall fragment, in which Qiang Qiong also mentions that he held a
+                            post in the Secretariat. </p>
+
+                    </div>
+                    <div>
+                        <head>
+                            <hi rend="italic">Dhāraṇī</hi> Text</head>
+                        <p>The <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi> text
+                            that was carved on the stone fragment is part of a Chinese version of
+                            the <hi rend="italic">
+                                <foreign xml:lang="sa">Mahā­prati­sarā-Mahā­vidyārājñī</foreign>
+                            </hi>, a scripture
+                            probably composed in North India at the latest in the sixth
+                                    century,<note>
+                                <ref type="biblio" target="Hidas2012">21–22</ref>.</note> which centers on magical formulae in Sanskrit
+                            verses for ritual use.<note>
+                                <ref type="biblio" target="LewisTodd1995"/>
+                                provides a brief introduction to this genre and an English
+                                translation of the scripture’s narrative frame. </note> Alternating
+                            prose and verse, the <hi rend="italic">
+                                <foreign xml:lang="sa">Mahā­prati­sarā-Mahā­vidyārājñī</foreign>
+                            </hi> promotes the use
+                            of two main <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi>s. In nine narratives, the scripture
+                            elaborates on the protective powers of these <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi>s and gives instructions
+                            about how to make amulets of them.<note>
+                                <ref type="biblio" target="Hidas2012">13–19</ref>, gives an overview over the
+                                content of the scripture.</note> The text on the stone wall fragment
+                            corresponds to the first <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi> of the scripture, in wording that comes
+                            closest to the version by Amoghavajra (Bukong jingang <foreign xml:lang="zh">不空金剛</foreign>; 705–774), T#1153,<note>T#1153, 20:
+                                616–637. Amoghavajra’s version is entitled <hi rend="italic">Sutra
+                                    of the <foreign xml:lang="sa">Dhāraṇī</foreign> of the
+                                    Universally Radiant, Pure, and Incandescent, Sealed Essence of
+                                    the Wish-granting Gem, the Invincible Great Luminous King
+                                        <foreign xml:lang="sa">Mahāpratisarā</foreign>
+                                </hi> (<hi rend="italic">Pubian guangming qingjing chisheng ruyibao yinxin
+                                            wunengsheng damingwang dasuiqiu tuoluoni jing </hi>
+                                <foreign xml:lang="zh">普遍光明清净熾盛如意寶印心無能勝大明王大隨求陀羅尼經</foreign>). The first
+                                    <hi rend="italic">
+                                    <foreign xml:lang="sa">dhāraṇī</foreign>
+                                </hi>
+                                is found at T#1153, 20: 618b4–620b16. An English translation of this
+                                    <hi rend="italic">
+                                    <foreign xml:lang="sa">dhāraṇī</foreign>
+                                </hi>
+                                is provided by <ref type="biblio" target="Hidas2012">209–213</ref>.<!-- LEWIS, Todd T. (2000) Popular Buddhist Texts from Nepal. Albany. request: rel 52 C 101/360-->
+                            </note>
+                            but is not identical with it. </p>
+                    </div>
+                    <div rend="figure-block-aligned-float-top">
+                        <figure xml:id="Huirisi_shibi_zhenyan_rubbing.jpg" rend="left" n="figure">
+                            <head>Rubbing of the fragment of a “words of truth” stone wall of Huiri
+                                Monastery in the Forest of Steles Museum in Xi’an; photograph taken in 2020</head>
+                            <head xml:lang="zh">西安碑林博物館藏慧日寺殘石壁真言拓本。2020年拍攝</head>
+                            <graphic url="Huirisi_shibi_zhenyan_rubbing.jpg"/>
+                        </figure>
+                        <figure xml:id="Huiri-si_Dharani_Rekonstruktion.jpg" rend="left" n="figure">
+                            <head>Reconstruction of the distribution of five or six text registers
+                                on the first slab of the “words of truth” stone wall of Huiri
+                                Monastery</head>
+                            <head xml:lang="zh">慧日寺殘“真言”石壁初石板上五或六欄刻經分布復原</head>
+                            <graphic url="Huiri-si_Dharani_Rekonstruktion.jpg"/>
+                        </figure>
+                    </div>
+                    <div>
+                        <p>The <hi rend="italic">
+                                <foreign xml:lang="sa">Mahā­prati­sarā-Mahā­vidyārājñī</foreign>
+                            </hi> came to
+                            personify the protective deity <foreign xml:lang="sa">Mahā­prati­sarā</foreign>, whose cult spread to all of East Asia,
+                            Tibet, Mongolia, and Indonesia.<note>
+                                <ref type="biblio" target="Hidas2012">21–24</ref>.</note> The first <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi> of the
+                            scripture, which corresponds in Amoghavajra’s version to T#1153, 20:
+                            618b4–620b16, was held in high esteem as one of the most powerful
+                            apotropaic spells. It was recommended for recitation, but also for
+                            veneration with incense, flowers, music, and circumambulation. The most
+                            wide-spread use of this <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi>, however, was painting an amulet
+                            containing it, to be worn around the neck or the arm. In this way, the
+                            wearer was protected from all kinds of malevolent powers that may result
+                            in pre-mature death.<note>
+                                <ref type="biblio" target="Hidas2012">25–28</ref>. <ref type="biblio" target="Copp2014">74–140</ref>,
+                                discusses amulets using the <!-- <hi rend="italic">Incantation of Wish Fulfillment</hi> (i.e., the-->
+                                <hi rend="italic">
+                                    <foreign xml:lang="sa">Mahā­prati­sarā-Mahā­vidyārājñī</foreign>
+                                </hi>. </note>
+                        </p>
+                        <p>Because the surviving <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi> text of the stone wall fragment differs
+                            in numerous instances from the version transmitted as T#1153, a definite
+                            reconstruction of the original layout could not be accomplished.
+                            However, it may still be taken for granted that, for reasons of
+                            efficaciousness, the <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi> text was carved in its entirety. Of this
+                            text (corresponding to T#1153, 20: 618b4–620b16), fragments of less than
+                            one fourth of the entire text have remained (corresponding to T#1153,
+                            20: 618c10–619a26). Therefore, the original text should have had around
+                            four times the length of the surviving four registers, i.e., 16 text
+                            registers. Depending on whether the fragmented slab originally had five
+                            or six registers, we may assume that it took three stone slabs to carve
+                            the <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi> text
+                            in its entirety, in a total of either 15 registers, or up to 18
+                            registers. </p>
+                        <p>In other words, the “words of truth” stone wall from Huiri Monastery
+                            originally comprised at least three stone slabs, set up next to each
+                            other to enable the visitor to read the entire <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi> text from right
+                            to left. By adding more slabs, it was possible to expand the surface to
+                            carve more texts. The format of such a multiple-slab stone wall was in
+                            use since the beginning of the ninth century. The most famous examples
+                            are the <hi rend="italic">Kaicheng Stone Classics</hi> (<hi rend="italic">Kaicheng shijing </hi>
+                            <foreign xml:lang="zh">開成石經</foreign>), a collection of Confucian scriptures carved from
+                            833–837 on a total of 114 stone slabs, which are preserved in the Forest
+                            of Steles Museum.<note>See below, pp. <ptr type="infra" target="multislab"/>;
+                                <ptr type="infra" target="kaicheng_stone_classics kaicheng_stone_classics_end"/>.</note>
+                            Like the <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi>
+                            text of the Huiri Monastery stone wall, the Confucian scriptures of the
+                                <hi rend="italic">Kaicheng Stone Classics</hi> are arranged in
+                            horizontal registers of equal height. One slab of the <hi rend="italic">Kaicheng Stone Classics</hi> measures about 215 cm in height and
+                            85–98 cm in width, and accommodates eight horizontal text registers. The
+                            reconstructed width of the Huiri Monastery stone wall fragment matches
+                            the width of the <hi rend="italic">Kaicheng Stone Classics</hi> slabs.
+                            The assumed height of 220 cm in the case of six registers would also
+                            come close to the height of the <hi rend="italic">Kaicheng Stone
+                                Classics</hi>. </p>
+                        <p>The “words of truth” stone wall of Huiri Monastery from around 847 is the
+                            first of three fragments documented in the present volume that probably
+                            represent remnants of stone walls carved with Buddhist texts. This
+                            attests to the wide use of the multi-slab stone wall format from the
+                            ninth century onwards.<anchor xml:id="HR_fragment_end"/>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

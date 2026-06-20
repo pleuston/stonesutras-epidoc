@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="EG_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《大空王佛》題記</title>
+                <title xml:lang="en">Colophon to “Buddha King of Great Emptiness</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:shu">書丹</resp>
+                    <persName xml:id="prod-shu" cert="low">比丘僧太</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>EG（摩崖原石）</repository>
+                        <idno type="inventory">EG_2</idno>
+                        <idno type="EDEp">EG_2</idno>
+                        <idno type="jinshi">sutra-000035</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Colophon to “Buddha King of Great Emptiness</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <material ref="sino:material:shihuiyan"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="183"/>
+                                        <height quantity="77"/>
+                                    </dimensions>
+                                </support>
+                                <condition>尚佳，兩字毀損 / good, but two characters are destroyed</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="4" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法和“凵”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="6" max="24"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0562" n="河清元年" when-custom="太寧:2" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">河清元年</origDate>
+                            <origPlace corresp="place-ergu"/>
+                            <certainty target="#prod-shu" locus="value" degree="0.5" resp="#stonesutras">
+                                <desc>書丹 attribution is a scholarly conjecture (stonesutras.org), not signed on the stone; contested.</desc>
+                            </certainty>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>二鼓山1號及二鼓山2號拓片，山東省石刻藝術博物館典藏，2006年照片。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">78</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">107, 120</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">186</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">33</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">104</citedRange></bibl>
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">174</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">15</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">51, 74</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">100, 107, 120, 126</citedRange></bibl>
+                        <bibl><ref target="#MaZhongli2003"/><citedRange unit="page">262</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">188</citedRange></bibl>
+                        <bibl><ref target="#LiuTao2003a"/><citedRange unit="page">238</citedRange></bibl>
+                        <bibl><ref target="#XuHongguo2003"/><citedRange unit="page">245</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">104</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">15</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="EG_2.jpg">Detail of rubbing of EG 1 and EG 2</ref></bibl>
+                        <bibl><ref target="EG_r_2_total_4010.JPG">Mount Ergu, rock carving EG 2; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:EG_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><persName>比丘僧太</persName>、
+<lb n="2"/><persName>比丘 道顒</persName>、
+<lb n="3"/><persName>僧安一</persName>、
+<lb n="4"/><persName>程伯仁</persName>。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Bhikṣu Sengtai, bhikṣu Daoyong, Seng Anyi, and Cheng Boren.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

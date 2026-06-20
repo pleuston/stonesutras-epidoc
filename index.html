@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buddhist Stone Sutras in China 中國佛教石經</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js"></script>
+</head>
+<body>
+  <section class="hero">
+    <div class="wrap">
+      <h1 id="hero-title"></h1>
+      <p class="lede" id="hero-lede"></p>
+      <div class="stat-row" id="stats"></div>
+    </div>
+  </section>
+  <main class="wrap">
+    <h2 id="explore-h"></h2>
+    <div class="section-cards" id="sections"></div>
+    <hr class="rule">
+    <h2 id="featured-h"></h2>
+    <div class="card-grid" id="featured"><div class="spinner">…</div></div>
+  </main>
+
+  <script>
+  SS.ready(async () => {
+    const { el, T, fetchJSON, onLang } = SS;
+
+    // ---- live corpus counts ----
+    let meta = [], biblio = {}, articles = [], chars = {};
+    try { [meta, biblio, articles, chars] = await Promise.all([
+      fetchJSON(SS.DATA + '/search/meta.json'),
+      fetchJSON(SS.DATA + '/biblio/index.json'),
+      fetchJSON(SS.DATA + '/articles/index.json'),
+      fetchJSON(SS.DATA + '/character-forward.json')
+    ]); } catch (e) { console.error('home: data load failed', e); }
+
+    const sites = new Set(meta.map(r => r.site).filter(s => s && s !== 'place-unsited'));
+    // dated range = span of dynastically-dated carvings only; modern survey plaques
+    // (1929/1930/1948/2001) carry no dynastic period and must not inflate the range.
+    const dated = meta.filter(r => r.when && r.period && SS.DYN[r.period]).map(r => +r.when).filter(n => n);
+    const range = dated.length ? `${Math.min(...dated)}–${Math.max(...dated)} CE` : '—';
+    const places = await SS.loadPlaces().catch(() => ({}));
+
+    const SECTIONS = [
+      { href: 'browse.html', en: 'Browse the catalogue', zh: '瀏覽目録', den: 'All inscriptions, faceted by site, dynasty and genre.', dzh: '依刻經址、朝代、類型檢視全部刻經。' },
+      { href: 'search.html', en: 'Full-text search', zh: '全文檢索', den: 'Substring search across carved text and metadata.', dzh: '碑文全文與著録信息的子字串檢索。' },
+      { href: 'map.html', en: 'Map of sites', zh: '刻經址地圖', den: 'Geographic distribution of the carving sites.', dzh: '刻經地點的地理分佈。' },
+      { href: 'characters.html', en: 'Character forms', zh: '字形索引', den: 'Glyph index with carved occurrences and images.', dzh: '逐字字形，附碑面出處與圖像。' },
+      { href: 'research.html', en: 'Research & essays', zh: '研究與論文', den: 'Introductions, prefaces and scholarly essays.', dzh: '導論、前言與學術論文。' },
+      { href: 'bibliography.html', en: 'Bibliography', zh: '參考文獻', den: 'The reference library behind every citation.', dzh: '所有著録所依據的文獻庫。' },
+      { href: 'gazetteer.html', en: 'Gazetteer', zh: '地名表', den: 'Classified place register with coordinates.', dzh: '分類地名表，附經緯度。' },
+      { href: 'authors.html', en: 'Names index', zh: '人名索引', den: 'Authorities for persons and corporate bodies.', dzh: '人名與團體規範記録。' }
+    ];
+
+    const featured = ['CLS_1', 'CLS_2', 'CLS_9.1'].map(id => meta.find(m => m.id === id)).filter(Boolean);
+    const more = meta.filter(m => m.genre === 'kejing' && !featured.includes(m)).slice(0, 3);
+    const feat = featured.concat(more).slice(0, 6);
+
+    function render() {
+      document.getElementById('hero-title').innerHTML =
+        T('Buddhist Stone Sutras in China', '中國佛教石經') +
+        ' <span class="zh-title">' + T('中國佛教石經', 'Buddhist Stone Sutras in China') + '</span>';
+      document.getElementById('hero-lede').textContent = T(
+        'A digital edition of Buddhist sutras carved into the cliffs, steles and cave walls of medieval China — now rebuilt as an open, GitHub-editable EpiDoc-CN corpus.',
+        '鐫刻於中古中國摩崖、碑石與石窟之佛教經典的數位彙編，今以開放、可於 GitHub 編輯之 EpiDoc-CN 格式重建。');
+
+      const stat = (n, l) => el('div', { class: 'stat' }, el('div', { class: 'n', text: n }), el('div', { class: 'l', text: l }));
+      const s = document.getElementById('stats'); s.innerHTML = '';
+      s.append(
+        stat(meta.length.toLocaleString(), T('Inscriptions', '刻經')),
+        stat(sites.size, T('Sites', '刻經址')),
+        stat(range, T('Dated range', '紀年範圍')),
+        stat(Object.values(biblio).length.toLocaleString(), T('Bibliography', '參考文獻')),
+        stat(articles.filter(a => a.publish !== false).length, T('Essays', '論文')),
+        stat(Object.keys(chars).length, T('Glyphs indexed', '字形索引')));
+
+      document.getElementById('explore-h').textContent = T('Explore', '導覽');
+      const sec = document.getElementById('sections'); sec.innerHTML = '';
+      for (const c of SECTIONS) sec.append(el('a', { class: 'section-card card', href: c.href },
+        el('h3', { text: T(c.en, c.zh) }), el('p', { text: T(c.den, c.dzh) })));
+
+      document.getElementById('featured-h').textContent = T('Featured inscriptions', '精選刻經');
+      const f = document.getElementById('featured'); f.innerHTML = '';
+      if (!feat.length) { f.append(el('p', { class: 'muted', text: T('No data.', '無資料。') })); return; }
+      for (const m of feat) f.append(el('a', { class: 'card', href: 'inscription.html?id=' + encodeURIComponent(m.id) },
+        el('h3', { class: 'zh', text: T(m.zh || m.en || m.id, m.zh || m.id) }),
+        m.en && SS.lang() !== 'zh' ? el('div', { class: 'small', text: m.en }) : null,
+        el('div', { class: 'meta' },
+          el('span', { class: 'badge maroon', text: m.id }),
+          m.genre ? el('span', { class: 'badge gold', text: SS.genreLabel(m.genre) }) : null,
+          m.period ? el('span', { class: 'badge', text: SS.dynLabel(m.period) }) : null,
+          el('span', { class: 'badge', text: SS.siteLabel(m.site, places) }))));
+    }
+    onLang(render);
+  });
+  </script>
+</body>
+</html>

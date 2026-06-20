@@ -1,0 +1,705 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Steles with inscriptions from Mingdao Monastery in Linqu (sixth
+                    Century)</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>30.07.2013</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>file established</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Stele_MD">
+        <body>
+            <div xml:lang="zh">
+                <head>臨朐明道寺造像碑刻銘（6世紀）</head>
+                <div rend="onecolumn">
+                    <head>概述</head>
+                </div>
+                <div rend="twocolumn">
+                    <p>明道寺刻銘可謂獨具一格，其内容非整部佛經或經文段落，而是從經文中摘録的佛、菩薩及弟子名號。這些名號刻於佛像的背面或側面，而非碑石之上。明道寺地宫出土了大量造像殘件，這些刻銘爲其中一部分。出土殘件中有13件帶有確切紀年，上起北魏正光元年（520），下至隋大業三年（607）。<note>另有4件帶有幹支紀年，見張總<ref type="biblio" target="ZhangZong2010">第iii頁</ref>。明道寺<hi rend="bold">3.2</hi>號綫刻造像服飾呈北齊遺風，見宫德杰<ref type="biblio" target="GongDejie2016a">第488頁</ref>。</note>而本文所探討的6處殘件均無紀年。根據承載銘文的造像風格，可將其斷代於6世紀，位於河清三年（564）的巨野縣石佛寺刻經碑之後。這6處殘件的討論順序并非基於推測的紀年，而是依據其重要性排列。</p>
+                </div>
+                <div>
+                    <div rend="onecolumn">
+                        <head>窖藏</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <p>明道寺位於臨朐縣沂山鎮上寺院村，沂山東坡之下（<ptr target="Mingdao_map_tianditu.jpg"/>）。寺院原址範圍爲170x130米左右。根據銘文記載，此地於“大宋景德元年歲次甲午閏九月五日”（1004年10月21日）舉行過一場盛大的慶典。參與此盛會者甚衆，包括高僧大德及遠道而來的達官顯貴。盛會由兩位遊方僧人發起，旨在將佛像瘞埋於寺内舍利塔下的地宫之中。此事見載於臨朐附近的青州節度使鄭歸昌所撰《沂山明道寺新創舍利塔壁記》中。文中記述，唐朝末年有三百餘尊造像受損，此後便散落各處。此事應指會昌法難（841－845）。<note>銘文拓片及録文見孫博和宫德杰<ref type="biblio" target="SunBoGongDejie2002">第82－83頁</ref>，宫德杰<ref type="biblio" target="GongDejie2016">第320－321頁</ref>。</note>而11世紀瘞埋造像之舉，既是出於宗教虔誠，亦是對前朝殘損佛像的妥善安置。此記始見於明代地方志中。</p>
+                        <p>1965年，舍利塔基下高達3米的地宫曾短暫開啟，部分殘件被取出并充作建築材料，旋即重新封閉。<note>宫德杰<ref type="biblio" target="GongDejie2016">第281頁，地宫綫繪圖及照片見第282頁</ref>。</note>1984年的系統發掘共計出土殘件1400餘處。<note>宫德杰<ref type="biblio" target="GongDejie2016a">第480頁</ref>。另據統計，佛像殘件遺存600多處，見宫德杰<ref type="biblio" target="GongDejie2016">第283頁</ref>。清晰的彩色照片見《臨朐佛教造像藝術》<ref type="biblio" target="Linqu_fojiao2010"/>。</note>
+                        </p>
+                        <p>近幾十年來，山東地區發現了近二十處佛像窖藏，<note>出土佛教造像清單見張總<ref type="biblio" target="ZhangZong2001">第65－66頁</ref>。</note>其中令人矚目的當屬青州隆興寺。<note>此發現的文獻卷帙浩繁，見倪克鲁<ref type="biblio" target="Nickel2001"/>。</note>據推測，其瘞埋時間比臨朐窖藏晚一個世紀左右，即12世紀上半葉。臨朐與青州造像在藝術風格上一脈相承，均呈現出顯著的印度樣式影響；而臨朐造像紀年衆多，石質多樣，加之銘文内容所揭示的圖像題材廣，在多處窖藏中獨樹一幟。<note>明道寺造像與青州造像的比較，見《臨朐佛教造像藝術》<ref type="biblio" target="Linqu_fojiao2010">第17－23頁</ref>。</note>
+                        </p>
+
+                    </div>
+                </div>
+                <div>
+                    <div rend="onecolumn">
+                        <head>銘文</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <p>明道寺<hi rend="bold">1</hi>號（<ptr target="MD_1_2025.jpg"/>及<ptr target="MD1_2007_and_2025.jpg"/>）：在一尊殘損佛像（SLF 379；54.5×21 厘米）背面的磨光區域，刻有三列名號，包括一尊佛<hi rend="dash">──</hi>日月燈明佛（<foreign xml:lang="sa">Candrasūryapradīpabuddha</foreign>）<note>梵語詞彙<foreign xml:lang="sa">pradīpa</foreign>既可譯爲“燈”，亦可譯爲“明”。因此，此佛名本應是“作爲日月光明之佛”或“擁有日月光明之佛”。但在中文裏，此術語被雙重翻譯，致使佛名中增加了一個漢字的語義單位。感謝<foreign xml:lang="en">Martin Bemmann</foreign>和<foreign xml:lang="en">Bruno Shirley</foreign>就此點作出的闡釋。</note>
+                            以及兩尊菩薩<hi rend="dash">──</hi>彌勒（<foreign xml:lang="sa">Maitreya</foreign>）和德藏菩薩（<foreign xml:lang="sa">Śrīgarbha</foreign>）。<note>同樣地，其中文名亦非<foreign xml:lang="sa">Śrīgarbha</foreign>的直譯，因爲此詞并未明確包含“功德”（<hi rend="italic">
+                                    <foreign xml:lang="sa">puṇya</foreign>
+                                </hi>）之意。</note>
+                        </p>
+                        <p>《法華經》開篇描述了釋迦牟尼佛示現佛相：佛入大定後，其前額的吉相<hi rend="dash">──</hi>眉間白毫（<foreign xml:lang="sa">ūrṇā</foreign>）放大光明。這道光明使法會大衆得以遍見東方萬八千世界，下至地獄之底，上至天界之巔。彌勒菩薩疑惑於佛陀爲何示現此神變，故相詢於文殊師利菩薩。文殊師利隨即憶起久遠過去的一個相似場景，當時日月燈明佛爲宣説《法華經》，也曾示現同樣的神變。與此同時，日月燈明佛爲德藏菩薩授記，預言其將來成佛。文殊師利隨後告訴彌勒，他們都曾是日月燈明佛時代的菩薩，分别名爲妙光（<foreign xml:lang="sa">Varaprabha</foreign>）和求名（<foreign xml:lang="sa">Yaśaskāma</foreign>），儘管曾經的求名菩薩、即彌勒有著種種不足，但他終將成爲下一世佛。</p>
+                        <p>時間的連續性爲《法華經》此品的核心主題。日月燈明佛是兩萬尊同名佛中的最後一位。他宣説《法華經》長達六十小劫，即經歷六十個宇宙成住壞空的過程而未曾間斷，二十億菩薩大衆亦以同樣的專注力聆聽，未曾間斷。</p>
+                        <p>雖然此處喚起了佛教過去不可計量的時間，但其中兩位菩薩的名號却指向未來：彌勒菩薩與德藏菩薩均將在未來的某一刻成佛。因此，《法華經》在開篇即展現了超乎人類想像的宏大境界。明道寺1號銘文提及這些名號，清楚地表明這尊造像是連接過去與未來的一個節點，置身於深不可測的時間序列之中。</p>
+                        <p>明道寺2號和3號：圖像内容最爲完整，刊刻於兩尊殘損菩薩造像（SLF 372和SLF 106，<ptr target="MD_2-MD_3_Tafel.tif"/>）。這兩尊菩薩原屬一組三尊像，胁侍於一尊現已佚失的主尊佛像（<ptr target="MD_2-MD_3.jpg"/>）左右。其上刻有佛陀兩次説法時，兩組不同聽衆的名號。<note>張總<ref type="biblio" target="ZhangZong2003a">第6頁</ref>及宫德杰<ref type="biblio" target="GongDejie2016a">第486－488頁</ref>。</note>
+                        </p>
+                        <p>明道寺<hi rend="bold">2.1</hi>號：原本位於佛右側的無首菩薩像（SLF 372；84 × 38.5 厘米）的左側窄面上刻有兩列銘文，内容爲三位佛弟子的名號（<ptr target="MD2_rubbing_2006.tif"/>及<ptr target="MD_2_2025_schraegansicht.jpg"/>）。<note>具體描述見宫德杰<ref type="biblio" target="GongDejie2016a">第486頁</ref>。</note>他們是在《法華經》序品中列名的聽衆。</p>
+                        <p>明道寺<hi rend="bold">2.2</hi>號：造像背面上述刻文的左側，刻有三排人物綫刻畫：下排爲五位供養人；中間爲四位僧人；上排還有若干人物，推測亦爲僧侶。因無榜題，無法辨識其具體身份（<ptr target="MD1_front-and-rear-side_weisser-Rand.tif"/>及<ptr target="MD2_rubbing_2006.tif"/>）。</p>
+                    </div>
+                    <p>明道寺<hi rend="bold">3.1</hi>號：佛像左側菩薩像（SLF 106；86.5 × 32.5 厘米）的右側窄面上，存有兩列保存相對完好的刻文，内容爲十位法王子中六位的名號（<ptr target="MD3_2025.jpg"/>及<ptr target="MD3_rubbing_2006.tif"/>）。<note>具體描述見宫德杰<ref type="biblio" target="GongDejie2016a">第490頁</ref>。</note>其餘法王子的名號已不存，僅可見“法王子”三字。法王子是隨侍於佛的菩薩，此稱呼源於佛的尊號“法王”。這組十法王子見載於《大方等陀羅尼經》（<foreign xml:lang="sa">Mahāvaipulya-dhāraṇī-sūtra</foreign>）的“授記分”。<note>十位法王子的名字是：文殊師利法王子、虛空藏法王子、觀世音法王子、毗沙門法王子、虛空法王子、破暗法王子、普聞法王子、妙形法王子、大空法王子、真行法王子（T#1339，21：650b10—13）。這組法王子名號有别於《法華經》化城喻品中提到的十六法王子。關於《法華經》中的十六法王子在北魏至隋代山西、河北、山東及河南地區的圖像學，張總<ref type="biblio" target="ZhangZong2018a"/>提供了詳盡且紮實的研究。</note>此經言其具有保平安，除災禍的力量：如是菩薩摩訶薩，應念其名。如是諸王必往其所擁護是人，令此人等身得安樂無諸苦惱。是諸比丘若值諸難，應如是念諸王名字。<note>經文在上述引文之前，首先列出了十位法王子的名號。T#1339，21：650b9—16。</note>
+                    </p>
+                    <p>明道寺<hi rend="bold">3.2</hi>號：明道寺<hi rend="bold">3.1</hi>號菩薩像背面的右側，刻有三排上下排列的人物綫刻畫（<ptr target="MD_2-MD_3_Tafel.tif"/>及<ptr target="MD3_rubbing_2006.tif"/>）。中間四個人物的左側，仍可辨識出四位釋迦牟尼弟子的名號。這些名號同樣見於《法華經》序品中。</p>
+                    <p>明道寺<hi rend="bold">4</hi>號：一尊殘損佛像（40－42×30厘米）的背面，刻有兩尊菩薩和四位佛弟子的名號，以及三排人物綫刻畫。上排爲一尊坐佛。中間可見三尊菩薩像，但僅有兩個名號：觀世音菩薩（<foreign xml:lang="sa">Avalokiteśvara</foreign>）和大勢至菩薩（<foreign xml:lang="sa">Mahāsthāmaprāpta</foreign>），即西方極樂世界阿彌陀佛（<foreign xml:lang="sa">Amitābha</foreign>）的兩位主要胁侍，見載於大量佛經中。下排刻有四位弟子的名號及圖像，<note>具體描述見宫德杰<ref type="biblio" target="GongDejie2016a">第488頁</ref>。</note>其中只有迦葉（<foreign xml:lang="sa">Mahākāśyapa</foreign>）之名爲人所熟知，其餘名號可能是當時供養此碑的僧人之名。</p>
+                    <p>明道寺<hi rend="bold">5</hi>號：是一尊殘損造像上的刻文。</p>
+                    <p>明道寺<hi rend="bold">5.1</hi>號：一通造像碑的窄面上（<ptr target="MD5_GongDejie_Foto_rubbing.jpg"/>），刻有兩列文字，記録的似乎是碑正面所雕刻的法王子的名號。銘文殘存“妙形”<note>宫德杰<ref type="biblio" target="GongDejie2016a">第489頁</ref>作“妙開”。</note>法王子名號的一部分，以及完整的“慈王法王子”名號。前者是明道寺<hi rend="bold">3.1</hi>號中提到的《大方等陀羅尼經》所載，獲賜力量以保平安，除災禍的十法王子之一；後者則是《法華經》序品法會中的第二位法王子。</p>
+                    <p>明道寺<hi rend="bold">5.2</hi>號：刻有“釋迦牟［尼］”的名號，并附有其綫刻圖像。結合明道寺<hi rend="bold">5.1</hi>號來看，這通造像碑呈現了早期《大方等陀羅尼經》所描述的場景。</p>
+                    <p>明道寺<hi rend="bold">6</hi>號（<ptr target="MD_6_Foto_rubbing.jpg"/>）：位於一尊殘損菩薩像（70×40厘米）的背面，此像原爲一組三尊像中的左胁侍。像上刻有兩位身著僧袍、帶頭光、呈側面視角的坐姿人物。其左側的四字銘文并非標識這兩位人物，而是題爲“金剛大士”。即護法神金剛薩埵（<foreign xml:lang="sa">Vajrasattva</foreign>）。</p>
+                    <p>“金剛大士”一詞僅見於施護（<foreign xml:lang="sa">*Dānapāla</foreign>，950－1018年左右）於太平興國五年（980）翻譯的兩部經中。<note>T#0885，18：479a10，480a8，488b14，488b23，495c9－10，496a22，503a25，505c25。T#0887，18：519a17。</note>然而，據傳由慧思（515－577）於永定二年（558）所作的《南嶽思大禪師立誓願文》中亦曾提及“金剛大士”。<note>T#0885，46：792a21。</note>儘管此文本的真偽曾受質疑，<note>陳寅恪基於某些專門術語肯定了此文本的真實性，見陳寅恪<ref type="biblio" target="ChenYinque1932"/>。相反地，山野俊郎則認爲，通過與其他關於慧思的傳記資料進行對比顯示，文中的傳記部分乃後世增補，而關於末法的部分則確係出自慧思本人。山野俊郎<ref type="biblio" target="Yamano1993">尤其見第39頁</ref>。</note>但根據造像碑正面的風格（<ptr target="MD6_GongDejie_bearb.jpg"/>），明道寺<hi rend="bold">6</hi>號可以確切地斷代於6世紀。這證明了“金剛大士”一詞在當時已開始使用。</p>
+               
+                    <p>明道寺<hi rend="bold">1</hi>號到<hi rend="bold">6</hi>號的所有銘文所列出的，均是聆聽佛陀説法者。因此，每一通造像碑都代表了一場佛陀説法的“法會”場景。張總首先識别這一圖像主題，<note>
+                            <ref type="biblio" target="ZhangZong2003a">第6頁</ref>。</note>并得到倉本尚德<!--（<foreign xml:lang="en">Kuramoto Shōtoku</foreign>）-->的確認。<note>倉本尚德<ref type="biblio" target="Kuramoto2008c">第78頁</ref>，以及倉本尚德<ref type="biblio" target="Kuramoto2016">第297頁</ref>。</note>部分僅刻有名號（如明道寺<hi rend="bold">3.1</hi>號）；在其他情況下，綫刻人物與標識其身份的名號交錯排列（如明道寺<hi rend="bold">3.2</hi>號）。然而，由於實例殘缺不全，尚無法總結出明確的規律。</p> 
+                                    <p>“法會”圖像與更爲常見的“法界”（<foreign xml:lang="sa">dharmadhātu</foreign>）圖像不同。<note>參見藤井淳關於法界的論文集<ref type="biblio" target="FujiiJun2025"/>，及其關於大乘經典中法界的一元論述與頓悟的專論<ref type="biblio" target="FujiiJun2025a"/>。</note>在法界圖像，亦即“法界人中像”中，聖像和微型場景直接施於佛身之上，展現了超驗、永恆且無所不在的佛性。<note>關於此圖像學的圖示與討論，見於<ref type="biblio" target="ZhangZong2023"/>。</note>美國華盛頓特區弗利爾美術館藏有一尊著名的隋代造像，其表面布滿了豐富的浮雕場景；<note>關於此件作品的開創性研究，見何恩之<ref type="biblio" target="Howard1986"/>。現可參見“虔敬之身：三維宇宙佛”（https://www.youtube.com/watchv=Not_NHLwWTA0）。</note>在青州出土的數尊造像上，也可見到兼具浮雕與華麗彩繪的人物和場景。甚至在明道寺地宫窖藏中，也曾出土過一尊具有法界圖像特徵的造像。<note>張總<ref type="biblio" target="ZhangZong2023">第134-135頁</ref>。</note>
+                    </p>
+                                    <div rend="onecolumn"> <head>文本</head>
+                    </div>
+                    
+                    <div rend="twocolumn">
+                        <p>明道寺刻寫的佛、菩薩或弟子名號主要見於兩部佛經。第<hi rend="bold">1</hi>、<hi rend="bold">2</hi>、<hi rend="bold">3.2</hi>及<hi rend="bold">5.2</hi>號銘文中的名號取自《法華經》；而第<hi rend="bold">3.1</hi>、<hi rend="bold">5.1</hi>號銘文中的名號則取自《大方等陀羅尼經》。這兩部經典在6世紀皆爲重要文獻，但明道寺造像引用此經方式却獨一無二。明道寺<hi rend="bold">6</hi>號上出現的“金剛大士”一詞雖成因不同，却同樣獨特。</p>
+                        <p>倉本尚德指出，《大方等陀羅尼經》及其“方等懺法”在6世紀頗爲流行。《大方等陀羅尼經》正文中細緻描述了懺法的儀軌：“若欲行時，七日長齋，日三時洗浴，著净潔衣，座佛形像，作五色蓋，誦此章句百二十遍，遶百二十匝。如是作已，却坐思惟。思惟訖已，復更誦此章句。如是七日。”<note>T#1339，21：645b26－c1。感謝王琛懿爲本段提供的翻譯。</note>
+                        </p>
+                        <p>帶有主尊佛像及取自《大方等陀羅尼經》名號的<hi rend="bold">3.1</hi>、<hi rend="bold">5.1</hi>號造像碑，究其造像本意乃爲將主尊置於道場之中，并在懺法中作爲“思惟”的對象。</p>
+                        <ab>
+                            <abbr>雷德侯<space n="1"/>蔡穗玲</abbr>
+                        </ab>
+                        <!--<figure xml:id="Mingdao_map.jpg" rend="center" n="figure">
+                            <head>Location of Mingdao Monastery; provided by Google™ Earth</head>
+                            <head xml:lang="zh">明道寺所在位置</head>
+                            <graphic url="Mingdao_map.jpg"/>
+                        </figure> -->
+                        <figure xml:id="Mingdao_map_tianditu.jpg" rend="center" n="figure">
+                            <head>Location of Mingdao Monastery; provided by
+                                map.tianditu.gov.cn</head>
+                            <head xml:lang="zh">臨朐縣明道寺所在位置。采自國家地理資訊公共服務平台天地圖map.tianditu.gov.cn</head>
+                            <graphic url="Mingdao_map_tianditu.jpg"/>
+                        </figure>
+
+
+                        <figure xml:id="MD1_front-and-rear-side_weisser-Rand.tif" rend="center" n="figure">
+                            <head>Front and rear side of Bodhisattva figures SLF 379 with
+                                inscription <hi rend="bold">MD 1</hi>; photographs taken in
+                                2007</head>
+                            <head xml:lang="zh">明道寺<hi rend="bold">1</hi>號SLF 379
+                                菩薩像正面和背面。2007年拍攝</head>
+                            <graphic url="MD1_front-and-rear-side_weisser-Rand.tif"/>
+                        </figure>
+                        <!-- <div rend="figure-block">
+                            <figure xml:id="MD1_scu_lLJM_part_DSC3495.jpg" rend="left" n="figure">
+                                <head><hi rend="bold">MD 1</hi>; photograph taken in 2007</head>
+                                <head xml:lang="zh">明道寺碑1號；2007年拍攝</head>
+                                <graphic url="MD1_scu_lLJM_part_DSC3495.jpg"/>
+                            </figure>
+                            <figure xml:id="MD1_back_scu_lLJM_part_DSC3501.jpg" rend="left" n="figure">
+                                <head>
+                                    <hi rend="bold">MD 1</hi> (rear side); photograph taken in 2007</head>
+                                <head xml:lang="zh">$$$TODO add zh caption；2007年拍攝</head>
+                                <graphic url="MD1_back_scu_lLJM_part_DSC3501.jpg"/>
+                            </figure>
+                        </div> -->
+
+                        <figure xml:id="MD_2-MD_3_Tafel.tif" rend="center" n="figure">
+                            <head>Front and rear sides of Bodhisattva figures SLF 372 with
+                                inscriptions <hi rend="bold">MD 2</hi> (above) and SLF 106 with
+                                inscriptions <hi rend="bold">MD 3</hi> (below); photographs taken in
+                                2007</head>
+                            <head xml:lang="zh">明道寺<hi rend="bold">2</hi>號 SLF 372菩薩像正面和背面（上），明道寺<hi rend="bold">3</hi>號SLF 106 菩薩像正面和背面（下）。2007年拍攝</head>
+                            <graphic url="MD_2-MD_3_Tafel.tif"/>
+                        </figure>
+
+                        <figure xml:id="MD_4_2025_plus-rubbing.jpg" rend="center" n="figure">
+                            <head>Front side of <hi rend="bold">MD 4</hi> (left), photograph taken
+                                in 2025; rubbing of the rear side of <hi rend="bold">MD 4</hi>
+                                (right), after <ref type="biblio" target="GongDejie2016a">488, fig.
+                                    19</ref>
+                            </head>
+                            <head xml:lang="zh">明道寺<hi rend="bold">4</hi>號碑陽（左）；2025年拍攝。明道寺<hi rend="bold">4</hi>號碑陰拓本（右）；采自宫德杰<ref type="biblio" target="GongDejie2016a">第488頁，圖19</ref>
+                            </head>
+                            <graphic url="MD_4_2025_plus-rubbing.jpg"/>
+                        </figure>
+
+                        <figure xml:id="MD5_GongDejie_Foto_rubbing.jpg" rend="center" n="figure">
+                            <head>Front side of <hi rend="bold">MD 5</hi> (left), provided by Gong
+                                Dejie; rubbing of the rear side of <hi rend="bold">MD 4</hi>
+                                (right), after <ref type="biblio" target="GongDejie2016a">488, fig.
+                                    19</ref>
+                            </head>
+                            <head xml:lang="zh">明道寺<hi rend="bold">5</hi>號碑陽（左）；照片由宫德杰提供。明道寺<hi rend="bold">4</hi>號碑陰拓本（右）；采自宫德杰<ref type="biblio" target="GongDejie2016a">第489頁，圖21</ref>
+                            </head>
+                            <graphic url="MD5_GongDejie_Foto_rubbing.jpg"/>
+                        </figure>
+
+                        <figure xml:id="MD_6_Foto_rubbing.jpg" rend="center" n="figure">
+                            <head>Front side of <hi rend="bold">MD 6</hi> (left), photograph taken
+                                in 2025; rubbing of the rear side of <hi rend="bold">MD 6</hi>
+                                (right), after <ref type="biblio" target="GongDejie2016a">489, fig.
+                                    22</ref>
+                            </head>
+                            <head xml:lang="zh">明道寺<hi rend="bold">6</hi>號碑陽（左）；2025年拍攝。明道寺<hi rend="bold">4</hi>號碑陰拓本（右）；采自宫德杰<ref type="biblio" target="GongDejie2016a">第489頁，圖22</ref>
+                            </head>
+                            <graphic url="MD_6_Foto_rubbing.jpg"/>
+                        </figure>
+
+                        <!-- <div rend="figure-block">
+                            <figure xml:id="MD2_SLF372_DSC3465.jpg" rend="left" n="figure">
+                                <head>Bodhisattva figure SLF 372 with inscriptions <hi rend="bold">MD 2</hi>;
+                                    photograph taken in 2007</head>
+                                <head xml:lang="zh">$$$TODO add ZH caption</head>
+                                <graphic url="MD2_SLF372_DSC3465.jpg"/>
+                            </figure>
+                            <figure xml:id="MD2_back_scu_lLJM_part_DSC3481.jpg" rend="left" n="figure">
+                                <head><hi rend="bold">MD 2</hi> (rear side); photograph taken in 2007</head>
+                                <head xml:lang="zh">$$$TODO add zh caption；2007年拍攝</head>
+                                <graphic url="MD2_back_scu_lLJM_part_DSC3481.jpg"/>
+                            </figure>
+                        </div>
+                        <div rend="figure-block">
+                            <figure xml:id="MD3_SLF106_DSC3404.jpg" rend="left" n="figure">
+                                <head>Bodhisattva figure SLF 106 with inscriptions <hi rend="bold">MD 3</hi>;
+                                    photograph taken in 2007</head>
+                                <head xml:lang="zh">$$$TODO Add zh caption；2007年拍攝</head>
+                                <graphic url="MD3_SLF106_DSC3404.jpg"/>
+                            </figure>
+                            <figure xml:id="MD3-2_Montage_scu_lLJM_part_DSC3426.jpg" rend="left" n="figure">
+                                <head><hi rend="bold">MD 3</hi> (rear side, reconstructed from photographs
+                                    taken in 2007)</head>
+                                <head xml:lang="zh">$$$TODO Add zh caption；2007年拍攝</head>
+                                <graphic url="MD3-2_Montage_scu_lLJM_part_DSC3426.jpg"/>
+                            </figure>
+                        </div> -->
+
+
+                        <!--<figure xml:id="MD_4_GongDejie2016A_fig19_hell_nachgezeichnet.tif" rend="left" n="figure">
+                            <head xml:lang="zh">明道寺<hi rend="bold">4</hi>號拓本。采自宫德杰<ref type="biblio" target="GongDejie2016a">第488頁，圖19</ref></head>
+                            <head>Rubbing of <hi rend="bold">MD 4</hi>; after 
+                <ref type="biblio" target="GongDejie2016a">488, fig. 19</ref></head>
+                            <graphic url="MD_4_GongDejie2016A_fig19_hell_nachgezeichnet.tif"/>
+                        </figure>-->
+
+                        <!--<figure xml:id="MD_5-1_5-2_rubbing_GongDejie2016A.jpg" rend="left" n="figure">
+                            <head xml:lang="zh">明道寺<hi rend="bold">5.1</hi>號和<hi rend="bold">5.2</hi>號拓本。采自宫德杰<ref type="biblio" target="GongDejie2016a">第489頁，圖21</ref></head>
+                            <head>Rubbing of <hi rend="bold">MD 5.1</hi> and <hi rend="bold">MD 5.2</hi>;
+                                after <ref type="biblio" target="GongDejie2016a">489, fig. 21</ref></head>
+                            <graphic url="MD_5-1_5-2_rubbing_GongDejie2016A.jpg"/>
+                        </figure>-->
+                        <!--<figure xml:id="MD_6_rubbing_GongDejie2016A.jpg" rend="left" n="figure">
+                            <head xml:lang="zh">明道寺<hi rend="bold">6</hi>號拓本。采自宫德杰<ref type="biblio" target="GongDejie2016a">第489頁，圖22</ref></head>
+                            <head>Rubbing of <hi rend="bold">MD 6</hi>; after <ref type="biblio" target="GongDejie2016a">489, fig. 22</ref></head>
+                            <graphic url="MD_6_rubbing_GongDejie2016A.jpg"/>
+                        </figure>-->
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div xml:lang="en">
+                <head>Steles with inscriptions from Mingdao Monastery in Linqu (sixth
+                    Century)</head>
+                <div rend="onecolumn">
+                    <head>Overview</head>
+                    <p>The texts from Mingdao Monastery <foreign xml:lang="zh">明道寺</foreign> are
+                        unique. They are not sutras or passages thereof, but merely names of sacred
+                        figures that are culled from sutras. These names are not found on steles,
+                        but on the backs or the sides of Buddhist sculptures. They belong to a large
+                        number of fragments that were excavated from a hoard in the crypt of the
+                        monastery. Among them, thirteen pieces have precise dates, ranging from the
+                        first year of the <hi rend="italic">zhengguang</hi>
+                        <foreign xml:lang="zh">正光</foreign> period in the Northern Wei dynasty (520)
+                        to the third year of the <hi rend="italic">daye</hi>
+                        <foreign xml:lang="zh">大業</foreign> period of the Sui dynasty
+                            (607).<note>Four more pieces carry cyclical dates, <ref type="biblio" target="ZhangZong2010">iii</ref>. The garments of the incised
+                            figures in <hi rend="bold">MD 3.2</hi> are said to show a Northern Qi
+                            style; see <ref type="biblio" target="GongDejie2016a">488</ref>.</note>
+                        None of the six items discussed here, however, carries a date. Based on the
+                        style of the sculptures on which these inscriptions were found, we have
+                        dated this group to the sixth century, placing it after the stele from Shifo
+                        Monastery in Juye <foreign xml:lang="zh">巨野縣石佛寺刻經碑</foreign> (<hi rend="bold">SF</hi>), dated 564. The six items are not arranged in an
+                        assumed chronological sequence, but according to significance. </p>
+                </div>
+
+                <div>
+                    <div rend="onecolumn">
+                        <head>The Hoard</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <p>Mingdao Monastery is located below the eastern slopes of Yi Mountain
+                                <foreign xml:lang="zh">沂山</foreign>, in Shangsiyuan Village <foreign xml:lang="zh">上寺院村</foreign>, Yishan Town <foreign xml:lang="zh">沂山鎮</foreign>, Linqu County <foreign xml:lang="zh">臨朐縣</foreign><!-- (fig. <ptr target="Mingdao_map.jpg"
+                            />) --> (fig. <ptr target="Mingdao_map_tianditu.jpg"/>). The precinct originally
+                            covered an area of 170 × 130 meters. An inscription records a splendid
+                            celebration held on “the fifth day of the ninth, an intercalary month in
+                            the first year of the <hi rend="italic">jingde</hi> era, a <hi rend="italic">jiawu</hi> [sic!] year, of the great Song dynasty”
+                                <foreign xml:lang="zh">大宋景德元年歲次甲午閏九月五日</foreign> (October 21, 1004).
+                            This celebration was attended by a huge crowd, including eminent monks
+                            and high officials who in their carriages had arrived from far-away
+                            places. The occasion was the lowering of Buddhist icons into a crypt
+                                <foreign xml:lang="zh">地宫</foreign> under a relic pagoda <foreign xml:lang="zh">舍利塔</foreign> in the monastery, an action which had
+                            been instigated by two itinerant monks. The event was recorded in the
+                                <hi rend="italic">Wall Inscription of the Newly Constructed Relic
+                                Pagoda of the Mingdao Monastery in Yi Mountain</hi>
+                            <foreign xml:lang="zh">沂山明道寺新創舍利塔壁記</foreign>, a text composed by the
+                            military commissioner <foreign xml:lang="zh">節度使</foreign> Zheng
+                            Guichang <foreign xml:lang="zh">鄭歸昌</foreign> from neighboring Qing­zhou
+                                <foreign xml:lang="zh">青州</foreign>. He relates that more than three
+                            hundred sculptures were destroyed at the end of the Tang dynasty,
+                            probably referring to the persecution of the <hi rend="italic">huichang</hi>
+                            <foreign xml:lang="zh">會昌</foreign> era (841–845), and had since been
+                            left lying in the open.<note>A rubbing of the inscription and a
+                                transcription of the text in <ref type="biblio" target="SunBoGongDejie2002">82–83</ref> ($$$ also rubbing?), and
+                                    <ref type="biblio" target="GongDejie2016">320–321</ref>.</note>
+                            Depositing the figures under a newly erected pagoda in the eleventh
+                            century was was thus both an act of religious piety and a necessary step
+                            for safekeeping. Beginning in the Ming dynasty, the <hi rend="italic">Wall Inscription</hi> text was recorded in local gazetteers.</p>
+                        <p>The three meter high crypt under the relic pagoda was briefly opened in
+                            1965 in the period of the Cultural Revolution, but was immediately
+                            closed again after some pieces had been taken out and used as building
+                                    material.<note>
+                                <ref type="biblio" target="GongDejie2016">281</ref>; drawing and photograph of the crypt, 282.</note> A
+                            systematic excavation in 1984 yielded more than 1400
+                                    fragments.<note>
+                                <ref type="biblio" target="GongDejie2016a">480</ref>. According to another counting there were more than
+                                600 fragments of Buddha statues, see <ref type="biblio" target="GongDejie2016">283</ref>. For good color photographs see
+                                the catalog <ref type="biblio" target="Linqu_fojiao2010"/>.</note>
+                        </p>
+                        <figure xml:id="MD_1_2025.jpg" rend="left" n="figure">
+                            <head>Fragmented stele <hi rend="bold">MD 1</hi>; photograph taken in
+                                2025</head>
+                            <head xml:lang="zh">明道寺<hi rend="bold">1</hi>號殘片。2025年拍攝</head>
+                            <graphic url="MD_1_2025.jpg"/>
+                        </figure>
+                        <figure xml:id="MD_1_Ergaenzung_1_spaltenbreit.tif" rend="float-top">
+                            <head>Position of <hi rend="bold">MD 1</hi> on the stele; photograph
+                                taken in 2007 with graphic reconstruction by
+                                BG<!-- Brigitte Gräf-->
+                            </head>
+                            <head xml:lang="zh">明道寺<hi rend="bold">1</hi>號殘片在原碑中的位置。葛碧奇根據2007年拍攝的照片繪制復原示意圖</head>
+                            <graphic url="MD_1_Ergaenzung_1_spaltenbreit.tif"/>
+                        </figure>
+
+                        <p>Almost two dozen hoards with Buddhist figures have been found in Shandong
+                            in recent decades.<note>List in <ref type="biblio" target="ZhangZong2001">65–66</ref>.</note> The most spectacular
+                            of these was the hoard in Longxing Monastery <foreign xml:lang="zh">隆興寺</foreign>, Qing­zhou <foreign xml:lang="zh">青州</foreign>, which
+                            is believed to have been interred about a century after the Linqu hoard,
+                            in the first half of the twelfth century.<note>The literature on this
+                                find is copious. See e.g. <ref type="biblio" target="Nickel2001"/>.</note> Stylistically, the figures in Linqu are comparable to
+                            those from Qing­zhou, particularly in their affinity to Indian models,
+                            but the Linqu pieces stand out because of their many dates, their
+                            mineralogical variety, and their wide-ranging iconography as testified
+                            in their inscriptions.<note>The Mingdao Monastery sculptures are
+                                compared with the Qing­zhou sculptures in <ref type="biblio" target="Linqu_fojiao2010">17–23</ref>.</note>
+                        </p>
+                    </div>
+                    <div rend="figure-block-aligned">
+                        <figure rend="left" n="figure" xml:id="MD2_rubbing_2006.tif">
+                            <head xml:lang="zh">明道寺<hi rend="bold">2</hi>號。2006年拍攝</head>
+                            <head>
+                                <hi rend="bold">Stele <hi rend="bold">MD 2</hi>; photograph taken in
+                                    2006</hi>
+                            </head>
+                            <graphic url="MD2_rubbing_2006.tif"/>
+                        </figure>
+                        <!-- <figure rend="left" n="figure" xml:id="MD_2-1_2-2.jpg">
+                            <head xml:lang="zh">zh caption (<ref type="biblio"
+                                    target="GongDejie2016a">第487頁；圖15</ref>)</head>
+                            <head>Transcription of <hi rend="bold">MD 2.1</hi> and line drawing of
+                                    <hi rend="bold">MD 2.2</hi>, after <ref type="biblio"
+                                    target="GongDejie2016a">487, fig. 15</ref></head>
+                            <graphic url="MD_2-1_2-2.jpg"/>
+                        </figure> -->
+                        <figure rend="float-top" n="figure" xml:id="MD_2_2025_schraegansicht.jpg">
+                            <head xml:lang="zh">明道寺<hi rend="bold">2</hi>號。2025年拍攝</head>
+                            <head>Stele <hi rend="bold">MD 2</hi>; photograph taken in 2025</head>
+                            <graphic url="MD_2_2025_schraegansicht.jpg"/>
+                        </figure>
+                    </div>
+                </div>
+
+
+                <div>
+                    <div rend="onecolumn">
+                        <head>The Inscriptions</head>
+                    </div>
+                    <!--<div rend="twocolumn">
+                        <p>Next to many of the engraved names of the sacred figures, the figures
+                            themselves are represented in line drawings. Comparable are sculptures,
+                            whose surfaces are covered by small figures and scenes, either in relief
+                            or painted. Painted examples from the Tang dynasty are known from a cave
+                            temple in Xinjiang.<note>Make note $$$</note> A famous Sui dynasty
+                            statue covered with copious scenes in relief is kept in the Freer
+                            Gallery of Art, Washington, D.C.<note>The pioneering study of this piece
+                                is <ref type="biblio" target="Howard1986"/>. Cf. now: Body of
+                                Devotion: The Cosmic Buddha in 3D:
+                                https://www.youtube.com/watchv=Not_NHLwWTA0 (accessed
+                                15.05.2022).</note> Several of the sculptures from Qing­zhou contain
+                            figures and scenes, both in relief and painted in gorgeous colors.
+                            Generally speaking, one might see in this combination the
+                            transcendental, timeless and omnipresent Buddha nature.</p>
+                    </div>-->
+
+                    <div rend="figure-block-aligned-float-top">
+                        <figure xml:id="MD3_2025.jpg" rend="left" n="figure">
+                            <head>Stele <hi rend="bold">MD 3</hi>; photograph taken in 2025</head>
+                            <head xml:lang="zh">明道寺3號，2025年拍攝</head>
+                            <graphic url="MD3_2025.jpg"/>
+                        </figure>
+                        <figure rend="left" n="figure" xml:id="MD3_rubbing_2006.tif">
+                            <head xml:lang="zh">明道寺3號</head>
+                            <head>
+                                <hi rend="bold">MD 3</hi>
+                            </head>
+                            <graphic url="MD3_rubbing_2006.tif"/>
+                        </figure>
+                        <!-- <figure rend="left" n="figure" xml:id="MD_3-1_3-2.jpg">
+                                <head xml:lang="zh">zh caption (<ref type="biblio"
+                                        target="GongDejie2016a">第488頁；圖18</ref>)</head>
+                                <head><hi rend="bold">MD 3.1</hi> and <hi rend="bold">MD 3.2</hi>,
+                                    transcription and line drawing after <ref type="biblio"
+                                        target="GongDejie2016a">488, fig. 18</ref></head>
+                                <graphic url="MD_3-1_3-2.jpg"/>
+                            </figure> -->
+                    </div>
+
+                    <div>
+                        <p>
+                            <hi rend="bold">MD 1</hi> (fig. <ptr target="MD_1_2025.jpg"/> and fig.
+                                <ptr target="MD1_2007_and_2025.jpg"/>): In a polished area on the
+                            back of a fragmented Buddha figure (SLF 379; 54.5 × 21 cm), three
+                            columns are engraved with the names of one Buddha, the Buddha Brilliance
+                            of the Sun, Moon and Lamps (<foreign xml:lang="sa">
+                                Candrasūryapradīpabuddha</foreign>, Ri yue deng ming Fo <foreign xml:lang="zh">日月燈眀佛</foreign>),<note xml:id="RiyuedengmingFo_EN">The
+                                Sanskrit term <hi rend="italic">
+                                    <foreign xml:lang="sa">pradīpa</foreign>
+                                </hi> could be translated both “lamp” and
+                                “brilliance”. Accordingly, the Buddha name would be “the Buddha who
+                                is the Light of the Moon and Sun” or “the Buddha of Lunar and Solar
+                                Light.” The term was doubly translated into Chinese so that a
+                                character/semantic unit was added in the Buddha name. We thank
+                                Martin Bemmann and Bruno Shirley for this elucidiation.</note> and
+                            two Bodhisattvas, Maitreya and the Bodhisattva Womb of Merits (<foreign xml:lang="sa">Śrīgarbha</foreign>, Dezang pusa <foreign xml:lang="zh">德藏菩薩</foreign>).<note xml:id="DezangPusa_EN">Again,
+                                the Chinese name is not a literal translation of <foreign xml:lang="sa"><!--Kṣiti-->Śrīgarbha</foreign>, which does not
+                                explicitly mention “merits” <foreign xml:lang="sa">puṇya</foreign>.<!-- Bruno Shirley explained that Sanskrit name should be “Auspicious Womb” or even “Sacred Womb.”-->
+                            </note>
+                        </p>
+                        <p>The <hi rend="italic">Lotus Sutra</hi> begins with a miracle scene
+                            performed by the <foreign xml:lang="sa">Śākyamuni</foreign> Buddha: Having entered into a great
+                            absorption, an immense radiance emits from his urna (<foreign xml:lang="sa">
+                                <hi rend="italic">ūrṇā</hi>
+                            </foreign>, <hi rend="italic">baihao</hi>
+                            <foreign xml:lang="zh">白毫</foreign>), the auspicious mark on his
+                            forehead. This enables the audience in the large assembly to see the
+                            entire eighteen thousand worlds to the east from their lowest hells up
+                            to the highest heavens. The Bodhisattva Maitreya wonders why the Buddha
+                            performs this miracle and asks the Bodhisattva <foreign xml:lang="sa">Mañjuśrī</foreign>, who thereupon
+                            recalls a parallel scene in the remote past, when the Buddha Brilliance
+                            of the Sun, Moon and Lamps performed the same miracle to expound the <hi rend="italic">Lotus Sutra</hi>. At the same time, the Buddha
+                            Brilliance of the Sun, Moon, and Lamps prophecies (<hi rend="italic">shouji</hi>
+                            <foreign xml:lang="zh">授記</foreign>) that the Bodhisattva Womb of Merits
+                            will become a Buddha. The Bodhisattva <foreign xml:lang="sa">Mañjuśri</foreign> then tells Maitreya who
+                            each of them were in the time of the Buddha Brilliance of the Sun, Moon,
+                            and Lamps—two bodhisattvas respectively called Varaprabha and
+                            <foreign xml:lang="sa">Yaśaskāma</foreign>—and that, despite Maitreya’s flaws, he will become the next
+                            Buddha.</p>
+                        <p>Temporal connections are a central theme of this chapter of the <hi rend="italic">Lotus Sutra</hi>. The Buddha Brilliance of the Sun,
+                            Moon and Lamps was the last of twenty thousand Buddhas with the same
+                            name. As he taught the <hi rend="italic">Lotus Sutra</hi> without
+                            interruption for sixty minor eons (<hi rend="italic">xiao jie</hi>
+                            <foreign xml:lang="zh">小劫</foreign>), which means during the growth and
+                            decay of sixty universes, an assembly of twenty billion Bodhisattvas
+                            listened to him without interruption with the same concentration.</p>
+                        <p>While the immeasurable times of the Buddhist past are evoked here, the
+                            names of two of these Bodhisattvas point to the future: Bodhisattva
+                            Maitreya and Bodhisattva Womb of Merits will both be Buddhas in an
+                            unknown time still to come. Thus, right at the beginning the <hi rend="italic">Lotus Sutra</hi> opens up horizons beyond human
+                            imagination. By alluding to them, the inscription of <hi rend="bold">MD
+                                1</hi> makes it clear that this sculpture is one point connecting
+                            the past and future in a time sequence of unfathomable dimensions.</p>
+
+                        <p>
+                            <hi rend="bold">MD 2</hi> and <hi rend="bold">MD 3</hi>: Iconographically
+                            most complete are the engravings on two fragmented bodhisattva
+                            sculptures (SLF 372 and SLF 106, fig. <ptr target="MD_2-MD_3_Tafel.tif"/>) from a triad that originally flanked a now lost central Buddha
+                            figure (fig. <ptr target="MD_2-MD_3.jpg"/>). Here we find names from two
+                            distinct groups of listeners to two of the Buddha’s
+                                sermons.<note>Pointed out in <ref type="biblio" target="ZhangZong2003a">6</ref>, and <ref type="biblio" target="GongDejie2016a">486–488</ref>.</note>
+                        </p>
+                        <p>
+                            <hi rend="bold">MD 2.1</hi>: On the bodhisattva figure without a head on
+                            the Buddha’s right (SLF 372; 84 × 38.5
+                            cm<!-- ; <ref type="biblio" target="GongDejie2016a"
+                                >486, fig. 13</ref> -->) two columns are
+                            engraved on its narrow left side with the names of three disciples of
+                            the Buddha (fig. <ptr target="MD2_rubbing_2006.tif"/> and fig. <ptr target="MD_2_2025_schraegansicht.jpg"/>).<note>Description in <ref type="biblio" target="GongDejie2016a">486</ref>.</note> They
+                            belong to members of the audience at the assembly who are named in the
+                            opening chapter of the <hi rend="italic">Lotus Sutra</hi>.</p>
+                        <!-- <figure rend="left" n="figure" xml:id="MD_2-1_2025.jpg">
+                            <head xml:lang="zh">zh caption</head>
+                            <head><hi rend="bold">MD 2.1</hi>; photograph taken in 2025</head>
+                            <graphic url="MD_2-1_2025.jpg"/>
+                        </figure> -->
+                        <p>
+                            <hi rend="bold">MD 2.2</hi>: To the left of these characters on the back
+                            of the sculpture, line drawings of three superimposed rows of figures
+                            are engraved: five donors below; four monks in the middle; and more
+                            figures, probably also monks, above. They are not identifiable by
+                            inscriptions (fig. <ptr target="MD1_front-and-rear-side_weisser-Rand.tif"/> and fig. <ptr target="MD2_rubbing_2006.tif"/>).</p>
+
+
+                        <p>
+                            <hi rend="bold">MD 3.1</hi>: Visible in two relatively well-preserved
+                            columns on the narrow right side of the bodhisattva figure on the
+                            Buddha’s left (SLF 106; 86.5 × 32.5
+                            cm<!--; <ref type="biblio" target="GongDejie2016a">486, fig. 16</ref>-->)
+                            ) are the names of six of the ten Dharma Princes (Fa wangzi <foreign xml:lang="zh">法王子</foreign>; fig. <ptr target="MD3_2025.jpg"/> and
+                            fig. <ptr target="MD3_rubbing_2006.tif"/>).<note>Detailed description in
+                                    <ref type="biblio" target="GongDejie2016a">490</ref>.</note> The
+                            names of the remaining Dharma Princes are not preserved; only the three
+                            characters reading “Fawang zi” can be seen. Dharma Princes are
+                            Bodhisattvas attached to the Buddha, in a play on his epithet “the
+                            Dharma King” (Fawang <foreign xml:lang="zh">法王</foreign>). The group of
+                            the ten Dharma Princes are listed in the <hi rend="italic">Chapter on
+                                the Prophecy [of Becoming a Buddha]</hi> (<hi rend="italic">Shouji
+                                fen</hi> 授記分) in the <hi rend="italic">Great Vaipulya <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra (*<foreign xml:lang="sa">Mahāvaipulya-dhāraṇī-sūtra</foreign>
+                            </hi>; <hi rend="italic">Da
+                                fangdeng tuoluoni jing</hi>
+                            <foreign xml:lang="zh">大方等陀羅尼經</foreign>).<note><!-- or: *<hi rend="italic"><foreign xml:lang="sa">Pratyutpannabuddhasammukhāvasthitasamādhi-sūtra</foreign></hi>. -->The
+                                names of the ten princes are: <foreign xml:lang="zh">文殊師利法王子、虛空藏法王子、觀世音法王子、毗沙門法王子、虛空法王子、破暗法王子、普聞法王子、妙形法王子、大空法王子、真行法王子。</foreign>
+                                T#1339, 21: 650b10–13. This grouping is different from the sixteen
+                                Dharma Princes mentioned in the <hi rend="italic">Chapter of the
+                                    Parable on the Phantom City</hi> (<hi rend="italic">Huacheng yu
+                                    pin</hi>
+                                <foreign xml:lang="zh">化城喻品</foreign>) of the the Lotus Sutra. <ref type="biblio" target="ZhangZong2018a"/> is an informative and
+                                solid study of the iconography of the latter grouping of Dharma
+                                Princes in Shanxi, Hebei, Shandong, and Henan from the Northern Wei
+                                to the Sui dynasties.</note> The sutra ascribes to them the power to
+                            gain peace and avoid disasters:</p>
+                        <quote>[Monks] should chant the names of these Bodhisattva-<foreign xml:lang="sa">Mahāsattvas</foreign>.
+                            These Bodhisattva-<foreign xml:lang="sa">Mahāsattvas</foreign> should chant their names. These Princes
+                            will surely go to the place of the person [who chants their names] to
+                            protect him, so that this person and others will be at peace and free
+                            from all kinds of suffering. If monks encounter any difficulties, they
+                            should chant these names of the Princes. <foreign xml:lang="zh">如是菩薩摩訶薩，應念其名。如是諸王必往其所擁護是人，令此人等身得安樂無諸苦惱。是諸比丘若值諸難，應如是念諸王名字。</foreign>
+                            <note>The
+                                full sutra first lists the names of the ten Dharma Princes before
+                                the quoted passage. T#1339, 21:
+                                650b9-16.<!--《大方等陀羅尼經》卷2：「復應稱言南無釋迦牟尼佛、南無文殊師利法王子、虛空藏法王子、觀世音法王子、毘沙門法王子、虛空法王子、破闇法王子、普聞法王子、妙形法王子、大空法王子、真如法王子。如是菩薩摩訶薩，應念其名。如是諸王必往其所擁護是人，令此人等身得安樂無諸苦惱。是諸比丘若值諸難，應如是念諸王名字。」(CBETA 2025.R2, T21, no. 1339, p. 650b9-16)[10] 王【大】，法王【宋】【元】【明】　-->
+                            </note>
+                        </quote>
+
+                        <p>
+                            <hi rend="bold">MD 3.2</hi>: To the right of <hi rend="bold">MD 3.1</hi>,
+                            on the back of the sculpture, line drawings of three superimposed rows
+                            of figures are engraved (fig. <ptr target="MD_2-MD_3_Tafel.tif"/> and
+                            fig. <ptr target="MD3_rubbing_2006.tif"/>). To the left of the four
+                            figures in the middle row the names of four disciples of <foreign xml:lang="sa">Śākyamuni</foreign> are still recognizable. They also
+                            appear in the preface to the <hi rend="italic">Lotus Sutra</hi>.</p>
+                    </div>
+
+                    <div>
+                        <p>
+                            <hi rend="bold">MD 4</hi>: Carved on the back of a fragmented Buddha
+                            sculpture (40–42 × 30 cm) are the names of two bodhisattvas and four
+                            disciples of the Buddha, plus three horizontal rows of figures in
+                            outline drawing. A Buddha figure sits in the upper row. In the middle
+                            row, three bodhisattva figures are visible, but only two names: <foreign xml:lang="sa">Avalokiteśvara</foreign>
+                            <foreign xml:lang="zh">觀世音菩薩</foreign> and <foreign xml:lang="sa">Mahāsthāmaprāpta</foreign>
+                            <foreign xml:lang="zh">大勢至菩薩</foreign>, the two main attendants of the
+                            Buddha <foreign xml:lang="sa">Amitābha</foreign>
+                            <foreign xml:lang="zh">阿彌陀佛</foreign>, the Buddha of the Western
+                            Paradise. They are recorded in a large number of sutras. Four names and
+                            images of disciples were carved in the bottom row.<note>Detailed
+                                description in <ref type="biblio" target="GongDejie2016a">488</ref>.</note> Among these names, only <foreign xml:lang="sa">Mahākāśyapa</foreign>
+                            <foreign xml:lang="zh">迦葉</foreign> is known to us. The others are
+                            likely contemporary monks donating the stele. <!--Their names appear in
+                            the <hi rend="italic">Commentary on the Sutra of <foreign xml:lang="sa">Mañjuśrī's</foreign> Questions on Enlightenment</hi> (<hi rend="italic"><foreign xml:lang="sa">Gayā­śīr­ṣa­sūtra­ṭīka</foreign></hi>, <hi rend="italic">Wenshushili wen puti jinglun</hi>
+                            <foreign xml:lang="zh">文殊師利菩薩問菩提經論</foreign>).-->
+                        </p>
+                        <figure xml:id="MD_2-MD_3.jpg" rend="float-top" n="figure">
+                            <head>Two fragmented Bodhisattva figures with inscriptions <hi rend="bold">MD 2</hi> and <hi rend="bold">MD 3</hi>, central
+                                figure missing; photographs taken in 2007</head>
+                            <head xml:lang="zh">兩尊殘損菩薩造像及明道寺2號和明道寺3號，主尊軼失，2007年拍攝</head>
+                            <graphic url="MD_2-MD_3.jpg"/>
+                        </figure>
+                        <p>
+                            <hi rend="bold">MD 5</hi> are engravings on a fragmented sculpture.</p>
+                        <p>
+                            <hi rend="bold">MD 5.1</hi>: Two columns on the narrow side of a stele
+                            (left part of fig. <ptr target="MD5_GongDejie_Foto_rubbing.jpg"/>)
+                            record what seem to be the names of the Dharma Princes whose shapes are
+                            sculptured on the front of the stele. The inscription preserves part of
+                            the name of the Dharma Prince of the Wonderful Shape <foreign xml:lang="zh">妙形</foreign>
+                            <note>
+                                <ref type="biblio" target="GongDejie2016a">489</ref> reads miao
+                                kai <foreign xml:lang="zh">妙開</foreign>.</note> and the complete
+                            name of the Dharma Prince, Prince of Compassion <foreign xml:lang="zh">慈王法王子</foreign>. The former is one of the ten Dharma Princes who
+                            have been given power to gain peace and avoid disasters, as recorded in
+                            the <hi rend="italic">Great Vaipulya <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra</hi>, mentioned above in <hi rend="bold">MD 3.1</hi>. The latter is the second Dharma Prince in
+                            the assembly in the opening chapter of the Lotus Sutra.</p>
+
+                        <p>
+                            <hi rend="bold">MD 5.2</hi>: is the name of <foreign xml:lang="sa">Śākyamuni</foreign>
+                            <foreign xml:lang="zh">釋迦牟</foreign>[<foreign xml:lang="zh">尼</foreign>] accompanying an image of him in line drawing. Seen togather
+                            with <hi rend="bold">MD 5.1</hi>, the stele presents scenes described in
+                            the early <foreign xml:lang="sa">Dhāraṇī</foreign> sutra.</p>
+                        <p>
+                            <hi rend="bold">MD 6</hi> (fig. <ptr target="MD_6_Foto_rubbing.jpg"/>):
+                            is found on the back of a fragmented Bodhisattva statue (70 × 40 cm),
+                            which was originally the left attendant in a triad. Engraved are two
+                            sitting figures in monk’s robe with halos, seen from the side. The four
+                            character inscription to their left does not identify them, but rather a
+                            Great Vajra Carrier (Jingang dashi <foreign xml:lang="zh">金剛大士</foreign>). He is Vajrasattva, the guardian of the Dharma.</p>
+                        <p>The term Jingang dashi appears only in two sutras translated by Shihu
+                                <foreign xml:lang="zh">施護</foreign> (*<foreign xml:lang="sa">Dānapāla</foreign>, ca. 950–1018) in
+                                980.<note><!--佛説一切如來金剛三業最上祕密大教王經 -->T#0885, 18: 479a10; 480a8;
+                                488b14; 488b23; 495c9–10; 496a22; 503a25; 505c25.
+                                <!--佛説無二平等最上瑜伽大教王經--> T#0887, 18: 519a17.</note> A Great Vajra
+                            Carrier is mentioned, however, in the <hi rend="italic">Vow Taken by the
+                                Great Meditation Master [Hui]si of the Sacred Peak of the South</hi>
+                            <foreign xml:lang="zh">南嶽思大禪師立誓願文</foreign> allegedly composed by Huisi
+                                <foreign xml:lang="zh">慧思</foreign> (515–577) in 558.<note>T#0885,
+                                46: 792a21.<!--《南岳思大禪師立誓願文》T#1933，46：787b6－14。-->
+                            </note> While the
+                            authenticity of this text has been questioned, <note>On the basis of
+                                some technical terms, Chen Yinque <foreign xml:lang="zh">陳寅恪</foreign> advocates for its authenticity. <ref type="biblio" target="ChenYinque1932"/>. By contrast, Yamano
+                                    <foreign xml:lang="ja">Toshirō</foreign>
+                                <foreign xml:lang="zh">山野俊郎</foreign> argues that comparison with
+                                other biographical materials on Huisi shows that the biographical
+                                part of the text is a later addition, while the section about the
+                                Decline of the Dharma (Mofa <foreign xml:lang="zh">末法</foreign> )
+                                does stem from Huisi himself. <ref type="biblio" target="Yamano1993"> especially 39</ref>.
+                                <!--此願文的年代頗有争議。陳寅恪根據文中措辭，認爲確是慧思所作。陳寅恪<ref type="biblio" target="ChenYinque1932"/>。而山野俊郎認爲，此願文的“末法”相關内容確實出自慧思之手，但據其他慧思傳記，文中與其生平相關部分爲後人補入。山野俊郎<ref type="biblio" target="Yamano1993">尤其是第39頁</ref>。
+                        -->
+                            </note>
+                            <hi rend="bold">MD 6</hi>, however, can safely be dated to the sixth
+                            century based on the style of the sculpture on the front of the stele
+                            (fig. <ptr target="MD6_GongDejie_bearb.jpg"/>). This is evidence that
+                            the term Great Vajra Carrier was already used by that time. </p>
+                        <p>All inscriptions <hi rend="bold">MD 1</hi> to <hi rend="bold">MD 6</hi>
+                            name figures that listen to the sermons of the Buddha. Each stele thus
+                            represents a dharma assembly (fahui <foreign xml:lang="zh">法會</foreign>)
+                            with the Buddha preaching. This iconography was first identified by
+                            Zhang Zong<note>
+                                <ref type="biblio" target="ZhangZong2003a">6</ref>.</note> and was confirmed by Kuramoto <foreign xml:lang="ja">Shōtoku</foreign>.<note>
+                                <ref type="biblio" target="Kuramoto2008c">78</ref>, and <ref type="biblio" target="Kuramoto2016">297</ref>.</note> In some cases only names
+                            are engraved (e.g. <hi rend="bold">MD 3.1</hi>); in other cases, figures
+                            in line drawings are intertwined with the names identifying them (e.g.
+                                <hi rend="bold">MD 3.2</hi>). Yet because of the fragmentary nature
+                            of the examples, a rule cannot be established. </p>
+                        <p>The iconography of the dharma assembly differs from the much more common
+                            iconography of the dharma sphere (fajie <foreign xml:lang="zh">法界</foreign>, <foreign xml:lang="sa">dharmadhātu</foreign>).<note>See the collection of essays on
+                                    <foreign xml:lang="sa">dharmadhātu</foreign>
+                                <ref type="biblio" target="FujiiJun2025"/>, and the special study on
+                                monistic descriptions of <foreign xml:lang="sa">dharmadhātu</foreign> and instantaneous insight in mahāyāna
+                                sutras, <ref type="biblio" target="FujiiJun2025a"/>.</note> In the
+                            dharma sphere iconography (Fajie renzhong xiang <foreign xml:lang="zh">法界人中像</foreign>), holy figures and small scenes are applied
+                            directly on the body of the Buddha figure, presenting the
+                            transcendental, timeless and omnipresent Buddha nature.<note>The
+                                iconography is illustrated and discussed in <ref type="biblio" target="ZhangZong2023"/>.</note> A famous Sui dynasty statue
+                            covered with copious scenes in relief is kept in the Freer Gallery of
+                            Art, Washington, D.C.,<note>The pioneering study of this piece is <ref type="biblio" target="Howard1986"/>. Cf. now: Body of Devotion:
+                                The Cosmic Buddha in 3D: https://www.youtube.com/watchv=Not_NHLwWTA0
+                                (accessed 15.05.2022).</note> and on several of the sculptures from
+                            Qingzhou one sees figures and scenes, both in relief and painted in
+                            gorgeous colors. A sculpture with the dharma sphere iconography was even
+                            excavated in the hoard of the crypt of the Mingdao Monastery.<note>
+                                <ref type="biblio" target="ZhangZong2023">$$$134-135</ref>.</note>
+                        </p>
+                    </div>
+                </div>
+
+                <div>
+                    <div rend="onecolumn">
+                        <head>The Texts</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <!--<p>The engraved names of the Buddhas, bodhisattvas, or disciples appear in
+                            four texts. The names in <hi rend="bold">MD 1</hi>, <hi rend="bold">MD
+                                2</hi>, <hi rend="bold">MD 3.2</hi>, and <hi rend="bold">MD 5.2</hi>
+                            are taken from the <hi rend="italic">Lotus <foreign xml:lang="sa">Sūtra</foreign></hi> (<hi rend="italic">Miaofa lianhua
+                                jing</hi>
+                            <foreign xml:lang="zh">妙法蓮華經</foreign>). The names in <hi rend="bold">MD
+                                3.1</hi> and <hi rend="bold">MD 5.1</hi> are taken from the <hi rend="italic">Great Vaipulya <foreign xml:lang="sa">Dhāraṇī</foreign>
+                            Sutra</hi><!-\- (*<foreign xml:lang="sa">Mahāvaipulya-dhāraṇī-sūtra</foreign></hi>; <hi rend="italic">Da
+                                fangdeng tuoluoni jing</hi>
+                            <foreign xml:lang="zh">大方等陀羅尼經</foreign>)-\->.
+                            A Great Vajra Carrying Guardian (<hi rend="bold">MD 6</hi>) appears in
+                            the <hi rend="italic">Vow Taken by the Great Meditation Master [Hui]si
+                                of the Sacred Peak of the South</hi>
+                            <foreign xml:lang="zh">南嶽思大禪師立誓願文</foreign> attributed to Huisi <foreign xml:lang="zh">慧思</foreign> (515–577) in 558.</p>-->
+                        <p>The engraved names of the Buddhas, bodhisattvas, or disciples appear
+                            mainly in two sutras. The names in <hi rend="bold">MD 1</hi>, <hi rend="bold">MD 2</hi>, <hi rend="bold">MD 3.2</hi>, and <hi rend="bold">MD 5.2</hi> are taken from the <hi rend="italic">Lotus
+                                Sutra</hi>, the names in <hi rend="bold">MD 3.1</hi> and <hi rend="bold">MD 5.1</hi> are taken from the <hi rend="italic">Great
+                                Vaipulya <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra</hi>. Both
+                            sutras were important texts in the sixth century , but the quotations
+                            from them on the <hi rend="bold">MD</hi> sculptures are unique. Equally
+                            unique, but in a different way, is the term Great Vajra Carrier on <hi rend="bold">MD 6</hi>. </p>
+                        <p>Kuramoto <foreign xml:lang="ja">Shōtoku</foreign> noted a popularity of
+                            the <hi rend="italic">Great Vaipulya <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra</hi> and its “Repentance Ritual of <hi rend="italic">Vaipulya</hi>" in the sixth century. The description
+                            of the Repentence Ritual in the <foreign xml:lang="sa">Dhāraṇī</foreign>
+                            Sutra proper gives precise instruction on how to perform the ritual:</p>
+                        <quote>If one wishes to practice [this liturgy], one must observe an
+                            extended fast for seven days. [Each] day, one must bathe at the three
+                            appointed times, wear pure and clean garments, enshrine an image of the
+                            Buddha and construct a canopy of five colors. [One must] recite these
+                            verses [the <foreign xml:lang="sa">Dhāraṇī</foreign> above] one hundred
+                            and twenty times and circumambulate [the image of the Buddha] one
+                            hundred and twenty times. Having performed this, one should step back to
+                            sit and contemplate. Upon concluding the contemplation, one must recite
+                            these verses again. One is to proceed in this manner for seven days.
+                                <foreign xml:lang="zh">若欲行時，七日長齋，日三時洗浴，著净潔衣，座佛形像，作五色蓋，誦此章句百二十遍，遶百二十匝。如是作已，却坐思惟。思惟訖已，復更誦此章句。如是七日。</foreign>
+                            <note>T#1339,
+                                21: 645b26–c1. We thank Chenyi Wang <foreign xml:lang="zh">王琛懿</foreign>for the translation of this
+                            passage.</note>
+                        </quote>
+                        <p>Probably, steles <hi rend="bold">MD 3.1</hi> and <hi rend="bold">MD
+                                5.1</hi> with a central Buddha icon and names taken from the <hi rend="italic">Great Vaipulya <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra</hi> were fabricated to be
+                            “enshrine[d]” in a ritual space and as objects to be “contemplated” on
+                            in such a repentance ritual.</p>
+
+                        <ab>
+                            <abbr>LL/TSL</abbr>
+                        </ab>
+                        <div rend="figure-block-aligned-float-top">
+                            <figure rend="left" n="figure" xml:id="MD_4_2025_schraegansicht.jpg">
+                                <head xml:lang="zh">明道寺<hi rend="bold">4</hi>號碑身。2025拍攝</head>
+                                <head>Stele <hi rend="bold">MD 4</hi>; photograph taken in
+                                    2025</head>
+                                <graphic url="MD_4_2025_schraegansicht.jpg"/>
+                            </figure>
+                            <figure rend="left" n="figure" xml:id="MD6_GongDejie_bearb.jpg">
+                                <head xml:lang="zh">明道寺<hi rend="bold">6</hi>號碑陽。照片由宫德杰先生提供</head>
+                                <head>The front side of Stele <hi rend="bold">MD 6</hi>; photograph
+                                    provided by Gong Dejie</head>
+                                <graphic url="MD6_GongDejie_bearb.jpg"/>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

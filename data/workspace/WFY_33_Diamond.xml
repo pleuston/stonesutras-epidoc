@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="WFY_33_Diamond">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">WFY_33_Diamond</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>WFY_33（摩崖原石）</repository>
+                        <idno type="inventory">WFY_33_Diamond</idno>
+                        <idno type="EDEp">WFY_33_Diamond</idno>
+                        <idno type="jinshi">sutra-000366</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>WFY_33_Diamond</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-groveoftherecliningbuddha"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="">rubbing</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:WFY_33_Diamond"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《金剛般若波羅蜜經》 33號窟<foreign xml:lang="en">f</foreign> 壁 <foreign xml:lang="en">Cave 33, wall f</foreign>
+<lb n="7"/>
+<lb n="T08n0235_0748c17"/>金剛<g>般</g>［<supplied reason="lost">若波羅蜜經</supplied>］此處所刻為鳩摩羅什譯本，未見譯者名。46號窟<foreign xml:lang="en">f</foreign>壁和71號窟<foreign xml:lang="en">d</foreign>壁《金剛般若波羅蜜經》同此。以下錄文根據石窟壁上刻經轉錄，並以《大正藏》本《金剛般若波羅蜜經》（T#235, 8: 748c16－752c7）對勘補充。文字存異之處，腳註出校。關於字形與補充文字的處理，詳見本卷卷首“凡例”。  
+<lb n="T08n0235_0748c20"/>如<supplied reason="lost">是</supplied>我<supplied reason="lost">聞：</supplied>一<supplied reason="lost">時</supplied>有關“如是我聞一時”梵文語法的斷句問題，見船山徹。佛在<supplied reason="lost">舍衛國祇樹給孤獨園， 與大比丘衆</supplied>千二<supplied reason="lost">百五十人俱。尒</supplied>時，世尊食
+<lb n="T08n0235_0748c22"/>時，<supplied reason="lost">著衣持鉢，入舍衛大城乞食。扵其城中， 次第乞 已，還至本處。飯食訖，收衣鉢，洗足 已，敷座而坐。時長老須菩提</supplied>
+<lb n="8"/>在大衆中即 
+<lb n="T08n0235_0748c25"/>從<supplied reason="lost">座</supplied>起，偏袒右<supplied reason="lost">肩，右膝著地，合掌恭敬而 白佛言：“希有，世尊！如来善護念諸菩薩，善 付囑諸</supplied>菩薩。世<g>尊</g>！<supplied reason="lost">善男子、善女人發阿耨 多羅三藐三菩提心，應云何住？云何降伏 其心？” 佛言：“善哉善哉！須菩提！如汝所說，‘如 来</supplied>
+<lb n="9"/>善護念<supplied reason="lost">諸菩</supplied>薩，<supplied reason="lost">善付囑諸菩薩。’</supplied>汝今<supplied reason="lost">諦聽，當為汝說。善男子、善女人發阿耨多羅</supplied>三<supplied reason="lost">藐三</supplied>菩<supplied reason="lost">提心，應如是住，</supplied>如是降<supplied reason="lost">伏其心。” “唯然。世尊！願樂欲聞。” 佛告須菩提：“諸菩薩摩訶薩應如是降伏其心：所有一切衆生之類，若卵生、若胎</supplied>
+<lb n="10"/>生、<supplied reason="lost">若</supplied>
+<lb n="T08n0235_0749a07"/>濕<supplied reason="lost">生、</supplied>若化生，<supplied reason="lost">若</supplied>有色、<supplied reason="lost">若無色，若有想、若無想、若非有想非無想，我皆令入</supplied>無餘涅槃<supplied reason="lost">而滅度之。如是</supplied>滅度無<supplied reason="lost">量無數無邊衆生，實無衆生得滅度者。何以故？須菩提！若菩薩有我相、人相、衆生相、壽者相，即非菩薩。復次，須</supplied>
+<lb n="11"/>菩<supplied reason="lost">提！</supplied>菩<supplied reason="lost">薩扵</supplied>法，<supplied reason="lost">應無</supplied>所<supplied reason="lost">住，</supplied>行<supplied reason="lost">扵布 施，所</supplied>謂不<supplied reason="lost">住色布施，</supplied>不<supplied reason="lost">住聲、香、味、觸、法布施。須菩提！菩薩應如是布</supplied>施，不住<g>扵</g>相。<supplied reason="lost">何以故？若菩薩不住相布施，其福徳不可思量。須菩提！扵意云何？東方虛空可思量不？” “不也，世尊！” “須菩提！南西</supplied>
+<lb n="12"/>北方、四<supplied reason="lost">維上</supplied>下<supplied reason="lost">虛空</supplied>
+<lb n="T08n0235_0749a18"/>可思量<supplied reason="lost">不？” “不也，世尊！” “須菩提！菩薩無住相 布施，福徳亦復如是，</supplied>不可思<supplied reason="lost">量。須菩提！菩薩但</supplied>應<supplied reason="lost">如所教住。 須菩提！扵意云何？可以身相見如来不？” “不也，世尊！不可以身相得見如来。何以故？如来所說身相，即非</supplied>
+<lb n="13"/>身相。” 佛<supplied reason="lost">告</supplied><g>須</g>菩<supplied reason="lost">提：</supplied>
+<lb n="T08n0235_0749a24"/>“凡<g>所</g>有相，<g>皆</g> 是<g>虛</g><supplied reason="lost">妄。</supplied><g>若</g><supplied reason="lost">見諸相非相，則見</supplied>
+<lb n="T08n0235_0749a25"/>如<supplied reason="lost">来。” 須菩提白佛言：“世尊！頗有衆生得聞如是言</supplied>說<supplied reason="lost">章句，生實信不？” 佛告須菩提：“莫作是說！如来滅後，後五百歲，有持戒修福 者，扵此章句能生信心，以此為實，當知</supplied>
+<lb n="14"/>
+<lb n="T08n0235_0749b01"/>是人，不<g>扵</g>一佛、二佛、三、<supplied reason="lost">四、</supplied>五佛而<supplied reason="lost">種</supplied>善<supplied reason="lost">根，已扵無量千萬佛所種諸善根，聞是章句， 乃至一念生淨信者，須菩</supplied>提！<supplied reason="lost">如来悉知悉 見，是諸衆生得如是無量福徳。何以故？是諸衆生無復我相、人相、衆生相、壽者相，無法相，亦無非法</supplied>
+<lb n="15"/>相。何以故？是諸<g>衆</g>生<supplied reason="lost">若心取</supplied>
+<lb n="T08n0235_0749b07"/>相，則為<supplied reason="lost">著我、人、衆生、壽者。若取法相，即著我、人、衆生、壽者。何以故？若取非法相，即</supplied>著
+<lb n="T08n0235_0749b09"/>我、<supplied reason="lost">人、衆生、壽者，是故不應取法，不應取非 法。以是義故，如来常說：‘汝等比丘，知我說法如筏喻者，法尚應捨，何況</supplied>
+<lb n="16"/>非法。<g></g><supplied reason="lost">菩提！</supplied><g>扵</g>意<supplied reason="lost">云何？如来</supplied>得阿<supplied reason="lost">耨多羅三藐三菩提耶？如来有所說法耶？” 須菩提言：“如我解佛所說義，無有</supplied><g>定</g>法<supplied reason="lost">名阿耨多羅三 藐三菩提，亦無有定法如来可說。何以故？如来所說法，皆不可取、不可說，非法、非非法。所以者</supplied>
+<lb n="17"/>何？一切賢<supplied reason="lost">聖</supplied><g>皆</g>以<supplied reason="lost">無為法而</supplied>有<supplied reason="lost">差別。”</supplied> “<g>須</g><supplied reason="lost">菩提！扵意云何？若人滿三千大千世界七寳以用布施，是人所得福</supplied><g>徳</g>，寧為<supplied reason="lost">多不？” 須菩提言：“甚多，世尊！何以故？是福徳即非福徳</supplied>“福徳”， 《大正藏》本作“復福”二字 。《大正藏》電子版（CBETA）據《高麗藏》和《磧砂藏》修改為“福德”二字，T#235, 8: 749b21。<supplied reason="lost">性，是故如来說福徳多。” “若復有人，扵此經中受持，乃至四</supplied>
+<lb n="18"/>句偈<g>等</g>，為他人 <g>說</g>，其<supplied reason="lost">福勝彼。</supplied>何<supplied reason="lost">以故？ 須菩提！</supplied>一切<supplied reason="lost">諸佛，及諸佛 阿耨多羅三藐三菩提法，皆從此經出。須菩</supplied>
+<lb n="T08n0235_0749b25"/>提！<g>所</g>謂<supplied reason="lost">佛法者，即非佛法。須菩提！扵意云何？須陀洹能作是念‘我得須陀洹果’ 不？” 須菩提言：“不也，世尊！何以故？須陀洹</supplied>
+<lb n="19"/>名為入流，<supplied reason="lost">而無</supplied><g>所</g><supplied reason="lost">入，不入色、聲、香、味、觸、法，是名須陀洹。” “須菩提！扵意云何？斯 陀含能作是念‘我得斯陀含果’</supplied>不？”<g>須</g>菩<supplied reason="lost">提言：“不也，世尊！何以故？斯陀含名一往来，而 實無往来，是名斯陀含。” “須菩提！扵意云何？阿那含能作是念‘我得</supplied>
+<lb n="20"/>阿<g>那</g>含果’ 不？” <g>須</g>菩提
+<lb n="T08n0235_0749c05"/>言：“不<supplied reason="lost">也，世尊！ 何</supplied>以故？ <supplied reason="lost">阿那含名為不来，而實無来，是故名阿那含。” “須菩提！扵意云何？阿</supplied>羅<g>漢</g><supplied reason="lost">能作是念‘我得阿羅漢道’ 不？” 須菩提言：“不也，世尊！何以故？實無有法名阿羅漢。 世尊！若阿羅漢作是念‘我得阿羅</supplied>
+<lb n="21"/>漢
+<lb n="T08n0235_0749c10"/>道’，即為著我、<supplied reason="lost">人、</supplied>衆生、壽者。<supplied reason="lost">世尊！佛說我得</supplied>
+<lb n="T08n0235_0749c11"/>無諍三<supplied reason="lost">昧，人中最為第一，是第一離欲阿羅 漢。我不作是念‘我是離欲阿羅漢’。世尊！我若作是念‘我得阿羅漢道’，世尊則不說‘須菩提是樂阿蘭那行者’。以須菩提實無所行，而名須</supplied>
+<lb n="22"/>菩提是樂阿蘭那行。” 
+<lb n="T08n0235_0749c16"/>佛告<g>須</g>菩提：“<g>扵</g><supplied reason="lost">意</supplied>云<supplied reason="lost">何？</supplied>如<g>来</g>昔<supplied reason="lost">在然燈佛所，扵法有所得不？” “世尊！如来在然燈佛所，扵法實無所得。” “須菩提！扵意云何？菩薩莊嚴佛土不？” “不也，世尊！何以故？莊嚴佛 土者，則非莊嚴，是名莊嚴。” “是故，須菩提！諸</supplied>
+<lb n="23"/>
+<lb n="T08n0235_0749c21"/>菩薩摩訶<supplied reason="lost">薩應</supplied>如是生清<g>淨</g>心，不 <supplied reason="lost">應</supplied>住色<supplied reason="lost">生</supplied>心，不應<supplied reason="lost">住聲、香、味、觸、法生心，應無所住而生其心。須菩提！譬如有人身如須彌 山王，扵意云何？是身為大不？” 須菩提言：“甚大，世尊！何以故？佛說非身，是名大身。” “須菩 提！如恒河中所有</supplied>“有”， 《大正藏》本作“所”字 。《大正藏》電子版（CBETA）據《高麗藏》和《磧砂藏》改為“有”字 ，T#235, 8: 749c26。
+<lb n="24"/><supplied reason="lost">沙數，</supplied>如是沙<supplied reason="lost">等</supplied>恒河，<g>扵</g>
+<lb n="T08n0235_0749c27"/>意云<supplied reason="lost">何？是諸恒河沙寧</supplied>為多<supplied reason="lost">不？” 須菩提言：“甚多，世尊！但諸恒河尚多無數，何況其沙。” “須菩 提！我今實言告汝。若有善男子、善女人以七寳滿尒所恒河沙數三千大千世界，以用布施，得福多不？” 須菩提言：</supplied>
+<lb n="25"/><supplied reason="lost">“甚多，</supplied>世尊！”<supplied reason="lost">佛告</supplied><g></g><g>菩</g>提：“<g>若</g>善男子、善女人<g>扵</g><supplied reason="lost">此經中，乃至受持四句偈等，為他人說，而此福徳勝前福徳。復次，須菩提！隨說是經，乃至四句偈等，當知此處一切世間天、人、阿修羅，皆應供養，如佛 塔廟，何況有人盡能受持讀誦。</supplied>
+<lb n="26"/><g>須</g><supplied reason="lost">菩</supplied>提！<supplied reason="lost">當知是</supplied>人，<g>成</g><g>就</g><g>最</g>上<g>第</g>一<supplied reason="lost">希有之法，若是經典所在之處，則為有佛，若尊重弟子。” 尒時，須菩提白佛言：“世尊！當何名此經？我等云何奉持？” 佛告須菩提：“是經名為《金剛般若波羅蜜》，以是名字，汝當奉持。所以者何？ 須菩提！</supplied>
+<lb n="27"/><supplied reason="lost">佛說</supplied>般<supplied reason="lost">若波羅</supplied><g>蜜</g>，則非<g>般</g><g>若</g>波羅<g></g>。<g>須</g>菩提！<g>扵</g>意云何？如<g>来</g><supplied reason="lost">有所說法不？” 須 菩提白佛言：“世尊！如来無所說。” “須菩提！扵意云何？三千大千世界所有微塵是為多不？” 須菩提言：“甚多，世尊！” “須菩提！諸微塵，如来說非微塵，是名微塵。</supplied>
+<lb n="28"/><supplied reason="lost">如来說世界，非</supplied>世<g>界</g>，
+<lb n="T08n0235_0750a20"/>是名世<g>界</g>。<g>須</g>菩提！<g>扵</g>意云何？可以三十二<supplied reason="lost">相見如来不？” “不也，世尊！</supplied>《大正藏》本有“不可以三十二相得見如来”十一字。此經每行八十五字，此處若減掉此十一字，總字數則正好符合此壁該經的行格安排。而且，46號窟<foreign xml:lang="en">f</foreign>壁、71號窟<foreign xml:lang="en">d</foreign>壁和山東省泰山經石峪石刻《金剛般若波羅蜜經》皆無此十一字。有關泰山經石峪的石刻經文復原示意圖，見第48頁，以及《中國佛教石經•山東省》第四卷。
+<lb n="T08n0235_0750a22"/><supplied reason="lost">何以故？ 如来說三十二相，即 是非相，是名三十二相。” “須菩提！若有善男子、善女人以恒河沙等身命布施，若復有人，扵此經中，乃至受持</supplied>
+<lb n="29"/><supplied reason="lost">四句偈等，為他</supplied>人<g></g>，其<g>福</g><g>甚</g>多。” <g></g>時，<g>須</g>菩提聞<g>說</g>是<supplied reason="lost">經，</supplied>深<supplied reason="lost">解</supplied><g>義</g><supplied reason="lost">趣，涕淚悲泣而白佛言：“希有，世尊！佛說如是甚深經典，我從昔来所得慧眼，未曾得聞如是之 經。世尊！若復有人得聞是經，信心清淨，則生實相，當知是人成就第</supplied>
+<lb n="30"/><supplied reason="lost">一希有功徳。世</supplied><g></g>！是實相者，則是非相，是故如<g>来</g><g>說</g><supplied reason="lost">名</supplied>實<supplied reason="lost">相。世尊！我</supplied>今<supplied reason="lost">得聞如是經典，信解受持，不足 為難。若當来世，後五百歲，其有衆生得聞 是經，信解受持，是人則為第一希有。何以故？此人無我相、人相、衆生相、壽者相。所</supplied>
+<lb n="31"/><supplied reason="lost">以者何？我相即</supplied>是非相，人相、<g>衆</g><supplied reason="lost">生</supplied>相、<g>壽</g>者相即<supplied reason="lost">是</supplied>
+<lb n="T08n0235_0750b09"/>非相。何<supplied reason="lost">以故？離一切諸相，則名諸佛。” 佛告須菩提：“如是如是！若復有人，得聞是經，不 驚、不怖、不畏，當知是人甚為希有。何以故？須菩提！如来說第一波羅蜜，非第一波羅蜜，是名</supplied>
+<lb n="32"/><supplied reason="lost">第一波羅蜜。</supplied><g>須</g>菩提！忍<g>辱</g>波羅<g>蜜</g>，如<g></g><g>說</g>非忍<g>辱</g>波羅<g>蜜</g>。何以故？<g>須</g>菩<supplied reason="lost">提！如我昔為歌利王割截身體，我扵尒時，無我相、無人相、無衆生相、無壽者相。何以故？我 扵往昔節節支解時，若有我相、人相、衆生相、壽者相，應生瞋恨。須</supplied>
+<lb n="33"/><supplied reason="lost">菩提！又念</supplied>過<supplied reason="lost">去</supplied><g>扵</g>
+<lb n="T08n0235_0750b19"/>五百世作忍辱<supplied reason="lost">仙</supplied>人，<g>扵</g><g>尒</g><g>所</g>世，無我相、無
+<lb n="T08n0235_0750b20"/>人相、無<g>衆</g><supplied reason="lost">生相、無壽者相。是故，須菩提！菩薩應離一切相，發阿耨多羅三藐三菩提 心，不應住色生心，不應住聲、香、味、觸、法生心，應生無所住心。若心有住，則為非住，</supplied>
+<lb n="34"/><supplied reason="lost">是故佛</supplied><g>說</g>：‘菩<g>薩</g>心不應住色布施。’<g>須</g>菩
+<lb n="T08n0235_0750b25"/>提！<g>菩</g><g>薩</g>為利益一切<g>衆</g>生，應如是<supplied reason="lost">布施。如来說：‘一切諸相，即是非相。’ 又說：‘一切衆生，則非衆生。’ 須菩提！如来是真語者、實語者、如語者、不誑語者、不異語者。須菩提！如来所得法，此法無實無</supplied>
+<lb n="35"/><supplied reason="lost">虛。須菩提！</supplied><g>若</g><g>菩</g><g>薩</g>心住<g></g>法而行布施，如人入闇，則無<g>所</g>見；<g>若</g>菩<supplied reason="lost">薩心不住法而行布施，如人有目，日光明照，見種種色。須菩提！當来之世，若有善男 子、善女人能扵此經受持讀誦，則為如来以佛智慧悉知是人，悉見是人，皆</supplied>
+<lb n="36"/>得成<g>就</g>
+<lb n="T08n0235_0750c06"/>無量無邊<g>功</g><g>徳</g>。<g></g><g>菩</g>提！<g>若</g>有善<g>男</g>子、善女人初日<g>分</g>以恒
+<lb n="T08n0235_0750c08"/>河沙<g>等</g><supplied reason="lost">身布施，中日分復以恒河沙等身 布施，後日分亦以恒河沙等身布施，如是無量百千萬億劫以身布施。若復有人聞此經典，信心不逆，其福勝彼，何況</supplied>
+<lb n="37"/>書<supplied reason="lost">寫、</supplied>受持、讀
+<lb n="T08n0235_0750c12"/>誦、為人<g>解</g><g>說</g>。<g>須</g><g>菩</g>提！以要言之，是<g>經</g>有不
+<lb n="T08n0235_0750c13"/>可思<supplied reason="lost">議、不可稱量無邊功徳。如来為發大乘 者說，為發最上乘者說。若有人能受持讀誦，廣為人說，如来悉知是人，悉見是人，皆得成就不可量、不可稱、無有邊、不可思</supplied>
+<lb n="38"/><supplied reason="lost">議</supplied><g></g><g>徳</g>。如是人<g>等</g>，則為荷<g>擔</g>如<g>来</g>阿<g>耨</g>多羅三
+<lb n="T08n0235_0750c18"/><g>藐</g>三菩提。何以<supplied reason="lost">故？須菩提！若樂小法者，著我見、人見、衆生見、壽者見，則扵此經不能聽受、讀誦、為人解說。須菩提！在在處處， 若有此經，一切世間天、人、阿修羅所應供養。當知此處</supplied>
+<lb n="39"/><supplied reason="lost">則為</supplied>是<g>塔</g>，<g>皆</g>應<supplied reason="lost">恭</supplied>敬，作<g>礼</g><g>圍</g><g></g>，以諸華香而<g>散</g>其<g>處</g>。<g></g>次，<g>須</g>菩<supplied reason="lost">提！善男子、</supplied>善<supplied reason="lost">女人受持讀誦此經，若為人輕賤，是人先世罪業，應墮惡道，以今世人輕賤故，先世罪業則為消滅，當得阿耨多羅三藐三菩提。須菩提！我念過去無</supplied>
+<lb n="40"/><supplied reason="lost">量阿</supplied><g>僧</g><g>祇</g><g>劫</g>，<g>扵</g><g>燃</g>石刻本共有三處“<g>燃</g>”字可辨，《大正藏》本皆作“然”，以下不再贅列。燈<g>佛</g>前，<g>得</g>值八百
+<lb n="T08n0235_0750c29"/>四千<g>万</g>億<g>那</g>由他諸佛，<g>悉</g><supplied reason="lost">皆</supplied>供<supplied reason="lost">養承</supplied>事，<supplied reason="lost">無空過者。若復有人，扵後末世，能受持讀誦此經，所得功徳，扵我所供養諸佛功徳，百分不及一，千萬億分，乃至算數譬喻所不能及。須菩提！若善男</supplied>
+<lb n="41"/><supplied reason="lost">子、善</supplied>女人<g>扵</g>後末世，有<g></g>持讀誦此<g>經</g>，<g>所</g><g>得</g><g>功</g><g>徳</g>，我<g>若</g>具<g>說</g>者，或
+<lb n="T08n0235_0751a06"/>有人聞，<supplied reason="lost">心則狂亂，狐疑不信。須菩提！當知是經義不可思議，果報亦不可思議。” 尒時，須菩提白佛言：“世尊！善男子、善女人發阿耨多羅三藐三菩提心，云何應住？</supplied>
+<lb n="42"/><supplied reason="lost">云</supplied>何<g></g>伏其心？”佛告<g>須</g><g>菩</g>提：“善<g>男</g>子、善女人<g>發</g>
+<lb n="T08n0235_0751a11"/>阿耨多羅三<g>藐</g>三菩提者，當生<supplied reason="lost">如是心：‘我應滅度一切衆生。滅度一切衆生已，而無 有一衆生實滅度者。’ 何以故？須菩提！若菩薩有我相、人相、衆生相、壽者相，則非菩薩。所以者何？須菩提！</supplied>
+<lb n="43"/><supplied reason="lost">實無</supplied>有法<g>發</g>阿<g>耨</g>多羅三
+<lb n="T08n0235_0751a16"/><g>藐</g>三菩提者。<g>須</g><g>菩</g>提！<g>扵</g>意云何？如<g>来</g><g>扵</g><g>燃</g>“<g>燃</g>”，通“然”。《大正藏》本作“然”。
+<lb n="T08n0235_0751a17"/>燈佛<supplied reason="lost">所，有法得阿耨多羅三藐三菩提不？” “不也，世尊！如我解佛所說義，佛扵然燈佛 所，無有法得阿耨多羅三藐三菩提。” 佛言：“如是如是！須菩提！實無有法，如</supplied>
+<lb n="44"/><g>来</g><supplied reason="lost">得</supplied>阿<g></g>多羅三<g>藐</g>三<g>菩</g>提。<g>須</g>菩提！<g>若</g>有法，如<g>来</g>
+<lb n="T08n0235_0751a22"/>得阿耨多羅三<g>藐</g>三菩提，<g>燃</g>“<g>燃</g>”，通“然”。《大正藏》本作“然”。燈<supplied reason="lost">佛則不與我受記：汝扵来世，當得作佛，号釋迦牟尼。以實無有法得阿耨多羅三藐三菩 提，是故然燈佛與我受記，作是言：‘汝扵来世，當得作佛，</supplied>
+<lb n="45"/><g>号</g><supplied reason="lost">釋</supplied>迦<g>牟</g>尼。’何以故？如<g>来</g>者，
+<lb n="T08n0235_0751a27"/>即諸法如義。<g>若</g>有人言‘如<g>来</g>得阿<g>耨</g>多羅
+<lb n="T08n0235_0751a28"/>三<g>藐</g>三菩<supplied reason="lost">提。’ 須菩提！實無有法佛得阿耨多羅三藐三菩提。須菩提！如来所得阿耨多 羅三藐三菩提，扵是中無實無虛。是故如来說：‘一切法皆是佛法。’ 須</supplied>
+<lb n="46"/>菩<supplied reason="lost">提</supplied>！<g>所</g>言一切法
+<lb n="T08n0235_0751b03"/>者，即非一切法，是故名一切法。<g>須</g>菩提！<g>譬</g>
+<lb n="T08n0235_0751b04"/>如人身長大。” <g>須</g>菩提<supplied reason="lost">言：“世尊！如来說人身長大，則為非大身，是名大身。” “須菩提！菩薩亦如是。若作是言‘我當滅度無量衆生’，則不名菩薩。何以故？須菩提！實無有法名為菩</supplied>
+<lb n="47"/><g>薩</g>。是故<g>佛</g><g>說</g>：‘一<supplied reason="lost">切</supplied>法無我、無人、無衆生、 
+<lb n="T08n0235_0751b09"/>無<g>壽</g>者。’<g>須</g>菩提！<supplied reason="lost">若</supplied>菩薩作是言：‘我當<g>莊</g><supplied reason="lost">嚴佛土’，是不名菩薩。何以故？如来說莊嚴佛 土者，即非莊嚴，是名莊嚴。須菩提！若菩薩通達無我法者，如来說名真是菩薩。須菩提！扵意云何？如来</supplied>
+<lb n="48"/>有肉眼不？” “如是，
+<lb n="T08n0235_0751b14"/>世尊！如<g>来</g>有肉眼。”“<g>須</g>菩提！<g>扵</g>意云何？如<g>来</g>
+<lb n="T08n0235_0751b15"/>有天眼不？” “如是，<supplied reason="lost">世尊！如来有天眼。” “須菩提！扵意云何？如来有慧眼不？” “如是，世尊！ 如来有慧眼。” “須菩提！扵意云何？如来有法眼不？” “如是，世尊！如来有法眼。” “須菩提！扵意云何？</supplied>
+<lb n="49"/>如<g>来</g>有佛眼不？” “如<supplied reason="lost">是</supplied>，世<g>尊</g>！如<g>来</g>
+<lb n="T08n0235_0751b20"/>有佛眼。”“<g>須</g><g>菩</g>提！<g>扵</g>意云何？恒河中<g>所</g>有<supplied reason="lost">沙，佛說是沙不？” “如是，世尊！如来說是沙。” “須 菩提！扵意云何？如一恒河中所有沙，有如是等恒河，是諸恒河所有沙數佛世界，如是寧為多不？” “甚多，世尊！” 佛告</supplied>
+<lb n="50"/><g>須</g>菩提：“<g>尒</g><g>所</g><g></g><g>圡</g>中，<g>所</g>有<g>衆</g>生，<g>若</g>干種心，如<g>来</g><g>悉</g>知。何<supplied reason="lost">以故？如</supplied><g>来</g><g>說</g>諸心，<supplied reason="lost">皆為非心，是名為心。所以 者何？須菩提！過去心不可得，現在心不可得，未来心不可得。須菩提！扵意云何？若有人滿三千大千世 界七寳以用布施，是人</supplied>
+<lb n="51"/>以是<g>囙</g>緣，<g>得</g><g>福</g>多
+<lb n="T08n0235_0751c02"/>不？”“如是，世<g>尊</g>！此人以是<g>囙</g>緣，<g>得</g><g>福</g>甚<supplied reason="lost">多。” “須菩</supplied>提！<g>若</g><supplied reason="lost">福徳有實，如来不說得福徳多，以福徳無故，如来說得福徳多。 須菩提！扵意云何？佛可以具足色身見不？” “不也，世尊！如来不應以具足色身見。何以故？如来說具足</supplied>
+<lb n="52"/>色身，即非具<g>足</g>色身，是
+<lb n="T08n0235_0751c08"/>名具<g>足</g>色身。”“<g>須</g>菩提！<g>扵</g>意云何？<supplied reason="lost">如来可以具足諸相見不？” “不也，世尊！如来不應以 具足諸相見。何以故？如来說諸相具足，即非具足，是名諸相具足。” “須菩提！汝勿謂如来作是念：‘我當有所說法。’ 莫作是念。</supplied>
+<lb n="53"/>何以
+<lb n="T08n0235_0751c13"/>故？<g>若</g>人言：‘如<g>来</g>有<g>所</g><g>說</g>法’，即為謗<g>佛</g>，不<g></g><g>解</g>我<g>所</g><g>說</g><supplied reason="lost">故。須菩提！說法者，無法可說，是名說法。”</supplied>《大正藏》本《金剛般若波羅蜜經》（T#235, 8: 751c16－751c19）增六十二字：“
+<lb n="T08n0235_0751c16"/>爾時慧命須菩提白佛言：‘世尊！頗有衆生
+<lb n="T08n0235_0751c17"/>於未來世聞說是法，生信心不？’ 佛言：‘須
+<lb n="T08n0235_0751c18"/>菩提！彼非衆生，非不衆生。何以故？須菩
+<lb n="T08n0235_0751c19"/>提！衆生，衆生者，如来說非衆生，是名衆生。’”。比較該經現存各種版本，唐代中期以前的鳩摩羅什譯本，寫本和石刻本皆無此六十二字，菩提流支譯本（535）則具有。據孔澤第53－54頁以及第61頁，梵文本有此段經文。由此推斷，大約在唐代晚期，極有可能根據梵文本，鳩摩羅什譯本中加入了這段菩提流支所譯的經文。<supplied reason="lost">須菩提白佛言：“世尊！佛得阿耨多羅三藐三菩提，為無所得耶？” “如是如是！須菩提！ 我扵阿耨多羅三藐三菩提乃至無有少法可</supplied>Die 62 Zeichen sollen hier nicht bestehen, weil es ca.85/86 Zeichen in jeder Reihe gibt. Siehe note oben.
+<lb n="54"/><g>得</g>，是名阿<g>耨</g>多羅三<g>藐</g>三<g>菩</g>提。
+<lb n="T08n0235_0751c24"/>復<supplied reason="lost">次</supplied>，<g>須</g>菩提！是法平<supplied reason="lost">等，無有高下，是名阿耨多羅三藐三菩提；以無我、無人、無衆生、無 壽者，修一切善法，則得阿耨多羅三藐三菩提。須菩提！所言善法者，如来說非善法，是名善法。須菩提！若三</supplied>
+<lb n="55"/>千大千世<g>界</g>中<g>所</g>有諸<g>須</g><g>弥</g>山<supplied reason="lost">王，如</supplied>是<g>等</g>七<g>寳</g>聚，有<supplied reason="lost">人持用布施，若人以此《般若波羅蜜經》，乃至四句偈等，受持讀誦、 為他人說，扵前福徳百分不及一，百千萬億分，乃至算數譬喻所不能及。須菩提！扵意云何？汝等勿謂如来作是</supplied>
+<lb n="56"/>念： 
+<lb n="T08n0235_0752a06"/>‘我當度<g>衆</g>生。’<g>須</g><g>菩</g>提！莫作是<supplied reason="lost">念。</supplied>何以故？
+<lb n="T08n0235_0752a07"/>實無有<g>衆</g><supplied reason="lost">生如来度者。若有衆生如来度者，如来則有我、人、衆生、壽者。須菩提！如来 說有我者，則非有我，而凡夫之人以為有我。須菩提！凡夫者，如来說則非凡夫。須菩提！扵意云何？可</supplied>
+<lb n="57"/>以三十二相觀如<g></g>不？”<g>須</g>菩提<supplied reason="lost">言：“如</supplied>是如是！以三十二<supplied reason="lost">相觀如来。” 佛言：“須菩提！若以三十二相觀如来者，轉輪聖王則是如来。” 須菩提白佛 言：“世尊！如我解佛所說義，不應以三十二相觀如来。” 尒時，世尊而說偈言：“若以色見我，</supplied>
+<lb n="58"/>以音<g>聲</g>求我， 
+<lb n="T08n0235_0752a18"/>是人行<g>耶</g>“<g>耶</g>”，通“邪”。《大正藏》本作“邪”。道， 不<g>能</g>見<supplied reason="lost">如</supplied><g>来</g>。” 
+<lb n="T08n0235_0752a19"/>“<g>須</g>菩提！汝<g>若</g>作<supplied reason="lost">是念：如来不以具足相故，</supplied>
+<lb n="T08n0235_0752a20"/>得阿<supplied reason="lost">耨多羅三藐三菩提。須菩提！莫作是念。如来不以具足相故，得阿耨多羅三藐三菩提。 須菩提！汝若作是念：發阿耨多羅三藐三菩提者，說</supplied>
+<lb n="59"/>諸法<g>断</g><g>滅</g>。莫<supplied reason="lost">作</supplied>是<g></g>。何以故？<g>發</g>阿耨<supplied reason="lost">多</supplied>羅三<g>藐</g>三菩<supplied reason="lost">提心者，扵法不說斷滅相。須菩提！若菩薩以滿恒河沙等世界七寳布施，若復有人知一切 法無我，得成扵忍，此菩薩勝前菩薩所得功徳。須菩提！以諸菩薩不受福徳故。”</supplied>
+<lb n="60"/><g>須</g><g></g>提白<g>佛</g>言：“世<g>尊</g>！云何菩<g>薩</g>不受<supplied reason="lost">福</supplied><g>徳</g>？” “<g>須</g>
+<lb n="T08n0235_0752b01"/>菩提！菩<supplied reason="lost">薩所作福徳，不應貪著，是故說不受福徳。須菩提！若有人言‘如来若来若去、若坐若 臥’，是人不解我所說義。何以故？如来者，無所從来，亦無所去，故名如来。須菩提！若善男</supplied>
+<lb n="61"/>子、善女人以三千大千世<g>界</g>
+<lb n="T08n0235_0752b07"/>碎為<g>微</g><supplied reason="lost">塵，</supplied><g>扵</g>意云何？是<supplied reason="lost">微塵衆寧為多不？” “甚多，世尊！何以故？若是微塵衆實有者，佛則不說是微塵衆。所以者何？佛說微塵衆，則非微塵衆，是名微塵衆。世尊！如来所說 三千大千世界，則非世界，是</supplied>
+<lb n="62"/>名世<g>界</g>。何以
+<lb n="T08n0235_0752b12"/>故？<g>若</g>世<g>界</g>實有者，則是一合相。如<g>来</g><g>說</g>一合<supplied reason="lost">相，則非一合相，是名一合相。” “須菩提！一合相者，則是不可說，但凡夫之人貪著其事。 須菩提！若人言‘佛說我見、人見、衆生見、壽者 見。’ 須菩提！扵意云何？是人解我所說義</supplied>
+<lb n="63"/>
+<lb n="T08n0235_0752b17"/>不？”“不也，世<g>尊</g>！是人不<g>解</g>如<g>来</g><g>所</g><g>說</g><g>義</g>。何以故？
+<lb n="T08n0235_0752b18"/>世尊<g>說</g>我<supplied reason="lost">見、人見、衆生見、壽者見，即非我見、 人見、衆生見、壽者見，是名我見、人見、衆生見、 壽者見。” “須菩提！發阿耨多羅三藐三菩提心者，扵一切法，應如是知，如是見，如是信解， 不生</supplied>
+<lb n="64"/>法相。<g>須</g><g>菩</g>提！<g>所</g>言法相者，如<g>来</g><g>說</g>即
+<lb n="T08n0235_0752b23"/>非法相，是<supplied reason="lost">名法相。須菩提！若有人以滿無量阿僧祇世界七寳持用布施，若有善男 子、善女人發菩薩心者，持扵此經，乃至四句偈等，受持讀誦，為人演說，其福勝彼。云何為人演說？不取扵</supplied>
+<lb n="65"/>相，如如不動。何以故？
+<lb n="T08n0235_0752b28"/>一切有為法，如夢幻泡影，<supplied reason="lost">如</supplied>露<supplied reason="lost">亦如電，應作如是觀。” 佛說是經已，長老須菩提及諸比丘、比丘尼、 優婆塞、優婆夷，一切世間天、人、阿修羅，聞佛 所說，皆大歡喜，信受奉行。</supplied><supplied reason="lost">［金剛般若波羅蜜 經］</supplied>經文校對：項目研究組；布局復原校記：蔡穗玲
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

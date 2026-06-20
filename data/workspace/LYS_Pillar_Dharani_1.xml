@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LYS_Pillar_Dharani_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">靈岩寺刻經2號</title>
+                <title xml:lang="en">LYS 2: (Dharani 1)</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">LYS_Pillar_Dharani_1</idno>
+                        <idno type="EDEp">LYS_Pillar_Dharani_1</idno>
+                        <idno type="jinshi">sutra-000230</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>LYS 2: (Dharani 1)</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-siteoflingyanmonastery"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:LYS_Pillar_Dharani_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+第一面
+<lb n="01"/><supplied reason="lost">《》</supplied>本録文根據濟南靈岩寺陀羅尼經幢石刻排印，以《大正藏》本《集諸經禮懺儀》（T#1982，456c2－457b17）和《禮懺文》（T#2854，1303b29－1304b15）對勘補充。石刻本多有刪減及調整文字前後順序，不另出校。關於字形與補充文字的處理，詳見本卷“凡例”。<supplied reason="lost">$$$《集諸經禮懺儀》卷1：「歎佛呪願如來應供正遍知明行足善逝世間解無上士調御丈夫天人師佛世尊。佛有如是無量功德。歎不能盡。以此善根已集當集現集一切善根。以此善根滋益法界眾生。悉得離苦解脫。捨邪歸正。發菩提心。永除三障。常見一切諸佛菩薩及善知識。恒聞正法。福智具足一時作佛。南無東方須弥燈光明如來十方佛等一切諸佛南無毘婆尸如來過去七佛等一切諸佛南無普光如來五十三佛等一切諸佛南無東方善德如來十方佛等一切諸」(CBETA 2023.Q3, T47, no. 1982, p. 456b18-c1)</supplied>第二面
+<lb n="05"/>佛。南<g>无</g>拘那提如來賢劫千佛等一切諸佛。南<g>无</g>東方<g>湏</g><g>弥</g>燈光明如來十方佛等一切諸佛。南<g>无</g>普光如來□三□□
+<lb n="06"/>摩羅跋栴檀香佛。南<g>无</g>栴檀光佛。南<g>无</g>摩尼幢佛。南<g>无</g>歡喜<supplied reason="lost">藏</supplied>摩尼寶積佛。南<g>无</g>一<g>切</g><g>世</g><g>閒</g>樂見上大<supplied reason="lost">《集諸經禮懺儀》卷1：「精進佛」(CBETA 2023.Q4, T47, no. 1982, p. 463a8-9)精進佛。</supplied>□
+<lb n="07"/><supplied reason="lost">南無</supplied>《集諸經禮懺儀》卷1：「南無海德光明佛」(CBETA 2023.Q4, T47, no. 1982, p.463a10)海德光明佛。南<g>无</g>金剛<g>勞</g><g>強</g>普<g>散</g>金光佛。南<g>无</g>大<g>強</g>精進<supplied reason="lost">勇《集諸經禮懺儀》卷1：「南無大強精進勇猛佛」(CBETA 2023.Q4, T47, no. 1982, p. 463a12)</supplied>猛佛。南<g>无</g>大悲光佛。南<g>无</g>慈力王佛。南<g>无</g><supplied reason="lost">《集諸經禮懺儀》卷1：「精進佛」(CBETA 2023.Q4, T47, no. 1982, p. 463a13-14)慈藏佛。</supplied>
+<lb n="08"/><supplied reason="lost">《集諸經禮懺儀》卷1：「南無」(CBETA 2023.Q4, T47, no. 1982, p. 463a15)南無</supplied>善意佛。南<g>无</g><g>莊</g>嚴王佛。南<g>无</g>金華光佛。南<g>无</g>寶蓋照空自在王佛。南<g>无</g><g>虛</g>空寶華光佛。南<g>无</g>琉璃<g>莊</g>嚴王<supplied reason="lost">《集諸經禮懺儀》卷1：「琉璃莊嚴王佛」(CBETA 2023.Q4, T47, no. 1982, p. 463a18)佛。</supplied>第三面
+<lb n="09"/>(CBETA 2023.Q3, T47, no. 1982, p.463a21)南<g>无</g>智慧勝佛。南<g>无</g><g>弥</g>勒<g>鮮</g>光佛。南<g>无</g>世<g>淨</g>光佛。南<g>无</g>善寂月音妙尊智王佛。南<g>无</g>龍種上尊王佛。南<g>无</g>日月光佛。南<g>无</g>日月珠光佛。南□□□□□□
+<lb n="10"/>常<g>光</g>幢佛。南<g>无</g>觀世燈佛。南<g>无</g>慧威<g>燈</g>王佛。南<g>无</g>法勝王佛。南<g>无</g><g>湏</g><g>弥</g>光佛。南<g>无</g><g>湏</g><g>摩</g>那華光佛。南<g>无</g>優鉢羅華殊勝王佛。南<g>无</g>大慧力<supplied reason="lost">《集諸經禮懺儀》卷1：「大慧力王佛」(CBETA 2023.Q4, T47, no. 1982, p. 463b4)王佛</supplied>。
+<lb n="11"/>□佛。南<g>无</g>金海光<supplied reason="lost">《集諸經禮懺儀》卷1：「南無金海光佛」(CBETA 2023.Q4, T47, no. 1982, p. 463b7)佛</supplied>。南<g>无</g>山海慧自在通王佛。南<g>无</g>大通光佛。南<g>无</g>一切法常滿王佛。南<g>无</g><g>虛</g>空功德清<g>淨</g>微塵等目端<supplied reason="lost">正</supplied>功德相光明華
+<lb n="12"/>(CBETA 2023.Q3, T47, no. 1982,p.464c6)頂髻無量無邊日月光<g>明</g>願力法<g>莊</g>變化<g>莊</g>嚴法界出生無<g>障</g>礙王如來。南<g>无</g>毫相日月光<g>明</g>華寶蓮華堅如金剛身毗盧遮那無<g>障</g>礙眼。第四面
+<lb n="13"/>方三世一切諸佛，南<g>无</g>舍利形像<g>无</g>量寶塔。T2854 禮懺文卷一(CBETA 2023.Q3, T85, no. 2854, p.1304a10-11)南<g>无</g>諸大菩薩摩訶□衆。南<g>无</g>聲聞緣覺一切賢<g>聖</g>僧。普為三恩四有法界衆生。□□□。
+<lb n="14"/>在世。是諸世尊，當慈<g>念</g>我，當憶<g>念</g>我，若我此生，若我前生。<g>從</g>無始生死以來。所作眾罪，若自作，若教他作。見作<g>隨</g>喜。若塔若僧。若自取四方僧物。若自取。若教<supplied reason="lost">《集諸經禮懺儀》卷1：若教人取(CBETA 2023.Q4, T47, no. 1982, p. 464c23)人取</supplied>。
+<lb n="15"/>(CBETA 2023.Q3, T47, no. 1982, p.464c24-25)不善<g>道</g>自作教他見作<g>隨</g>喜。所作罪<g>障</g>，或<g>有</g>覆<g>藏</g>或無覆藏。<g>應</g>墮地獄餓鬼<supplied reason="lost">《集諸經禮懺儀》卷1：「應墮地獄餓鬼畜生」(CBETA 2023.Q4, T47, no. 1982, p. 464c26)畜</supplied>生。<g>诸</g>餘惡趣<g>邊</g>地下賤及<g>迷</g><g>戾</g>車。如是等<g>處</g>所作罪障。今皆懺悔。今
+<lb n="16"/><supplied reason="lost">《集諸經禮懺儀》卷1：「我復於諸佛世尊前作如是言」(CBETA 2023.Q4, T47, no. 1982, p. 464c28-29)作如</supplied>是言。若我此生若於餘生曾行布施。或守<g>淨戒</g>。乃至施與畜生一<g>摶</g>之食。或修<g>淨</g>行所有善根。成<g>就</g>眾生所有善根。<g>修</g>行菩提所有善根。求<g>无</g>上<g>智</g>所<supplied reason="lost">《集諸經禮懺儀》卷1：「及無上智所有善根」(CBETA 2023.Q4, T47, no. 1982, p. 465a3)有善根。</supplied>第五面第六面
+<lb n="21"/><supplied reason="lost">《集諸經禮懺儀》卷1：「如過去未來現在諸佛所作迴向」(CBETA 2023.Q4, T47, no. 1982, p. 465a5)如過</supplied>去未來現在諸佛所作<g>迴</g>向。我<g>亦</g>如是<g>迴</g>向。眾<g>罪</g>皆懺悔，諸福盡<g>隨</g>喜。<supplied reason="lost">《集諸經禮懺儀》卷1：「及請佛功德 」(CBETA 2023.Q4, T47, no. 1982, p. 465a8)及</supplied>請佛功德，願成<g>无</g>上智。去來現在佛，於眾生最勝。<g>无</g>量功德海，歸<supplied reason="lost">《集諸經禮懺儀》卷1：「歸依合掌禮」(CBETA 2023.Q4, T47, no. 1982, p. 465a10)依合掌禮。</supplied>
+<lb n="22"/>常<g>得</g>值<g>遇</g>十方諸佛。諸大菩薩，普賢、文殊、觀音大勢令我衆等，恆□親□供養。<g>發</g>菩提心，永不退轉。生生常□□□佛國土，斷除三<g>障</g>□□□。
+<lb n="23"/>(CBETA 2023.Q3, T47, no. 1982, p. 457b2)如虛空，如蓮華，不著水，心清<g>浄</g>。<supplied reason="lost">《集諸經禮懺儀》卷1：「超於彼」(CBETA 2023.Q4, T47, no. 1982, p. 465a24)超</supplied>於彼,<g>稽</g>首禮，<g>无</g>上<supplied reason="lost">尊</supplied>。發願所<g>修</g>三業□<g>迴</g>慧施□生慶。生死流共。成無上道一切恭敬，自歸依無□□。
+<lb n="24"/><supplied reason="lost">《禮懺文》：「深入經藏智慧如海」(CBETA 2023.Q4, T85, no. 2854, p. 1304b13-14)經</supplied>藏智慧如海 自歸依僧 當願眾生　統理大眾　一切無礙願諸眾生，三業清<g>浄</g>。奉持佛教，<g>和</g>南聖眾。□□白衆等聼說曰□無□□□□。 不見出處。第七面
+<lb n="20"/>□如救投□當念<g>苦</g>空無常，謹慎莫放逸。第八面 
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

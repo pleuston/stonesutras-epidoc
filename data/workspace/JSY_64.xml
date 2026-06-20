@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_64">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪64號：山東省人民政府立《泰山石刻——經石峪》刻銘，2001年</title>
+                <title xml:lang="en">JSY 64: People’s Government of Shandong Province, Stone Carvings on Mount Tai—Sutra Stone Valley, 2001</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_64</idno>
+                        <idno type="EDEp">JSY_64</idno>
+                        <idno type="jinshi">sutra-000499</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 64: People’s Government of Shandong Province, Stone Carvings on Mount Tai—Sutra Stone Valley, 2001</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="154"/>
+                                        <height quantity="84"/>
+                                    </dimensions>
+                                </support>
+                                <condition>極佳 / excellent</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="5" style="writing-mode: vertical-rl">
+                                    <ab>凵形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="7" max="12"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="2001" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D42_st_C31_total_0710.jpg">Mount Tai, stele inscription JSY 64; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D42_st_C31_rear_0715.jpg">JSY 64, inscription on the back side of the stele; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_64"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+（碑陽）
+<lb n="1"/>全国重点文物保护单位。
+<lb n="2"/>泰山石刻──经石峪。
+<lb n="3"/>中华人民共和国国务院
+<lb n="4"/>二〇〇一年六月二十五日公布。
+<lb n="5"/>山东省人民政府立。（碑陰）泰山经石峪摩崖刻经镌刻于北齐时
+<lb n="1"/>期（550年－580年）。内容为《金刚般若
+<lb n="2"/>波罗蜜经》上卷。原刻经文44行，2799
+<lb n="3"/>字，字径50厘米，历经沧桑，仍存41行，
+<lb n="4"/>1313字，面积2064平方米，是中国现
+<lb n="5"/>存规模最大的佛经摩崖刻石。书法纵逸
+<lb n="6"/>遒劲，以隶为主，兼有楷、行、篆各种
+<lb n="7"/>笔意。被誉为“大字鼻祖”、“榜书之
+<lb n="8"/>宗”。周围还有宋、明、清、民国及现
+<lb n="9"/>代題刻20余处。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>[front]</p>
+                <p>Major Historical and Cultural Site Protected at the National Level</p>
+                <p>STONE CARVINGS ON MOUNT TAI—SUTRA STONE VALLEY</p>
+                <p>State Council of the People’s Republic of China</p>
+                <p>Promulgated on June 25, 2001</p>
+                <p>Erected by the People’s Government of Shandong Province.</p>
+                <p>[back]</p>
+                <p>The sutra carved on the rock face in Sutra Stone Valley on Mount Tai was carved in the Northern Qi Dynasty (550–580). It consists of the first scrollThe text of the Diamond Sutra is not divided into scrolls. “First scroll” here refers to the fact that only half of the sutra is engraved. of the Diamond Perfection of Wisdom Sutra. Originally the carved text had 44 columns, with a total of 2,799 characters, the diameter of each character measuring 50 cm. Owing to erosion over time, only 41 columns and 1,313 characters remain.</p>
+                <p>The field of script measures 2,064 square meters, and the inscription is the largest extant Buddhist sutra carved on a rock face in China. The calligraphy is free, untrammeled, strong, and powerful. It is mainly in clerical script, with touches of regular, running, and seal script. It is praised as “the earliest ancestor of large characters” and “the forefather of placard-style calligraphy.” 286. In addition, more than 20 inscriptions of the Song, Ming, and Qing dynasties, the Republic, and the present period are carved around it.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

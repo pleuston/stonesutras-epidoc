@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inscription · Stone Sutras</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js"></script>
+</head>
+<body>
+  <main class="wrap" id="app">
+    <div class="breadcrumb" id="crumb"></div>
+    <div id="hd"></div>
+    <div id="body"><div class="spinner">…</div></div>
+  </main>
+  <div id="char-pop" class="char-pop hidden"></div>
+
+  <script>
+  SS.ready(async () => {
+    const { el, T, fetchJSON, fetchText, onLang, param, esc, DATA } = SS;
+    const id = param('id');
+    const app = document.getElementById('body');
+    if (!id) { app.innerHTML = `<p class="notice">${T('No inscription id given.', '未提供刻經編號。')} <a href="browse.html">${T('Browse the catalogue →', '瀏覽目録 →')}</a></p>`; return; }
+    document.title = id + ' · Stone Sutras';
+
+    let metaArr = [], biblio = {}, places = {}, charFwd = {}, zhHtml = null, enHtml = null, xml = null;
+    try { [metaArr, biblio, places, charFwd, zhHtml, enHtml, xml] = await Promise.all([
+      fetchJSON(DATA + '/search/meta.json'),
+      fetchJSON(DATA + '/biblio/index.json'),
+      SS.loadPlaces(),
+      fetchJSON(DATA + '/character-forward.json'),
+      fetchText(`${DATA}/fragments/${id}.zh.html`).catch(() => null),
+      fetchText(`${DATA}/fragments/${id}.en.html`).catch(() => null),
+      fetchText(`${DATA}/workspace/${id}.xml`).catch(() => null)
+    ]); } catch (e) { console.error(e); }
+
+    const meta = metaArr.find(m => m.id === id) || { id };
+    if (!zhHtml && !xml) { app.innerHTML = `<p class="notice">${T('No edition found for', '未找到對應版本：')} <code>${esc(id)}</code>. <a href="browse.html">${T('Browse →', '瀏覽 →')}</a></p>`; return; }
+
+    const dom = html => html ? new DOMParser().parseFromString(html, 'text/html') : null;
+    const zhDoc = dom(zhHtml), enDoc = dom(enHtml);
+    const editionNode = zhDoc && zhDoc.querySelector('.tei-edition');
+    const apparatusNode = zhDoc && zhDoc.querySelector('.apparatus');
+    const transNode = enDoc && enDoc.querySelector('.tei-translation');
+    const zhTitle = meta.zh || (zhDoc && zhDoc.querySelector('.tei-title') || {}).textContent || id;
+    const enTitle = meta.en || (zhDoc && zhDoc.querySelector('.tei-title-en') || {}).textContent || '';
+
+    // ---- DOM-free metadata extraction from the EpiDoc-CN edition (mirrors the build scripts) ----
+    const X = xml || '';
+    const pick = re => { const m = X.match(re); return m ? m[1].trim() : ''; };
+    const when = pick(/<origDate\b[^>]*\bwhen="([^"]*)"/);
+    const era = pick(/<origDate\b[^>]*\bn="([^"]*)"/);
+    const period = meta.period || pick(/<origDate\b[^>]*period="sino:dynasty:([^"]*)"/);
+    const w = pick(/<width quantity="([^"]+)"/), h = pick(/<height quantity="([^"]+)"/);
+    const condRaw = pick(/<condition>([\s\S]*?)<\/condition>/).replace(/\s+/g, ' ');
+    const condParts = condRaw.split(' / ');
+    const condZh = condParts.length > 1 ? condParts[0] : condRaw, condEn = condParts.length > 1 ? condParts[1] : '';
+    const refs = [...X.matchAll(/<bibl><ref target="#([^"]+)"\/>(?:<citedRange[^>]*>([^<]*)<\/citedRange>)?<\/bibl>/g)]
+      .map(m => ({ key: m[1], pages: (m[2] || '').trim() }));
+    const persNames = [...new Set([...X.matchAll(/<persName\b[^>]*>([\s\S]*?)<\/persName>/g)]
+      .map(m => m[1].replace(/<[^>]+>/g, '').trim()).filter(Boolean))];
+
+    // ---- character popover (forward index → other carved occurrences) ----
+    const pop = document.getElementById('char-pop');
+    const CJK = /[㐀-鿿豈-﫿\u{20000}-\u{2A6DF}]/u;
+    function hidePop() { pop.classList.add('hidden'); }
+    function showPop(ch, x, y) {
+      const occ = charFwd[ch];
+      pop.innerHTML = '';
+      pop.append(el('div', { class: 'row', style: 'justify-content:space-between' },
+        el('span', { class: 'cjk', style: 'font-size:2rem', text: ch }),
+        el('span', { class: 'small', text: occ ? T(`${occ.length} occurrence${occ.length > 1 ? 's' : ''}`, `${occ.length} 處`) : T('not indexed', '未索引') })));
+      if (occ && occ.length) {
+        const grid = el('div', { class: 'occ-grid', style: 'margin-top:.4rem' });
+        for (const o of occ.slice(0, 8)) {
+          const card = el('a', { class: 'occ', href: 'inscription.html?id=' + encodeURIComponent(o.insc) });
+          const img = el('img', { loading: 'lazy', alt: ch, src: SS.imageURL('characters/' + o.image) });
+          img.onerror = () => { img.replaceWith(el('div', { class: 'imgfallback cjk', text: ch })); };
+          card.append(img, el('div', { class: 'small', text: `${o.insc} ${o.col}.${o.row}` }));
+          grid.append(card);
+        }
+        pop.append(grid);
+        pop.append(el('a', { class: 'small', href: 'characters.html?c=' + encodeURIComponent(ch), text: T('See all in the character index →', '於字形索引中查看全部 →') }));
+      }
+      pop.classList.remove('hidden');
+      const pw = 260, ph = pop.offsetHeight || 200;
+      pop.style.left = Math.min(x, window.innerWidth - pw - 12) + 'px';
+      pop.style.top = Math.min(y + 14, window.innerHeight - ph - 12) + 'px';
+    }
+    function wireEdition(node) {
+      if (!node) return;
+      node.addEventListener('click', e => {
+        let ch = '';
+        const g = e.target.closest && e.target.closest('.tei-g');
+        if (g) ch = (g.textContent || '').trim();
+        if (!CJK.test(ch) && document.caretRangeFromPoint) {
+          const r = document.caretRangeFromPoint(e.clientX, e.clientY);
+          if (r && r.startContainer.nodeType === 3) ch = (r.startContainer.textContent || '')[r.startOffset] || '';
+        }
+        const m = ch && ch.match(CJK);
+        if (m) { e.stopPropagation(); showPop(m[0], e.clientX, e.clientY); }
+        else hidePop();
+      });
+    }
+    document.addEventListener('click', e => { if (!pop.contains(e.target) && !(e.target.closest && e.target.closest('.tei-edition'))) hidePop(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') hidePop(); });
+
+    // ---- render (re-runnable on language toggle) ----
+    function render() {
+      // year label, properly ordered per language: "570 CE" / "西元570年".
+      // @when is ISO 4-digit-zero-padded ("0570", or "0570-01-01"); strip the pad
+      // from the year for display only — never parseInt (would drop a month/day part).
+      const ceLabel = y => { const s = String(y).replace(/^0+(\d)/, '$1'); return T(s + ' CE', '西元' + s + '年'); };
+      document.getElementById('crumb').innerHTML =
+        `<a href="index.html">${T('Home', '首頁')}</a> › <a href="browse.html">${T('Catalogue', '目録')}</a> › ${esc(id)}`;
+
+      const hd = document.getElementById('hd'); hd.innerHTML = '';
+      const header = el('div', { class: 'reading-header' });
+      header.append(el('h1', { class: 'cjk', style: 'color:var(--bss-gold-text)', text: zhTitle }));
+      if (enTitle) header.append(el('h1', { style: 'font-family:var(--bss-serif);font-size:1.15rem;color:var(--bss-ink-2);font-weight:600', text: enTitle }));
+      const badges = el('div', { class: 'pill-row' },
+        el('span', { class: 'badge maroon', text: id }),
+        meta.site ? el('a', { class: 'badge', href: 'browse.html?site=' + encodeURIComponent(meta.site), text: SS.siteLabel(meta.site, places) }) : null,
+        period ? el('span', { class: 'badge gold', text: SS.dynLabel(period) }) : null,
+        meta.genre ? el('span', { class: 'badge', text: SS.genreLabel(meta.genre) }) : null,
+        when ? el('span', { class: 'badge', text: (era ? era + ' · ' : '') + ceLabel(when) }) : null);
+      header.append(badges);
+      hd.append(header);
+
+      app.innerHTML = '';
+      // edition + translation columns
+      const shell = el('div', { class: 'reading-shell' });
+      const left = el('section', { class: 'reading-view' }, el('div', { class: 'col-h', text: T('Edition 録文', '録文') }));
+      if (editionNode) left.append(editionNode.cloneNode(true));
+      else left.append(el('p', { class: 'muted', text: T('No transcription available.', '無録文。') }));
+      if (apparatusNode) left.append(apparatusNode.cloneNode(true));
+      const right = el('section', { class: 'reading-view' }, el('div', { class: 'col-h', text: T('Translation 英譯', '英譯') }));
+      if (transNode) right.append(transNode.cloneNode(true));
+      else right.append(el('p', { class: 'muted', text: T('No translation available.', '暫無英譯。') }));
+      shell.append(left, right);
+      app.append(shell);
+      // re-wire the freshly cloned edition for the popover
+      wireEdition(left.querySelector('.tei-edition'));
+
+      // metadata + references
+      const grid = el('div', { class: 'reading-shell', style: 'margin-top:var(--bss-space-6)' });
+      // properties
+      const propBox = el('section', { class: 'reading-view meta-panel' }, el('div', { class: 'col-h', text: T('Properties 形制', '形制') }));
+      const dl = el('dl');
+      const addRow = (k, v) => { if (v) { dl.append(el('dt', { text: k }), v instanceof Node ? el('dd', null, v) : el('dd', { text: v })); } };
+      addRow(T('Identifier', '編號'), id);
+      addRow(T('Site', '刻經址'), meta.site ? el('a', { href: 'browse.html?site=' + encodeURIComponent(meta.site), text: SS.siteLabel(meta.site, places) }) : '');
+      addRow(T('Dynasty', '朝代'), period ? SS.dynLabel(period) : '');
+      addRow(T('Date', '紀年'), when ? (era ? era + ' (' + ceLabel(when) + ')' : ceLabel(when)) : '');
+      addRow(T('Genre', '類型'), meta.genre ? SS.genreLabel(meta.genre) : '');
+      if (h || w) addRow(T('Dimensions', '尺寸'), `${h || '?'} × ${w || '?'} ` + T('cm', '厘米'));
+      addRow(T('Condition', '狀況'), T(condEn || condZh, condZh || condEn));
+      propBox.append(dl);
+      if (persNames.length) {
+        propBox.append(el('div', { class: 'col-h', style: 'margin-top:var(--bss-space-4)', text: T('Named entities 名物', '名物') }));
+        propBox.append(el('div', { class: 'pill-row' }, persNames.slice(0, 20).map(p => el('span', { class: 'badge cjk', text: p }))));
+      }
+
+      // references
+      const refBox = el('section', { class: 'reading-view' }, el('div', { class: 'col-h', text: T('References 著録', '著録') }));
+      if (refs.length) {
+        const ul = el('ul', { class: 'ref-list' });
+        for (const r of refs) {
+          const b = biblio[r.key];
+          ul.append(el('li', null,
+            el('a', { class: 'sigle', href: 'bibliography.html?q=' + encodeURIComponent(b ? b.sigle : r.key), text: b ? b.sigle : r.key },),
+            r.pages ? el('span', { text: ', ' + r.pages }) : null,
+            b && b.citation ? el('div', { class: 'small', text: b.citation }) : null));
+        }
+        refBox.append(ul);
+        refBox.append(el('div', { class: 'small muted', style: 'margin-top:.5rem', text: T(`${refs.length} reference${refs.length > 1 ? 's' : ''}`, `${refs.length} 條著録`) }));
+      } else refBox.append(el('p', { class: 'muted', text: T('No references recorded.', '無著録。') }));
+
+      grid.append(propBox, refBox);
+      app.append(grid);
+
+      // discreet edit affordance — opens the editor, which proposes a PR
+      app.append(el('div', { class: 'edit-affordance small muted', style: 'margin-top:var(--bss-space-6);text-align:right' },
+        el('a', { href: 'editor.html?id=' + encodeURIComponent(id),
+          title: T('Edit this edition and open a pull request', '編輯此版本並開啟拉取請求'),
+          text: T('✎ Propose a correction', '✎ 提交修正') })));
+    }
+    onLang(render);
+  });
+  </script>
+</body>
+</html>

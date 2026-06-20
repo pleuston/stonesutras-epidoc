@@ -1,0 +1,1809 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shaanxi_volume2" xml:lang="en">Shaanxi Volume 2</title>
+                <title n="shaanxi_volume2" xml:lang="zh">陜西省第二卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="2"/>
+            </seriesStmt>
+
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date/>
+                <respStmt>
+                    <name/>
+                </respStmt>
+                <item/>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Roesch_Qijiefomingjing">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">《七階佛名經》：一組連貫的儀規文本？</head>
+                <head type="author">石<space n="1"/>翠</head>
+
+                <div>
+                    <head>金川灣石窟（龍朔二年至咸亨元年之間）</head>
+                    <p>金川灣石窟東西兩壁營建於唐龍朔二年至咸亨元年（662－670）之間，刻有三階教創始人信行（540－594）編纂的經文。其中，西壁最底層北端現存殘刻十行，共三段經文，末行“作《七階佛名經》一卷”。</p>
+                    <p>第一段經文僅存第60行（復原）的一字，“行”，屬於《涅槃經》中廣爲人知的“無常偈文”部分。<note>比對敦煌寫本<foreign xml:lang="en">BD</foreign>2881和<foreign xml:lang="en">S.</foreign>2360，第60行可復原爲《涅槃經》中的名偈“無常偈文”：“諸行無常，是生滅法，生滅滅已，寂滅爲樂。”（《大般涅槃經》T#7，1：204c23－24；《大般涅槃經》T#374，12：450a16，451a1；《大般涅槃經》T#375，12：692a13，693a1）因此，信行所編經文現存三段：《無常偈文》《晝夜六時發願法》，及《六時禮拜佛法大剛（綱）》（詳見下文）。</note>
+                            第二段由七行組成（編號爲61－67），其標題爲《晝夜六時發願法》（以下簡稱《發願法》），<note>該標題未存，可能在第60行。</note>
+                                爲踐行文本，<note>根據“踐行理論（<foreign xml:lang="en">performance
+                                theory</foreign>）”，踐行文本着重關注實踐和行爲，并用於宗教儀式，見格萊姆斯<ref type="biblio" target="Grimes2006"/>，見下文注<ptr type="footnote" target="ritual_studies_zh"/>。</note>
+                                爲修行者在作爲見證神佛的“十方三世諸佛”前念誦的發願文。修行者在觀想和禮敬佛、法、僧三寶後，需做懺悔，<note>郭麗英譯“懺悔”一詞爲“<foreign xml:lang="en">la confession et le
+                                regret</foreign>”，即在儀式中懺悔過失和悔過的行爲，見郭麗英<ref type="biblio" target="Kuoliying1994">第7頁</ref>。葛利伊（<foreign xml:lang="en">Erik
+                                Greene</foreign>）認爲，在英語中，該詞譯作“<foreign xml:lang="en">repentance</foreign>”或“<foreign xml:lang="en">confession</foreign>”，但“<foreign xml:lang="en">repentance</foreign>”更能體現原意，中國的懺悔儀式側重“通過自願認罪和接受應得的懲罰來懇求寬恕，這是佛教實踐最終的核心”，見葛利伊<ref type="biblio" target="Greene2021">第162－204頁</ref>。
+                                因此，本文將“懺悔”英譯作“<foreign xml:lang="en">repentance</foreign>”。</note>
+                        以益衆生。不過，《發願法》既未説明要懺悔之罪行，也未解釋懺悔之方式，而是另有目的地列出適合爲衆生積累功德的做法，以及將所得功德迴向給衆生的方式。這樣一來，所刻經文有三分之二内容爲指示衆生行事，使他們最終達到“皆悉上品往生一切净土”和“萬民安樂”。 </p>
+                    <p>第三段緊接第二段，名爲《六時禮拜佛法大剛（綱）》（以下簡稱《大綱》）。<note>該標題見第67和68行。</note>從儀式用語來看，這是一部儀軌文本，<note xml:id="ritual_studies_zh">儀式研究區分描述性文本、儀軌文本和踐行文本，以闡明它們在儀式中各自的作用。描述性文本從外部角度描述儀式行爲，儀軌文本則規定做什麽或如何説，踐行文本提供要講的儀式用語。杜柯<ref type="biblio" target="Duecker2004">第9－10頁</ref>。</note>旨在指導修行者如何每日六次禮拜佛法。修行者除燒香、入身廟堂、觀佛和拜佛之外，還需念誦或誦詠佛陀的名號。這種念誦是經文第二部分提到的懺悔儀式。<note>一般而言，懺文描述或規定了悔過的儀式。通常在儀式中誦讀。因此按照前文所述，該文本屬於踐行文本。這類文本和儀式的目的是清贖前世和今生的過失。此舉不僅可助佛教僧侣恢復其在僧團中的良好形象，還可爲出家和在家信衆實現成功且無障礙的禪修，治愈疾病以及鋪平解脱之路，見葛利伊<ref type="biblio" target="Greene2021">第159頁</ref>；關於懺悔的綜述，見第162－163頁。</note>
+                        屬於儀軌文本的這一部分則規定了一天中，在何時，以何方式來誦讀何組佛號。</p>
+                    <p>修行者應每日六次單獨念誦某一組佛號，而僅需簡短誦讀其他幾組，説出它們各自所屬組别即可。單獨念誦的三組佛號分别是“五十三”“三十五”“二十五”佛號。此外，對這些佛要有“如在目前”之思。《大綱》文末建議修行者“應作如是清净懺悔”，最後，以經題與卷數“《七階佛名經》一卷”作結。</p>
+                    <p>西壁最底層的儀軌禮懺文本原刻應比現存部分長得多，刻文因洞窟入口處墻壁坍塌而大部分毁失。原在較爲上方的《妙法蓮華經》第一卷開頭也已不存。儘管如此，通過比對經藏可推測《妙法蓮華經》刻文原本的行數，并由此可估算出已佚失的禮儀文本有60行。</p>
+                    <p>下文將聯繫更廣泛的文本群或一些反復出現的相關文本元素建構出金川灣刊刻《七階佛名經》的文獻背景。<note>感謝温狄婭、何書群等爲本文提供改進意見。</note>本文依次分析幾處石窟、敦煌寫本和智昇（活動於700－740年左右）的入藏撰述，從而論證這些由多種文本元素組合而成的文本或材料，可構成同一種文本體裁或類型，因爲它們享有共同的特點與表徵。此外，作爲對比，本文還參考幾個同樣有類似組合的元素，但不足以看作同一類文本的範例。</p>
+
+                    <figure rend="center" xml:id="DAZHUSHENGKU_CUTFRONTAL29a_frames.jpg" n="figure">
+                        <head xml:lang="en"><!--Mount Bao, -->Dazhusheng Cave; entrance and western
+                            portion of outside wall; stitch (optically distorted) of two photographs
+                            taken in 2006</head>
+                        <head xml:lang="zh"><!--河南寶山-->大住聖窟入口和西面外墻全貌，及刻經分布示意圖。合成照片（部分扭曲），2006年拍攝</head>
+                        <graphic width="150mm" url="DAZHUSHENGKU_CUTFRONTAL29a_frames.jpg"/>
+                        <label xml:lang="zh">方框内刻銘編號爲： <hi rend="bold">1</hi> 大住聖窟開皇九年（589）題記； <hi rend="bold">2</hi>《嘆三寶偈》； <hi rend="bold">3</hi>《妙法蓮華經》卷五：《如來壽量品》節文（T#262，9：43b12－44a4）； <hi rend="bold">4a</hi>
+                            那羅延神王； <hi rend="bold">4b</hi> 迦毗羅神王； <hi rend="bold">5</hi>《勝鬘師子吼一乘大方便方廣經》節文（T#353，12：220c27－221a4）；<hi rend="bold">6</hi>《妙法蓮華經》卷五：《分别功德品》節文（T#262，9： 44c19－45b25）； <hi rend="bold">7a</hi> 张文逹題記； <hi rend="bold">7b</hi> 阿彌陀佛和二菩薩龕題記； <hi rend="bold">8</hi> 《大集經<hi rend="smaller">•</hi>月藏分<hi rend="smaller">•</hi>法滅盡品》節文（T#397，13：374c27－375a22）； <hi rend="bold">9</hi>
+                            出自《佛説佛名經》的二十五佛名（T#441，14：159c－161c）； <hi rend="bold">10</hi>
+                            出自《佛説觀藥王藥上二菩薩經》的五十三佛名（T#1161，20：663c8－29）； <hi rend="bold">11</hi>
+                            出自《决定毗尼經》的三十五佛名（T#325，12：38c21－39a6）和出自《觀虚空藏菩薩經》的十佛名（T#409，13：679a25－679b1）；
+                                <hi rend="bold">12</hi>《略禮七階佛名懺悔等文》和八階佛名；<hi rend="bold">13</hi>
+                            唐乾封二年（667）劉貴寶題記； <hi rend="bold">14</hi> 後周顯德元年（954）彰德軍題記； <hi rend="bold">15</hi> 唐永徽三年（652）題記。 </label>
+                        <label xml:lang="en"> Numbers in frames refer to: <hi rend="bold">1</hi>
+                            Votive inscription dated to 589; <hi rend="bold">2</hi> Verses Praising
+                            the Three Gems; <hi rend="bold">3</hi> Excerpt from the <hi rend="italic">Lifespan of the Thus Come One Chapter</hi> of the <hi rend="italic">Lotus Sutra</hi> (T#262, 9: 43b12–44a4); <hi rend="bold">4a</hi>
+                            <hi rend="italic">deva</hi> King <foreign xml:lang="ja">Nārāyaṇa</foreign>; <hi rend="bold">4b</hi>
+                            <hi rend="italic">deva</hi> King Kapila; <hi rend="bold">5</hi> Excerpt
+                            from the <hi rend="italic">
+                                <foreign xml:lang="sa">Śrīmālādevī-siṃha-nāda-sūtra</foreign>
+                            </hi> (T#353, 12:
+                            220c27–221a4); <hi rend="bold">6</hi> Excerpt from the <hi rend="italic">Distinctions in Benefit Chapter</hi> of the <hi rend="italic">Lotus
+                                Sutra</hi> (T#262, 9: 44c19–45b25); <hi rend="bold">7a</hi> Votive
+                            inscription by Zhang Wenda; <hi rend="bold">7b</hi> Votive inscription
+                            for niche with <foreign xml:lang="ja">Amitābha</foreign> and two
+                            bodhisattvas; <hi rend="bold">8</hi> Excerpt from the <hi rend="italic">Chapter on the Complete Disappearance of the Dharma</hi> of the <hi rend="italic">Moon-Store Section </hi> of the <hi rend="italic">Great Extensive Collection of Sutras </hi> (T#397, 13:
+                            374c27–375a22); <hi rend="bold">9</hi> Twenty-five Buddha names from the
+                                <hi rend="italic">Sutra of Buddha Names</hi> (T#441, 14: 159c–161c);
+                                <hi rend="bold">10</hi> Fifty-three Buddha names from the <hi rend="italic">Visualization of the Two Bodhisattvas, the King of
+                                Medicine and the Superior Physician </hi> (T#1161, 20: 663c8–29);
+                                <hi rend="bold">11</hi> Thirty-five Buddha names from the <hi rend="italic">Jueding pini jing</hi> (T#325, 12: 38c21–39a6) and
+                            names of the Buddhas of the Ten Directions from the <hi rend="italic">Sutra on the Visualization of the Bodhi­sattva <foreign xml:lang="sa">Ākāśagarbha</foreign>
+                            </hi> (T#409, 13: 679a25–679b1); <hi rend="bold">12</hi>
+                            <hi rend="italic">Abridged Text of Reverencing the Buddha Names in Seven
+                                Rosters and Repentance, etc.</hi> and eight rosters of Buddha names;
+                                <hi rend="bold">13</hi> Votive inscription by Liu Guibao dated to
+                            667; <hi rend="bold">14</hi> Votive inscription by Zhang­de Jun dated to
+                            954; <hi rend="bold">15</hi> Votive inscription dated to 652. </label>
+                    </figure>
+
+                    <p>本文先參考具有類型特徵的經文來定義這類體裁和元素組群：<list type="ordered">
+                            <item>經題爲《七階佛名經》；</item>
+                            <item>含與《發願法》及《大綱》的對應部分；</item>
+                            <item>含出自《决定毗尼經》的懺悔文（見下文）；</item>
+                            <item>不同的佛名列表，下文稱其爲“儀式列表”，表明這些名號大多用於儀式。</item>
+                        </list>
+                        本文推測，這類特徵豐富的經文或許被儀式參與者視爲《七階佛名經》之類的範例。智昇編成《集諸經禮懺儀》（以下簡稱《集諸經禮懺儀》，T#1982）之前，没有具備所有這些要素的範例。 </p>
+                    <p>明確這些經文之間的關聯，意義重大。這些文本的差异頗大，不可基於現代語文學對文本的理解而認定其是某單一文本的“版本”或“本子”。例如，爲相似文本重構一個自認爲有意義的原始文本（德語：<hi rend="italic">
+                            <foreign xml:lang="en">Urtext</foreign>
+                        </hi>）。
+                            <note><!--關於在文本批評範疇内的定義，及兩個原始文本的變體是否算作不同於原始文本的範例還是衍生物，見山道明SCHRÖDER 1994, 格林瑟姆GREETHAM 1993。-->在佛經研究中的相關理論和概念，見那體慧
+                                <ref type="biblio" target="Nattier2003">第14－16頁</ref>。</note>
+                        不同於此，本文認爲，儘管細節上存在許多差异，還有足够相同特徵的文本可能曾被視爲“同一”類别的文本，正如一首耳熟能詳的樂曲以不同方式演奏出來，仍可看作“同一”曲子。</p>
+                    <p>本文的研究建構具有實驗性，以期拋磚引玉。本文一方面嘗試確定同屬金川灣《七階佛名經》組群或體裁的文本和元素群；另一方面，試圖劃定文本群的各種範例的變化範圍及演變。探討這些問題讓我們認識到文本或文本中的儀軌在一定程度上互相關聯，這個嘗試因此可能具有指示性意義。</p>
+                    <p>學界目前普遍認爲，《七階佛名經》源於中國由來已久的懺悔文。<note>有關《七階佛名經》的重要研究有：矢吹慶輝 <ref type="biblio" target="Yabuki1927">第512－536頁</ref>；李玉珉<ref type="biblio" target="LeeYumin1998">第18頁，第21－26頁</ref>；郭麗英<ref type="biblio" target="Kuoliying1994">第111－147頁</ref>；韋聞笛 <ref type="biblio" target="Adamek2015">第126－131頁</ref>和<ref type="biblio" target="Adamek2017">第16－32頁</ref>；魏立博<ref type="biblio" target="Williams2002">尤其是第159－196頁</ref>；張總<ref type="biblio" target="ZhangZong2013">第486－551頁</ref>；羅炤<ref type="biblio" target="LuoZhao2010">第164－177頁</ref>；以及楊學勇<ref type="biblio" target="Yangxueyong2016"/>。</note>
+                        根據此經，懺悔儀式在被召唤而來的多位佛祖面前進行，并由他們見證。如果儀式成功，佛陀則會顯現，以示獎勵。參與者反復吟誦幾組佛號，同時念誦其他經文，比如刊刻在金川灣的經文。文本通過細緻分析材料處理和編排，并歸類每個範例，嘗試提出看待這組文本的新視角。换而言之，本文重點討論選用的每部刻經的刊刻位置，以及書寫刊刻方式。本文所選範例僅限於鎸刻年代與金川灣刻經相近者。 </p>
+                    <p>下文討論8個範例，6個的完成年代早於金川灣，或大致同期，2個比金川灣晚70年左右。其中，河南、河北和山西的石窟刻經較早，兩種敦煌寫本和另一《大正藏》本較晚。還有許多敦煌寫本可歸入本文定義的《七階佛名經》文本組或體裁。但這些文本出現較晚（約9或10世紀），不納入考察範圍。</p>
+                    <p>在研究以下每個範例的表達形式及其形成背景時，必須關注遺址的整體特徵。若全面描述每一遺址，必將超出本文的討論範圍。因此，本文僅涉及遺址與經文分析有關的各項特徵。</p>
+
+                </div>
+                <div>
+                    <head>大住聖窟（開皇九年）</head>
+
+                    <p>河南省安陽縣寶山靈泉寺大住聖窟所刻《七階佛名經》（<ptr target="FIG.15_Total_view_of_Dazhushengku_DSCF0295.JPG"/>）爲本文探討的首個範例。大住聖窟内外都刻造一系列刻銘和圖像。<note>該窟的刻銘與圖像的總數，見：最早的出版物《寶山靈泉寺》<ref type="biblio" target="BaoshanLingquansi1991"/>；何恩之<ref type="biblio" target="Howard1996">第20－24頁</ref>；李玉珉<ref type="biblio" target="LeeYumin1998"/>年的開創性研究（英語版李玉珉<ref type="biblio" target="LeeYumin1999"/>）；李琛妍 <ref type="biblio" target="LeeSonyaS2010">第59－62頁</ref>，是在李玉珉研究成果基礎上發表的文章；韋聞笛<ref type="biblio" target="Adamek2015">第120－131頁</ref>和<ref type="biblio" target="Adamek2017">第16－26頁</ref>。</note>
+                        窟内窟外各有一處造像題記，紀年均爲隋開皇九年（589），無供養人署名。 <note>1號刻銘位於外墻上護法神那羅延像的上方（<ptr target="DAZHUSHENGKU_CUTFRONTAL29a_frames.jpg"/>）：“大住聖窟/大隋開皇九年己酉歲敬/造。窟用功一千六百二十四，/像世尊用功九百。”其録文見李玉珉<ref type="biblio" target="LeeYumin1998">第8頁</ref>。</note>
+                        下文先討論與《七階佛名經》相關的刻銘和圖像志特徵，然後探討與金川灣和三階教有關的遺址特徵。</p>
+                    <p>大住聖窟西壁外墻第二區域中間刻有二十五佛名（9號刻銘，<ptr target="BS_r_outside_25Buddhanames_G7SB1464.jpg"/>）。該組佛名出自《佛説佛名經》（T#440，14：159c15－161c1）。<note>韋聞笛<ref type="biblio" target="Adamek2017">第22頁</ref>。</note> 其下方，即西墻最下一排刻有五十三佛名（10號刻銘，<ptr target="BS_r_outside_53Buddhanames_G7SB1465.jpg"/>），出自儀軌經文《觀藥王藥上二菩薩經》（T#1161，20：663c8－29；以下簡稱《觀藥王》）。
+                            <note>大住聖窟每一佛名前都刻有“南無”二字，《大正藏》本《觀藥王藥上二菩薩經》（T#1161，20：663c8－29）則無。</note>
+                        其左側（東側）刻有三十五佛名（11號刻銘，與洞内的佛名相同），出自《决定毗尼經》（T#325，12：38c21－39a6）。
+                                <note>此處經文唯一的區别是，《大正藏》本最後八組佛名末尾非“佛”字，而是“如來”，而在大住聖窟僅用“佛”字。經題的英語譯文見韋聞笛<ref type="biblio" target="Adamek2017">第20頁</ref>。皮彤<ref type="biblio" target="Python1973">第83－136頁</ref>將藏文本譯成法語。此經的梵語和巴利語經題分别是 <hi rend="italic">
+                                <foreign xml:lang="sa">Vinaya-viniścaya</foreign>
+                            </hi>和<hi rend="italic">
+                                <foreign xml:lang="sa">Upāliparipṛcchā-sūtra</foreign>
+                            </hi>。</note>
+                            此經譯者舊傳爲竺法護（<foreign xml:lang="sa">Dharmarakṣa</foreign>，230?－316，活動於265－308年）。<note>郭麗英<ref type="biblio" target="Kuoliying1994">第136頁</ref>。此經在7世紀末和8世紀有兩個譯本，遠在大住聖窟刻經之後，因此不納入討論範圍。魏立博<ref type="biblio" target="Williams2002">第34頁，注32</ref>推斷：最早譯本并非出自竺法護，而是曇無讖 （<foreign xml:lang="sa">Dharmakṣema</foreign>）（385－433）。 </note>
+                    </p>
+                    <figure rend="center" xml:id="BS_r_outside_fayuanwen_G7SB1482.jpg" n="figure">
+                        <head xml:lang="zh">大住聖窟12號刻銘，《略禮七階佛名懺悔等文》。2006年拍攝</head>
+                        <head xml:lang="en">The <hi rend="italic">Abridged Text of Reverencing the
+                                Buddha Names in Seven Rosters and Repentance, etc.</hi> carved on
+                            stone no. 12 outside Dazhusheng Cave at Mount Bao; photograph taken in
+                            2006</head>
+
+                        <graphic url="BS_r_outside_fayuanwen_G7SB1482.jpg"/>
+                    </figure>
+
+                    <p>大住聖窟11號刻銘上的三十五佛名<note>窟内的佛名刻在佛像旁邊，後面是過去七佛的圖像與名號。</note>後緊接《觀虚空藏菩薩經》（T#409，13：
+                        679a25－679b1）的十方佛名。
+                                <note>《觀虚空藏菩薩經》主要記載菩薩、十佛、五十三佛和三十五佛外的佛名。這些佛名較之《决定毗尼經》《觀藥王》略有不同。見魏立博<ref type="biblio" target="Williams2002">第35頁，注32</ref>。</note>
+                    </p>
+                    <p>大住聖窟與金川灣的關聯至此一目了然。也就是説，除了十方諸佛外，這裏的其他三組佛正是信行在金川灣刻經《大綱》中提到的誦經對象。此外，金川灣刻經《發願法》也提及作爲儀式主持的十方諸佛。</p>
+                    <p>大住聖窟外墻最下面一排石面的最東側（12號刻銘）有四部分文字（<ptr target="BS_r_outside_fayuanwen_G7SB1482.jpg"/>）：<list type="ordered">
+                            <item> 標題；</item>
+                            <item>有排序的八組佛名名列；</item>
+                            <item>《决定毗尼經》的節文，正是窟内外三十五佛的懺悔文（12號刻銘）；
+                                        <note><!--“中央研究院”藏12號刻銘拓片已在互聯網公布，網址是https://catalog.digitalarchives.tw/item/00/33/3c/e6.html。-->録文見韋聞笛<ref type="biblio" target="Adamek2015">第128頁，注12</ref>。這則銘文的英語譯文見魏立博 <ref type="biblio" target="Williams2002">第123－124頁</ref>，韋聞笛<ref type="biblio" target="Adamek2015">第127－128頁</ref>和<ref type="biblio" target="Adamek2017">第21－22頁</ref>。《决定毗尼經》節文與《大正藏》本（T#325，12：39a7－27）相對應。</note>
+                            </item>
+                            <item>結尾，也見於智昇《集諸經禮懺儀》。<note>對應《大正藏》本《集諸經禮懺儀》（T#1982，47：457a20－27）的最後一節，由韋聞笛（<foreign xml:lang="en">Wendi Leigh
+                                        Adamek</foreign>）於2005年現場考察時轉録，并發表於韋聞笛<ref type="biblio" target="Adamek2015">第28頁，注12</ref>。</note>
+                            </item>
+                        </list>下文討論這些元素與金川灣的關係。 </p>
+                    <p>首先是其標題《略禮七階佛名懺悔等文》特殊。<note>所存殘文爲：“略禮七□□□懺悔等文。”其中，“略”字也見於《開元釋教録》（T#2154，55：477－723）。魏立博<ref type="biblio" target="Williams2002">第159－160頁對此已作討論</ref>。</note>該標題與出現在金川灣刻經結尾處經題《七階佛名經》類似，這是大住聖窟與金川灣第二個相似之處。<note>
+                            這裏還另有兩段文字，金川灣無類似刻文。</note>
+                    </p>
+                    <p>上列第二段文字，即有排序的八組佛名名列，<note>根據2006年所拍攝的照片（<ptr target="BS_r_outside_fayuanwen_G7SB1482.jpg"/>），録文如下：“南无□□□/光明如□□□佛等一切諸佛、南无毗婆施/如來過去七□等一切諸佛、南无普光如來/五十三佛等一切諸佛、南无東方善徳如來/十□□□
+                            一切諸佛、南无拘那提如來賢劫/千佛□□□諸佛、南无釋迦牟尼如來卅五/佛□□□諸佛、南无十方无量佛等一切諸/佛、□□過現未來十方三世一切諸佛<!--歸命/。-->……”。</note>
+                                引出了一個與《七階佛名經》有關的難題。《七階佛名經》標題中提到七組佛，大住聖窟却有八組已排序的佛名列。這八組名列與所謂“七階”有何關係？魏立博發現，目前所知的《七階佛名經》皆非嚴格的七組佛名。<note>魏立博<ref type="biblio" target="Williams2002">第197－199頁</ref>。</note>大住聖窟有八組佛名列，後文還有九或十組的例子。<note>著名的敦煌寫本<foreign xml:lang="en">S.59</foreign>斷代爲9或10世紀，上有九組佛名。矢吹慶輝<ref type="biblio" target="Yabuki1927">第512和534頁，和注4</ref>，通過這份材料將“七階佛名”與三階教相聯繫。</note>
+                    </p>
+
+
+                    <!-- <figure rend="center" xml:id="FIG.5_Fenglongshan_inside_view.JPG" n="figure">
+                        <head xml:lang="zh">河北省元氏縣封龍山3號窟内景。2006年拍攝</head>
+                        <head xml:lang="en">Interior of cave 3 at Mount Fenglong; photograph taken in
+                            2006</head>
+                        <graphic url="FIG.5_Fenglongshan_inside_view.JPG"/>
+                    </figure>-->
+                    <p><!--&gt;-->“七階”的“階”到底是何意？
+                                學界目前看法不一。有學者重構了大住聖窟有排序的佛列名，試圖佐證此佛列名實爲七組。<note>張總提出，第八組名列衹是概而言之，見張總<ref type="biblio" target="ZhangZong2020">第51頁</ref>。羅炤未計第一行，見羅炤<ref type="biblio" target="LuoZhao2010">第164、166和167頁</ref>。</note>
+                        <anchor xml:id="saptapuja_2_zh"/>另一些學者則認爲，“階”字最初可能指經文所述儀式中向上發展的“步驟”或“階段”。<note xml:id="saptapuja_zh">平川彰的研究表明，敦煌寫本的標題支持以七肢儀式結構來解釋；廣川堯敏<ref type="biblio" target="Hirokawa1982">第73和74頁</ref>。<!--楊學勇傾向於這種解釋，將大住聖窟標題英譯爲：删節版《七階佛名經》儀式中的懺悔文；楊學勇<ref type="biblio" target="Yangxueyong2016">第92頁</ref>。-->斯蒂文森梳理中國禮儀文本，整理爲印度的七分程序；斯蒂文森<ref type="biblio" target="Stevenson1987">第447頁</ref>。繼斯蒂文森之後，哈伯德（亦作霍巴德，<foreign xml:lang="en">Jamie
+                                Hubbard</foreign>）也提出中國禮儀中的七重儀式結構可能來自印度的七重儀式（<hi rend="italic">
+                                <foreign xml:lang="sa">saptapūjā</foreign>
+                            </hi>）；哈伯德<ref type="biblio" target="Hubbard2001">第23頁，注77</ref>。參見魏立博<ref type="biblio" target="Williams2002">第198－203、231頁</ref>。</note>而金川灣石刻中信行撰《大綱》“階”的意思明顯與佛名組有關。<note>信行寫道：“觀此七階佛如在目前。”他可能衹是指儀式的名稱。但他在前面的一句話中也用“階”來指代儀式中要誦讀的單組佛陀：“餘階捴唱。”後來保存在敦煌寫本中的《七階佛名經》沿用了信行的説法，將諸佛群稱爲“階”，而這些組或排的數目從未是七。關於在金川灣重復了三次的“餘階捴唱”，《大正藏》本《集諸經禮懺儀》（T#1982，47：465c5－7）全部將“階”作“皆”，因而這句話爲“餘皆捴唱”。</note>
+                        因此，信行極可能重新解讀了“階”字，將其從表示儀式結構中的元素變更爲表示佛名组的量詞。 </p>
+
+                    <p>
+                                大住聖窟的第三段刻銘摘自《决定毗尼經》，位於外壁最下方，但是，金川灣刻經無這段經文。不過，金川灣石刻《大綱》最後一句出自《决定毗尼經》（T#325，12：39a28－29），<note>如魏立博提出，《大綱》最後一句應是信行直接從《决定毗尼經》中摘取而來，然後又重新規劃并抄寫了三十五佛名，將其歸於《七階佛名經》下，見魏立博<ref type="biblio" target="Williams2002">第132－133頁</ref>。</note>
+                        雖未見其刻於大住聖窟，但兩者仍有關聯。 </p>
+
+                    <p>
+                        總而言之，大住聖窟西側外墻的二十五、五十三、三十五和十佛名列皆與《七階佛名經》有關，外墻最下端的標題也是如此。八組排序的佛名，甚至《决定毗尼經》節文也似乎可以佐證這一現象。因此，通過在大住聖窟發現的這些要點，可以將其歸類於《七階佛名經》文本組，且是具有較爲分散的關聯的一個範例。 </p>
+                    <p>大住聖窟和金川灣之間的聯繫還可從前者的其他特徵中洞悉。首先，學者通過歷史材料和實物資料發現尊崇地論宗<note>這個學派尊奉討論菩薩道“十地”的《十地經》（<hi rend="italic">
+                                <foreign xml:lang="sa">Daśabhūmika-sūtra</foreign>
+                            </hi>）和東亞傳統上認爲世親（<foreign xml:lang="sa">Vasubandhu</foreign>）著的《十地經論》（T#1522）爲根本。《十地經》既爲獨立經本（《漸備一切智德經》T#285，《十住經》T#286，《十地經》T#287等），也爲《佛華嚴經》（<hi rend="italic">
+                                <foreign xml:lang="sa">*Buddhāvataṃsaka</foreign>
+                            </hi>之一品，例如：《大方廣華嚴經》T#278(22)，《大方廣華嚴經》T#279(26)）。</note>的僧人靈裕（518－605）和大住聖窟的鑿建有關。<note xml:id="Narayana_zh">靈裕是北齊文宣帝的國師，是朝廷高官婁叡（531－570年）的戒師。根據靈裕的傳記（《續高僧傳》卷9，T#2060，52：495b5－498a22），在寶山爲那羅延開闢的洞窟曾名爲“那羅延窟”（<foreign xml:lang="sa">Nārāyaṇa</foreign>；《續高僧傳》T#2060，52：497b10－12）。早在589年，該窟更名爲大住聖窟，離大留聖窟不遠。632年，靈裕的弟子海雲在洞口正上方雕刻燒身塔，見牧田諦亮<ref type="biblio" target="Makita1964">第261－286頁</ref>；李玉珉<ref type="biblio" target="LeeYumin1998">第6頁</ref>；魏立博<ref type="biblio" target="Williams2002">第112－118頁</ref>；羅炤 <ref type="biblio" target="LuoZhao2010">第167－170頁</ref>。</note>靈裕和較其年輕的信行既生活在同一時代，又受到相同經師和經文的影響，因而兩人常被相提并論。<note>牧田諦亮<ref type="biblio" target="Makita1964">第263頁</ref>；丁明夷<ref type="biblio" target="DingMingyi1988">第19頁</ref>；哈伯德<ref type="biblio" target="Hubbard2001">第22－23頁，注75，和第56頁</ref>；羅炤<ref type="biblio" target="LuoZhao2010">第167－170頁</ref>。</note>准確而言，大住聖窟并無任何直接指向三階教的刻銘或圖像，但自矢吹慶輝首先指出該窟刻有《七階佛名經》之後，即往往有學者將其結合三階教一起討論。<note>其他學者，先是常盤大定（1870－1945）提出窟内所刻衹反映了地論派或靈裕的遺教，而此遺教反過來又影響後來的三階教。魏立博總結這一問題的研究現狀，特别提到了常盤大定及其理論的跟隨者西本照真的研究成果。魏立博
+                                <ref type="biblio" target="Williams2002">第159－160頁</ref>。</note>
+                    </p>
+                    <!-- <figure rend="left" xml:id="Quyang_Bahuisi_outside.jpg" n="figure">
+                        <head xml:lang="zh">曲陽八會寺用以保護石經龕刻銘的石屋。2003年拍攝</head>
+                        <head xml:lang="en">Stone hut protecting the inscriptions at the site of Bahui
+                            Monastery; photograph taken in 2003</head>
+                        <graphic url="Quyang_Bahuisi_outside.jpg"/>
+                    </figure>-->
+
+                    <p>大住聖窟和金川灣以及《七階佛名經》之間的另一個關聯可從一特殊的圖像志方案推理得出。大住聖窟的正壁和側壁建有佛龕，均設有三尊像。這些佛龕的兩側伴有小佛龕，七個一列，每個内側刻有佛名（<ptr target="FIG.4_SmallBuddhaniches_betweenMaitreya_and_VairocanaCW.JPG"/>）。這些佛像代表三十五佛，與外壁所刻的佛名相同。</p>
+                    <figure rend="center" xml:id="FIG.5_Fenglongshan_inside_view.JPG" n="figure">
+                        <head xml:lang="zh">河北省元氏縣封龍山3號窟内景。2006年拍攝</head>
+                        <head xml:lang="en">Interior of cave 3 at Mount Fenglong; photograph taken
+                            in 2006</head>
+                        <graphic url="FIG.5_Fenglongshan_inside_view.JPG"/>
+                    </figure>
+                    <p>大住聖窟内共有42個這類小佛龕。除三十五佛之外，過去七佛也以同樣的方式出現在主壁的佛陀像東側。這些佛名并未列於《决定毗尼經》，但見於金川灣所刻《大綱》，推測此四十二佛名是三十五佛的首次擴充。<note>石窟内七佛之名因水患而無迹可尋。李玉珉推測爲七佛，目前尚無法證實。李玉珉<ref type="biblio" target="LeeYumin1998">第39頁</ref>。老照片見常盤大定和關野貞<ref type="biblio" target="Tokiwa_Sekino1939-1941">第5頁，圖V－73－1</ref>；李玉珉<ref type="biblio" target="LeeYumin1998">第52頁</ref>，刻銘已不清。</note>
+                    </p>
+
+                    <p>此外，河北省封龍山石窟建成於6世紀末期，其禪修洞内的三十五佛圖像志方案反映了靈裕的救贖思想，應是封龍山距離靈裕所住的應覺寺不遠，而受靈裕影響的結果。<note>
+                                李裕群<ref type="biblio" target="LiYuqun1998">第73頁</ref>。</note>
+                            封龍山3號窟也有如大住聖窟所刻35個形狀相同的小佛龕以及圍繞主龕的3尊像（<ptr target="FIG.5_Fenglongshan_inside_view.JPG"/>）。
+                                <note>對照大住聖窟，封龍山的石窟較少涉及七佛。參見石翠<ref type="biblio" target="Roesch2015">第61－84頁</ref>。</note>
+                        因此，封龍山和大住聖窟的三十五佛可能是出自《决定毗尼經》最早的實物證據。從地理位置和其出處而言，兩者都與靈裕有關。 </p>
+                    <p>另一個圖像志特點也透露了靈裕在大住聖窟的痕迹。大住聖窟入口處兩側各有一尊神王浮雕，東側爲那羅延（<foreign xml:lang="sa">Nārāyaṇa</foreign>。<ptr target="DAZHUSHENGKU_CUTFRONTAL29a_frames.jpg"/>，以及4a號刻銘），另一側爲迦毗羅神王。迦毗羅和那羅延的組合不常見，但兩者都與《續高僧傳·靈裕傳》載之那羅延窟有關聯。<!--《續高僧傳·靈裕傳》載寶山寺那羅延窟是爲那羅延開鑿。由此可知，大住聖窟罕見的那羅延神王像與僧人靈裕也有關聯。-->
+                        <note><!--《續高僧傳》T#2060，50：497b10－12。-->參見上文注<ptr type="footnote" target="Narayana_zh"/>。實叉難陀（<foreign xml:lang="sa">Śikṣānanda</foreign>）譯《佛華嚴經》描述“那羅延窟”爲菩薩居住地。《大方廣佛華嚴經》T#279，10：241c16－18。</note>
+                    </p>
+                    <p>大住聖窟西壁外墻出自《七階佛名經》的經文證實了該窟與金川灣的關聯，而大住聖窟的圖像志方案和入口處的神王則顯示靈裕與此處的關係尤爲密切。根據信行的傳記，可排除他對大住聖窟作過貢獻的可能性，<note>魏立博甚至推測信行於583年離開大興（今西安）。魏立博<ref type="biblio" target="Williams2002">第173頁</ref>。而哈伯德從歷史資料推斷，這個時間最遲應是589年。哈伯德<ref type="biblio" target="Hubbard2001">第7－11頁</ref>。羅炤認爲，依據信行傳記，大住聖窟不可能受到他的影響。羅炤<ref type="biblio" target="LuoZhao2010">第164－168頁</ref>。</note>有研究表明，信行的信衆從7世紀上半葉起便在寶山附近活動。<note>此説依據嵐峰山附近壁龕和墓塔中發現的墓志銘。劉淑芬<ref type="biblio" target="LiuShufen2000"/>通過分析這些墓志，發覺多處提及林葬，而林葬往往被視爲三階教的特徵。韋聞笛認爲，寶山的林葬既不普遍，也不一定與三階教有關；韋聞笛<ref type="biblio" target="Adamek2016">第18－23頁</ref>。</note>假設大住聖窟門西側的刻文出現較晚，那麼這些刻文更有可能與三階教有關。<note>筆者即將發表大住聖窟造像和刻文的研究，討論其壁龕的造像和刻銘是由東向西漸進完成的。</note>
+                    </p>
+
+                </div>
+
+                <div>
+                    <head>八會寺（開皇十三年至十八年左右<!--，［593－598］-->）</head>
+                    <p> 位於靈裕和信行的精神故鄉<hi rend="dash">──</hi>鄴城附近太行山地區有兩處《七階佛名經》刻銘有助於我們整體把握此類經文的特徵。 </p>
+                    <figure rend="left" xml:id="Bahuisi_Daoist_building_2023.jpg" n="figure">
+                        <head xml:lang="zh">曲陽縣八會寺用以保護石經龕刻銘的石屋。2023年拍攝</head>
+                        <head xml:lang="en">Stone hut protecting the inscriptions at the site of
+                            Bahui Monastery; photograph taken in 2023</head>
+                        <graphic url="Bahuisi_Daoist_building_2023.jpg"/>
+                    </figure>
+                    <p>河北省曲陽縣八會寺殘存石經龕，原型借鑒中心柱窟，僅存矩狀外觀，現有石屋保護（<ptr target="Bahuisi_Daoist_building_2023.jpg"/>）。<note>該遺址詳情可參考劉建華<ref type="biblio" target="LiuJianhua1995"/>和趙洲<ref type="biblio" target="ZhaoZhou2010a"/>。刻銘録文，見趙洲<ref type="biblio" target="ZhaoZhou2010a">40－58</ref>。李琛妍<ref type="biblio" target="LeeSonyaS2010">第63－65頁</ref>也提及八會寺，但顯然不知趙洲<ref type="biblio" target="ZhaoZhou2010a"/>同時發表的論文。
+                        </note>八會寺遺址有九則刻銘，紀年爲隋開皇十三年（593）至十八年（598），記供養人發願刻經或佛名之舉。
+                                <note>九則題刻僅兩則有紀年，一爲西側提及紀年爲隋開皇十三年（593年）的刻銘，另一破損嚴重的刻銘位於東側，紀年爲隋開皇十八年（598年），見趙洲<ref type="biblio" target="ZhaoZhou2010a">第15和19頁</ref>。</note>石經龕四面有一處或兩處祭壇狀佛龕，形狀較大呈方形（<ptr target="FIG.19_Bahuisi_east_side.JPG"/>和<ptr target="Bahuisi_east.jpg"/>），龕内正面和側面刻有佛經。 </p>
+
+                    <p>本文僅探究此處與《七階佛名經》和三階教相關的刻銘。與《七階佛名經》或許有關的經文并非聚集一處，而是分見各處。 </p>
+
+                    <p>石經龕内東側有兩處佛龕，上有洞内最長且最重要的刻文。其内容爲一系列佛名，分别爲過去七佛、五十三佛和賢劫千佛。<note>録文見趙洲<ref type="biblio" target="ZhaoZhou2010a">第48－53頁</ref>。</note>兩個佛龕上方刻有二十五佛像及其名。其刊刻年代與這兩處佛龕是否相同目前不得而知。趙洲提出，不同於大住聖窟，這些佛名組合全部出自同一部經本，即《佛説佛名經》（T#441）。<note>趙洲<ref type="biblio" target="ZhaoZhou2010a">第40頁</ref>。</note>郭麗英認爲，《佛説佛名經》不同於其他佛名經本，<note>諸如含有過去、現在、未來千佛名的經本：《賢劫經》T#425，《千佛因緣經》T#426，《過去莊嚴劫千佛名經》T#446和《未來星宿劫千佛名經》T#448，見郭麗英<ref type="biblio" target="Kuoliying1994">第123頁</ref>。</note>
+                        因其形成於較晚時期，歷史背景也不同。 <note>郭麗英<ref type="biblio" target="Kuoliying1994">第125頁</ref>。</note>
+                    </p>
+                    <p> 除上述刻銘外，石經龕還有一處佛名刻銘，不過在完全不同的位置。西壁（<ptr target="Quyang_3_north_west.jpg"/>）用以支撑的柱子外側北面有一淺淺打磨過的石框。框上刻有三十五佛名和節選自《决定毗尼經》的懺悔文。<note>這段節文即《决定毗尼經》T#325，12：39a7－27。三十五佛名録文和懺悔文見趙洲<ref type="biblio" target="ZhaoZhou2010a">第46－47頁</ref>。石經龕西壁西北角刻有一段選自《佛説未曾有因缘經》（T#754）的偈文，鄰近《决定毗尼經》。這段節文贊揚懺悔的益處，與懺悔文似有關聯，見趙洲<ref type="biblio" target="ZhaoZhou2010a">第15和40頁</ref>。此節文與其他禮儀文本和《七階佛名經》的關係有待研究。</note>刻銘與東壁和北壁的其他刻銘没有空間上的關聯。由此可推測，北壁刻銘應晚於東壁雙佛龕的刻銘，至少二者并非同時刊刻。這兩組刻銘空間上的地位和重要性也截然不同。石經龕東側的佛名刻於佛龕内側，而北側的懺悔文和三十五佛名刻於粗糙不平的外壁石面。<note>趙洲<ref type="biblio" target="ZhaoZhou2010a">第16－17頁</ref>。</note>
+                    </p>
+
+
+                    <p>
+                            八會寺刻經龕外壁這段《决定毗尼經》節文和大住聖窟外墻下端12號刻銘的第三段很相似，不過并非完全一致。而且，八會寺節文由一個句子起始，而該句未出現在大住聖窟（<ptr target="BS_r_outside_fayuanwen_G7SB1482.jpg"/>）。<note>該句爲“至心懺悔。南無佛，南無法，南無比丘僧，南無三十五佛，南無十方諸佛及菩薩僧”，其中十方佛名未見於刻銘。刻銘録文見趙洲<ref type="biblio" target="ZhaoZhou2010a">第47頁</ref>。</note>另外，八會寺的刻銘没有標題指向《七階佛名經》，且没有排序的佛名列。 </p>
+                    <p>换而言之，八會寺和大住聖窟的兩段懺悔文僅在相似的佛名和出自《决定毗尼經》的懺悔文（T#325，12：39a7－27）兩方面有聯繫。八會寺的刻文分見於整個石經龕，且《决定毗尼經》節文和三十五佛名出現在不甚重要的外壁，年代可能較晚。因此，石經龕東側較多的佛名與《决定毗尼經》應無直接聯繫，而是自成一體。另外，刻在東面龕内的佛名與大住聖窟的經文來源完全不同。結合以上分析，八會寺的經文不可作爲與《七階佛名經》有關的範例。儘管有些流於表面的相似之處，但其經文與三階教無關。八會寺的經文應産生於一個至今未明的思想或修行刻經方案，也有可能僅是6世紀晚期流行的一個懺悔文合集。</p>
+                    <!--<figure rend="left" xml:id="Quyang_3_north_west.jpg" n="figure">
+                            <head xml:lang="zh">八會寺石佛龕的西北角，刻有三十五佛名與懺悔文。攝於2003年</head>
+                            <head xml:lang="en">North-western corner of Bahui Monastery stone-shaft with
+                                Thirty-five Buddha names and confession text; photograph taken in 2003</head>
+                            <graphic url="Quyang_3_north_west.jpg"/>
+                        </figure>-->
+
+
+                </div>
+                <div>
+                    <head>雷音洞（大業十二年）<!--〔616〕--></head>
+
+                    <p>位於北京房山雲居寺的雷音洞也是一個範例。雷音洞由隋朝僧人静琬（卒於639年）於隋大業十二年（616）開鑿完成，其目的是預先爲末法時期保存佛陀的教義。
+                                <note>關於雷音洞的延伸閲讀，見雷德侯<ref type="biblio" target="Ledderose1990"/>，<ref type="biblio" target="Ledderose1992"/>，<ref type="biblio" target="Ledderose2003"/>；氣賀澤保規<ref type="biblio" target="Kegasawa2003"/>，李琛妍<ref type="biblio" target="LeeSonyaS2010"/>，以及《雷音洞》<ref type="biblio" target="LeiyinDong2020"/>。</note>
+                            雷音洞主壁（即西壁）有關禮儀的刻銘極爲重要（<ptr target="Leiyindong_sutras.jpg"/>），而篇幅最長的經文《妙法蓮華經》結束於南壁，之後緊接《觀藥王藥上二菩薩經》（T#1161，20：663c8－664a25）節文，其中列舉了五十三佛名。<note>石板的拓片見《房山石經》<ref type="biblio" target="FS_SJ2000">第1册，第76頁。</ref>
+                        </note>
+                    </p>
+                    <p>静琬在洞窟内大量刊刻有關修行和滅罪的經文，有的可作爲《七階佛名經》中儀軌的元素。主壁上排第二至第六塊石板（從墙的北端算起）刻有千佛名號，以及《現在賢劫千佛名經》（T#447）節文。<note>石板的拓片見《房山石經》<ref type="biblio" target="FS_SJ2000">第1册，第109－113頁</ref>。</note>這組佛名也出現在大住聖窟的第五列排序的佛名中，因此可以作《七階佛名經》之類經文。第二塊石板刻有出自《决定毗尼經》的三十五佛名和此經節文。<note>《雷音洞》<ref type="biblio" target="LeiyinDong2020">第92、114、118頁</ref>。石板（79號）拓片發表於《房山石經》<ref type="biblio" target="FS_SJ2000">第1册，第115頁</ref>。</note>這是雷音洞與《七階佛名經》最爲相近的元素。</p>
+
+                    <p>而大住聖窟的文本材料有别於雷音洞。首先，佛名不以“南無”開頭。郭麗英認爲，這一點説明佛名刻銘并非用於禮儀，而是僅構成一個列表。<note>郭麗英<ref type="biblio" target="Kuoliying1994">第124頁</ref>。郭麗英特意提到含有“南無”的佛名經類《現在賢劫千佛名經》T#447。</note>其次，刻經首句不同。大住聖窟刻經以“歸命懺悔”開頭，而雷音洞并無此句，以“南無佛，南無法，南無比丘僧，南無三十五佛，南無十方諸佛及菩薩僧”開頭。</p>
+
+                    <p> 五十三佛名和《觀藥王藥上二菩薩經》節文刻於南壁。<note>《觀藥王藥上二菩薩經》T#1161，20：664a16－25。相關拓片見《房山石經》<ref type="biblio" target="FS_SJ2000">第1册：第76頁，第139號</ref>。此節文也强調禮敬五十三佛有助於得清净，此現象可見於8世紀四川造像龕，見石翠<ref type="biblio" target="Roesch2008">第121頁</ref>。</note>前者又見於雷音洞内第四個八棱柱，柱子八面自上而下刻有十六組佛坐像。<note>八棱柱各面的造像及其對應的佛名列表見《雷音洞》<ref type="biblio" target="LeiyinDong2020">第210和211頁</ref>。另三根八棱柱的造像對應佛名列表見《雷音洞》<ref type="biblio" target="LeiyinDong2020">第156－157頁、第178－179頁和第192－193頁</ref>。</note>
+                        除五十三佛名外，八角柱上也有千佛造像和千佛名，對應西壁石板上方的銘文。</p>
+                    <p>雷音洞刻銘是否算作《七階佛名經》範例，仍有討論之處。第一，雷音洞無名爲《七階佛名經》的經文，也没有任何屬於排序佛名名列的刻文。第二，每一處佛名在空間上相互分離，但又因其出處相同而相互關聯。這樣的組合表現了當時所流行的經文對應的佛名。正是如此，不同於大住聖窟的規範，雷音洞不足以成爲《七階佛名經》的範例。</p>
+
+                    <p>總而言之，刻經不能證明八會寺和雷音洞與三階教有關聯，也無法看作《七階佛名經》的範例。兩處遺址僅證實當時流行佛教徒使用佛名作爲禮儀文本。而大住聖窟刻經是目前唯一可以認證的《七階佛名經》範例。這意味着如果着眼於石窟寺，《七階佛名經》和其他佛名組合，似乎僅是衆多懺悔文和相關思想的一種表達方式。<note>從山西省臨汾市隰縣七里脚千佛洞發現的物證可看出，敬奉單組佛的主要目的也是懺悔。該洞窟年代應爲7世紀中葉到8世紀中葉，窟中雕有五十三尊佛像，并有佛名，見鄭慶春和王進<ref type="biblio" target="Zheng_Wang1998"/>和石翠<ref type="biblio" target="Roesch2008">第123頁</ref>。</note>
+                    </p>
+                    <figure rend="center" xml:id="Leiyindong_sutras.jpg" n="figure">
+                        <head>Distribution of texts carved inside Thunder Sound Cave; published in
+                                <ref type="biblio" target="LeeSonyaS2010"/>, 46, fig. 4, on the
+                            basis of a plan drawn by Lukas Ledderose in 2001</head>
+                        <head xml:lang="zh">雷音洞内刻經分布示意圖。采自李琛妍 <ref type="biblio" target="LeeSonyaS2010">第46頁，圖4</ref>，原平面圖由雷魯卡於2001年繪製</head>
+                        <graphic url="Leiyindong_sutras.jpg" width="185mm"/>
+                    </figure>
+                    <!--<p>下文將轉向討論在現存的手稿中尋得的範例。</p>-->
+                </div>
+                <div>
+                    <head>敦煌寫本<foreign xml:lang="en">BD</foreign>06455和<foreign xml:lang="en">BD</foreign>04496</head>
+
+                    <p>
+                                下文討論和《七階佛名經》相關的寫本。除上文所提及的石窟刻銘，敦煌寫本也存大量有關《七階佛名經》的範例。但是，正如廣川堯敏所言，其中僅有少數6、7世紀或更早的材料，也就是説，僅有少數與金川灣同期或更早的資料。<note>廣川堯敏<ref type="biblio" target="Hirokawa1982">第76頁</ref>。</note>
+                                敦煌寫本中與《七階佛名經》相關者大多出自9或10世紀。<note>此説依據有紀年的敦煌寫本。紙張和書法風格也有助於敦煌寫本斷代。北京大學圖書館采用這種斷代方法爲館藏敦煌寫本編目并出版《北京大學藏敦煌文獻》。汪娟深入調查包括《七階禮》在内的懺悔文本；汪娟<ref type="biblio" target="WangJuan1998">第115－200頁</ref>。不過，敦煌寫本中的相關材料尚未全面研究。</note>
+                    </p>
+                    <p>廣川堯敏僅列出了兩則與金川灣石窟年代相近的敦煌寫本文本證據。其中一則與《七階佛名經》在内容上多有相似，另一則標題相同。</p>
+                    <!-- <div>
+                        <head><foreign xml:lang="en">BD</foreign>06455和<foreign xml:lang="en">BD</foreign>04496</head>-->
+                    <figure rend="left" xml:id="FIG.27_BD6455_end_section.jpg" n="figure">
+                        <head xml:lang="zh">敦煌寫本<foreign xml:lang="en">BD</foreign>06455帶有尾題的卷末。采自《國家圖書館藏敦煌遺書》<ref type="biblio" target="DHYS_guojiatushuguan">第87册，第235頁</ref>
+                        </head>
+                        <head xml:lang="en">Final section with end-title of BD06455; after <ref type="biblio" target="DHYS_guojiatushuguan"/>, 87: 235</head>
+                        <graphic url="FIG.27_BD6455_end_section.jpg"/>
+                    </figure>
+                    <p>中國國家圖書館藏敦煌寫本<foreign xml:lang="en">BD</foreign>06455和<foreign xml:lang="en">BD</foreign>04496一直被誤作爲同一寫本，直到汪娟糾正此説。<note>廣川堯敏<ref type="biblio" target="Hirokawa1982">第76頁</ref>混淆了這兩份文獻的編號，誤導研究者把這兩卷寫本當作同一卷。魏立博將兩個卷子誤作寫本<foreign xml:lang="en">BD</foreign>04496，未提及寫本<foreign xml:lang="en">BD</foreign>06455，見魏立博<ref type="biblio" target="Williams2002">第125頁</ref>。《敦煌寶藏》也將《七階佛名經》（寫本<foreign xml:lang="en">BD</foreign>06455）誤認爲寫本<foreign xml:lang="en">BD</foreign>04496的經題，事實上該文并無標題。《敦煌寶藏》<ref type="biblio" target="Dunhuangbaozang1981_1986">第637頁</ref>。汪娟<ref type="biblio" target="WangJuan1998">第18頁</ref>指出并糾正此誤。</note> 寫本<foreign xml:lang="en">BD</foreign>06455斷代爲唐乾封年間（666－668），早於 寫本<foreign xml:lang="en">BD</foreign>04496，且篇幅較短，與金川灣石窟處於同一時期。 寫本<foreign xml:lang="en">BD</foreign>06455尾題有“七階佛名一卷”（<ptr target="FIG.27_BD6455_end_section.jpg"/>），説明和《七階佛名經》有一定的聯繫。但此寫本的内容和大住聖窟及金川灣石窟刻經毫無關聯。 </p>
+
+
+                    <p>敦煌寫本<foreign xml:lang="en">BD</foreign>06455前六行應出自“六時禮”儀式，金川灣石刻《大綱》有相似描述。但正如汪娟論證，不是衹有三階教才有日夜六時作懺悔的儀軌。<note>汪娟<ref type="biblio" target="WangJuan1998">第16頁</ref>。</note>此寫本的另一段文字不見於大住聖窟或金川灣石窟。</p>
+
+                    <p>寫本<foreign xml:lang="en">BD</foreign>04496紀年爲“上元三年”（676或762），<note>
+                                廣川堯敏認爲此寫本上的紀年“上元三年”爲676年或762年，見廣川堯敏<ref type="biblio" target="Hirokawa1982">第76頁</ref>。史蒂文森也定爲676年或762年，見史蒂文森<ref type="biblio" target="Stevenson1987">第281頁</ref>。魏立博認爲是676年，魏立博<ref type="biblio" target="Williams2002">第125頁</ref>。此處提及寫本<foreign xml:lang="en">BD</foreign>04496僅限於本文的研究目的，其他議題有待日後深入討論。</note>
+                            僅稍晚於寫本<foreign xml:lang="en">BD</foreign>06455，篇幅則比寫本<foreign xml:lang="en">BD</foreign>06455至少長三倍。此寫本無尾題（<ptr target="FIG.30_BD04496_1.jpg"/>），有排序的佛名列作爲開頭（<ptr target="FIG.31_BD04496_17.jpg"/>），與大住聖窟的句式“南無……等一切諸佛”相同。此寫本已失第一名列始末部分，但可讀部分的句式與大住聖窟6號刻銘有排序的佛名名列相同：“［南］無釋迦牟尼如來三十五佛等一［切諸佛］。”其後則是“［南無］俱那提如來賢劫千佛等［一切諸佛］”，與大住聖窟5號刻銘相同。接下來是“［南無］阿閦如來一萬五千佛等一切諸佛”，<note xml:id="Aksobhya_zh">
+                            <foreign xml:lang="en">BD</foreign>06455則言阿閦如來共十佛。</note>
+                            其後是“南無寶集如來二十五佛等一切諸佛”。從此處至文末，寫本<foreign xml:lang="en">BD</foreign>04496還提及《二十五佛名禮》及其中佛名。上述兩組佛名未出現在大住聖窟西壁懺悔文之前的八組佛名列中。<note>這兩個名列出現於晚期的敦煌文獻，如敦煌寫本<foreign xml:lang="en">S</foreign>.59。</note>此二十五佛名僅見於大住聖窟9號刻銘（<ptr target="BS_r_outside_25Buddhanames_G7SB1464.jpg"/>）。 </p>
+
+                    <p> 除上面提及的四組佛名，寫本BD04496還有六組。其中，最後兩組的名號極長。根據魏立博（<foreign xml:lang="en">Bruce
+                            Williams</foreign>）的研究，這些佛名出自闍那崛多（523－600）譯於隋開皇七年（587）的《十二佛名神咒校量功德除障滅罪經》（T#1348）。衹有在較晚的敦煌寫本中才相繼出現與《七階佛名經》相關聯的元素，這些佛名通常跟隨二十五佛名之後，均與晚期地論宗和早期華嚴宗相關。<note>魏立博<ref type="biblio" target="Williams2002">第127－128頁</ref>。這條資料見於智昇的《集諸經禮懺儀》，相關討論見<ptr target="Aksobhya_2_zh" type="infrafootnote_zh"/>。</note> 兩則與《七階佛名經》相關的較長佛名名列首次出現於寫本<foreign xml:lang="en">BD</foreign>04496。在這兩則佛名和其他細節之後，是一段懺悔文。<note>召集多位佛陀來見證這一懺悔，接着列出所有存在的無數衆生，最後則是贊嘆三寶。</note>儘管有一些細微的差别，但可以認爲這就是大住聖窟窟前的《决定毗尼經》節文。因此，寫本<foreign xml:lang="en">BD</foreign>04496與大住聖窟刻經有一些顯著的相似點。不過，相似的部分僅僅如此。<note>“二十五佛名之儀式”之後是“十方禮”，其中列出一系列十方佛名，與智昇的《集諸經禮懺儀》（見下文，<ptr type="infra" target="Zhiseng_commentary_zh"/>）相同，但與大住聖窟不同。此二禮儀後便是“七佛禮”和“十二光禮”；魏立博<ref type="biblio" target="Williams2002">第125和184頁</ref>。
+                                經文以對懺儀的見證者阿彌陀佛的祈求結尾。緊隨此文的是另一個儀式文本，其標題《無生禮》寫在第一行頂欄（<ptr target="FIG.32_BD04496_6.jpg"/>）。</note>
+                    </p>
+
+                    <p> 要言之，寫本<foreign xml:lang="en">BD</foreign>04496與大住聖窟刊刻的《七階佛名經》多處相似，尤其是起始處。寫本<foreign xml:lang="en">BD</foreign>04496有兩組佛名與大住聖窟的佛名相似，都提及三十五佛、千佛和二十五佛。不過，寫本<foreign xml:lang="en">BD</foreign>04496擴展了佛名組的名列，因此包括了一萬五千佛，以及兩則相當長的佛名，同時，還有見於大住聖窟的《决定毗尼經》的節文。僅依據寫本<foreign xml:lang="en">BD</foreign>04496殘存的内容難以確定其與金川灣刊刻的《大綱》或《發願法》部分有直接聯繫。此寫本也無《七階佛名經》這一經題，但有其他懺悔文。<note>寫本<foreign xml:lang="en">BD</foreign>04496提及某單一佛陀或菩薩，比如阿彌陀佛或文殊菩薩，以使他們親臨懺悔儀式。</note>
+                    </p>
+                    <p>
+                            因此，本文討論的兩件敦煌寫本不能歸入《七階佛名經》類文本。兩份文獻都是殘卷，全貌不詳，或許是僅在敦煌地區流行的《七階佛名經》經本組的變式，或是一個形式靈活且不確定的經本。寫本<foreign xml:lang="en">BD</foreign>04496含有《决定毗尼經》之外的懺悔文，這與八會寺或雷音洞的案例有所相似。</p>
+                    <!-- <p> 接下來，本文聚焦另一個這樣的文集。</p>-->
+                </div>
+
+                <div>
+                    <head>《集諸經禮懺儀》</head>
+                    <p> 《集諸經禮懺儀》由智昇編纂於唐開元十八年（730）。本文采用《大正藏》本。<note>根據《大正藏<hi rend="smaller">•</hi>敦煌出土佛典對照目録》<ref type="biblio" target="Taisho_Dunhuang_Concordance2015">第244頁</ref>有16件敦煌寫本可與《集諸經禮懺儀》關聯。儘管比較和分析這些寫本很有意義，但本文限於《大正藏》本。</note>從時間上來講，《集諸經禮懺儀》不但有《七階佛名經》標題，而且含有大住聖窟和金川灣石窟的經文。 </p>
+                    <p> 《集諸經禮懺儀》依次介紹經本，一些經文以大字爲首，應是表示“經題”。<note>比對敦煌寫本《集諸經禮懺儀》中的<foreign xml:lang="en">P.</foreign>2869和《大正藏》本時，難以解释其中類似小题的大字。這類字往往單行書寫，有時前空一行，如“一切普誦”（《集諸經禮懺儀》T#1982，47：465a11）。因而，可以假定《大正藏》本中的大字表示寫本中重要的字，可能表示經題或新段落。</note>其中的一些經文有智昇作的注。在《大正藏》本中，哪些經本歸屬於一個組别，因而代表“單一”經本、儀式、類别或文集，目前并不清楚。 </p>
+                    <p>下文將大略比對金川灣石窟和大住聖窟刻經之中與《集諸經禮懺儀》所引相應的經本，試圖整理這些經本與其他經本的關係，并討論將這些暫時歸爲《七階佛名經》類别或體裁的經本，可能意味着什麽内涵。 </p>
+
+                    <p>
+                                《大正藏》本《集諸經禮懺儀》第一章開頭贊頌三寶，内有“嘆佛咒願”（T#1982，47：456b18）句。後爲七組有排序的佛名名列。其中有六組與大住聖窟外墻上的列表相同：兩組十佛、一組七佛、一組五十三佛、一組千佛和一組三十五佛。第七組名列僅見於《集諸經禮懺儀》，是大住聖窟没有的十方佛：“南無東方阿閦如來十方無量佛等一切諸佛。”（《集諸經禮懺儀》T#1982，47：456c4）如上文所述，阿閦如來在敦煌寫本BD06455中首次與十方諸佛一同出現。<note>見上文注<ptr type="footnote" target="Aksobhya_zh"/>。</note>下文討論智昇與此七組佛名相關的注解。<note> 見下文注<ptr type="footnote" target="Aksobhya_2_zh"/>。相同的佛名出現在寫本BD04496中。</note>
+                    </p>
+
+                    <p>上述七組名列之後，是三十五佛名。這些佛名與《决定毗尼經》和大住聖窟引用的佛名有异。《集諸經禮懺儀》中的三十五佛由上文所提二十五佛組成，其中兩個佛名重復了三次，并添加了四個佛名。之後，又出現了與上面討論的寫本BD04496相同的兩個極長的佛名。</p>
+                    <p>在這些佛名列表之後是從《决定毗尼經》中節選的一段懺悔文。除第一行，<note>添加的這行較短：“普爲四恩三有法界衆生，斷除三障歸命懺悔。”</note>
+                            這段懺悔文與大住聖窟外壁的懺悔文相同。<note>《集諸經禮懺儀》T#1982，47：457a6。</note>
+                    </p>
+                    <p>《大正藏》本《集諸經禮懺儀》與大住聖窟材料的第一相似之處到此爲止。接下來則是其他材料中所没有的幾個儀式序列和步驟。<note>這些部分都以一些導論式標題開頭，如“一切普誦”“嘆佛咒願”“至心懺悔”“至心勸請”“至心隨喜”“至心迴向”“至心發願”。《集諸經禮懺儀》
+                            T#1982，47：457a28－458b4。</note>這些步驟包括了上文討論過的來源於印度的七重儀式（<foreign xml:lang="sa">saptapūjā</foreign>）懺悔儀式。<note>見本卷<ptr type="infra" target="saptapuja_2_zh"/>和注<ptr type="footnote" target="saptapuja_zh"/>。</note>在另外五篇各自有標題的文本後，則是摘自《文殊師利禮法身佛文》的節文，然後是於阿彌陀佛面前念頌的長篇儀文。<note>《集諸經禮懺儀》
+                            T#1982，47： 460b5。</note>
+                    </p>
+                    <p>
+                            衹有《集諸經禮懺儀》的稍後部分才列出了屬於《七階佛名經》中佛名的另一個内容：五十三佛名。<note>《集諸經禮懺儀》T#1982，47：463a5－463b11。</note>
+                            如上所述，這組佛名是《七階佛名經》的重要部分，出現在大住聖窟外墻的排序佛名列中，亦是金川灣石窟《大綱》推薦誦讀的内容。此處《集諸經禮懺儀》所列佛名與大住聖窟和雷音洞的佛名相同。<note>《觀藥王藥上二菩薩經》T#1161，20：664a4－664a8。《集諸經禮懺儀》在佛名之後也有一小段《觀藥王》節文，雷音洞同此；《觀藥王藥上二菩薩經》T#1161，20：664a17－25。</note>
+                    </p>
+                    <figure rend="left" xml:id="FIG.30_BD04496_1.jpg" n="figure">
+                        <head xml:lang="zh">敦煌寫本BD04496的卷末紀年部分。采自《國家圖書館藏敦煌遺書》<ref type="biblio" target="DHYS_guojiatushuguan">第60册，第297頁</ref>
+                        </head>
+                        <head xml:lang="en">End section of manuscript BD04496 with date; after <ref type="biblio" target="DHYS_guojiatushuguan"/>, 60: 297</head>
+                        <graphic url="FIG.30_BD04496_1.jpg"/>
+                    </figure>
+                    <p> 《集諸經禮懺儀》中的五十三佛并非直接與《七階佛名經》其他文本相連。在五十三佛的名字前後還有其他與《七階佛名經》無關的《華嚴偈九句》
+                            <note>《集諸經禮懺儀》T#1982，47：463b17。</note>《阿彌陀佛咒》節文，以及《合香之法》等其他文本。<note>該儀式可能具有指示的作用，見《火<g rend="specialfont">𤙖</g>供養儀軌》T#913，18：936a7－9。參見《電子佛教辭典》“蘇合香”條。</note>
+                    </p>
+                    <p>
+                            《集諸經禮懺儀》和大住聖窟、金川灣石窟《七階佛名經》有許多相似之處。首先，《集諸經禮懺儀》提到要尊崇十方無數佛，這讓人聯想到金川灣石窟《發願法》。其次，此經如大住聖窟一樣依次列出十方佛、千佛和三十五佛等三組佛名。另外，此經有出自《决定毗尼經》的三十五佛，與大住聖窟外墻的佛名相同，<note>《集諸經禮懺儀》T#1982，47：464a12－b6。</note>
+                        另有以阿閦如來爲首的一組佛名，未見於金川灣石窟和大住聖窟，而二十五佛與大住聖窟的9號刻銘的佛名相同，兩則長佛名也見於寫本BD04496。 </p>
+                    <p>
+                        <anchor xml:id="Zhiseng_commentary_zh"/>耐人尋味的是，這些佛名列中有學識淵博的夾注。<note xml:id="Aksobhya_2_zh">例如《决定毗尼經》的三十五佛名後有注文：“《藥王藥上經》，空有其目而無名號。此三十五佛名出《决定毗尼經》。”《集諸經禮懺儀》T#1982，47：464b7－8。這與上文所述的確相符。其他夾注解釋了《觀藥王》中阿閦佛名的出處（T#1982，47：464b10－11）、《佛名經》中二十五佛的出處（T#1982，47：464c3）、《十二佛名神咒校量功德除障滅罪經》中兩個長佛名的出處（T#1982，47：464c15－16）。</note>
+                        這些注釋試圖確定文本的來源。根據《大正藏》本，這些夾注僅見於明代的本子和《高麗藏》本，很難確定是出自智昇，還是後人所爲。不論是智昇還是後人，顯然都注意到佛名在早期本子和後出本子中的差异，而我們也不例外，試圖尋繹其中由來。 </p>
+                    <p>出自《决定毗尼經》的懺悔文後面緊接兩個長佛名，<note>《集諸經禮懺儀》T#1982，37：464c18－465a10。</note>
+                            此懺悔文與大住聖窟外墻刻銘大致相同，亦見於金川灣石窟的《晝夜六時發願文》之前。還有三篇具名經題的佛經節文，<note>即《一切普誦》《梵唄》《説偈咒願》；《集諸經禮懺儀》T#1982，47：465a11－b9。</note>其與金川灣石窟的兩段文字相當。《大正藏》本《集諸經禮懺儀》另有51個字指引舉行儀式，而金川灣石窟《發願法》和《大綱》之間無此類引導詞：
+                                <quote>
+                            <p>禮佛功德，廣大如法界，究竟如虚空，盡未來際，供養一切三寶，終無有休息。隨意静
+                                默量時任唱，初夜、半夜、後夜、午時、平明、日没，唱静……
+                                    <note>《集諸經禮懺儀》T#1982，47：465b28－c2。</note>
+                            </p>
+                        </quote>
+                        這些描述與《大綱》規定的觀想和念誦佛號的方法似乎有些重複。此段文字是否出自智昇，仍未解。 </p>
+                    <p>而《集諸經禮懺儀》卷末有一則長注，很可能由智昇撰寫：
+                                <note>根據《大正藏》，這條注釋見於諸本，不同於上文討論的夾注。魏立博也認爲此注乃智昇所作；魏立博<ref type="biblio" target="Williams2002">第169－171頁</ref>和<ref type="biblio" target="WilliamsBruce2005">第80頁，注50</ref>。</note>
+                        <quote>
+                            <p>上來布置禮佛綱軌次第多少，悉是故信行禪師依經自行此法，於今徒衆亦常相續依行不絶。但以現無正文流傳，恐欲學者無所依據，是以故集此文，流通於世。願後學者，依文讀誦，不增不减。<note>《集諸經禮懺儀》T#1982，47：465c8－13；英語譯文見魏立博<ref type="biblio" target="Williams2002">第171頁</ref>。</note>
+                            </p>
+                        </quote> 目前尚不確定這段話指哪個或哪些經本。魏立博認爲指《七階佛名經》的“略本”和“廣本”。<note>魏立博<ref type="biblio" target="Williams2002">第163－174頁</ref>。魏立博主要關注《七階佛名經》的兩個版本很可能上溯至6世紀時靈裕圈子。</note>
+                        然而，有争議的這段51字節文并不屬於這兩種版本。 <note>
+                                所説“略本”終止於T#1982，47：465b9處，在上文所述始於T#1982，47：465b28處的51字部分之前近20行，是與智昇有關的又一個本子。魏立博對這兩個本子的界定，見魏立博<ref type="biblio" target="Williams2002">第164頁，注8 </ref>。</note>
+                            因此衹能推測，這部分很可能是後人加入智昇著述的不知出處的衍文。<note>這段短文中的偈文，“廣大如法界，究竟如虚空”，反復出現於《佛華嚴經》和相關作品的幾個版本：例如，《大方廣佛華嚴經》T#278，9：466b24－25，《大方廣佛華嚴經》T#279，10：134c10－11，《大方廣佛華嚴經》T#293，10：696c21－22，《十地經論》T#1522，26：126b28－29。這句偈文佐證了該段短文與靈裕的地論宗之間的聯繫。</note>
+                        不過這一段之後緊接《大綱》，這一點與金川灣石窟的情况相同。</p>
+
+                    <p>
+                            儘管大量經文未納入本文討論範圍，但可以確認，《集諸經禮懺儀》前面部分含有許多與《七階佛名經》之類經文重合的内容。按照上文討論的順序，這些内容如下：五十三佛名，見於大住聖窟刻經和金川灣石窟《大綱》；十佛、千佛和三十五佛名，見於大住聖窟刻經；出自《决定毗尼經》的三十五佛名，見於大住聖窟刻經；二十五佛，見於大住聖窟刻經；兩個長佛名，見於敦煌寫本<foreign xml:lang="en">BD</foreign>04496；《决定毗尼經》懺悔節文，見於大住聖窟刻經；《發願文》和《大綱》，見於金川灣石窟，而兩者之間由一段經文隔開。</p>
+
+
+                </div>
+
+                <div>
+                    <head>結論</head>
+                    <p>如上文所述，含有《七階佛名經》的敦煌寫本或與此經相關的材料大都出自9世紀或10世紀，因此在討論7世紀的金川灣時必須將其暫置一旁。</p>
+                    <p>最早的《七階佛名經》可以追溯到6至7世紀中國的中北部。而通過考察石窟聖地，未能找到任何可以解釋《七階佛名經》構成標准或佛名順序的重複出現的元素。僅大住聖窟刻於約7世紀初的一些刻銘可以大致定爲《七階佛名經》的範例或類别，這些要點包括：節選自《决定毗尼經》的懺悔文，經題是《七階佛名經》的略本，八組佛名號構成“有排序的列表”和二十五、三十五、十方和五十三佛名號的完整列表。 </p>
+                    <p>并非出自同一地區，但形成於同一時期的敦煌寫本<foreign xml:lang="en">BD</foreign>06455提供了一些綫索，其卷尾標題與金川灣石窟刻經相同。然而，除了對十方諸佛的祈求和以日夜六時爲時間座標的禮儀之外，這本寫經在内容上與大住聖窟或金川灣石窟刻經没有其他共同點，也與《集諸經禮懺儀》中所列經本不同。而較之晚十年或百年的<foreign xml:lang="en">BD</foreign>04496，在内容上與大住聖窟和金川灣石窟刻經有更多共同點，但含有許多至今未解的其他内容。 </p>
+                    <p>
+                        上述經文可能有三種關聯：一、《七階佛名經》這一經題可能曾用於更廣泛的儀規文本，而不限於與信行有關的撰經；二、敦煌寫本BD06455可能也屬於“增訂”版中的儀規文本；三、《七階佛名經》的儀規文本的内容和排列順序靈活多變，這種靈活性不僅僅取决於是略本還是廣本。<!--</p>      
+                            <p> -->在8世紀初，智昇《集諸經禮懺儀》前面部分逐一介紹有標題的經本，但没有明確標明哪些經本爲同一類别。 </p>
+                    <p>
+                        因此，有些經本很可能屬於信行的《七階佛名經》，如金川灣石窟刻經《發願法》和《大綱》。大住聖窟刻經則説明，儀式組合元素或經本元素還會含有《决定毗尼經》節文，以及三十五佛、十方佛、五十三佛和二十五佛。大住聖窟刻經的標題之後，是一些靈活排序的佛名列表，這也應屬於《七階佛名經》的經本體裁或類屬的核心要素。有趣的是，這些内容在《集諸經禮懺儀》中大都有注解，表明在8世紀已受到宗教學術界的關注。 </p>
+                    <p>
+                        上述經文内容可以看作《七階佛名經》的核心部分。而如何闡釋《集諸經禮懺儀》所收其他經文，則尚有待探討。上述一些内容，尤其是單獨出現時，不能一味將其歸爲三階教的特點，中國中古佛教諸如净土宗或天臺宗都可以共享這些特點。因此，定義《七階佛名經》的類屬、圖像母題和可行的儀式實踐，需要綜合考慮多項内容要點，任何單一要素都無法概括全面。智昇雖然大力呼籲不要改變《七階佛名經》的内容，但實際上，此經本始終靈活多變。</p>
+
+
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The <hi rend="italic">Buddha Names in Seven
+                    Rosters</hi>
+                </head>
+                <head type="nonrepeat">A Coherent Class of Ritual-textual Elements?</head>
+                <head type="author">Petra Hildegard Rösch</head>
+
+                <div>
+                    <head>Jinchuanwan Cave (662–670)</head>
+                    <p>The east and west walls of Jinchuanwan <foreign xml:lang="zh">金川灣</foreign>
+                        Cave (constructed 662–670) preserve texts compiled by Xinxing <foreign xml:lang="zh">信行</foreign> (540–594), the founder of the Three Levels
+                        Teaching (<hi rend="italic">San­jie­jiao </hi>
+                        <foreign xml:lang="zh">三階教</foreign>). In the lowest register of the west
+                        wall is an incomplete text in ten columns. The last line of the text reads:
+                            <hi rend="italic">Sutra on the Buddha Names in Seven Rosters</hi> in one
+                        scroll (<hi rend="italic">Qi jie Fo ming jing yi juan </hi>
+                        <foreign xml:lang="zh">七階佛名經一卷</foreign>). Before this end-title, three sections
+                        of the original text have survived.</p>
+                    <p>Of the first section, only one character in column 60 survived, <hi rend="italic">xing </hi>
+                        <foreign xml:lang="zh">行</foreign>, which was identified as part of the
+                        famous <hi rend="italic">Verse of Impermanence of All Conditioned
+                            Phenomena</hi> of the <hi rend="italic">Nirvana Sutra</hi>.<note>By
+                            collating our text with Dunhuang manuscripts BD2881
+                            <!--[formerly called 北 8310; online at http://idp.bl.uk/ ] -->and
+                            S.2360,<!--[not yet digitized, only printed in Dunhuang baozang, vol. 18, p. 563b]-->
+                            we were able to reconstruct the text of column 60 into the famous phrase
+                            of the <hi rend="italic">Nirvana Sutra</hi>: “All conditioned phenomena
+                            are impermanent, this is the Law of birth and extinction. After birth
+                            and extinction have been extinguished, tranquil extinction is bliss
+                                <foreign xml:lang="zh"><!--無常偈文：-->諸行無常，是生滅法，生滅滅已，寂滅爲樂</foreign>”
+                            (T#7, 1: 204c23–24; T#374, 12: 450a16, 451a1; T#375, 12: 692a13, 693a1).
+                            Thus, three parts of Xinxing’s original text have survived: The <hi rend="italic">Verse of Impermanence of All Conditioned
+                                Phenomena</hi>, the <hi rend="italic">Vow Taken</hi>, and the <hi rend="italic">General Outline</hi> (see below).</note> The second
+                        part of the text consists of seven columns (numbered 61–67), and is titled
+                            <hi rend="italic">Vow Taken at the Six Watches of the Day and the
+                            Night</hi> (<hi rend="italic">Zhou ye liu shi fayuan fa </hi>
+                        <foreign xml:lang="zh">晝夜六時發願法</foreign> hereafter: <hi rend="italic">Vow
+                            Taken</hi>).<note>This title is not preserved, but presumably was given
+                            in column 60.</note> This is a performative<note>In performance theory,
+                            this term denotes the close analysis of practice and conduct, often in a
+                            religious ritual, see <ref type="biblio" target="Grimes2006"/>. See
+                            below, note <ptr type="footnote" target="ritual_studies"/>.</note> text,
+                        comprising vows to be recited by practitioners in front of the “Buddhas of
+                        the Ten Directions in the Three Times“ (<hi rend="italic">shifang sanshi zhu
+                            fo </hi>
+                        <foreign xml:lang="zh">十方三世諸佛</foreign>) as witnesses. After the
+                        practitioner has contemplated and venerated the Three Gems (<hi rend="italic">san bao </hi>
+                        <foreign xml:lang="zh">三寶</foreign>)—the
+                        Buddha, the Dharma and the <foreign xml:lang="sa">Saṅgha</foreign>—he must
+                        repent (<hi rend="italic">chanhui </hi>
+                        <foreign xml:lang="zh">懺悔</foreign>)<note>
+                            <ref type="biblio" target="Kuoliying1994">7</ref>, translates the two characters as “la confession et le
+                            regret”; the two constituent morphemes reflect acts of confessing
+                            transgressions and repenting them during the ritual. Greene states that
+                            the binome has been translated as “repentance” or “confession,” but
+                            argues in favour of translating it as “repentance”, as the rituals of
+                                <hi rend="italic">chanhui</hi> in China focus on “plead[ing] for
+                            mercy by willingly accepting guilt and submitting to the merited
+                            punishment—as the core of what Buddhist practices were ultimately
+                            about”; <ref type="biblio" target="Greene2021">162–204</ref>.
+                            Accordingly, the term <hi rend="italic">chanhui</hi> will here be
+                            translated as “repentance”. </note> before them for the sake of all
+                        beings. The text does not specify the transgressions to be repented, and
+                        does not explain how such repentance is to be performed. This part of the
+                        text has other aims: It lists practices that are suited to accumulation of
+                        merit for all beings, and formulae to transfer the merit thus accomplished
+                        to all beings. In this way, two thirds of this carved litany consist of vows
+                        to act on behalf of all beings and bring them to “the highest level of
+                        rebirth in all the Pure Lands” (<hi rend="italic">jiexi shangpin wangsheng
+                            yiqie jingtu </hi>
+                        <foreign xml:lang="zh">皆悉上品往生一切净土</foreign>) and
+                        “cause. . . the teeming populace to be peaceful and happy (<hi rend="italic">wanmin anle </hi>
+                        <foreign xml:lang="zh">萬民安樂</foreign>).” </p>
+                    <p>Immediately afterward follows the third surviving section of the text, which
+                        is called <hi rend="italic">General Outline of the Method for Ritually
+                            Venerating the Buddhas during the Six Watches</hi> (<hi rend="italic">Liu shi libai Fofa dagang </hi>
+                        <foreign xml:lang="zh">六時禮拜佛法大剛（綱）</foreign>; hereafter: <hi rend="italic">General
+                            Outline</hi>).<note>This title is given in columns 67 and 68.
+                            <!--Translation in <ref type="biblio" target="Shaanxi_1">52</ref>.-->
+                        </note>
+                        In ritual terms, this is a prescriptive text<note xml:id="ritual_studies">Ritual studies differentiates between descriptive, prescriptive and
+                            performative texts, in order to clarify their respective functions
+                            within a ritual. A descriptive text describes the ritual act from an
+                            outside point of view; a prescriptive text prescribes what to do or how
+                            to speak; and a performative text gives the words of the liturgy to be
+                            spoken. <ref type="biblio" target="Duecker2004">9–10</ref>.</note> that
+                        aims to instruct practitioners how to perform six daily Buddha venerations.
+                        Apart from burning incense, entering a shrine, and contemplating and
+                        venerating the Buddha image, the practitioner must chant or recite certain
+                        groups of Buddha names. This chanting is the repentance ritual<note>In
+                            general, repentance texts describe or prescribe rituals of repentance.
+                            Many were recited during the ritual (and thus, are performative texts,
+                            in the terms laid out in the preceding note). The aim of such texts and
+                            rituals was the purification of transgressions, often from past lives as
+                            well as the present life. Not only was such purification necessary for
+                            Buddhist monks to recover good standing within the <foreign xml:lang="sa">Saṅgha</foreign>; over time, such rituals also came to
+                            serve monastics and laypersons in achieving successful and unobstructed
+                            meditation, curing illness, and paving the way to liberation. See <ref type="biblio" target="Greene2021">159</ref>; for repentance in
+                            general, 162ff.</note> referred to in the performative second section of
+                        the text. The prescriptive text section now specifies at what time of day,
+                        and in what manner, which groups of Buddha names should be recited.</p>
+                    <p>During each of the daily six watches, the names of one particular Buddha
+                        group should be recited separately, while the other groups of Buddha names
+                        are to be recited in brief, merely by naming the respective group to which
+                        they belong. Three groups of Buddha names to be chanted separately are: the
+                        “Fifty-three” Buddha names (<hi rend="italic">wushisan </hi>
+                        <foreign xml:lang="zh">五十三</foreign>); the “Thirty-five” (<hi rend="italic">sanshiwu </hi>
+                        <foreign xml:lang="zh">三十五</foreign>); and the
+                        “Twenty-five” (<hi rend="italic">ershiwu </hi>
+                        <foreign xml:lang="zh">二十五</foreign>). Moreover, these Buddhas are to be contemplated “as if
+                        they were right before your eyes (<hi rend="italic">ru zai muqian
+                            </hi>
+                        <foreign xml:lang="zh">如在目前</foreign>).” The <hi rend="italic">General Outline</hi> finishes with the advice: “Thus should you perform
+                        this pure repentance (<hi rend="italic">yingzuo rushi qingjing chanhui
+                            </hi>
+                        <foreign xml:lang="zh">應作如是清净懺悔</foreign>).” The text concludes
+                        with the end-title <hi rend="italic">Sutra on the Buddha Names in Seven
+                            Rosters</hi> in one scroll (<hi rend="italic">Qi jie fo­ming jing, yi
+                            juan </hi>
+                        <foreign xml:lang="zh">七階佛名經一卷</foreign>). </p>
+                    <p>The original liturgical text in the west wall’s bottommost register must have
+                        been much longer than the portion that has survived. Due to the collapse of
+                        the entrance wall, most of the text was lost. The text originally carved in
+                        the register above, the beginning of the first scroll of the <hi rend="italic">Lotus Sutra</hi>, is also lost. However, by collation with
+                        the canonical sutra text, we can reconstruct the original number of columns
+                        carved. By reference to this reconstruction, we estimate the lost portion of
+                        the liturgical text to have consisted of 60 additional columns before those
+                        that have survived. </p>
+                    <p>In the following,<note>I would like to thank, among others, especially
+                            Claudia Wenzel and Michael Radich for all their helpful comments and
+                            suggestions, which have improved this paper considerably.</note> I will
+                        aim to contextualize this text, as found at Jinchuanwan, in a broader group
+                        of texts or recurring, associated textual elements. I will pursue this goal
+                        through the analysis of several different cave sanctuary sites, and then
+                        through Dunhuang manuscripts and a collection by Zhi­sheng <foreign xml:lang="zh">智昇</foreign> (fl. ca. 700–740) that achieved canonical
+                        status. I will argue that these various texts or materials constitute
+                        several exemplars of what we might characterize as a genre or family of
+                        texts or an assemblage of textual elements, sharing typological features
+                        which give them a shared identity. Along the way, I will also consider, as a
+                        point of contrast, a couple of cases in which similar elements are found,
+                        but not in a sufficiently coordinated fashion that we should count them as
+                        exemplars of this same class. </p>
+                    <p>As a provisional starting point for the investigation, I define this genre of
+                        texts or assemblage of elements by reference to several typological
+                        features: <list type="ordered">
+                            <item> the title <hi rend="italic">Buddha Names in Seven Rosters</hi>; </item>
+                            <item> sections corresponding to the <hi rend="italic">Vow Taken</hi>
+                                and the <hi rend="italic">General Outline</hi>; </item>
+                            <item> a repentance texts originating from the <hi rend="italic">Jueding
+                                    pini jing</hi> (see further below); </item>
+                            <item> various lists of Buddha names, organized in what I will call
+                                “liturgical lists” that seem to indicate use of the names in ritual
+                                utterance.</item>
+                        </list> We might postulate that texts with a
+                        sufficient number of these features would have all been regarded by
+                        participants in the tradition as exemplars of “the” <hi rend="italic">Buddha
+                            Names in Seven Rosters</hi>. At the same time, no single “exemplar”
+                        before Zhisheng’s <hi rend="italic">Compilation of Veneration and Repentance
+                            Rituals from All Sutras</hi> (<hi rend="italic">Ji zhu jing li chan yi
+                            </hi>
+                        <foreign xml:lang="zh">集諸經禮懺儀</foreign>, T#1982) features all of
+                        these elements. </p>
+                    <figure rend="center" xml:id="FIG.15_Total_view_of_Dazhushengku_DSCF0295.JPG" n="figure">
+                        <head xml:lang="zh">寶山大住聖窟遠景。1994年拍攝</head>
+                        <head xml:lang="en">Mount Bao, Dazhusheng Cave from afar; photograph taken
+                            in 1994</head>
+                        <graphic url="FIG.15_Total_view_of_Dazhushengku_DSCF0295.JPG"/>
+                    </figure>
+                    <p>It is important to stipulate clearly the sense in which these texts are
+                        related. The texts differ from one another far too greatly for us to regard
+                        them as “versions” or “witnesses” of a single text in the sense usually
+                        understood in modern philology, for example, in a manner that might make it
+                        meaningful to try and reconstruct an <hi rend="italic">Urtext</hi> ancestral
+                        to all in
+                            common.<note><!--On difficulty in determining, even within the frame of text criticism, whether two witnesses are variants of one original
+                        text, or count as exemplars or descendants of a different original text, see e.g.
+                        SCHRÖDER 1994, GREETHAM 1993. -->For highly
+                            pertinent and insightful remarks on the way this problem might be
+                            conceptualized in the history of Buddhist texts, see <ref type="biblio" target="Nattier2003">14–16</ref>.</note> Instead, I am suggesting
+                        that texts that shared enough of the features at issue would have been
+                        perceived as instances of “the same” class, despite many divergences in
+                        detail, just as we are capable of perceiving as “the same” a well-known tune
+                        in quite various renditions.</p>
+                    <p>My ultimate aim in this exercise is heuristic. On the one hand, I hope to
+                        determine which other texts or clusters of elements belong to the same
+                        family or genre of the Jinchuanwan <hi rend="italic">Buddha Names in Seven
+                            Rosters</hi>. On the other hand, I hope to discover the range of
+                        variation across various exemplars of this family or genre, and glimpse
+                        aspects of its history. The exploration of these questions might serve as an
+                        instructive case in the ways that texts—and perhaps ritual repertoires
+                        recorded or prescribed in them—were related to one another in this strand of
+                        the tradition. </p>
+                    <p>The <hi rend="italic">Buddha Names in Seven Rosters</hi> was inspired by some
+                        of the oldest repentance texts in China, as has already been widely
+                            discussed.<note>The most important contributions to the study of <hi rend="italic">Buddha Names in Seven Rosters</hi> are: <ref type="biblio" target="Yabuki1927">512–536</ref>; <ref type="biblio" target="LeeYumin1998">18, 21–26</ref>; <ref type="biblio" target="Kuoliying1994">111–147</ref>;
+                                <!--<ref type="biblio" target="Adamek2007">120–121</ref>, -->
+                            <ref type="biblio" target="Adamek2015">126–131</ref>; <ref type="biblio" target="Adamek2017">16–32</ref>; <ref type="biblio" target="Williams2002">esp. 159–196</ref>; <ref type="biblio" target="ZhangZong2013">486–551</ref>; <ref type="biblio" target="LuoZhao2010">164–177</ref>; <!-- <ref type="biblio" target="Shengkai2020>48, 170</ref>; -->
+                            <!--<ref type="biblio" target="Yangxueyong2008"/>, -->as well as <ref type="biblio" target="Yangxueyong2016"/>.</note> According to these
+                        texts, this ritual is conducted in front of groups of Buddhas, who are
+                        summoned to witness the repentance, and—if the ritual succeeds—to reward it
+                        by appearing in a vision. The names of several groups of Buddhas were
+                        repeatedly chanted, and combined with the recitation of other texts,
+                        including some of those inscribed at Jinchuanwan. In this study, I hope to
+                        contribute an additional perspective on this group of texts, by analyzing
+                        closely the material treatments and dispositions, and characterizing the
+                        individual exemplars. That is to say, I want to pay specific attention in
+                        each case to the material locations in which the texts in question are
+                        engraved, and the manner in which they are engraved. I will restrict myself
+                        to considering only exemplars which are close in date to that at
+                        Jinchuanwan.</p>
+                    <p>Six of the exemplars discussed below are earlier than or roughly
+                        contemporaneous with Jinchuanwan, while two postdate it by about 70 years.
+                        The earliest exemplars appear in cave sanctuaries in Henan, Hebei and
+                        Shanxi, while two later instances are preserved in manuscripts from
+                        Dunhuang, and another is included in the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> canon. Many more Dunhuang
+                        manuscripts preserve texts that might be included in the group or genre of
+                        the <hi rend="italic">
+                            <hi rend="nh">Buddha</hi> Names in Seven Rosters</hi>,
+                        as I here define it. However, these will not be considered here, as they are
+                        all regarded as later in date (ninth/tenth centuries). </p>
+                    <p>Consideration of the material form and context of each exemplar below will
+                        require some attention to the overall features of the site, but a full
+                        description of each site would go beyond the scope of this article. I will
+                        thus confine myself in each case to features relevant to our analysis of the
+                        texts.</p>
+                </div>
+                <div>
+                    <head>Dazhusheng Cave (589)</head>
+                    <p>Our first exemplar of “the” <hi rend="italic">Buddha Names in Seven
+                            Rosters</hi> is found carved at the Cave of the Sages Great Abiding
+                        (Dazhusheng Ku <foreign xml:lang="zh">大住聖窟</foreign>) at Lingquan Monastery
+                            <foreign xml:lang="zh">靈泉寺</foreign>, Mount Bao (Bao Shan <foreign xml:lang="zh">寶山</foreign>), in Henan Province (fig. <ptr target="FIG.15_Total_view_of_Dazhushengku_DSCF0295.JPG"/>). The cave is
+                        decorated inside and out with a range of texts and images.<note>For fuller
+                            descriptions of the programme of texts and images at the site, see the
+                            initial publication of materials by <ref type="biblio" target="BaoshanLingquansi1991"/>; <ref type="biblio" target="Howard1996">20–24</ref>; and the ground-breaking study by
+                                <ref type="biblio" target="LeeYumin1998"/> (and the English version
+                                <ref type="biblio" target="LeeYumin1999"/>), which paved the way for
+                                <ref type="biblio" target="LeeSonyaS2010">59–62</ref>, <ref type="biblio" target="Adamek2015">120–131</ref>, and <ref type="biblio" target="Adamek2017">16–26</ref>.</note> The site is
+                        dated by two votive inscriptions, inside and outside the cave, which give
+                        the date 589, but no sponsors’ names.<note>Inscription no. 1 on the outside
+                            wall (fig. <ptr target="DAZHUSHENGKU_CUTFRONTAL29a_frames.jpg"/>), above
+                            the sword of the guardian figure <foreign xml:lang="sa">Nārāyaṇa</foreign>, reads: “Cave of the Sages Great Abiding,
+                            respectfully made in the ninth year of the <hi rend="italic">kaihuang</hi> era of the Great Sui, a <hi rend="italic">jiyou</hi>
+                            year. For the cave, 1600 work [days] were spent; for the 24 images of
+                            the World Honoured Ones, 900 work [days] were spent.” (<foreign xml:lang="zh">大住聖窟/大隋開皇九年己酉歲敬/造。窟用功一千六百，二十四/像世尊用功九百</foreign>).
+                            Translation by the author. See also the transcription in <ref type="biblio" target="LeeYumin1998">8</ref>, and the translation by
+                                <ref type="biblio" target="LeeYumin1999">7</ref>.</note> I will
+                        first discuss carved texts and features of iconography at the site that are
+                        related to the <hi rend="italic">Buddha Names in Seven Rosters</hi>, and
+                        then consider some broader features of the site that may connect it to
+                        Jinchuanwan and the Three Levels movement.</p>
+
+
+                    <p>On the western portion of the outside wall, in the second-rightmost block of
+                        inscribed texts in the middle row (stone no. 9, fig. <ptr target="BS_r_outside_25Buddhanames_G7SB1464.jpg"/>), the names of a
+                        group of Twenty-five Buddhas have been carved, originating from the <hi rend="italic">Sutra of Buddha Names</hi> (<hi rend="italic">Fo shuo Fo
+                            ming jing </hi>
+                        <foreign xml:lang="zh">佛説佛名經</foreign>; T#440, 14:
+                                159c15–161c1).<note>
+                            <ref type="biblio" target="Adamek2017">22</ref>.</note> Below them, in the lowest row of the west wall,
+                        Fifty-three Buddha names are carved (stone no. 10, fig. <ptr target="BS_r_outside_53Buddhanames_G7SB1465.jpg"/>). These Fifty-three
+                        Buddha names come from another ritual text, the <hi rend="italic">Sutra on
+                            Contemplating the Two Bodhisattvas King of Healing and Supreme
+                            Healer</hi> (<hi rend="italic">Guan Yaowang Yaoshang er pusa jing
+                            </hi>
+                        <foreign xml:lang="zh">《觀藥王藥上二菩薩經》</foreign>; T#1161;<note>Note
+                            that at Dazhusheng Cave, “homage to” <foreign xml:lang="zh">南無</foreign>
+                            is carved before each Buddha name, while this is not the case in the
+                            corresponding section in T#1161, 20: 663c8–29. </note> hereafter: <hi rend="italic">Guan Yaowang</hi>). To the left (east) of that panel
+                        follow the Thirty-five Buddha names (stone no. 11; same names as those
+                        inside the cave). The names are taken from the <hi rend="italic">Sutra
+                            </hi>[<hi rend="italic">of the Inquiry of <foreign xml:lang="sa">Upāli</foreign>
+                        </hi>] <hi rend="italic">Regarding Determination of
+                            the Vinaya</hi> (<hi rend="italic">
+                            <foreign xml:lang="sa">Upāliparipṛcchā-sūtra</foreign>
+                        </hi>; <hi rend="italic">Jueding
+                            pini jing </hi>
+                        <foreign xml:lang="zh">决定毗尼經</foreign>; T#325 12:
+                            38c21–39a6;<note>The only difference here is that in the <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi>, the
+                            suffix <hi rend="italic">rulai </hi>
+                            <foreign xml:lang="zh">如來</foreign> is used for the last eight names,
+                            instead of <hi rend="italic">fo </hi>
+                            <foreign xml:lang="zh">佛</foreign>.
+                            At Da­zhu­sheng Cave, we have only <hi rend="italic">fo</hi>.</note>
+                        hereafter: <hi rend="italic">Jueding pini jing</hi>).<note>English title
+                            translated by <ref type="biblio" target="Adamek2017">20</ref>. An early
+                            translation of the Tibetan text into French by <ref type="biblio" target="Python1973">83–136</ref>. The Sanskrit /Pali title of this
+                            scripture is <hi rend="italic">
+                                <foreign xml:lang="sa">Vinaya-viniścaya</foreign>
+                            </hi> / <hi rend="italic">
+                                <foreign xml:lang="sa">Upāliparipṛcchā-sūtra</foreign>
+                            </hi>.</note> The
+                        translation of this text is traditionally ascribed to <foreign xml:lang="sa">Dharmarakṣa </foreign>
+                        <foreign xml:lang="zh">竺法護</foreign> (traditionally 230?–316; fl. ca
+                        265–308), at the end of the third century.<note>
+                            <ref type="biblio" target="Kuoliying1994">136</ref>. There are two other versions,
+                            which were translated at the end of the seventh and in the eighth
+                            century, but are too late to be taken into consideration for the
+                            Dazhusheng Cave text. <ref type="biblio" target="Williams2002">34, note
+                                32</ref>, assumes that the first version of the <hi rend="italic">
+                                <foreign xml:lang="sa">Vinaya-viniścaya</foreign>
+                            </hi> was not
+                            translated by <foreign xml:lang="sa">Dharmarakṣa</foreign>, but by
+                                <foreign xml:lang="sa">Dharmakṣema </foreign>
+                            <foreign xml:lang="zh">曇無讖</foreign> (385–433).</note>
+                    </p>
+
+
+
+
+
+
+                    <figure rend="center" xml:id="BS_r_outside_25Buddhanames_G7SB1464.jpg" n="figure">
+                        <head xml:lang="zh">大住聖窟9號刻銘，二十五佛名。2006年拍攝</head>
+                        <head xml:lang="en">Stone no. 9 with Twenty-five Buddha names; photograph
+                            taken in 2006</head>
+                        <graphic url="BS_r_outside_25Buddhanames_G7SB1464.jpg"/>
+                    </figure>
+                    <p>The Thirty-five Buddha names on this stone<note>By contrast, the names inside
+                            the cave are inscribed beside icons of Buddhas and are followed by the
+                            icons and names of the seven Buddhas of the past.</note> are followed by
+                        the names of the Buddhas of the Ten Directions (stone no. 11), which were
+                        taken from the <hi rend="italic">Sutra on the Visualization of the
+                            Bodhi­sattva <foreign xml:lang="sa">Ākāśagarbha </foreign>
+                        </hi>
+                        <foreign xml:lang="zh">觀虚空藏菩薩經</foreign>; T#409, 13: 679a25–679b1.<note>The
+                                <hi rend="italic">Sutra on the Visualization of the Bodhisattva
+                                    <foreign xml:lang="sa">Ākāśagarbha</foreign>
+                            </hi> focuses on
+                            this Bodhisattva and various groups of Buddhas—in addition to the Ten
+                            Buddhas, also the Fifty-three and the Thirty-five. The names of these
+                            two groups differ slightly from those of the <hi rend="italic">Jueding
+                                pini jing</hi> and the <hi rend="italic">Guan Yaowang</hi>, the
+                            repentance text is different. <ref type="biblio" target="Williams2002">35, note 32</ref>.</note>
+                    </p>
+                    <p>Already here, then, we see a clear connection to Jinchuanwan. Excepting the
+                        Buddhas of the Ten Directions, the other three groups seen here are exactly
+                        those explicitly mentioned for chanting in the <hi rend="italic">General
+                            Outline</hi> by Xinxing at Jinchuanwan. Moreover, in the <hi rend="italic">Vow Taken</hi>, the Buddhas of the Ten Directions are
+                        mentioned as presiding over the ritual procedure.</p>
+                    <figure rend="center" xml:id="BS_r_outside_53Buddhanames_G7SB1465.jpg" n="figure">
+                        <head xml:lang="zh">大住聖窟10號刻銘，五十三佛名。2006年拍攝</head>
+                        <head xml:lang="en">Stone no. 10 with Fifty-three Buddha names; photograph
+                            taken in 2006</head>
+                        <graphic url="BS_r_outside_53Buddhanames_G7SB1465.jpg"/>
+                    </figure>
+
+                    <p>The leftmost stone in the lowest row of the outside wall of Dazhusheng Cave
+                        (stone no. 12) bears four further text passages (fig. <ptr target="BS_r_outside_fayuanwen_G7SB1482.jpg"/>): <list type="ordered">
+                            <item> a title; </item>
+                            <item> a group of eight structured lists of Buddha names; </item>
+                            <item> an excerpt from the <hi rend="italic">Jueding pini jing</hi>,
+                                exactly the repentance text from which the Thirty-five Buddhas both
+                                inside and outside the cave were taken (stone no.
+                                        12<!-- and Transcript-->);<note><!--A rubbing of this text on
+                                    stone no. 12 in the collection of the Academia Sinica <foreign xml:lang="zh">中央研究院</foreign> in Taipei is published online at
+                                    https://catalog.digitalarchives.tw/item/00/33/3c/e6.html. -->
+                                    <ref type="biblio" target="Adamek2015">128, note 12</ref>, gives
+                                    a transcription. Translations of this inscription have been
+                                    offered by <ref type="biblio" target="Williams2002">123–124</ref>, <ref type="biblio" target="Adamek2015">127–128</ref>, and <ref type="biblio" target="Adamek2017">21–22</ref>. The excerpt taken from the <hi rend="italic">Jueding pini jing</hi> corresponds to T#325, 12: 39a7–27.
+                                </note> and </item>
+                            <item> a final section that is also found in Zhisheng’s <hi rend="italic">Compilation of Veneration and Repentance Rituals
+                                    from All Sutras</hi>.<note>This final section that corresponds
+                                    to T#1982, 47: 457a20–27 was transcribed by Adamek <hi rend="italic">in situ</hi> in 2005 and published in <ref type="biblio" target="Adamek2015">28, note
+                                12</ref>.</note>
+                            </item>
+                        </list> We will discuss in turn possible
+                        connections of each of these elements to Jinchuanwan. </p>
+
+                    <p>The first element, namely, the title, is peculiar: <hi rend="italic">Abridged
+                            Text of Reverencing the Buddha Names in Seven Rosters and Repentance,
+                            etc</hi>. (<hi rend="italic">Lüe li qi jie Fo ming chanhui deng wen
+                            </hi>
+                        <foreign xml:lang="zh">略禮七階佛名懺悔等文</foreign>).<note>The
+                            transcription of the surviving characters of the title is <foreign xml:lang="zh">略禮七□□□懺悔等文</foreign>. The term <hi rend="italic">lüe</hi> reappears in the <hi rend="italic">Kaiyuan Era Catalog of
+                                    <foreign xml:lang="sa">Śākyamuni</foreign>’s Teachings</hi> (<hi rend="italic">Kaiyuan shijiao lu </hi>
+                            <foreign xml:lang="zh">開元釋教録</foreign>; T#2154, 55: 477–723‎). It has been discussed in
+                                <ref type="biblio" target="Williams2002">159–160</ref>.</note> This
+                        title presents an obvious second point of similarity with Jinchuanwan,
+                        which, as we have seen, features the end-title <hi rend="italic">Sutra on
+                            the Buddha Names in Seven Rosters</hi> in one scroll.<note>The other two
+                            text passages that appear here do not have analogies at
+                            Jinchuanwan.</note>
+                    </p>
+
+                    <figure rend="center" xml:id="FIG.4_SmallBuddhaniches_betweenMaitreya_and_VairocanaCW.JPG" n="figure">
+                        <head xml:lang="zh"> 大住聖窟内刻於彌勒佛和盧舍那佛像之間的成排佛像和與之對應的佛號。2004年拍攝</head>
+                        <head xml:lang="en">Rows of Buddha figures with inscribed names between
+                            Maitreya and Vairocana <!--Buddhas -->inside Dazhusheng Cave; photograph
+                            taken in 2004</head>
+                        <graphic url="FIG.4_SmallBuddhaniches_betweenMaitreya_and_VairocanaCW.JPG"/>
+                    </figure>
+                    <p>The second text passage listed above, namely, the eight structured lists of
+                        Buddha names,<note>According to the photograph taken in 2006 in the Stone
+                            Sutra project (fig. <ptr target="BS_r_outside_fayuanwen_G7SB1482.jpg"/>), the transcription of this text should be as follows: “<foreign xml:lang="zh">南无□□□/光明如□□□佛等一切諸佛、南无毗婆施/如來過去七□等一切諸佛、南无普光如來/五十三佛等一切諸佛、南无東方善徳如來/十□□□一切諸佛、南无拘那提如來賢劫/千佛□□□諸佛、南无釋迦牟尼如來卅五/佛□□□諸佛、南无十方无量佛等一切諸/佛、□□過現未來十方三世一切諸佛<!--歸命/。-->……</foreign>.”
+                        </note> presents us with a puzzle related to the <hi rend="italic">Seven
+                            Rosters</hi>. The <hi rend="italic">Seven Rosters</hi> appears to
+                        mention in its title seven groups of Buddhas; however, here, at Dazhusheng
+                        Cave, we count eight of these structured lists of names. What is the
+                        relation of these eight lists to the supposed “seven rosters”? This question
+                        is sharpened by the fact, observed by Williams, that no known exemplar of
+                        the <hi rend="italic">Buddha Names in Seven Rosters</hi> actually features
+                        seven groups of names.<note>
+                            <ref type="biblio" target="Williams2002">197–199</ref>.</note> Already at Dazhusheng Cave there are eight,
+                        and in later exemplars of the genre there are often even nine or
+                            ten.<note>The famous Dunhuang manuscript S.59, used by <ref type="biblio" target="Yabuki1927">512 and 534, note 4</ref>, to
+                            connect the <hi rend="italic">Buddha Names in Seven Rosters</hi> to the
+                            Three Levels Teaching School, lists nine registers of Buddha names; the
+                            manuscript dates to the ninth or tenth century.</note>
+                    </p>
+
+                    <p>This problem is related, in turn, to the question of how to interpret <hi rend="italic">jie </hi>
+                        <foreign xml:lang="zh">階</foreign> in the title
+                        of the so-called Seven “Rosters.” This is a complex issue, but in brief,
+                        scholars have proposed a number of theories on this question. Some attempt
+                        to explain away one or another of the structured lists at Dazhusheng Cave,
+                        so that the number of lists there is in fact seven.<note>Zhang Zong suggests
+                            that the eighth list is merely a summary; <ref type="biblio" target="ZhangZong2020">51</ref>. Luo Zhao does not count the first
+                            array; <ref type="biblio" target="LuoZhao2010">164,166,167</ref>.</note>
+                        <anchor xml:id="saptapuja_2"/>Other scholars have suggested that <hi rend="italic">jie</hi> might originally have referred to “steps” or
+                        “stages” in an upward progression, perhaps within the ritual prescribed by
+                        the text (in this case, we might question the appropriateness of the
+                        translation “roster”).<note xml:id="saptapuja"><!--Yabuki Keiki already advanced similar ideas, <ref type="biblio" target="Yabuki1927">xx</ref>. -->Hirokawa
+                            showed that the titles of Dunhuang manuscripts clearly support the
+                            interpretation in terms of a ritual structure of seven limbs; <ref type="biblio" target="Hirokawa1982">73, 74</ref>.
+                            <!--Yang Yuexiong later offered a translation
+                            of the title of the Dazhusheng Cave exemplar that reflects this interpretation: <hi rend="italic">Abridged Ritual of the Seven Roster Ritual of the Buddha
+                                Confession and Repentance Text</hi>; <ref type="biblio" target="Yangxueyong2016">92</ref>. -->Stevenson
+                            collected the Chinese liturgies in question to seven-part Indic
+                            procedures; <ref type="biblio" target="Stevenson1987">447</ref>.
+                            Hubbard, following Stevenson, also suggests that a seven-fold ritual
+                            structure in the Chinese liturgy might be derived from an Indic <hi rend="italic">
+                                <foreign xml:lang="sa">saptapūjā</foreign>
+                            </hi>; <ref type="biblio" target="Hubbard2001">23, note 77</ref>. See also <ref type="biblio" target="Williams2002">198–203, 231</ref>.</note> At
+                        Jinchuanwan, however, Xinxing’s <hi rend="italic">General Outline</hi>
+                        clearly connects the term <hi rend="italic">jie</hi> to groups of Buddha
+                            names.<note>Xinxing writes: “Contemplate these Buddhas of the Seven
+                            Rosters as if they were before your very eyes <foreign xml:lang="zh">觀此七階佛如在目前</foreign>.” Here, he might refer only to the title of the
+                            ritual. But in an earlier line, he also uses <hi rend="italic">jie</hi>
+                            to refer to single groups of Buddhas to be chanted during the ritual:
+                            “chant the other registers collectively <foreign xml:lang="zh">餘階捴唱</foreign>.” Later <hi rend="italic">Buddha Names in Seven
+                                Rosters</hi> texts, preserved in Dunhuang manuscripts, all follow
+                            Xinxing and refer to the groups of Buddhas as <hi rend="italic">jie</hi>, even though the number of these groups or arrays is never
+                            seven. Interestingly, in the crucial line <foreign xml:lang="zh">餘階捴唱</foreign>, which is repeated three times, the <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi> version
+                            of the <hi rend="italic">Ji zhu jing li chan yi </hi>
+                            <foreign xml:lang="zh">集諸經禮懺儀</foreign> (T#1982, 47: 465c5–7) reads <hi rend="italic">jie </hi>
+                            <foreign xml:lang="zh">皆</foreign> “all” for <hi rend="italic">jie
+                                </hi>
+                            <foreign xml:lang="zh">階</foreign>, so that the line could be
+                            translated as “and chant the others all collectively <foreign xml:lang="zh">餘皆捴唱</foreign>.”</note> Thus, it seems possible that
+                        Xinxing effected a reinterpretation of the term <hi rend="italic">jie</hi>,
+                        from use to indicate elements in the structure of the ritual, to use to
+                        indicate groups of Buddha names. </p>
+
+                    <!--<figure rend="center" xml:id="FIG.13_text12_rubbing.JPG" n="figure">
+                        <head xml:lang="zh">略禮七階佛名懺悔等文</head>
+                        <head xml:lang="en">Rubbing of the <hi rend="italic">Abridged Text of Reverencing the
+                            Buddha Names in Seven Rosters and Repentance, etc. <!-\-After http://catalog.digitalarchives.tw/item/00/33/3c/e6.html-\-></hi>
+                        </head>
+                        <graphic url="FIG.13_text12_rubbing.JPG" width="125mm"/>
+                    </figure>-->
+
+
+                    <p>The third text passage in the bottom register of the outer wall at Dazhusheng
+                        Cave is an excerpt from the <hi rend="italic">Jueding pini jing</hi>. This
+                        element is not found at Jinchuanwan. However, we might still see indirect
+                        links to Jinchuanwan via the <hi rend="italic">Jueding pini jing</hi>, since
+                        the last sentence of the <hi rend="italic">General Outline</hi> is taken
+                        from it (T#325, 12: 39a28–29), even though that same sentence is not
+                        included in the excerpt carved at Dazhusheng Cave.<note>As <ref type="biblio" target="Williams2002">132–133</ref>, points out,
+                            Xinxing has quoted this sentence from the <hi rend="italic">Jueding pini
+                                jing</hi> proper, and simply substituted the Thirty-five Buddhas
+                            with the title of the ritual <hi rend="italic">Buddhas of the Seven
+                                Rosters</hi>.</note> Thus, even in this third text passage, we might
+                        see a hint of a connection to Jinchuanwan.</p>
+                    <p>In sum, on the western portion of the outside wall at Dazhusheng Cave,
+                        especially the lists of Twenty-five, Fifty-three, Thirty-five and Ten
+                        Buddhas are associated with the <hi rend="italic">Buddha Names in Seven
+                            Rosters</hi>, as is the title in the lower register. Looser connections
+                        can also be found in the eight structured lists of Buddha names in the lower
+                        register, and even, possibly, in the excerpt from the <hi rend="italic">Jueding pini jing</hi>. All these considerations urge us to consider
+                        these elements at Dazhusheng Cave as an exemplar of the loose class of texts
+                        we are here treating as the <hi rend="italic">Buddha Names in Seven
+                            Rosters</hi> type.</p>
+
+                    <p>Other links between Dazhusheng Cave and Jinchuanwan may perhaps be seen in
+                        other characteristics of the Dazhusheng Cave site more broadly. First,
+                        scholars have suggested, on the basis of historical and material evidence,
+                        that the opening of Da­zhu­sheng Cave was connected to the monk Ling­yu
+                            <foreign xml:lang="zh">靈裕</foreign> (518–605)<note xml:id="Narayana">Lingyu was advisor to the emperor Wen Xuan <foreign xml:lang="zh">文宣</foreign> (r. 550–559) of the Northern Qi Dynasty (550–577) and
+                            preceptor of the high-ranking court-official Lou Rui <foreign xml:lang="zh"><!--娄-->婁叡</foreign> (531–570). According to Lingyu’s
+                            biography, T#2060, 52: 495b5–498a22, chapter 9, the cave opened for him
+                            at Mount Bao once was called “<foreign xml:lang="sa">Nārāyaṇa</foreign>
+                            Cave” (Naluoyan Ku <foreign xml:lang="zh">那羅延窟</foreign>; T#2060, 52:
+                            497b10–12). Later the cave was renamed Dazhusheng Cave in parallel with
+                            Daliusheng Cave (Daliusheng Ku <foreign xml:lang="zh">大留聖窟</foreign>),
+                            at the same site, from at least as early as 589. Lingyu’s funerary
+                            pagoda (<hi rend="italic">shaoshen ta </hi>
+                            <foreign xml:lang="zh">燒身塔</foreign>) was carved directly above the cave by his disciple
+                            Haiyun <foreign xml:lang="zh">海雲</foreign> in 632. <ref type="biblio" target="Makita1964">261–286</ref>; <ref type="biblio" target="LeeYumin1998">6</ref>; <ref type="biblio" target="Williams2002">112–118</ref>; <ref type="biblio" target="LuoZhao2010">167–170</ref>.</note> of the School of Dilun
+                        Exegetes (<hi rend="italic">Dilun zong </hi>
+                        <foreign xml:lang="zh">地論宗</foreign>).<note>This school took as its base
+                            texts the <hi rend="italic">
+                                <foreign xml:lang="sa">Daśabhūmika-sūtra</foreign>
+                            </hi> (<hi rend="italic">Shidijing
+                                </hi>
+                            <foreign xml:lang="zh">十地經</foreign>), which circulated both as
+                            an independent text (T#285, T#286, T#287 etc.) and as a chapter of the
+                                <hi rend="italic">
+                                <foreign xml:lang="sa">*Buddhāvataṃsaka</foreign>
+                            </hi> (e.g. T#278(22), T#279(26)), and
+                            discusses the “ten stages” of the Bodhisattva path; and the <hi rend="italic">
+                                <foreign xml:lang="sa">*Daśabhūmivyākhyāna</foreign>
+                            </hi> (<hi rend="italic">Shidi jinglun
+                                </hi>
+                            <foreign xml:lang="zh">十地經論</foreign>; T#1522) the <hi rend="italic">Explanation of the <foreign xml:lang="sa">Daśabhūmika-sūtra</foreign>
+                            </hi>, a commentary on the text
+                            ascribed in the East Asian tradition to
+                            Vasubandhu.<!-- PBD 2014, 218-220, 259/60-->
+                        </note> Lingyu and his
+                        younger contemporary Xinxing have often been described as closely related,
+                        having been influenced by the same teachers and texts.<note>
+                            <ref type="biblio" target="Makita1964">263</ref>; <ref type="biblio" target="DingMingyi1988">19</ref>; <ref type="biblio" target="Hubbard2001">22–23, note 75, and 56</ref>; <ref type="biblio" target="LuoZhao2010">167–170</ref>.</note> Properly
+                        speaking, no contemporary inscription or image at Dazhusheng Cave directly
+                        points to the Three Levels, but the cave has already been connected with
+                        that group by scholars beginning with Yabuki Keiki—precisely on the basis of
+                        the fact that the <hi rend="italic">Buddha Names in Seven Rosters</hi> is
+                        carved there.<note>Other scholars, beginning with Tokiwa <foreign xml:lang="ja">Daijō </foreign>
+                            <foreign xml:lang="zh">常盤大定</foreign> (1870–1945), have proposed instead
+                            that the texts inscribed at the cave reflect only the heritage of the
+                            Dilun School or Lingyu himself, a heritage that in turn influenced later
+                            the Three Levels Teaching. <ref type="biblio" target="Williams2002">159–160</ref>, summarizes research on this question, with special
+                            reference to the work done by <foreign xml:lang="ja">Tokiwa Daijō
+                                </foreign>
+                            <foreign xml:lang="zh">常盤大定</foreign> (1870–1945)
+                            <!--TOKIWA 1927, 35–56, especially 47 and 56, and also TOKIWA 1938, 181–197.-->and
+                            Nishimoto Teruma <foreign xml:lang="zh">西本照真</foreign><!--<ref type="biblio" taget="Nishimoto1998">45–46</ref>-->,
+                            who followed in his footsteps.</note>
+                    </p>
+
+                    <p>Another connection between Dazhusheng Cave and Jinchuanwan, and the Seven
+                        Rosters, can be seen in a striking feature of the iconographic program. The
+                        back and side walls of the cave each feature a large niche with a Buddha
+                        triad. The niches are accompanied on either side by rows of seven equally
+                        shaped, small niches of Buddha icons, with their names engraved toward the
+                        inner sides of each triad (fig. <ptr target="FIG.4_SmallBuddhaniches_betweenMaitreya_and_VairocanaCW.JPG"/>).
+                        These figures represent the Thirty-five Buddhas, the same Buddhas as
+                        inscribed outside.</p>
+
+
+
+
+                    <p>However, there are in fact a total of 42 of such small Buddha niches inside
+                        Dazhusheng Cave. Besides the Thirty-five Buddhas, the Seven Buddhas of the
+                        Past are also represented in the same way on the eastern side of the Buddha
+                            <foreign xml:lang="sa">Vairocaṇa</foreign> on the back wall. These
+                        Buddhas are not listed in the <hi rend="italic">Jueding pini jing</hi>, and
+                        we can thus surmise that this was the first enlargement of the group of the
+                        Thirty-five Buddhas, which is also mentioned in the <hi rend="italic">General Outline</hi> at Jinchuanwan.<note>Today no traces of these
+                            names of the seven Buddhas are preserved at the cave due to
+                            water-damage. <ref type="biblio" target="LeeYumin1998">39</ref>,
+                            suggests the names, but so far they could not be verified. The old
+                            photograph in <ref type="biblio" target="Tokiwa_Sekino1939-1941">5: fig.
+                                V-73-1</ref>, reproduced in <ref type="biblio" target="LeeYumin1998">52</ref>, is blurred.</note>
+                    </p>
+                    <p><!--These features strenghten the association of the cave with Lingyu. -->Moreover,
+                        we can infer from the iconography of an earlier meditation cave at Mount
+                        Fenglong <foreign xml:lang="zh">封龍山</foreign>, datable to the late sixth
+                        century, that the iconographic program of Thirty-five Buddhas is likely a
+                        reflection of Lingyu’s soteriological ideas and points to his influence, as
+                        Mount Fenglong lies close to Lingyu’s home-monastery, Yingjue Monastery
+                            <foreign xml:lang="zh">應覺寺</foreign>.<note>
+                            <ref type="biblio" target="LiYuqun1998">73</ref>.</note> Similar to Dazhusheng Cave,
+                        cave 3 at Mount Fenglong also has thirty-five small, equally shaped Buddha
+                        niches that surround the three Buddha figures of the main niches (fig. <ptr target="FIG.5_Fenglongshan_inside_view.JPG"/>).<note>By contrast with
+                            Dazhusheng Cave, the cave at Mount Fenglong lacks representations of the
+                            Seven Buddhas. See also <ref type="biblio" target="Roesch2015">61–84</ref>.</note> Thus the images inside the cave at Mount
+                        Fenglong and Dazhusheng Cave might be the earliest material evidence for the
+                        veneration of the Thirty-five Buddhas of repentance from the <hi rend="italic">Jueding pini jing</hi>, and both can be connected, through
+                        geographical proximity and attribution, to the monk Ling­yu.</p>
+
+                    <figure rend="left" xml:id="Quyang_3_north_west.jpg" n="figure">
+                        <head xml:lang="zh"><!--河北省曲陽縣-->八會寺石經龕的西北側之三十五佛名與懺悔文。2003年拍攝</head>
+                        <head xml:lang="en">North-western corner of Bahui Monastery stone-shaft with
+                            53 Buddha names and confession text; photograph taken in
+                            2003</head>
+                        <graphic url="Quyang_3_north_west.jpg"/>
+                    </figure>
+
+
+                    <p>There is another iconographical feature at Da­zhu­sheng Cave that points to
+                        the monk Lingyu: The entrance is guarded by two figures on either side. The
+                        figure to the east is identified as the guardian deity <foreign xml:lang="sa">Nārāyaṇa</foreign> (Naluoyan <foreign xml:lang="zh">那羅延</foreign>; fig. <ptr target="DAZHUSHENGKU_CUTFRONTAL29a_frames.jpg"/> and inscription no. 4a), and the one to the west as <hi rend="nh">Kapila</hi> (Jiapiluo <foreign xml:lang="zh">迦毗羅</foreign>). The
+                        pairing of Kapila and <foreign xml:lang="sa">Nārāyaṇa</foreign> is rather
+                        unusual, but both can be related to Lingyu’s <foreign xml:lang="sa">Nārāyaṇa</foreign> Cave mentioned in his hagiography.<note>See above,
+                            note <ptr type="footnote" target="Narayana"/>. The “<foreign xml:lang="sa">Nārāyaṇa</foreign> Cave” is described in the <foreign xml:lang="sa">Śikṣānanda</foreign> version of the *<hi rend="italic">
+                                <foreign xml:lang="sa">Buddhāvataṃsaka</foreign>
+                            </hi> as
+                            dwelling place of the bodhisattvas; T#279, 10: 241c16–18. </note>
+                        <!--<foreign xml:lang="sa">Nārāyaṇa</foreign> is referenced in Lingyu’s hagiography in the <hi rend="italic">Sequel to the Biographies of Eminent Monks</hi>, which states that a
+                        cave was opened for him at Baoshan Monastery, called <foreign xml:lang="sa">Nārāyaṇa</foreign> Cave (Naluoyan Ku <foreign xml:lang="zh">那羅延窟</foreign>). On
+                        the basis of this evidence, this otherwise rarely represented guardian figure can be
+                        associated with the monk Lingyu.<note>T#2060, 50: 497b10–12. The guardian on the other
+                            side is Kapila (Jiapiluo <foreign xml:lang="zh">迦毗羅</foreign>). The pairing of
+                            Kapila and <foreign xml:lang="sa">Nārāyaṇa</foreign> is rather unusual, but both
+                            can be related to Lingyu. <!-\-See RÖSCH 1996, 27–41. -\-></note>-->
+                    </p>
+
+                    <p>While the textual elements belonging to the <hi rend="italic">Seven
+                            Rosters</hi> group of materials on the western part of the outside wall
+                        at Dazhusheng Cave are linked to Jinchuanwan, the iconic program of the cave
+                        and its guardians reveal a closer link to Lingyu. As a contribution of
+                        Xinxing himself to Dazhusheng Cave can been ruled out, mostly through
+                        biographical argumentation,<note>
+                            <ref type="biblio" target="Williams2002">173</ref>, even assumes the year 583 as an early date for Xinxing’s
+                            departure to Daxing <foreign xml:lang="zh">大興</foreign>, present day
+                            Xi’an, while <ref type="biblio" target="Hubbard2001">7–11</ref>, deduces
+                            from historical sources that this must have been at the latest in the
+                            year 589. See also the argument by <ref type="biblio" target="LuoZhao2010">164–168</ref>, against a biographical
+                            possibility of Xinxing’s personal contribution to Dazhu­sheng
+                            Cave.</note> there is evidence for activities of his followers from the
+                        first half of the seventh century onwards at Mount Bao.<note>This evidence
+                            is found among mortuary inscriptions next to niches and tomb pagodas
+                            that are mostly located on nearby Mount Lanfeng <foreign xml:lang="zh">嵐峰山</foreign>. In her analysis of these inscriptions, <ref type="biblio" target="LiuShufen2000"/> found numerous references to
+                            forest-interment (<hi rend="italic">linzang </hi>
+                            <foreign xml:lang="zh">林葬</foreign>), a practice that has long been seen as characteristic
+                            for the Three Levels movement. <ref type="biblio" target="Adamek2016">18–23</ref>, however, argues against a wide-spread <hi rend="italic">linzang </hi> practice at Mount Bao, and does not
+                            necessarily see a connection with the Three Levels.</note> If we assume
+                        a later date for the carvings and inscriptions on the western part of the
+                        outside wall of Dazhusheng Cave,<note>A close study of the iconic and
+                            textual carvings of Dazhusheng Cave is forthcoming. There I will argue
+                            for a progressive carving of niches and texts at Dazhusheng Cave from
+                            the east to the west side.</note> it becomes more likely that these
+                        inscriptions there were carved in a Three Levels context.</p>
+                </div>
+
+
+
+
+
+
+                <!--<figure rend="center" xml:id="Skizze_Dazhushengku_Liqun.jpg" n="figure"><head xml:lang="zh"/><head xml:lang="en">
+                                Texts carved outside Dazhushengku at Baoshan
+                            </head><graphic url="Skizze_Dazhushengku_Liqun.jpg"/></figure>-->
+
+
+
+
+                <div>
+                    <head>Bahui Monastery (ca. 593–598)</head>
+
+                    <p>We now turn to two further exemplars of the <hi rend="italic">Buddha Names in
+                            Seven Rosters</hi> class of texts, which can be found in the spiritual
+                        homeland of Lingyu and Xinxing, that is, in the ranges of Mount Taihang
+                            <foreign xml:lang="zh">太行山</foreign> near the capital Yecheng. The two
+                        exemplars of the <hi rend="italic">Buddha Names in Seven Rosters</hi> found
+                        at this site will help us further develop our characterization of this class
+                        of texts as a whole.</p>
+
+                    <p>We turn first to the cave of Bahui Monastery <foreign xml:lang="zh">八會寺</foreign> at Quyang <foreign xml:lang="zh">曲陽</foreign> in Hebei
+                            Province.<note>Readers interested in detailed descriptions of the entire
+                            site can consult <ref type="biblio" target="LiuJianhua1995"/> and <ref type="biblio" target="ZhaoZhou2010a"/>. For a transcription of the
+                            texts engraved, see <ref type="biblio" target="ZhaoZhou2010a">40–58</ref>. <ref type="biblio" target="LeeSonyaS2010">63–65</ref>,
+                            also treats Bahui Monastery summarily, but she was obviously unaware of
+                            the work that was done at the same time by <ref type="biblio" target="ZhaoZhou2010a"/>.</note> This “cave” is damaged, and today
+                        protected by a stone hut (fig. <ptr target="Bahuisi_Daoist_building_2023.jpg"/>), but probably originally
+                        took the form of a cave with a central pillar; today, only the rectangular
+                        shaft remains. Nine votive inscriptions at the site document lay donations
+                        during the Sui Dynasty, from 593 to 598.<note>Only two of the nine votive
+                            inscriptions give a date: The inscription on the west face of the pillar
+                            gives 593, and one barely legible inscription on the east face of the
+                            pillar gives 598. <ref type="biblio" target="ZhaoZhou2010a">15,
+                            19</ref>.</note> The north, east, west and south faces of the pillar
+                        each features one or two larger, rectangular altar-like openings (fig. <ptr target="FIG.19_Bahuisi_east_side.JPG"/> and fig. <ptr target="Bahuisi_east.jpg"/>). Each such opening has Buddhist texts
+                        engraved on the back wall and both side walls. </p>
+
+                    <p>Here I focus only on those inscriptions relevant to the <hi rend="italic">Buddha Names in Seven Rosters</hi> and the Three Levels. Texts possibly
+                        connected to the <hi rend="italic">Buddha Names in Seven Rosters</hi> are
+                        not found together, but in different locations. </p>
+                    <p>The longest and most prominent inscription is to be found inside the two
+                        openings on the eastern side of the pillar. Here we find a long list of
+                        Buddha names: the Seven Buddhas of the Past, the Fifty-three Buddhas and the
+                        Thousand Buddhas.<note>Transcription of these texts in <ref type="biblio" target="ZhaoZhou2010a">48–53</ref>. </note> Above both openings,
+                        twenty-five Buddha-icons with names are also engraved. It is unclear whether
+                        they were carved at the same time as the names inside the openings. Zhao
+                        Zhou has shown that these groups of Buddha names were not taken from
+                        multiple Buddha Name-related texts, as at Dazhusheng Cave, but that they all
+                        can be traced back to a single sutra, the <hi rend="italic">Sutra of Buddha
+                            Names</hi> (<hi rend="italic">Fo shuo Fo ming jing </hi>
+                        <foreign xml:lang="zh">佛説佛名經</foreign>; T#441).<note>
+                            <ref type="biblio" target="ZhaoZhou2010a">40</ref>.</note> In contrast to other texts
+                        that list Buddha names,<note>Such as various texts that refer to the
+                            Thousand Buddhas of the past, present and future ages: T#425, T#426,
+                            T#446, T#448; see <ref type="biblio" target="Kuoliying1994">123</ref>.</note> the <hi rend="italic">Sutra of Buddha Names</hi> is
+                        seen by Kuo Liying as belonging to a different and later context.<note>
+                            <ref type="biblio" target="Kuoliying1994">125</ref>.</note>
+                    </p>
+
+
+                    <figure rend="left" xml:id="FIG.19_Bahuisi_east_side.JPG" n="figure">
+                        <head xml:lang="zh">八會寺刻經龕東壁的雙佛龕。2003年拍攝</head>
+                        <head xml:lang="en">Double niches of the east side of Bahui Monastery
+                            stone-shaft; photograph taken in 2003</head>
+                        <graphic url="FIG.19_Bahuisi_east_side.JPG"/>
+                    </figure>
+
+                    <p>There is another text with Buddha names inside the cave, yet at a different
+                        location. On the north face of the pillar, on the outer, only roughly
+                        smoothed western frame (fig. <ptr target="Quyang_3_north_west.jpg"/>), the
+                        Thirty-five Buddha names are inscribed, together with an excerpt of the
+                        repentance text from the <hi rend="italic">Jueding pini jing</hi>.<note>This
+                            excerpt corresponds to T#325, 12: 39a7–27. Transcription of the
+                            Thirty-five Buddha names and repentance text in <ref type="biblio" target="ZhaoZhou2010a">46–47</ref>. A further text connected to
+                            rituals of repentance is engraved together with the <hi rend="italic">Jueding pini jing</hi> on the north-western corner of the pillar:
+                            It is a hymn from the <hi rend="italic">Weicengyou yinyuan jing </hi>
+                                (<foreign xml:lang="zh">未曾有因缘經</foreign>; T#754), which praises the
+                            benefits of repentance, see <ref type="biblio" target="ZhaoZhou2010a">15, 40</ref>. To date, this text has neither been connected to this
+                            ritual context, nor to that of the <hi rend="italic">Buddha Names in
+                                Seven Rosters</hi>.</note>
+                    </p>
+                    <p>There is no direct spatial connection between the two sets of elements on the
+                        east and north faces respectively. One could therefore speculate that the
+                        excerpt on the north side was carved later, or not necessarily together with
+                        the other Buddha names in the eastern double opening. The spatial value and
+                        prominence of the two sets of elements is also different—on the eastern side
+                        of the pillar, the litany of Buddha names is written inside the opening (one
+                        of the altar-like spaces), while on the northern side, the repentance text
+                        and the Thirty-five Buddha names are written on the outer surface, which is
+                        rough and uneven. <note>
+                            <ref type="biblio" target="ZhaoZhou2010a">16–17</ref>.</note>
+                    </p>
+                    <figure rend="left" xml:id="Bahuisi_east.jpg" n="figure">
+                        <head xml:lang="zh">八會寺刻經龕東壁的雙佛龕示意圖。采自劉建華<ref type="biblio" target="LiuJianhua1995"/>，第83頁，圖16</head>
+                        <head xml:lang="en"> Drawing of the double niches of the east side of Bahui
+                            Monastery stone-shaft; after <ref type="biblio" target="LiuJianhua1995">83, fig. 16</ref>
+                        </head>
+                        <graphic url="Bahuisi_east.jpg"/>
+                    </figure>
+
+                    <p>The passage from the <hi rend="italic">Jueding pini jing</hi> on this outer
+                        surface at Bahui Monastery resembles the third text passage on stone no. 12
+                        in the lowest row of the outside wall at Dazhusheng Cave, but it is not
+                        identical to it. Moreover, it begins with an additional sentence not found
+                        at Dazhusheng Cave (fig. <ptr target="BS_r_outside_fayuanwen_G7SB1482.jpg"/>).<note>The additional first line of the <hi rend="italic">Jueding
+                                pini jing</hi> excerpt at Bahui Monastery mentions that the
+                            repentance must be conducted in front of the Three Gems, the Buddhas of
+                            the Ten Directions, the Bodhisattvas and the monks (<foreign xml:lang="zh">至心懺悔。南無佛，南無法，南無比丘僧，南無卅五佛，南無十方諸佛及菩薩僧</foreign>). The
+                            names of the Buddhas of the Ten Directions are not given here. See the
+                            transcription in <ref type="biblio" target="ZhaoZhou2010a">47</ref>.
+                        </note> The Bahui Monastery text also bears no title that would refer to the
+                            <hi rend="italic">Buddha Names in Seven Rosters</hi>, and there are also
+                        no structured lists of Buddha names.</p>
+
+
+                    <p>In other words, the repentance texts at Bahui Monastery and Dazhusheng Cave
+                        are connected only by similar groups of Buddha names, and the roughly
+                        similar repentance text culled from the <hi rend="italic">Jueding pini
+                            jing</hi> (corresponding to T#325, 12: 39a7–27). The texts at Bahui
+                        Monastery are also dispersed across several locations on the pillar, and the
+                            <hi rend="italic">Jue­ding pi­ni jing</hi> excerpt and the Thirty-five
+                        Buddha names appear together on a less important, possibly later outer
+                        surface. It therefore seems more likely to me that at Bahui Monastery, the
+                        larger groups of Buddha names on the eastern side of the pillar were not
+                        necessarily combined with the <hi rend="italic">Jueding pini jing</hi> and
+                        its Buddha names to form a single context or unit. Furthermore, the Buddha
+                        names inscribed on the eastern side openings all come from a different
+                        source than the names at Dazhu­sheng Cave. I would argue, therefore, that
+                        despite some superficial appearances, the texts at Bahui Monastery thus do
+                        not constitute an exemplar of the <hi rend="italic">Buddha Names in Seven
+                            Rosters</hi>, nor are they connected to the Three Levels Teaching.
+                        Rather, the texts at Bahui Monastery might refer to a so far unclear program
+                        of thought and possibly of practice, or reflect a collection of popular
+                        repentance texts of the late sixth century. </p>
+
+                </div>
+
+                <div>
+                    <head>Thunder Sound Cave (616)</head>
+                    <p>We turn next to Thunder Sound Cave (Leiyin Dong <foreign xml:lang="zh">雷音洞</foreign>) of Cloud Dwelling Monastery (Yunju Si <foreign xml:lang="zh">雲居寺</foreign>) in Fangshan <foreign xml:lang="zh">房山</foreign>, Beijing <foreign xml:lang="zh">北京</foreign>. As is well
+                        known, this cave sanctuary was opened by the monk Jingwan <foreign xml:lang="zh">静琬</foreign> (died 639) in the year 616, under the Sui
+                        Dynasty, with the explicit aim of preserving the Buddha’s teachings against
+                        the endtimes.<note>For extended studies of Thunder Sound Cave, see <ref type="biblio" target="Ledderose1990"/>, <ref type="biblio" target="Ledderose1992"/>, <ref type="biblio" target="Ledderose2003"/>, <ref type="biblio" target="Kegasawa2003"/>, <ref type="biblio" target="LeeSonyaS2010"/>, and <ref type="biblio" target="LeiyinDong2020"/>.</note> Ritual texts take up a prominent
+                        position on the back (i.e. west) wall of the cave (fig. <ptr target="Leiyindong_sutras.jpg"/>). In addition, the longest sutra carved
+                        inside Thunder Sound Cave, the <hi rend="italic">Lotus Sutra</hi>, is
+                        followed on the south wall by an excerpt from the <hi rend="italic">Guan
+                            Yaowang<!-- Yaoshang er pusa jing-->
+                        </hi> that includes the enumeration
+                        of the Fifty-three Buddha Names (T#1161, 20: 663c8–664a25).<note>Rubbing
+                            published in <ref type="biblio" target="FS_SJ2000">1: 76</ref>.</note>
+                    </p>
+                    <p>Jingwan devoted considerable space in the program of the cave to texts of
+                        practice and purification. Some of these texts could be taken as elements of
+                        an exemplar of the <hi rend="italic">Buddha Names in Seven Rosters</hi>. On
+                        the west wall, in the upper row, the second to the sixth slabs (counting
+                        from the northern end of the wall) bear the names of the Thousand Buddhas,
+                        accompanied by an excerpt from the beginning of the <hi rend="italic">Sutra
+                            of the Thousand Buddha Names of the Present Auspicious Kalpa</hi> (<hi rend="italic">Xianzai xianjie qian Fo ming jing </hi>
+                        <foreign xml:lang="zh">現在賢劫千佛名經</foreign>; T#447).<note>Rubbings of these slabs
+                            are published in <ref type="biblio" target="FS_SJ2000">1: 109–113</ref>.
+                        </note> This group of Buddhas is named in the fifth structured list of
+                        Buddha names at Dazhu­sheng Cave and can thus be considered part of the
+                        textual class of the <hi rend="italic">Buddha Names in Seven Rosters</hi>.
+                        On the second next slab, the names of the Thirty-five Buddhas of the <hi rend="italic">Jueding pini jing</hi> are engraved, followed by an
+                        excerpt from this text.<note>
+                            <ref type="biblio" target="LeiyinDong2020">92,
+                                114, 118</ref>. Rubbing of the relevant stone slab (no. 79)
+                            published in <ref type="biblio" target="FS_SJ2000">1: 115</ref>.</note>
+                        This is the element at Thunder Sound Cave that corresponds most closely to
+                        the <hi rend="italic">Buddha Names in Seven Rosters</hi>. </p>
+                    <p>However, the textual materials at Dazhusheng Cave and Thunder Sound Cave
+                        still differ in some ways. First, the names of the Buddhas are not preceded
+                        by the phrase “Homage to” (<hi rend="italic">namo</hi>
+                        <foreign xml:lang="zh">南無</foreign>). According to Kuo, this points clearly to the fact that
+                        the names are not intended for ritual use, but <hi rend="nh">rather</hi>,
+                        constitute a mere list.<note>
+                            <ref type="biblio" target="Kuoliying1994">124</ref>. Kuo mentions specifically the example T#447 of the genre
+                            of “Buddha name sutras”, where <hi rend="italic">namo</hi> does
+                            appear.</note> Second, there is a difference in the first sentence. At
+                        Dazhusheng Cave, the excerpt begins with the repentance formula “I take
+                        refuge (in the Buddhas) and repent” (<hi rend="italic">guiming chanhui
+                            </hi>
+                        <foreign xml:lang="zh">歸命懺悔</foreign>). By contrast, the Thunder
+                        Sound Cave excerpt does not have this line, but starts with the sentence:
+                        “Homage to the Buddhas, homage to the Dharma, homage to the <foreign xml:lang="sa">Saṅgha</foreign> of the <hi rend="italic">
+                            <foreign xml:lang="sa">bhikṣu</foreign>
+                        </hi>s, homage to the Thirty-five
+                        Buddhas, homage to the Buddhas of the Ten Directions and the <foreign xml:lang="sa">Saṅgha</foreign> of the Bodhisattvas” <!--()-->.</p>
+
+                    <p>The Fifty-three Buddha names that are carved on the south wall, together with
+                        an excerpt from the <hi rend="italic">Guan Yaowang</hi>,<note>T#1161, 20:
+                            664a16–25. See the rubbing of the stone slab in question (no. 139)
+                            published in <ref type="biblio" target="FS_SJ2000">1: 76</ref>. The
+                            excerpt inscribed here points also to an independent concept of the
+                            Fifty-three Buddhas for gaining purification, namely that of venerating
+                            and worshipping the Fifty-three Buddhas, which were practiced in the
+                            iconic niches in eighth century Sichuan; see <ref type="biblio" target="Roesch2008">121</ref>.</note> are repeated on the fourth <hi rend="nh">octagonal</hi> pillar inside Thunder Sound Cave. On this
+                        pillar, they accompany seated Buddha images carved in a total of 16 pairs
+                        from top to bottom of each of the eight sides of the pillar.<note>See the
+                            drawing of all eight sides on this pillar and the table with all the
+                            Buddha names that were carved next to the Buddha images in <ref type="biblio" target="LeiyinDong2020">210 and 211</ref>. Drawing and
+                            tables with Buddha names are also provided for the other three octagonal
+                            pillars, see <ref type="biblio" target="LeiyinDong2020">156–157;
+                                178–179; 192–193</ref>.</note> Apart from these Fifty-three Buddha
+                        names, the octagonal pillars also carry images and names of the Thousand
+                        Buddhas, in analogy to the inscription found in the upper row of slabs of
+                        the west wall.</p>
+                    <p>Several points bear on the question of whether the texts at Thunder Sound
+                        Cave constitute an exemplar of the <hi rend="italic">Buddha Names in Seven
+                            Rosters</hi>. First, on neither wall do we find any reference either to
+                        the title of the <hi rend="italic">Buddha Names in Seven Rosters</hi>, nor
+                        to the organization of the groups of Buddha names into structured lists.
+                        Further, groups of Buddha names are spatially separate from one another, and
+                        combined in each case with an excerpt from the respective sutra from which
+                        they originally stem. This arrangement underlines the immense popularity of
+                        the individual texts and their Buddha names at that time. However, it also
+                        means that these lists and excerpts do not necessarily constitute an
+                        exemplar of the <hi rend="italic">Buddha Names in Seven Rosters</hi> as at
+                        Dazhusheng Cave, as we are defining it for the purposes of this study. </p>
+                    <!--<foreign xml:lang="zh">南無佛、南無法、南無比丘僧、南無三十五佛、南無十方諸佛及菩薩僧</foreign>-->
+                    <p>In sum, for the texts at both Bahui Monastery and Thunder Sound Cave, there
+                        is not enough evidence to regard texts there as exemplars of the <hi rend="italic">Buddha Names in Seven Rosters</hi>, nor to establish a
+                        link to the Three Levels Teaching. The presence of similar texts at both
+                        sites merely shows that repentance texts invoking Buddha names in Buddhist
+                        ritual communities were popular in that period. Da­zhu­sheng Cave was the
+                        only case in which we found enough elements together in a cave sanctuary to
+                        regard the whole as an exemplar of “the” <hi rend="italic">Buddha Names in
+                            Seven Rosters</hi>. This means that in the context of cave sanctuaries
+                        overall, the <hi rend="italic">Buddha Names in Seven Rosters</hi>, and the
+                        combination of groups of Buddha names that it presents, seems to be just one
+                        possibility among a wider range of repentance texts and related
+                            ideas.<note>It is clear from material evidence like that found inside
+                            Thousand Buddha Cave (Qianfo Dong <foreign xml:lang="zh">千佛洞</foreign>)
+                            at Qilijiao <foreign xml:lang="zh">七里脚</foreign> in Xi County <foreign xml:lang="zh">隰縣</foreign>, Linfen Municipality <foreign xml:lang="zh">臨汾市</foreign>, in western Shanxi Province, that single
+                            groups of Buddhas were venerated for repentance purposes as well. Inside
+                            this cave, which might be dated from the mid-seventh to the mid-eighth
+                            century, images of the Fifty-three Buddhas with accompanying names were
+                            carved, see <ref type="biblio" target="Zheng_Wang1998"/> and <ref type="biblio" target="Roesch2008">123</ref>.</note>
+                    </p>
+                    <p>We now turn to the question of where we can find evidence for the <hi rend="italic">Buddha Names in Seven Rosters</hi> in manuscript
+                        materials.</p>
+
+
+
+
+
+
+                </div>
+
+
+                <div>
+                    <head>Two Dunhuang Manuscripts<!--Contemporary with Jinchuanwan--></head>
+
+                    <p>Besides the texts carved at cave sanctuaries <hi rend="nh">discussed</hi>
+                        above, many exemplars of the <hi rend="italic">Buddha Names in Seven
+                            Rosters</hi> genre of texts have been preserved in Dunhuang manuscripts.
+                        As Hiro­kawa Takatoshi has shown, few of these manuscripts date to the sixth
+                        or seventh century, and would thus be earlier than or contemporary with
+                                Jin­chuan­wan.<note>
+                            <ref type="biblio" target="Hirokawa1982">76</ref>.</note> Rather, the majority of ritual texts preserved in
+                        Dunhuang manuscripts that might be connected to the <hi rend="italic">Buddha
+                            Names in Seven Rosters</hi> date to or are attributed to the ninth or
+                        tenth centuries.<note>These are mostly results obtained by the observation
+                            of dated manuscripts. However, analysing the original manuscripts, they
+                            also can be dated by quality of paper and calligraphic style. The
+                            Beijing University Library offers such a dating for all the manuscripts
+                            in their catalog. Moreover, Wang Juan <foreign xml:lang="zh">汪娟</foreign> has done in-depth research on the Dunhuang manuscripts
+                            in connection to repentance rituals, including rites of the seven
+                            rosters (<hi rend="italic">qi jie li </hi>
+                            <foreign xml:lang="zh">七階禮</foreign>; <ref type="biblio" target="WangJuan1998">115–200</ref>). Nevertheless so far, the Dunhuang manuscripts have
+                            not received the material analysis they deserve in this context.</note>
+                    </p>
+                    <p>Hirokawa lists only two texts more or less contemporary with Jinchuanwan. One
+                        of these <!--texts -->shows similarities to the <hi rend="italic">Buddha
+                            Names in Seven Rosters</hi> in its elements, while the other bears the
+                        same title. We now turn to the examination of these texts.</p>
+                    <!-- <head>BD06455 and BD04496</head>-->
+                    <p>In the study of the <hi rend="italic">Buddha Names in Seven Rosters</hi>
+                        until Wang Juan, these two texts were considered as one.<note>Several
+                            secondary sources have considered these two texts to be a single
+                            manuscript, due to the misleading numbering in <ref type="biblio" target="Hirokawa1982">76</ref>. <ref type="biblio" target="Williams2002">125</ref>, must mistake both manuscripts for
+                            BD04496, since he does not mention BD06455. In <ref type="biblio" target="Dunhuangbaozang1981_1986">637</ref>, the title <hi rend="italic">Qi jie li Fo ming jing</hi>, which belongs to BD06455,
+                            is also used as a heading for BD04496, though this manuscript has no
+                            such title. <ref type="biblio" target="WangJuan1998">18</ref>, has noted
+                            that the two texts are distinct. </note> The older, shorter manuscript
+                        BD06455, kept in the National Library of China in Beijing, is dated to
+                        666–668 (the <hi rend="italic">qianfeng </hi>
+                        <foreign xml:lang="zh">乾封</foreign> era) and thus contemporary to Jinchuanwan. It has an
+                        end-title reading “<hi rend="italic">Buddha Names in Seven Rosters</hi> in
+                        one scroll” (<hi rend="italic">Qi jie Fo ming yi juan </hi>
+                        <foreign xml:lang="zh">七階佛名一卷</foreign>; fig. <ptr target="FIG.27_BD6455_end_section.jpg"/>), which links the manuscript to
+                        the corpus of <hi rend="italic">Buddha Names in Seven Rosters</hi>. However,
+                        what is left of the actual contents of the manuscript shows almost no
+                        connection to the findings at Da­zhu­sheng Cave or Jinchuanwan.</p>
+
+                    <p>Textual fragments in the first six columns of this manuscript seem to belong
+                        to a prescriptive ritual of the “Six Watches” (<hi rend="italic">liu shi li
+                            </hi>
+                        <foreign xml:lang="zh">六時禮</foreign>) as has been described
+                        similarly in the <hi rend="italic">Large Outline</hi> at Jinchuanwan.
+                        However, as stated by Wang Juan, the six phases of the day and night during
+                        which repentance veneration is to take place were not exclusively a Three
+                        Levels Teaching ritual practice.<note>
+                            <ref type="biblio" target="WangJuan1998">16</ref>.</note> The other texts listed in
+                        this fragmented manuscript do not appear at Da­zhu­sheng Cave or
+                        Jinchuanwan.</p>
+                    <p>   </p>
+                    <p>   </p>
+                    <p>   </p>
+                    <p>The second oldest manuscript is BD04496. It is dated either to 676 or 762,
+                        and is at least three times as long as BD06455.<note>
+                            <ref type="biblio" target="Hirokawa1982">76</ref>, gives two possible readings for the
+                            date of BD04496, 676 or 762, based upon the cyclic date “third year of
+                            the <hi rend="italic">shangyuan</hi> [era] <foreign xml:lang="zh">上元三年</foreign>.” <ref type="biblio" target="Stevenson1987">281</ref>, also gives the two possibilities 676 or 762. <ref type="biblio" target="Williams2002">125</ref>, opts for 676. My
+                            discussion of BD04496 here is only preliminary, and confined to the
+                            purposes of the present study. The manuscript deserves further attention
+                            in the future.</note> The manuscript has no end-title (fig. <ptr target="FIG.30_BD04496_1.jpg"/>). It starts with structured lists of
+                        Buddha names (fig. <ptr target="FIG.31_BD04496_17.jpg"/>), using the same
+                        formula as that found at Dazhusheng Cave, “Homage to . . . and all other
+                        Buddhas <foreign xml:lang="zh">南無……等一切諸佛</foreign>.” The manuscript is
+                        fragmentary, but the first legible list, though it is truncated at the
+                        beginning and at the end, is the same as the structured list no. 6 at
+                        Dazhusheng Cave: “Homage to the Thirty-five Buddhas led by <foreign xml:lang="sa">Śākyamuni Tathāgata</foreign> and all the other Buddhas”
+                            ([<foreign xml:lang="zh">南</foreign>]<foreign xml:lang="zh">無釋迦牟尼如來三十五佛等一</foreign>[<foreign xml:lang="zh">切諸佛</foreign>]). Then
+                        follow the Thousand Buddhas of the [Present] <hi rend="italic">bhadra
+                            kalpa</hi> led by Kanakamuni <foreign xml:lang="sa">Tathāgata </foreign>
+                            ([<foreign xml:lang="zh">南無</foreign>]<foreign xml:lang="zh">俱那提如來賢劫千佛等</foreign>[<foreign xml:lang="zh">一切諸佛</foreign>]), which at
+                        Da­zhu­sheng Cave, is list no. 5. Next come the Fifteen Thousand Buddhas led
+                        by <foreign xml:lang="sa">Akṣobhya Tathāgata</foreign> ([<foreign xml:lang="zh">南無</foreign>]<foreign xml:lang="zh">阿閦如来一萬五千佛等一切諸佛</foreign>),<note xml:id="Aksobhya">In manuscript
+                            BD06455, <foreign xml:lang="sa">Akṣobhya</foreign> leads the group of
+                            Ten Buddhas.</note> followed by the Twenty-five Buddhas led by Treasure
+                        Collection <foreign xml:lang="sa">Tathāgata</foreign> (<foreign xml:lang="zh">南無寶集如来二十五佛等一切諸佛</foreign>). Further down in the
+                        manuscript, BD04496 connects a “Twenty-five Buddha-name ritual” (<hi rend="italic">Ershiwu fo ming li </hi>
+                        <foreign xml:lang="zh">二十五佛名禮</foreign>) with the same names. At Da­zhu­sheng Cave, these two
+                        groups are not mentioned in the eight lists before the repentance text on
+                        the west wall.<note>However, these two lists appear in later Dunhuang
+                            manuscripts, for example in S.59.</note> The names of the Twenty-five
+                        Buddhas, however, are separately inscribed on stone no. 9 (fig. <ptr target="BS_r_outside_25Buddhanames_G7SB1464.jpg"/>).</p>
+                    <figure rend="left" xml:id="FIG.31_BD04496_17.jpg" n="figure">
+                        <head>Beginning of the manuscript BD04496; after <ref type="biblio" target="DHYS_guojiatushuguan">60: 292</ref>
+                        </head>
+                        <head xml:lang="zh">敦煌寫本BD04496的起始部分，采自《國家圖書館藏敦煌遺書》。<ref type="biblio" target="DHYS_guojiatushuguan"/>第60册，第292頁</head>
+                        
+                        <graphic url="FIG.31_BD04496_17_cut.jpg"/>
+                    </figure>
+                    <p>After the four lists of Buddha names mentioned above, six more are invoked,
+                        the last two with extremely long names. According to Williams, these Buddhas
+                        originate from the <hi rend="italic">
+                            <foreign xml:lang="sa">Dvadāśabuddhaka-sūtra</foreign>
+                        </hi> (<hi rend="italic">Shi’er Fo ming shenzhou jiaoliang gongde chu zhang mie zui
+                            jing </hi>
+                        <foreign xml:lang="zh">十二佛名神咒校量功德除障滅罪經</foreign>; T#1348)
+                        translated by <foreign xml:lang="sa">Jñānagupta</foreign> (523–600) in 587.
+                        Only in later Dunhuang manuscripts are they connected to the <hi rend="italic">Buddha Names in Seven Rosters</hi>. In these later
+                        exemplars, the names of these Buddhas<!-- always--> follow the Twenty-five
+                        Buddha names, and they are also associated with the late Dilun and early
+                        Huayan lineages.<note>
+                            <ref type="biblio" target="Williams2002">127–128</ref>. This information is given in Zhisheng’s annotation in
+                            the <hi rend="italic">Ji zhu jing</hi>, see below <ptr target="Aksobhya_2" type="infrafootnote"/>.</note> In BD04496, the
+                        two long names appear for the first time in a manuscript related to the <hi rend="italic">Buddha Names in Seven Rosters</hi> genre. After these two
+                        names, and sundry other details,<note>More beings are summoned to witness a
+                            formula of repentance; then the myriad beings of all existences are
+                            listed; followed by praise of the Three Gems.</note> a repentance text
+                        appears. With minor differences, it is the same excerpt from the <hi rend="italic">Jueding pini jing</hi> as in front of Da­zhu­sheng Cave.
+                        BD04496 therefore bears several notable resemblances with the textual
+                        materials at Da­zhu­sheng Cave. Here, however, the similarities
+                            end.<note>After the “Twenty-five Buddha name ritual,” there follows a
+                            “Ten Direction Ritual” (<hi rend="italic">Shifang li </hi>
+                            <foreign xml:lang="zh">十方禮</foreign>), listing a set of Buddha names of the
+                            Ten Directions: the names are the same as in Zhisheng’s <hi rend="italic">Ji zhu jing</hi> (see below, p. <ptr type="infra" target="Zhiseng_commentary"/>), but not the same as at Dazhusheng
+                            Cave. Then follows a “Seven Buddha Ritual” (<hi rend="italic">Qifo li
+                                </hi>
+                            <foreign xml:lang="zh">七佛禮</foreign>); later still comes a
+                            “Twelve Radiant (Buddha) Ritual” (<hi rend="italic">Shi’er guang li
+                                </hi>
+                            <foreign xml:lang="zh">十二光禮</foreign>); <ref type="biblio" target="Williams2002">125, 184</ref>. The text concludes with an
+                            invocation of the Buddha <foreign xml:lang="sa">Amitābha</foreign>, in
+                            front of whom the repentance takes place. The manuscript then goes on to
+                            give another ritual, the title of which is written above the first line
+                            of text, outside the frame (fig. <ptr target="FIG.32_BD04496_6.jpg"/>):
+                            “Ritual of Not Arising” (<hi rend="italic">Wusheng li </hi>
+                            <foreign xml:lang="zh">無生禮</foreign>). </note>
+                    </p>
+                    <figure rend="left" xml:id="FIG.32_BD04496_6.jpg" n="figure">
+                        
+                        <head xml:lang="en">Beginning of section titled “Ritual of Not Arising” of
+                            BD04496; after <ref type="biblio" target="DHYS_guojiatushuguan">60:
+                                296</ref>
+                        </head>
+                        <head xml:lang="zh">敦煌寫本BD04496“無生禮”的起始部分。采自《國家圖書館藏敦煌遺書》。<ref type="biblio" target="DHYS_guojiatushuguan"/>，第60册，第296頁</head>
+                        <graphic url="FIG.32_BD04496_6_cut.jpg"/>
+                    </figure>
+                    <p>In sum, BD04496 has several points in common with the <hi rend="italic">Buddha Names in Seven Rosters</hi> at Da­zhu­sheng Cave, especially at
+                        the beginning of the manuscript. It has two ordered lists of Buddha names
+                        similar to lists at Dazhusheng Cave, and also mentions the same groups of
+                        Buddhas: the Thirty-three, the Thousand and the Twenty-five Buddhas.</p>
+                    <p>However, it also extends the list of the groups of Buddha names to include
+                        the Fifteen Thousand, and two long Buddha names. It also features the same
+                        excerpt from the <hi rend="italic">Jueding pini jing</hi> as found at
+                        Dazhusheng Cave. At the same time, at least in the sections of the text that
+                        survive, we observe no direct connection to Jinchuanwan—to the text of the
+                            <hi rend="italic">General Outline</hi> or the <hi rend="italic">Vow
+                            Taken</hi>. It also does not feature the title <hi rend="italic">Buddha
+                            Names in Seven Rosters</hi>, but includes other repentance
+                            texts.<note>Later in the manuscript, BD04496 collates various repentance
+                            rituals which invoke a single Buddha or Bodhisattva, such as <foreign xml:lang="sa">Amitābha</foreign> or <foreign xml:lang="sa">Mañjuśrī</foreign>, or groups of Buddhas, to bear witness to acts
+                            of repentance.</note>
+                    </p>
+
+
+                    <p>Thus, these two manuscripts do not present textual assemblages that could
+                        convincingly be assigned to the <hi rend="italic">Buddha Names in Seven
+                            Rosters</hi> genre, but as they are both fragmented, one could argue
+                        that we are here dealing with a variant of this textual group enlarged only
+                        in the region of Dunhuang, or a variant with an uncertain range of
+                        flexibility in form. As BD04496 also included other repentance texts besides
+                        the <hi rend="italic">Jueding pini jing</hi>, this reminds us of collections
+                        of texts like those observed at Bahui Monastery or Thunder Sound Cave. </p>
+                    <p>We now turn to another such collection.</p>
+                </div>
+
+                <div>
+                    <head>
+                        <hi rend="italic">Compilation of Repentance Rituals from the Sutras</hi>
+                    </head>
+
+                    <p>The <hi rend="italic">Compilation of Repentance Rituals from the Sutras</hi>
+                            (<hi rend="italic">Ji zhu jing chanhui yi </hi>
+                        <foreign xml:lang="zh">集諸經禮懺儀</foreign>; T#1982; hereafter <hi rend="italic">Ji zhu jing</hi>)
+                        was collated by Zhi­sheng <foreign xml:lang="zh">智昇</foreign> and is dated 730. I will here use the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> version.<note>According to <ref type="biblio" target="Taisho_Dunhuang_Concordance2015">244</ref>, sixteen Dunhuang
+                            manuscripts are known that can be associated with the <hi rend="italic">Ji zhu jing</hi>. It would be interesting to compare and analyse
+                            these text witnesses. However, here I restrict myself to the <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi>
+                            version.</note> The <hi rend="italic">Ji zhu jing</hi> is
+                        chronologically the first exemplar of the <hi rend="italic">Buddha Names in
+                            Seven Rosters</hi> genre in which there appear together not only the
+                        title <hi rend="italic">Buddha Names in Seven Rosters</hi>, but also texts
+                        from Dazhusheng Cave and Jinchuanwan Cave. </p>
+                    <p>The <hi rend="italic">Ji zhu jing</hi> presents a number of texts in
+                        sequence, some of them “headed” by larger written characters, probably to be
+                        interpreted as “titles.”<note>In comparing one of the <hi rend="italic">Ji
+                                zhu jing</hi> manuscripts from Dunhuang, Pélliot chinois 2869, with
+                            the <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi>
+                            version, it is difficult to say how we should interpret the larger,
+                            sub-title-like characters sown through the text. Often the larger,
+                            title-like characters correspond in the manuscript to characters written
+                            in a single line of their own, or with an honorific space before them.
+                            This is the case e.g. with the term <hi rend="italic">yiqie pusong
+                                </hi>
+                            <foreign xml:lang="zh">一切普誦</foreign>, T#1982, 47: 465a11, to
+                            name just one example. Thus, one can assume that the larger characters
+                            in the <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi>
+                            reflect some importance of the characters in the manuscript, possibly a
+                            title or new sequence.</note> Other texts bear editorial comments added
+                        by Zhisheng. In the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> version, it is not clear which texts belong
+                        together and thus represent “a single” text, ritual, genre or
+                        collection.</p>
+                    <p>In the following, I present a preliminary comparison between the texts found
+                        at Dazhusheng Cave and Jinchuanwan, and the versions of same in the <hi rend="italic">Ji zhu jing</hi>. I will consider the other texts with
+                        which they have been collated; and what this might mean for the class or
+                        genre of texts we provisionally call the <hi rend="italic">Buddha Names in
+                            Seven Rosters</hi>. </p>
+                    <p>At the beginning of the first chapter of the <hi rend="italic">Ji zhu
+                            jing</hi>, after praising the Three Gems, a line reads: “Incantation and
+                        Vow in Praise of the Buddhas” (<hi rend="italic">Tan Fo zhouyuan
+                            </hi>
+                        <foreign xml:lang="zh">嘆佛咒願</foreign>; T#1982, 47: 456b18). Below,
+                        seven structured lists of Buddha names are given. Six of these lists are the
+                        same as those on the outer wall of Dazhusheng Cave: two groups of Ten
+                        Buddhas, the Seven Buddhas, the Fifty-three Buddhas, the Thousand Buddhas
+                        and the Thirty-five Buddhas. The seventh list in the <hi rend="italic">Ji
+                            zhu jing</hi> adds to the group of Ten Buddhas a name that does not
+                        appear at Dazhusheng Cave: “Homage to <foreign xml:lang="sa">Akṣobhya
+                            Tathāgata</foreign>, the innumerable Buddhas of the Ten Directions, and
+                        all the other Buddhas” (<foreign xml:lang="zh">南無東方阿閦如來十方無量佛等一切諸佛</foreign>;
+                        T#1982, 47: 456c4). As mentioned above, <foreign xml:lang="sa">Akṣobhya</foreign> had already appeared in connection with the group of
+                        the Ten Buddhas for the first time in the Dunhuang manuscript
+                            BD06455.<note>See note <ptr type="footnote" target="Aksobhya"/>
+                            above.</note> Below, we will return to a comment by Zhisheng on this
+                            association.<note>See note <ptr type="footnote" target="Aksobhya_2"/>
+                            below. The same Buddha name appears in BD04496. </note>
+                    </p>
+                    <p>After these lists follow thirty-five individual Buddha names. These names
+                        however, are not identical to those taken from the <hi rend="italic">Jueding
+                            pini jing</hi> and quoted at Dazhusheng Cave. The thirty-five Buddhas of
+                        the <hi rend="italic">Ji zhu jing</hi> passage here are composed of the
+                        Twenty-five Buddhas, two of which are repeated three times, and four extra
+                        names. After these, there follow the same two extremely long Buddha names as
+                        in Dunhuang manuscript BD04496 discussed above.</p>
+                    <p>After these lists and Buddha names, the <hi rend="italic">Ji zhu jing</hi>
+                        presents the repentance text from the <hi rend="italic">Jueding pini
+                            jing</hi>. Except for the first line,<note>The short, additional line
+                            reads: “<foreign xml:lang="zh">普爲四恩三有法界衆生，斷除三障歸命懺悔。</foreign>”</note>
+                        this repentance text is the same as that on the outer wall of Da­zhu­sheng
+                            Cave.<note>T#1982 47: 457a6.</note>
+                    </p>
+                    <p>At this point, the first set of similarities of the <hi rend="italic">Ji zhu
+                            jing</hi> with the materials found at Dazhusheng Cave comes to an end.
+                        There follow several ritual sequences and steps not paralleled among our
+                        other materials.<note>These sections are headed by instructive titles such
+                            as: “General Recitation” (<hi rend="italic">yiqie pusong </hi>
+                            <foreign xml:lang="zh">一切普誦</foreign>; two instances); “Incantation and Vow
+                            in Praise of the Buddhas” (<hi rend="italic">tan Fo zhouyuan
+                                </hi>
+                            <foreign xml:lang="zh">嘆佛咒願</foreign>); “Wholeheartedly
+                            Repenting” (<hi rend="italic">zhixin chanhui </hi>
+                            <foreign xml:lang="zh">至心懺悔</foreign>); “Wholeheartedly Praying” (<hi rend="italic">zhixin
+                                quanqing </hi>
+                            <foreign xml:lang="zh">至心勸請</foreign>);
+                            “Wholeheartedly Rejoicing in the Good of Others” (<hi rend="italic">zhixin suixi </hi>
+                            <foreign xml:lang="zh">至心隨喜</foreign>);
+                            “Wholeheartedly Transferring Merits” (<hi rend="italic">zhixin huixiang
+                                </hi>
+                            <foreign xml:lang="zh">至心迴向</foreign>); and “Wholeheartedly
+                            Making Vows” (<hi rend="italic">zhixin fayuan </hi>
+                            <foreign xml:lang="zh">至心發願</foreign>); T#1982, 47: 457a28–458b4.</note>
+                        These comprise in combination the seven steps of a repentance ritual
+                        sequence, of the *<hi rend="italic">
+                            <foreign xml:lang="sa">saptapūjā</foreign>
+                        </hi> type already discussed above.<note>See p.
+                                <ptr type="infra" target="saptapuja_2"/> and note <ptr type="footnote" target="saptapuja"/>.</note> After five further
+                        texts with their own titles, which need not detain us further here, there
+                        follows an excerpt taken from the <hi rend="italic">Text on the Bodhisattva
+                                <foreign xml:lang="sa">Mañjuśrī</foreign> Reverencing the <foreign xml:lang="sa">Dharmakāya</foreign> Buddha</hi> (<hi rend="italic">Wenshushili li fashen Fo wen </hi>
+                        <foreign xml:lang="zh">文殊師利禮法身佛文</foreign>)<!--<note>See above p. 17 and Wang Juan’s study on the <hi rend="italic">Fashenli</hi>. Here in the <hi rend="italic">Ji zhu jing</hi> T#1982, 47: 459b9.</note>-->
+                        and then a long litany to be recited in front of the Buddha <foreign xml:lang="sa">Amitābha</foreign>.<note>T#1982, 47: 460b5.</note>
+                    </p>
+                    <p>Only later in the <hi rend="italic">Ji zhu jing</hi> is another element
+                        belonging to context of the <hi rend="italic">Buddha Names in Seven
+                            Rosters</hi> listed: the Fifty-three Buddha names.<note>T#1982, 47:
+                            463a5–463b11.</note> As shown above, this group is an important part of
+                        the <hi rend="italic">Buddha Names in Seven Rosters</hi>. They are included
+                        as a structured list and on an extra section of stone outside Dazhusheng
+                        Cave, and they are re­commended for recitation in the <hi rend="italic">General Outline</hi> at Jinchuanwan. The <hi rend="italic">Ji zhu
+                            jing</hi> lists the same names as those found at Dazhusheng Cave and
+                        Thunder Sound Cave.<note>T#1161, 20: 664a4–664a8. The <hi rend="italic">Ji
+                                zhu jing</hi> also gives a short excerpt from the <hi rend="italic">Guan Yaowang</hi> after the names, just as at Thunder Sound Cave;
+                            T#1161, 20: 664a17–25.</note>
+                    </p>
+                    <p>In the <hi rend="italic">Ji zhu jing</hi>, the Fifty-three Buddhas are thus
+                        separated from the other texts of the <hi rend="italic">Buddha Names in
+                            Seven Rosters</hi>. Before and after the names of the Fifty-three
+                        Buddhas follow other texts not previously associated with the <hi rend="italic">Buddha Names in Seven Rosters</hi>: <hi rend="italic">Nine
+                            Sentences of the Hymn of the <foreign xml:lang="sa">Avataṃsaka</foreign>
+                        </hi> (<hi rend="italic">Huayan ji jiu ju
+                            </hi>
+                        <foreign xml:lang="zh">華嚴偈九句</foreign>);<note>T#1982, 47:
+                            463b17.</note> a long sequence focusing on a text labelled the <hi rend="italic">Spell of the Buddha <foreign xml:lang="sa">Amitābha</foreign>
+                        </hi> (<hi rend="italic">Emituo Fo zhou
+                            </hi>
+                        <foreign xml:lang="zh">阿彌陀佛咒</foreign>) and further texts like the
+                            <hi rend="italic">Method for Blending Incense</hi> (<hi rend="italic">He
+                            xiang zhifa </hi>
+                        <foreign xml:lang="zh">合香之法</foreign>).<note>For
+                            probable instructions for such a rite, see T#913 18: 936a7–9. See also
+                            Karashima, <ref type="biblio" target="DDB"/> s.v. <hi rend="italic">suhexiang </hi>
+                            <foreign xml:lang="zh">蘇合香</foreign>. </note>
+                    </p>
+                    <p>We then encounter our next set of similarities to the <hi rend="italic">Buddha Names in Seven Rosters</hi> texts at Da­zhu­sheng Cave and
+                        Jinchuanwan. <anchor xml:id="tendirections"/>First, the text speaks of
+                        serving countless Buddhas in the Ten Directions, an element reminiscent of
+                        the <hi rend="italic">Vow Taken</hi> at Jinchuanwan. Then three ordered
+                        lists are given, as in Dazhusheng Cave: the Ten Buddhas, the Thousand
+                        Buddhas, and the Thirty-five Buddhas. Thereafter follows a list of
+                        Thirty-five Buddhas taken from the <hi rend="italic">Jueding pini jing</hi>,
+                        the same as those outside Da­zhu­sheng Cave;<note>T#1982, 47:
+                            464a12–b6.</note> a group led by <foreign xml:lang="sa">Akṣo­bhya</foreign>, who does not appear at Jinchuanwan or Da­zhu­sheng
+                        Cave; then Twenty-five Buddhas, the same as on slab no. 9 at Dazhusheng
+                        Cave; and then the two very long Buddha names already seen in the discussion
+                        of BD04496.</p>
+                    <p>
+                        <anchor xml:id="Zhiseng_commentary"/>Intriguingly, learned notes are
+                        interspersed through these lists, identifying their sources.<note xml:id="Aksobhya_2">For example, after the Thirty-five Buddhas from the
+                                <hi rend="italic">Jueding pini jing</hi>, we read: “In the <hi rend="italic">Yaowang Yaoshang jing</hi>, this category is merely
+                            mentioned, but the [individual] names are not given. These Thirty-five
+                            Buddha names are taken from the <hi rend="italic">Jueding pini
+                            jing</hi>. <foreign xml:lang="zh">《藥王藥上經》，空有其目而無名號。此三十五佛名出《决定毗尼經》。</foreign>” T#1982, 47: 464b7–8. As
+                            we have seen, this is indeed the case. Other notes explain the origin of
+                            the <foreign xml:lang="sa">Akṣobhya</foreign> list in the <hi rend="italic">Guan Yaowang</hi>, 464b10–11; of the twenty-five
+                            Buddhas in the <hi rend="italic">Buddha Names Sutra</hi>, 464c3; and of
+                            the two long Buddha names in the <hi rend="italic">
+                                <foreign xml:lang="sa">Dvadāśabuddhaka</foreign>
+                            </hi>, 464c15–16.</note>
+                        According to the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> apparatus, the notes in question are only carried
+                        in the Ming and the Korean versions of the canon, so it is difficult to be
+                        sure whether they were added by Zhisheng himself, or a later editor.
+                        Clearly, someone, be it Zhisheng or a later figure, noticed the
+                        discrepancies between the lists and names in earlier texts and those in
+                        later texts, and (like us) got to work to hunt down their sources. </p>
+                    <p>After the last two long Buddha names, the repentance text from the <hi rend="italic">Jueding pini jing</hi> follows,<note>T#1982, 37:
+                            464c18–465a10.</note> more or less as inscribed in front of Dazhusheng
+                        Cave. Three short titled texts intervene,<note>A “General Recitation” (<hi rend="italic">yiqie pusong </hi>
+                            <foreign xml:lang="zh">一切普誦</foreign>); “Indic-style Chant” (<hi rend="italic">fanbai
+                                </hi>
+                            <foreign xml:lang="zh">梵唄</foreign>); and “Incantation and Vow
+                            Expounding Verses” (<hi rend="italic">shuo ji zhouyuan </hi>
+                            <foreign xml:lang="zh">説偈咒願</foreign>); T#1982 47.465a11–b9.</note>
+                        before another element paralleled at Jinchuanwan: a text labelled <hi rend="italic">Vow taken at the Six Watches of the Day and the Night</hi>
+                            (<hi rend="italic">Zhou ye liu shi fayuan wen </hi>
+                        <foreign xml:lang="zh">晝夜六時發願文</foreign>). This text is comparable to the two
+                        sections of the text at Jinchuanwan. However, in between the Jinchuanwan
+                        sections we have called <hi rend="italic">Vow Taken</hi> and <hi rend="italic">General Outline</hi>, the <hi rend="italic">Ji zhu
+                            jing</hi> version includes 51 additional characters that prescribe a
+                        ritual:</p>
+                    <quote>[I/we vow as follows:] . . . The merit of venerating the Buddha is as
+                        vast and immense as the Dharma realm (*<hi rend="italic">
+                            <foreign xml:lang="sa">dharmadhātu</foreign>
+                        </hi>), and as absolute as empty
+                        space (*<hi rend="italic">
+                            <foreign xml:lang="sa">ākāśa</foreign>
+                        </hi>), and
+                        [is sufficient to] exhaust all future time without end. [We will] make
+                        offerings to all of the Three Gems, never resting, whether at peace and in
+                        silence, as befits our state of mind(?), or chanting, as is appropriate to
+                        the hour: chanting and falling silent(?) [by turns,] during the Early Night,
+                        Midnight, Late Night, Midday, at Dawn and at Sunset . . . <foreign xml:lang="zh">禮佛功德，廣大如法界，究竟如虚空，盡未來際，供養一切三寶，終無有休息。隨意静默，量時任唱，初夜、半夜、後夜、午時、平明、日没，唱静……</foreign>
+                        <note>T#1982,
+                            47: 465b28–c2.</note>
+                    </quote>
+                    <p>These words of the liturgy seem somewhat redundant with the regimen laid out
+                        in the <hi rend="italic">General Outline</hi> for the contemplation and
+                        chanting of the Buddha names. </p>
+                    <p>Zhisheng’s source for this section of text is unclear. At the end of the
+                        whole text, and the end of the fascicle, we find this long note, most
+                        probably authored by Zhisheng himself:<note>This note, unlike those
+                            discussed above, is according to the <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi> apparatus found in all
+                            witnesses. Williams is also of the opinion that this note is by
+                            Zhisheng: <ref type="biblio" target="Williams2002">169–171</ref>; <ref type="biblio" target="WilliamsBruce2005">80, note 50</ref>.</note>
+                    </p>
+                    <quote>
+                        <anchor xml:id="Zhisheng_commentary"/>The summary ritual procedures for
+                        venerating the Buddhas that we have come to set out above, in their sequence
+                        is more or less <hi rend="nh">complete</hi>. Therefore, the Meditation
+                        Teacher Xinxing practiced this procedure (<hi rend="italic">fa</hi>) relying
+                        on the scriptures. Now the assembly of his followers also regularly continue
+                        and rely upon this, practicing it without interruption. However, because in
+                        the present there is no standard text in circulation, I fear that those who
+                        wish to study it will not have anything to rely and base themselves upon.
+                        Therefore, I have gathered together this text to circulate throughout the
+                        world. I would request that those who later study it, who rely on it for
+                        reading and recitation, to neither augment nor abridge it. <foreign xml:lang="zh">上來布置禮佛綱軌次第多少，悉是故信行禪師依經自行此法，於今徒衆亦常相續，依行不絶。但以現無正文流傳，恐欲學者無所依據，是以故集此文，流通於世。願後學者，依文讀誦，不增不减。</foreign>
+                        <note>T#1982,
+                            47: 465c8–13; translation in <ref type="biblio" target="Williams2002">171</ref>.</note>
+                    </quote>
+
+                    <p>It is unclear which text or texts it refers to. Bruce Williams took it to
+                        refer to what he calls the “<hi rend="nb">abridged</hi>” and “unabridged”
+                        versions of the Seven Rosters.<note>
+                            <ref type="biblio" target="Williams2002">163–174</ref>. Williams’ main concern is to argue that both
+                            versions of the <hi rend="italic">Seven Rosters</hi> most probably date
+                            back to the Lingyu community of the sixth century.</note> However, the
+                        problem for us is that the 51-character section at issue falls outside <hi rend="italic">both </hi>
+                        <hi rend="nh">versions</hi>.<note>The version that Williams calls
+                            “unabridged”—which occurs second in Zhisheng’s text—ends at 465b9,
+                            nearly 20 lines before our 51-character section begins at 465b28. For
+                            Williams’ definition of the two versions, see <ref type="biblio" target="Williams2002">164 n. 8</ref>.</note> For the present, we can
+                        only surmise that it is most likely that this section was added to the text
+                        by Zhisheng himself, from some unknown source or sources.<note>A half-verse
+                            contained in this short passage occurs repeatedly in several versions of
+                            the *<hi rend="italic">
+                                <foreign xml:lang="sa">Buddhāvataṃsaka</foreign>
+                            </hi> and related works: <foreign xml:lang="zh">廣大如法界，究竟如虚空</foreign>, e.g. T#278 9.466b24–25, T#279
+                            10.134c10–11, T#293 10.696c21–22, T#1522 26.126b28–29. This verse
+                            circumstantially supports a link between this short fragment and the
+                            “Dilun school” concerns of Lingyu’s group.</note> In any case, after
+                        this insert follows the <hi rend="italic">General Outline</hi>, again as
+                        inside Jinchuanwan Cave.</p>
+                    <p>In sum, alongside a fair mixture of other material—much of it not seen
+                        elsewhere in our analysis—the first fascicle of the <hi rend="italic">Ji zhu
+                            jing</hi> contains quite a range of features overlapping with the texts
+                        and sets of materials that we have above considered as representing other
+                        exemplars of “the” <hi rend="italic">Buddha Names in Seven Rosters</hi>
+                        genre or class of texts. In the order that we discussed them above, these
+                        elements are: the Fifty-three Buddha names, also seen at Da­zhu­sheng Cave
+                        and in the <hi rend="italic">General Outline</hi>; lists of the Ten Buddhas,
+                        the Thousand Buddhas, and the Thirty-five Buddhas, as at Da­zhu­sheng Cave;
+                        the list of the Thirty-five Buddhas from the <hi rend="italic">Jueding pini
+                            jing</hi>, also seen at Da­zhu­sheng Cave; Twenty-five Buddhas, again
+                        overlapping with Dazhusheng Cave; and, again, the two long <hi rend="nh">Buddha</hi> names also seen in BD04496; the repentance text from the
+                            <hi rend="italic">Jueding pini jing</hi>, also seen at <hi rend="nh">Dazhusheng</hi> Cave; and finally, the <hi rend="italic">Vow Taken</hi>
+                        and the <hi rend="italic">General Outline</hi>, as seen at Jinchuanwan
+                        (albeit with an extra passage intervening between the two).</p>
+
+                </div>
+                <div>
+                    <head>Conclusions and Final Remarks</head>
+                    <p>As we have seen, most Dunhuang manuscripts containing versions of the <hi rend="italic">Buddha Names in Seven Rosters</hi>, or materials connected
+                        to it, date to the ninth/tenth centuries, and therefore must be set aside in
+                        discussion of the seventh century context of Jinchuanwan. </p>
+                    <p>The earliest exemplars of the <hi rend="italic">Buddha Names in Seven
+                            Rosters</hi> date to the sixth to seventh centuries, in mid-northern
+                        China. However, at none of the cave sanctuaries we reviewed could we find
+                        evidence of a set of recurring elements, in any stan­dard or reliable
+                        sequence, comprising the <hi rend="italic">Buddha Names in Seven
+                            Rosters</hi>. Only at Dazhusheng Cave, possibly dating to the early
+                        seventh century, were texts inscribed that could loosely be characterized as
+                        an exemplar of or analogue to the <hi rend="italic">Buddha Names in Seven
+                            Rosters</hi>: an excerpt from the repentance text of the <hi rend="italic">Jueding pini jing</hi>, titled as an “abridged” version of
+                        the <hi rend="italic">Buddha Names in Seven Rosters</hi>; eight “structured
+                        lists” of Buddha names; and full lists of the Twenty-five, Thirty-five, Ten
+                        and Fifty-three Buddha names.</p>
+                    <p>In the same period, though not from the same area, we have the evidence of
+                        the Dunhuang manuscript BD06455, which has the same end-title as the
+                        inscription at Jinchuanwan. However, excepting the invocation of the Ten
+                        Buddhas and a ritual regimen indexed to the six watches of the day, this
+                        text has nothing in common in content with either Dazhusheng Cave or
+                        Jinchuanwan, nor with the texts listed in the <hi rend="italic">Ji zhu
+                            jing</hi>. BD04496—only ten years or possibly a hundred years
+                        younger—has in content more texts in common with Dazhusheng Cave and
+                        Jinchuanwan, but contains as well many other texts not seen so far. </p>
+                    <p>Here we have three, interrelated possibilities: 1) the title <hi rend="italic">Buddha Names in Seven Rosters</hi> might have been used
+                        for a wider variety of ritual texts, not only those connected to Xinxing; 2)
+                        the fragmented manuscript of BD06455 might give us a glimpse of texts that
+                        also belonged to a larger “extended” version of this ritual corpus; or 3)
+                        the ritual corpus of the <hi rend="italic">Buddha Names in Seven
+                            Rosters</hi> might have been flexible in content and in the sequence of
+                        texts it contained, much more than just in offering an abridged and a
+                        enlarged version.</p>
+                    <p>In the early eighth century, the first fascicle of Zhisheng’s <hi rend="italic">Ji zhu jing</hi> presents one after another many texts,
+                        with titles, without marking clearly which texts belong together. </p>
+                    <p>On this basis, we only can state that some texts most likely do belong to
+                        Xinxing’s <hi rend="italic">Buddha Names in Seven Rosters</hi>: the <hi rend="italic">Vow Taken</hi> and <hi rend="italic">General Outline</hi>
+                        clearly belongs, as shown from Jinchuanwan. Dazhusheng Cave shows that the
+                        elements in this ritual assemblage or repertoire also include the excerpt
+                        from the <hi rend="italic">Jueding pini jing</hi>, and the groups of the
+                        Thirty-five, the Ten, the Fifty-three and the Twenty-five Buddhas. A
+                        flexible number of structured lists of Buddha names, appearing right after
+                        the title at Dazhusheng Cave, also seems to belong to the core elements of
+                        this genre or class. Interestingly, most of these components are annotated
+                        in <hi rend="italic">Ji zhu jing</hi>, showing that they all drew scholarly
+                        attention in the eighth century. </p>
+                    <p>Perhaps, then, these textual elements can be seen as core components of the
+                            <hi rend="italic">Buddha Names in Seven Rosters</hi>. It remains
+                        unclear, however, how we should interpret the other texts collected in the
+                        same fascicle of the <hi rend="italic">Ji zhu jing</hi>. We also observed
+                        that several of the elements listed above, especially when taken in
+                        isolation, are not Three Levels Teaching monopolies, but can be shared with
+                        other orientations in medieval Chinese Buddhism, such as Pure Land or
+                        Tiantai. Thus, the <hi rend="italic">Buddha Names in Seven Rosters</hi>
+                        class of texts, motifs and possible ritual action is defined by a
+                        combination of several elements, not by any single element alone, and seems
+                        to have been—despite Zhisheng’s plea of not changing its content—highly
+                        flexible.</p>
+                </div>
+
+
+            </div>
+        </body>
+    </text>
+</TEI>

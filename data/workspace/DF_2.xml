@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="DF_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《佛説温室洗浴衆僧經》</title>
+                <title xml:lang="en">Sutra Spoken by the Buddha on the Community of Monks Bathing in a Heated Chamber</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">DF_2</idno>
+                        <idno type="EDEp">DF_2</idno>
+                        <idno type="jinshi">sutra-000021</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Sutra Spoken by the Buddha on the Community of Monks Bathing in a Heated Chamber</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#ChangQing1998"/><citedRange unit="page">106–107</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Binzhoushishilu_SKSLXB"/><citedRange unit="page">10938–10940</citedRange></bibl>
+                        <bibl><ref target="#Wenzel1996"/><citedRange unit="page">92</citedRange></bibl>
+                        <bibl><ref target="#Wenzel2006"/><citedRange unit="page">76</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="DF-2_Segmentuebersicht_2024-06-13.jpg">Location of segments of the remains of the Sutra Spoken by the Buddha on the Community of Monks Bathing in a Heated Chamber; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="DF_2-1_s.jpg">Section 1 of DF 2; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="DF_2-1_r.jpg">Rubbing of section 1 of DF 2; photograph taken in 2019</ref></bibl>
+                        <bibl><ref target="DF_2-2_s.jpg">Section 2 of DF 2; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="DF_2-2_r.jpg">Rubbing of section 2 of DF 2; photograph taken in 2019</ref></bibl>
+                        <bibl><ref target="DF_2-3_s.jpg">Section 3 of DF 2; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="DF_2-3_r.jpg">Rubbing of section 3 of DF 2; photograph taken in 2019</ref></bibl>
+                        <bibl><ref target="DF_2-4_s.jpg">Section 4 of DF 2 (overwritten by later visitor inscriptions); photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="DF_2-4_r.jpg">Rubbing of section 4 of DF 2 (overwritten by later visitor inscriptions); photograph taken in 2019</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:DF_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《佛説温室洗浴衆僧經》
+<lb n="1"/>佛<g>說</g>温室洗浴衆僧<g>經</g>録文據石窟壁刻文抄録，并以《大正藏》本《佛説温室洗浴衆僧經》（T#701，16：802c2－803c15）對勘出校。經題後或分段處空格，本録文以墨釘（■）標示。
+<lb n="2"/>
+<lb n="2"/>阿難曰：吾<g>従佛聞</g>如是：一時<g>佛</g>在摩竭<g>囯</g>因<g>沙</g>掘山中，王<g>舎</g>
+<lb n="3"/>城內。有大長者<g>柰</g>女之子，名曰耆<g>域</g>，<g>為</g>大<g>醫</g>王，<g>療</g>治衆病少
+<lb n="4"/><supplied reason="lost">小好學，才藝過通；智達五𦀇，</supplied>天文地<supplied reason="lost">理，其所</supplied>治者，莫不<supplied reason="lost">除</supplied>愈；
+<lb n="5"/><supplied reason="lost">死者更生，喪車得還。其徳甚多，不可具陳；八囯宗</supplied>仰，見者<g>歡</g>
+<lb n="6"/><supplied reason="lost">喜。於是耆域夜欻生念：明至佛所，當問我疑。晨旦，</supplied><g>勅</g>家大小
+<lb n="7"/><supplied reason="lost">眷屬，嚴至佛所。到精舎門，見佛炳然，光照天地。衆</supplied><g>㘴</g><supplied reason="lost">四</supplied>輩，<supplied reason="lost">數</supplied>
+<lb n="8"/><supplied reason="lost">千萬人，佛為說法，一心靜聴。耆域、眷屬下車直進，</supplied><g>為</g>佛作<supplied reason="lost">礼，</supplied>
+<lb n="9"/><supplied reason="lost">各㘴一面。佛慰勞曰：善來，醫王！欲有所問，莫得疑</supplied>難！耆<g>域</g><supplied reason="lost">長</supplied>
+<lb n="10"/><supplied reason="lost">跪白佛言：雖得生世，為人疎野，隨俗衆流，未曾為</supplied><g>福</g>。今欲請
+<lb n="11"/><supplied reason="lost">佛及諸衆僧、菩薩大士，入温室澡浴。願令衆生長</supplied><g>夜</g>清<g>浄</g>，<supplied reason="lost">穢</supplied>
+<lb n="12"/><supplied reason="lost">垢消除，不遭衆患。唯佛聖旨，不忽所願！佛告醫王：</supplied>善<g>哉</g>，妙<supplied reason="lost">意！</supplied>
+<lb n="13"/><supplied reason="lost">治衆人病，皆蒙除愈，遠近慶賴，莫不歡喜。今復請</supplied>佛及衆僧，
+<lb n="14"/><supplied reason="lost">洗浴《大正藏》本“洗浴”前有“入温室”三字，其校記稱宫内省圖書寮本無此三字，爲保持每行23字的字數，據宫内省圖書寮本略去“入温室”三字。，願及十方衆藥療病，洗浴除垢，其福无量。一</supplied>心<g>聴</g>法，吾
+<lb n="15"/><supplied reason="lost">當為汝先說澡浴衆僧反報之福！■佛告耆域：澡</supplied>浴之法，當
+<lb n="16"/><supplied reason="lost">用七物，除去七病，得七福報。何謂七物？一者，然火；</supplied>二者，<g>浄</g>水；
+<lb n="17"/><supplied reason="lost">三者，澡豆；四者，蘇膏；五者，淳灰；六者，楊枝；七者，內衣。</supplied><g>此</g>是澡
+<lb n="18"/><supplied reason="lost">浴之法。何謂除</supplied>《大正藏》本此處有“去”字，其校勘本宫内省圖書寮本、宋本、元本和明本均無“去”字，爲保持每行字數齊整，此處亦略“去”字。<supplied reason="lost">七病？一者，四大安隱；二者，除風病；</supplied>三者，除濕
+<lb n="19"/><supplied reason="lost">痺；四者，除寒氷；五者，除熱氣；六者，除垢穢；七者，身</supplied>體<g>輕</g>便，眼
+<lb n="20"/><supplied reason="lost">目精明。是為除</supplied>《大正藏》本此處有“去”字，其校勘本宫内省圖書寮本、宋本、元本和明本均無“去”字，爲保持每行字數齊整，此處亦略“去”字。<supplied reason="lost">衆僧七病。如是供養，便得七福。何</supplied>謂七<g>福</g>？一
+<lb n="21"/><supplied reason="lost">者，四大无病，所生常安，勇武丁健，衆所敬仰；二者，</supplied><g>所</g>生清<g>浄</g>，
+<lb n="22"/><supplied reason="lost">面目端正，塵水不著，為人所敬；三者，身體常香，衣</supplied><g>服</g>石刻本和《大正藏》本作“服”字，常青第106頁録文作“眼”字。潔<g>浄</g>，見石刻本和《大正藏》本作“見”字，常青第106頁録文作“身”字。
+<lb n="23"/><supplied reason="lost">者歡喜，莫不恭敬；四者，肌體濡澤，威光徳大，莫不</supplied><g>敬歎</g>，獨步
+<lb n="24"/><supplied reason="lost">无雙；五者，多饒人從，拂拭塵垢，自然受福，常識宿</supplied>命；六者，口
+<lb n="25"/><supplied reason="lost">齒香好，方白齊平，所說教令，莫不肅用；七者，所生</supplied>之<g rend="specialfont">𠁅</g>，自然
+<lb n="26"/><supplied reason="lost">衣裳，光飾珍寳，見者悚息。佛告耆域：作此洗浴衆</supplied>僧、開士，七
+<lb n="27"/><supplied reason="lost">福如是。從此因緣，或為人臣、或為帝王，或《大正藏》本此處有“爲”字，爲保持行字數平齊，此處略“為”字。日、月四</supplied>天神王，<g>或</g>
+<lb n="28"/><supplied reason="lost">為帝釋、轉輪聖王，或生梵天，受福難量；或為菩</supplied>薩，<g rend="specialfont">𤼲</g>意治《大正藏》本作“持”字，但其校勘本宫内省圖書寮本、宋本、元本和明本均作“治”字。常青第106頁録文亦作“治”字。地，
+<lb n="29"/><supplied reason="lost">功成志就，遂致作佛。斯之因緣，供養衆僧，无量</supplied>福田，旱澇不
+<lb n="30"/><supplied reason="lost">傷。於是世尊重為耆域而作頌曰：</supplied>
+<lb n="31"/><supplied reason="lost">觀諸三界中，■天人受景福，■道徳无限量，■諦</supplied><g>聴</g>次<g>說</g>之。
+<lb n="32"/><supplied reason="lost">夫人生䖏世，■端正人所敬，■體性常清浄，</supplied>■斯由洗<g>衆僧</g>。
+<lb n="33"/><supplied reason="lost">若為大臣子，■財富常吉安，■勇健中賢良，</supplied>■出入<g>无</g>罣<supplied reason="lost">礙</supplied>，
+<lb n="34"/><supplied reason="lost">所說人奉用，■身體常香潔，■端正色從容，</supplied>■斯由洗<g>衆僧</g>。
+<lb n="35"/><supplied reason="lost">若生天王家，■生即常潔浄，■洗浴以香湯，■苾</supplied>芬以<supplied reason="lost">熏</supplied>身，
+<lb n="36"/><supplied reason="lost">形體與衆異，■見者莫不欣，■斯造温室浴，■洗</supplied><g>僧</g>之<g>福報</g>。
+<lb n="37"/><supplied reason="lost">第一四天王，■典領四方域，■光明身端正，</supplied>■威<g>徳</g>護四鎮，
+<lb n="38"/><supplied reason="lost">日月及星宿，■光照除陰冥，■斯由洗衆僧，</supplied>■福<g>報</g>如<g>影</g>響。
+<lb n="39"/><supplied reason="lost">第二忉利天，■帝釋名曰因，■六重之寳城，</supplied>■七<g>寳為宮殿</g>，
+<lb n="40"/><supplied reason="lost">勇猛天中尊，■端正壽延長，■斯由洗衆僧，</supplied>■其<g>報无䒭</g>倫。
+<lb n="41"/><supplied reason="lost">世間轉輪王，■七寳導在前，■周行四海外，■兵</supplied>馬八<g>万</g>四，
+<lb n="42"/><supplied reason="lost">明寳照晝夜，■玉女隨時供，■端正身香潔，</supplied>■斯由洗<g>衆僧</g>。
+<lb n="43"/><supplied reason="lost">第六化應天，■欲界中獨尊，■天相光影足，■威</supplied>靈震六天，
+<lb n="44"/><supplied reason="lost">自然食甘露，■妓女常在邊，■衆徳難稱譽，</supplied>■斯由洗<g>衆僧</g>。
+<lb n="45"/><supplied reason="lost">梵魔三鉢天，■浄居修自然，■行浄无垢穢，</supplied>■又<g>无</g>女人<g>形</g>，
+<lb n="46"/><supplied reason="lost">梵行修潔己，■志淳在泥洹，■得生彼天中，</supplied>■斯由洗<g>衆僧</g>。
+<lb n="47"/><supplied reason="lost">佛為三界尊，■修道甚苦勤，■積行无數劫，</supplied>■今乃得道真，
+<lb n="48"/><supplied reason="lost">金體玉為瓔，■塵垢不著身，■圓光相具足，</supplied>■斯<supplied reason="lost">由</supplied>洗<g>衆僧</g>。
+<lb n="49"/><supplied reason="lost">諸佛從行得，■種種不勞勤，■所施三界人，</supplied>■<g>无所</g>不周遍，
+<lb n="50"/><supplied reason="lost">衆僧之聖尊，■四道良福田，■道徳從中出，</supplied>■是行<g>㝡</g>妙真。
+<lb n="51"/><supplied reason="lost">佛說偈已，重告耆域：觀彼三界，人天品類，高下</supplied>長短，<g>福</g><g>徳</g>多
+<lb n="52"/><supplied reason="lost">少，皆由先世用心不䒭，是以所受各異，不同如</supplied><g>此</g>；受諸<g>福報</g>，
+<lb n="53"/><supplied reason="lost">皆由洗浴聖衆得之耳！佛說𦀇已，阿難白佛言：</supplied>當何名<supplied reason="lost">此</supplied><g rend="specialfont">𦀇</g>？
+<lb n="54"/><supplied reason="lost">以何勸誨</supplied>《大正藏》本此處作“勸誨之”。爲保持每行字數齊整，在不影響文意的前提下，略去“之”字。<supplied reason="lost">？佛告阿難：經名</supplied>《大正藏》本作“此經名曰”，其校勘本記稱宫内省圖書寮本、宋本、元本和明本均無“曰”字，爲保持每行字數齊整，在不影響文意的前提下，此處略“此”字和“曰”字。<supplied reason="lost">温室洗浴衆僧𦀇。諸</supplied>佛<g>所說</g>，非我
+<lb n="55"/><supplied reason="lost">獨造；行者得度，非神授與。求清浄福，自當奉行。</supplied>佛<g>說</g><g rend="specialfont">𦀇</g>《大正藏》本作“是經”，其校勘本記稱宫内省圖書寮本、宋本、元本和明本同石刻本，均無“是”字。竟，耆
+<lb n="56"/><supplied reason="lost">域、</supplied>眷屬聞<g></g><supplied reason="lost">歡喜，得</supplied>《大正藏》本作“皆得”，其校勘本記稱宫内省圖書寮本、宋本、元本和明本均無“皆”字，爲保持每行字數齊整，此處略“皆”字。<supplied reason="lost">須</supplied><g>陁</g>洹道，<g>礼</g>佛求退，嚴<supplied reason="lost">辦</supplied>洗具。<g>衆㘴</g>大
+<lb n="57"/><supplied reason="lost">小，各得道迹，皆共稽首，礼</supplied>佛而去。
+<lb n="58"/>佛<g>說</g><supplied reason="lost">温室洗浴衆僧𦀇</supplied>
+<lb n="59"/>……以<supplied reason="lost">咸</supplied>亨貳年嵗次辛<supplied reason="lost">未</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The Sutra on the Community of Monks Bathing in a Heated Chamber has been translated into English by 86–91.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

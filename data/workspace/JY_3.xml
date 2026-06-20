@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JY_3">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">巨野碑3號：題記三段</title>
+                <title xml:lang="en">JY 3: Colophon in Three Parts</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">JY_3</idno>
+                        <idno type="EDEp">JY_3</idno>
+                        <idno type="jinshi">sutra-000205</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>JY 3: Colophon in Three Parts</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="2" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Arai2002dID"/><citedRange unit="page">18–19 (only JY 3.1 and 3.2)</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2004"/><citedRange unit="page">212 (only JY 3.1 and 3.2, paraphrase of JY 3.3)</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Arai2002dID"/><citedRange unit="page">18–28</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2004"/><citedRange unit="page">212</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="JY_3_IMG_8013_DxO_bearb_foto.tif">JY 3; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="JY_3_IMG_8013_DxO_bearb_rubbing.tif">Rubbing of JY 3; photograph taken in 2023</ref></bibl>
+                        <bibl><ref target="JY_3_Milchglas.tif">Location of JY 3; photograph taken in 2023</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JY_3"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>大宋國濟州鉅野縣潢澗鄉曲防村<g>薛</g>珍奉為父母建立碑竭一座，永記。
+<lb n="2"/><g>熙</g>寧七年甲寅歲十二月丁丑二十七日庚寅立。
+<lb n="3"/>功德主薛珍妻王氏、亡父辛亡妣<g rend="specialfont">𦫿</g>氏、孫男高女、孫女婿吳郎、女二姐、外甥四哥、馬姑、
+<lb n="4"/>塔塚村女婿劉郎、女大姐、外甥女大姐二姐男換見、女婿惠郎、孫女三姐、
+<lb n="5"/>修善村外舅<g rend="specialfont">𦫿</g>允、 大塔院主尼清宣、安葬師馬九皐、刻字人邵溫。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>JY 3.1: In Qufang (Bent Dike) Village, Huangjian Neighborhood, Juye County, Ji Prefecture of the Great Song State, Xue Zhen respectfully erected a stele for his parents. Recorded for eternity. JY 3.2: Erected on the twenty-seventh, a gengyin day, of the twelth, the dingchou month, in the seventh, the jiayin year of the xining era [January 16, 1075]. JY 3.3: Lord of merit Xue Zhen and his wife née Wang, the deceased father Xin and the deceased mother née Ai, the grandson with his wife Gao, granddaughter’s husband lad Wu, their daughter Second Elder Sister, their nephew Fourth Brother with Ma Gu; from Pagoda-Mound-Village (Tazhong cun): son-in-law lad Liu, their daughter Elder Sister, the nieces Elder Sister and Second Elder Sister and nephew Huan Jian, son-in law lad Hui with granddaughter Third Elder Sister; from Practice Good Village (Xiushan cun): uncle-in-law (brother of the deceased mother) Ai Yun. Abbess Qingxuan of the Great Pagoda Court (Data Yuan), master of burial Ma Jiugao, carver of the characters Shao Wen.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

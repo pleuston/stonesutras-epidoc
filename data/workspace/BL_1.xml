@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="BL_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《佛垂般涅槃略説教誡經》</title>
+                <title xml:lang="en">Sutra of Teachings and Injunctions Briefly Spoken by the Buddha on the Brink of Entry into Parinirvāṇa</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">BL_1</idno>
+                        <idno type="EDEp">BL_1</idno>
+                        <idno type="jinshi">sutra-000015</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Sutra of Teachings and Injunctions Briefly Spoken by the Buddha on the Brink of Entry into Parinirvāṇa</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LuYuan2009"/><citedRange unit="page">67–68</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Xianbeilin_qj"/><citedRange unit="page">3: 2622, 2648</citedRange></bibl>
+                        <bibl><ref target="#LuYuan2009"/><citedRange unit="page">66–73</citedRange></bibl>
+                        <bibl><ref target="#LuYuan2010"/><citedRange unit="page">223–234</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="BL_1_Segmenteinteilung_NEU.jpg">Location of segments in the rubbing of the stone fragment with the Deathbed Injunction Sutra (BL 1) in the Forest of Steles Museum in Xi’an; photograph taken in 2016</ref></bibl>
+                        <bibl><ref target="bl-1_1_s.tif">Section 1 of BL 1 (detail of fig. )</ref></bibl>
+                        <bibl><ref target="bl-1_1_r.tif">Rubbing of section 1 of BL 1 (detail of fig. )</ref></bibl>
+                        <bibl><ref target="bl-1_2_s.tif">Section 2 of BL 1 (detail of fig. )</ref></bibl>
+                        <bibl><ref target="bl-1_2_r.tif">Rubbing of section 2 of BL 1 (detail of fig. )</ref></bibl>
+                        <bibl><ref target="bl-1_3_s.tif">Section 3 of BL 1 (detail of fig. )</ref></bibl>
+                        <bibl><ref target="bl-1_3_r.tif">Rubbing of section 3 of BL 1 (detail of fig. )</ref></bibl>
+                        <bibl><ref target="bl-1_4_s.tif">Section 4 of BL 1 (detail of fig. )</ref></bibl>
+                        <bibl><ref target="bl-1_4_r.tif">Rubbing of section 4 of BL 1 (detail of fig. )</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:BL_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+佛垂般涅槃略説教誡經
+<lb n="1"/><supplied reason="lost">《佛垂般涅槃略説教誡經》</supplied>本欄刻文損毁，現按照後三欄的格式并以《大正藏》本《佛垂般涅槃略説教誡經》（T#389，12：1110c14－1112b22）對勘補出。經題後或分段處空格，本録文以墨釘（■）標示。
+<lb n="2"/><supplied reason="lost">釋迦牟尼佛初轉法輪，度阿𠰥憍陳如，</supplied>
+<lb n="3"/><supplied reason="lost">最後說法度須跋陀羅，𠩄應度者𣅜已</supplied>
+<lb n="4"/><supplied reason="lost">度訖，扵娑羅雙樹间將入涅槃。是時中</supplied>
+<lb n="5"/><supplied reason="lost">夜寂然無聲，為諸弟子略說法要：■■</supplied>
+<lb n="6"/><supplied reason="lost">“汝䒭比丘，扵我滅後，當尊重珍敬波羅</supplied>
+<lb n="7"/><supplied reason="lost">提木叉。如闇遇明、貧人淂寶，當知此則</supplied>
+<lb n="8"/><supplied reason="lost">是汝大師，𠰥我住世無異此也。持淨戒</supplied>
+<lb n="9"/><supplied reason="lost">者，不淂販賣貿易、安置田宅、畜養人民</supplied>
+<lb n="10"/><supplied reason="lost">奴婢畜生，一切種殖及諸財寶，𣅜當遠</supplied>
+<lb n="11"/><supplied reason="lost">離如避火坑。不淂斬伐草木、墾土掘地，</supplied>
+<lb n="12"/><supplied reason="lost">合和湯藥、占相吉凶、仰觀星宿推步盈</supplied>
+<lb n="13"/><supplied reason="lost">虛曆數算計，𣅜𠩄不應。莭身時食清淨</supplied>
+<lb n="14"/><supplied reason="lost">自活，不淂參預世事通致使命，呪術仙</supplied>
+<lb n="15"/><supplied reason="lost">藥、結好貴人親厚媟嫚，𣅜不應作。當自</supplied>
+<lb n="16"/><supplied reason="lost">端心正𢗁求度，不淂苞藏瑕疵、顯異惑</supplied>
+<lb n="17"/><supplied reason="lost">衆。扵四供養知量知足，趣淂供事不應</supplied>
+<lb n="18"/><supplied reason="lost">稸積，此則略說持戒之相。戒是正順解</supplied>
+<lb n="19"/><supplied reason="lost">脫之夲，故名波羅提木叉。依因此戒，淂</supplied>
+<lb n="20"/><supplied reason="lost">生諸禪㝎及滅苦智慧。是故比丘，當持</supplied>
+<lb n="21"/><supplied reason="lost">淨戒勿令毁犯。𠰥人能持淨戒，是則能</supplied>
+<lb n="22"/><supplied reason="lost">有善法。𠰥無淨戒，諸善功徳𣅜不淂生。</supplied>
+<lb n="23"/><supplied reason="lost">是以當知，戒為第一安𨼆功徳之𠩄住</supplied>
+<lb n="24"/><supplied reason="lost">處。”“汝䒭比丘，已能住戒當制五根，勿令</supplied>
+<lb n="25"/><supplied reason="lost">放逸入扵五欲。譬如牧牛之人執杖視</supplied>
+<lb n="26"/><supplied reason="lost">之，不令縦逸犯人苗稼；𠰥縦五根，非唯</supplied>
+<lb n="27"/><supplied reason="lost">五欲將無崖畔不可制也，亦如悪馬不</supplied>
+<lb n="28"/><supplied reason="lost">以轡制，將當牽人墜扵坑陷，如被劫害</supplied>
+<lb n="29"/><supplied reason="lost">苦止一世；五根賊禍殃及累世，為害甚</supplied>
+<lb n="30"/><supplied reason="lost">重，不可不慎。是故智者制而不隨，持之</supplied>
+<lb n="31"/><supplied reason="lost">如賊不令縦逸；假令縦之，𣅜亦不久見</supplied>
+<lb n="32"/><supplied reason="lost">其磨滅。此五根者，心為其主。是故汝䒭</supplied>
+<lb n="33"/><supplied reason="lost">當好制心，心之可畏，甚扵毒虵、悪獸怨</supplied>
+<lb n="34"/><supplied reason="lost">賊、大火越逸，未足喻也，喻如一人手執</supplied>
+<lb n="35"/><supplied reason="lost">器蜜動</supplied>《大正藏》本作“動”字，其校勘本明本作“喻如一人手執蜜器動”。參考以下刻文與《大正藏》本有出入時，多近古本，故此處依明本補出。<supplied reason="lost">轉輕躁，但觀扵蜜不見深坑，譬</supplied>
+<lb n="36"/><supplied reason="lost">如狂象無鈎，猿猴淂樹騰躍跳躑，難可</supplied>
+<lb n="37"/><supplied reason="lost">禁制，當急挫之無令放逸。”</supplied>
+<lb n="1"/><supplied reason="lost">“縦此心者喪人善事，制之一</supplied><g>䖏</g>無<g>事</g>不本録文根據碑面刻文抄録，并以《大正藏》本《佛垂般涅槃略説教誡經》（T#389）對勘出校。經題後或分段處空格，本録文以墨釘（■）標示。本欄的標准行字數是15字，個别行字數不等者，另外出校。
+<lb n="2"/><supplied reason="lost">辦。是故比丘，當勤精進折伏其</supplied>心。”■■
+<lb n="3"/><supplied reason="lost">“汝䒭比丘，受诸飲</supplied>食當如<g>服</g>藥，<g>扵</g>好<g>扵</g>
+<lb n="4"/><supplied reason="lost">悪勿生增減，趣淂</supplied>支身<g>以除</g>飢<g>渇</g>。如蜂
+<lb n="5"/><supplied reason="lost">採花，但取其</supplied>味不<g>損</g>色香。比丘<g>亦</g><g>尒</g>，受
+<lb n="6"/><supplied reason="lost">人供養取自</supplied><g>除</g><g rend="specialfont">𢙉</g>，無<g>淂</g>多求<g>壊</g>其<g>善</g>心。
+<lb n="7"/><supplied reason="lost">譬如智者</supplied>籌量牛力<g>𠩄堪</g>多少，不<g>令過</g>
+<lb n="8"/><supplied reason="lost">分以竭其</supplied>力。”“汝<g>䒭</g>比丘，晝則<g>勤</g>心<g>修</g>集
+<lb n="9"/><supplied reason="lost">善法無令</supplied>失時，初<g>夜後</g><g>夜亦</g>勿有<g>廢</g>，中
+<lb n="10"/><supplied reason="lost">夜誦經</supplied>以自消息，無<g>以睡</g>眠因<g>縁令</g>一
+<lb n="11"/><supplied reason="lost">生空</supplied>過無<g>𠩄淂</g>也。當<g rend="specialfont">𢗁</g><supplied reason="lost">無</supplied>常之火<g>燒诸</g>
+<lb n="12"/><supplied reason="lost">世间，</supplied>早求自<g>度</g>勿<g>睡</g>眠也。<g>诸</g>煩<g rend="specialfont">𢙉</g>賊常 
+<lb n="13"/><supplied reason="lost">伺殺</supplied>人，<g>甚扵怨</g>家，<g>安</g>可<g>睡</g>眠不自<g>驚</g>悟《大正藏》本作“寤”字，其校勘本宫本和宋本均作“悟”字。？
+<lb n="14"/><supplied reason="lost">煩𢙉</supplied><g>睡</g><g>虵睡</g>在汝心，<g>譬</g>如黑蚖在汝<g>室</g>
+<lb n="15"/><supplied reason="lost">睡，當</supplied><g>以</g>持戒之<g>鈎</g>早屏《大正藏》本作“摒”字，其校勘本宫本、宋本和明本均作“屏”字。房山隋唐本作“倂”字。<g>除</g>之。<g>睡虵</g>既出
+<lb n="16"/><supplied reason="lost">乃可</supplied><g>安眠</g>《大正藏》本作“睡”字，其校勘本宫本、麗本、宋本、元本和明本均作“眠”字。房山隋唐本也作“眠”字。，不出而<g>眠</g>是無<g>慙</g>人也。<g>慙</g>恥
+<lb n="17"/><supplied reason="lost">之服，</supplied><g>扵</g>諸<g>荘嚴㝡</g><g>為苐</g>一，<g>慙如</g><g>䥫</g>鈎，<g>能</g>
+<lb n="18"/><supplied reason="lost">制人</supplied>非法。是故比丘，常當<g>慙</g><g>耻</g>，<g>無淂暫</g>
+<lb n="19"/><supplied reason="lost">替，𠰥</supplied>離<g>慙</g><g>耻</g>則失<g>诸</g>功<g>徳</g>。有<g>愧</g>之人則有本行可辨第一字是“離”字，前二字依《大正藏》本補出。因無法判斷補出的字刻得緊凑占一字位置，還是有删减，故全録於此，本行行16字。
+<lb n="20"/><supplied reason="lost">善法；</supplied><g rend="specialfont">𠰥</g><g>無</g><g>慙愧</g>， <g>與诸</g>禽<g>獸無</g>相<g>異</g>也。”■
+<lb n="21"/><supplied reason="lost">“汝䒭</supplied>比丘，<g rend="specialfont">𠰥</g>有人<g>来莭莭</g>支解，<g>當</g>自<g>攝</g>
+<lb n="22"/><supplied reason="lost">心無令</supplied>瞋恨，亦<g>當護</g>口勿出<g>悪</g>言，<g rend="specialfont">𠰥</g><g>縦</g>
+<lb n="23"/><supplied reason="lost">恚心則</supplied>自妨道、失功<g>徳</g>利。<g>忍</g>之<g>為徳</g>，持
+<lb n="24"/><supplied reason="lost">戒苦行</supplied><g>𠩄</g>不<g>能</g>及。<g>能</g>行<g>忍</g>者乃可名<g>為</g>
+<lb n="25"/><supplied reason="lost">有力大</supplied>人；<g rend="specialfont">𠰥</g>其不<g>能歡喜忍</g>受<g>悪罵</g>之
+<lb n="26"/><supplied reason="lost">毒如飲甘</supplied>露者，不名入道智<g>慧</g>人也。<g>𠩄</g>
+<lb n="27"/><supplied reason="lost">以者何？瞋</supplied><g>恚</g>之<g>害</g>則《大正藏》本作“能”字，其校勘本宋本和明本均作“則”字。破<g>诸善</g>法、<g>壊</g>好名
+<lb n="28"/><supplied reason="lost">聞，今世後</supplied>世人不 <g>喜</g> 見。<g>當</g>知瞋心<g>甚扵</g>
+<lb n="29"/><supplied reason="lost">猛火，常當防</supplied><g>護</g>無<g>令淂</g>入，<g>刼</g>功<g>徳</g>賊無
+<lb n="30"/><supplied reason="lost">過瞋恚。白衣</supplied>受欲非行道人，無<g>法</g>自<g>制</g>，
+<lb n="31"/><supplied reason="lost">瞋猶可恕；出家</supplied>行道無欲之人，而<g>懐</g>瞋
+<lb n="32"/><supplied reason="lost">恚，甚不可也。譬如</supplied>清冷雲中霹<g>靂起</g>火，
+<lb n="33"/><supplied reason="lost">非𠩄應也。”“汝䒭比丘，當自</supplied>摩頭，<g>巳捨餝</g>好，<g>着</g>本行可辨第一字是“摩”字，前依《大正藏》本補出。因無法判斷補出的十字刻得緊凑占八字位置，還是有删减，故全録於此，本行行17字。
+<lb n="34"/><supplied reason="lost">壊色衣，執持應器以乞自活，自</supplied>見如是，
+<lb n="35"/><supplied reason="lost">𠰥起憍慢當疾滅之。謂長憍慢尚非世</supplied>
+<lb n="36"/><supplied reason="lost">俗白衣𠩄宜，何況出家入道之人，為解</supplied>
+<lb n="37"/><supplied reason="lost">脫故自降其心而行乞耶？”“汝䒭比丘，諂</supplied>
+<lb n="38"/><supplied reason="lost">曲之心與道相違，是故宜應質直其心。</supplied>
+<lb n="39"/><supplied reason="lost">當知諂曲但為欺誑，入道之人則無是</supplied>
+<lb n="40"/><supplied reason="lost">䖏。是故汝䒭，宜應端心以質直為本。”■</supplied>
+<lb n="41"/><supplied reason="lost">“汝䒭比丘，當知多欲之人多求利故，苦</supplied>
+<lb n="1"/><g rend="specialfont">𢙉</g>亦多；少欲之人<supplied reason="lost">無求</supplied>無欲，則無<g>此</g><supplied reason="lost">患。</supplied>本録文根據碑面刻文抄録，并以《大正藏》本《佛垂般涅槃略説教誡經》（T#389）對勘出校。經題後或分段處空格，本録文以墨釘（■）標示。本欄的標准行字數是15字，個别行字數不等者，另外出校。
+<lb n="2"/> 直<g>尒</g>少欲尚應<g>脩</g>集，何况少欲<g>能</g>生<g>诸</g>
+<lb n="3"/>功《大正藏》本作“善功”字，其校勘本宫本、宋本、元本和明本均衹作“功”字。<g>徳</g>！少欲之人則無<g>諂</g>曲<g>以</g>求人意，亦
+<lb n="4"/><g rend="specialfont">𣸪</g>不<g>為诸</g>根<g>𠩄牽</g>。行少欲者，心則坦然 
+<lb n="5"/>無<g>𠩄憂</g>畏，觸<g>事</g>有<g>餘</g>常無不<g>足</g>，有少欲 
+<lb n="6"/>者則有涅<g>槃</g>。是名少欲。”“汝<g>䒭</g>比丘，<g rend="specialfont">𠰥</g>欲 
+<lb n="7"/><g>脫诸</g>苦<g rend="specialfont">𢙉</g>，<g>當觀</g>知<g>足</g>，知<g></g><g>足</g>之法即是<g>冨</g>
+<lb n="8"/> 樂<g>安</g><g rend="specialfont">𨼆</g>之<g>䖏</g>。知<g>足</g>之人，<g>雖卧</g>地上<g>猶為</g> 
+<lb n="9"/><g>安</g>樂；不知<g>足</g>者，<g>雖䖏</g>天堂亦不<g>稱</g>意。不 
+<lb n="10"/>知<g>足</g>者<g>雖冨</g>而<g>貧</g>，知<g>足</g>之人<g>雖貧</g>而<g>冨</g>。 
+<lb n="11"/>不知<g>足</g>者常<g>為五</g>欲<g>𠩄牽</g>，<g>為</g>知<g>足</g>者之<g>𠩄</g>“為知足者”四字刻得略緊密，占三字位置，故本行16字。
+<lb n="12"/>憐<g>愍</g>。是名知<g>足</g>。”“汝<g>䒭</g>比丘，<g rend="specialfont">𠰥</g>求<g rend="specialfont">𡨜</g><g>静</g>無 
+<lb n="13"/> <g>為安</g>樂，<g>當離</g>憒閙、獨<g>䖏闲</g>居，<g>静</g><g>䖏</g>之人 
+<lb n="14"/>帝<g>釋诸</g>天<g>𠩄</g>共<g>敬</g>重。是<g>故當捨</g>己<g>衆</g>他 
+<lb n="15"/><g>衆</g>，<g>空闲</g>獨<g>䖏</g>思滅苦<g>夲</g>。<g rend="specialfont">𠰥</g>樂<g>衆</g>者則受 
+<lb n="16"/><g>衆</g><g rend="specialfont">𢙉</g>，<g>譬如</g>大樹<g>衆</g>鳥集之，則有枯折之 
+<lb n="17"/>患。世<g>间</g>缚<g>着沒扵</g><g>衆</g>苦，  如老象<g>溺泥</g>不 
+<lb n="18"/><g>能</g>自出。是 <g>為</g><g>遠</g>離。”■■■“汝<g>䒭</g>比丘，<g rend="specialfont">𠰥</g>
+<lb n="19"/><g>勤</g>精進<g>則事</g>無<g>難</g>者，是故汝<g>䒭</g>，當<g>勤</g>精 
+<lb n="20"/>進，<g>譬</g>如小水常<g rend="specialfont">𣴑</g>則能穿石。<g rend="specialfont">𠰥</g>行者之 
+<lb n="21"/>心<g rend="specialfont">𢿘</g><g rend="specialfont">𢿘</g><g>懈廢</g>，<g>譬如</g><g>鑚</g>火未<g>熱</g>而息，<g>雖</g>欲 
+<lb n="22"/><g>淂</g>火，火<g>難</g>可<g>淂</g>。是名精進。”“汝<g>䒭</g>比丘，求 
+<lb n="23"/><g>善</g>知<g>識</g>、求<g>善護</g>助，如《大正藏》本作“而”字，其校勘本宋本、元本和明本均作“無如”字，宫本同石刻本作“如”字。不<g>忘</g><g rend="specialfont">𢗁</g>者 ，<g rend="specialfont">𠰥</g>有《大正藏》本作“若”字，其校勘本宋本、元本、明本和宫本均作“若有”字。不 
+<lb n="24"/><g>忘</g><g rend="specialfont">𢗁</g>者，<g>诸</g>煩<g rend="specialfont">𢙉</g>賊則不<g>能</g>入，是<g>故</g>汝<g>䒭</g>， 
+<lb n="25"/> 常<g>當攝</g><g rend="specialfont">𢗁</g>在心；<g rend="specialfont">𠰥</g>失<g rend="specialfont">𢗁</g>者則失<g>诸</g>功<g>徳</g>。 
+<lb n="26"/><g rend="specialfont">𠰥</g><g rend="specialfont">𢗁</g>力堅強，<g>雖</g>入五欲賊中不<g>為𠩄</g><g rend="specialfont">𡧱</g>， 
+<lb n="27"/><g>譬</g>如<g>着</g>鎧入陣則無<g>𠩄</g>畏。是名不<g>忘</g><g rend="specialfont">𢗁</g>。” 
+<lb n="28"/>“汝<g>䒭</g>比丘，<g rend="specialfont">𠰥</g><g>攝</g>心者心則在<g>㝎</g>，心在定 
+<lb n="29"/>故，<g>能</g>知世間生滅<g>法</g>相，是<g>故</g>汝<g>䒭</g>，常<g>當</g> 
+<lb n="30"/>精<g>勤脩</g>集<g>诸</g>定，<g rend="specialfont">𠰥</g><g>淂</g>定者心則不散《大正藏》本作“亂”字，其校勘本宋本、元本、明本和宫本均作“散”字。，<g>譬</g>
+<lb n="31"/> 如惜水之<g>家善</g>治堤塘。行者《大正藏》本此處作“亦爾”字，其校勘本宫本同石刻本略此二字。<g>為</g>智<g>慧水</g>                                
+<lb n="32"/>故，<g>善</g>治《大正藏》本此處作“修”字，其校勘本宫本同石刻本，作“治”字。<g>禪</g>定<g>令</g>不漏失。是名<g>為㝎</g>。”“汝<g>䒭</g>
+<lb n="33"/> 比丘，<g rend="specialfont">𠰥</g>有智<g>慧</g>則無貪<g>着</g>，常自省察，不 
+<lb n="34"/><g>令</g>漏失，是則<g>扵</g>我<g>法</g>中<g>能淂</g><g>解脫</g>；<g rend="specialfont">𠰥</g>不
+<lb n="35"/><g>尒</g>者，既非道人又非<supplied reason="lost">白衣，</supplied>無<g>𠩄</g>名也。實
+<lb n="36"/><supplied reason="lost">智慧者，則是度老病死海堅牢船也，亦</supplied>
+<lb n="37"/><supplied reason="lost">是無明黑闇大明燈也，一切病者</supplied>《大正藏》本此處作“苦”字，其校勘本宋本、元本、明本和宫本均作“者”字，石上可辨經文與《大正藏》本有出入時，多近宫本，故此處亦依宫本作“者”字。<supplied reason="lost">之良</supplied>
+<lb n="38"/><supplied reason="lost">藥也，伐煩𢙉樹</supplied>《大正藏》本此處作“樹者”字，其校勘本宋本、元本、明本和宫本均無“者”字，石上可辨經文與《大正藏》本有出入時，多近宫本，故此處亦依宫本略去“者”字。<supplied reason="lost">之利斧也。是故汝䒭， 當</supplied>
+<lb n="39"/><supplied reason="lost">以聞思脩慧而自增益。𠰥人有智慧之</supplied>
+<lb n="40"/><supplied reason="lost">照，雖無慧</supplied>《大正藏》本此處作“無天”字，其校勘本宋本、元本和明本均作“是肉”字，宫本作“無慧”字。石上可辨經文與《大正藏》本有出入時，多近宫本，故此處亦依宫本作“無慧”字。<supplied reason="lost">眼而是明見人也。是為智慧。”</supplied>
+<lb n="41"/><supplied reason="lost">“汝䒭比丘，若種種戲論其心則亂，雖復</supplied>
+<lb n="42"/><supplied reason="lost">出家猶未淂脫。是故比丘，當急捨離亂</supplied>
+<lb n="1"/><supplied reason="lost">心戲論。汝𠰥</supplied>《大正藏》本此處作“若汝”字，其校勘本宋本和宫本均作“汝若”字，石上可辨經文與《大正藏》本有出入時，多近宫本，故此處亦依宫本作“汝若”字。<supplied reason="lost">欲淂寂滅樂</supplied>《大正藏》本此處作“樂者”字，本欄可辨第一字是第三行首字“德”字。依《大正藏》本“德”前有31字，不符本欄15字標准行字數，故按石刻本前行文，略去此處“者”字。<supplied reason="lost">，唯當善滅戲</supplied>本録文根據碑面刻文抄録，并以《大正藏》本《佛垂般涅槃略説教誡經》（T#389）對勘出校。經題後或分段處空格，本録文以墨釘（■）標示。本欄的標准行字數是15字，個别行字數不等者，另外出校。
+<lb n="2"/><supplied reason="lost">論之患。是名不戲論。” “汝䒭比丘，扵诸功</supplied>
+<lb n="3"/><g>徳</g>常當<supplied reason="lost">一心，捨诸放逸如離怨賊。大悲</supplied>
+<lb n="4"/> 世尊<g>𠩄</g><supplied reason="lost">欲利益𣅜以究竟，汝䒭但當勤</supplied>
+<lb n="5"/>而行之。<g rend="specialfont">𠰥</g><g>扵</g>《大正藏》本此處作“在”字，其校勘本宋本、元本、明本和宫本均作“於”字。<supplied reason="lost">山间、𠰥空澤中，𠰥在樹下、</supplied>
+<lb n="6"/>閑<g>䖏</g><g>静</g>室，<supplied reason="lost">𢗁𠩄受法勿令忘失，常當精</supplied>《大正藏》本此處作“自勉精進”字，但下行可見“進自勉”字。故推測石刻本此處別於《大正藏》本，作“精進自勉”。
+<lb n="7"/> 進自勉<g>脩</g>之，<supplied reason="lost">無為空死後致有</supplied>《大正藏》本此處作“憂”字，其校勘本宋本、元本、明本和宫本均作“有”字。石上可辨經文與《大正藏》本有出入時，多近宫本，故此處亦依宫本作“有”字。<supplied reason="lost">悔。我如</supplied>
+<lb n="8"/>良<g>毉</g>，知病<g>說</g><supplied reason="lost">藥，服與不服，非毉咎也。又</supplied>
+<lb n="9"/>如<g>善</g>導，導人<supplied reason="lost">善導，聞之不行，非導過也，</supplied>
+<lb n="10"/>汝<g>䒭</g><g rend="specialfont">𠰥</g><g>扵</g>苦<supplied reason="lost">䒭四諦有所疑者，可疾問</supplied>
+<lb n="11"/>之，無<g>淂</g><g>懐疑</g><supplied reason="lost">不求決也。”</supplied>
+<lb n="12"/><g>尒</g>時，世<g>尊如</g>是<supplied reason="lost">三唱，人無問者。𠩄以者何？</supplied>下行首字“眾”清晰可辨，故本行止於“何”字，行16字。
+<lb n="13"/><g>衆</g>無<g>疑故</g>。時《大正藏》本此處作“爾時”字，其校勘本宋本、元本、明本和宫本均作“時”字。<supplied reason="lost">阿㝹樓陀</supplied>《大正藏》本此處作“馱”字，其校勘本宫本作“陀”字。石上可辨經文與《大正藏》本有出入時，多近宫本，故此處亦依宫本作“陀”字。下文皆同，不另出校。<supplied reason="lost">觀察衆心而白</supplied>
+<lb n="14"/>佛言：“《大正藏》本此處還有“世尊！”二字。月可<g>令熱</g>，<supplied reason="lost">日可令冷，佛說四諦不</supplied>
+<lb n="15"/>可<g>令異</g>。佛<g>說</g>苦<supplied reason="lost">諦實</supplied>《大正藏》本此處作“真實是”字，其校勘本宋本、元本、明本和宫本均作“實”字。按本欄標准行字數，此處應僅一字，且石上可辨經文與《大正藏》本有出入時，多近宫本，故此處亦依宫本作“實”字。<supplied reason="lost">苦，不可令樂；集真</supplied>
+<lb n="16"/> 是因，更無<g>異</g><supplied reason="lost">因；苦𠰥滅者即是因滅，因</supplied>
+<lb n="17"/>滅故果滅；滅<g>苦</g><supplied reason="lost">之道實是真道，更無餘</supplied>
+<lb n="18"/> 道。世<g>尊</g>！是<g>诸</g>比<supplied reason="lost">丘扵四諦中決㝎無疑。</supplied>
+<lb n="19"/><g>扵此衆</g>中<g>𠩄</g>作未<supplied reason="lost">辦者，見佛滅度，當有</supplied>
+<lb n="20"/> 悲感。<g rend="specialfont">𠰥</g>有初入<supplied reason="lost">法者，聞佛𠩄說，即𣅜 淂</supplied>
+<lb n="21"/><g>度</g>，<g>譬</g>如<g>夜</g>見電<supplied reason="lost">光即淂見道。𠰥𠩄作已</supplied>
+<lb n="22"/>辦、<g>巳度</g>苦<g>海</g>者，<supplied reason="lost">但作是𢗁：‘世尊滅度，一</supplied>
+<lb n="23"/>何疾<g>㦲</g>！’”阿㝹樓<supplied reason="lost">陀雖說是語，衆中𣅜悉了達</supplied>下行首字“四”清晰可見，故按《大正藏》本行應止於“達”字，行17字。
+<lb n="24"/> 四聖<g>諦</g>義。■■<supplied reason="lost">■■■■■■■■■</supplied>
+<lb n="25"/> 世<g>尊</g>欲<g>令此诸</g>大<supplied reason="lost">衆𣅜淂堅固，以大悲</supplied>
+<lb n="26"/> 心<g rend="specialfont">𣸪</g><g>為衆說</g>：“汝<supplied reason="lost">䒭比丘，勿懐憂𢙉。𠰥我</supplied>
+<lb n="27"/>住世一<g>刼㑹</g>亦<supplied reason="lost">當滅，㑹而不離，終不可</supplied>
+<lb n="28"/><g>淂</g>。自利利人<g>法</g><g rend="specialfont">𣅜</g><supplied reason="lost">具足，𠰥我久住更無</supplied>
+<lb n="29"/><g>𠩄</g>益，應可<g>度</g>者，<supplied reason="lost">𠰥天上人间𣅜悉已度，</supplied>
+<lb n="30"/>其未<g>度</g>者，<g rend="specialfont">𣅜</g><g>亦</g><supplied reason="lost">已作淂度因縁。自今已</supplied>
+<lb n="31"/><g>後</g>，我<g>诸</g>弟子展<supplied reason="lost">轉行之，則是如来法身</supplied>
+<lb n="32"/> 常在而不滅也。是<supplied reason="lost">故當知，世𣅜無常，㑹</supplied>
+<lb n="33"/> 必有離，勿<g>懐憂</g><supplied reason="lost">也。世相如是，當勤精進</supplied>
+<lb n="34"/>早求<g>解脫</g>，以智<supplied reason="lost">慧明滅诸癡闇。世實危</supplied>
+<lb n="35"/> 脆無牢強者，我<supplied reason="lost">今淂滅如除悪病，此是</supplied>
+<lb n="36"/><supplied reason="lost">應捨罪悪之物，假名為身，沒在生老病</supplied>
+<lb n="37"/><supplied reason="lost">死大海，何有智者淂除滅之，如殺怨賊</supplied>
+<lb n="38"/><supplied reason="lost">而不歡喜？”“汝䒭比丘，常當一心勤求出</supplied>
+<lb n="39"/><supplied reason="lost">道，一切世間動不動法，𣅜是敗壊不安</supplied>
+<lb n="40"/><supplied reason="lost">之相。汝䒭且止，勿得復語，時將欲過，我</supplied>
+<lb n="41"/><supplied reason="lost">欲滅度，是我最後之𠩄教誨。”</supplied>
+<lb n="42"/><supplied reason="lost">《佛垂般涅槃略說教誡經》</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The Sutra of Teachings and Injunctions Briefly Spoken by the Buddha on the Brink of Entry Into Parinirvāṇa has been translated into English several times. Rev. Philip Karl Eidmann (1924–1997), for example, provided a translation in the 1950s, which is published in . For a summary of the sutra’s content and history, see .</p>
+            </div>
+        </body>
+    </text>
+</TEI>

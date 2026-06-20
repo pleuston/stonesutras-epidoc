@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bibliography · Stone Sutras</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js"></script>
+  <style>
+    /* page-specific: keep each reference row readable, sigle on its own line */
+    .ref-cit { color: var(--bss-muted); }
+    .ref-year { color: var(--bss-muted); font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1 id="page-h"></h1>
+    <div class="toolbar">
+      <input type="search" id="q" placeholder="">
+      <span class="result-count" id="count"></span>
+    </div>
+    <div id="hint"></div>
+    <ul class="list" id="results"><li><div class="spinner">…</div></li></ul>
+  </main>
+
+  <script>
+  SS.ready(async () => {
+    const { el, T, fetchJSON, onLang, param, debounce, DATA } = SS;
+
+    let entries = [];
+    try {
+      const idx = await fetchJSON(DATA + '/biblio/index.json');
+      entries = Object.values(idx);
+    } catch (e) {
+      console.error(e);
+      document.getElementById('results').innerHTML =
+        '<li><p class="notice">' + SS.esc(T('Could not load the bibliography.', '無法載入參考文獻。')) + '</p></li>';
+      return;
+    }
+
+    const TOTAL = entries.length;
+    const CAP = 200;
+
+    // searchable haystack per entry, computed once
+    for (const r of entries) {
+      r._hay = ((r.sigle || '') + ' ' + (r.citation || '') + ' ' +
+                (r.author || '') + ' ' + (r.title || '') + ' ' + (r.year || '')).toLowerCase();
+    }
+    const bySigle = (a, b) => String(a.sigle || '').localeCompare(String(b.sigle || ''));
+
+    let query = (param('q') || '').trim();
+
+    function render() {
+      document.getElementById('page-h').textContent = T('Bibliography', '參考文獻');
+
+      const qi = document.getElementById('q');
+      qi.placeholder = T('Search by sigle, author, title or year…', '依簡稱、著者、書名或年代檢索…');
+      qi.value = query;
+      qi.oninput = debounce(() => { query = qi.value.trim(); renderResults(); }, 200);
+
+      renderResults();
+    }
+
+    function renderResults() {
+      const hint = document.getElementById('hint');
+      const out = document.getElementById('results');
+      const count = document.getElementById('count');
+      hint.innerHTML = '';
+      out.innerHTML = '';
+
+      const fmtTotal = TOTAL.toLocaleString('en-US');
+      let matches;
+
+      if (!query) {
+        // default view: hint + total count, then first 100 by sigle
+        hint.append(el('p', { class: 'notice', text: T('Search by sigle, author, title or year.', '依簡稱、著者、書名或年代檢索。') }));
+        count.textContent = T(fmtTotal + ' references', fmtTotal + ' 條文獻');
+        matches = entries.slice().sort(bySigle).slice(0, 100);
+        renderRows(matches, entries.length, false);
+        return;
+      }
+
+      const q = query.toLowerCase();
+      matches = entries.filter(r => r._hay.includes(q)).sort(bySigle);
+      const m = matches.length;
+      count.textContent = T(m.toLocaleString('en-US') + ' of ' + fmtTotal + ' references',
+                            m.toLocaleString('en-US') + ' / ' + fmtTotal + ' 條文獻');
+
+      if (!m) {
+        out.append(el('li', null, el('span', { class: 'muted', text: T('No references match.', '無符合條件的文獻。') })));
+        return;
+      }
+      const shown = matches.slice(0, CAP);
+      renderRows(shown, m, m > CAP);
+    }
+
+    function renderRows(rows, total, truncated) {
+      const out = document.getElementById('results');
+      for (const r of rows) {
+        out.append(el('li', null,
+          el('span', { class: 'sigle', text: r.sigle || '—' }),
+          r.citation ? el('span', { class: 'ref-cit', text: ' ' + r.citation }) : null,
+          r.year ? el('span', { class: 'ref-year', text: ' (' + r.year + ')' }) : null
+        ));
+      }
+      if (truncated) {
+        out.append(el('li', null, el('span', { class: 'muted',
+          text: T('Showing ' + rows.length + ' of ' + total.toLocaleString('en-US') + ' matches — narrow your search.',
+                  '顯示 ' + rows.length + ' / ' + total.toLocaleString('en-US') + ' 條，請縮小檢索範圍。') })));
+      }
+    }
+
+    onLang(render);
+  });
+  </script>
+</body>
+</html>

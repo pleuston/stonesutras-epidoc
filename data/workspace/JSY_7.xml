@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_7">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪7號：汪坦《和中翰立菴崔公》刻銘，明嘉靖四十一年（？）</title>
+                <title xml:lang="en">JSY 7: Wang Tan, [Poem] Using the Rhymes of the Secretary in the Grand Secretariat the Honorable Cui Li’an, 1562 (?)</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_7</idno>
+                        <idno type="EDEp">JSY_7</idno>
+                        <idno type="jinshi">sutra-000149</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 7: Wang Tan, [Poem] Using the Rhymes of the Secretary in the Grand Secretariat the Honorable Cui Li’an, 1562 (?)</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="80"/>
+                                        <height quantity="165"/>
+                                    </dimensions>
+                                </support>
+                                <condition>基本完好 / fair</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>U形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="9" max="14"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1562" n="明嘉靖四十一年?" when-custom="嘉靖:41" period="sino:dynasty:ming" cert="low" datingMethod="#gregorian-converted">明嘉靖四十一年?</origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_r_D06_C03_part_0075.jpg">Mount Tai, inscription JSY 7; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_rub_D06_C03_part_1221.jpg">Rubbing of JSY 7; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai6_location_DSC4212.jpg">Location of JSY 7 to the left of JSY 8; photograph taken in 2018</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_7"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>《和中翰立庵崔公》此詩未收入汪坦文集《石盂集》。
+<lb n="2"/>聞道《金剛偈》，李東辰葉22b，作“傳”字。深鐫岱
+<lb n="3"/>嶽垠。女媧留片石，蒼頡有
+<lb n="4"/>遺文。天上螭頭重，人間鳥
+<lb n="5"/>跡新。清水來萬壑，盥李東辰葉22b，作“舉”字。手
+<lb n="6"/>向絲綸。<persName>識環 汪 坦</persName>。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>[Poem] Using the Rhymes of the Secretary in the Grand Secretariat the Honorable Cui Li’an The poem is not found in Wang Tan’s Collected Writings of Stone Basin (Shiyu ji 石盂集). I heard it said that the Diamond [Sutra] Verse, Was deeply incised on the slope of Sacred Peak Dai. [The goddess] Nüwa left behind the piece of stone; [The hero] Cangjie bequeathed the writing. In Heaven, the dragon heads are weighty,Pillars with dragonheads (chitou 螭頭) stood at the Phoenix Pond (Fenghuang chi 鳳凰池) of the Grand Secretariat in the imperial palace. In the Tang dynasty, the Imperial Diarists (Qiju lang 起居郎 or Qiju sheren 起居舍人) in the Secretariat were therefore called Dragonhead Officials (Chitou guan 螭頭官). In the world of men, bird tracks appear anew.Refers here to Cui Dong’s writings; see below, “The Inscription.” Pure water comes down from ten thousand ravines,Refers to water in Sutra Stone Valley. For you to rinse your hands before turning to silken threads. Ring-Recognizer Wang Tan.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

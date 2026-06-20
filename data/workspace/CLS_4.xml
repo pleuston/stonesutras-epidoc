@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="CLS_4">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">映佛巖普憘等題名</title>
+                <title xml:lang="en">Colophon by Puxi and Others on Radiant Buddha Cliff</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>CLS（摩崖原石）</repository>
+                        <idno type="inventory">CLS_4</idno>
+                        <idno type="EDEp">CLS_4</idno>
+                        <idno type="jinshi">sutra-000004</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Colophon by Puxi and Others on Radiant Buddha Cliff</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="85"/>
+                                        <height quantity="102"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好，其中一字殘損 / good, one character damaged</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="4" writtenLines="5" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法和“凵”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="10" max="23"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0570" when-custom="天統:6" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-culaishan"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of CLS 4. Shandong Stone Carving Art Museum in Jinan; photograph taken in 2007.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Jinshicuibian"/><citedRange unit="page">597</citedRange></bibl>
+                        <bibl><ref target="#Taishandaoliji"/><citedRange unit="page">9: 67</citedRange></bibl>
+                        <bibl><ref target="#Taishantuzhi"/><citedRange unit="page">5: 215</citedRange></bibl>
+                        <bibl><ref target="#Dailan_b"/><citedRange unit="page">4: juan 22, 482</citedRange></bibl>
+                        <bibl><ref target="#Shieryanzhaijinshiguoyanlu"/><citedRange unit="page">7851</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4342</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14828</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14478</citedRange></bibl>
+                        <bibl><ref target="#Tokiwa1923"/><citedRange unit="page">96</citedRange></bibl>
+                        <bibl><ref target="#Sekino_Tokiwa1925_31"/><citedRange unit="page">2: 162</citedRange></bibl>
+                        <bibl><ref target="#Tokiwa1938"/><citedRange unit="page">272</citedRange></bibl>
+                        <bibl><ref target="#Adachi1972"/><citedRange unit="page">63</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">12</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">39</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">274</citedRange></bibl>
+                        <bibl><ref target="#Taishanshikedaguan"/><citedRange unit="page">1: no. 3: 56</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">45</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 47</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Taianfuzhi"/><citedRange unit="page">64: 229</citedRange></bibl>
+                        <bibl><ref target="#Taishandaoliji_b"/><citedRange unit="page">9: 67</citedRange></bibl>
+                        <bibl><ref target="#Taishantuzhi"/><citedRange unit="page">5: 215</citedRange></bibl>
+                        <bibl><ref target="#Dailan_b"/><citedRange unit="page">4: juan 22, 482</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14828</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14478</citedRange></bibl>
+                        <bibl><ref target="#Jinshicuibian"/><citedRange unit="page">597–598</citedRange></bibl>
+                        <bibl><ref target="#Taishanzhi_b"/><citedRange unit="page">7: 365</citedRange></bibl>
+                        <bibl><ref target="#Jinshisuo"/><citedRange unit="page">4: 755–756</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21119</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 33</citedRange></bibl>
+                        <bibl><ref target="#Shieryanzhaijinshiguoyanlu"/><citedRange unit="page">7851</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">9071</citedRange></bibl>
+                        <bibl><ref target="#Xubuhuanyufangbeilu"/><citedRange unit="page">20343</citedRange></bibl>
+                        <bibl><ref target="#Tokiwa1923"/><citedRange unit="page">96–98</citedRange></bibl>
+                        <bibl><ref target="#Sekino_Tokiwa1925_31"/><citedRange unit="page">2: 162</citedRange></bibl>
+                        <bibl><ref target="#Tokiwa_Sekino1939-1941"/><citedRange unit="page">Text 11: 72</citedRange></bibl>
+                        <bibl><ref target="#Fushimi1971"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#Adachi1972"/><citedRange unit="page">63</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">12</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">39</citedRange></bibl>
+                        <bibl><ref target="#Taishanshikedaguan"/><citedRange unit="page">1: no. 3: 56</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">20</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">45</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 47</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="CLS_4.jpg">Rubbing A of CLS 4</ref></bibl>
+                        <bibl><ref target="CLS_4_rub_B.jpg">Rubbing B of CLS 4</ref></bibl>
+                        <bibl><ref target="CLS_4_rub_D.jpg">Rubbing F of CLS 4, woodcut reproduction</ref></bibl>
+                        <bibl><ref target="CLS_r_4_G7SB6221_cut.jpg">Mount Culai, rock carving CLS 4; photograph taken in 2007</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:CLS_4"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><persName>普 憘 □ 憶 達 喜</persName>
+<lb n="2"/><g>武</g>平元<g rend="variant">年</g>
+<lb n="3"/><g>僧</g><g>齊</g>“齊”通“齋”，參閲《康熙字典》，第1531頁“齊”。An Tingshan transcribes 游.大<g>眾</g><g>造</g>
+<lb n="4"/><persName>維 那 慧 逰</persName>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Puxi. First year of the wuping era [570]. Made by the sangha together with the large assembly. Overseer Huiyou.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

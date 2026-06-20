@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_40">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪40號：于徐子《清磬》刻銘，明崇禎七年</title>
+                <title xml:lang="en">JSY 40: Master Yuxu, Pure Chime, 1634</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_40</idno>
+                        <idno type="EDEp">JSY_40</idno>
+                        <idno type="jinshi">sutra-000182</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 40: Master Yuxu, Pure Chime, 1634</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="139"/>
+                                        <height quantity="72"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="11" style="writing-mode: vertical-rl">
+                                    <ab>凵形刻法和U形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="3" max="61"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1634" when-custom="天聰:8" period="sino:dynasty:ming" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D26_r_C16_part_G7SB3054.jpg">Mount Tai, inscription JSY 40; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D26_DSC_0647.jpg">Rubbing of JSY 40; Tai’an Municipal Museum; photograph taken in 2015</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_40"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>明崇禎七年三月廿有四日。孫星衍《泰山石刻記》第17頁脱首行“明”字，日期作“廿一日”，本卷録文日期從賴非（賴非第69頁，第16號）。
+<lb n="2"/>清
+<lb n="3"/>磬。
+<lb n="4"/><supplied reason="lost">□□</supplied><persName>于徐子</persName>書。“于”字僅見於孫星衍《泰山石刻記》第17頁著録。賴非讀作“□□徐子書”，見賴非第69頁，第16號。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Twenty-fourth day of the third month of the seventh year of the Chongzhen reign of the Ming dynasty [April 21, 1634].Sun Xingyan 孫星衍 omits the first character in the first column, ming 明, and writes “Twenty-first day 廿一日.” 17. We follow Lai Fei’s transcription of the date. 69, no. 16.</p>
+                <p>PURE CHIME</p>
+                <p>Written by Master Yuxu . . ..Sun Xingyan is the only epigrapher who identifies the character yu 于, see 17. 69, no. 16, reads the signature as “□□徐子書.”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

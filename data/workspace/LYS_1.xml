@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LYS_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">靈岩寺刻經１號：廿五佛名燈柱刻銘</title>
+                <title xml:lang="en">LYS 1: Lantern Carved with 25 Buddhanames</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">LYS_1</idno>
+                        <idno type="EDEp">LYS_1</idno>
+                        <idno type="jinshi">sutra-000218</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>LYS 1: Lantern Carved with 25 Buddhanames</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-siteoflingyanmonastery"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="LYS_1_Segmenteinteilung.tif">EN caption</ref></bibl>
+                        <bibl><ref target="LYS_1_1_s.tif">EN caption</ref></bibl>
+                        <bibl><ref target="LYS_1_2_s.tif">EN caption</ref></bibl>
+                        <bibl><ref target="LYS_1_3_s.tif">EN caption</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:LYS_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+第一面
+<lb n="1"/>竊聞佛眼佛智，無上無<g>為</g>，而薩婆若光照生死夜“薩婆若光照生死夜”引自《大方廣佛華嚴經》T#0278，9：723c1。，可謂派燋<g>苦</g>海，□
+<lb n="2"/>溺沉淪。斯由本業，燈明施也。大沙門靈智，清信士劉善行、張志章、賈（？） 
+<lb n="3"/>世師等□妙□空有，體會真原，<g>愍</g>彼群迷，仰惟覺路，欲使慈光每照， 
+<lb n="4"/>慧炬恒燃，建長明燈，鎮<g>修</g>供養。<g>冀</g>一光一起，遍明十方；希一焰一覺，第二面
+<lb n="5"/>流暉永劫。於是佛幢更與，慧日復開，變鑄生靈，網羅法界三有八 
+<lb n="6"/><g>苦</g>，不□不行，十地<g>万乘</g>，長金（？）長<g>步</g>。嗚呼！醉士速曉衣珠。快&gt;哉！狂子早 
+<lb n="7"/>知火藥，見聞<g>留</g>念。盡入<g>无</g>盡之燈，隨喜經心；共燃不共之慧，縱<g>湏山</g> 
+<lb n="8"/><g>爲</g>□風劫滅。而鎸石以梵句，莫虧傳之。後際續者同果。頌曰： 第三面
+<lb n="9"/>□此佛智，果消<g>因</g>平，上土上業，慈燈慧明，<g>万徳</g>希<g>冀</g>，十方度生，見聞 
+<lb n="10"/>皇喜，□□□行。
+<lb n="11"/>□□□□南<g>无</g>□□□、南<g>无</g>盧舍那佛、南<g>无</g>盧舍那敬像佛、 
+<lb n="12"/>□□□□□□、南<g>无</g>□不動佛、南<g>无</g>大光明佛、南<g>无无</g>量聲如來、 第四面
+<lb n="13"/><supplied reason="lost">南无阿彌陀劬沙</supplied>佛、南<g>无</g>大稱佛、南<g>无&gt;寶</g>光明佛、南<g>无徳</g>大<g>无</g>畏佛、
+<lb n="14"/><supplied reason="lost">南无燃燈火佛、</supplied>南<g>无</g>實聲佛、南<g>无</g><g>无</g>邊<g>无</g>垢佛、南<g>无</g><g>无邊</g>離垢佛、 
+<lb n="15"/>佛、南<g>无邊</g>稱佛T.:無[18]無邊稱佛、南<g>无</g>日月光明世尊（三唱）、南<g>无无</g>垢光明佛、 
+<lb n="16"/>南<g>无</g>清淨光明佛、南<g>无</g>日光明佛T.:日[19]月光明佛、南<g>无无邊</g>寳佛，南<g>无</g>華<g>勝</g>佛、第五面
+<lb n="17"/><supplied reason="lost">南</supplied><g>无</g><supplied reason="lost">妙身</supplied>佛、南<g>无</g>法光明清淨開敷蓮華佛。 
+<lb n="18"/>□師□□皇帝，師僧父母，□<g>界</g>含靈，敬□廿五佛名。沙門智嚮、都<g>撿</g>校僧智。
+<lb n="19"/>永徽元年，合有三百卅二□。最後一字殘，校勘者推測此數字是供養人的數量。 
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

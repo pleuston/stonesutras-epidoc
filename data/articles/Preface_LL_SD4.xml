@@ -1,0 +1,116 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Preface by Lothar Ledderose</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>N.N.</publisher>
+      </publicationStmt>
+      <sourceDesc>
+        <p/>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc>
+      <change>
+        <date>January 13, 2022</date>
+        <respStmt>
+          <name>BG</name>
+        </respStmt>
+        <item>file created </item>
+      </change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="Preface_LL_SD4">
+    <body>
+      <div xml:lang="zh">
+        <head type="subtitle">前言</head>
+        <head type="author">王永波  雷德侯</head>
+        <p>本卷内容爲中國規模最大的摩崖刻經<hi rend="dash">──</hi>泰山經石峪《金剛經》，以及周邊的衆多題刻。《中國佛教石經》以此山東省卷篇幅最大，研究和編輯時間超出其他各卷，而且合作撰稿人與提供幫助者人數爲最多。尤其是，我們感謝中國國家文物局惠允來自山東省石刻藝術博物館和海德堡科學院的兩個研究團隊考察這座聖山。多年以來，這殊緣一直鞭策我們前行。
+        </p>
+        <p>泰山風景名勝區管理委員會副主任劉慧爲我們開放遍及全山的道路，他堪稱中國學優而仕的古典理想之化身。中國社會科學院的張總教授學識淵博，與項目相伴始終。山東省石刻藝術博物館前館長焦德森是一位慷慨大度的好朋友，以其人脉爲我們引介泰安地方人士。他的繼任者楊愛國館長延續了博物館與我們良好的合作關係。山東石刻藝術博物館資深研究員賴非教授以他數十載研究經驗予以我們極大幫助。他曾就讀於北京大學考古學專業，早在1991年便發表了關於《金剛經》的研究。泰山學院周郢教授對泰山石刻極其熟悉，他猶如取之不盡的資料庫，慷慨地向我們傾囊相授。博學的書法家沈維進爲我們引見姜豐榮，他經年研究泰山刻經，慨允參考使用由他復原的刻經録文。德方團隊則承蒙德國聯邦教育與研究部（<foreign xml:lang="en">BMBF</foreign>）的資助，卡爾斯魯厄應用科學大學赫爾（<foreign xml:lang="en">Günter Hell</foreign>）教授與其帶領的測繪與地理信息學院的專家測量團隊親赴泰山，詳盡勘測經石峪地形地貌。</p>
+        <p>中國美術學院的畢斐教授承擔了審訂本卷行文，修改和潤色中文的任務。他召集研究生舉辦以泰山題刻爲主題的工作坊，展開頗有成效的討論，并爲本卷撰寫了頗有學術價值的文章，撰者姓名見“本卷執筆”。而英文部分集思廣益，受惠於衆多朋友。其中，目光敏鋭的羅森（<foreign xml:lang="en">Jessica Rawson</foreign>）不遺餘力地爲我們梳理複雜的材料，參與本卷的編輯工作。漢語水平與其母語英語相媲美的李慧聞（<foreign xml:lang="en">Celia Carrington Riely</foreign>）大力襄助，樂此不疲，尤其是中文古詩詞的翻譯。<!--鄧肯（<foreign xml:lang="en">Duncan Murray Campbell</foreign>）則對涉及明朝人物的部分提出了專業的改進意見。-->韓文彬（<foreign xml:lang="en">Robert E. Harrist Jr.</foreign>）教授是西方研究中國摩崖石刻極爲出色的專家，他審閲了本卷全部文稿，提出若干修改建議，且作了大量語言潤色。
+        </p>
+        <p>本卷還得到了衆多支持，無法在本卷鳴謝名單中逐一列出。最後要强調的是，有學術奉獻精神的海德堡團隊工作人員肩負起了出版本卷的重擔:馬本漢（<foreign xml:lang="en">Martin Bemmann</foreign>）、傅智慧（<foreign xml:lang="en">Sophie Florence</foreign>）、張少華（<foreign xml:lang="en">Shaohua Grasmück-Zhang</foreign>）、中山耶（<foreign xml:lang="en">Jan Mühlenbernd</foreign>）、王平國（<foreign xml:lang="en">Ma­nuel Sassmann</foreign>）、蔡穗玲和温狄婭（<foreign xml:lang="en">Claudia Wenzel</foreign>）。所有襄助此項目者，無論本卷提及與否，我們無不感銘於心，稽首長揖。
+        </p>      
+        
+        <!--div>
+                    <p>山東境内的佛教摩崖刻經是一組非比尋常的文化遺產。世界上没有其他地方擁有如此衆多刊刻在露天岩石上的神聖文字，其規模甚是宏偉！如泰山經石峪的《金剛經》（<foreign
+                            xml:lang="sa"
+                        >Vajra­cchedikā­prajñā­pāramitā-sūtra</foreign>），刻有兩千多字，覆蓋面積逾一千八百平方米。</p>
+                    <p>通過這些石經，公元6世紀活動於山東境内的僧侶們開啓了佛教文獻、書法實踐以及景觀設計史上的新篇章。然而，除了專家之外，中國文化構架中這一驚人的成就鮮爲人知，其在世界文化史上的重要意義
+                        也被忽略。爲了使這組文化遺產被更多的人知道和了解，並使其得到重視，中德合作的山東石刻佛經調查研究項目應運而生。本書即爲該項目的首批成果。</p>
+                    <p>我從1986年就已經對石刻佛經著迷。當時中國社會科學院世界宗教研究所的羅炤教授首次給我介紹了北京房山雲居寺的刻經。注視著這批世界文化史上規模最龐大的石經板，我的激動之情難
+                        以言喻。這些始刻於公元616年的佛經板，在其延續了五百多年的刻鑿時間裡，形成了數百萬字佛經的典藏。後來我得知在河北和山東還存有6世紀的石刻經文。内容豐富、規模宏大卻久被遺忘的山東洪頂山摩崖刻
+                            石於20世紀90年代被發現並發表之後，同樣來自中國社會科學院世界宗教研究所的張總教授帶我實地考察了這組摩崖石刻。在這次旅行中，我們還看到了山東境内其他多處刻經，例如鄒城的崗山，《入楞伽經》（<foreign
+                            xml:lang="sa"
+                        >Laṅkāvatāra-sūtra</foreign>）的開篇經文分別刻在遍布全山的三十多塊巨石和懸崖之上。我再次確信有必要讓世界大衆了解這批物質文化的重要性。</p>
+                    <p>坐落於濟南的山東省石刻藝術博物館多年來致力於石刻經文的調查與研究。其成果包括1991至2006年發表的《北朝摩崖刻
+                        經研究》三冊。我認爲，這三冊研究論文集已經爲這一重大研究項目的啓動奠定了紮實的基礎。於是，我萌生了與張總教授和山東省石刻藝術博物館合作調查研究山
+                        東境内佛教刻經的想法。當我向張總教授和焦德森館長提出這一建議時，他們欣然接受。於是，我們在2004年啓動了這個國際合作項目。</p>
+                    <p>焦德森館長從一開始就積極推動這個項目。自2005年起，山東省文物局王永波副局長兼任山東省石刻藝術博物館館長，同樣致力於我們的合作。該館研究員賴非先生帶領我們前往所有
+                        的刻經點作田野調查。李靖副館長和萬良先生則爲我們提供了最可靠的後勤保障。山東省文化廳的謝治秀副廳長及文物處游少平處長都極力促成這個國際合作項目。</p>
+                    <p>在各個刻經點，當地文物管理單位的各位領導與其團隊無不大力支持這個合作項目。其中，泰安市文物局李景泰局長、泰山風景名勝區管理委員會劉慧副主任、泰安市博物館柳建新館長、濟寧市文物局孫美榮局長及樊存常副局長、鄒城市文物旅游局邵澤水局長及胡新立副局長、東平縣文物管理所歷屆所長吳緒剛先生、李明治先生、楊浩先生，以及平陰縣博物館喬修罡館長的熱情襄助，保障了合作考察的順利進行。其他參與合作的衆多當地同仁，很遺憾不能在此一一列舉，但正是他們無私的協助，我們每次的田野調查才能如此成功。</p>
+                    <p>中國國家文物局欣然批准這個項目，並建議聘請羅炤教授和中國社會科學院考古研究所的趙超教授擔任學術顧問。對在這次國際合作中所有中國同事展現的專業和慷慨，謹此致以最衷心的感謝！</p>
+                    <p>在德國，我們先是於2004年取得了德國科學基金會的支持。2005年，海德堡科學院將我們的研究計劃列爲長期研究項目之一。這樣我們就可以提前規劃此後數年的研究。我們項目不但有三位固定研究員：邁豪朗（<foreign
+                            xml:lang="en">Wolfgang Meier</foreign>）先生、蔡穗玲博士和溫狄婭（<foreign
+                            xml:lang="en">Claudia
+                        Wenzel</foreign>）博士，同時還邀請不同國家的專家學者前來海德堡作客座訪問。羅炤教授、張總教授、王永波局長、賴非教授
+                        等均以訪問學者身份來過海德堡，其中幾位甚至應邀多次來訪。他們不但在德國進行科學研究，還爲海德堡大學東亞藝術史系的學生講課。這幾年來，通過該項目培養學生和青年
+                        研究人員。我們邀請了中國的專業人士及研究生參與我們的田野調查工作，如濟南市考古研究所的高繼習先生
+                            和北京大學的徐津先生。同時，海德堡大學的同仁和學生也參與了田野調查，其中很多是在此就讀的中國學生，他們是安逸凡（<foreign
+                            xml:lang="en">Matthias Arnold</foreign>）、白安麗（<foreign xml:lang="en"
+                            >Angelika Borchert</foreign>）、施夢（<foreign xml:lang="en">Simone
+                            Griessmayer</foreign>）、蘇珊（<foreign xml:lang="en">Susann
+                            Henker</foreign>）、柯鵬、柯林歌（<foreign xml:lang="en">Ingeborg L.
+                            Klinger</foreign>）、方斌（<foreign xml:lang="en">Fabian
+                            Münter</foreign>）、劉銘、雷瑪麗（<foreign xml:lang="en">Josie-Marie
+                            Perkuhn</foreign>）、曲藝、石翠（<foreign xml:lang="en">Petra
+                            Rösch</foreign>）、王平國（<foreign xml:lang="en">Manuel
+                        Sassmann</foreign>）、吳素蓓、張涼、張少華、趙洲及朱韜。</p>
+                    <p>我們從許多不同角度研究這些摩崖刻經，藉以獲得最豐富的信息。首先，完整記錄每一處刻經的現狀。石上刊刻的每一個字都經過嚴謹的辨認、測量和抄錄。刻文和拓片都
+                            拍攝存檔。同時，還特別重視刻經與所處空間的關係，因而對每一個刻經點做了全方位的測量。卡爾斯魯應用科技大學（<foreign
+                            xml:lang="en">Hochschule Karlsruhe - Technik und
+                            Wirtschaft</foreign>）的赫爾（<foreign xml:lang="en">Günter
+                        Hell</foreign>）教授及其帶領的測繪小組對所有刻經點展開包括全球定位在内的
+                            測量工作。他們製作了刻石的攝影測量圖和一些刻經地點的三維模型，並繪製了本書所有的地圖。海德堡大學地理系的奧爾（<foreign
+                            xml:lang="en"> Michael Auer</foreign>）和施德（<foreign xml:lang="en">Daniel
+                            Söder</foreign>）完成了地圖的最後繪製工作。海德堡科學院阿爾特赫（<foreign xml:lang="en">Rai­ner
+                            Altherr</foreign>）教授對岩石樣本作出礦物學鑑定。</p>
+                    <p>我們接著分析並詮釋這些基本信息。對於每處刻經地點，我們首先在“空間”、“時間”和“題刻”三個標題下討論主要的問題。隨後是編製刻經調查資料細目，以詳備爲圭臬。在每一刻經點調查細目的“討論”部分，我們評析了現存所有傳統金石學家和現代學者的著作
+                        。</p>
+                    <p>我們的工作原則之一是研究對象不限於特定地點的刻經，還包括所有隨著時間推移而逐漸增加的題刻。這樣我們得以理解主要刻文在歷史上得到的評價、這些評論以及該刻經點的地貌所發生的變化。此外，我們把所有的題刻都翻譯成英文。這些偉大的文化遺產由此可以在全球各地被廣泛認識。翻譯工作由海德堡項目研究組進行。數年來，除了我們的研究員外，許多專家參與了我們的
+                            工作，其中包括京都大學人文科學研究所的船山徹教授、芝加哥大學的柏剛（<foreign xml:lang="en">Paul
+                            Copp</foreign>）教授、哈佛大學的歐鋭恩（<foreign xml:lang="en">Ryan
+                        Overbey</foreign>）博士、京都龍谷大學的倉本尚徳博士以及香港中文大學的何偉明博士。</p>
+                    <p>李慧聞（<foreign xml:lang="en">Celia
+                            Riely</foreign>）博士給予了我們很有價值的意見，京都大學的維習安（<foreign xml:lang="en">Christian
+                            Wittern</foreign>）教授在項目數據庫的建立方面，提供了極其寶貴的建議。紐約的韓文彬（<foreign xml:lang="en"
+                            >Robert E. Harrist Junior</foreign>）教授和布裏斯托的柯嘉豪（<foreign xml:lang="en"
+                            >John Kieschnick</foreign>）教授就本書導論的内容慷慨地提供了他們的專業建議，牛津大學的羅森（<foreign
+                            xml:lang="en">Jessica Rawson</foreign>）教授不僅提供資料，還襄助潤色文字。孟德羅（<foreign
+                            xml:lang="en">Manuel Montero Pineda</foreign>）先生和王德義（<foreign
+                            xml:lang="en">Victor
+                        Wang</foreign>）先生貢獻了他們在設計上的專長。謹此，我向所有以上參與這個合作項目和未提及姓名的專家學者，致以衷心的感謝！</p>
+                    <p>畢斐教授在中文編輯和校對方面作出了重大的貢獻。中國美術學院出版社的祝平凡先生監督手稿及印刷的完成。張平女士在組織安排方面提供無價的襄助。朱海辰和他的研究小組設計了項目的標誌和封面。赫羅索維玆（<foreign
+                            xml:lang="en">Harrassowitz</foreign>）出版社的克勞斯（<foreign xml:lang="en"
+                            >Barbara Krauß</foreign>）女士和費肯賀（<foreign xml:lang="en"> Jens
+                            Fetkenheuer</foreign>）先生承接了全部手稿，他們在本項目結項之前一直都對它給予高度關注。</p>
+                    <p>完成在山東省的工作後，我們祈願開展其他省份石刻佛經的研究。有幸在山東
+                            從事大量的田野調查，我們更直接地感受到了這些大面積刊刻於自然山林間文字的非凡魅力<hi rend="dash"
+                        >──</hi>它們在世間可謂獨一無二！更難能可貴的是，不僅山東的摩崖石刻舉世無雙，我們與山東學者之間和諧的國際合作也是空前的。能在山東開始石刻佛經的研究，真是我們難得且特別的緣分！</p>
+                </div-->
+      </div>
+      <div xml:lang="en">
+        <head type="subtitle">Preface</head>
+        <head type="author">Wang Yongbo and Lothar Ledderose</head>
+        <p>Here we present the most colossal sutra carved into stone in China, the <tei:hi rend="italic">Diamond Sutra</tei:hi> on Mount Tai with its many colophons. This is the largest volume in our Shandong series of the Buddhist sutras, and its research and production have taken longer than all other volumes. The volume also had the largest number of collaborators and helpers. Above all, we thank the National Agency of Cultural Affairs <foreign xml:lang="zh">國家文物局</foreign> for allowing our two teams, one from the Shandong Museum for the Art of Stone Carvings <foreign xml:lang="zh">山東省石刻藝術博物館</foreign> in Jinan, and one from the Heidelberger Akademie der Wissenschaften, to work on the sacred mountain. To have been given this unique opportunity and privilege has been our incentive throughout the years.</p>
+        <p>The former Deputy Director of the Administrative Committee of Mount Tai’s Scenic
+          Spots <foreign xml:lang="zh">泰山風景名勝區管理委員會</foreign>
+          Liu Hui <foreign xml:lang="zh">劉慧</foreign>, who personifies the age-old ideal of the Chinese scholar-official, has opened up paths for us all over the mountain. Professor Zhang Zong <foreign xml:lang="zh">張總</foreign> of the Chinese Academy of Social Sciences <foreign xml:lang="zh">中國社會科學院</foreign> in Beijing supported the project through his drive, deep erudition and wide-ranging knowledge. From the beginning, Jiao Desen <foreign xml:lang="zh">焦德森</foreign>, the former director of the Museum for the Art of Stone Carvings in Jinan, was a good and generous friend, and with personal charm introduced us to to the authorities in Tai’an. Under his successor, Yang Aiguo <foreign xml:lang="zh">楊愛國</foreign>, our good relations with the Museum continued. Our work profited enormously from the decades of experience of Lai Fei <foreign xml:lang="zh">賴非</foreign>, the principal researcher at the Museum in Jinan. Trained as an archaeologist at Beijing University, he first published on the <tei:hi rend="italic">Diamond Sutra</tei:hi> as early as 1991.<!--<note><ref type="biblio" target="SDSKYS_bwg1991a"/>.</note>--> Professor Zhou Ying <foreign xml:lang="zh">周郢</foreign> of Tai Shan College<!--Taishan University--> <foreign xml:lang="zh">泰山學院</foreign> in Tai’an, who probably knows the inscriptions on Mount Tai better than anybody else, was an inexhaustible source of information, which he shared generously and relentlessly. The erudite calligrapher Shen Weijin <foreign xml:lang="zh">沈維進</foreign> introduced us to the scholar Jiang Fengrong <foreign xml:lang="zh">姜豐榮</foreign>, who had spent years studying the carved sutra and allowed us to consult his reconstruction. On the German side the project received a grant from the German Federal Ministry of Education and Research (BMBF) that enabled a team of expert surveyors of the Faculty of Geomatics of Karlsruhe University of Applied Sciences, under the supervision of Professor Günter Hell, to conduct detailed topographical measurements in the field. </p>
+        <p>When it came to writing the texts in the volume, Professor Bi Fei <foreign xml:lang="zh">畢斐</foreign> of the China Art Academy at Hangzhou applied his mastery in improving and polishing the Chinese language.  He orga­nized workshops with his students in which they did valuable research on the colophons and wrote texts for this volume. Their names are listed among the contributors. For the English texts we had the advice of many friends. Among those who have worked unstintingly for us was Jessica Rawson. She contributed perspicaciously to the organisation of the complex material and edited parts of the text. Celia Carrington Riely, whose knowledge of Chinese rivals that of her English, helped tirelessly, especially in the translation of the Chinese poems. <!-- Duncan Campbell expertly suggested improvements in the sections that deal with Ming dynasty figures.  -->Robert E. Harrist Jr., the best specialist in the West on words carved in the landscape of China, worked through the entire manuscript, offering countless suggestions and making substantial refinements. </p>
+          <p>Many others supported the work; some are mentioned on pages VI and VII of this book. Yet the heaviest brunt in the production of the volume fell on the shoulders of the dedicated team in Heidelberg: Martin Bemmann, Sophie Florence, Shaohua Grasmück-Zhang <foreign xml:lang="zh">張少華</foreign>, Jan Mühlenbernd, Ma­nu­el Sassmann, Tsai Suey-Ling <foreign xml:lang="zh">蔡穗玲</foreign>, and Claudia Wenzel. Our thanks to all helpers, mentioned and unmentioned, has no limits. </p>                
+      </div>
+    </body>
+  </text>
+</TEI>

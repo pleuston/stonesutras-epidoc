@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="GS_A">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">崗山A 號：《入楞伽經》經首序文小字本</title>
+                <title xml:lang="en">GS A: The Small Character Version A of the Opening Passage from the Sutra of Arrival in Laṅkā</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>GS（摩崖原石）</repository>
+                        <idno type="inventory">GS_A</idno>
+                        <idno type="EDEp">GS_A</idno>
+                        <idno type="jinshi">sutra-000436</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>GS A: The Small Character Version A of the Opening Passage from the Sutra of Arrival in Laṅkā</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0580" n="大象二年七月三日" when-custom="大象:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted">大象二年七月三日</origDate>
+                            <origPlace corresp="place-gang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14195</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4364–4365</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9249, 9251</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991b"/><citedRange unit="page">451–452</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">51</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">303–304</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">130–131</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">144–147</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Xuzhai_Mingshu_Lu"/><citedRange unit="page">4: 2076</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14482</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14194–14196</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 35, 39</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21153, 21152</citedRange></bibl>
+                        <bibl><ref target="#Shieryanzhaijinshiguoyanlu"/><citedRange unit="page">7856</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4364–4365</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19552</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9249, 9251</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1989"/><citedRange unit="page">45–46</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">2–3</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">18</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">250–251</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991b"/><citedRange unit="page">450–452</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">51</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">303–304</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">130–131</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">144–148</citedRange></bibl>
+                        <bibl><ref target="#MuseumKoeln_HAW2009"/><citedRange unit="page">69</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:GS_A"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>
+<lb n="T16n0671_0514c07"/>如是我聞：一時
+<lb n="T16n0671_0514c08"/><persName>婆伽婆</persName>住大海畔
+<lb n="02"/>摩<g rend="variant">羅</g>耶山頂上<g>楞</g>伽城中，
+<lb n="T16n0671_0514c09"/><g>佊</g>山<g rend="variant">種</g>
+<lb n="03"/><g rend="variant">種</g><g>寳</g><g>性</g><g rend="variant">所</g>成，諸<g>寳</g>間錯，光明<g rend="variant">赫</g><g rend="variant">炎</g>，
+<lb n="04"/>
+<lb n="T16n0671_0514c10"/>如百千日<g>照</g><g rend="variant">曜</g><g rend="variant">金</g>山。<g rend="variant">復</g>有<g rend="variant">无</g><g rend="variant">量</g><g rend="variant">華</g>
+<lb n="01"/><g>薗</g>香樹，
+<lb n="T16n0671_0514c11"/><g rend="variant">皆</g><g>寳</g>香林。
+<lb n="02"/><g rend="variant">微</g>風吹<g rend="variant">擊</g>，<g rend="variant">搖</g><g rend="variant">枝</g>動<g rend="variant">葉</g>，
+<lb n="03"/>百千妙<g rend="variant">香</g>，一
+<lb n="T16n0671_0514c12"/>時流布， 
+<lb n="04"/>百千妙音，一時<supplied reason="lost">俱</supplied><g>發</g>。 
+<lb n="05"/>重<g rend="variant">巖</g>屈<g rend="variant">曲</g>，處處
+<lb n="T16n0671_0514c13"/><g>皆</g>有 
+<lb n="06"/><g rend="variant">仙</g><g rend="variant">堂</g>、靈室、<g>堪</g>窟，<g>无</g><g rend="variant">數</g>
+<lb n="07"/><g rend="variant">衆</g><g>寳</g><g rend="variant">所</g><g rend="variant">成</g>。<g>内</g>外<g rend="variant">朙</g>
+<lb n="T16n0671_0514c14"/><g rend="variant">徹</g>，
+<lb n="01"/>日月<g rend="variant">光</g>暉，
+<lb n="02"/><g rend="variant">不</g><g>復</g><g rend="variant">能</g>現。
+<lb n="03"/><g>皆</g>是古昔
+<lb n="04"/>諸仙、<g rend="variant">賢</g>、 <g rend="variant">聖</g>
+<lb n="05"/>
+<lb n="T16n0671_0514c15"/>思如實
+<lb n="01"/><g rend="variant">法</g>得
+<lb n="02"/><g>道</g>之
+<lb n="03"/>處。
+<lb n="01"/>與大比丘<g>僧</g>
+<lb n="02"/>及大菩
+<lb n="T16n0671_0514c16"/><g rend="variant">薩</g><g rend="variant">衆</g>，<supplied reason="lost">皆</supplied>
+<lb n="03"/><g rend="variant">従</g><supplied reason="lost">種種</supplied> 他方佛
+<lb n="04"/><g>圡</g><g rend="variant">俱</g>來集<g>會</g>。是
+<lb n="05"/>諸
+<lb n="T16n0671_0514c17"/>菩<g rend="variant">薩</g>具<g rend="variant">足</g><g>无</g>
+<lb n="06"/>量自在三昧
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Thus have I heard: At one time the Bhagavat dwelt by the shore of the great ocean, on the peak of Mount Malaya in the City of Laṅkā , a mountain formed of all manner of things of gem-like nature. The gems are strewn together, sparkling and illuminated with a fiery brilliance, like hundreds and thousands of suns, shining and reflected off golden mountains. Further, there are countless flower gardens and fragrant trees, veritable gems in fragrant groves, where light breezes blow, rustling the branches and moving the leaves. Hundreds and thousands of wondrous fragrances all at once spread afar, and hundreds and thousands of wondrous tones all at once sound together. Within the layered cliffs that twist and turn, there are everywhere halls of transcendents and numinous abodes, innumerable grottoes and caves formed of masses of gems. Inside and outside, they are so utterly luminous that the light of the sun and moon can no longer be seen. These are all sites, where transcendents, worthies, and saints of old pondered the True Law and attained the Way. [The Buddha was dwelling] along with a great bhikṣu-saṅgha [gathering of monks], and a great multitude of bodhisattvas, all of whom, from the various kinds of Buddha-lands of the other quarters [of the cosmos], had arrived together and gathered into an assembly. These bodhisattvas are completely endowed with incalculable samadhis of mastery.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

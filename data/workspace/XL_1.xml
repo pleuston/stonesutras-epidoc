@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="XL_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《觀音經》</title>
+                <title xml:lang="en">Sutra on the Perceiver of the World’s Sounds</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">XL_1</idno>
+                        <idno type="EDEp">XL_1</idno>
+                        <idno type="jinshi">sutra-000401</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Sutra on the Perceiver of the World’s Sounds</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                                <condition>相當良好，但是上方數排中多字被風蝕或被磨滅 / fairly good; but in the upper rows, many characters are eroded or effaced</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">7: 5264</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2000fID"/><citedRange unit="page">8</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Xianling_shrine_rub_sutras_DSC_8715_cut1.jpg">Rubbing of the Sutra on the Perceiver of the World’s Sounds taken from the west side of the Xianling shrine; photograph taken in 2018</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:XL_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《妙法蓮華經觀世音菩薩普門品》
+<lb n="1"/>壽“壽”字前刻字風化不可辨，根據界格估算，此字前應有39格。■■■■造佛殿都<g>匠</g>終南縣人張世基録文據石室刻文抄録，并以《大正藏》本《妙法蓮華經觀世音菩薩普門品》（T#262，9：56c3－58b7）對勘出校。經題後或分段處空格，本録文以墨釘（■）標示。
+<lb n="2"/><supplied reason="lost">妙法蓮華經觀世音菩薩普門品第二十四</supplied>目前所見北魏至西元七世紀初鳩摩羅什譯本《妙法蓮華經・觀世音菩薩普門品》刻經均名為“第廿四品”（河南博愛青天河北魏永平二年刻經、山西和順沙峪北魏永安二年刻經、河北涉縣木井寺武平二年刻經、河北曲陽八會寺開皇十三年刻經、河北北響堂大業洞隋代刻經等），故推測獻陵石佛殿刻經亦為“第廿四品”。<supplied reason="lost">■尒時，无盡意菩薩即従座起，偏袒右肩，合掌向佛，而作</supplied>是言：“世尊！<g>觀</g>世音<g>菩薩</g>，以何<g>囙緣</g>名<g>觀</g>世音？”佛告“告”爲本行經文末字，其後題記超出經文界格。■上柱<g>國</g>
+<lb n="3"/><supplied reason="lost">无盡意菩薩：“𠵊男子！𠰥有无量百千万億衆生受諸苦惱，聞是觀世音菩薩，一心稱名，觀世音</supplied>菩薩<supplied reason="lost">即</supplied>時<supplied reason="lost">觀</supplied>其音聲，<g rend="specialfont">𣅜</g><g rend="specialfont">𠊚</g><g>解脫</g>。■<g rend="specialfont">𠰥</g>有持是<g>觀</g>世音<g>菩薩</g>“薩”爲本行經文末字，其後題記超出經文界格。■<g>趙</g>文<g>㑹</g>
+<lb n="4"/><supplied reason="lost">名者，設入大火，火不能燒，由是菩薩威神力故。𠰥為大水所漂，稱其名号，即𠊚淺處。𠰥有百千</supplied><g>万</g>億<g>衆</g>生，為求金、銀、<g>瑠</g>璃、車<g rend="specialfont">𤦲</g>、馬<g>瑙</g>、<g>珊</g>瑚、<g>虎</g>珀、<g>真</g>珠<g>䒭寳</g>， 
+<lb n="5"/><supplied reason="lost">入扵大海，假使黑風吹其船舫，飄墮羅剎鬼國，其中𠰥有，乃至一人，稱觀世音菩薩名者，是</supplied>諸人<supplied reason="lost">䒭</supplied><g rend="specialfont">𣅜</g><g rend="specialfont">𠊚</g>解脫<supplied reason="lost">羅剎</supplied>之難。以是<g>囙緣</g>，名觀世音。■<g rend="specialfont">𠰥</g><g>復</g>有 
+<lb n="6"/><supplied reason="lost">人臨當被害，稱觀世音菩薩名者，彼所執刀杖尋段段壞，而𠊚解脫。𠰥三千大千國圡，滿中</supplied>夜叉、羅剎，欲<g>来</g><g rend="specialfont">𢚰</g>人，聞其<g>稱觀</g>世音<g>菩薩</g>名者，是諸<g>悪鬼</g>，尚 
+<lb n="7"/><supplied reason="lost">不能以悪眼視之，況復加害。設復有人，■𠰥有罪、𠰥无罪，杻械、枷鎖檢繫其身，稱觀世音菩薩名</supplied> 者，<g rend="specialfont">𣅜</g><g rend="specialfont">𢘤</g><g>断壊</g>，<g>即</g><g rend="specialfont">𠊚</g><g>解脫</g>。<g rend="specialfont">𠰥</g>三千大千<g>國圡</g>，<g>滿</g>中<g>㤪</g>賊，有 
+<lb n="8"/>一<supplied reason="lost">商主，將諸商人，齎持重寳、經過嶮路，其中一人㑅是唱言：‘諸𠵊男子！勿𠊚恐怖，汝䒭應當</supplied>一心稱<g>觀</g>世音<g>菩薩</g>名<g>号</g>。是<g>菩薩能</g>以<g>无</g>畏施<g>扵衆</g>生，汝<g>䒭</g>
+<lb n="9"/><g rend="specialfont">𠰥</g><supplied reason="lost">稱名者，扵此怨賊當𠊚解脫。’衆商人聞，俱發聲言：‘南无觀世音菩薩。’稱其名故，即𠊚解脫。</supplied><g>无</g>盡意！<supplied reason="lost">觀</supplied>世音<g>菩薩</g>摩訶<g>薩</g>，威神之力<g>巍巍</g>如是。■<g rend="specialfont">𠰥</g>有<g>衆</g>
+<lb n="10"/> 生<supplied reason="lost">多</supplied><g>扵</g><supplied reason="lost">婬欲，常𢗁恭敬觀世音菩薩，便𠊚離欲。 𠰥多瞋恚，常𢗁恭敬觀世音菩薩，便𠊚離</supplied>瞋。<g rend="specialfont">𠰥</g>多<supplied reason="lost">愚</supplied>癡，常<g rend="specialfont">𢗁</g><g>恭敬觀</g>世音<g>菩薩</g>，便<g rend="specialfont">𠊚</g>離<g>癡</g>。<g>无</g>盡意！<g>觀</g>世音 
+<lb n="11"/> 菩<g>薩</g>有如<supplied reason="lost">是䒭大威神力，多所饒益，是故衆生常應心𢗁。■𠰥有女人，設欲求男，禮拜供養</supplied>觀<supplied reason="lost">世</supplied>音菩<g>薩</g>，便生<g>福徳</g>智<g>慧</g>之男；<g>設</g>欲求女，便生端 政 有相 
+<lb n="12"/><supplied reason="lost">之女。</supplied>宿<supplied reason="lost">殖徳</supplied>本，<supplied reason="lost">衆人愛敬。无盡意！觀世音菩薩有如是力，𠰥有衆生，恭敬禮拜觀</supplied>世<supplied reason="lost">音菩薩，</supplied><g>福</g>不<g>唐</g>捐，是故<g>衆</g>生<g rend="specialfont">𣅜</g><g>應受</g>持<g>觀</g>世音<g>菩薩</g>名<g>号</g>。<g>无</g>盡意！<g rend="specialfont">𠰥</g>
+<lb n="13"/>有人受持六十二億<supplied reason="lost">恒</supplied>河<supplied reason="lost">沙菩薩名字，復盡形供養飲食、衣服、臥具、醫藥。扵汝意云何？是</supplied><g rend="specialfont">𠵊</g><g>男</g>子、<g rend="specialfont">𠵊</g>女人，<g>㓛徳</g>多不？” <g>无</g>盡意言：“<g>甚</g>多，世<g>尊</g>！”<g>佛</g>言：“<g rend="specialfont">𠰥</g><g rend="specialfont">𣸪</g>有人 
+<lb n="14"/> 受持觀世音<supplied reason="lost">菩薩</supplied>名<supplied reason="lost">号，乃至一時禮拜、供養，是二人福，正䒭无異，</supplied><g>扵</g><supplied reason="lost">百千万億劫不可窮盡。</supplied><g>无</g>盡意！受持<g>觀</g>世音<g>菩薩</g>名<g>号</g>，<g rend="specialfont">𠊚</g>如是<g>无</g>量<g>无</g><g rend="specialfont">𨕙</g><g>福徳</g>之利。” 
+<lb n="15"/><g>无</g>盡意<supplied reason="lost">菩薩白佛言：“世尊！觀</supplied>世<supplied reason="lost">音菩薩，</supplied><supplied reason="lost">云何遊此娑婆世界？</supplied><supplied reason="lost">云</supplied>何而<supplied reason="lost">為</supplied><g>衆</g>生<g>說</g>法？方便<supplied reason="lost">之</supplied>力，其<g>事云</g>何？”佛告<g>无</g>盡意<g>菩薩</g>：“<g rend="specialfont">𠵊</g><g>男</g>子！<g rend="specialfont">𠰥</g>有<g>國圡衆</g>生，<g>應</g>以<g>佛</g>
+<lb n="16"/><supplied reason="lost">身</supplied><g rend="specialfont">𠊚</g><supplied reason="lost">度者，觀世音菩</supplied>薩即<supplied reason="lost">現佛身而為說法；應以</supplied>辟支佛身<g rend="specialfont">𠊚</g><g>度</g>者，即現辟支佛<g>身</g>而<g>為說</g>法；應以聲聞<g>身</g><g rend="specialfont">𠊚</g><g>度</g>者，即現<g>聲</g><g>聞身</g>而<g>為說</g>法；<g>應</g>以梵王<g>身</g>
+<lb n="17"/><supplied reason="lost">𠊚度者，即現</supplied>梵王身<supplied reason="lost">而</supplied>為說法；應以<supplied reason="lost">帝</supplied>釋<g>身</g><supplied reason="lost">𠊚</supplied><g>度</g>者，即現<supplied reason="lost">帝釋身而為</supplied><g>說</g>法；<supplied reason="lost">應以</supplied>自在天<g>身</g><g rend="specialfont">𠊚</g>度者，即現自在天<g>身</g>而<g>為說</g>法；應以大自<g>在</g>天<g>身</g><g rend="specialfont">𠊚</g><g>度</g>者， 
+<lb n="18"/><supplied reason="lost">即現大自在天身而為</supplied>說法；<g>應</g><supplied reason="lost">以</supplied>天大<supplied reason="lost">將</supplied>軍<g>身</g><g rend="specialfont">𠊚</g><supplied reason="lost">度</supplied>者，即現天大<supplied reason="lost">將</supplied>軍身而<supplied reason="lost">為說</supplied>法；<supplied reason="lost">應</supplied>以毗沙門身<supplied reason="lost">𠊚</supplied><g>度</g>者，即現毗沙門<g>身</g>而<g>為說</g>法；<g>應以</g>小王<g>身</g><g rend="specialfont">𠊚</g><g>度</g>
+<lb n="19"/> 者，<supplied reason="lost">即現小王身而為說</supplied>法；<supplied reason="lost">應</supplied>以長者<supplied reason="lost">身</supplied><g rend="specialfont">𠊚</g>度者，即現長<supplied reason="lost">者身</supplied>而為<supplied reason="lost">說</supplied>法；<supplied reason="lost">應以</supplied>居士身<g rend="specialfont">𠊚</g><g>度</g>者，即現居士<g>身</g>而<g>為說</g>法；<g>應以宰</g>官<g>身</g><g rend="specialfont">𠊚</g><g>度</g>，即現<g>宰</g>官<g>身</g>而 
+<lb n="20"/><g>為</g><supplied reason="lost">說法；應以婆</supplied>羅門<supplied reason="lost">身</supplied><g rend="specialfont">𠊚</g>度<supplied reason="lost">者，</supplied>即現<supplied reason="lost">婆</supplied>羅門身而為說<supplied reason="lost">法；</supplied>應<supplied reason="lost">以</supplied>比丘、比丘<g rend="specialfont">𡰱</g>、<g>優</g>婆<supplied reason="lost">塞、優婆</supplied><g rend="specialfont">𢎯</g><g>身</g><g rend="specialfont">𠊚</g><g>度</g>者，即現<g>比</g>丘、<g>比</g>丘<g rend="specialfont">𡰱</g>、<g>優</g>婆<g>塞</g>、<g>優</g>婆<g rend="specialfont">𢎯</g><g>身</g>而<g>為說</g>法；<g>應</g>
+<lb n="21"/><supplied reason="lost">以長</supplied>者、居士、宰<supplied reason="lost">官、婆</supplied>羅門婦女<g>身</g><g rend="specialfont">𠊚</g><g>度</g>者，即現婦女<g>身</g>而<g>為</g><supplied reason="lost">說法；應</supplied>以童男、童<supplied reason="lost">女</supplied><g>身</g><g rend="specialfont">𠊚</g><g>度</g>者，即現童男、童<g>女身</g>而<g>為說</g>法；<g>應</g>以天、<g>龍</g>、<g>夜</g>叉、<g>乹闥</g>婆、<g>阿脩</g>羅、
+<lb n="22"/> 迦<g>樓</g><supplied reason="lost">羅、緊那羅、摩睺</supplied>羅伽、人<supplied reason="lost">非</supplied>人<supplied reason="lost">䒭</supplied>神<g rend="specialfont">𠊚</g><g>度</g>者，即<g rend="specialfont">𣅜</g>現之而為<g>說</g><supplied reason="lost">法；應以</supplied>執<supplied reason="lost">金剛</supplied>神<g rend="specialfont">𠊚</g><g>度</g>者，即現 金剛神 而<g>為說</g>法。“<g>无</g>盡意！是<g>觀</g>世音<g>菩薩</g>成<g>就</g>如是<g>㓛</g>
+<lb n="23"/><supplied reason="lost">徳，</supplied>以<supplied reason="lost">種種</supplied>形，<supplied reason="lost">遊</supplied>諸國圡，度脫<supplied reason="lost">衆</supplied>生。是<supplied reason="lost">故</supplied>汝<g>䒭</g>，應當一心供養觀世音菩<g>薩</g>。<supplied reason="lost">是觀</supplied>世<supplied reason="lost">音</supplied>菩<g>薩</g>摩訶<g>薩</g>，<g>扵</g>怖畏急難之中<g>能</g>施<g>无</g>畏，是故<g>此</g>娑婆世<g>界</g>，<g rend="specialfont">𣅜</g><g>号</g>之 
+<lb n="24"/>為<supplied reason="lost">施无畏者。”无盡</supplied>意菩<supplied reason="lost">薩</supplied>白佛言：“世<supplied reason="lost">尊！</supplied>我<g>今</g>當供養觀世音菩薩。”即解<g>頸衆</g><supplied reason="lost">寳珠、</supplied>瓔珞，價<g>直</g>百千<g>兩</g>金，而<g>以與</g>之，作是言：“仁者！<g>受此</g>法施<g>珎寳</g>瓔珞。”時<g>觀</g>
+<lb n="25"/>世音<supplied reason="lost">菩薩不肯受之。无</supplied>盡意<g>復</g><supplied reason="lost">白觀</supplied>世音菩薩言：“仁者！愍我<g>䒭</g>故，<g>受此</g>瓔珞。”<g>尒</g><supplied reason="lost">時</supplied>佛告觀世音<g>菩薩</g>：“當愍<g>此无</g>盡意<g>菩薩</g>及<g>四衆</g>，天、<g>龍</g>、<g>夜叉</g>、<g>乹</g>闥<g>婆</g>、<g>阿脩</g>
+<lb n="26"/><supplied reason="lost">羅、迦樓羅、緊那羅、摩睺羅伽、人</supplied>非<supplied reason="lost">人</supplied>䒭故，受是瓔珞。”即時觀世音菩薩愍諸<g>四</g>衆，及<g>扵</g>天、<g>龍</g>、人非人<g>䒭</g>，<g>受</g>其瓔珞，分<g>㑅</g>二分，一分奉<g>釋</g>迦<g rend="specialfont">𠫚</g><g rend="specialfont">𡰱</g><g>佛</g>，一<g>分</g>奉 
+<lb n="27"/><supplied reason="lost">多寳佛塔。“无盡意，觀世</supplied>音菩<supplied reason="lost">薩有如是</supplied>自在神力，<g>遊扵</g>娑婆世界<g></g>。”《大正藏》本此處有一段問偈，石刻本則無。 ■<g>尒</g>時持地菩<g>薩</g>即<g>従</g><g>坐</g><g>起</g>，前白佛言：“世<g>尊</g>！<g rend="specialfont">𠰥</g>有<g>衆</g>生，聞是<g>觀</g>世音<g>菩薩</g>品自在之業， 
+<lb n="28"/> 普<supplied reason="lost">門示現神</supplied>通力<supplied reason="lost">者，</supplied>當知是人㓛<supplied reason="lost">徳不</supplied>少。”<g>佛</g>說是普門品時，<g>衆</g>中八<g>万</g>四千<g>衆</g>生，<g rend="specialfont">𣅜</g><g>發无䒭䒭阿</g>耨多羅三<g rend="specialfont">𦴭</g>三菩提心。 
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="Rubbing">政</lem><rdg wit="T_262_1">正</rdg></app>
+<app><lem wit="Rubbing">神</lem><rdg wit="T_262_2">身</rdg></app>
+<app><lem wit="Rubbing">神</lem><rdg wit="T_262_3">身</rdg></app>
+<app><lem wit="Rubbing">金剛神</lem><rdg wit="T_262_4">執金剛身</rdg></app>
+<app><lem wit="Rubbing">坐</lem><rdg wit="T_262_5">座</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>As part of the Sutra of the Lotus of the Wonderful Law (Miaofa lianhua jing 妙法蓮華經; T#262), the Sutra on the Perceiver of the World’s Sounds has been translated into Western languages many times. An often cited English translation is 298–303, which is the basis for the modified translation published in 473–475.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

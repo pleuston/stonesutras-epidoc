@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MD_2.1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">明道寺2.1號：SLF 372菩薩像側面弟子名刻銘</title>
+                <title xml:lang="en">MD 2.1: Names of the Buddha’s Disciples on the Narrow Side of the Bodhisattva Statue SLF 372</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">MD_2.1</idno>
+                        <idno type="EDEp">MD_2.1</idno>
+                        <idno type="jinshi">sutra-000235</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>MD 2.1: Names of the Buddha’s Disciples on the Narrow Side of the Bodhisattva Statue SLF 372</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="1" max="2"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-mingdaomonasterysculptures"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>拓本A：明道寺2.1號。刊於宫德杰第487頁，圖版14。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#SunBoGongDejie2002"/><citedRange unit="page">81</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">6</citedRange></bibl>
+                        <bibl><ref target="#Kuramoto2008c"/><citedRange unit="page">78, pl. 5</citedRange></bibl>
+                        <bibl><ref target="#Linqu_fojiao2010"/><citedRange unit="page">21</citedRange></bibl>
+                        <bibl><ref target="#Kuramoto2016"/><citedRange unit="page">297</citedRange></bibl>
+                        <bibl><ref target="#GongDejie2016"/><citedRange unit="page">333</citedRange></bibl>
+                        <bibl><ref target="#GongDejie2016a"/><citedRange unit="page">486</citedRange></bibl>
+                        <bibl><ref target="#Linqujinshizhi2023"/><citedRange unit="page">552</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="MD_2-1_Foto_2007_2025.tif">MD 2.1; photograph taken in 2007 (left) and 2025 (right)</ref></bibl>
+                        <bibl><ref target="MD_2-1_Rubbing.tif">MD 2.1; provided by Kuramoto Shōtoku</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:MD_2.1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>……法王子、……<supplied reason="lost">摩訶迦旃</supplied>延、<persName>阿㝹樓馱</persName>、 <persName>劫賓那</persName>
+<lb n="2"/>……法王子、摩<supplied reason="lost">訶迦葉</supplied>、<supplied reason="lost">伽耶迦</supplied>葉、<persName>那提迦葉</persName>……此兩行銘文應由左往右閱讀。全組人物名見《妙法蓮華經》〈序品〉：“阿若憍陳如、摩訶迦葉、優樓頻螺迦葉、伽耶迦葉、那提迦葉、舍利弗、大目揵連、摩訶迦旃延、阿㝹樓馱、劫賓那、憍梵波提、離婆多、畢陵伽婆蹉、薄拘羅、摩訶拘絺羅、難陀、孫陀羅難陀、富樓那彌多羅尼子、須菩提、阿難、羅睺羅，如是眾所知識大阿羅漢等。”(CBETA 2025.R2, T09, no. 262, p. 1c22-28)　各人物名在碑上的位置示意圖見倉本尚德第297頁。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>. . . Dharma Prince . . . [Mahākātyā]yana, Aniruddha, Kapphiṇa . . . Dharma Prince, Ma[hākāśyapa], [Gayākā]śyapa, Nadī-Kāśyapa . . .The inscription in two columns should be read from left to right. For the entire group of the figures see the opening chapter of the Lotus Sutra: Ajñātakauṇḍinya, Mahākāśyapa, Uruvilvākāśyapa, Gayākāśyapa, Nadīkāśyapa, Śāriputra, Mahāmaudgalyāyana, Mahākātyāyana, Aniruddha, Kapphina, Gavāṃpati, Revata, Pilindavatsa, Bakkula, Mahākauṣṭhila, Nanda, Sundarananda, Pūrṇamaitrāyaṇīputra, Suphūti, Ānanda, Rāhula. (CBETA 2025.R2, T09, no. 262, p. 1c22-28) For the position of the names on the stele see 297.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

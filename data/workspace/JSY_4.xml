@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_4">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪4號：陳國瑞《觀石經谷》刻銘，宋政和七年</title>
+                <title xml:lang="en">JSY 4: Chen Guorui, Gazing at Stone Sutra Valley, 1117</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_4</idno>
+                        <idno type="EDEp">JSY_4</idno>
+                        <idno type="jinshi">sutra-000146</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 4: Chen Guorui, Gazing at Stone Sutra Valley, 1117</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="96"/>
+                                        <height quantity="95"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / well preserved</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="8" writtenLines="3" style="writing-mode: vertical-rl">
+                                    <ab>細U形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="2" max="5"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1117" when-custom="收國:3" period="sino:dynasty:jin" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D02_IMG_4515.jpg">Mount Tai, inscription JSY 4; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="Tai_D02_DSC_0620_cut.jpg">Rubbing of JSY 4, preserved in Tai’an Municipal Museum; photograph taken in 2015</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_4"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>莆陽<persName>陳 國瑞 子玉</persName>，按
+<lb n="2"/><g>學</g>奉<g>髙</g>。觀 石<g>經</g>谷，熟 
+<lb n="3"/> 視筆畫，字<g>徑</g>尺餘，非 
+<lb n="4"/>人<g>所</g><g>能</g>。 <g>歷</g>千百年，曾 
+<lb n="5"/>不磨滅， 豈非神 物 護 
+<lb n="6"/>持，以遺觀者？ <g>政</g>和
+<lb n="7"/>丁<g>酉</g>春餘一日 。
+<lb n="8"/><persName>承議郎、 知縣事 鄭 温恭</persName>勒石。
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem>按</lem><rdg wit="SunXingyan">校</rdg></app>
+<app><lem>觀</lem><rdg wit="SunXingyan">遊</rdg></app>
+<app><lem>物</lem><rdg wit="SunXingyan">力</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>[I,] Chen Guorui of Puyang, [style name] Ziyu, Education Commissioner in Fenggao [County], gazed at Stone Sutra Valley and thoroughly examined the brushstrokes. The characters are more than one foot across—such is not within the abilities of men. For hundreds and thousands of years, they have not been erased, nor have they decayed—must there not have been some divine being protecting and keeping them, that they might be handed down to viewers? In the dingyou year of the zhenghe era, on the last day of spring [April 28, 1117].</p>
+                <p>Gentleman for Discussion and County Magistrate Zheng Wengong carved the stone.Translation after 280 (modified).</p>
+            </div>
+        </body>
+    </text>
+</TEI>

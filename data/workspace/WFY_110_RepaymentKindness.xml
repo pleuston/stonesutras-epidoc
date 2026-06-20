@@ -1,0 +1,701 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="WFY_110_RepaymentKindness">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">WFY_110_RepaymentKindness</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>WFY_110（摩崖原石）</repository>
+                        <idno type="inventory">WFY_110_RepaymentKindness</idno>
+                        <idno type="EDEp">WFY_110_RepaymentKindness</idno>
+                        <idno type="jinshi">sutra-000393</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>WFY_110_RepaymentKindness</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-groveoftherecliningbuddha"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="">rubbing</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:WFY_110_RepaymentKindness"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+隸定録文Transcriptions《大方便佛報恩經》The Buddha’s Repaying Kindness  Sutra110號窟<foreign xml:lang="en">d</foreign>壁
+<lb n="1"/>由於窟口風化嚴重，無法確認壁面經文的起始處，此爲壁面現存刻字的首行，不是原初的經文起始處。
+<lb n="T03n0156_0144a11"/><supplied reason="lost">一子未更出門，勞屈大師入扵大海，願見随從。’</supplied>尒時，<supplied reason="lost">導師即舉聲大哭：‘大王！</supplied>大
+<lb n="T03n0156_0144a13"/><g>海</g><g rend="specialfont">㽞</g><g>難</g>，<g>辛苦</g>非<supplied reason="lost">一，往者千萬，逹者一二。大王今者，云何乃能令太子遠涉嶮道？’王報導師：‘為憐愍故，随従聽許。’導師言：‘不敢違逆。’尒時，善友太子莊嚴五百人行具，載至大海邊。尒時，其弟悪</supplied>
+<lb n="2"/><supplied reason="lost">友太子作是𢗁言：善友太子，父母而常偏心愛</supplied><g rend="specialfont">𢗁</g>，<g>今</g>入大<supplied reason="lost">海採取妙寳，若</supplied>
+<lb n="T03n0156_0144a20"/>逹<g>還</g>者，父<g>母</g>當<g>遺</g>棄<g>扵</g><supplied reason="lost">我。作是𢗁巳，往白父母：‘今我亦欲随従善友，入海採取妙寳。’父母聞巳，荅言：‘随意。道路急難之時，兄弟相随，必相救護。’至大海巳，以七鐵鏁鏁其船舫，停住七日。至日初出時，</supplied>
+<lb n="3"/><supplied reason="lost">善友太子擊鼓唱令：‘汝䒭諸人，誰欲入海？入</supplied>者<g>嘿</g>然。<g rend="specialfont">𠰥</g>當<g>戀</g>
+<lb n="T03n0156_0144a26"/><supplied reason="lost">著父母、兄弟、</supplied>婦<g>兒</g>、<g rend="specialfont">𨵁</g>浮<g>提樂</g>者，<g>従此還歸</g>，<g>莫</g><supplied reason="lost">為我故。𠩄以者何？大海之中，㽞難非一，往者千萬，逹者一二。’如是唱令，大衆嘿</supplied><supplied reason="lost">然，即断一鏁，舉著船上。日日唱令，至第七日，即断七鏁，舉著船上，望風舉帆。以太子慈心福</supplied>
+<lb n="4"/><supplied reason="lost">德力故，无諸㽞難，得至海洲，至珍</supplied><g>寳</g>山。到<g>寳</g>
+<lb n="T03n0156_0144b03"/><g rend="specialfont">𠩄</g>巳，善<g>友</g>太子<g>即</g>便<supplied reason="lost">擊鼓</supplied>宣令：‘諸人當知！道
+<lb n="T03n0156_0144b04"/>路<g>懸逺</g>，汝<g>䒭</g>諸<supplied reason="lost">人速載珍寳，極停七日。’復作是言：‘此寳甚重，𨵁浮提中亦无𠩄直，莫大重載，船舫沈沒，不逹𠩄至；莫大輕取，道路懸遠，不補勞苦。’裝束巳訖，與諸人別，而</supplied>
+<lb n="5"/><supplied reason="lost">作是言：‘汝</supplied>䒭<g>扵</g>是<g>善</g><supplied reason="lost">安隱</supplied><g>歸</g>，吾方欲前進，<g>採</g>摩<g>尼寳</g>
+<lb n="T03n0156_0144b09"/>珠。’
+<lb n="T03n0156_0144b10"/><g>尒</g>時，<g>善友</g><supplied reason="lost">太子</supplied><g>與</g><g rend="specialfont">眀</g>導<g>師</g>前進路，行一<g>七</g>，水齊到<g>膝</g>；<supplied reason="lost">復更前行一七，水齊到𩒤；前進一七，浮而得渡，即到海處，其地</supplied><g rend="specialfont">𥾑</g><g>以</g>白<supplied reason="lost">銀為沙。導師問言：‘此地何物？’太子荅言：‘其地𥾑是白銀沙。’導師言：‘四望應當有白銀山，汝見未</supplied>
+<lb n="6"/><supplied reason="lost">耶？’太</supplied>子言：‘東南方有一白銀
+<lb n="T03n0156_0144b16"/>山現。’導<g>師</g>言：‘<g>此</g>道在<g>此</g>山下。’至彼山<g>巳</g>“巳”，《大正藏》本作“已”字。“巳”音爲“yi”時，與“已”字相通。110號窟石刻本中能够清晰辨認的“巳”字共計33處。本文於此處標注，後不贅述。，
+<lb n="T03n0156_0144b17"/>導<g>師</g>言：‘次應到金<g>沙</g>。’
+<lb n="T03n0156_0144b18"/><g>尒</g>時，導<g>師</g>疲乏，悶絕躃地，語<supplied reason="lost">太子言：‘我身命者，勢不得久，必喪扵此。太子扵是東行</supplied>一
+<lb n="T03n0156_0144b20"/><g>七</g>，當有金<supplied reason="lost">山；従山復更前進一七，其地𥾑 是青蓮華；復前行一七，其地𥾑是紅赤蓮華；過是華巳，應</supplied>
+<lb n="7"/>有一<g>七寳</g>城，<g rend="specialfont">𥾑</g><g>以黄</g>金而
+<lb n="T03n0156_0144b23"/><g>為</g>却<g>敵</g>，白銀<g>以為樓</g><g>橧</g>，<g>以</g>赤<g>珊</g>瑚<g>為</g>其<g>鄣</g>
+<lb n="T03n0156_0144b24"/><g>板</g>，車<g rend="specialfont">𤦲</g>馬<g>瑙</g>雜廁<g>閒錯</g>，<g>瑱</g>珠羅<g>䋄</g>“䋄”，《大正藏》本作“網”字。“䋄”音爲“wang”，與“網”字相通。110號窟石刻本中能够清晰辨認的“䋄”字共計4處。本文於此處標注，後不贅述。而<g>䨱</g>
+<lb n="T03n0156_0144b25"/>其上，重壍<supplied reason="lost">壘𥾑紺琉璃，大海龍王𠩄止住處。其龍王耳中</supplied>有一摩<g>尼</g>如意<supplied reason="lost">寳珠，汝往従乞。𠰥得此珠者，能滿𨵁浮提雨衆七寳、衣被飲食、病瘦醫藥、音樂</supplied>
+<lb n="8"/>倡<g rend="specialfont">𠇞</g>。<g rend="specialfont">捴</g>要而言，一
+<lb n="T03n0156_0144b29"/><g>切衆</g>生<g rend="specialfont">𠩄</g><g>湏</g>之<g>物</g>，<g>随</g>意<g>能雨</g>，是故名之如意
+<lb n="T03n0156_0144c01"/><g>寳</g>珠。太子<g rend="specialfont">𠰥</g><g>得</g>是珠者，必當<g>滿</g>汝<g rend="specialfont">夲</g><g>願</g>。’<g>尒</g>
+<lb n="T03n0156_0144c02"/>時，導<g>師</g>作是語<g>巳</g>，氣<g rend="specialfont">絶</g>命<supplied reason="lost">終。尒時，善友太子即前抱持導師，舉聲</supplied>悲<g rend="specialfont">𡘈</g>：‘
+<lb n="T03n0156_0144c04"/>一何<g>薄</g>命！生<supplied reason="lost">失我𠩄天！’即以導師金沙覆上，埋著地中，右遶七匝，頂礼而去，前至金山。過金山巳，見青</supplied>
+<lb n="9"/><g>蓮華</g>遍布其地，其蓮<g>華</g>下有
+<lb n="T03n0156_0144c07"/>青<g>毒</g><g rend="specialfont">虵</g>。<g>此</g><g rend="specialfont">虵</g>有三<g>種毒</g>，<g rend="specialfont">𠩄</g>謂<g>嚙毒</g>、<g>觸毒</g>、氣<g>噓毒</g>
+<lb n="T03n0156_0144c08"/>。<g>此</g>諸<g>毒</g><g rend="specialfont">虵</g>以身<g>遶</g>蓮華<g>莖</g>，<g>張</g>目喘息而
+<lb n="T03n0156_0144c09"/>視太子。 <g>尒</g>時，<supplied reason="lost">善友太子即入慈心三昧，以三昧力</supplied>即<g rend="specialfont">𧺫</g>前路，<g rend="specialfont">蹹</g>蓮<g>華</g><supplied reason="lost">葉而去。時諸毒 虵而</supplied>不<supplied reason="lost">毀傷，以慈心力故。逕至</supplied>龍王<g rend="specialfont">𠩄</g>止住
+<lb n="T03n0156_0144c12"/><g rend="specialfont">𠁅</g>。其城四<supplied reason="lost">邊有七重壍，其</supplied>
+<lb n="10"/>城<g>壍</g>中<g>滿</g>中<g>毒龍</g>，
+<lb n="T03n0156_0144c13"/><g>以</g>身<g>共</g>相<g>蟠結</g>，<g>舉</g>頭<g>交</g><g rend="specialfont">𩒤</g>，守<g>護</g>城門。
+<lb n="T03n0156_0144c14"/><g>尒</g>時，太子到城門<g>外</g>，見諸<g>毒龍</g>，即<g>慈</g>心<g rend="specialfont">𢗁</g><g rend="specialfont">𨵁</g>
+<lb n="T03n0156_0144c15"/>浮提一<g>切衆</g>生：‘<g>今</g>我<g>此</g>身，<g rend="specialfont">𠰥</g><g>為此</g><supplied reason="lost">毒龍𠩄害者，汝䒭一切衆生皆當</supplied>失大利益。’<g>尒</g>時，太子<supplied reason="lost">即舉右手，告諸毒</supplied><g>龍</g>：‘汝<g>䒭</g><supplied reason="lost">當知！我</supplied><g>今為</g>一
+<lb n="T03n0156_0144c18"/><g>切衆</g>生，欲見<g>龍</g>王。’
+<lb n="T03n0156_0144c19"/><g>尒</g>時，諸<supplied reason="lost">毒龍即開路令</supplied>
+<lb n="11"/>太子<g>得</g>過，乃至<g>七</g>重
+<lb n="T03n0156_0144c20"/><g>壍守</g>城<g>毒龍</g>。<g>淂</g>至城門下，見二玉女紡頗梨
+<lb n="T03n0156_0144c21"/><g>縷</g>。太子問曰：‘汝是何人？’<g>荅</g>曰：‘我是<g>龍</g>王
+<lb n="T03n0156_0144c22"/><g>守外</g>門<g>婢</g>。’問<g>巳</g>，前入到中門下，<g>見四</g>玉女<supplied reason="lost">紡白銀縷。太子復問：‘汝是龍王婦耶？’</supplied><g>荅</g>言：‘非
+<lb n="T03n0156_0144c24"/>也，是<g>龍</g>王守<supplied reason="lost">中門婢耳。’太子問</supplied><g>巳</g>，前入到<supplied reason="lost">內門𠩄，</supplied>見八玉女紡<g>黄</g>金<g>縷</g>。太子問曰：‘汝
+<lb n="T03n0156_0144c26"/>是何人？’<supplied reason="lost">荅言：‘我是龍王</supplied>
+<lb n="12"/><g>守</g>門<g>婢耳</g>。’太子
+<lb n="T03n0156_0144c27"/>語言：‘汝<g>為</g>我通大<g>海龍</g>王：“<g rend="specialfont">𨵁</g>浮提<g>波羅</g><g>捺</g>“捺”，《大正藏》本作“奈”字。此二版本於“波羅捺”之“捺”用字不同。110號窟石刻本中能够清晰辨認的“捺”字共計13處。本文於此處標注，後不贅述。王
+<lb n="T03n0156_0144c28"/><g>善友</g>太子故来相見，<g>今</g>在門下。”’時，<g>守</g>門者
+<lb n="T03n0156_0144c29"/>即白如是，王<g>聞</g>是語，<g>疑恠</g><g rend="specialfont">𠩄</g>以，作是<g rend="specialfont">𢗁</g><supplied reason="lost">言：‘自非福德𥾑善之人，无由遠涉如</supplied>是嶮
+<lb n="T03n0156_0145a02"/>路。’即請入宮，王出<supplied reason="lost">奉迎。其龍王宮</supplied>紺<g>琉</g>璃<g>為</g>
+<lb n="T03n0156_0145a03"/>地，<g>床㘴七寳</g>，有種種光<g>眀</g>耀動人目。<g>即</g>請
+<lb n="T03n0156_0145a04"/>令<supplied reason="lost">㘴，共相問訊。善</supplied>
+<lb n="13"/><g>友</g>太子因<g>為說</g>法示教
+<lb n="T03n0156_0145a05"/>利<g>喜</g>，種種教化，<g>讃說</g>施論、<g rend="specialfont">𢦶</g>論、人天之論。
+<lb n="T03n0156_0145a06"/>時大<g>海龍</g>王心大<g>歡喜</g>：‘<g>逺</g>屈<g>塗涉</g>，欲<g>湏</g>何
+<lb n="T03n0156_0145a07"/>物？’太子言：‘大王！<g rend="specialfont">𨵁</g>浮<g>提</g>一<g>切衆</g><supplied reason="lost">生為衣財飲食故，受无窮之苦。今欲従王</supplied>乞左耳
+<lb n="T03n0156_0145a09"/>中如意摩尼<supplied reason="lost">寳珠。’龍王言：‘</supplied><g>受</g>我<g rend="specialfont">𢕄</g><g>供</g>一<g>七</g>
+<lb n="T03n0156_0145a10"/>日，當以奉給。’
+<lb n="T03n0156_0145a11"/><g>尒</g>時，<g>善友</g>太子受<g>龍</g>王<supplied reason="lost">請。過七日巳，得摩</supplied>
+<lb n="14"/>
+<lb n="T03n0156_0145a12"/><g>尼寳珠</g>，<g>還</g><g rend="specialfont">𨵁</g>浮<g>提</g>，時大<g>海龍</g>王使諸<g>龍</g>神<g>飛</g>
+<lb n="T03n0156_0145a13"/>空送之。<g rend="specialfont">𠊚</g>到<g>此</g>岸，見<g>弟悪友</g>，問言：‘汝<g>徒</g>
+<lb n="T03n0156_0145a14"/><g>黨</g>伴侣<g>今</g>何<g rend="specialfont">𠩄</g>在？’<g>荅</g>言：‘<g>善友</g>！<g>舩</g>舫沉<g>沒</g>，一
+<lb n="T03n0156_0145a15"/><g>切</g>死<supplied reason="lost">盡，唯弟一身牽持死尸，而得全濟一身，財</supplied>賄一切巳盡。’<g>善友荅</g>言：<supplied reason="lost">‘天下大寳，莫先己</supplied>身。’<g>弟</g>言：‘不<g>尒</g>，人<g>願</g><g rend="specialfont">𠖐</g>死，不<g>貧</g>而生。何
+<lb n="T03n0156_0145a18"/><g>以</g>故知然？<g>弟曽</g>至<supplied reason="lost">塚閒，聞諸死鬼</supplied>
+<lb n="15"/>作如是語。’<g>善友</g>太子其性真<g>直</g>，以實語<g>弟</g>：‘汝雖
+<lb n="T03n0156_0145a20"/>失<g>寳</g>，<g>亦</g>是閑<g>耳</g>。吾<g>今巳</g><g rend="specialfont">𠊚</g><g>龍</g>王如意摩<g>尼寳</g>
+<lb n="T03n0156_0145a21"/>珠。’<g>弟</g>言：‘<g>今</g>在何<g rend="specialfont">𠁅</g>？’<g>善友荅</g>言：‘<g>今</g>在<g>髻</g>中。’<supplied reason="lost">弟聞是語，心生嫉妬，憂恚懊𢙉，作是𢗁</supplied>言：父
+<lb n="T03n0156_0145a23"/><g>母</g>而常<g>徧</g>心愛<g rend="specialfont">𢗁</g>，<supplied reason="lost">今復加得摩尼寳</supplied>珠，我身
+<lb n="T03n0156_0145a24"/><g>今</g>者，父<g>母悪</g>賤，<g>甚扵瓦</g>礫。作是<g rend="specialfont">𢗁</g><g>巳</g>，白<g>善</g><supplied reason="lost">友言：‘快哉！甚善！</supplied>
+<lb n="16"/><g>得此寳珠</g>。<g>今此嶮</g>路，<g>冝</g>加
+<lb n="T03n0156_0145a26"/><g>守護</g>。’
+<lb n="T03n0156_0145a27"/><g>尒</g>時，<g>善友</g><g>即解寳珠與弟悪友</g>，而<g rend="specialfont">𧪖</g><g rend="specialfont">𠡠</g>言：
+<lb n="T03n0156_0145a28"/>‘汝<g rend="specialfont">𠰥</g><g>疲乏眠卧</g>，我當守<g>護</g>；我<g rend="specialfont">𠰥</g><g>眠卧</g>，汝應守
+<lb n="T03n0156_0145a29"/><g>護</g>。’<g>尒</g>時，<g>悪友</g><supplied reason="lost">次應守寳珠，其兄眠卧，即起，求二乾竹刾，刾兄兩目，</supplied>奪珠而去。
+<lb n="T03n0156_0145b02"/><g>尒</g>時，<g>善</g><supplied reason="lost">友即喚其弟悪友：‘此</supplied>有賊<g>刾</g>我兩目，
+<lb n="T03n0156_0145b03"/><g>持寳</g>珠去！’而<g>悪友</g>不應，<g>兄</g>便懊<g>惚</g>“惚”，《大正藏》本作“惱”字。“惚”音爲“nao”時，與“惱”字相通。110號窟石刻本中能够清晰辨認的“惚”字共計2處。本文於此處標注，後不贅述。：<supplied reason="lost">‘我弟悪友似為</supplied>
+<lb n="17"/>賊<g rend="specialfont">𠩄</g><g>煞</g>。’如是<g>髙</g>唱，<g>聲</g>動神<g>祇</g>，<g rend="specialfont">𦀇</g>久
+<lb n="T03n0156_0145b05"/>不應。<g>尒</g>時，<g>樹</g>神<g>即</g><g rend="specialfont">𤼲</g><g>聲</g>言：‘汝<g>弟悪友</g>是汝<g>悪賊</g>
+<lb n="T03n0156_0145b06"/>，<g>刾</g>汝<g>兩</g>目，<g>持寳</g>珠去。汝<g>今喚</g><g>悪友</g>何<g>為</g>？’
+<lb n="T03n0156_0145b07"/><g>善</g>友太子聞<supplied reason="lost">是語巳，悵然飲氣，憂恚苦𢙉。尒時，悪友齎持</supplied><g>寳</g>珠歸<g>還夲</g>國，<g>與</g><supplied reason="lost">父母相見，白言：‘父母！我</supplied>身<g>福德</g>，而<g rend="specialfont">𠊚</g>全<g>濟</g>。<g>善友</g>太子
+<lb n="T03n0156_0145b10"/><g>與</g>諸<g>徒</g>伴<g>薄福</g>德<supplied reason="lost">故，沒水死盡。’</supplied>
+<lb n="18"/>父<g>母聞</g>是語<g>巳</g>，舉<g>聲</g>大<g rend="specialfont">𡘈</g>，悶<g rend="specialfont">絶</g><g>躃</g>地，以<g>泠</g>水<g>灑</g>面，良久乃
+<lb n="T03n0156_0145b12"/><g>蘓</g>。父<g>母</g>語<g>悪友</g>言：‘汝云何乃<g>能</g>持是面<g>来</g>？’
+<lb n="T03n0156_0145b13"/><g>悪友聞</g>是語<g>巳</g>，心生懊<g>惚</g>，<g>即</g>以寳<supplied reason="lost">珠埋著圡中。尒時，善友太子被刾兩目，乾竹</supplied><g>刾</g>著，<g>无</g>人<g>為</g>
+<lb n="T03n0156_0145b16"/>拔，徘<supplied reason="lost">徊宛轉，靡知𠩄趣，當時</supplied><g>苦惱</g>，大患飢
+<lb n="T03n0156_0145b17"/><g>渇</g>，求<g>生</g>不<g rend="specialfont">𠊚</g>，求死不<g>淂</g>，漸漸前行，<supplied reason="lost">到利師 䟦王國。利</supplied>
+<lb n="19"/><g>師</g><g rend="specialfont">䟦</g>王有女，先許<g>與</g>波<g>羅捺</g>王<g>善</g>太子。利<g>師</g><g rend="specialfont">䟦</g>王有一人名牧<g>㽞</g><g rend="specialfont">𠄘</g>，<g>為</g>利<g>師</g>
+<lb n="T03n0156_0145b20"/><g rend="specialfont">䟦</g>王放五百牛，<g>随</g>逐水<g>草</g>。
+<lb n="T03n0156_0145b21"/><g>尒</g>時，<g>善友</g>太子<g>㘴</g>在道中。<g>尒</g><supplied reason="lost">時，牛群垂逼踐踏，中有牛王，即以四足騎</supplied>太子上，令諸牛<supplied reason="lost">群</supplied>皆<supplied reason="lost">悉過盡，然後移足，右</supplied><g rend="specialfont">𢭀</g>婉<g>轉</g>，反<g>顧逥</g>頭，
+<lb n="T03n0156_0145b24"/><g>吐</g>舌<g>舐</g>太子<g>兩</g>目，<g rend="specialfont">𢬌</g>出竹<g>刾</g>。
+<lb n="T03n0156_0145b25"/><g>尒</g><supplied reason="lost">時，牧牛人尋後</supplied>
+<lb n="20"/><g rend="specialfont">𠊚</g><g>見</g>，問言：‘汝是何人？’<g>善</g>
+<lb n="T03n0156_0145b26"/><g>友即</g>自<g rend="specialfont">𢗁</g>言：‘我<g>今</g>不應自陳<g>夲</g>末，炳<g>說</g>上<g>事</g>，
+<lb n="T03n0156_0145b27"/><g>脫令</g>我<g>弟</g><g rend="specialfont">𠊚</g>大<g>苦</g><g rend="specialfont">𢙉</g>。’<g>荅</g>言：‘我是盲乞<g>兒耳</g>。’
+<lb n="T03n0156_0145b28"/>時放牛人遍<g>體觀</g><supplied reason="lost">望，人相有異，語言：‘我家在近，當供養汝。’時牧牛</supplied>人<g>即将善友</g>還<supplied reason="lost">歸其家，與種種飲食，誡</supplied><g rend="specialfont">𠡠</g>家中男女大小：‘汝
+<lb n="T03n0156_0145c02"/><g>䒭供</g>侍<g>此</g>人，如我不<g>異</g>。’如是經<supplied reason="lost">一月餘日，其家</supplied>
+<lb n="21"/><g>厭患</g>，而作是言：‘家計不<g>豊</g>，云何<g>能</g>常
+<lb n="T03n0156_0145c04"/><g>供</g>是盲人？’<g>善友聞</g>是語<g>巳</g>，心意悵<g>然</g>。<g>過</g>是
+<lb n="T03n0156_0145c05"/><g>夜巳</g>，至<g>眀</g>日<g rend="specialfont">𣅂</g>，白主人言：‘我<g>今</g>欲去。’主人
+<lb n="T03n0156_0145c06"/><g>報</g>言：‘有何<supplied reason="lost">不適，</supplied>而欲<supplied reason="lost">捨我去？’善友荅言：‘客主之義，勢</supplied>不<g rend="specialfont">𠊚</g>久。’<g>善友</g><supplied reason="lost">言：‘汝</supplied><g rend="specialfont">𠰥</g><supplied reason="lost">愛𢗁我者，為我作一鳴</supplied><g>筝</g>，送我著多人<g>民處</g>，大城<g>聚落</g>。’
+<lb n="T03n0156_0145c09"/><g>尒</g>時，主人<g>即</g><supplied reason="lost">随意供給，送到</supplied>
+<lb n="22"/>利<g>師</g><g rend="specialfont">䟦</g>城多人
+<lb n="T03n0156_0145c10"/><g>衆</g><g rend="specialfont">𠁅</g>，<g>安隠還歸</g>。<g>善友善</g>巧<g>彈筝</g>，其音和雅，
+<lb n="T03n0156_0145c11"/><g>悅</g>可<g>衆</g>心，一<g>切</g>大<g>衆</g><g rend="specialfont">𣅜</g><g>共供</g>給飲食，乃至
+<lb n="T03n0156_0145c12"/><g>充</g>足<supplied reason="lost">。</supplied>利<supplied reason="lost">師</supplied><g>跋</g>王道上五百乞<g>兒</g>，<g rend="specialfont">𣅜</g>得飽滿。時
+<lb n="T03n0156_0145c13"/>國<supplied reason="lost">王有一果園，其園茂盛，常患</supplied>鳥雀。時<g>守</g><supplied reason="lost">園監</supplied>語<supplied reason="lost">善友言：‘為我防護鳥</supplied>雀，我當好相
+<lb n="T03n0156_0145c15"/><g>供</g>給。’<g>善友荅</g>言：‘我<g>无兩</g>目，云何能<supplied reason="lost">為汝驅馳鳥雀</supplied>
+<lb n="23"/>也“也”，《大正藏》本作“耶”字。此二字於此處含義相通，均爲語氣助詞，表“疑問”。110號窟石刻本中能够清晰辨認的“也”字共計5處。本文於此處標注，後不贅述。？’守<g>園</g>監言：‘我有方便。我以<g rend="specialfont">𦃰</g><g>結</g>諸
+<lb n="T03n0156_0145c17"/>樹頭，<g>安</g>施銅鈴，汝<g>㘴樹</g>下，<g>聞</g>鳥雀<g>聲牽</g>挽
+<lb n="T03n0156_0145c18"/><g rend="specialfont">𦃰</g>頭。’善<g>友荅</g>言：‘如是我能。’<g>将</g>至樹下，<g>安隠</g>
+<lb n="T03n0156_0145c19"/>住<g>巳</g>，即捨而去。<g>善友</g>防<supplied reason="lost">護鳥雀，兼復彈筝，以自娛樂。</supplied>時利<g>師</g><supplied reason="lost">跋</supplied>王女<g>将</g><supplied reason="lost">諸侍從入園觀看，見</supplied><g>此</g>盲人，<g>即</g>往其<g rend="specialfont">𠩄</g>，問言：‘汝是何人？’
+<lb n="T03n0156_0145c22"/><g>荅</g>言：‘盲乞人<supplied reason="lost">耳。’王女見巳，心生</supplied>
+<lb n="24"/><g>愛</g><g rend="specialfont">𢗁</g>，不<g>能</g>
+<lb n="T03n0156_0145c23"/><g>捨離</g>。王<g rend="specialfont">𣸪</g>遣使<g>往喚</g>其女，女言：‘不去，<g>為</g>我
+<lb n="T03n0156_0145c24"/>送食。’<g>共此</g>盲人飲食訖竟，白大王言：‘王<g>今</g>
+<lb n="T03n0156_0145c25"/>持我<g>與此</g>盲人，甚適我<g>願</g>。’王言：‘汝<g>鬼</g>魅<supplied reason="lost">𠩄</supplied>
+<lb n="T03n0156_0145c26"/>著，<supplied reason="lost">顛</supplied>狂<supplied reason="lost">心</supplied><supplied reason="lost">亂！云何共是盲人共居？汝不知耶？父母</supplied>先以<supplied reason="lost">汝</supplied>許<g>與</g>波<g>羅</g><supplied reason="lost">捺王善友太子，善友</supplied>
+<lb n="T03n0156_0145c28"/>今者入<g>海</g>未<g>還</g>，汝<g>今</g>云何<g>為</g>乞人作婦？’女言：
+<lb n="T03n0156_0145c29"/>‘雖<supplied reason="lost">尒，</supplied>乃至<g>捨</g>命，<supplied reason="lost">終不</supplied>
+<lb n="25"/><g>捨離</g>。’王聞是語，不<g>能拒</g>
+<lb n="T03n0156_0146a01"/><g rend="specialfont">𨒫</g>，即遣使者<g>将</g>盲人<g>来</g>，<g>閇著静</g>室。
+<lb n="T03n0156_0146a02"/><g>尒</g>時，王女<g>往</g>盲人<g rend="specialfont">𠩄</g>，語言：‘知不？我<g>今</g>欲<g>共</g>汝
+<lb n="T03n0156_0146a03"/>作<supplied reason="lost">夫</supplied>婦。’善<g>友報</g>言：<supplied reason="lost">‘汝</supplied>是誰家<supplied reason="lost">女？欲</supplied><g>為</g><supplied reason="lost">我</supplied>
+<lb n="T03n0156_0146a04"/>婦？’<supplied reason="lost">荅言：‘我是利師䟦王女。’善友報言：‘汝是王女，</supplied>我是乞人，<supplied reason="lost">云何能相恭敬？’婦言：‘</supplied>我
+<lb n="T03n0156_0146a06"/>當盡心供奉<g>扵</g>汝，不<g rend="specialfont">𨒫</g>汝意。’如是<g rend="specialfont">𦀇</g>九十
+<lb n="T03n0156_0146a07"/>日，其婦小事出行，<supplied reason="lost">不</supplied>
+<lb n="26"/>白其夫，良久乃<g>還</g>。<g>善</g>
+<lb n="T03n0156_0146a08"/><g>友</g><g rend="specialfont">嘖</g><g>數</g>：‘汝<g rend="specialfont">𥝠</g>出<g>外</g>，而不白我，何<g rend="specialfont">𠁅</g>行<g>還</g>？’婦
+<lb n="T03n0156_0146a09"/>言：‘我不<g rend="specialfont">𥝠</g>行。’<g>聟</g>言：‘<g rend="specialfont">𥝠</g><g>與</g>不<g rend="specialfont">𥝠</g>，誰當知汝？’
+<lb n="T03n0156_0146a10"/>其婦懊<g rend="specialfont">𢙉</g>，<supplied reason="lost">啼</supplied><g>涙滿</g>目，<g>即</g>自<supplied reason="lost">呪誓：</supplied>‘<g rend="specialfont">𠰥</g>我<g rend="specialfont">𥝠</g>行，
+<lb n="T03n0156_0146a11"/><supplied reason="lost">令汝兩目始終不差；若不尒者，使汝一目</supplied>平<g rend="specialfont">𣸪</g>如<supplied reason="lost">故。</supplied>’作是願<supplied reason="lost">巳，其夫一眼𥇒 𥌎</supplied>
+<lb n="T03n0156_0146a13"/>動，平<g rend="specialfont">𣸪</g>如<supplied reason="lost">故，</supplied>精<g>光</g>晃晃，<g>喻</g>如星<g rend="specialfont">𣴑</g>，視<g>瞻</g>清
+<lb n="T03n0156_0146a14"/><g>徹</g>，<g rend="specialfont">𠊚</g>見其婦。婦 
+<lb n="27"/>言：‘何如？汝信我不？’<g>善友含</g>
+<lb n="T03n0156_0146a15"/><g>咲</g>。婦言：‘汝不<g>識㤙</g>養，我是大<g>國</g>王女，汝是
+<lb n="T03n0156_0146a16"/>小人，而我<g>盡</g>心<g>供</g><g>事扵</g>汝，而不體<supplied reason="lost">信。’聟</supplied>言：
+<lb n="T03n0156_0146a17"/>‘汝識我不？’<g>荅</g>言：‘我<supplied reason="lost">識，</supplied>汝是乞人。’<supplied reason="lost">聟言：‘非也，我是波羅捺王善友太子。’婦</supplied>言：‘汝大愚
+<lb n="T03n0156_0146a19"/>癡人，<supplied reason="lost">云何乃發是言？波</supplied>羅<g>捺</g>王<g>善友</g>太子，
+<lb n="T03n0156_0146a20"/>入<g>海</g>未<g>還</g>，汝<g>今</g>云何言是其人？<g>此</g>妄語耳，
+<lb n="T03n0156_0146a21"/>吾<supplied reason="lost">不</supplied>
+<lb n="28"/>信也。’<g>善友</g>言：‘我<g>從</g>生<g>来</g>未<g>曽</g>妄語。’婦
+<lb n="T03n0156_0146a22"/>言：‘<g>虛</g>之<g>與</g>實，誰當信之？’<g>聟</g>言：‘我<g rend="specialfont">𠰥</g>妄語，欺
+<lb n="T03n0156_0146a23"/>誑汝者，使我一目永不<g>得</g>愈；<g rend="specialfont">𠰥</g>實語者，使
+<lb n="T03n0156_0146a24"/>我一<supplied reason="lost">目</supplied>平復如故，令汝<g rend="specialfont">𠊚</g><supplied reason="lost">見。’作是𢗁</supplied>巳，<supplied reason="lost">即</supplied>
+<lb n="T03n0156_0146a25"/>如<g rend="specialfont">𠩄</g><supplied reason="lost">誓，睛光耀動，如夲不異。善</supplied>友太<supplied reason="lost">子兩目平復，面首端</supplied><g>政</g>，人相具<g>足</g>，妙色<g>超</g><g rend="specialfont">絶</g>，世<g>无</g>有
+<lb n="T03n0156_0146a27"/>比。其婦見<g>巳</g>，心生<g>歡喜</g>，如蒙賢 
+<lb n="29"/>聖，遍<g rend="specialfont">軆</g><g>瞻</g>
+<lb n="T03n0156_0146a28"/>視，目不<g>蹔捨</g>。<g>即</g>入宮中，白父王言：‘<g>今</g>我夫者，
+<lb n="T03n0156_0146a29"/><g>即</g>是<g>善友</g>太子。’王言：‘<g>癡</g>人<g>顛</g>狂，<g>鬼魅</g><g rend="specialfont">𠩄</g><g>著</g>，
+<lb n="T03n0156_0146b01"/>而作是言。善<g>友</g>太子入海未還，汝<g>今</g>云何<supplied reason="lost">名</supplied>
+<lb n="T03n0156_0146b02"/>是乞人<g>為</g><supplied reason="lost">太子也？’女言：‘不也，𠰥不信者，可一視之。’王即往看，</supplied>見<supplied reason="lost">巳，便識是善友太子，</supplied>
+<lb n="T03n0156_0146b04"/>即<g>懷</g><g rend="specialfont">𢙢</g>怖，而作是言：‘波羅<g>捺</g>王<g rend="specialfont">𠰥</g><g>聞此事</g>，<g>嫌</g>
+<lb n="T03n0156_0146b05"/>我不<g>少</g>。’即前懺<supplied reason="lost">謝：</supplied>
+<lb n="30"/>‘<g>善友</g>太子！我<g>實</g>不知！’太
+<lb n="T03n0156_0146b06"/>子言：‘<g>无苦</g>，<g>為</g>我餉<g>致</g>，給<g>與此</g>牧牛人！’利<g>師</g><g rend="specialfont">䟦</g>
+<lb n="T03n0156_0146b07"/>王<g>即</g>以金銀、<g>珎寳</g>、衣<g>被</g>、飲食，并<g>與</g><g rend="specialfont">𠩄</g>放五百
+<lb n="T03n0156_0146b08"/>頭牛。其人<g>歡喜</g>，稱<supplied reason="lost">善无</supplied>量：‘善<g>友</g>太子！而<supplied reason="lost">我未有幾許</supplied><g>㤙分</g>，<supplied reason="lost">而能報我如是財賄！’時放牛</supplied>人<supplied reason="lost">扵大衆中高聲唱言：</supplied>‘夫陰施陽<g>報</g>，布施之<g>事</g>，
+<lb n="T03n0156_0146b11"/>果<g>報</g>弘<g>廣</g>。’<g>尒</g>時，<g>无</g>量大<g>衆</g>心生<g>歡</g><supplied reason="lost">喜，</supplied>
+<lb n="31"/><g rend="specialfont">𣅜</g><g rend="specialfont">𤼲</g>施
+<lb n="T03n0156_0146b12"/>心，<g>賑</g>濟一<g>切</g>，求<g>佛為夲</g>，<g>虛</g>空神天<g>讚嘆</g>其
+<lb n="T03n0156_0146b13"/>人，遂成其人言：‘如是！如是！’
+<lb n="T03n0156_0146b14"/><g>尒</g>時，<g>善友</g>太子未入大<g>海</g>，在宮<g>殿</g>時，養一白
+<lb n="T03n0156_0146b15"/><g>鴈</g>，衣<g>被</g>、飲食，<supplied reason="lost">行住、㘴</supplied><g>卧</g>而常<g>共</g>俱。<supplied reason="lost">尒時，夫人</supplied>
+<lb n="T03n0156_0146b16"/>往<supplied reason="lost">到</supplied>其<g rend="specialfont">𠩄</g>，<supplied reason="lost">報其鴈言：‘太子在時，常共</supplied>汝<supplied reason="lost">俱。今入大海未還，生</supplied>死未<g>分</g>，而我<supplied reason="lost">不能得知</supplied><g>㝎實</g>。
+<lb n="T03n0156_0146b18"/>汝<g>今</g>云何不感<g rend="specialfont">𢗁</g>太子？’<g>鴈聞</g>是<supplied reason="lost">語，</supplied>
+<lb n="32"/>悲<g>鳴</g>婉<g>轉</g>，
+<lb n="T03n0156_0146b19"/> 啼<g>涙滿</g>目，<g>報</g>言：‘大夫人！欲使求<g>覓</g>太子
+<lb n="T03n0156_0146b20"/>者，不<g>敢違</g>命。’<g>尒</g>時，夫人手自作書，<g>繫</g>其<g>鴈</g><g rend="specialfont">𩒤</g>。
+<lb n="T03n0156_0146b21"/>其<g>鴈</g>音響，問太子大<g>海</g><g rend="specialfont">𠩄</g>在，身<supplied reason="lost">昇</supplied>虛<supplied reason="lost">空，</supplied>飛翔婉轉而<supplied reason="lost">去。夫人</supplied>見巳，心<supplied reason="lost">生</supplied>恃<supplied reason="lost">賴：‘今者此鴈，其必定得我子死活定實消息。’飛至大海，經過周遍，求覓不</supplied>見，次<g>苐往</g>到利<g>師跋國</g>，<g>遙</g>見<g>善</g>太<supplied reason="lost">子</supplied>
+<lb n="33"/>在宮<g>殿</g>前，其<g>鴈斂</g>身，<g>擁</g>翅<g>往趣</g>。到<g>巳</g>，
+<lb n="T03n0156_0146b26"/>悲鳴<g>歡喜</g>。太子<g>即取母</g>書，頭頂<g>礼敬</g>，<g rend="specialfont">𤼲</g><g>封披</g>
+<lb n="T03n0156_0146b27"/>讀，<g>即</g>知父<g>母</g>晝<g>夜</g>悲<g>哭</g>，追<g rend="specialfont">𢗁</g>太子，<g>兩</g>目失<g>眀</g>。
+<lb n="T03n0156_0146b28"/><g>尒</g><supplied reason="lost">時，</supplied>太子<g>即</g>作手書，具以<supplied reason="lost">上事向父母</supplied>說，<supplied reason="lost">復</supplied>
+<lb n="T03n0156_0146b29"/>以<supplied reason="lost">書繫</supplied>其<supplied reason="lost">鴈頸。其鴈歡喜，還</supplied>波<supplied reason="lost">羅捺。父母得太子書，歡喜踊躍，稱善无</supplied>量，具知太子
+<lb n="T03n0156_0146c02"/><g>為弟悪友</g>之<g rend="specialfont">𠩄</g><g>危</g><g rend="specialfont">𡧱</g>，奪<supplied reason="lost">取</supplied>
+<lb n="34"/><g>寳</g>珠，<g>苦</g><g rend="specialfont">𢙉</g><g>无</g>量。
+<lb n="T03n0156_0146c03"/>父<g>母尋</g>時<g>杻</g><g>械悪友</g>手脚，<g>枷</g>鏁<g rend="specialfont">𩒤</g><g>項</g>，<g>閇着</g>窂
+<lb n="T03n0156_0146c04"/>獄，遣使<g>往</g>告利<g>師</g><g rend="specialfont">䟦</g>王：‘汝<g>今</g>云何<g>擁遮</g>太
+<lb n="T03n0156_0146c05"/>子，令我憂<g>苦</g>？’利<g>師</g><g rend="specialfont">䟦</g>王聞<supplied reason="lost">是語巳，</supplied>心生<supplied reason="lost">恐</supplied>
+<lb n="T03n0156_0146c06"/>怖，<g>即</g>嚴服<supplied reason="lost">太子，送</supplied>著<g>界</g><supplied reason="lost">上。太子遣使往白利師䟦王：‘善友從</supplied>大海<supplied reason="lost">歸。’尒時，利師跋王作倡伎樂，前後導從，掃</supplied><g>灑燒</g>香，<g>懸繒</g><g rend="specialfont">𢟷</g><g>盖</g>，<g>搥</g>
+<lb n="T03n0156_0146c09"/>鍾鳴<g>皷</g>，<g>逺</g>迎<supplied reason="lost">太</supplied>
+<lb n="35"/>子<g>還</g>至<g>宮</g>中，以女<g>娉</g>之，遣送
+<lb n="T03n0156_0146c10"/><g>往詣</g>，<g>波</g>羅<g>捺</g><g>國</g>。父<g>母聞</g>太子<g>歸</g>，<g>歡喜无</g>量，<g>乗</g>
+<lb n="T03n0156_0146c11"/>大名<g rend="specialfont">𠌵</g>，作倡<g>伎樂</g>，掃<g>灑燒</g>香，懸<g>繒</g><g rend="specialfont">𢟷</g><g>盖</g>，<g>逺</g>迎
+<lb n="T03n0156_0146c12"/>太子。國上<supplied reason="lost">人民、男夫、</supplied>女<supplied reason="lost">婦</supplied>聞太<supplied reason="lost">子</supplied>入<supplied reason="lost">于</supplied>大<supplied reason="lost">海，安</supplied><g>隠</g><supplied reason="lost">還歸，</supplied>歡<supplied reason="lost">喜无量，亦皆出迎。善友</supplied>太<supplied reason="lost">子前為父母頭面礼足。王與夫人目瞑，不見太子形</supplied>容，以手捫<g>摸</g>：‘汝是我子<g>善友</g>非也？父<supplied reason="lost">母</supplied>
+<lb n="36"/><g rend="specialfont">𢗁</g>汝，憂<g>苦</g>如是。’太子問<g>訙</g>父<g>母起居</g>訖竟，
+<lb n="T03n0156_0146c17"/><g>舉</g>手<g>髙聲</g><g>報</g>謝諸小<g>國</g>王及諸<g>羣</g>臣、<g>國圡</g>人
+<lb n="T03n0156_0146c18"/><g>民</g>、一<g>切</g>大<g>衆</g>，而作是言：‘<g>苦</g>屈大<g>衆，從</g>是還歸。’
+<lb n="T03n0156_0146c19"/>善<supplied reason="lost">友</supplied>太<supplied reason="lost">子</supplied>白<supplied reason="lost">父王</supplied>言：<supplied reason="lost">‘我</supplied>弟<supplied reason="lost">悪友</supplied><g>今</g><supplied reason="lost">在何</supplied>處？’<supplied reason="lost">王言：‘汝不湏</supplied>問<supplied reason="lost">訊，如是悪人今在窂獄，不可放也！’善友太子言：‘願放悪友，得</supplied>與相見。’如是
+<lb n="T03n0156_0146c22"/>言至三，王不忍<g>挋</g>，便<g rend="specialfont">𨳩</g>獄<supplied reason="lost">門。</supplied>
+<lb n="37"/>呼来
+<lb n="T03n0156_0146c23"/><g>尒</g>時，<g>悪友</g>手脚<g>杻械</g>，<g rend="specialfont">𩒤</g>項<g>枷</g>鏁，<g>往</g>見<g>善友</g>。兄
+<lb n="T03n0156_0146c24"/>見如是，上白父<g>母</g>：‘<g>為弟脫扵枷</g>鏁。’<g>脫枷</g>鏁<g>巳</g>，
+<lb n="T03n0156_0146c25"/>即前抱持，<g>善</g>言誘<g>喻</g>，軟語問<g>訙</g>：<supplied reason="lost">‘汝極勞</supplied>苦<supplied reason="lost">耶？汝</supplied>持我<g>寳</g><supplied reason="lost">珠今在何處？’如是至三，而方報言：‘在彼圡中。’善友</supplied>太<supplied reason="lost">子還得寳珠，往父母前跪燒妙香，</supplied>即呪<g>誓</g>言：‘<g>此</g>珠<g>寳</g>是如意<g>寳</g>者，
+<lb n="T03n0156_0146c29"/>令我
+<lb n="38"/>父母兩目<g>眀浄</g>如故。’作是<g>願巳</g>，<g>尋</g>時平
+<lb n="T03n0156_0147a01"/><g>復</g>。父<g>母</g>得見其子，<g>歡喜</g>踊<g>躍</g>，<g>慶</g>幸<g>无</g>量。
+<lb n="T03n0156_0147a02"/><g>尒</g>時，善<g>友</g>太子<g>扵</g>月十五日朝，<g>浄</g>自澡浴，著
+<lb n="T03n0156_0147a03"/>鮮<supplied reason="lost">浄衣，燒妙</supplied>寳香，<g>扵</g>高樓<supplied reason="lost">觀上，手捉</supplied>香<supplied reason="lost">爐， 頭面頂礼摩尼寳珠，立誓願</supplied>言：‘我<g>為</g><g rend="specialfont">𨵁</g><supplied reason="lost">浮提一切衆生故，忍太辛苦，求是寳</supplied>珠。’<g>尒</g>時，東
+<lb n="T03n0156_0147a06"/>方有大風<g>起</g>，吹去雲霧，
+<lb n="39"/><g>虛</g>空之中皎然<g>眀浄</g>，
+<lb n="T03n0156_0147a07"/>并<g rend="specialfont">𨵁</g>浮<g>提</g><g rend="specialfont">𠩄</g>有<g rend="specialfont">𡐢</g><g>穢</g>、大小便利、<g>灰圡草莾</g>，<g>涼</g>
+<lb n="T03n0156_0147a08"/>風動<g>巳</g>，<g rend="specialfont">𣅜</g>令清<g>浄</g>。以珠威<g>徳</g>，<g>扵</g><g rend="specialfont">𨵁</g>浮提遍雨
+<lb n="T03n0156_0147a09"/>成<g>熟</g>自<g>然</g>粳米，香<supplied reason="lost">甘</supplied>軟<supplied reason="lost">細，</supplied>色<supplied reason="lost">味</supplied>具<g>足</g>，溝渠<supplied reason="lost">盈滿，積至于膝；次</supplied>雨<supplied reason="lost">名衣上服、珠環釵釧；</supplied>次雨
+<lb n="T03n0156_0147a11"/>金<supplied reason="lost">銀七寳、衆妙伎樂。舉要言之，一切衆生𠩄</supplied>
+<lb n="T03n0156_0147a12"/><g>湏</g>樂具，<g rend="specialfont">𣅜</g><g rend="specialfont">𢘻</g><g>充足</g>。菩<g>薩脩</g>大慈悲，<supplied reason="lost">行</supplied>
+<lb n="40"/><g rend="specialfont">𣞀</g>波羅
+<lb n="T03n0156_0147a13"/><g>蜜</g>，給<g>足衆</g>生一<g>切樂</g>具，其<g>事</g>如是。”
+<lb n="T03n0156_0147a14"/><g>佛</g>告阿<g>難</g>：“<g>尒</g>時<g>波</g>羅<g>捺</g>大王者，<g>今</g>見 我父<g>閲</g>
+<lb n="T03n0156_0147a15"/> 頭<g rend="specialfont">𣞀</g>是；<g>尒</g>時<g>母</g>者，<g>今</g>現我<g>母</g>摩<supplied reason="lost">耶</supplied>夫人<supplied reason="lost">是</supplied>；
+<lb n="T03n0156_0147a16"/><g>尒</g><supplied reason="lost">時</supplied><g>悪</g><supplied reason="lost">友</supplied>太子者，今<supplied reason="lost">提婆逹多是；尒</supplied>時善<supplied reason="lost">友</supplied>太<supplied reason="lost">子者，今我身是。阿</supplied><g>難</g>！<supplied reason="lost">提婆逹多過去世時常懷悪心，毀害扵</supplied>我，而我以忍<g>辱</g>力，常
+<lb n="T03n0156_0147a19"/><g rend="specialfont">𢗁</g>施<g>㤙</g>，因乃<g>淂</g><supplied reason="lost">濟，</supplied>
+<lb n="41"/>况<g>今</g>成<g>佛</g>。”<g>佛說此</g>法時，
+<lb n="T03n0156_0147a20"/><g>无</g>量百千人<g>得湏陁</g>洹果乃至阿羅<g>漢</g>果，<g>復</g>
+<lb n="T03n0156_0147a21"/>有<g>无</g>量百千人<g rend="specialfont">𣅜</g><g rend="specialfont">𤼲</g>阿<g>耨</g>多<g>羅</g>三<g rend="specialfont">𦴭</g>三菩提
+<lb n="T03n0156_0147a22"/>心，乃至<supplied reason="lost">无</supplied>量百<supplied reason="lost">千</supplied><g>衆</g>生<g rend="specialfont">𣅜</g><g rend="specialfont">𤼲</g><g>聲</g>聞、辟<supplied reason="lost">支佛心。阿</supplied><g>難</g><supplied reason="lost">白</supplied><g>佛</g>言：<supplied reason="lost">“當何名此經？云何奉持？”佛</supplied>
+<lb n="T03n0156_0147a24"/>言：<supplied reason="lost">“此經名‘佛報㤙方便給足一切衆生’。”衆會聞經歡</supplied><g>喜</g>，作<g>礼</g>而去。
+<lb n="T03n0156_0147a26"/><g>復</g>次，<g>提</g>婆<g>逹</g><supplied reason="lost">多，</supplied>
+<lb n="42"/>雖<g>復随</g>佛出<g>家</g>，嫉<g>姤</g>情<g>深</g>，<g>頑</g>“規”的异體字，石刻字形極似“頑”。參見《中國佛教石經·四川省第四卷》第143頁圖版，59號窟e壁9D區第74行第95字“規”字亦作此寫法。
+<lb n="T03n0156_0147a27"/><g>望</g>利<g>養</g>，<g>雖</g><g rend="specialfont">𣸪</g><g>能</g>多讀誦六<g>万</g>香<g rend="specialfont">𠌵</g><g rend="specialfont">𦀇</g>，而不
+<lb n="T03n0156_0147a28"/><g>能</g>勉阿<g rend="specialfont">𦤓</g>獄罪。<g>是</g>人與阿闍世王<g>共為</g>
+<lb n="T03n0156_0147b01"/>親<g>善</g>，心<supplied reason="lost">相</supplied>愛<g rend="specialfont">𢗁</g>，信用其言。時<g>提</g>婆逹<supplied reason="lost">多報</supplied>阿
+<lb n="T03n0156_0147b02"/>闍<supplied reason="lost">世</supplied>王言：“汝<supplied reason="lost">可</supplied>作<supplied reason="lost">新王，我亦欲</supplied>作<supplied reason="lost">新</supplied>佛。”<supplied reason="lost">阿</supplied>闍<supplied reason="lost">世報言：“此事不然，父王存在。”提婆逹多言：“汝</supplied>
+<lb n="T03n0156_0147b04"/>應<g>除</g>之，我<g>亦</g>欲<g>㓕佛</g>，然<g>後</g>新 
+<lb n="43"/>王、新<g>佛</g>教化<g>衆</g>
+<lb n="T03n0156_0147b05"/>生，不<g>亦快</g>乎？”時阿闍世即<g>随</g>其言，<g>断</g>父王命，
+<lb n="T03n0156_0147b06"/>王<g>波</g>羅<g>捺</g><g>國</g>。提婆逹多<g>報</g>阿闍世王言：“我欲
+<lb n="T03n0156_0147b07"/><g>毀</g><g rend="specialfont">𡧱</g>如<g>来</g>。”阿闍世言：“如<g>来</g><supplied reason="lost">有大神力，</supplied>豫知<g rend="specialfont">𢗁</g>，汝<g>今</g>云何<supplied reason="lost">乃能加𡧱？</supplied>如<g>来</g>兼有諸<supplied reason="lost">大</supplied>
+<lb n="T03n0156_0147b09"/>弟<supplied reason="lost">子：舍利弗、大目揵連、欽婆羅、阿㝹樓駄䒭。”提婆逹多報阿闍世言：“王今助我！”阿</supplied>闍世
+<lb n="T03n0156_0147b11"/>言：“何<g rend="specialfont">𠩄</g>作<g>為</g>？”<g>報</g>言：“大王當 
+<lb n="44"/>立制限，不<g>聴</g>施
+<lb n="T03n0156_0147b12"/>諸<g>比</g>丘<g>衣被</g>、飲食。”阿闍世王遍宣令言：“<g rend="specialfont">𠰥</g>有
+<lb n="T03n0156_0147b13"/>施諸<g>比</g>丘<g>衣</g>被、飲食者，當<g>断</g>汝手<g>足</g>。”是諸大
+<lb n="T03n0156_0147b14"/><g>弟</g>子一<g>切</g>大<g>衆</g><g>共佛</g>住耆闍<supplied reason="lost">崛</supplied>山，次<g>苐</g>乞食，
+<lb n="T03n0156_0147b15"/>了不<g>能</g>得，一<supplied reason="lost">日乃至七日。</supplied>舍利弗諸大<supplied reason="lost">弟</supplied>子<supplied reason="lost">䒭，皆以神力而往諸</supplied>方求<supplied reason="lost">衣乞食。時提婆逹多白阿闍世王言：“佛諸大弟子</supplied>䒭，<g>今</g><g rend="specialfont">𣅜</g>不
+<lb n="T03n0156_0147b18"/>在，如<g>来</g>單獨一身，<supplied reason="lost">王</supplied>
+<lb n="45"/>可遣信，<g>往</g>請如<g>来</g>。<g rend="specialfont">𠰥</g>
+<lb n="T03n0156_0147b19"/>入<g>宮</g>城，即當<g>以酒</g>飲<g>五</g>百大<g>悪黒</g><g rend="specialfont">𠌵</g>，<g>極令</g>奔
+<lb n="T03n0156_0147b20"/><g>酔</g>。<g>佛</g><g rend="specialfont">𠰥</g><g>受</g>請，<g>来</g>入城者，當放大<g>酔</g><g rend="specialfont">𠌵</g>而<g>蹹</g><g>煞</g>之。”
+<lb n="T03n0156_0147b22"/>時阿闍世王遣使<supplied reason="lost">往請如来，</supplied>佛與五<supplied reason="lost">百</supplied>阿羅
+<lb n="T03n0156_0147b23"/>漢即<supplied reason="lost">受王請，前</supplied>入<supplied reason="lost">王</supplied>舍城。<g>尒</g>時，<supplied reason="lost">阿</supplied>闍<supplied reason="lost">世王即放五百醉𠌵，奔逸搪揬，樹木摧折，牆壁崩倒，哮嚇大吼，向扵如来。時</supplied>五百阿羅<g>漢</g>
+<lb n="T03n0156_0147b26"/><g rend="specialfont">𣅜</g>大<g rend="specialfont">𢙢</g>怖，踊在<supplied reason="lost">空</supplied>
+<lb n="46"/>中，<g>俳徊</g><g>佛</g>上。<g>尒</g>時，阿
+<lb n="T03n0156_0147b27"/><g>難圍遶</g>如<g>来</g>，<g rend="specialfont">𢙢</g>怖不<g>能</g>得去。<g>尒</g>時，如<g>来</g>以慈
+<lb n="T03n0156_0147b28"/>悲力，<g>即舉</g>右手，<g>扵</g>五<g rend="specialfont">𢫾</g>頭出五<g>師</g>子，開口
+<lb n="T03n0156_0147c01"/>哮吼，五百<g>酔</g><g rend="specialfont">𠌵</g><g rend="specialfont">𢙢</g>怖躃<supplied reason="lost">地。尒時，</supplied>如<supplied reason="lost">来</supplied>大衆
+<lb n="T03n0156_0147c02"/><g>圍</g>遶，前入王宮。<supplied reason="lost">時阿</supplied>闍<supplied reason="lost">世王，</supplied><g>即</g><supplied reason="lost">出</supplied>奉迎，請<supplied reason="lost">佛</supplied>令<supplied reason="lost">㘴。佛</supplied>即<supplied reason="lost">㘴巳，求哀</supplied>懺<g>悔</g>，<supplied reason="lost">白</supplied>佛<supplied reason="lost">言：“世尊！非是我過，提婆逹多耳！”佛告大王：“我亦知之。</supplied>提婆逹多常欲<g>毀</g><g rend="specialfont">𡧱</g>，非<supplied reason="lost">適</supplied>
+<lb n="47"/><g>今</g>也，
+<lb n="T03n0156_0147c06"/><g>過</g>去世時亦常<g>欲毀</g><g rend="specialfont">𡧱</g>，我以慈悲力，乃<g>能</g>
+<lb n="T03n0156_0147c07"/><g>淂濟</g>。”
+<lb n="T03n0156_0147c08"/><g>尒</g>時，阿闍世王叉手前白<g>佛</g>言：“世<g>尊</g>！提婆逹
+<lb n="T03n0156_0147c09"/>多<g>過</g>去世時<g>毀</g><g rend="specialfont">𡧱</g>如<g>来</g>，其事<supplied reason="lost">云</supplied>何？”<g>佛</g>言：“諦聽！
+<lb n="T03n0156_0147c10"/>吾當<g>為</g>汝<g>分</g>別<supplied reason="lost">解</supplied>說。<supplied reason="lost">乃往</supplied>過<supplied reason="lost">去</supplied>不可計<supplied reason="lost">劫，有</supplied>大<supplied reason="lost">國王憘食鴈肉，使一獦師當網捕鴈。時有五百群鴈從北方来，飛空南過，中</supplied>有鴈王<g>堕</g><g>獦師</g><g>䋄</g>中。<g>尒</g>時，<supplied reason="lost">獦</supplied>
+<lb n="48"/><g>師</g>心大<g>歡</g>喜，即出<g>草菴</g>，欲<g>取</g>
+<lb n="T03n0156_0147c14"/><g>煞</g>之。時有一<g>鴈</g>悲鳴<g>吐血</g>，<g>俳徊</g>不去。<g>尒</g>時，<g>獦</g>弓欲射，不避弓矢，目不暫<g>捨</g>，即<g>皷</g>兩翅，
+<lb n="T03n0156_0147c16"/><g>来投鴈</g>王。<supplied reason="lost">五百群鴈俳</supplied>徊<g>虛空</g>，<g>亦復</g>不去。<g>尒</g>
+<lb n="T03n0156_0147c17"/>時，師見<g>此</g>一鴈悲<supplied reason="lost">鳴</supplied>吐血，顧<supplied reason="lost">戀如是。尒時，獦師</supplied>作是<supplied reason="lost">𢗁言：‘鳥獸尚能共相戀慕，不惜身命，其事如是，我今</supplied>當以何心而<g>煞</g>是<g>鴈</g>王？’<g>尋</g>
+<lb n="T03n0156_0147c20"/><supplied reason="lost">時</supplied>
+<lb n="49"/>開<g>䋄</g>，放使令去。<g>尒</g>時，一<g>鴈</g>悲鳴<g>歡喜</g>，<g>皷</g>翅
+<lb n="T03n0156_0147c21"/><g>随</g>逐，五百<g>羣鴈</g>前<g>後圍遶</g>，飛<g>空</g>而去。<g>尒</g>時，
+<lb n="T03n0156_0147c22"/><g>獦師</g>即白大王：‘<g>䋄得</g>一<g>鴈</g>王，送王厨，<g>供</g>辦<supplied reason="lost">飲食，而見</supplied>一<g>鴈</g>悲鳴<supplied reason="lost">吐</supplied><g>血</g>，不避弓矢，<supplied reason="lost">俳徊不去。</supplied>時<supplied reason="lost">𢗁此鴈，</supplied>尋<supplied reason="lost">放鴈王，五百随從前後</supplied>圍<supplied reason="lost">遶，</supplied>
+<lb n="T03n0156_0147c25"/><g>飛</g><supplied reason="lost">空而去。’尒時，大王聞是語巳，心意慘然，尋發慈</supplied>心：‘鳥獸<g>共</g>相愛<g rend="specialfont">𢗁</g>，護惜他<supplied reason="lost">命，</supplied>
+<lb n="50"/>其<g>事</g>如是。’
+<lb n="T03n0156_0147c27"/><g>尒</g>時，大王<g>即断鴈</g>肉，<g>誓</g>不<g>復捕</g>。大王當知！
+<lb n="T03n0156_0147c28"/><g>尒</g>時王者，<g>今</g>大王身是；<g>尒</g>時<g>獦師</g>者，<g>今</g>
+<lb n="T03n0156_0148a01"/>提婆<g>逹</g>多是；<g>尒</g>時一<g>鴈</g>悲鳴<g>吐血</g>者，<supplied reason="lost">今阿難是；尒時</supplied>五百<g>群鴈</g>者，<g>今</g>五百<supplied reason="lost">阿</supplied>羅漢是；<g>尒</g>
+<lb n="T03n0156_0148a03"/>時<g>鴈</g>王者，今<supplied reason="lost">我身是。尒時阿難</supplied>心生顧<supplied reason="lost">戀，如夲不異；尒時五百阿羅漢飛騰虛空，亦如夲不</supplied>異；<g>尒</g>時提婆<g>逹</g>
+<lb n="T03n0156_0148a06"/>多常欲<supplied reason="lost">毀</supplied>
+<lb n="51"/><g rend="specialfont">𡧱</g><g>扵</g>我，我以慈悲力故，困  乃<g rend="specialfont">𠊚</g>
+<lb n="T03n0156_0148a07"/>濟。”<g>說</g>是法時，<g>无</g>量百千人<g>㦯</g><g rend="specialfont">𠊚</g><g rend="specialfont">𥘉</g>果乃至四
+<lb n="T03n0156_0148a08"/>果，<g>㦯</g><g rend="specialfont">𤼲</g>阿<g>耨</g>多羅三<g rend="specialfont">𦴭</g>三菩提心乃至<g>聲</g>
+<lb n="T03n0156_0148a09"/><g>聞</g>、<g>辟支</g><supplied reason="lost">佛心。復次，提</supplied>婆<g>逹</g>多<g>悪</g>心不息，而作是<supplied reason="lost">𢗁：</supplied>“我<supplied reason="lost">今</supplied>應
+<lb n="T03n0156_0148a11"/>當長<supplied reason="lost">養十指爪甲，極令長利。</supplied><g>扵</g>抓甲下<supplied reason="lost">塗以毒藥，往如来𠩄，頭面接足礼時，我當以十指甲抓</supplied>足趺上，<supplied reason="lost">毒</supplied>藥入體，其<supplied reason="lost">必</supplied>
+<lb n="52"/>喪<g></g>命。”作是
+<lb n="T03n0156_0148a14"/><g rend="specialfont">𢗁</g><g>巳</g>，如<g rend="specialfont">𠩄</g>思惟，<g>往</g>如<g>来</g><g rend="specialfont">𠩄</g>，頭面作<g>礼</g>，<g>以</g>手<g>椄</g>
+<lb n="T03n0156_0148a15"/><g>足</g>。<g>尒</g>時，<g>毒藥變</g>成甘露，<g>扵</g>如<g>来</g>身竟<g>无</g><g rend="specialfont">𠩄</g>
+<lb n="T03n0156_0148a16"/><g>為</g>。<g>復</g>次，提婆逹多<g>既</g>不果<g>願</g>，<supplied reason="lost">復作是𢗁：如来</supplied><g>今</g>者<g>㘴</g>耆闍崛山下，我<supplied reason="lost">今應</supplied>當<supplied reason="lost">上山頭</supplied>頂
+<lb n="T03n0156_0148a18"/>上，排山下 <supplied reason="lost">石</supplied>下，<supplied reason="lost">断其命根。作是</supplied><g rend="specialfont">𢗁</g>巳，上山排<supplied reason="lost">石，傷佛足指。我慈悲心，怨親同䒭。復次，提婆逹</supplied>多過去久<g>遠</g>不可計劫，<g>尒</g><supplied reason="lost">時</supplied>
+<lb n="53"/>有<g>佛</g>
+<lb n="T03n0156_0148a21"/>出興<g>于</g>世，<g>号</g>曰：應現如来、應供、正遍知、<g>眀</g>行
+<lb n="T03n0156_0148a22"/><g>足</g>、善<g>逝</g>、世<g>閒解</g>、<g>无</g>上士、調<g>御</g>丈夫、天人<g>師</g>、<g>佛</g>、世
+<lb n="T03n0156_0148a23"/><g>尊</g>。<g>佛㓕度後</g>，<g>扵</g>像法中，有一<g>㘴禪</g>比<supplied reason="lost">丘，獨住林中。</supplied><g>尒</g><supplied reason="lost">時，</supplied>比丘常<g>患</g>蟣虱。即便<supplied reason="lost">共虱而</supplied>作<supplied reason="lost">約言：</supplied>“我<g rend="specialfont">𠰥</g>㘴<g>禪</g>，<supplied reason="lost">汝宜默然，隠身寂住。”</supplied>
+<lb n="T03n0156_0148a26"/>其虱如法。<supplied reason="lost">扵後一時，有一圡蚤来至虱邊，問言：“汝云何身</supplied>體肌肉<g rend="specialfont">𦘺</g>盛？”虱言：“我<g rend="specialfont">𠩄</g>依
+<lb n="T03n0156_0148a28"/>主<supplied reason="lost">人</supplied>
+<lb n="54"/>常<g>脩禪㝎</g>，教我飲食時<g>節</g>，我如法飲食<supplied reason="lost">故，</supplied><g rend="specialfont">𠩄</g>以身體<g>鮮</g><g rend="specialfont">𦘺</g>。”
+<lb n="T03n0156_0148b02"/><g>蚤</g>言：“我<g>亦</g>欲<g>脩習</g>其法。”虱言：“<g>能</g><g>尒随</g>意。”尒時，<supplied reason="lost">比丘</supplied><g>尋</g>便<g>㘴禪</g>。<g>尒</g>時，<supplied reason="lost">圡蚤聞血肉香，即</supplied>便食噉。
+<lb n="T03n0156_0148b04"/><g>尒</g>時，<supplied reason="lost">比</supplied>丘心生<supplied reason="lost">苦 𢙉 ，即便脫</supplied>衣，以火燒<supplied reason="lost">之。佛言：</supplied>“<g>尒</g>時㘴禪<supplied reason="lost">比</supplied>丘者，今<supplied reason="lost">迦葉佛是；尒時圡蚤者，今提婆逹多是；尒時虱</supplied>者，<g>今</g>我身是。
+<lb n="T03n0156_0148b07"/><g>提</g>婆<g>逹</g>多<supplied reason="lost">為利</supplied>
+<lb n="55"/><g>養</g>故，<g>毀</g><g rend="specialfont">𡧱</g><g>扵</g>我，乃至<g>今</g>日成
+<lb n="T03n0156_0148b08"/><g>佛</g>。<g>亦為</g>利<g>養</g>，出<g>佛</g>身<g>血</g>，生入地獄。<g>提</g>婆<g>逹</g>
+<lb n="T03n0156_0148b09"/>多常<g>懷悪</g>心，<g>毀</g><g rend="specialfont">𡧱</g>如<g>来</g>，<g rend="specialfont">𠰥</g><g>說</g><supplied reason="lost">其事，窮</supplied>劫不
+<lb n="T03n0156_0148b10"/>盡，<g>而</g>如<g>来</g><supplied reason="lost">常以慈悲力，愍</supplied>而哀<g>傷</g>。我<g>以</g>值<supplied reason="lost">遇提婆</supplied>逹<supplied reason="lost">多故，速</supplied>得成佛，<supplied reason="lost">𢗁其㤙故，常垂慈</supplied>愍。”<g>尒</g>時，<supplied reason="lost">如来即遣阿難往到地獄，問訙提婆逹多：“苦可</supplied>忍<supplied reason="lost">不？”</supplied><g>尒</g><supplied reason="lost">時，阿</supplied><g>難</g>受如<g>来</g><supplied reason="lost">教，至地</supplied>
+<lb n="56"/>獄門<g>外</g>，問牛頭阿傍言：“我<g>喚提</g>婆逹
+<lb n="T03n0156_0148b15"/>多。”牛頭阿傍言：“汝問何佛提婆<g>逹</g>多？<g>過</g>去
+<lb n="T03n0156_0148b16"/>諸<g>佛</g><g rend="specialfont">𣅜</g>有提<supplied reason="lost">婆逹多。”阿難</supplied>言：“為我<g>喚釋</g>迦<supplied reason="lost">牟尼佛提婆逹</supplied>多。”<supplied reason="lost">尒時，牛</supplied>頭阿<supplied reason="lost">傍</supplied>即<supplied reason="lost">語提婆逹多：“阿</supplied>難<supplied reason="lost">在</supplied>外，欲<supplied reason="lost">得相見。”提婆逹</supplied>多即言：<supplied reason="lost">“善来阿難！如来猶能憐𢗁扵我耶？”阿難言：“如来</supplied>遣<supplied reason="lost">我</supplied>問<g>訙</g>，<supplied reason="lost">苦</supplied>痛可堪忍不？”<supplied reason="lost">提</supplied>
+<lb n="57"/>婆<g>逹</g>多
+<lb n="T03n0156_0148b21"/>言：“我<g rend="specialfont">𠁅</g>阿<g rend="specialfont">𦤓</g>地獄，<g>猶</g>如<g>比</g>丘入三<g>禪樂</g>。”<g>佛</g>
+<lb n="T03n0156_0148b22"/>言：“菩<g>薩</g>摩訶<g>薩脩</g>大方便<g>引接衆</g>生，具受
+<lb n="T03n0156_0148b23"/>生<supplied reason="lost">死无量大苦，不</supplied>以<g>為患</g>。<g rend="specialfont">𠰥</g>有<supplied reason="lost">人言提婆逹多</supplied>實是<g>悪</g>人，入<supplied reason="lost">阿鼻獄者，无有是處。”如来尒時即為</supplied>大<supplied reason="lost">衆顯發</supplied>提婆<supplied reason="lost">逹多𢕄密妙行大方便。時</supplied><g>无</g>量百<supplied reason="lost">千</supplied>菩<supplied reason="lost">薩</supplied>得<g>无</g><supplied reason="lost">生法</supplied>忍，<g>无</g>量百<supplied reason="lost">千</supplied>人<g rend="specialfont">𤼲</g>阿<g>耨</g>
+<lb n="58"/>多羅三<g rend="specialfont">𦴭</g>三菩<g>提</g>心，<g>无</g>量百千
+<lb n="T03n0156_0148b28"/>人<g rend="specialfont">𠊚</g><g>湏</g>陁洹<g>果</g>乃至<g>阿</g>羅<g>漢</g>道。<g>虛</g>空神天<g>雨</g>
+<lb n="T03n0156_0148c01"/><g>衆</g>天華，遍<g>䨱</g>大<g>衆</g>，<supplied reason="lost">作天𠇞樂，放大光明，</supplied><g>讚</g>
+<lb n="T03n0156_0148c02"/>言：“<g>善</g>哉！<supplied reason="lost">如来𠩄說法，未</supplied>曾有<supplied reason="lost">也。”</supplied>一切大<g>衆</g>
+<lb n="T03n0156_0148c03"/>聞<g>佛</g><supplied reason="lost">說法，頭面作</supplied><g>礼</g>，<g>歡</g><supplied reason="lost">喜</supplied>而去。
+<lb n="T03n0156_0148c04"/>《大方便佛報恩經》卷第四
+<lb n="59"/>
+<lb n="T03n0156_0148c11"/>《大方便<g>佛報㤙</g>經》慈品<g>第</g>七
+<lb n="T03n0156_0148c12"/><g>尒</g>時，世<g>尊</g>大<g>衆圍遶</g>，<g>供</g>養、<g>恭</g><supplied reason="lost">敬、尊重、讚歎。尒時，</supplied>如<g>来逰</g><supplied reason="lost">扵无量甚深行處，欲拔</supplied><g>衆</g><supplied reason="lost">生三有劇苦，欲發</supplied>五<g>盖</g>，<supplied reason="lost">并解十纏，欲令一切衆生俱</supplied><g>得</g><supplied reason="lost">解</supplied>脫，<supplied reason="lost">安處无為，即為開示二種福田：一者、</supplied>有<supplied reason="lost">作福田。二</supplied>者、<g>无</g>作<g>福</g>田。<g rend="specialfont">𠩄</g>謂父母
+<lb n="60"/>及<g>與</g>
+<lb n="T03n0156_0148c17"/><g>師</g>長，諸<g>佛</g>法<g>僧</g>及諸<g>菩薩</g>，一<g>切衆</g>生，<g>脩供</g><g rend="specialfont">𠊚</g>
+<lb n="T03n0156_0148c18"/><g>福</g>，進可<g>成</g>道。<g>尒</g>時，世<g>尊</g>告<g>舎</g>利弗大<g>弟</g><supplied reason="lost">子䒭諸大智慧：</supplied>“汝<g>䒭</g>當<supplied reason="lost">知！如来不久</supplied>當取涅<g>槃</g>。”
+<lb n="T03n0156_0148c20"/>時<g>舎</g>利弗<supplied reason="lost">聞是語巳，身</supplied>諸肢節<supplied reason="lost">痛如針刺，憂愁懊 𢙉 ，</supplied>悶絕躃<supplied reason="lost">地，</supplied>以<supplied reason="lost">冷水灑面，良久乃穌，即起合掌，</supplied>以<supplied reason="lost">偈歎佛：“佛</supplied>者譬<supplied reason="lost">甘露，聽</supplied>聞<g>无</g><supplied reason="lost">厭</supplied>
+<lb n="61"/><g>足</g>，
+<lb n="T03n0156_0148c24"/><g>佛</g>當有<g rend="specialfont">𢢣</g><g>怠</g>，<g>无</g>益<g>扵</g>一<g>切</g>。
+<lb n="T03n0156_0148c25"/>五道生死<supplied reason="lost">海，譬如墮</supplied><g>汙泥</g>， 
+<lb n="T03n0156_0148c26"/><g>愛</g>欲<g rend="specialfont">𠩄</g><g>纏</g>故，<g>无</g>智<g>為</g>世<g>逺</g>。
+<lb n="T03n0156_0148c27"/>前世行中<g>政</g>，加施<supplied reason="lost">而平䒭，故使眉</supplied><g>閒</g>相，<g rend="specialfont">𠩄</g>照<g>无</g><supplied reason="lost">有</supplied>限。<supplied reason="lost">其眼</supplied>如<supplied reason="lost">月</supplied>初，<supplied reason="lost">徹</supplied>覩十方<g>國</g>，<supplied reason="lost">能</supplied>令<supplied reason="lost">人心眼，</supplied>見<supplied reason="lost">者</supplied>大歡喜。”
+<lb n="T03n0156_0149a02"/><g>尒</g>時，<g>舎</g>利弗說如<supplied reason="lost">是</supplied>䒭百<supplied reason="lost">千</supplied>偈<supplied reason="lost">讚歎如来巳，頭面礼足，遶百千匝，</supplied>告<supplied reason="lost">諸大衆、諸</supplied>天<supplied reason="lost">龍、</supplied>鬼神、<supplied reason="lost">人及</supplied>非人：“諸<supplied reason="lost">善</supplied>
+<lb n="62"/><g>男</g>子！世<g>閒虛空</g>。<g>恠㦲</g>！<g>恠㦲</g>！
+<lb n="T03n0156_0149a05"/>世<g>閒虛空</g>。<supplied reason="lost">苦哉！苦</supplied>㦲！世<g>閒眼</g>滅。<g>痛㦲</g>！<g>痛㦲</g>！<g>妙</g>
+<lb n="T03n0156_0149a06"/><g>寳</g>法<g>槗</g>，<g>今</g>當碎<g>壞</g>；<g>无</g>上<supplied reason="lost">道樹，今當摧</supplied>折；妙<g>寳</g>
+<lb n="T03n0156_0149a07"/><g>勝</g><g>憧</g>，
+<lb n="T03n0156_0148c27"/>今<supplied reason="lost">當傾倒；无上佛日，</supplied>沒大涅<supplied reason="lost">槃山。”一切大衆聞是</supplied>語巳，<supplied reason="lost">心驚毛竪，即</supplied>大恐怖。日<g>无</g>
+<lb n="T03n0156_0149a09"/>精光，諸<supplied reason="lost">山崩落，地為大動。時舎利弗扵大衆</supplied>中，<supplied reason="lost">而</supplied>說偈言：
+<lb n="T03n0156_0149a11"/>“我<supplied reason="lost">見</supplied>佛身相，喻<supplied reason="lost">如</supplied>紫金
+<lb n="63"/>山。
+<lb n="T03n0156_0149a12"/>相好<g>衆德滅</g>，<g>唯</g>有名獨存。
+<lb n="T03n0156_0149a13"/>應當<g>勤</g>精<supplied reason="lost">進，</supplied>得出<g>扵</g>三<g>界</g>。 
+<lb n="T03n0156_0149a14"/>選<g>擇衆</g><g rend="specialfont">𠵊</g><g>業</g>，涅<g>槃㝡安</g>樂。”
+<lb n="T03n0156_0149a15"/>時<g>舎</g>利<g>弗說</g><supplied reason="lost">是</supplied>偈<supplied reason="lost">慰</supplied>喻諸大<g>衆巳</g>，現大神<supplied reason="lost">力</supplied>身<supplied reason="lost">昇虛</supplied>空，<supplied reason="lost">化作</supplied>千<supplied reason="lost">頭寳象，一一象身共相蟠結，千頭外</supplied>向；一一<supplied reason="lost">象皆</supplied>有七牙；<supplied reason="lost">一一牙上有七浴池；一一浴池有七蓮花；扵花臺上有七化</supplied>佛；<supplied reason="lost">一一</supplied>化<supplied reason="lost">佛</supplied>皆<supplied reason="lost">有</supplied>侍者<g>舎</g>
+<lb n="64"/>利<g>弗</g>；一
+<lb n="T03n0156_0149a20"/>一<g>舎</g>利<g>弗</g>放大光明，普照十方<g>无</g><supplied reason="lost">量恒</supplied>沙世
+<lb n="T03n0156_0149a21"/><g>界</g>，<g>逺召</g>有<g>縁</g>。有<g>縁</g>既集，時<g>舎</g>利弗，<g>復</g>現大
+<lb n="T03n0156_0149a22"/>身<supplied reason="lost">滿</supplied><g>虛</g>空中；大而現小，入地如水，出<supplied reason="lost">无閒隙，入无孔竅；或身下出火，身上出水，踊沒</supplied>虛空；<supplied reason="lost">或作千、作百，乃至无數。現種種</supplied>神<supplied reason="lost">變巳，從虛空下，往大衆中廣為說</supplied>法，<supplied reason="lost">示教利喜，令无量百千衆生發</supplied>阿耨多
+<lb n="65"/><g>羅</g>三<g rend="specialfont">𦴭</g>三<g>菩提</g>
+<lb n="T03n0156_0149a27"/>心，<g>復</g>有<g>无</g>量百千<g>衆</g>生<supplied reason="lost">得</supplied><g>湏陁</g>洹道乃至阿
+<lb n="T03n0156_0149a28"/><g>羅漢</g>果，<g>復</g>有<g>无</g>量百千人<supplied reason="lost">發</supplied>聲<g>聞</g>、<supplied reason="lost">辟支佛心。</supplied>
+<lb n="T03n0156_0149a29"/>時<g>舎</g>利<g>弗</g>作如是<g>无</g>量利益<supplied reason="lost">巳，告扵大衆而作是言：“我今何心見扵如来入般涅槃？”作是唱</supplied>巳，即<supplied reason="lost">昇</supplied>虛<supplied reason="lost">空，身中出火，即自燒身，取扵涅槃。尒時，大</supplied><g>衆</g><supplied reason="lost">戀慕</supplied><g>舎</g>利弗，<supplied reason="lost">目不暫捨，</supplied>心<supplied reason="lost">生戀慕，舉</supplied>
+<lb n="66"/><g>聲</g>大<g rend="specialfont">𡘈</g>，塵<g>圡坌</g>身。日<g>无</g>精光，天地
+<lb n="T03n0156_0149b05"/>大動。<g>尒</g>時，大<g>衆</g><g rend="specialfont">𠬧</g><g>取</g><g>舎</g>利，<g>起塔供飬</g>。<g>尒</g>時，
+<lb n="T03n0156_0149b06"/>有<g>无</g>量百千大<g>衆</g>遶塔，<supplied reason="lost">𢗁舎利</supplied>弗故，心生
+<lb n="T03n0156_0149b07"/>苦<g rend="specialfont">𢙉</g>，猖狂而行，忘失<g>正</g><supplied reason="lost">𢗁。尒時，如来以慈悲力，</supplied>化作<supplied reason="lost">舎利弗在大</supplied>衆<supplied reason="lost">中。尒時，大衆見</supplied><g>舎</g>利弗，<supplied reason="lost">心生</supplied>歡<supplied reason="lost">喜，憂苦即除，因歡喜心故，皆發阿耨多</supplied>羅<supplied reason="lost">三藐三</supplied><g>菩</g>提心。<supplied reason="lost">尒 時，阿難以如来神</supplied>
+<lb n="67"/>力故，觀察<g>衆</g>心咸<g rend="specialfont">𣅜</g>有<g>疑</g>，
+<lb n="T03n0156_0149b12"/>即<g>從</g><g>㘴</g>“<g>㘴</g>”，即“坐”，《大正藏》本作“座”字。“坐”表“席位”義時，與“座”字相通。110號窟石刻本中能够清晰辨認的“坐”字共計3處。本文於此處標注，後不贅述。<g>起</g>，整<supplied reason="lost">衣服，偏袒</supplied>右肩，右<g>膝着</g>地，叉手
+<lb n="T03n0156_0149b13"/>長跪而白<g>佛</g>言：“世<supplied reason="lost">尊！</supplied><g>舎</g>利<supplied reason="lost">弗以何因縁，</supplied>先
+<lb n="T03n0156_0149b14"/>如<g>来</g>前而取滅<g>度</g>，令諸大<g>衆</g><supplied reason="lost">憂</supplied>苦<supplied reason="lost">如是？”</supplied>佛<supplied reason="lost">告阿</supplied>難<supplied reason="lost">及諸大衆：“舎利弗不但今日先如来前而取滅</supplied><g>度</g>，<supplied reason="lost">過去世時亦不能忍見我先取滅度。”阿難白佛言：“世尊！</supplied><g>舎</g><supplied reason="lost">利弗過去世時先取</supplied>滅 
+<lb n="68"/><g>度</g>，其事云何？”<g>佛</g>言：“<g rend="specialfont">𠵊</g>聽！乃<g>往</g>過去阿
+<lb n="T03n0156_0149b19"/><supplied reason="lost">僧祇劫，尒</supplied>時有<g>國</g>，名波羅<g>捺</g>，其波羅<g>捺</g>王名
+<lb n="T03n0156_0149b20"/>曰：<supplied reason="lost">大光明。</supplied>大光明王主六十小<supplied reason="lost">國、八</supplied>百<g>聚</g>落。
+<lb n="T03n0156_0149b21"/>其王常<g>懷</g>慈心，布<supplied reason="lost">施一切，不逆人意。</supplied><g>尒</g><supplied reason="lost">時，有一邊小國王常懷悪逆。尒時，</supplied>大光明王<g>扵</g>
+<lb n="T03n0156_0149b23"/>月日諸<supplied reason="lost">齋</supplied>日，以五<supplied reason="lost">百大象載珍寳、錢財、衣</supplied>被、
+<lb n="T03n0156_0149b24"/>飲<supplied reason="lost">食，著</supplied>大市<supplied reason="lost">中，及著四城門外，</supplied>布施<supplied reason="lost">一</supplied>
+<lb n="69"/>切。
+<lb n="T03n0156_0149b25"/>時<supplied reason="lost">敵國怨</supplied>家<g>聞</g>大光<g>眀</g>王布<g>施</g>一<g>切</g>，不<supplied reason="lost">逆人意，有</supplied><g>湏</g>衣被、飲食、金銀、<g>珎</g>寳者，恣意<supplied reason="lost">自取而去。</supplied>
+<lb n="T03n0156_0149b28"/>尒時，邊小國王聞大光<g>眀</g>王布施之德，心生
+<lb n="T03n0156_0149b29"/>嫉妬，即<supplied reason="lost">集諸臣：‘誰能</supplied><g>往</g><supplied reason="lost">彼波羅捺國，乞大光明王頭？’諸臣皆无能往者。</supplied>王<g>復</g>更宣令：<supplied reason="lost">‘誰能往</supplied><g>彼</g><supplied reason="lost">波羅</supplied><g>捺</g><supplied reason="lost">國，乞大</supplied>光<supplied reason="lost">明王</supplied>頭？<supplied reason="lost">能去者，</supplied>
+<lb n="T03n0156_0149c03"/><g>償</g>金<supplied reason="lost">千斤！’其中有</supplied>一婆羅
+<lb n="70"/>門言：‘我能<g>往</g>乞
+<lb n="T03n0156_0149c04"/><g>之</g>，但<g>给</g>我資粮。’<g>此國</g>去<supplied reason="lost">波羅捺六千</supplied>餘里，
+<lb n="T03n0156_0149c05"/>王即給資粮，遣至波羅<g>捺</g><g>國</g>。<supplied reason="lost">時</supplied>婆羅門往
+<lb n="T03n0156_0149c06"/>到波羅捺國<supplied reason="lost">界上，</supplied>其地六種震動，驚諸禽<supplied reason="lost">獸，</supplied>四<supplied reason="lost">散馳走，</supplied>日<supplied reason="lost">光障蔽，月无精光，五星諸宿違失常度，赤、</supplied>黑、白、<supplied reason="lost">虹</supplied>晝夜常現，流<supplied reason="lost">星崩落。扵其國中，有諸</supplied>流<supplied reason="lost">泉、</supplied>浴池，華果<supplied reason="lost">茂盛，</supplied>常<g rend="specialfont">𠩄</g><supplied reason="lost">愛樂者，</supplied>
+<lb n="71"/>而皆枯乾。時婆<g>羅</g>門<supplied reason="lost">往</supplied>到波<g>羅</g><g>捺</g>城，<supplied reason="lost">在門外立。時</supplied>守門神語守門者言：<supplied reason="lost">‘此大</supplied><g>悪</g>婆<supplied reason="lost">羅門從遠方来，欲乞大</supplied>光明王頭，汝莫聽<supplied reason="lost">入。’時</supplied>婆羅門住在門外，停滯<supplied reason="lost">一七，</supplied>不能<supplied reason="lost">得前，語守門者：‘我從遠来，欲見大王。’時</supplied>守門者即入白
+<lb n="T03n0156_0149c15"/>王：<supplied reason="lost">‘有一婆羅門從遠方来，今在</supplied>門<supplied reason="lost">外。’王</supplied>聞
+<lb n="T03n0156_0149c16"/>是語，即出<supplied reason="lost">奉迎，如</supplied>子見父，前
+<lb n="72"/>為作<supplied reason="lost">礼：</supplied>‘<g rend="specialfont">𠩄</g>從<g>来</g>
+<lb n="T03n0156_0149c17"/>也？冒<supplied reason="lost">涉</supplied>途路，<g rend="specialfont">𠊚</g><g>无</g>疲<supplied reason="lost">倦？’婆羅門</supplied>言：‘我在他方
+<lb n="T03n0156_0149c18"/>聞王功德，<supplied reason="lost">布施不逆人意，名聲遠聞，上</supplied><g>徹</g><supplied reason="lost">蒼天，下</supplied><g>徹</g><supplied reason="lost">黃泉，遠近</supplied>歌歎，實<g>无</g>虛言，故<supplied reason="lost">從遠来，</supplied>歷<supplied reason="lost">涉山川，今欲有𠩄得。’王言：‘我今名為一切之施，有</supplied><g rend="specialfont">𠩄</g>求索，<g>莫</g>自<supplied reason="lost">疑難。’婆羅門</supplied>言：<supplied reason="lost">‘審實尒不？我</supplied>不<supplied reason="lost">用</supplied>餘物，<g>今</g>欲大祠，<supplied reason="lost">從王</supplied>乞
+<lb n="T03n0156_0149c23"/>頭。’王聞
+<lb n="73"/> 是巳，<supplied reason="lost">深自</supplied>思惟：我<g>從无</g><supplied reason="lost">始生</supplied>死<g>巳来</g>
+<lb n="T03n0156_0149c24"/>，空<supplied reason="lost">喪此身，未</supplied>曾為法，空受生死，<supplied reason="lost">勞我精神。今者此身深欲</supplied><g>為</g>求菩提，誓及<g>衆</g>生，今不<supplied reason="lost">與者，</supplied><g>違</g>我夲<supplied reason="lost">心。</supplied><g rend="specialfont">𠰥</g>不<supplied reason="lost">以</supplied>此身<supplied reason="lost">施者，</supplied>何<g>縁</g>當<supplied reason="lost">得成扵阿耨多</supplied>羅<supplied reason="lost">三藐</supplied>三菩<supplied reason="lost">提？王言：‘大</supplied><g rend="specialfont">𠵊</g>！<g>湏</g>
+<lb n="T03n0156_0149c28"/>我小自撿<supplied reason="lost">校，委付國位、夫人、太子，過七日巳，當相</supplied>給與。’
+<lb n="T03n0156_0150a01"/><g>尒</g>時，<supplied reason="lost">大王即入</supplied>宮中，<g>報</g>諸 
+<lb n="74"/><supplied reason="lost">夫人：‘天下</supplied><g>㤙愛</g>，<g rend="specialfont">𣅜</g>
+<lb n="T03n0156_0150a02"/>當別離；人生有死，<supplied reason="lost">事</supplied>成<supplied reason="lost">有敗；</supplied>物生<g>扵</g>春，秋冬
+<lb n="T03n0156_0150a03"/>自<supplied reason="lost">枯。’夫人太</supplied>子聞<supplied reason="lost">是語巳，譬如人噎，</supplied>既不能
+<lb n="T03n0156_0150a04"/>咽，復不得吐：‘大王！今者何因縁故，說<supplied reason="lost">如</supplied>是
+<lb n="T03n0156_0150a05"/>語？’<supplied reason="lost">王</supplied>言：‘有<supplied reason="lost">婆羅門從遠</supplied>方<g>来</g>，<supplied reason="lost">欲乞我頭，我巳許</supplied>之。’夫人、太子聞<supplied reason="lost">是語巳，舉身投地，舉聲</supplied>
+<lb n="T03n0156_0150a07"/>大<g rend="specialfont">𡘈</g>，自拔頭髮，裂<supplied reason="lost">壞衣裳，</supplied>而作是 
+<lb n="75"/><supplied reason="lost">言：‘大王！天下</supplied><g rend="specialfont">𠩄</g>重，<g>莫</g><g rend="specialfont">𠰥</g><g>巳</g>身！云何<g>今</g><supplied reason="lost">日，難捨能捨，</supplied>持用<supplied reason="lost">施人？’</supplied>時<supplied reason="lost">五百大</supplied>臣語<supplied reason="lost">婆羅門</supplied>言：<supplied reason="lost">‘汝用</supplied>是臭<supplied reason="lost">爛膿</supplied>血頭<g>為</g>？’婆<supplied reason="lost">羅門言：‘我自乞匂，用問我</supplied><g>為</g>？’
+<lb n="T03n0156_0150a11"/>大臣語言：<supplied reason="lost">‘卿入我國，我應</supplied>問<g>卿</g>，<supplied reason="lost">卿應荅我。’時婆</supplied>羅門<g>正</g>欲實<g>荅</g>，心懷恐<supplied reason="lost">怖，懼畏大臣斷其</supplied>命根。<g>尒</g>時，五百大臣語<supplied reason="lost">婆羅</supplied>門：‘汝莫
+<lb n="76"/><supplied reason="lost">恐怖，我䒭</supplied><g>今</g>者，施汝<g>无</g>畏，以大王故。貧<supplied reason="lost">婆羅門何急用是膿血頭</supplied>為？我<supplied reason="lost">䒭五百人，人作一七寳</supplied>頭，<supplied reason="lost">共相貿易，并</supplied>與<g rend="specialfont">𠩄</g><supplied reason="lost">湏，令汝七世无𠩄 乏少。’</supplied>婆羅門言：<supplied reason="lost">‘吾不用也。’時諸大</supplied>臣<supplied reason="lost">不果</supplied><g rend="specialfont">𠩄</g><supplied reason="lost">願，心生苦𢙉，</supplied>舉<supplied reason="lost">聲</supplied>悲<g rend="specialfont">𡘈</g>，白大王言：‘大王！
+<lb n="T03n0156_0150a19"/>今<supplied reason="lost">者何忍便欲捨此</supplied><g>國圡</g>、<supplied reason="lost">人民、</supplied>夫人、太子，<supplied reason="lost">為一婆</supplied>羅門永棄孤 
+<lb n="77"/><supplied reason="lost">背？’王言：‘今</supplied><g>為</g>汝<g>䒭</g>及一切
+<lb n="T03n0156_0150a21"/><g>衆</g>生故，<supplied reason="lost">捨身布施。’時第一大臣聞王</supplied>語，<supplied reason="lost">定必</supplied>
+<lb n="T03n0156_0150a22"/>欲<supplied reason="lost">捨身與婆羅</supplied>門，<g>即</g><supplied reason="lost">自思惟：我今云何</supplied>當見大<supplied reason="lost">王捨此身命？作是思惟巳，</supplied>即入靜室，<supplied reason="lost">便以刀自斷其命。</supplied>
+<lb n="T03n0156_0150a25"/><g>尒</g>時，大<supplied reason="lost">王便入後園，喚</supplied>婆羅門<g>来</g>：‘汝<g>今</g><supplied reason="lost">遠来，從</supplied>我<supplied reason="lost">乞頭，我以慈</supplied>心<supplied reason="lost">憐</supplied>愍汝故，不逆<supplied reason="lost">汝意，令</supplied>
+<lb n="T03n0156_0150a27"/>我<g>来</g>世<g>得</g>
+<lb n="78"/><supplied reason="lost">智慧頭，施扵</supplied>汝<g>䒭</g>。’作<supplied reason="lost">是</supplied>語<g>巳</g>，即<g>起</g>
+<lb n="T03n0156_0150a28"/>合<supplied reason="lost">掌，</supplied>向<supplied reason="lost">十</supplied>方<supplied reason="lost">礼，而作是</supplied>言：‘十方諸佛<supplied reason="lost">哀</supplied>慈<supplied reason="lost">憐愍，諸</supplied>尊<supplied reason="lost">菩薩威</supplied>神<supplied reason="lost">護助，令我</supplied>此<supplied reason="lost">事必得成辦。’語婆羅門：‘随汝持去。’時</supplied>婆<supplied reason="lost">羅門言：‘王</supplied>有
+<lb n="T03n0156_0150b02"/>力<supplied reason="lost">士</supplied>之力，臨<supplied reason="lost">時苦痛，脫能</supplied><g>變悔</g>，不能忍<g>苦</g>，<supplied reason="lost">或能反害扵</supplied>我<supplied reason="lost">。王</supplied><supplied reason="lost">審能</supplied><g>尒</g>者，何不以頭髮<supplied reason="lost">自繫樹枝？’王</supplied>聞是 
+<lb n="79"/><supplied reason="lost">語，心生慈愍：‘此</supplied>婆羅門<supplied reason="lost">怯</supplied>
+<lb n="T03n0156_0150b05"/>而且羸，<g rend="specialfont">𠰥</g>當<supplied reason="lost">不能斷我頭者，而失</supplied>大利。’即<supplied reason="lost">随</supplied>其<supplied reason="lost">言，以髮自縛著樹，語婆羅門：‘汝</supplied>斷<supplied reason="lost">我頭還著我手中，我當以手授與</supplied><g>扵</g><supplied reason="lost">汝。’時婆羅門手自捉刀，即前向</supplied>樹。<supplied reason="lost">尒時，樹神即以</supplied>手<g>拍</g>婆
+<lb n="T03n0156_0150b09"/>羅門頭，悶<supplied reason="lost">絕倒地。</supplied>
+<lb n="T03n0156_0150b10"/><g>尒</g>時，大光<supplied reason="lost">明王語</supplied>樹神言：‘汝不助我，<supplied reason="lost">反扵</supplied>
+<lb n="T03n0156_0150b11"/>善法而<g>起</g>
+<lb n="80"/><supplied reason="lost">留難。’尒時，樹神</supplied>聞是<supplied reason="lost">語巳，</supplied>心<supplied reason="lost">生苦 𢙉，即</supplied>唱<supplied reason="lost">是</supplied>言：<supplied reason="lost">‘怪哉！苦哉！’</supplied><g>扵</g>虛空<supplied reason="lost">中无</supplied>雲雨<supplied reason="lost">血，</supplied>天<supplied reason="lost">地大動，日无精光。時婆羅門尋斷王頭，持還夲國。尒時，五百太子及諸群臣即𠬧 大光明王𠩄餘身骨，起塔供養。”</supplied>佛告阿<g>難</g>：
+<lb n="T03n0156_0150b16"/>“<g>尒</g>時第一<supplied reason="lost">大臣聞大</supplied>光<supplied reason="lost">明王以頭</supplied>布施，心不
+<lb n="T03n0156_0150b17"/>堪忍，<supplied reason="lost">尋自捨命者，</supplied>今<g>舎</g>利 
+<lb n="81"/>弗<supplied reason="lost">是；</supplied><g>尒</g><supplied reason="lost">時大</supplied>光<supplied reason="lost">明王者，</supplied>今<supplied reason="lost">則</supplied>我身釋<supplied reason="lost">迦如来</supplied>是。菩薩如是<g>脩</g>
+<lb n="T03n0156_0150b19"/>習苦行，誓<supplied reason="lost">為衆生𢗁諸佛㤙，是故超越，得成阿耨多羅三藐三</supplied>菩<supplied reason="lost">提。是</supplied>故<g>舎</g><supplied reason="lost">利弗</supplied>聞<supplied reason="lost">扵如来</supplied>欲入<supplied reason="lost">涅槃，眼不忍見，先取滅度，與夲</supplied>不
+<lb n="T03n0156_0150b22"/><g>異</g>，過去世時不忍見<supplied reason="lost">我捨</supplied>扵身<supplied reason="lost">命。我扵此後</supplied>園，在此<supplied reason="lost">一</supplied>樹下捨<supplied reason="lost">轉輪</supplied>王頭，布
+<lb n="82"/><supplied reason="lost">施數</supplied>滿<supplied reason="lost">一千，況餘身分、身體手足？”說是苦行因縁時，有无量百千</supplied>衆生<supplied reason="lost">皆發阿耨多羅三藐三</supplied>菩<supplied reason="lost">提心，復</supplied>有无<supplied reason="lost">量百千人得湏陁洹道乃至阿羅漢果，復有无量百千人發聲</supplied>聞、<g>辟</g>支<g>佛</g>心。一
+<lb n="T03n0156_0150b28"/><g>切</g>大<g>衆</g>、<supplied reason="lost">諸天、龍、</supplied><g>鬼</g>神、人及非人聞<g>佛說</g>法，歡喜
+<lb n="T03n0156_0150b29"/>而<supplied reason="lost">去。</supplied>
+<lb n="T03n0156_0150c01"/>復次，110號窟<foreign xml:lang="en">e</foreign>壁
+<lb n="1"/><supplied reason="lost">摩伽陁國有五百群賊，常斷道劫人，枉濫无辜，王路斷絕。尒時，摩伽陁王即起四兵，而往𠬧捕，送著深山懸嶮之處，即取一一賊，挑其兩目，刵劓耳鼻。尒時，五百群賊身體苦痛，命</supplied>在呼<g>噏</g>。<g>尒</g>
+<lb n="T03n0156_0150c06"/>時，五百人中<g>唯</g>有一人是佛<supplied reason="lost">弟</supplied>子，告諸大<g>衆</g>：“我
+<lb n="T03n0156_0150c07"/><g>䒭今</g>者命不云<g>逺</g>，何不至心<g>歸</g>
+<lb n="2"/><supplied reason="lost">命扵</supplied>佛？”<supplied reason="lost">尒時，五百人尋共發聲，唱如是言：</supplied>“南<g>无</g>釋迦<supplied reason="lost">牟尼佛！”</supplied><g>尒</g>時，<supplied reason="lost">如来在耆闍崛山，以慈悲力，扵遊乾陁山，即大風起，吹動樹林，起栴檀塵，滿虛空中。風即吹往至彼深山諸群賊</supplied><g rend="specialfont">𠩄</g>，
+<lb n="T03n0156_0150c12"/><g>坌</g>諸<g>賊</g>眼及諸身瘡，平<g rend="specialfont">𣸪</g>如故。
+<lb n="T03n0156_0150c13"/><g>尒</g>時，諸賊還<g>得兩</g>眼，身瘡平<g rend="specialfont">𣸪</g>，<g>血變為</g>乳，俱
+<lb n="T03n0156_0150c14"/><g rend="specialfont">𤼲</g>
+<lb n="3"/><supplied reason="lost">是言：“我</supplied><g>䒭</g><supplied reason="lost">今者蒙佛重</supplied><g>㤙</g>，身<supplied reason="lost">體安樂。報佛</supplied>
+<lb n="T03n0156_0150c15"/><g>㤙</g>者，應<supplied reason="lost">當速發</supplied>阿<supplied reason="lost">耨多羅三藐三菩提心。”作是唱巳，一切大衆異口同音，而作是言：“諸未安衆生，我當安之；諸未解脫衆生，我當解之；</supplied>諸<g>未度</g><g>衆</g>生 ，我當<g>度之</g>；<g>未</g>得<g>道</g>者，令得涅
+<lb n="T03n0156_0150c19"/>槃。”<g>復</g>次，如<g>来</g>慈悲方便神力不可思議。佛
+<lb n="T03n0156_0150c20"/>在
+<lb n="4"/><supplied reason="lost">舍衛國，尒時崛山中有</supplied>五百人<supplied reason="lost">止住其中，斷道劫</supplied>人，作諸非<supplied reason="lost">法。如</supplied><g>来尒</g>時<supplied reason="lost">以方便力，化作一人，乘大名象，身著鎧仗，帶持弓箭，手執鉾鋋。𠩄乘大象皆以七寳而莊校之，其人亦以七寳而自莊嚴，</supplied><g>洙</g><g rend="specialfont">𤨔</g><g>嚴</g>具，<g rend="specialfont">𣅜</g>出光明，單
+<lb n="T03n0156_0150c25"/>獨一己<supplied reason="lost">而入嶮路往至崛山。</supplied><g>尒</g>時，山中五百
+<lb n="T03n0156_0150c26"/>群<g>賊遙</g>見彼人，而相 
+<lb n="5"/><supplied reason="lost">謂言：“我䒭積年作</supplied>賊，未
+<lb n="T03n0156_0150c27"/>見<g>此</g><supplied reason="lost">也。”</supplied>尒<supplied reason="lost">時，賊主問</supplied>諸人言：“汝何<g rend="specialfont">𠩄</g><supplied reason="lost">見？”其人</supplied>荅言：<supplied reason="lost">“見有一人乘大名象，被服瓔珞，并象乘具純是七寳，放大光明，照動天地，随路而来，兼復單獨一己。我䒭若當</supplied>禽<g>得</g><g>此</g>人，<g>資</g>生
+<lb n="T03n0156_0151a02"/>衣食，七世<g>无</g>乏。”<g>尒</g><supplied reason="lost">時，賊主聞是語</supplied>巳，心生<g>歡</g>
+<lb n="T03n0156_0151a03"/><g>喜密</g>共唱令，而作是言：“慎莫
+<lb n="6"/><supplied reason="lost">斫射，徐徐捉取。”即前後圍繞，一時而發。時五</supplied>百人同<g>聲</g>唱<supplied reason="lost">喚。</supplied>
+<lb n="T03n0156_0151a05"/><g>尒</g>時，化人以慈<supplied reason="lost">悲力愍而哀傷，尋時張弓布箭射之。時五百人，人被一箭而瘡苦痛，難可堪忍，即皆躄地，宛轉大哭，起共拔</supplied>箭。其箭<g>堅</g>
+<lb n="T03n0156_0151a08"/>固，非力<g rend="specialfont">𠩄</g>堪。<g>尒</g>時，五<supplied reason="lost">百人即懷恐怖：</supplied>“我<g>䒭今</g>
+<lb n="T03n0156_0151a09"/>者必死不<g>疑</g>。<g rend="specialfont">𠩄</g>以者何？而<g>此</g>一人，
+<lb n="7"/><supplied reason="lost">難為抗對由来未有。”</supplied>即共<supplied reason="lost">同聲說偈問曰：“卿</supplied>是何<g>䒭</g>人？<g>為</g><supplied reason="lost">是呪</supplied>術力，<g>為</g><supplied reason="lost">是龍鬼神，一箭射五百，苦痛難可陳。我䒭身歸依，為我出毒箭，随順不敢違。”尒時化人說偈荅曰：“斫瘡无過悪，</supplied>射箭<g>无過</g>怒，
+<lb n="T03n0156_0151a17"/>是<g>壮莫能</g><g rend="specialfont">𢬌</g>，<g>唯</g><supplied reason="lost">從多聞除。”尒時</supplied>化人<g>作</g>是<g>偈巳</g>，即<g rend="specialfont">𣸪</g><g>佛</g>身，放大光<g>眀</g>，遍
+<lb n="T03n0156_0151a19"/><g>照</g>
+<lb n="8"/><supplied reason="lost">十方。一切衆生遇斯光</supplied>者，盲<supplied reason="lost">者得覩，瘻者</supplied><g>得</g>申，<g>拘</g>癖<supplied reason="lost">者得</supplied>手<g>足</g>，<supplied reason="lost">若邪迷者得覩真言。總要而言，諸不稱意皆得如願。尒時，如来為五百人示教利喜，說種種法。時五百人聞法歡喜，</supplied>身瘡平<g rend="specialfont">𣸪</g>，<g>血</g><supplied reason="lost">反</supplied><g>為</g>乳，尋時
+<lb n="T03n0156_0151a24"/>即<supplied reason="lost">發阿耨多羅三</supplied>藐三菩提心，即共同<g>聲</g>而
+<lb n="T03n0156_0151a25"/><g>說偈</g>言：
+<lb n="T03n0156_0151a26"/><supplied reason="lost">“我</supplied>
+<lb n="9"/><supplied reason="lost">䒭巳發心，廣利諸</supplied><g>衆</g>生，
+<lb n="T03n0156_0151a27"/>應當<supplied reason="lost">常恭敬，随</supplied>順諸<g>佛</g>學，
+<lb n="T03n0156_0151a28"/><g rend="specialfont">𢗁</g><supplied reason="lost">佛</supplied>慈悲力，拔<supplied reason="lost">苦身心安。應當𢗁佛㤙，菩薩及善友，師長及父母，及諸衆生類，怨親心平䒭，㤙德无有二。”尒時，虛空中欲界諸天</supplied><g>憍</g>尸迦<g>䒭</g>，雨<supplied reason="lost">衆天</supplied>華，
+<lb n="T03n0156_0151b04"/>作天<g rend="specialfont">𠇞</g>樂，<supplied reason="lost">供養如来，異口</supplied>同音，而<g>說偈</g>言：
+<lb n="T03n0156_0151b05"/>“我<g>䒭</g>先世<g>福</g>，光明甚
+<lb n="10"/><supplied reason="lost">嚴飾，衆妙供養具，</supplied>利益<supplied reason="lost">扵一切。世尊甚難</supplied>遇，<g>妙</g>法亦<g>難</g><supplied reason="lost">聞，</supplied>
+<lb n="T03n0156_0151b08"/>宿<g>殖衆</g><supplied reason="lost">德夲，今遇釋中神，我䒭𢗁佛㤙，亦當發道心。我今得見佛，𠩄有三業善，為諸衆生故，迴向无上道。”尒時，諸天說</supplied>是<g>偈巳</g>，<g>遶</g><supplied reason="lost">百千匝，頭</supplied>面<g>礼佛</g>，飛<supplied reason="lost">空而去。復次，</supplied>如<g>来</g>方便慈<g rend="specialfont">𠵊</g>根力不可思議。<g>尒</g>時，毘
+<lb n="T03n0156_0151b15"/><g>舎</g>
+<lb n="11"/><supplied reason="lost">離國</supplied>有<supplied reason="lost">一婆羅門，執</supplied>著<supplied reason="lost">邪見，貪著我慢。</supplied><g>舎</g>
+<lb n="T03n0156_0151b16"/>利弗、大目<g>揵</g>連往<g>来</g>其家，<supplied reason="lost">說</supplied>法<supplied reason="lost">慰喻，而不信受，執著邪論。其家大富，財</supplied>寳<supplied reason="lost">无量。家无有子，一旦崩亡，財賄沒官。思惟是巳，奉祠諸山</supplied>及<g>諸</g>樹神，過<supplied reason="lost">九十日，其婦</supplied>便<g>覺</g>有<supplied reason="lost">娠，月滿生男。</supplied>其兒<supplied reason="lost">端</supplied><g>政</g>，人相具<g>足</g>，父<g>母愛</g><g rend="specialfont">𢗁</g>，<g>衆</g>
+<lb n="T03n0156_0151b21"/>人宗
+<lb n="12"/>敬。<supplied reason="lost">至年十二，共諸䒭侶，</supplied>出<g>外</g><supplied reason="lost">遊觀，道逢醉象，</supplied>馳<g>犇</g>踐<g>蹹</g>，即便<supplied reason="lost">命</supplied>終。父<g>母</g>聞之，<supplied reason="lost">舉聲</supplied>大<supplied reason="lost">𡘈 ，自投扵地，生狂癡心，塵圡坌身，自拔頭髮，而作是言：“一何薄命，生亡我珍！”前趣兒 𠩄，抱持死尸，舉</supplied>聲慟<g>哭</g>，絕<supplied reason="lost">而復穌，心發狂</supplied>癡，
+<lb n="T03n0156_0151b26"/>裸<supplied reason="lost">形而行，</supplied>得<supplied reason="lost">覩</supplied>如<g>来</g>。如<g>来</g>以慈<g rend="specialfont">𠵊</g>根力，化作
+<lb n="T03n0156_0151b27"/>其兒。
+<lb n="T03n0156_0151b28"/><g>尒</g>時，父母
+<lb n="13"/><supplied reason="lost">即前抱持，歡喜无量。</supplied>狂癡即<supplied reason="lost">滅，還得夲心。如来</supplied><g>尒</g>時即<g>為說</g>法，因聞法故，即發
+<lb n="T03n0156_0151c01"/>阿<supplied reason="lost">耨</supplied>多羅<supplied reason="lost">三藐三菩提心。復次，如来慈善根力不可思議。尒時，流離王起四種兵伐舍維國，得諸釋子，穿坑</supplied>埋之，坑
+<lb n="T03n0156_0151c04"/><g>悉</g>齊<supplied reason="lost">腋，令不動搖。過</supplied>一七巳，<supplied reason="lost">如</supplied><g>来尒</g>時<supplied reason="lost">以</supplied>
+<lb n="T03n0156_0151c05"/>慈善根力，即<g>化</g>其地變成浴池，其浴池水
+<lb n="14"/><supplied reason="lost">具八功德，有妙香花，𠩄</supplied>謂波<supplied reason="lost">頭摩花、分陁</supplied>利
+<lb n="T03n0156_0151c07"/><g>華</g>，青、<g>黄</g>、赤、白，大<supplied reason="lost">如</supplied>車輪，充滿其中。<supplied reason="lost">異類</supplied><g>衆</g><supplied reason="lost">鳥</supplied>相<supplied reason="lost">和悲鳴。時諸釋子見是事巳，心生歡喜，尋發阿耨多羅三藐三菩提心。發菩提心巳，時流</supplied>離王即以<g>酒</g>飲<supplied reason="lost">五百黑象，極令犇</supplied><g>酔</g>，脚<supplied reason="lost">著</supplied>鐵甲，鼻繫利<g>劒</g>，即<g>聲悪皷</g>，放諸群<g>象</g>，<supplied reason="lost">蹹</supplied>
+<lb n="T03n0156_0151c12"/>諸
+<lb n="15"/><supplied reason="lost">釋子，身</supplied>諸<supplied reason="lost">肢節，皮</supplied>骨糜<supplied reason="lost">碎，狼籍在地。以如来</supplied><g>慈</g>悲力故，身心安樂；身心安樂故，<supplied reason="lost">發菩提心；以發菩提心故，扵諸衆生得平䒭心；心平䒭故，不生瞋恚；心不瞋恚故，命終生天；得生天巳，即以天眼却</supplied><g>觀夲縁</g>，<supplied reason="lost">尋相謂言：“我䒭蒙</supplied><g>佛</g>慈<g>㤙</g>，<g rend="specialfont">𠊚</g>生<supplied reason="lost">扵天。</supplied>七<g>寳</g>宮<g>殿</g>，名衣上<g>服</g>，
+<lb n="T03n0156_0151c18"/>身諸光眀，微妙
+<lb n="16"/><supplied reason="lost">伎樂，一切樂具，</supplied><g rend="specialfont">𣅜</g><supplied reason="lost">是如来神力。是故我䒭發大悲心，</supplied>利益<g>衆</g>生，<g>随</g>有佛<g>法</g>
+<lb n="T03n0156_0151c20"/><g rend="specialfont">𠩄</g>流布<supplied reason="lost">處，</supplied><g rend="specialfont">𠰥</g>城<supplied reason="lost">邑、聚落、山林、樹下、宮殿、舍宅，有讀誦、書寫、解說其義，随流布處，稱意供給，令无乏少。若有刀兵、</supplied>疾<g>疫</g>、飢<supplied reason="lost">饉，我䒭應當晝</supplied><g>夜</g><supplied reason="lost">擁</supplied>護，心不<g>捨</g><supplied reason="lost">離。”</supplied><g>尒</g>時，諸天<g rend="specialfont">𤼲</g>是<g>願巳</g>，身命色
+<lb n="T03n0156_0151c24"/>力，光<g>眀晃</g>
+<lb n="17"/><supplied reason="lost">耀復倍扵常，歡喜踊躍，</supplied>飛<supplied reason="lost">空而去。復次，</supplied>如<g>来</g>方便<g>慈</g>善根力不可思議。<g>尒</g>時，流
+<lb n="T03n0156_0151c26"/>離<supplied reason="lost">王伐舍維國，毀害諸釋種巳，選諸釋女，擇取端正，才</supplied>能過人，<supplied reason="lost">各无數伎。取五百人，前後圍遶，作倡</supplied><g rend="specialfont">𠇞</g>樂，<g>還</g><supplied reason="lost">歸夲國。夫人、婇女</supplied>昇
+<lb n="T03n0156_0151c29"/><g>正</g><supplied reason="lost">殿上。</supplied><g>結</g><g>跏</g>趺<g>㘴</g>，<supplied reason="lost">告大</supplied><g>衆</g>言：“我<supplied reason="lost">今</supplied><g>快</g>樂，稱
+<lb n="T03n0156_0152a01"/><g rend="specialfont">𠵊</g><g>无</g>量。”時諸<supplied reason="lost">釋</supplied>
+<lb n="18"/><supplied reason="lost">女問流離王言：“汝</supplied><g>今</g>云何<supplied reason="lost">快樂？”荅言：“我得勝怨。”</supplied>諸釋女言：“汝不<g>得</g><supplied reason="lost">勝。</supplied>假使汝國一<g>切</g>四兵不敵<g>扵</g>我釋種一
+<lb n="T03n0156_0152a04"/>人，<supplied reason="lost">然我釋種</supplied>是佛<supplied reason="lost">弟子，不與物諍，</supplied>令汝<supplied reason="lost">得勝。若起悪者，汝前後三四起兵向舍維</supplied><g>國</g>，而
+<lb n="T03n0156_0152a06"/>常<supplied reason="lost">退縮。汝第一往時，</supplied>我諸<supplied reason="lost">釋</supplied>種而作是言：
+<lb n="T03n0156_0152a07"/>‘<g>此</g>流離王不識<g>㤙分</g>，<g>反</g>生<g>悪</g>逆，<g rend="specialfont">𠰥</g><supplied reason="lost">我</supplied>
+<lb n="19"/><supplied reason="lost">䒭與彼戰者，</supplied>賢愚不別，<supplied reason="lost">皂白不明。我䒭</supplied>今者宜
+<lb n="T03n0156_0152a09"/>應<g rend="specialfont">𢙢</g>怖，令彼<supplied reason="lost">退散。’</supplied>即立<supplied reason="lost">誓</supplied>令：‘今者諸人齊
+<lb n="T03n0156_0152a10"/><g>共</g>射之，令<supplied reason="lost">箭莫傷。’</supplied>即起四兵<supplied reason="lost">往逆流離，</supplied>去
+<lb n="T03n0156_0152a11"/>四<supplied reason="lost">十里，挽弓射之，箭箭相續，筈筈相拄。時流離</supplied>王見是<supplied reason="lost">事巳，即懷恐怖，退還歸</supplied>去。過<supplied reason="lost">九</supplied>
+<lb n="T03n0156_0152a13"/>十日，復起<g>四</g>兵，伐諸<g>釋</g>種。<g>尒</g>時，諸<g>釋</g>尋共
+<lb n="20"/><supplied reason="lost">議言：‘流離悪人</supplied>不知慚愧，而<supplied reason="lost">復更来，欲相危害。’尒</supplied>時，諸<g>釋復</g><supplied reason="lost">立誓限：</supplied>‘<g>今</g>日諸人齊共射<supplied reason="lost">鎧，</supplied>莫令傷人。’<supplied reason="lost">時</supplied>諸<g>釋</g>種齊<supplied reason="lost">共</supplied>射之，<g>悉</g><supplied reason="lost">令諸人 𠩄著鎧仗，鉀鉀斷壞，裸身而住。時流離王心懷怖懼，</supplied>即集<supplied reason="lost">諸臣而共議言：‘我䒭今者恐</supplied>
+<lb n="T03n0156_0152a19"/>不全<g>濟</g>。’中有<g>第</g>一大臣白大王言：‘是諸<g>釋</g>種
+<lb n="T03n0156_0152a20"/><g rend="specialfont">𣅜</g>
+<lb n="21"/><supplied reason="lost">佛弟子，持不殺</supplied>戒，<g>脩</g>行慈<supplied reason="lost">悲；若不尒者，</supplied>
+<lb n="T03n0156_0152a21"/>我䒭身命，久<g>巳</g><supplied reason="lost">殞</supplied>滅。’王<supplied reason="lost">言：‘審</supplied>如是者，更可<supplied reason="lost">前</supplied>
+<lb n="T03n0156_0152a22"/>進。’
+<lb n="T03n0156_0152a23"/><g>尒</g>時，諸<supplied reason="lost">釋斂手</supplied>而<supplied reason="lost">住，流離</supplied>軍馬<supplied reason="lost">遂至逼近。諸釋種中有一婆羅門語諸釋子：‘今衰禍</supplied>
+<lb n="T03n0156_0152a25"/>至，云何<supplied reason="lost">儼然？’諸釋荅言：‘我䒭今者</supplied>不與<g>物</g>
+<lb n="T03n0156_0152a26"/>諍，若與<g>彼</g>諍，非<g>佛弟</g>子。’時婆羅門即 
+<lb n="22"/><supplied reason="lost">嫌其言，踊出釋前，與流離戰，一箭射七。未久</supplied>之
+<lb n="T03n0156_0152a28"/><g>閒</g>，傷<g>煞</g>轉多，流<supplied reason="lost">離四兵即</supplied>還却退。時諸釋
+<lb n="T03n0156_0152a29"/>種復作<supplied reason="lost">是𢗁：‘我䒭</supplied>今<supplied reason="lost">者</supplied>不<supplied reason="lost">應與是悪人共為徒黨。’即集釋衆，共擯出是婆羅門種。既擯出巳，</supplied>流璃<g>四</g><supplied reason="lost">兵壞舍維國。以是因縁，令汝</supplied>
+<lb n="T03n0156_0152b03"/>得勝。”時流璃王即生<g>慙</g><supplied reason="lost">愧，</supplied>喚<g>旃陁</g>羅即
+<lb n="T03n0156_0152b04"/>刵耳 
+<lb n="23"/><supplied reason="lost">鼻，截斷手足。斷手</supplied><g>足巳</g>，即以車<supplied reason="lost">載，棄扵塚</supplied><g>閒</g>。時諸釋女宛轉，<supplied reason="lost">无復手</supplied>足，悲號酸<g>切</g>，
+<lb n="T03n0156_0152b06"/>苦毒<supplied reason="lost">纏</supplied>身，<supplied reason="lost">餘命无幾。</supplied>時諸釋女各稱父<supplied reason="lost">母、兄弟、姉妹者，或復稱天喚地者，苦切无量。惟其中有第一</supplied><g>釋</g>女<supplied reason="lost">告諸女言：“姉妹當知！我曾從</supplied><g>佛</g>聞：‘<g rend="specialfont">𠰥</g>有一人<g>能</g>扵運急之中<g rend="specialfont">𤼲</g><g>扵</g>
+<lb n="T03n0156_0152b10"/>一<g rend="specialfont">𢗁</g><g rend="specialfont">𢗁</g><g>佛</g>，至心
+<lb n="24"/><supplied reason="lost">歸命者，即得安</supplied>隱，各<supplied reason="lost">稱</supplied><g rend="specialfont">𠩄</g><supplied reason="lost">願。’”</supplied>時<supplied reason="lost">五百釋女</supplied><g>異</g>口同音，至心<g rend="specialfont">𢗁</g><g>佛</g>：“南<g>无</g><supplied reason="lost">釋迦牟尼</supplied>多<g>陁</g><supplied reason="lost">阿伽度、</supplied>阿羅<supplied reason="lost">訶、三藐</supplied>三佛<g>陁</g>。”復<supplied reason="lost">更</supplied>唱
+<lb n="T03n0156_0152b13"/>言：<supplied reason="lost">“苦哉！苦哉！痛哉！痛哉！嗚呼！婆伽婆、脩伽陁。”作是唱時，扵虛</supplied><g>空</g>中，以<supplied reason="lost">如来慈善根力故，起大悲雲，</supplied>雨大悲雨，雨諸女身。<g>既</g>蒙
+<lb n="T03n0156_0152b16"/>雨<g>巳</g>，身<g>體</g>手<g>足</g>還生如<supplied reason="lost">故。</supplied>
+<lb n="25"/><supplied reason="lost">諸女歡喜，俱</supplied>唱
+<lb n="T03n0156_0152b17"/>是<supplied reason="lost">言：“如来慈父，无上世</supplied><g>尊</g>，世<g>閒</g>妙藥，世<g>閒</g>眼<supplied reason="lost">目，扵三界</supplied>中能<g rend="specialfont">𢬌</g>其苦，施與<g>快</g>樂。<g rend="specialfont">𠩄</g>以者
+<lb n="T03n0156_0152b19"/>何？我䒭<g>今</g>者<g>得脫</g><supplied reason="lost">苦難。我</supplied><g>䒭</g>今者<supplied reason="lost">當𢗁佛㤙，當𢗁報㤙。”諸女𢗁言：“當以何</supplied>事而<g>報</g><supplied reason="lost">佛㤙？如来身者，金剛之</supplied>身，常住之<supplied reason="lost">身，</supplied><g>无</g>飢渴
+<lb n="T03n0156_0152b22"/>身，微妙色身，<g rend="specialfont">𢘤</g>是具<g>足</g>百千
+<lb n="26"/><supplied reason="lost">禪定、根、力、覺、</supplied>道，<supplied reason="lost">不</supplied>可思議三十二相、<supplied reason="lost">八十種</supplied><g>随</g>形之好，具二種<g>㽵</g>
+<lb n="T03n0156_0152b24"/>嚴，住<supplied reason="lost">大涅</supplied>槃，等視<g>衆</g>生如羅睺羅，怨親等<g>觀</g>，
+<lb n="T03n0156_0152b25"/>亦不<supplied reason="lost">望</supplied><g>報</g>。我<g>䒭</g>今者<supplied reason="lost">欲報</supplied>佛<g>㤙</g>，當共出<supplied reason="lost">家，脩持禁戒，護持正法。思惟是巳，</supplied>即求<g>衣鉢</g>，<supplied reason="lost">往詣王園比丘尼精舍，求</supplied>索出家。<supplied reason="lost">時有</supplied>六群比丘<supplied reason="lost">尼</supplied>見諸<supplied reason="lost">釋</supplied>女<g>年</g>時<g>㓜</g>稚，美色 
+<lb n="27"/><supplied reason="lost">端正。今云何能捨此難</supplied>捨，<supplied reason="lost">而</supplied>共<supplied reason="lost">出家？我䒭</supplied>當<g>為說</g>世<g>閒</g>五欲
+<lb n="T03n0156_0152c01"/>快樂，待<supplied reason="lost">年限過，然</supplied>後出家，不亦快乎？彼<g rend="specialfont">𠰥</g>
+<lb n="T03n0156_0152c02"/>還俗，必以衣鉢奉施我<g>䒭</g>。思惟是巳，<g>扵</g>釋女
+<lb n="T03n0156_0152c03"/>前，即以<supplied reason="lost">上事向諸女說。諸女聞巳，心懷</supplied>苦
+<lb n="T03n0156_0152c04"/><g rend="specialfont">𢙉</g>：“<g>此</g><g>安隱</g><supplied reason="lost">處，云何有大恐怖？如餚饍</supplied>飲食
+<lb n="T03n0156_0152c05"/>和以<supplied reason="lost">毒</supplied>藥。<g>此</g>比丘<g>尼</g><g rend="specialfont">𠩄</g><g>說</g>亦<g>復</g>如是！世<g>閒</g>
+<lb n="T03n0156_0152c06"/>五欲
+<lb n="28"/><supplied reason="lost">多諸過患，我巳具知，云</supplied>何而<supplied reason="lost">反讚歎其美，</supplied>而勸我<g>等</g>還歸<g>夲</g>家，<supplied reason="lost">在扵五欲？”作</supplied>是言
+<lb n="T03n0156_0152c08"/><g>巳</g>，舉<g>聲</g>大<g rend="specialfont">𡘈</g>，還<supplied reason="lost">出僧房。</supplied>時有比丘尼，名曰：
+<lb n="T03n0156_0152c09"/><g>華</g>色，即問諸女：“<supplied reason="lost">何</supplied>為啼<g rend="specialfont">𡘈</g>。”<supplied reason="lost">諸女荅言：“不果 𠩄願。”比丘尼言：“汝願</supplied>何䒭？”<g>荅</g>言：<supplied reason="lost">“願欲出家，不蒙聽許。”時華</supplied>色比丘尼<supplied reason="lost">問</supplied>言：“汝欲出家
+<lb n="T03n0156_0152c12"/>者，我能<g>度</g>汝。”諸女聞巳，心
+<lb n="29"/><supplied reason="lost">生歡喜，即便随從，度為弟子。時諸釋女</supplied>既蒙聽許，悲<g>喜</g>交集<supplied reason="lost">而作是言：“和上！</supplied>當知我䒭在家，<g>衆</g>苦非一，
+<lb n="T03n0156_0152c15"/>親族喪亡，割削耳鼻，截斷<supplied reason="lost">手足，</supplied><supplied reason="lost">禍患滋甚。”</supplied><supplied reason="lost">尒時，和上報諸</supplied><supplied reason="lost">弟子：“汝䒭辛苦，</supplied>何<g>足</g>言也？我<supplied reason="lost">在家時，荷負衆苦，其事</supplied><g>衆</g>多。”時諸釋女長<g>跪</g>
+<lb n="T03n0156_0152c18"/>白<g>師</g>：“<g>願說</g>在<g>家亲苦囙</g><g>縁</g>！”
+<lb n="T03n0156_0152c19"/><g>尒</g>
+<lb n="30"/><supplied reason="lost">時，華色</supplied>比<supplied reason="lost">丘尼即入三昧，以神通力，放大</supplied>光<g rend="specialfont">眀</g>，照<g rend="specialfont">𨵁</g>浮提，請召有<supplied reason="lost">縁天龍、鬼神</supplied>人及
+<lb n="T03n0156_0152c21"/>非人，<supplied reason="lost">扵</supplied>大<g>衆</g>中，即自<g>說</g>言：“我在家時，是<g>舎</g>
+<lb n="T03n0156_0152c22"/>衛<g>國</g>人，父<g>母</g><supplied reason="lost">嫁</supplied>我與<g>北</g><supplied reason="lost">方人。</supplied><supplied reason="lost">彼國風俗，其婦有娠，埀欲產時，</supplied><g>還</g>父<g>母</g>家。<supplied reason="lost">如是次第，數年生子。後復</supplied>有身，<g>埀</g>產之日，<g rend="specialfont">𣅜</g><g>乗</g>車<g>馬</g>，夫妻
+<lb n="T03n0156_0152c25"/>相<g>将</g>，<g rend="specialfont">𨺔</g>父<g>母</g>家。中 
+<lb n="31"/><supplied reason="lost">路有河，</supplied>其<supplied reason="lost">水瀑長，其路曠絕，多諸賊</supplied>難。既至河巳，不能<g>得</g>渡，<supplied reason="lost">住宿</supplied>岸<supplied reason="lost">邊。</supplied><g>扵</g>初夜時，我<g>腹</g><supplied reason="lost">卒</supplied>痛，即便起<g>㘴</g>，未久之<g>閒</g>，
+<lb n="T03n0156_0152c28"/>即便勉身，生一<g>男</g>兒。岸邊<supplied reason="lost">草中，有大毒虵，聞新血香，即来趣我。未至</supplied>我<g rend="specialfont">𠩄</g>，我夫<supplied reason="lost">及奴眠在道中，虵至奴𠩄，尋便</supplied>螫<supplied reason="lost">殺。</supplied>前至夫<g rend="specialfont">𠩄</g>，夫
+<lb n="T03n0156_0153a02"/>眠不<g>覺</g>，亦螫夫<g>煞</g>。我時唱喚：‘<g rend="specialfont">虵</g>
+<lb n="32"/><supplied reason="lost">来！虵来！’喚</supplied>夫<supplied reason="lost">不</supplied>應，<supplied reason="lost">夫、奴巳死。尒時，毒</supplied><g rend="specialfont">虵</g>亦螫牛、馬。至日出
+<lb n="T03n0156_0153a04"/><g>巳</g>，其夫<supplied reason="lost">身體膖脹爛</supplied>壞，骨節解散，狼籍在
+<lb n="T03n0156_0153a05"/>地。憂悲<g rend="specialfont">𢙢</g>怖，悶<g rend="specialfont">絶</g>躃地，舉<g>聲</g>大<g rend="specialfont">𡘈</g>，以手<supplied reason="lost">搥胸，自拔頭髮，塵圡坌身，尋復悶</supplied><g rend="specialfont">絶</g>，<g>舉</g>身<g>投</g><supplied reason="lost">骨。如是憂苦，經留數日，獨</supplied>在岸邊。<supplied reason="lost">其</supplied>水漸
+<lb n="T03n0156_0153a08"/>小。<g>荷</g>負小兒，以手<g>牽</g>持，其新產者，
+<lb n="33"/><supplied reason="lost">以裙盛之，銜著口中，</supplied>即前入水。<supplied reason="lost">正到河半，</supplied>反視大兒，
+<lb n="T03n0156_0153a10"/>見一猛虎<supplied reason="lost">犇走馳逐，</supplied>開口唱喚，口即失裙，嬰
+<lb n="T03n0156_0153a11"/>兒<g>沒</g>水，以手<g>探</g>摸而竟不獲。其<g>背</g>上者，失手
+<lb n="T03n0156_0153a12"/><g>落</g>水，<supplied reason="lost">尋復沒喪。其岸上者，為虎𠩄食。我</supplied>見是以，心肝<g>分</g><supplied reason="lost">裂，口吐熱血，舉聲大哭：‘恠哉！</supplied><g>恠</g>
+<lb n="T03n0156_0153a14"/>哉！我<supplied reason="lost">今一旦</supplied>見<g>此</g>禍<g>酷</g>。’即到岸上，悶<g>绝躃</g>地。
+<lb n="T03n0156_0153a15"/>未<g>久</g>
+<lb n="34"/><supplied reason="lost">之閒，有大伴至，尒</supplied>時伴<supplied reason="lost">中有一長者，是</supplied>
+<lb n="T03n0156_0153a16"/>我父<g>母</g>舊<g rend="specialfont">𠩄</g>知識，我即前<supplied reason="lost">問父</supplied>母消息。<g>尒</g>時，
+<lb n="T03n0156_0153a17"/>長者即<g>荅</g>我言：‘汝父母家昨夜<supplied reason="lost">失</supplied>火，<g rend="specialfont">𠩄</g>燒<g>蕩</g>
+<lb n="T03n0156_0153a18"/>盡，父母<g>亦</g>喪。’我聞<supplied reason="lost">是巳，悶絕躃地，良久乃穌。未久之</supplied>閒，有五百群<supplied reason="lost">賊即壞衆伴。尒時，賊主便</supplied><g>将</g>我去，<supplied reason="lost">作賊主</supplied>婦法，常<g>使</g>守門。<g rend="specialfont">𠰥</g>有<g>緩急</g>，
+<lb n="T03n0156_0153a21"/><g>為</g>人<g rend="specialfont">𠩄</g>逐，
+<lb n="35"/><supplied reason="lost">湏速開門。後扵</supplied>一時，夫<supplied reason="lost">與群賊共</supplied>
+<lb n="T03n0156_0153a22"/>行抄劫。時<g>尒</g>，財主<supplied reason="lost">王</supplied>及聚<g>落</g>并力<supplied reason="lost">馳逐，</supplied>即還其家。<g>尒</g>
+<lb n="T03n0156_0153a24"/>時，其婦在其<g>舎</g>内勉身生子，夫在門<g>外</g>再三
+<lb n="T03n0156_0153a25"/>喚，内<g>无</g>人開門。
+<lb n="T03n0156_0153a26"/><g>尒</g>時，<supplied reason="lost">賊主即作是𢗁：今此婦者欲危</supplied><g rend="specialfont">𡧱</g>我。思惟是<supplied reason="lost">巳，即縁牆入，語其婦言：</supplied>‘以<g>何事</g>故，不
+<lb n="T03n0156_0153a28"/>開門也？’婦言：‘<g>以產</g>生故，而不及<g>耳</g>。’<g>尒</g>時，賊
+<lb n="36"/><supplied reason="lost">主見是事巳，瞋</supplied>恚小<supplied reason="lost">息，</supplied>語<supplied reason="lost">其婦言：‘</supplied>人有娠
+<lb n="T03n0156_0153b01"/>者，<supplied reason="lost">便當有</supplied>子。汝<g>為產</g>故，危害<g>扵</g>我，用是子<g>為</g>？
+<lb n="T03n0156_0153b02"/>速往<g>煞</g>之。’<g>尒</g>時，其婦心生憐愍，不忍<g>煞</g>之。
+<lb n="T03n0156_0153b03"/><g>尒</g>時，賊主<supplied reason="lost">尋拔刀斫，解斷手足，語其婦言：‘汝可</supplied>還<g>噉</g>，<g rend="specialfont">𠰥</g>不<supplied reason="lost">食者，當斷汝頭！’尒時，其</supplied>婦以
+<lb n="T03n0156_0153b05"/><g rend="specialfont">𢙢</g>怖故，即還食之。既還食<g>巳</g>，<supplied reason="lost">瞋</supplied><g>恚</g>便息。其夫
+<lb n="T03n0156_0153b06"/><g>扵</g>
+<lb n="37"/><supplied reason="lost">後，續復劫盜，</supplied><g>為</g><supplied reason="lost">王</supplied><g rend="specialfont">𠩄</g><supplied reason="lost">得，</supplied>即<supplied reason="lost">治其</supplied>罪。治賊
+<lb n="T03n0156_0153b07"/>之法<supplied reason="lost">，要斷</supplied>其命，合婦生埋。<supplied reason="lost">我時身體</supplied>著妙瓔
+<lb n="T03n0156_0153b08"/>珞。<g>尒</g>時，有人貪利瓔珞，<g>扵</g>後夜時，即便開<supplied reason="lost">塚，</supplied>
+<lb n="T03n0156_0153b09"/>取我瓔<supplied reason="lost">珞，并将我去。復經少時，王家伺官即伺捉</supplied><g>得</g>，以律<g>断</g>之，如<supplied reason="lost">治賊罪。治賊罪法，即斷其命，</supplied>合婦<supplied reason="lost">生埋。</supplied>埋之不<g>固</g>，<supplied reason="lost">扵</supplied>後<g>夜</g>時，多諸
+<lb n="T03n0156_0153b12"/><g rend="specialfont">𧆞</g>狼，把<g rend="specialfont">𤼲</g>塚<supplied reason="lost">開，</supplied>
+<lb n="38"/><supplied reason="lost">食噉死尸。我因此故，尋時得</supplied>出。既<g rend="specialfont">𠊚</g>出巳，<supplied reason="lost">荒錯迷悶，</supplied>不知東<g>西</g>，即<supplied reason="lost">便馳走，路見</supplied>多人，<g>即</g>便問言：‘諸人當知！<g>我</g>今<g>苦</g>
+<lb n="T03n0156_0153b15"/><g rend="specialfont">𢙉</g>，何<g>處</g>能有忘憂除患？’時有<supplied reason="lost">長老婆羅門䒭，以憐愍心，即語</supplied>我言：‘<g>曽</g>聞<g>釋</g><supplied reason="lost">迦牟尼佛法之中，多諸安隱，</supplied><g>无</g>諸<supplied reason="lost">衰 𢙉 。’我</supplied>聞是<g>巳</g>，心生<g>歡</g>
+<lb n="T03n0156_0153b18"/><g>喜</g>，<g>詣</g>大<g>愛道</g>憍 
+<lb n="39"/><supplied reason="lost">曇彌比丘尼𠩄出家，次第脩習，</supplied>即得道果，<supplied reason="lost">三明六通，</supplied>具八解脫。以是<g>囙</g><supplied reason="lost">縁，</supplied>汝䒭<supplied reason="lost">當</supplied>知！<supplied reason="lost">我</supplied>在家時，勤<g>苦</g>如是，以是<g>囙縁</g>，
+<lb n="T03n0156_0153b21"/>自<supplied reason="lost">致</supplied><g>得</g>道。”時諸<g>釋</g>女聞是語<g>巳</g>，<supplied reason="lost">心大歡喜，得法眼浄。諸會聽</supplied><g>衆</g>各<g rend="specialfont">𤼲</g><g rend="specialfont">𠩄</g><g>願</g>，<supplied reason="lost">歡喜而去。尒時，佛姨母</supplied>憍曇<g>弥</g>比丘尼<supplied reason="lost">告</supplied>一<g>切</g>比丘尼、<g>式</g>
+<lb n="T03n0156_0153b24"/>叉摩<g>尼</g>、沙<g>弥尼</g>、<g>優</g>婆
+<lb n="40"/><supplied reason="lost">夷及一切女人，而作是言：“佛法大利，一</supplied>切功德，三種果報，唯有如<g>来</g>
+<lb n="T03n0156_0153b26"/><g>佛</g>法<g>海</g>中<supplied reason="lost">乃具有之，一切</supplied><g>衆</g>生<g rend="specialfont">𣅜</g>悉有<g>分</g>，而
+<lb n="T03n0156_0153b27"/>我<g>䒭</g>一<g>切</g>女人，如<g>来</g>不聽。以一<g>切</g>女人多諸
+<lb n="T03n0156_0153b28"/><g>疑</g>惑，<supplied reason="lost">執著難捨。以執著故，使諸結</supplied>業<g>无</g>量<g>纏</g>，癡<supplied reason="lost">愛覆心。覆心重故，愛水</supplied><g rend="specialfont">𠩄</g><g>沒</g>，不能<supplied reason="lost">自</supplied>出
+<lb n="T03n0156_0153c01"/>故。以<supplied reason="lost">二</supplied><g>䒭</g>智故，<g>懈</g>怠<g>慢惰</g>故，現身不 
+<lb n="41"/><supplied reason="lost">能莊嚴菩提，獲得三十二相故，扵生死中失轉輪聖王𠩄</supplied>有勝果。以十<g>善</g>法攝<g>衆</g><supplied reason="lost">生故，亦失</supplied><g>无</g>
+<lb n="T03n0156_0153c04"/>上梵王之位，能<g>為</g>建立<g>正法</g>，<g>勸</g><g rend="specialfont">𤼲</g>諮請，使
+<lb n="T03n0156_0153c05"/>一<g>切衆</g>生，<g rend="specialfont">𠊚</g>利<supplied reason="lost">樂故。是故如来不聽女人樂為</supplied>弟子。天魔波旬<supplied reason="lost">及諸邪見一切外道，長</supplied>夜
+<lb n="T03n0156_0153c07"/><g>悪邪</g>，<supplied reason="lost">執著</supplied><g>邪</g>論，殘滅<g>正</g>法，<g>毀佛</g>法<g>僧</g>。是故如
+<lb n="T03n0156_0153c08"/><g>来</g>
+<lb n="42"/><supplied reason="lost">不聽女人樂入佛</supplied>法。我<supplied reason="lost">為一切</supplied>諸女人故，
+<lb n="T03n0156_0153c09"/>三請如来，<supplied reason="lost">欲</supplied>求佛法，如<g>来</g>至三，亦不聽許。<supplied reason="lost">時我不果</supplied><g rend="specialfont">𠩄</g>願，心懷悵恨，憂悲苦<g rend="specialfont">𢙉</g>，即出祇
+<lb n="T03n0156_0153c11"/>桓，悲<g>涙</g>滿目。
+<lb n="T03n0156_0153c12"/><g>尒</g>時，阿<g>難</g>即<supplied reason="lost">問我言：‘母人何故憂愁如此？’</supplied>
+<lb n="T03n0156_0153c13"/>我時即<g>報</g>侍者阿<supplied reason="lost">難：‘欲求出家，脩行佛</supplied>法，三
+<lb n="T03n0156_0153c14"/>請如<g>来</g>，如<g>来</g>不許，以是<g>囙縁</g>，我<g>憂</g>愁耳。’<g>尒</g>時，
+<lb n="T03n0156_0153c15"/>阿 
+<lb n="43"/><supplied reason="lost">難即報我言：‘母</supplied>人莫愁，<supplied reason="lost">我當啟</supplied>請如<g>来</g>，使<supplied reason="lost">母</supplied>人得入佛法。’憍曇<g>弥</g>聞是語<supplied reason="lost">巳，心大</supplied>歡
+<lb n="T03n0156_0153c17"/><g>喜</g>。<supplied reason="lost">尒</supplied>時，<g>阿</g><supplied reason="lost">難入白</supplied>佛言：‘世<g>尊</g>！<g>今</g>欲<g>從佛啟</g>
+<lb n="T03n0156_0153c18"/>請一<g>願</g>。’<g>佛</g><supplied reason="lost">言：‘聽汝說之！’阿難白佛言：‘憍曇彌</supplied><g>母</g>人者，乳<g>麩</g>養<supplied reason="lost">育如来色身，至今得佛，</supplied>
+<lb n="T03n0156_0153c20"/>依<g>囙母</g><supplied reason="lost">人之</supplied><g rend="specialfont">𠩄</g>成立，<supplied reason="lost">母</supplied>人<g>扵</g>如<g>来</g>有大<g>㤙分</g>。
+<lb n="T03n0156_0153c21"/>如<g>来</g><supplied reason="lost">猶</supplied><g>尚</g>
+<lb n="44"/><supplied reason="lost">聽扵一切衆生入佛法中，況扵母人而</supplied>不聽<supplied reason="lost">許。’佛告阿難：</supplied>‘如汝<g rend="specialfont">𠩄</g><g>說</g>。如<g>来</g>非不知母人<supplied reason="lost">扵如</supplied>
+<lb n="T03n0156_0153c24"/><g>来</g><g rend="specialfont">𠩄</g>有是重㤙，但不樂使女人入佛法中。如
+<lb n="T03n0156_0153c25"/><g>来</g><g rend="specialfont">𠰥</g>聽女人入<supplied reason="lost">佛法中者，正法當漸微漸滅</supplied>
+<lb n="T03n0156_0153c26"/>扵五百歲，是故如<supplied reason="lost">来不樂喜聽女人入佛法</supplied>
+<lb n="T03n0156_0153c27"/>中。’<g>尒</g>時，阿<supplied reason="lost">難頭面</supplied><g>礼</g>佛足，長<g>跪</g>叉手，重白<g>佛</g>
+<lb n="T03n0156_0153c28"/>言：‘世<g>尊</g>！
+<lb n="45"/><supplied reason="lost">阿難自𢗁：過去諸佛具四部衆，而我釋迦如来獨不具耶？’</supplied>佛告阿難：‘<g rend="specialfont">𠰥</g>憍曇<supplied reason="lost">彌愛樂</supplied><g>佛</g>法，<g rend="specialfont">𤼲</g>大精<supplied reason="lost">進，</supplied>清<g>浄脩</g>習八敬之法者，
+<lb n="T03n0156_0154a02"/>聽入<g>佛</g>法。’阿<g>難</g>即時<supplied reason="lost">頭面礼佛，右遶三匝，即便出外，</supplied>白<g>母</g>人言：‘阿<g>難巳</g><supplied reason="lost">勸請如来，得使母人奉持</supplied>佛法。’<supplied reason="lost">憍曇</supplied><g>弥</g>聞是語<g>巳</g>，心大<g>歡喜</g>，
+<lb n="T03n0156_0154a05"/>白<g>阿難</g>言：
+<lb n="46"/><supplied reason="lost">‘善哉阿難！乃能慇懃勸請如来，得使母人稱遂夲願。’</supplied>阿難具宣如<g>来</g>慇<g>懃</g>之
+<lb n="T03n0156_0154a07"/>教，<supplied reason="lost">母人</supplied>聞<g>巳</g>，悲喜交集。而我身者，是<g>无</g>常
+<lb n="T03n0156_0154a08"/>身，今日乃<g>得</g>貿<g>易</g><supplied reason="lost">寳身。今我命者，𢗁 𢗁遷滅，代謝</supplied>不定，始<g>扵</g>今日<supplied reason="lost">貿易寳命。今我</supplied><g rend="specialfont">𠩄</g><supplied reason="lost">有身命</supplied>財者，<supplied reason="lost">衆</supplied>縁<g rend="specialfont">𠩄</g><supplied reason="lost">共，无</supplied>有真主，<g>今</g>日乃<g>得貿</g>易
+<lb n="T03n0156_0154a11"/><g>寳</g>
+<lb n="47"/><supplied reason="lost">財。我思惟如是功德利故，扵阿難𠩄，深生恭敬供養</supplied>之想，白言：‘大德阿難！<g>願</g>不有慮！
+<lb n="T03n0156_0154a13"/>如<g>来</g>祕教當盡奉行，<supplied reason="lost">假</supplied>使喪<supplied reason="lost">失</supplied>身命，<supplied reason="lost">終</supplied>不退
+<lb n="T03n0156_0154a14"/>失。’如<g>来</g>即<supplied reason="lost">當宣說微妙八敬之法，難可毀</supplied>
+<lb n="T03n0156_0154a15"/>犯。
+<lb n="T03n0156_0154a16"/><g>尒</g>時，<g>憍</g>曇<supplied reason="lost">彌母人即以大悲熏脩其心，普為未来一切</supplied>女人重白<g>佛</g>言：‘世<g>尊</g>！<g rend="specialfont">𠰥</g>當未<g>来</g>
+<lb n="48"/><supplied reason="lost">悪世之中，有善女人信樂愛敬扵佛法者，唯願聽許，得蒙</supplied>其例！’佛言：‘善<g>哉</g>！<g rend="specialfont">𠰥</g>有<supplied reason="lost">女人</supplied>護<g>持</g>法，漸次<g>脩</g>學<supplied reason="lost">戒</supplied>、施、多聞及諸<g>善</g>法，在家、出
+<lb n="T03n0156_0154a21"/>家、<supplied reason="lost">三歸、五戒乃至具戒，及諸度脫諸助</supplied>道法，
+<lb n="T03n0156_0154a22"/>皆<g rend="specialfont">𢘻</g>聽<supplied reason="lost">許，恣意脩習，亦得是三種果報：人、天、泥</supplied>洹。’時憍曇<g>弥</g>聞是<g>說</g><supplied reason="lost">巳</supplied>，心生<g>歡</g>
+<lb n="49"/><supplied reason="lost">而白佛言：‘世尊！若是果報，正是佛㤙。’佛言：‘莫作是</supplied>
+<lb n="T03n0156_0154a25"/>說。如<g>来</g>終不有<g>㤙</g><supplied reason="lost">扵</supplied>諸<g>衆</g>生，如<g>来終</g>不<g>扵</g>諸
+<lb n="T03n0156_0154a26"/><g>衆</g>生而計有<g>㤙</g>。計有<g>㤙</g>者，則破如<g>来</g>平<g>䒭</g><supplied reason="lost">之心。憍曇彌！當知如来扵諸衆生</supplied>計有<g>㤙</g>、无<g>㤙</g><supplied reason="lost">者，无有平䒭。何以故？𠰥有衆生毀</supplied>害扵<g>佛</g>，如
+<lb n="T03n0156_0154a29"/>来不瞋；<g rend="specialfont">𠰥</g><supplied reason="lost">有衆生以</supplied>栴<supplied reason="lost">檀汁</supplied>
+<lb n="50"/><supplied reason="lost">塗如来身，如来 不喜。如来普扵衆生怨親䒭觀。唯是</supplied>阿難，非
+<lb n="T03n0156_0154b02"/>如来也。以阿<g>難</g>故，令諸女人<g>得</g>入佛<supplied reason="lost">法。</supplied>憍
+<lb n="T03n0156_0154b03"/><supplied reason="lost">曇</supplied>彌！未<g>来</g>末世，<g rend="specialfont">𠰥</g>有比丘尼及諸一<g>切</g>諸<supplied reason="lost">善女人常當至心𢗁阿難㤙，</supplied>稱名、供<g>養</g>、<g>恭</g><supplied reason="lost">敬、尊重、讚歎，令不斷</supplied><g rend="specialfont">絶</g>。<supplied reason="lost">若</supplied>不能<supplied reason="lost">常，晝</supplied><g>夜</g><supplied reason="lost">六</supplied>時令心<supplied reason="lost">不忘。’”時憍曇</supplied><g>弥</g>告 
+<lb n="51"/><supplied reason="lost">諸比丘尼及一切諸善女人，而作是言：“我䒭應</supplied>當<supplied reason="lost">至心歸</supplied>命阿<g>難</g>大<g>師</g>。
+<lb n="T03n0156_0154b08"/><g rend="specialfont">𠰥</g>有女人欲求<g>安</g>隱吉<supplied reason="lost">祥果報，</supplied>常當<g>扵</g>二月
+<lb n="T03n0156_0154b09"/>八日、八月八日，著<g>浄</g>潔衣，至心<supplied reason="lost">受持，八戒齋法，晝夜六時建</supplied>大精進，阿<g>難</g><supplied reason="lost">即以大威神力，應聲護助，如</supplied><g>願</g>即<supplied reason="lost">得。”</supplied>時<g>㑹</g>大<g>衆</g>聞<supplied reason="lost">法歡喜，右遶</supplied>而去。
+<lb n="52"/>
+<lb n="T03n0156_0154b13"/><supplied reason="lost">《大方便佛報恩經》卷第五</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="TC_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">大空王佛</title>
+                <title xml:lang="en">Buddha King of Great Emptiness</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>TC（摩崖原石）</repository>
+                        <idno type="inventory">TC_1</idno>
+                        <idno type="EDEp">TC_1</idno>
+                        <idno type="jinshi">sutra-000275</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:foming">
+                        <summary>Buddha King of Great Emptiness</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <material ref="sino:material:shihuiyan"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="33"/>
+                                        <height quantity="70"/>
+                                    </dimensions>
+                                </support>
+                                <condition>除了最後一字之外，損泐嚴重 / apart from last character very poor</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>“雙鈎”刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="17" max="37"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate n="北齊，北周" cert="low" datingMethod="#gregorian-converted">北齊，北周</origDate>
+                            <origPlace corresp="place-tianchi"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>天池山1號2009年拓片。山東省石刻藝術博物館典藏。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">104, 120</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">104</citedRange></bibl>
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">174</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">14</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#MaZhongli2003"/><citedRange unit="page">262</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">104</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">104</citedRange></bibl>
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">174</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">14</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="TC_r_1_total_IMG_4255-2.JPG">Mount Tianchi, rock carving TC 1; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="TC_1.jpg">Rubbing of TC 1</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:TC_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<persName>大空王佛</persName>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Buddha King of Great Emptiness</p>
+            </div>
+        </body>
+    </text>
+</TEI>

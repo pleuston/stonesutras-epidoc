@@ -1,0 +1,271 @@
+{
+  "site": "CLS",
+  "generated": "POC",
+  "grid_total": 220,
+  "joined": 134,
+  "join_rate": 0.609,
+  "perSource": {
+    "CLS_1": {
+      "total": 98,
+      "joined": 62,
+      "rate": 0.63
+    },
+    "CLS_9.4": {
+      "total": 4,
+      "joined": 0,
+      "rate": 0
+    },
+    "CLS_2": {
+      "total": 11,
+      "joined": 2,
+      "rate": 0.18
+    },
+    "CLS_3": {
+      "total": 5,
+      "joined": 2,
+      "rate": 0.4
+    },
+    "CLS_4": {
+      "total": 16,
+      "joined": 5,
+      "rate": 0.31
+    },
+    "CLS_5": {
+      "total": 38,
+      "joined": 32,
+      "rate": 0.84
+    },
+    "CLS_6": {
+      "total": 26,
+      "joined": 20,
+      "rate": 0.77
+    },
+    "CLS_7": {
+      "total": 3,
+      "joined": 0,
+      "rate": 0
+    },
+    "CLS_8": {
+      "total": 8,
+      "joined": 8,
+      "rate": 1
+    },
+    "CLS_9.3": {
+      "total": 3,
+      "joined": 3,
+      "rate": 1
+    },
+    "CLS_9.2": {
+      "total": 4,
+      "joined": 0,
+      "rate": 0
+    },
+    "CLS_9.1": {
+      "total": 4,
+      "joined": 0,
+      "rate": 0
+    }
+  },
+  "unmatched": [
+    {
+      "locus": "CLS_1:1:5",
+      "char": "白",
+      "reason": "char-mismatch (grid=白 ≠ edition=文)"
+    },
+    {
+      "locus": "CLS_1:1:6",
+      "char": "佛",
+      "reason": "char-mismatch (grid=佛 ≠ edition=殊)"
+    },
+    {
+      "locus": "CLS_1:1:7",
+      "char": "言",
+      "reason": "char-mismatch (grid=言 ≠ edition=師)"
+    },
+    {
+      "locus": "CLS_1:5:7",
+      "char": "量",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:7:7",
+      "char": "明",
+      "reason": "char-mismatch (grid=明 ≠ edition=朙)"
+    },
+    {
+      "locus": "CLS_1:8:6",
+      "char": "分",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:8:7",
+      "char": "亝",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:9:5",
+      "char": "是",
+      "reason": "char-mismatch (grid=是 ≠ edition=名)"
+    },
+    {
+      "locus": "CLS_1:9:6",
+      "char": "名",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:9:7",
+      "char": "般",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:10:4",
+      "char": "蜜",
+      "reason": "char-mismatch (grid=蜜 ≠ edition=亦)"
+    },
+    {
+      "locus": "CLS_1:10:5",
+      "char": "亦",
+      "reason": "char-mismatch (grid=亦 ≠ edition=名)"
+    },
+    {
+      "locus": "CLS_1:10:6",
+      "char": "名",
+      "reason": "char-mismatch (grid=名 ≠ edition=菩)"
+    },
+    {
+      "locus": "CLS_1:10:7",
+      "char": "菩",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:11:4",
+      "char": "薩",
+      "reason": "char-mismatch (grid=薩 ≠ edition=行)"
+    },
+    {
+      "locus": "CLS_1:11:5",
+      "char": "行",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:11:6",
+      "char": "處",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:11:7",
+      "char": "非",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:12:4",
+      "char": "行",
+      "reason": "char-mismatch (grid=行 ≠ edition=處)"
+    },
+    {
+      "locus": "CLS_1:12:5",
+      "char": "處",
+      "reason": "char-mismatch (grid=處 ≠ edition=入)"
+    },
+    {
+      "locus": "CLS_1:12:6",
+      "char": "悉",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:12:7",
+      "char": "入",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:13:1",
+      "char": "壹",
+      "reason": "char-mismatch (grid=壹 ≠ edition=非)"
+    },
+    {
+      "locus": "CLS_1:13:2",
+      "char": "乗",
+      "reason": "char-mismatch (grid=乗 ≠ edition=行)"
+    },
+    {
+      "locus": "CLS_1:13:3",
+      "char": "名",
+      "reason": "char-mismatch (grid=名 ≠ edition=何)"
+    },
+    {
+      "locus": "CLS_1:13:4",
+      "char": "非",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:13:5",
+      "char": "行",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:13:6",
+      "char": "處",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:13:7",
+      "char": "何",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:14:1",
+      "char": "以",
+      "reason": "char-mismatch (grid=以 ≠ edition=故)"
+    },
+    {
+      "locus": "CLS_1:14:2",
+      "char": "故",
+      "reason": "char-mismatch (grid=故 ≠ edition=念)"
+    },
+    {
+      "locus": "CLS_1:14:3",
+      "char": "無",
+      "reason": "char-mismatch (grid=無 ≠ edition=作)"
+    },
+    {
+      "locus": "CLS_1:14:4",
+      "char": "念",
+      "reason": "char-mismatch (grid=念 ≠ edition=故)"
+    },
+    {
+      "locus": "CLS_1:14:5",
+      "char": "無",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:14:6",
+      "char": "作",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_1:14:7",
+      "char": "故",
+      "reason": "row-beyond-carved (supplied/lost?)"
+    },
+    {
+      "locus": "CLS_9.4:1:1",
+      "char": "大",
+      "reason": "no-edition"
+    },
+    {
+      "locus": "CLS_9.4:1:2",
+      "char": "空",
+      "reason": "no-edition"
+    },
+    {
+      "locus": "CLS_9.4:1:3",
+      "char": "王",
+      "reason": "no-edition"
+    },
+    {
+      "locus": "CLS_9.4:1:4",
+      "char": "佛",
+      "reason": "no-edition"
+    }
+  ]
+}

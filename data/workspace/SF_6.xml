@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="SF_6">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">石佛寺碑6號：弘治十年題記</title>
+                <title xml:lang="en">SF 6: Colophon of 1497</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>SF（摩崖原石）</repository>
+                        <idno type="inventory">SF_6</idno>
+                        <idno type="EDEp">SF_6</idno>
+                        <idno type="jinshi">sutra-000264</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>SF 6: Colophon of 1497</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="7.1"/>
+                                        <height quantity="35.5"/>
+                                    </dimensions>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="2" writtenLines="14" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="1" max="3"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-shifomonasterystele"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>拓本A：石佛寺碑6號拓本。濟南市山東石刻藝術博物館藏。2007年拍攝。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">163</citedRange></bibl>
+                        <bibl><ref target="#Sakagami2013"/><citedRange unit="page">566</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">2, 20: 14859</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">1, 19: 14475</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">1, 26: 19871</citedRange></bibl>
+                        <bibl><ref target="#Tieqiaojinshiba"/><citedRange unit="page">1, 25: 19312–19313</citedRange></bibl>
+                        <bibl><ref target="#Pingjinguanjinshicuibian"/><citedRange unit="page">2, 4: 2478</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 30</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">1, 28: 21183–21184</citedRange></bibl>
+                        <bibl><ref target="#JuyeXianzhi1846"/><citedRange unit="page">juan 20: 3</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">1, 26: 19549</citedRange></bibl>
+                        <bibl><ref target="#Shanzuonanbeichaoshikecunmu"/><citedRange unit="page">2, 20: 14886</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">2, 12: 9061</citedRange></bibl>
+                        <bibl><ref target="#Hori1917"/><citedRange unit="page">426</citedRange></bibl>
+                        <bibl><ref target="#Sekino_Tokiwa1925_31"/><citedRange unit="page">1: 164</citedRange></bibl>
+                        <bibl><ref target="#Tokiwa_Sekino1939-1941"/><citedRange unit="page">11: 73–74</citedRange></bibl>
+                        <bibl><ref target="#BJTSG1989"/><citedRange unit="page">7: 141</citedRange></bibl>
+                        <bibl><ref target="#LiJingjie1995"/><citedRange unit="page">211, no. 31–32</citedRange></bibl>
+                        <bibl><ref target="#LiJingjie1997c"/><citedRange unit="page">85–86</citedRange></bibl>
+                        <bibl><ref target="#Zhou_Xu1997"/><citedRange unit="page">70</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2001d"/><citedRange unit="page">44, 48, pl. 19</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">5</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">12 or 15–16 or 17? $$$</citedRange></bibl>
+                        <bibl><ref target="#Lai_Hu2006b"/><citedRange unit="page">133</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">162–165</citedRange></bibl>
+                        <bibl><ref target="#LiuShufen2008"/><citedRange unit="page">$$$ where?</citedRange></bibl>
+                        <bibl><ref target="#LiuShufen2008a"/><citedRange unit="page">146, 153–158</citedRange></bibl>
+                        <bibl><ref target="#LiuShufen2010"/><citedRange unit="page">335–336</citedRange></bibl>
+                        <bibl><ref target="#Sakagami2013"/><citedRange unit="page">563–566</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 70–71</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="SF_6_photos_combined.tif">SF 6 on the left side of the stele; photographs taken in 2007</ref></bibl>
+                        <bibl><ref target="SF_6_rubbingB.jpg">SF 6, detail of rubbing C; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="SF_6_milchglas.tif">Location of SF 6 on the stele; rubbing A; photograph taken in 2007</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:SF_6"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>弘治十年十月十七日重立。住持道<g>乂</g>， 
+<lb n="2"/>大都維那賀芒女。
+<lb n="-2"/>發心李安（？）。
+<lb n="-1"/>化主圓學。
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem>弘治</lem><rdg wit="YKJ">太和</rdg></app>
+<app><lem>十</lem><rdg wit="YKJ">七</rdg></app>
+<app><lem>乂</lem><rdg wit="YKJ">文</rdg></app>
+<app><lem>賀芒女</lem><rdg wit="YKJ">慶 𡝣</rdg></app>
+<app><lem>圓</lem><rdg wit="YKJ">柳</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>Newly erected on the seventeenth day of the tenth month of the tenth year of the Hongzhi era [of the Ming dynasty, November 11, 1497] by Abbot Daoyi and Great Chief Overseer He Mangnü. Li An (?), who set forth his mind, and fundraiser Yuanxue.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

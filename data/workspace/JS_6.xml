@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JS_6">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《文殊師利所説摩訶般若波羅蜜經》九十八字節文</title>
+                <title xml:lang="en">Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JS（摩崖原石）</repository>
+                        <idno type="inventory">JS_6</idno>
+                        <idno type="EDEp">JS_6</idno>
+                        <idno type="jinshi">sutra-000130</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="340"/>
+                                        <height quantity="685"/>
+                                    </dimensions>
+                                </support>
+                                <condition>佚失 / stone lost</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="6" writtenLines="14" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法、“U”形刻法和“凵”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="31" max="45"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0575" n="武平六年紀年" when-custom="武平:6" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">武平六年紀年</origDate>
+                            <origPlace corresp="place-jian"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Set of 36 sheets of rubbings of single characters of JS 6. Shandong Museum in Jinan. Published in Mount Jian: 3–8; Mount Jian: 3–8; 142–144; 2: 38–43. Ten of</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">287</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">85</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 54</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14844a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14483a</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">468b</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14194a</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 35</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21152b</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19551b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">135b</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9246b–9247a</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">294</citedRange></bibl>
+                        <bibl><ref target="#Xubuhuanyufangbeilu"/><citedRange unit="page">20345</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">31</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">253</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">202－203</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">15</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">53</citedRange></bibl>
+                        <bibl><ref target="#XuHongguo2003"/><citedRange unit="page">247–248</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">85</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2015a"/><citedRange unit="page">53–54</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="JS_6_reconstruction_version2.jpg">Reconstruction of JS 6, combining 36 sheets of rubbings from set A and 27 sheets of rubbings from set B. Missing rubbings supplemented by unicode characters</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JS_6"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>
+<lb n="T08n0232_0731a15"/><persName>文殊 師利 文殊師利 文殊</persName>白<persName>佛</persName>言：“<g>世</g><g>尊</g>！何  故名<g>般</g>
+<lb n="T08n0232_0731a16"/>若
+<lb n="02"/><g>波</g><g>羅</g><g>蜜</g>？”佛<g>言</g>：“<g>般</g>若<g>波</g><g>羅</g><g>蜜</g>，<supplied reason="lost">無</supplied><g>邊</g>、<supplied reason="lost">無</supplied><g>際</g>， 
+<lb n="03"/><g>無</g><g>名</g>、
+<lb n="T08n0232_0731a17"/><g>無</g>相， 非思<g>量</g>、<g>無</g><g>歸</g><supplied reason="lost">依、</supplied><supplied reason="lost">無</supplied><supplied reason="lost">洲渚，</supplied><supplied reason="lost">無</supplied>
+<lb n="04"/>犯、<g>無</g><g>福</g>，<g>無</g><g>晦</g>、
+<lb n="T08n0232_0731a18"/><g>無</g><g>明</g>， 如<supplied reason="lost">法</supplied><supplied reason="lost">界</supplied><supplied reason="lost">無有分齊，</supplied>
+<lb n="05"/><supplied reason="lost">亦</supplied><g>無</g><supplied reason="lost">限數，是名</supplied><g>般</g>
+<lb n="T08n0232_0731a19"/><supplied reason="lost">若</supplied><g>波</g><supplied reason="lost">羅蜜，亦名</supplied><supplied reason="lost">菩</supplied>
+<lb n="06"/><supplied reason="lost">薩</supplied><supplied reason="lost">摩訶薩</supplied><supplied reason="lost">行處。</supplied>非<supplied reason="lost">行，</supplied>、非不
+<lb n="T08n0232_0731a20"/>行處，<g>悉</g>入
+<lb n="07"/>一<g>乘</g>，<g>名</g>非行<supplied reason="lost">處。</supplied>何<g>以</g><supplied reason="lost">故？</supplied><supplied reason="lost">無</supplied><g>念</g><supplied reason="lost">無</supplied><g>作</g>
+<lb n="T08n0232_0731a21"/>故。” 
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="R T_233_1 T_232_2"/><rdg wit="T_232_1">以</rdg></app>
+<app><lem wit="R T_233_3 T_232_4">如</lem><rdg wit="T_232_3">猶如</rdg></app>
+<app><lem wit="R T_232_6 T_233_2">行，</lem><rdg wit="T_232_5">處</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>Mañjuśrī addressed the Buddha, saying: “ World-Honored One , why is it named prajñāpāramitā ?” The Buddha said, “ Prajñāpāramitā is without boundary, without bourn; without name, without attributes; inconceivable, without refuge, without sandbank; without sin, without merit; without obscurity, without illumination. Like the Realm of the Law it is without demarcation and also limitless in number. This is named prajñāpāramitā . It is also named the Site of Bodhisattva-Mahāsattva Practice. Since it is neither a site of practice nor of non-practice—all [Sites of Bodhisattva-Mahāsattva Practice] belonging to the One Vehicle—it is named the Site of Non-Practice. Why is this? Because it is unthought and unconditioned.”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

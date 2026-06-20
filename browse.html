@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse · Stone Sutras</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <h1 id="page-h"></h1>
+    <div class="with-aside">
+      <aside class="aside" id="facets"></aside>
+      <div>
+        <div class="toolbar">
+          <input type="search" id="q" placeholder="">
+          <label class="small">·</label>
+          <select id="sort"></select>
+          <button class="btn" id="clear"></button>
+          <span class="result-count" id="count"></span>
+        </div>
+        <div class="card-grid" id="results"><div class="spinner">…</div></div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+  SS.ready(async () => {
+    const { el, T, fetchJSON, onLang, param, DATA } = SS;
+    let meta = [], places = {};
+    try { [meta, places] = await Promise.all([fetchJSON(DATA + '/search/meta.json'), SS.loadPlaces()]); }
+    catch (e) { console.error(e); document.getElementById('results').innerHTML = `<p class="notice">${T('Could not load the catalogue.', '無法載入目録。')}</p>`; return; }
+
+    const FACETS = [
+      { key: 'site', en: 'Site', zh: '刻經址', label: v => SS.siteLabel(v, places) },
+      { key: 'period', en: 'Dynasty', zh: '朝代', label: v => v ? SS.dynLabel(v) : T('Undated', '無紀年') },
+      { key: 'genre', en: 'Genre', zh: '類型', label: v => SS.genreLabel(v) }
+    ];
+    const state = { site: new Set(), period: new Set(), genre: new Set() };
+    let query = '', sortBy = 'id';
+
+    // prefill from URL
+    for (const f of FACETS) { const v = param(f.key); if (v != null) state[f.key].add(v); }
+    if (param('q')) query = param('q').toLowerCase();
+
+    // distinct values + counts per facet (full-dataset counts)
+    const vocab = {};
+    for (const f of FACETS) {
+      const m = new Map();
+      for (const r of meta) { const v = r[f.key] || ''; m.set(v, (m.get(v) || 0) + 1); }
+      vocab[f.key] = [...m.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])));
+    }
+
+    const natCmp = (a, b) => String(a).localeCompare(String(b), undefined, { numeric: true });
+    function matches(r) {
+      for (const f of FACETS) { const sel = state[f.key]; if (sel.size && !sel.has(r[f.key] || '')) return false; }
+      if (query) { if (!((r.id + ' ' + (r.zh || '') + ' ' + (r.en || '')).toLowerCase().includes(query))) return false; }
+      return true;
+    }
+    function sorted(rows) {
+      if (sortBy === 'date') return rows.slice().sort((a, b) => (a.when || '9999').localeCompare(b.when || '9999') || natCmp(a.id, b.id));
+      if (sortBy === 'site') return rows.slice().sort((a, b) => natCmp(SS.siteLabel(a.site, places), SS.siteLabel(b.site, places)) || natCmp(a.id, b.id));
+      return rows.slice().sort((a, b) => natCmp(a.id, b.id));
+    }
+
+    function renderFacets() {
+      const box = document.getElementById('facets'); box.innerHTML = '';
+      for (const f of FACETS) {
+        const wrap = el('div', { class: 'facet' }, el('h4', { text: T(f.en, f.zh) }));
+        for (const [v, n] of vocab[f.key]) {
+          const cb = el('input', { type: 'checkbox' });
+          cb.checked = state[f.key].has(v);
+          cb.onchange = () => { cb.checked ? state[f.key].add(v) : state[f.key].delete(v); renderResults(); };
+          wrap.append(el('label', null, cb, el('span', { text: f.label(v) }), el('span', { class: 'cnt', text: n })));
+        }
+        box.append(wrap);
+      }
+    }
+    function renderResults() {
+      const rows = sorted(meta.filter(matches));
+      document.getElementById('count').textContent = T(`${rows.length} of ${meta.length} inscriptions`, `${rows.length} / ${meta.length} 條`);
+      const out = document.getElementById('results'); out.innerHTML = '';
+      if (!rows.length) { out.append(el('p', { class: 'muted', text: T('No inscriptions match these filters.', '無符合條件的刻經。') })); return; }
+      const zh = SS.lang() === 'zh';
+      for (const r of rows.slice(0, 300)) {
+        out.append(el('a', { class: 'card', href: 'inscription.html?id=' + encodeURIComponent(r.id) },
+          el('h3', { class: 'zh', text: r.zh || r.en || r.id }),
+          !zh && r.en ? el('div', { class: 'small', text: r.en }) : null,
+          el('div', { class: 'meta' },
+            el('span', { class: 'badge maroon', text: r.id }),
+            el('span', { class: 'badge', text: SS.siteLabel(r.site, places) }),
+            r.period ? el('span', { class: 'badge gold', text: SS.dynLabel(r.period) }) : null,
+            r.genre ? el('span', { class: 'badge', text: SS.genreLabel(r.genre) }) : null)));
+      }
+      if (rows.length > 300) out.append(el('p', { class: 'muted', text: T(`Showing first 300 of ${rows.length}. Refine with the facets or search.`, `顯示前 300 / ${rows.length}，請用篩選縮小範圍。`) }));
+    }
+
+    function render() {
+      document.getElementById('page-h').textContent = T('Browse the catalogue', '瀏覽目録');
+      const qi = document.getElementById('q'); qi.placeholder = T('Filter by title or id…', '依標題或編號篩選…'); qi.value = query;
+      qi.oninput = SS.debounce(() => { query = qi.value.trim().toLowerCase(); renderResults(); }, 180);
+      const ss = document.getElementById('sort'); ss.innerHTML = '';
+      [['id', T('Sort: identifier', '排序：編號')], ['date', T('Sort: date', '排序：紀年')], ['site', T('Sort: site', '排序：刻經址')]]
+        .forEach(([v, l]) => ss.append(el('option', { value: v, text: l })));
+      ss.value = sortBy; ss.onchange = () => { sortBy = ss.value; renderResults(); };
+      const cl = document.getElementById('clear'); cl.textContent = T('Clear', '清除');
+      cl.onclick = () => { for (const k in state) state[k].clear(); query = ''; qi.value = ''; renderFacets(); renderResults(); };
+      renderFacets(); renderResults();
+    }
+    onLang(render);
+  });
+  </script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JS_8">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">唐邕妃趙等題記</title>
+                <title xml:lang="en">Colophon by Lady Zhao, Wife of Tang Yong, and Others</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JS（摩崖原石）</repository>
+                        <idno type="inventory">JS_8</idno>
+                        <idno type="EDEp">JS_8</idno>
+                        <idno type="jinshi">sutra-000131</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Colophon by Lady Zhao, Wife of Tang Yong, and Others</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="122"/>
+                                        <height quantity="281"/>
+                                    </dimensions>
+                                </support>
+                                <condition>佚失 / stone lost</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="4" writtenLines="12" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法和“U”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="14" max="33"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0575" n="武平六年紀年" when-custom="武平:6" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">武平六年紀年</origDate>
+                            <origPlace corresp="place-jian"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of JS 8. Shaanxi Normal University. Published in 126.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">468</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14194</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">135</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9246</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">32</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">254</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">13</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">288</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">86</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 54</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Xuzhai_Mingshu_Lu"/><citedRange unit="page">4: 2077</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14844a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14483a</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19872b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">468b–469a</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14194a</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">135b</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 35</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21152b</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19551b</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9246b</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">295</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">32</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">203－204</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">254</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">13</citedRange></bibl>
+                        <bibl><ref target="#LiYuqun1997"/><citedRange unit="page">449</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">113－114</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2005"/><citedRange unit="page">28</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">85－86</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2015a"/><citedRange unit="page">54</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="JS_8_Shaanxi_norm_Uni.jpg">Rubbing A of JS 8</ref></bibl>
+                        <bibl><ref target="JS_8.jpg">Rubbing B of JS 8</ref></bibl>
+                        <bibl><ref target="JS_rub_JN_08_B_total_G7S90779.jpg">Rubbing C of JS 8</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JS_8"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/><persName>經主録尚書 晋昌王唐邕妃趙。</persName>
+<lb n="02"/><persName>經主開府 儀同陳徳茂儀妃范。</persName>
+<lb n="03"/><persName>經主 □侍中 陳徳信裕妃董。</persName>
+<lb n="04"/><unclear>□□□□□□□</unclear>深<unclear>□□</unclear>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Donor of Sutras, [Lady] Zhao [died 575 or 576], wife of the Administrative Minister, Prince of Jinchang, Tang Yong. Donor of Sutras, [Lady] [...], wife of the Commander Unequalled in Honor, Chen Demao. Donor of Sutras, [Lady] Dong, wife of the [...] [Princely Attendant, Chen] Dexin. ... [Wei] [Zi]shen (?) ...</p>
+            </div>
+        </body>
+    </text>
+</TEI>

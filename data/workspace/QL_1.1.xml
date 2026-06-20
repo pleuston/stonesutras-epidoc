@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="QL_1.1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《佛説般若波羅蜜多心經》</title>
+                <title xml:lang="en">Heart of the Perfection of Wisdom Sutra Spoken by the Buddha</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">QL_1.1</idno>
+                        <idno type="EDEp">QL_1.1</idno>
+                        <idno type="jinshi">sutra-000252</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Heart of the Perfection of Wisdom Sutra Spoken by the Buddha</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#TNM_AS2004"/><citedRange unit="page">257</citedRange></bibl>
+                        <bibl><ref target="#Osawa2008"/><citedRange unit="page">620, see also note 7 on p. 624</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#ZhaiChunling1992"/><citedRange unit="page">628–630</citedRange></bibl>
+                        <bibl><ref target="#Matsubara1995"/><citedRange unit="page">329</citedRange></bibl>
+                        <bibl><ref target="#ChangQing1998"/><citedRange unit="page">246</citedRange></bibl>
+                        <bibl><ref target="#TNM_AS2004"/><citedRange unit="page">154; 257–258</citedRange></bibl>
+                        <bibl><ref target="#JinminChugoku2004-10"/><citedRange unit="page">17–18</citedRange></bibl>
+                        <bibl><ref target="#AsahiShinbun2004"/><citedRange unit="page">14</citedRange></bibl>
+                        <bibl><ref target="#Osawa2008"/><citedRange unit="page">620–624</citedRange></bibl>
+                        <bibl><ref target="#NNM_et_al_2010"/><citedRange unit="page">346</citedRange></bibl>
+                        <bibl><ref target="#Jing_Yao2013"/><citedRange unit="page">180</citedRange></bibl>
+                        <bibl><ref target="#ShenHsuehman2019"/><citedRange unit="page">122</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="QLS_Nebenseiten_Heart-Sutra_1.jpg">Heart Sutra (QL 1.1) on the right side and on the edge of the left side of the Azure Dragon Monastery shrine; image modified after photographs taken in 2018</ref></bibl>
+                        <bibl><ref target="QLS_Nebenseiten_Heart-Sutra_rubbing.jpg">Rubbings of the Heart Sutra taken from the right side and the edge of the left side of the Azure Dragon Monastery shrine; image modified after photographs taken in 2018</ref></bibl>
+                        <bibl><ref target="QLS_Verteilung_QL_1_1.jpg">Position of the Heart Sutra on the right side (first part) and the left side (second part) of the Azure Dragon Monastery shrine; image modified after photographs taken in 2018</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:QL_1.1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《般若波羅蜜多心經》
+<lb n="1"/> ■<g>佛說般若</g>波羅<g>蜜</g>多心<g>經</g>録文據石龕壁刻文抄録，并以《大正藏》本《般若波羅蜜多心經》（T#251，8：848b22－848c22）對勘出校。《大正藏》本無“佛説”二字。
+<lb n="2"/><g>觀</g>自在<g>菩薩</g>行深<g>般</g><g rend="specialfont">𠰥</g>波羅<g>蜜</g>多時，<g>照</g>見五<g>藴</g><g rend="specialfont">𣅜</g>
+<lb n="3"/> 空，<g>度</g>一<g>切苦厄</g>。<g>舎</g>利子！色不<g>異</g>空，空不<g>異</g>色；色<g>即</g>
+<lb n="4"/> 是空，空<g>即</g>是色。受、想、行、識，<g>亦</g><g rend="specialfont">𣸪</g>如是。<g>舎</g>利子！是諸
+<lb n="5"/> 法空相，不生不<g>滅</g>，不垢不<g>浄</g>，不<g>増</g>不減。是故，空中 
+<lb n="6"/>無色，無受、想、行、識；無眼、<g>耳</g>、<g rend="specialfont">𦤓</g>、<g>舌</g>、身、意； 無色、<g>聲</g>、香、味、 
+<lb n="7"/> 觸、法；無眼<g>界</g>，乃至無意識界；無無<g>眀亦</g>無無<g>眀盡</g>，
+<lb n="8"/>乃至無老<g>死亦</g>無老<g>死盡</g>；無<g>苦</g>、集、<g>滅</g>、道；無智，<g>亦</g>無 
+<lb n="9"/><g>淂</g>。以無<g>𠩄淂</g>故，<g>菩</g>提<g>薩埵</g>依<g>般</g><g rend="specialfont">𠰥</g>波羅<g>蜜</g>多故，心
+<lb n="10"/>無<g rend="specialfont">𦊱</g><g>礙</g>；無<g rend="specialfont">𦊱</g><g>礙</g>故，無有<g rend="specialfont">𢙢</g>怖，<g>逺</g>離<g>㒹倒夢</g>想，究竟
+<lb n="11"/><g rend="specialfont">𣵀</g><g>槃</g>。三世諸<g>佛</g>依<g>般</g><g rend="specialfont">𠰥</g>波羅<g>蜜</g>多故，<g>淂</g>阿<g>耨</g>多羅
+<lb n="12"/>三<g rend="specialfont">𦴭</g>三<g>菩</g>提。故知<g>般</g><g rend="specialfont">𠰥</g>波羅<g>蜜</g>多，是大神<g>呪</g>，是大
+<lb n="13"/><g>眀呪</g>，是無上<g>呪</g>，是無<g>䒭䒭呪</g>，<g>能除</g>一<g>切苦</g>真實不 
+<lb n="1"/><g>虛</g>，故<g>說般</g><g rend="specialfont">𠰥</g>波羅<g>蜜</g>多<g>呪</g>。<g>即說呪</g>曰：
+<lb n="2"/><g>掲</g>諦《大正藏》本作“帝”字，其校勘本宋本、元本和明本均作“諦”字。下文三處“諦”字皆同，不另出校。<g>掲</g>諦波《大正藏》本作“般”字，其校勘本宋本、元本和明本均作“波”字。下文“波”字亦同，不另出校。羅<g>掲</g>諦波羅<g>僧掲</g>諦<g>菩</g>提<g>䓾</g>婆《大正藏》本作“僧莎”，其校勘本宋本、元本和明本作“薩婆”。訶
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The Heart of the Perfection of Wisdom Sutra was translated into Western languages many times. Two recent recommendable translations from Chinese into English are 113–116, and 263–264.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

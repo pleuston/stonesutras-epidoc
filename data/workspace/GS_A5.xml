@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="GS_A5">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">崗山A5號</title>
+                <title xml:lang="en">Segment GS A5</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">GS_A5</idno>
+                        <idno type="EDEp">GS_A5</idno>
+                        <idno type="jinshi">sutra-000441</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Segment GS A5</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="174"/>
+                                        <height quantity="160"/>
+                                    </dimensions>
+                                </support>
+                                <condition>基本良好，右下角已毀 / relatively good, lower right corner damaged</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="6" writtenLines="6" style="writing-mode: vertical-rl">
+                                    <ab>同崗山A1號</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="14" max="27"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0580" n="大象二年七月三日" when-custom="大象:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted">大象二年七月三日</origDate>
+                            <origPlace corresp="place-gang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of GS A5. Shandong Museum of the Art of Stone Carving in Jinan; photograph taken in 2005. Published in Mount Gang: 34–36; Mount Gang: 34–36; 237.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="GS_A5.jpg">Mount Gang, rubbing A of GS A5</ref></bibl>
+                        <bibl><ref target="GS_r_A5_part_G7SB8241.JPG">Mount Gang, rock carving GS A5; photograph taken in 2007</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:GS_A5"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>與大比丘<g>僧</g>
+<lb n="02"/>及大菩
+<lb n="T16n0671_0514c16"/><g rend="variant">薩</g><g rend="variant">衆</g>，<supplied reason="lost">皆</supplied>
+<lb n="03"/><g rend="variant">従</g><supplied reason="lost">種種</supplied> 他方佛
+<lb n="04"/><g>圡</g><g rend="variant">俱</g>來集<g>會</g>。是
+<lb n="05"/>諸
+<lb n="T16n0671_0514c17"/>菩<g rend="variant">薩</g>具<g rend="variant">足</g><g>无</g>
+<lb n="06"/>量自在三昧
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>[The Buddha was dwelling] along with a great bhikṣu-saṅgha [gathering of monks], and a great multitude of bodhisattvas, all of whom, from the various kinds of Buddha-lands of the other quarters [of the cosmos], had arrived together and gathered into an assembly. These bodhisattvas are completely endowed with incalculable samadhis of mastery.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

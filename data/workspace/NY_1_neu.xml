@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="NY_1_neu">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">無年号寧陽縣《父母恩重经》碑</title>
+                <title xml:lang="en">NY: Undated stele from Ningyang County with the Sutra on the Depth of the Kindness of Parents Spoken by the Buddha</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">NY_1_neu</idno>
+                        <idno type="EDEp">NY_1_neu</idno>
+                        <idno type="jinshi">sutra-000246</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>NY: Undated stele from Ningyang County with the Sutra on the Depth of the Kindness of Parents Spoken by the Buddha</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-ningyangcountystelae"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#beijing_daxue_tushuguan"/></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">7</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:NY_1_neu"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>報父母恩重經。如是我聞，一時佛在王舍城耆闍崛山中，與大比丘衆三萬八千人俱，及諸菩薩，無量無邊天、龍、八部、四眾圍繞世尊，時有聖者，名爲阿難，問于如來父母恩德，彼諸菩薩
+<lb n="2"/>咸共讚言：“善哉！善哉！”爾時如來告阿難曰：“諦聽！父母恩德有其十種何等為十？”世尊譽言：“一者懷胎守護恩，二者<supplied reason="lost">臨</supplied><g>產</g>受<g>苦</g>恩，<supplied reason="lost">三者</supplied>生<supplied reason="lost">子忘</supplied>憂恩，四者咽苦吐甘恩，五者迴<supplied reason="lost">乾就濕恩，六者</supplied>乳<g>哺</g>養育恩，
+<lb n="3"/><supplied reason="lost">七者洗濯不淨恩，八者遠行憶念恩，九者為造惡業恩，十者究竟怜愍恩。第一，懷</supplied>胎守護恩。累刼因緣重，今來<g>託</g>母胎，月餘生五<g>臟</g>，七七六情開。<g>躰</g><g>重</g>如山岳，動止怯風災，羅<supplied reason="lost">衣都不掛，</supplied>粧鏡<supplied reason="lost">惹塵埃。</supplied>
+<lb n="4"/><supplied reason="lost">第二，臨產受苦恩。懷經十個月，產難欲將臨。朝朝如重病，日日似昏沉，惶怖難成計，愁淚</supplied><g>滿寈</g>襟，<g>含</g>啼告親<g>族</g>，唯懼死來<g>侵</g>。<g>第</g>三，生子忘<g>憂</g><g>恩</g>。慈<g>母</g>生君日，五<g>藏</g><g>縂</g>開張，身心<g>俱</g>悶<g>絕</g>，<g>流</g>血似<g>屠</g>羊。生已聞<g>児</g>健，<g>歡喜</g>倍加常，
+<lb n="5"/><supplied reason="lost">喜定</supplied>悲<g>還</g>至，痛<g>苦</g>徹心腸。<g>第四</g>，<g>姻苦</g>吐甘恩。父母情深重，<g>矜憐</g>無失<g>時</g>，吐甘無<g>所</g>惜，<g>咽苦</g>不<g>頻眉</g>。愛重<g>情難忍</g>，恩深復倍悲，但令孩子<g>飽</g>，慈母不<g>辝</g><g>飢</g>。<g>第五</g>，<g>迴乾就</g>濕恩。<supplied reason="lost">母自居</supplied><g>濕處</g>，<supplied reason="lost">將児以</supplied><g>就</g>，<supplied reason="lost">兩乳充飢</supplied>
+<lb n="6"/>渴，羅<g>袖</g><g>掩風</g><g>寒</g>。恩<g>憐恆</g><g>廢寢</g>，<g>寵弄鎮能歡</g>，<g>願</g>令<g>孩</g>子<g>穩</g>，慈母不求安。<supplied reason="lost">第六</supplied>，<g>乳哺</g>養育恩，慈<g>母象</g>於地，<g>嚴</g>父<supplied reason="lost">配皇</supplied>天，覆載恩將<g>等</g>，<supplied reason="lost">爺娘意亦然</supplied>，不憎無眼目，<supplied reason="lost">不</supplied><g>嫌</g>手足<g>攣</g>。？？親<g>生</g>子，<supplied reason="lost">終不換見憐。</supplied>第<supplied reason="lost">七，洗</supplied><g>濯</g>不
+<lb n="7"/><supplied reason="lost">淨恩，</supplied><g>恩</g><g>深</g>摧玉<g>皃</g>，<g>愛</g>重<g>損槃龍</g>。<g>洗濯</g>誦不<g>凈</g>，<g>慈母</g>求<g>安穩</g>。<g>男</g>女<g>覓花好</g>，父母脫<g>衣供</g>，只<g>為</g>憐男女，慈母毀<supplied reason="lost">形容</supplied>。<g>弟</g>八，<g>逺</g>行憶<g>念</g>恩。死<g>別</g>成<g>難</g><supplied reason="lost">忍</supplied>，生<g>離</g><g>實</g>亦<supplied reason="lost">傷</supplied>，子<supplied reason="lost">出</supplied><g>関</g>山<g>外</g>，<g>母</g><g>意</g>在他<g>鄉</g>，<supplied reason="lost">日夜</supplied>心<supplied reason="lost">恒</supplied>逐，<supplied reason="lost">流淚數千行。</supplied>
+<lb n="8"/><supplied reason="lost">如</supplied><g>猿泣</g>愛子，寸寸<g>斷</g>肝<g>腸</g>。<g>第</g>九，<g>為</g>造<g>悪業</g>恩。父<g>母</g><g>江</g>山重，<g>恩</g><g>深</g>實<g>報難</g>，子<g>苦</g>親代受，男<g>勞</g>母不安。聞道差行<g>遠</g>，<g>時</g>憂<g>夜</g><g>卧</g><g>寒</g>，<g>男</g>女<g>若</g><g>辛苦</g>，<g>常</g>使母<supplied reason="lost">心酸。</supplied>第十，<g>究竟</g>憐<supplied reason="lost">憫</supplied>恩父母<g>恩</g><supplied reason="lost">深重，愛</supplied>憐無<supplied reason="lost">失</supplied>
+<lb n="9"/><supplied reason="lost">時</supplied>，起坐心<g>恒</g>逐，<g>逺</g>近意相隨。母<g>年</g>一百<g>歲</g>，<supplied reason="lost">常</supplied>憂八十<g>児</g>。欲知恩愛<g>断</g>，非<g>待</g>命盡<g>時</g>。<g>尒時</g>，佛告<g>阿難</g>：“<g>我</g>觀<g>衆</g>生，<g>雖</g><supplied reason="lost">沾</supplied>人品，心<supplied reason="lost">行</supplied><g>愚昧</g>，<g>不</g>思父母<g>有</g>大恩<g>徳</g>，不生恭敬，弃恩<g>背徳</g>，無有人慈，不孝不義。阿<supplied reason="lost">娘</supplied>
+<lb n="10"/><supplied reason="lost">懷</supplied>子，十月之中，<g>起坐</g>不安，如<g>擎</g>重<g>檐</g>，飲<g>食</g>不下，如長病人。月<g>滿</g>生<g>時</g>，受<g>諸痛苦</g>。須<g>臾</g>好<g>悪</g>，恐至無常，如<g>殺豬</g>羊，流血<g>遍</g>地。受如<supplied reason="lost">是苦，</supplied>生<g>得此身</g>。咽<g>苦</g>吐甘，<g>抱執養</g>育，洗濯不淨，無<g>憚</g><g>劬勞</g>，<g>忍</g><g>熱忍</g>寒，不辝辛苦。乾<g>處児卧</g>，濕<supplied reason="lost">處母</supplied>
+<lb n="11"/><supplied reason="lost">眠。</supplied>三年之中，<supplied reason="lost">飲</supplied><g>母</g>白血。<g>孾孩</g>童子，乃至<g>成</g>年，<g>將</g>教禮儀，婚<supplied reason="lost">嫁宦斈</supplied>，<g>俻</g>求資<g>業</g>。<g>携</g>荷<g>艱</g>辛，勤<g>苦</g>至<g>終</g>，不言恩。紀男女有<g>病</g>，父母病生。子<g>若</g>病除，慈<g>母方差</g>。如斯<g>養育</g>，<g>願</g>早成人。<g>及至長成</g>，稱？<g>為</g>不孝，尊親應對，言語慃<g>𢞡</g>，<supplied reason="lost">拗</supplied>
+<lb n="12"/><supplied reason="lost">眼</supplied><g>捩</g>睛，<g>欺</g>凌<g>叔</g>伯，打罵兄<g>弟</g>，<g>毀辱</g>親情，無有禮儀，<g>不遵</g>師<g>範</g>，父<g>母教令</g>，元<g>不依</g>從；兄<g>弟</g>共言，故相拗捩。出入來往，<g>不</g><g>啟</g><g>尊</g><supplied reason="lost">堂</supplied>。言<g>行髙</g>踈，<g>擅</g>意<g>為事</g>。父母誡訓，伯<supplied reason="lost">叔</supplied>論非。童<g>幼</g>矜憐，<g>尊</g>人遮<g>護</g>，漸漸<supplied reason="lost">成長</supplied>，
+<lb n="13"/><supplied reason="lost">恨</supplied>戾<g>不</g>調，<g>不伏虧違</g>，<g>反生</g>嗔<g>恨</g>。弃諸<supplied reason="lost">勝</supplied>友，<g>附</g>交<g>惡</g>人，<g>習</g>$$$TODO:RRO: I would argue for a reading of 習here.$$$以<g>性成</g>。遂<g>為</g>狂計。<g>被</g>人誘<g>引</g>，逃<g>竄</g>他鄉，<supplied reason="lost">違背</supplied>爺娘，<supplied reason="lost">離家別</supplied>貫。<g>或</g>因<g>經紀</g>征行，<g>荏苒</g>因<g>循</g>，便<g>為婚</g>娶，由斯留礙，<g>久</g>不還家。遂令父母，永<g>懷</g>憂<supplied reason="lost">念。</supplied>
+<lb n="14"/><supplied reason="lost">或</supplied>在<g>他</g>鄉，不能<g>謹</g>慎，<g>被</g>人<g>謀</g><supplied reason="lost">害</supplied>，<g>橫事</g>鉤<g>牵</g>，枉<g>被</g>刑科，<g>牢獄</g>枷禁。<g>或遭病</g>患，厄<g>難縈牵</g>，<g>困苦</g>飢<g>羸</g>，無人看侍，被<supplied reason="lost">他</supplied>賤？？，<g>委弃</g><supplied reason="lost">街衢</supplied>，因此命終，無人<g>救</g>療。胮<g>脹爛壞</g>，日<g>曝</g>風吹，白<g>骨飃</g>零。糞他<g>鄉</g>土，便為親族，歡愛長乖，父
+<lb n="15"/><supplied reason="lost">母</supplied>心<g>憐</g>，<g>永懷</g>憂<g>念</g>。<g>緣</g>因<g>憶兒</g>，啼<g>哭眼</g>睧目<g>盲</g>。<g>或</g>是因此？？？？氣<g>姻成病</g>成病，<g>或</g>則<g>傷</g>其<g>男</g>女，<g>哀變</g>死亡，作<g>鬼</g>抱<g>魂</g>，不<g>曾</g>割<supplied reason="lost">捨</supplied>。或復聞子，不崇<g>學藝</g>，朋衣無人異端，無<g>賴麄頑</g>，好<g>習</g><g>闘</g>打竊盜，<g>觸</g>犯鄉閭，飲<g>酒</g>樗<supplied reason="lost">蒲，姦非</supplied>過<supplied reason="lost">失，</supplied>盡占<supplied reason="lost">衣食，嗜</supplied>
+<lb n="16"/><g>熟憎</g>生，<g>嬾悭</g>遊<g>倚</g>，<g>街傍</g>巷，<g>帶累</g>兄<g>弟</g>，<g>惱亂</g>耶孃。晨去暮<g>還</g>，父母<g>憂念</g>，<g>不</g>知父母，<g>動</g>止寒溫；<g>晦</g>朔<g>時</g>朝，永<g>乖</g>扶侍，安床薦<supplied reason="lost">枕</supplied>，曾不知<g>聞</g>，<g>叅</g>問<g>起居</g>，從<g>兹断絕</g>。父母年邁，形<g>貌</g>衰<g>羸</g>，<g>羞</g>恥見人，嗔呵欺抑。或父<g>孤</g>母寡，獨<supplied reason="lost">守空堂，猶</supplied>
+<lb n="17"/><supplied reason="lost">若</supplied>客人，<g>寄</g>住<g>他舎</g>，<g>賫持</g><supplied reason="lost">饌物</supplied>，供<g>養尊親</g>。每詐<g>自羞</g>，恐人<g>怪</g>笑。<g>若</g>持財<g>食</g>，供給<g>妻児</g>，<g>拙醜疲劳</g>，<g>不避羞</g>恥$$$TODO: RRO: Givenevidence from other witnesses, I don’t think it’s unreasonable to read the lastfour characters here as ?避羞耻$$$，<g>妻</g>子約束，忍受<g>甘</g>心，父母<g>教令</g>，？？無<g>畏伏</g>。或復是女，<g>適配他</g>人，未<g>嫁</g>之<g>時</g>，咸<g>皆</g>孝<g>順</g>；<g>婚姻</g><g>巳</g>訖，不孝<g>便增</g>。父母微嗔，即生怨恨；夫<g>聓</g><supplied reason="lost">打</supplied>
+<lb n="18"/><supplied reason="lost">罵</supplied>，<g>忍受甘</g>心,自<g>家骨</g>血，<g>却</g>以<g>為踈</g>。<g>異</g>姓<g>他宗</g>，<g>情深</g>眷重，或隨<g>夫聓</g>，<g>外</g>郡他<g>鄉</g>，<g>辝別</g>耶<g>孃</g>，<g>無</g>心<g>戀慕</g>，<g>断絕</g>消息，<g>音</g>信□□，<g>服從</g>心傷，<supplied reason="lost">令使</supplied>耶<g>娘</g>，懸<g>腸掛</g>肚，父母想恩情，無有休息。父<g>母恩</g>愛，慈重無邊，<g>不</g>孝之<g>愆</g>，卒陳<g>難</g>盡。<g>尒</g>時，<supplied reason="lost">大衆聞</supplied>
+<lb n="19"/>佛<g>所說</g>父<g>母</g>恩<g>重</g>，<g>舉身</g>投地，<g>揮錐</g>自<g>撲</g>，<g>身</g>毛孔中，<g>悉皆</g>流血。<g>悶絕</g><g>擗地</g>，<g>良</g>久乃<g>蘇</g>。髙<g>聲</g>唱言：“<g>苦</g>哉！<supplied reason="lost">痛</supplied>哉！<g>我等</g><supplied reason="lost">深</supplied><g>是</g>罪<supplied reason="lost">人，從</supplied>來不<g>覺</g>，不知今？？<g>世尊</g>所<g>說</g>，<g>云</g>何<g>報得</g>父<g>母</g><g>深恩</g>？”<g>尒時</g>，如來以<g>深</g>重梵音，告<supplied reason="lost">諸</supplied>大<g>衆</g>:“<supplied reason="lost">汝</supplied><g>等</g>當<g>知</g>，<g>假</g>使有<supplied reason="lost">人，左肩</supplied>
+<lb n="20"/><supplied reason="lost">擔</supplied>父右肩<g>擔母</g>，<g>斫皮至肉</g>，<g>斫骨至髓</g>，<g>繞</g>須<g>弥</g>山<g>百</g>千<g>匝</g>，<g>猶不</g>能<g>報</g>父<g>母深恩</g>。<g>假</g>使有人，為<g>扵</g>父<g>母</g>，百千刀輪，<supplied reason="lost">扵自</supplied>身，<g>左</g>右出入，□□<g>遍被</g>，<g>經</g>百千<g>刼</g>，<g>猶</g>不能報父母<g>深恩</g>。假使有人，<g>為</g>於耶<g>孃</g>，手<g>執</g>利刀，剜<g>其</g>眼<supplied reason="lost">睛，經百千刼，猶不能報父母深恩。假使有人，亦</supplied>
+<lb n="21"/><supplied reason="lost">以</supplied>利刀，<supplied reason="lost">割其心</supplied>肝，<g>猶不能報</g>父母深恩，<g>假使</g>有人，<g>為</g>於父母，打骨出髓，<g>猶</g>不能<g>報</g>父母深恩。<supplied reason="lost">假使有人</supplied>，為於父母，吞熱鐵<g>丸</g>，<g>遍</g>身燋爛，<g>猶</g>不<g>能報</g>父母深恩。”<g>尒時</g>，大<g>衆</g>聞佛所<g>說</g>，<g>不</g>能忍受，白佛言：“<supplied reason="lost">深恩慚愧！深恩慚愧！我等今日</supplied>
+<lb n="22"/><supplied reason="lost">云何</supplied>皆報<supplied reason="lost">得</supplied>父母<g>深</g>恩？”<g>尒時</g>，$$世尊即從坐起，譽言：“<g>善男</g>子！<g>善</g>女人！深恩難<g>報</g>！<g>欲得報</g>恩，為<supplied reason="lost">於</supplied>父<g>母</g>，<supplied reason="lost">書寫此</supplied>經。<g>為</g>於<supplied reason="lost">父母</supplied>，讀<g>誦此經</g>。<g>為</g>於父<g>母</g>，<g>受持</g>齋戒。<g>為</g>於父<g>母</g>，<g>懺悔</g>罪<g>愆</g>。為於父<g>母</g>，供養三寶。為於父母，<supplied reason="lost">布</supplied>施<g>脩</g>福。<g>為</g>於父母，□□□□。
+<lb n="23"/>若能<supplied reason="lost">如此</supplied>，名<g>為孝</g>子。<g>若</g>不能<g>為</g>如<g>此</g>，<g>是</g><supplied reason="lost">地獄</supplied>人。身<g>壊</g>命<g>終</g>，墮阿鼻地<g>獄</g>。其獄縱<g>廣</g>八<g>万由</g>旬，□□□<g>鐵鎔脂</g>。火<g>海</g>刀山，□□□□。<g>烊</g>銅<g>灌</g>口，<g>流</g>遍罪人。一日之中，<g>万</g>死<g>万</g>生。無邊<g>苦楚</g>，無有盡時。”<g>尒時</g>，阿<g>難</g><g>從坐</g>安祥而起，白世尊言：“善哉！
+<lb n="24"/><g>善</g>哉！此經名何？<g>云</g>何<g>奉持</g>？”<g>佛</g>告阿<g>難</g>：“此<g>經</g>名<g>為</g>父<g>母</g><g>恩</g>重<g>難報</g>。以<g>是</g>名字，<g>汝</g>當<g>奉</g>持。”<g>尒時</g>，比丘、比丘尼、<g>優</g>婆塞、<g>優</g>婆<g>夷</g>，天、<g>龍</g>、<g>夜</g>叉、<g>羅刹</g>、人、非人<g>等</g>聞佛<g>所説</g>，身毛皆<supplied reason="lost">竪</supplied>，悲泣哽咽，不能自<g>裁</g>，<g>發聲</g>願言：“我等
+<lb n="25"/><g>盡</g>未來<g>時</g>，寧<g>砕此</g>身，誓不違於如來聖<g>教</g>。寧以百千<g>劫</g>，拔出其舌，誓不違於如來所<g>說</g>父<g>母恩</g>重<g>經</g>一<g>卷</g>。”
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>English translation yet missing</p>
+            </div>
+        </body>
+    </text>
+</TEI>

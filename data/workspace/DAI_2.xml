@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="DAI_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">大唐開元廿七年成武縣白浮圖鎮吉祥寺《般若波儸蜜心經》碑</title>
+                <title xml:lang="en">DAI 2: Colophon with donors’ names to stele of the Dai Family with Heart Sutra from Jixiang Monastery, 740</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">DAI_2</idno>
+                        <idno type="EDEp">DAI_2</idno>
+                        <idno type="jinshi">sutra-000032</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>DAI 2: Colophon with donors’ names to stele of the Dai Family with Heart Sutra from Jixiang Monastery, 740</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="4" writtenLines="26" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="2" max="2"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-jixiangmonasterystelae"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="JX_1_detail_DSC2699.jpg">DAI 1, niche with figures in upper part of the front side</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:DAI_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+[DAI 2.1:]
+<lb n="1"/> 大唐開元<g>廿</g>七年嵗次<g>己</g>卯十二月<g>己</g>未<g>朔</g>十八日壬子[DAI 2.2:]
+<lb n="1"/>施主戴思恒 
+<lb n="2"/>施主戴守貞 
+<lb n="3"/>施主戴元<g>礼</g>
+<lb n="4"/>施主戴元<g>寳</g>
+<lb n="5"/>施主戴元<g>超</g>
+<lb n="6"/>施主夏<g>侯</g>祥 
+<lb n="7"/>像主故人戴元宗 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>DAI 2.1: On the 18th, the renzi day of the twelfth month beginning with a yiwei day, in the twenty-seventh, a jimao year, of the kaiyuan era of the Great Tang [January 21, 740]. DAI 2.2: The late donor of the image, Dai YuanzongDonor Dai ShouzhenDonor Dai Yuanli Donor Dai Yuanbao Donor Dai YuanchaoDonor Xiahou Xiang Donor Dai Sishen</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LGj_1.2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《劉光諫奉爲考妣建陁羅尼幢記》</title>
+                <title xml:lang="en">Record of the Erection of a Dhāraṇī Pillar by Liu Guangjian as an Offering for his Deceased Father and Mother</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">LGj_1.2</idno>
+                        <idno type="EDEp">LGj_1.2</idno>
+                        <idno type="jinshi">sutra-000211</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Record of the Erection of a Dhāraṇī Pillar by Liu Guangjian as an Offering for his Deceased Father and Mother</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="TK_pillar_Segmente_LGj_1_2_grauer-hintergrund.jpg">Location of segments of the Record of the Erection of a Dhāraṇī Pillar by Liu Guangjian as an Offering for his Deceased Father and Mother (LGj 1.2) on the eighth panel of the octagonal dhāraṇī pillar at Taikun Monastery, Jingyang County; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="TK_pillar_8_A_LGj_1_2_s.jpg">Section 8A of LGj 1.2; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="TK_pillar_8_A_LGj_1_2_r.jpg">Rubbing of section 8A of LGj 1.2; photograph taken in 2023</ref></bibl>
+                        <bibl><ref target="TK_pillar_8_B_LGj_1_2_s.jpg">Section 8B of LGj 1.2; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="TK_pillar_8_B_LGj_1_2_r.jpg">Rubbing of section 8B of LGj 1.2; photograph taken in 2023</ref></bibl>
+                        <bibl><ref target="TK_pillar_8_C_LGj_1_2_s.jpg">LGj 1.2 in section 8C; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="TK_pillar_8_C_LGj_1_2_r.jpg">Rubbing of LGj 1.2 in section 8C; photograph taken in 2023</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:LGj_1.2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+第八面
+<lb n="1"/>■■■■<g>将</g>仕郎、試右<g>驍</g><g>衛</g>兵<g rend="specialfont">曺</g><g>㕘</g>軍、上柱國□□城<g>劉</g>光<g>諌</g>奉<g>為</g>■■■■<g rend="specialfont">𦒱</g><g>妣</g><g>建陁</g>羅尼幢<g>記</g>録文根據碑刻抄録，以房山石經本《一切如來白傘蓋大佛頂陀羅尼》（F#1048）對勘出校。碑刻經題後空格，録文以墨釘（■）標示。
+<lb n="2"/>■■■■■■■■■■■■■■■■■■■■■■■■京兆府<g>舉</g>進士慕容<g rend="specialfont">𥲻</g>。■■<g>安國</g>寺沙門<g rend="specialfont">𧨏</g><g>感書</g>。
+<lb n="3"/><g>湯</g><g>跡</g>丘<g>教</g>者，<g>聞</g>乎忠孝<g>慈義</g>之士，大而<g>尊</g>之，小而<g>敬</g>之，<g>聆</g>而企<g>之</g>，<g>将以</g>導<g>蒙激頑</g>，<g rend="specialfont">𤼲</g><g>扵儒</g>化，<g>况</g>乎<g>接黨閲</g>君全<g>行</g>？<g>備扵</g>昔時<g>得不</g>識之，<g>起扵當</g><g rend="specialfont">𠀍</g><g>者</g>也。
+<lb n="4"/>君<g>實盛漢末</g><g rend="specialfont">𧜟</g>，<g>至孝</g>仁人。<g>褏于</g><g>逹巷</g>，<g>動</g>合大<g>端</g>，<g>出</g><g>于前古</g>。<g rend="specialfont">𢤥</g>夫！■■■<g>厥</g><g rend="specialfont">𦒱</g><g>能</g>父，垂休<g>于</g>代，公<g>能</g><g>順</g><g rend="specialfont">飬</g>，<g>卒有</g><g>孝聞</g>。<g>喪</g>及<g>餘哀</g>，<g>幾扵傷性</g>。<g rend="specialfont">頼</g>
+<lb n="5"/><g>慈</g>訓<g>抑存</g>，<g>羸持</g>即禮。<g>終</g>身之戚，<g>猶惑</g><g rend="specialfont">𥦏</g><g rend="specialfont">徴</g>。<g>兾</g>□神<g>㓛</g>，諴<g>于</g><g>釋</g>聖，<g>故</g>使<g rend="specialfont">𤥨</g>石<g>篆真</g>，<g rend="specialfont">庻</g>乎<g rend="specialfont">隂</g><g>祉。滋</g>■■■我<g>幽</g><g rend="specialfont">霊</g>，<g>福于</g>行者，公<g>聞釋説</g>，<g rend="specialfont">𦀰</g><g>幢</g>之<g>塵</g>，
+<lb n="6"/>一<g>染有</g>生，蠲<g>殃永</g><g rend="specialfont">𠀍</g>。<g>是以建彼</g>琱幢，迩<g>于</g>■■<g>塋</g>光，<g>負彼</g>大<g>逵</g>，<g>兾以</g>利人之利，利<g>于</g>■■■我先。<g>至</g><g rend="specialfont">㢤</g>之孝！誠<g rend="specialfont">𠯣</g><g>以</g><g>貽。湯</g><g>雖末</g><g>學</g>，<g>未</g><g rend="specialfont">甞</g><g>返</g><g rend="specialfont">𦀰</g>，
+<lb n="7"/>波<g>扵</g><g>恠説</g>，以崇祥<g>行</g>，得<g>以榆揚</g>。<g>鎸</g>石<g>紀</g>時，<g>庶</g>乎不泯。<g>寳曆</g>二<g>年</g>，<g>歲在景</g>午，<g>四月</g>戊<g>戌</g>二十九日<g>景寅［826年6月8日］記</g>。 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Record of the Erection of a Dhāraṇī Pillar by the Court Gentleman for Ceremonial Service, Probationary Adjutant to the Right of the Courageous Guard, Supreme Pillar of State, Liu Guangjian from […] City, as an Offering for his Deceased Father and Mother. [Text] composed by the Regular Recruitment Presented Scholar of the Metropolitan Prefecture, Murong Tang. Calligraphy written by śramaṇa Yigan of Anguo Monastery. Whenever [I, Murong] Tang, a follower of the teachings of Confucius,Literally, “the teaching of Qiu 丘教.” Qiu was the personal name of Kong Qiu 孔丘, i.e., Confucius. hear of someone endowed with loyalty, filial piety, compassion, and righteousness, I revere him if he is older, respect him if he is younger, and admire him if he is brighter. [I do so] to guide the stupid and rouse the stubborn to become responsive to edification by the Ru [Confucian] tradition—all the more so when I encounter the consummation of conduct in a superior man among my peers! Thus it is that when [conduct that was] perfected in the past, which fell into oblivion, arises in the present age (?). The noble [Liu Guangjian] is truly a latter-day scion of the height of the Han [dynasty],The donor of the dhāraṇī pillar, Liu Guangjian, shares the same family name with the founder of the Han dynasty, Liu Bang 劉邦 (reigned as Emperor Gaozu 高祖 202–195 BCE). a man of utmost filial piety and humaneness (ren). Reputation of his talents reached every echelon of society, as his conduct [not only] accords with the ethical principles and standards [of Confucianism, but] even stands out against [that of men of] past ages. How excellent! [Due to Liu’s fulfillment of filial duties,] his deceased father was able to father [his son],An allusion to a quotation taken from the chapter Kang gao 康誥 of the Confucian classic Book of Documents (Shang shu 尚書). In the translation by 42, this quotation reads: “When a son does not respectfully manage his service to his father, he greatly hurts his father’s heart. The one in a position of father cannot cherish his son but hates his son 子弗祗服厥父事，大傷厥考心；於父不能字厥子，乃疾厥子.” which provided blessings for [the next] generation; the lord was enabled to nourish and care, and the servant was filial and obedient. When [the father of Liu] died, Liu mourned him excessively, almost to the point of traumatization. Thanks to the admonishments of his mother, he managed to restrain himself and survived. He barely managed to endure, and he conducted the funeral rites. Grieving for a lifetime, he was worried about omens of hell. Hoping for [the intervention of] supernatural powers, he devoted himself to the sage Śākya[muni]. Thus, he had the stone polished and the “[words] of truth” carved, in the hope of blessing [those who languish in] the shadows. Nourishing the spirits of our deceased [ancestors], and bestowing merit upon bypassers, Mr. Liu heard [Buddha] Śākya[muni]’s teaching that the dust of the sutra pillar removes, for eternity, the calamities of each and every defiled living creature. For this reason, he had erected this carved pillar. It stands close to a cemetery and abuts upon this major road, in the hope of benefits that will benefit people, and [bring] benefit to our ancestors. Supreme is this filial piety! [This] is truly a worthy offering. Although [I,] Tang[,] am a meagre scholar, I have never infringed against [the norms of the] classic, nor been swept away(?) by shameful teachings(?) [and] in order to aptly venerate [Liu’s] felicitous conduct, [I] may speak out(?). When this stone record was carved, the hope was that it may last forever. Recorded on the twenty-ninth, a bingyan The cyclical character of this day are bingyan 丙寅. The character jing 景 is used here for the character bing 丙 in order to avoid the taboo character bing 昞. This was the personal name of Li Bing 李昞, the father of Emperor Gaozu 高祖 (566–635), who founded the Tang dynasty. See also in the present volume. day, of the fourth month, which began with a wuxu day, of the second year, a bingwu The cyclical characters of the second year of the baoli era are bingwu 丙午. They are written jingwu 景午 here for the same reason as explained in the above note. year, of the baoli era [June 8, 826].</p>
+            </div>
+        </body>
+    </text>
+</TEI>

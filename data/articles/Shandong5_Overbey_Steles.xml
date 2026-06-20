@@ -1,0 +1,397 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date/>
+                <respStmt>
+                    <name/>
+                </respStmt>
+                <item/>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Shandong5_Overbey_Steles">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">山東碑刻中的《父母恩重經》</head>
+                <head type="author">歐鋭恩</head>
+
+                <p>造於6至8世紀的山東刻經碑所刻佛經大都是大乘經典，如《金剛經》《維摩詰經》和《華嚴經》等，不一而足。而在9至11世紀間，刊刻《父母恩重經》的新風尚流行於山東，至少九塊刻碑有此内容。<note>所有已知刻有此經的山東石碑總覽，見陳瑩<ref type="biblio" target="Chenying2022">表 3.1</ref>。此經在山東葬儀和紀念情境中之作用的討論，見陳瑩<ref type="biblio" target="Chenying2022">第54－86頁</ref>，以及本卷陳瑩《喪葬與紀念語境中的山東石碑》<!--<ref type="biblio" target="Shandong5_YingChen"/-->一文。</note>
+                </p>
+                <p>《父母恩重經》出現於7世紀晚期，初問世便被著録爲僞經。明佺 （？－712）等撰《大周刊定眾經目録》（成書於695年）將此經歸入“僞謬”之列。<note>《大周刊定眾經目録》T#2153，55：472b22－474c14，尤其是474a15和474c11－14。</note>
+                    後出目録指出此經所知最早版本徵引漢朝孝親典範，如丁蘭、董黯、郭巨等事迹，坐實其爲僞經。<note>“經引丁蘭、董黯、郭巨等，故知人造”，《開元釋教録》T#2154，55：673a7。</note>爲掩蓋其中國編撰文本的痕迹，《父母恩重經》上述徵引内容後經人抹去，未被宋代及宋代以後的雕版經藏所收録。《父母恩重經》雖爲佛教僞經，但其魅力持久長存。</p>
+                <p>《父母恩重經》無標準經藏版，其文本史尤爲複雜有趣。1928年，禿氏祐祥首次系統考察了此經的文本史，識别出六個不同本子：<note>見禿氏祐祥<ref type="biblio" target="Tokushi1928">第123頁</ref>。論及此經文本史的重要著作有：孫修身<ref type="biblio" target="SunXiushen1996"/>，張涌泉<ref type="biblio" target="ZhangYongquan2011a"/>，新井慧譽<ref type="biblio" target="Arai2002b"/>及張總<ref type="biblio" target="ZhangZong2016"/>。</note>
+                </p>
+
+                <list type="ordered">
+                    <item>丁蘭本，含徵引孝親典範内容，約60行。</item>
+                    <item>古本，多見於唐代寫本，凡54行。</item>
+                    <item>增益本，擴寫古本至93行。</item>
+                    <item>高麗本，凡129行。</item>
+                    <item>大報本，因其題名加有“大報”二字故名之，擴寫高麗本至212行。</item>
+                    <item>省略本，縮寫高麗本至23行。</item>
+                </list>
+                <p>山東刻經碑所刻《父母恩重經》有古本和增益本，以及一篇經題同爲“父母恩重經”，但却未曾出現過的新文本。列表如下：</p>
+                <div>
+                    <table rend="boxproportional">
+                        <head>本卷所著録《父母恩重經》之版本 </head>
+                        <row n="1">
+                            <cell n="1">
+                                <hi rend="bold">年代</hi>
+                            </cell>
+                            <cell n="1">
+                                <hi rend="bold">編號</hi>
+                            </cell>
+                            <cell n="1">
+                                <hi rend="bold">版本</hi>
+                            </cell>
+                        </row>
+                        <row>
+                            <cell n="2">811</cell>
+                            <cell n="2">陳惟□碑<hi rend="bold">1</hi>號</cell>
+                            <cell n="2">古本</cell>
+                        </row>
+                        <row>
+                            <cell n="3">唐代？</cell>
+                            <cell n="3">寧陽縣<hi rend="bold">1</hi>號</cell>
+                            <cell n="3">增益本</cell>
+                        </row>
+                        <row>
+                            <cell n="4">948</cell>
+                            <cell n="4">郭滿村<hi rend="bold">1</hi>號</cell>
+                            <cell n="4">增益本</cell>
+                        </row>
+                        <row>
+                            <cell n="5">950</cell>
+                            <cell n="5">龔丘縣<hi rend="bold">1</hi>號</cell>
+                            <cell n="5">增益本</cell>
+                        </row>
+                        <row>
+                            <cell n="6">984</cell>
+                            <cell n="6">清河郡<hi rend="bold">1</hi>號</cell>
+                            <cell n="6">古本</cell>
+                        </row>
+                        <row>
+                            <cell n="7">985</cell>
+                            <cell n="7">洛城村<hi rend="bold">1</hi>號</cell>
+                            <cell n="7">孤本</cell>
+                        </row>
+                        <row>
+                            <cell n="8">1070</cell>
+                            <cell n="8">六井村<hi rend="bold">1</hi>號</cell>
+                            <cell n="8">增益本</cell>
+                        </row>
+                        <row>
+                            <cell n="9">1075</cell>
+                            <cell n="9">巨野縣<hi rend="bold">1</hi>號</cell>
+                            <cell n="9">增益本（縮減版）</cell>
+                        </row>
+                    </table>
+                </div>
+
+                <div>
+                    <head>山東所見版本概述</head>
+                    <p>古本《父母恩重經》背景設在王舍城耆闍崛山。佛陀述及父母恩德，阿難回應，問“云何報得父母深恩”。佛陀答道，應傳抄《父母恩重經》，以此可報父母恩德。隨後，經文詳細叙寫父母爲子女所施各種恩德，例如乳哺、給衣以及供食。經文繼續描述不孝的後果：父母在孤苦中度過餘生，悲嘆哀泣，懊惱其子女之惡行。佛陀以實用建議結束此經：應當造經焚香，供養三寶，飲食僧眾。如此，方能報得父母深恩。</p>
+                    <p>增益本《父母恩重經》的叙事框架同古本，然於細節處大有擴充。其未以長文叙説父母諸恩，而是羅列父母十種恩德，并以五言韻文一一闡釋。接著，經文細講子女所行種種不孝，比如言語狠戾、離家遠遊、身陷刑獄、遊手好閑，或是嫁入别家（若爲女子）。佛陀繼以一系列言辭講述父母恩德之不可報：即便割肉削骨，主動經受地獄中的無盡折磨，也不能償還父母恩惠。佛陀繼而描述阿鼻地獄裡等待不孝兒女的苦刑，宣説唯有書寫并流傳此經、才能報得父母恩德。山東已知最早的增益本爲834年的禹城縣伯宜村碑刻本，<note>關於碑銘（834）詳情，見陳瑩<ref type="biblio" target="Chenying2022">第55－64頁</ref>。</note> 最晚的是經文内容大量縮減的1075年巨野縣<hi rend="bold">1</hi>號本《父母恩重經》。</p>
+                    <p>内容獨一無二的《父母恩重經》本子刻於雍熙二年（985）洛城村碑<hi rend="bold">1</hi>號，文體大都爲四言韻文。佛陀講述子女對父母的虧欠，并規勸子女支持父母修行菩薩道，以普渡眾生，并誠心履踐佛道。如此，方能獲得善緣及社會和諧
+                        的利益。經文結尾强調普天之下存在各類父母親情，一切有情，無論物種爲何，人、鳥獸、昆蟲乃至植物，皆由父母所生。<note>關於碑銘（985）詳情，見任小行<ref type="biblio" target="Renxiaoxing2013"/>。此石碑的英譯，見陳瑩<ref type="biblio" target="Chenying2022">附録2.2</ref>。</note>
+                    </p>
+
+                </div>
+                <div>
+                    <head>山東經碑中的异文</head>
+                    <p>陳惟□刻經碑<hi rend="bold">1</hi>號（811年）和清河郡<hi rend="bold">1</hi>號（984年）刻有古本《父母恩重經》。陳惟□刻經碑<hi rend="bold">1</hi>號尤爲古老，僅晚於四川卧佛院<hi rend="bold">59</hi>窟所刻經文。<note>歐鋭恩<ref type="biblio" target="Overbey2018">第117－118頁</ref>。</note>
+                        然而遺憾的是，此碑已殘損。兩碑所載經文都同古本之抄本密合，而又呈現出古本系統中典型的异文。如下所示經文結尾部分：</p>
+                    <p>
+                        <quote> 古本（T＃2887）：若有一切眾生能爲父母作福，造經燒香，請佛禮拜，供養三寶，或飲食眾僧，當知是人能報父母其恩。 </quote>
+                    </p>
+                    <p>
+                        <quote> 陳惟□刻經碑<hi rend="bold">1</hi>號：□□□□□生能爲父母或七月十五日能造佛槃，供養三寶，飲食眾僧，當知是人能報父母其恩。</quote>
+                    </p>
+                    <p>
+                        <quote> 清河郡<hi rend="bold">1</hi>號：若有一切眾生，或能飯食，精心用意，供養十方眾僧，當知是人報父母恩。 </quote>
+                    </p>
+                    <p>上述三段所表情感雖總體類同，但細節和措辭差异頗大。有些异文，如陳惟□刻經碑<hi rend="bold">1</hi>號中的“七月十五日”，與敦煌本相近。<note>陳惟□刻經碑<hi rend="bold">1</hi>號此處似與<foreign xml:lang="en">斯.4724</foreign>所見文本一致。見新井慧譽<ref type="biblio" target="Arai1997">第179－180頁</ref>。</note>
+                    </p>
+                    <p>載有增益本的刻經碑展現了《父母恩重經》文本史的複雜性。异文可能是因刻經所據底本不同或因鑿刻方法受限所致。現擧一例，增益本羅列父母十恩，隨後以五言韻文一一詳解。郭滿村<hi rend="bold">1</hi>號（984）及巨野縣<hi rend="bold">1</hi>號（1075）僅簡略條列十恩，而寧陽縣<hi rend="bold">1</hi>號（唐代？）及龔丘縣<hi rend="bold">1</hi>號（950）卻同時涵括簡列和韻文詳解，六井村<hi rend="bold">1</hi>號（1070）雖有詳解韻文但無簡列。此類异文的出現可能并非因刻經所用源文本不同，而是匠人考量現實，爲節省有限的石碑鑿刻空間所致。<note>的確，巨野縣<hi rend="bold">1</hi>號（1075）的石碑使用了增益本的語言文字，但卻縮減至框架叙述和開頭問題、十善的清單、抄經功德的簡要論述，以及簡短的結語。因此，其從根本上將增益本文字縮減至最基本的內容。關於此經本的詳細研究，參見新井慧譽<ref type="biblio" target="Arai2002dID"/>。</note>
+                    </p>
+                    <p>石碑上經文的其他异文，則可能緣於抄經人或刻經人之疏漏、异解，或僅是因爲他們的源文本不同。僅擧一例：</p>
+                    <p>
+                        <quote>郭滿村<hi rend="bold">1</hi>號：不生恭敬，弃恩背<hi rend="underline">義</hi>。</quote>
+                    </p>
+                    <p>
+                        <quote>龔丘縣<hi rend="bold">1</hi>號：不生恭敬，弃恩背<hi rend="underline">恩</hi>。<note>此類寫法亦見屬於增益本的一敦煌抄本<foreign xml:lang="en">伯（希和）.3919A</foreign>。</note>
+                        </quote>
+                    </p>
+                    <p>
+                        <quote>寧陽縣<hi rend="bold">1</hi>號及六井村<hi rend="bold">1</hi>號：不生恭敬，弃恩背<hi rend="underline">德</hi>。</quote>
+                    </p>
+                    <p>這類异文在《父母恩重經》中隨處可見。鑒於敦煌文獻的增益本存世的極少，<note>增益本之抄本，見張湧泉<ref type="biblio" target="ZhangYongquan2011a">第273－274頁</ref>和張總<ref type="biblio" target="ZhangZong2016">第100頁</ref>。敦煌文獻中，古本更常見，見新井慧譽<ref type="biblio" target="Arai1979"/>和<ref type="biblio" target="Arai1997"/>。</note>山東刻經碑對於探討此經的文本史尤爲重要。本卷所録碑文是山東虔誠的佛教徒所刻，或爲追薦他們逝去的父母，或爲表慶共同宗教成就，堪稱此經文本史上不可或缺之見證。</p>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The <hi rend="italic">Sutra on the Profound Kindness of Parents</hi>
+                    in the Shandong Steles</head>
+                <head type="author">Ryan Richard Overbey</head>
+                <p>Steles carved with Buddhist scriptures in Shandong from the sixth through the eighth
+                    centuries featured a variety of <foreign xml:lang="sa">Mahāyāna</foreign> scriptures: the
+                        <hi rend="italic">Diamond Sutra</hi>, the <hi rend="italic">
+                        <foreign xml:lang="sa">Vimalakīrti</foreign> Sutra</hi>, the <hi rend="italic">Flower
+                        Garland Sutra</hi>, and so on. From the ninth through the eleventh centuries, however,
+                    we find a new trend in Shandong. No fewer than nine steles from this period contain the
+                        <hi rend="italic">Sutra on the Profound Kindness of Parents</hi> (<hi rend="italic">Fumu enzhong jing</hi>
+                    <foreign xml:lang="zh">父母恩重經</foreign>).<note>For an overview of all known Shandong steles
+                        of this sutra, see <ref type="biblio" target="Chenying2022">Table 3.1</ref>. For a
+                        discussion of the use of the sutra in funerary and commemorative contexts in Shandong,
+                        see <ref type="biblio" target="Chenying2022">54–86</ref>;  see also Cheng Ying’s article “The Shandong Steles in Funerary and Commemorative Contexts” in this volume<!--, <ptr type="page" target="Shandong5_YingChen-en"/>-->.<!-- SL done. If Ying Chen contributes an essay to Shandong 5, cite it here. Otherwise keep refs. to diss. Also TODO: Check with Ying Chen to see if citations to dissertation are accurate as of her latest version.-->
+                    </note>
+                </p>
+                <p>This text was immediately recognized as apocryphal by Buddhist catalogs from its earliest
+                    appearance in the late seventh century. Mingquan’s <foreign xml:lang="zh">明佺</foreign> (?–712)  <hi rend="italic">Catalog of Scriptures Authorized by the Great
+                        Zhou</hi> (<hi rend="italic">Da Zhou kanding zhongjing mulu</hi>
+                    <foreign xml:lang="zh">大周刊定眾經目録</foreign>), completed in 695, included the <hi rend="italic">Sutra on the Profound Kindness of Parents</hi> in its list of
+                    “counterfeit and deceitful” (<hi rend="italic">weimiu</hi>
+                    <foreign xml:lang="zh">僞謬</foreign>) scriptures.<note>T#2153, 55: 472b22–474c14. See
+                        especially 474a15 and 474c11–14.</note> This is, as later catalogs would confirm,
+                    because the earliest known version of the text makes reference to Han dynasty exemplars of
+                    filial piety like Ding Lan <foreign xml:lang="zh">丁蘭</foreign>, Dong An <foreign xml:lang="zh">董黯</foreign>, and Guo Ju <foreign xml:lang="zh">郭巨</foreign>.<note>For
+                        this reasoning see the <hi rend="italic">Kaiyuan Era Catalog of <foreign xml:lang="sa">Śākyamuni’s</foreign> Teachings</hi> (<hi rend="italic">Kaiyuan shijiao lu </hi>
+                        <foreign xml:lang="zh">開元釋教録</foreign>), T#2154, 55: 673a7.</note> Later versions of
+                    the <hi rend="italic">Sutra on the Profound Kindness of Parents</hi> would cover up this
+                    obvious sign of Chinese composition by removing such references, but this was not
+                    sufficient to get the scripture included in the blockprinted canons of the Song dynasty
+                    and beyond. The <hi rend="italic">Sutra on the Profound Kindness of Parents</hi> would
+                    remain a Buddhist apocryphon, but its appeal would endure.</p>
+                <p>Without a standardized canonical version, the textual history of the <hi rend="italic">Sutra on the Profound Kindness of Parents</hi> is particularly complex and
+                    interesting. Tokushi <foreign xml:lang="ja">Yūshō</foreign>
+                    <foreign xml:lang="zh">禿氏祐祥</foreign> conducted the first systematic overview of the
+                    text’s history in 1928, identifying six distinct recensions:<note>
+                        <ref type="biblio" target="Tokushi1928">123</ref>. Important work on the textual
+                        history of the sutra has also been done by <ref type="biblio" target="SunXiushen1996"/>, <ref type="biblio" target="ZhangYongquan2011a"/>, <ref type="biblio" target="Arai2002b"/>, and <ref type="biblio" target="ZhangZong2016"/>.</note>
+                </p>
+                <list type="ordered">
+                    <item>The Ding Lan Edition (<foreign xml:lang="zh">丁蘭本</foreign>), containing references to
+                        Chinese exemplars of filial piety, with around 60 columns of text.</item>
+                    <item>The Old Edition (<foreign xml:lang="zh">古本</foreign>, found most frequently in Tang
+                        dynasty manuscripts, in 54 columns.</item>
+                    <item>An Augmented Edition (<foreign xml:lang="zh">增益本</foreign>), expanding the Old Edition
+                        to 93 columns.</item>
+                    <item>A Goryeo Edition (<foreign xml:lang="zh">高麗本</foreign>) in 129 columns.</item>
+                    <item>A “Great Repaying” Edition (<foreign xml:lang="zh">大報本</foreign>), so-called because
+                        its title contains these two additional characters, expanding the Goreyo edition
+                        further to 212 columns.</item>
+                    <item>An Abridged Edition (<foreign xml:lang="zh">省略本</foreign>), a reduction of the Goryeo
+                        Edition to only 23 columns.</item>
+                </list>
+                <p>In the Shandong steles we find witnesses of both the Old Edition and the Augmented Edition,
+                    as well as one stele with a new and completely different text that nonetheless bears the
+                    same title: the <hi rend="italic">Sutra on the Profound Kindness of Parents</hi>. They are listed as follows:</p>
+                <table rend="boxproportional">
+                    <head>Versions of the <hi rend="italic">Sutra on the Profound Kindness of Parents</hi>
+                        catalogued in this volume </head>
+                    <row n="1">
+                        <cell n="1">
+                            <hi rend="bold">Date</hi>
+                        </cell>
+                        <cell n="1">
+                            <hi rend="bold">Siglum</hi>
+                        </cell>
+                        <cell n="1">
+                            <hi rend="bold">Version</hi>
+                        </cell>
+                    </row>
+                    <row>
+                        <cell n="2">811</cell>
+                        <cell n="2">ChS 1</cell>
+                        <cell n="2">Old</cell>
+                    </row>
+                    <row>
+                        <cell n="3">undated (Tang dynasty?)</cell>
+                        <cell n="3">NY 1</cell>
+                        <cell n="3">Augmented</cell>
+                    </row>
+                    <row>
+                        <cell n="4">948</cell>
+                        <cell n="4">GM 1</cell>
+                        <cell n="4">Augmented</cell>
+                    </row>
+                    <row>
+                        <cell n="5">950</cell>
+                        <cell n="5">GQ 1</cell>
+                        <cell n="5">Augmented</cell>
+                    </row>
+                    <row>
+                        <cell n="6">984</cell>
+                        <cell n="6">QH 1</cell>
+                        <cell n="6">Old</cell>
+                    </row>
+                    <row>
+                        <cell n="7">985</cell>
+                        <cell n="7">LC 1</cell>
+                        <cell n="7">Unique</cell>
+                    </row>
+                    <row>
+                        <cell n="8">1070</cell>
+                        <cell n="8">LJ 1</cell>
+                        <cell n="8">Augmented</cell>
+                    </row>
+                    <row>
+                        <cell n="9">1075</cell>
+                        <cell n="9">JY 1</cell>
+                        <cell n="9">Augmented (truncated)</cell>
+                    </row>
+                </table>
+                <div>
+                    <head>Outlines of the Versions Found in Shandong</head>
+                    <p>The Old Edition is set at Vulture Peak in <foreign xml:lang="sa">Rājagṛha</foreign>.
+                        The Buddha describes the kindness of parents, and <foreign xml:lang="sa">Ānanda</foreign> responds by asking how we can repay this kindness. The Buddha
+                        replies that the <hi rend="italic">Sutra on the Profound Kindness of Parents</hi>
+                        should be copied and disseminated to repay the kindness of parents. The scripture then
+                        discusses in detail the various acts of kindness parents perform for their children,
+                        such as breastfeeding, giving them clothing, and nourishing them with food. The
+                        scripture proceeds with a description of the consequences of unfiliality: parents end
+                        their days alone, wailing in grief, regretting the misdeeds of their children. The
+                        Buddha ends the scripture with practical advice. One should reproduce the scripture,
+                        burn incense and perform devotional service to the Three Jewels, and give food and
+                        drink to the monastic order. In this way one can repay the profound kindness of
+                        parents.</p>
+                    <p>The Augmented Edition takes the same basic narrative frame as the Old Edition, but
+                        expands on its details considerably. Instead of a prose section describing the various
+                        kindnesses of parents, the Augmented Edition creates an ordered list of ten sorts of
+                        kindness, elaborating on each item in the list with five-character verses. The text
+                        then dwells in great detail on the various forms of unfiliality practiced by children,
+                        such as failing to communicate, going on long trips away from home, getting into legal
+                        trouble, becoming lazy and unproductive, or (in the case of daughters) marrying into
+                        another family. The Buddha continues with a series of statements intended to
+                        communicate the impossibility of repaying the kindness of parents: even with
+                        astounding gifts of the body, voluntarily undergoing the myriad tortures of the hells
+                        as penance, one could never repay the debt to one’s parents. The Buddha then describes
+                        the tortures of <foreign xml:lang="sa">Avīci</foreign> Hell which await unfilial
+                        children, before recommending the copying and dissemination of the sutra as the only
+                        sure way to repay the kindness of parents. The earliest known version of the Augmented
+                        Edition is the Shandong stele from Boyi Village <foreign xml:lang="zh">伯宜村</foreign>
+                        in Yucheng County <foreign xml:lang="zh">禹城縣</foreign> dating to 834,<note>For details
+                            on the 834 stele, see <ref type="biblio" target="Chenying2022">55–64</ref>.</note>
+                        and the latest witness is the heavily truncated <hi rend="bold">JY 1</hi>, dating to
+                        1075.</p>
+                    <p>In the unique version of the sutra from the 985 stele (<hi rend="bold">LC 1</hi>), most of the text is composed in
+                        four-character verse. The Buddha describes the debt of the children to their parents,
+                        and then exhorts children to support their parents, become bodhisattvas to save all
+                        sentient beings, and practice Buddhism with sincerity. In so doing one will be able to
+                        reap the benefits of good rebirth as well as societal harmony. The scripture closes
+                        with a cosmic vision of parenthood, with a reminder that all sorts of sentient beings
+                        at every level—humans, animals, insects, and even plants—are born from
+                            parents.<note>For information on the 985 stele, see <ref type="biblio" target="Renxiaoxing2013"/>. For an English translation of the stele, see <ref type="biblio" target="Chenying2022">Appendix 2.2</ref>.</note>
+                    </p>
+                </div>
+                <div>
+                    <head>Textual Variants in the Shandong Steles</head>
+                    <p>The steles <hi rend="bold">ChS</hi> (811) and <hi rend="bold">QH 1</hi> (984) contain
+                        the Old Edition of the <hi rend="italic">Scripture on the Profound Kindness of
+                            Parents</hi>. <hi rend="bold">ChS</hi> is quite early, preceded only by the
+                        versions found in Cave <hi rend="bold">59</hi> at the Grove of Reclining Buddha in Sichuan.<note>
+                            <ref type="biblio" target="Overbey2018">117–118</ref>.</note> However, the stele
+                        regrettably survives only as a fragment. Both Shandong steles closely match manuscript
+                        witnesses of the Old Edition, while also demonstrating the variety of readings typical
+                        in this tradition. See, for example, some lines from the end of the sutra:</p>
+                    <p>
+                        <quote>
+                            <hi rend="bold">Old Edition (T#2887)</hi>: If any sentient beings can make merit
+                            for their parents, copying this sutra, burning incense, petitioning the Buddha
+                            with prostrations, giving offerings to the Three Jewels, or giving food and drink
+                            to the <foreign xml:lang="sa">
+                                <hi rend="italic">saṅgha</hi>
+                            </foreign>, you should know that those people can repay the kindness
+                            of their parents. <foreign xml:lang="zh">若有一切眾生能爲父母作福，造經燒香，請佛禮拜，供養三寶，或飲食眾僧，當知是人能報父母其恩。</foreign>
+                        </quote>
+                    </p>
+                    <p>
+                        <quote>
+                            <hi rend="bold">ChS</hi>: […] […] […] […] […] beings can, for the sake of their parents, on the fifteenth day of the seventh month, can [<hi rend="italic">sic</hi>] make for the Buddha a dish <supplied>and offer it to the Three Gems, feeding the <hi rend="italic">
+                                    <foreign xml:lang="sa">saṅgha</foreign>
+                                </hi>, you should know that those people can repay the kindness of their parents.</supplied>
+                            <foreign xml:lang="zh">□□□□□生能爲父母或七月十五日能造佛槃，<supplied>供養三寶，飲食眾僧，當知是人能報父母其恩。</supplied>
+                            </foreign>
+                        </quote>
+                    </p>
+                    <p>
+                        <quote>
+                            <hi rend="bold">QH 1</hi>: If there are any sentient beings who can, with purified mind and careful intention, give offerings of food to the <hi rend="italic">
+                                <foreign xml:lang="sa">saṅgha</foreign>
+                            </hi> of the ten <supplied>directions</supplied>, you should know that those people will repay the kindness of their parents. <foreign xml:lang="zh">若有一切衆生，或能飯食，精心用意，供養十<supplied>方</supplied>衆僧，當知是人報父母恩。</foreign>
+                        </quote>
+                    </p>
+                    <p>While we might say that the overall sentiment of these passages is identical, there is
+                        considerable variation in the details and phrasing. Some of the variants, such as <hi rend="bold">ChS</hi>’s mention of “the fifteenth day of the seventh lunar month,”
+                        are close to variants found in the Dunhuang manuscripts.<note>
+                            <hi rend="bold">ChS</hi> here seems identical to the text found in S. 4724. See
+                                <ref type="biblio" target="Arai1997">179–180</ref>.</note>
+                    </p>
+                    <p>The steles containing the Augmented Edition demonstrate well the complexity of the
+                        textual history of the <hi rend="italic">Scripture on the Profound Kindness of
+                            Parents</hi>. While some differences may be the result of different manuscript
+                        variants used as the basis for the carving, others might well be the result of
+                        practical limitations imposed by the medium itself. To give just one example, in the
+                        Augmented Version we find an ordered list of ten kindnesses, followed by a detailed
+                        elaboration of each of these ten kindnesses in five character verse. <hi rend="bold">GM 1</hi> (948) and <hi rend="bold">JY 1</hi> (1075) only give the short list of
+                        ten kindnesses. <hi rend="bold">NY</hi> (Tang dynasty?) and <hi rend="bold">GQ 1</hi> (950)
+                        contain both the short list and the verse elaboration. <hi rend="bold">LJ 1</hi>
+                        (1070) contains the longer verse elaboration but is missing the short list. Such
+                        variations may emerge not from differences in the source text, but rather from
+                        pragmatic, space-saving choices made by artisans working within the bounded dimensions
+                        of the stele.<note>Indeed, the 1075 stele uses the language of the Augmented Edition,
+                            but strips the text down to the framing narrative and opening question, a list of
+                            the ten kindnesses, a brief discussion of the merits of copying the sutra, and a
+                            short closing section. It thus radically reduces the Augmented Edition text to its
+                            barest essentials. For a detailed study of this witness see <ref type="biblio" target="Arai2002dID"/>.</note>
+                    </p>
+                    <p>Other variations in the steles, however, indicate a likelihood that the copyists or
+                        carvers were miscopying, reinterpreting, or simply working with different source
+                        material. To give just one small example:</p>
+                    <p>
+                        <quote>
+                            <hi rend="bold">GM 1</hi>: They do not show reverence, they abandon kindness, and
+                            they turn their backs on <hi rend="underline">righteousness</hi>. <foreign xml:lang="zh">不生恭敬，弃恩背<hi rend="underline">義</hi>。</foreign>
+                        </quote>
+                    </p>
+                    <p>
+                        <quote>
+                            <hi rend="bold">GQ 1</hi>: They do not show reverence, they abandon kindness, and
+                            they turn their backs on <hi rend="underline">kindness</hi>.<note>This reading is also found in P. 3919A, a
+                                Dunhuang manuscript of the Augmented Edition.</note>
+                            <foreign xml:lang="zh">不生恭敬，弃恩背<hi rend="underline">恩</hi>。</foreign>
+                        </quote>
+                    </p>
+                    <p>
+                        <quote>
+                            <hi rend="bold">NY</hi> and <hi rend="bold">LJ 1</hi>: They do not show reverence,
+                            they abandon kindness, and they turn their backs on <hi rend="underline">virtue</hi>. <foreign xml:lang="zh">不生恭敬，弃恩背<hi rend="underline">德</hi>。</foreign>
+                        </quote>
+                    </p>
+                    <p>The <hi rend="italic">Sutra on the Profound Kindness of Parents</hi> is rife with such
+                        textual variants. Given that so few manuscripts of the Augmented Edition have been
+                        found in the Dunhuang archives,<note>For manuscript witnesses of the Augmented
+                            Edition, see <ref type="biblio" target="ZhangYongquan2011a">273–274</ref>. See
+                            also <ref type="biblio" target="ZhangZong2016">100</ref>. Witnesses of the Old
+                            Edition are far more numerous at Dunhuang; see <ref type="biblio" target="Arai1979"/> and <ref type="biblio" target="Arai1997"/>.</note> the
+                        Shandong steles are especially important for the textual history of the sutra. The
+                        steles recorded in this volume, carved by the pious Buddhists of Shandong in memory of
+                        their deceased parents, or in celebration of communal religious achievements, stand as
+                        indispensable witnesses to the rich history of this important scripture.</p>
+                </div>
+
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,1539 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shaanxi_volume2" xml:lang="en">Shaanxi Volume 2</title>
+                <title n="shaanxi_volume2" xml:lang="zh">陜西省第二卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="3"/>
+            </seriesStmt>
+            
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>22.03.2018</date>
+                <respStmt>
+                    <name>SHG</name>
+                </respStmt>
+                <item/>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="MR_Rajavavadaka">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">玄奘譯《如來示教勝軍王經》</head>
+                <head type="author">何<!--<space n="2"/>-->書<!--<space n="2"/>-->群</head>
+                <p>金川灣石窟西壁底部所刻第三部佛經爲《如來示教勝軍王經》T#515，乃玄奘（602－664）據梵本<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka-sūtra</foreign>
+                    </hi>譯出。<note>我有幸與温狄婭（<foreign xml:lang="en">Claudia
+                    Wenzel</foreign>）參加海德堡大學2021年夏季學期的教學活動，感謝蔡穗玲博士和紀子茵的寶貴意見，增進了我們對《如來示教勝軍王經》的理解。感謝林雪妮對注釋提出的諸多高見。衷心感謝延斯·烏維·哈特曼（<foreign xml:lang="en">Jens-Uwe Hartmann</foreign>）提供了多處梵文、藏文和回鶻語經本中的平行文本和引文。</note>
+                    此經背後的謎團頗多，諸如此經因何爲此窟所選中？此經是否與石窟中的總體刻經相合？我們雖然無法對以上問題作出確切回答，但這些思考有助於探討此經與其他經本之間的關聯。</p>
+                <p>除玄奘譯本外，《如來示教勝軍王經》現存四個譯本。<note>林隆嗣<ref type="biblio" target="Hayashi2014"/>。菅原泰典<ref type="biblio" target="Sugawara2000">第83－85頁</ref>。</note>
+                </p>
+                <list type="ordered">
+                    <item>《諫王經》T#514，沮渠京聲（？－464）譯。譯者存疑。<note>林屋友次郎<ref type="biblio" target="Hayashiya1941">第732－734頁</ref>指出，道安（312/314－385）早已將一篇經題相同的經文歸爲失譯經典，因而將此文歸於沮渠京聲名下有年代錯誤之嫌。他還指出，此經有西晋早期之文風。他由此見及其他論據，斷定此經非沮渠京聲所譯。林屋友次郎<ref type="biblio" target="Hayashiya1941">第707－714頁</ref>提出，現存所有歸於沮渠京聲名下的經文都不足爲信。境野黄洋<ref type="biblio" target="Sakaino1935">第866－871頁</ref>以費長房（活動於562－598年）所撰《歷代三寶紀》T#2034中歸於沮渠京聲名下的經文爲例，論證了費長房將前人定爲“失譯”的經文大多歸入“新譯”。</note>  </item>
+                    <item>《佛爲勝光天子説王法經》T#593，義净（635－713）譯。</item>
+                    <item> 《勝軍王所問經》T#516，施護（<foreign xml:lang="sa">Dānapāla</foreign>）（？－1017）譯。</item>
+                    <item>[<hi rend="italic">
+                            <foreign xml:lang="sa">phags pa</foreign>
+                        </hi>] <hi rend="italic">
+                            <foreign xml:lang="sa">rGyal po la gdams pa zhes bya
+                        ba</foreign>
+                        </hi> [<hi rend="italic">
+                            <foreign xml:lang="sa">theg pa chen po'i mdo</foreign>
+                        </hi>]（《［聖］諫王［大乘］經》；
+                        轉寫或復原的梵語經題爲<hi rend="italic">
+                            <foreign xml:lang="sa">*Ārya-rājāvavādaka nāma mahāyāna-sūtra</foreign>
+                        </hi>）D221/Q887，由勝友 （ <foreign xml:lang="sa">Jinamitra</foreign>）、戒帝覺（<foreign xml:lang="sa">Śī­len­dra­bodhi</foreign>） 和智軍（<foreign xml:lang="sa">Ye shes
+                            sde</foreign>）譯於9世紀初。</item>
+                </list>
+                <p>除上述經本外，還有一個以引文形式存在的梵文本，内容有增補:</p>
+                <list type="ordered" n="5">
+                    <item>寂天（<foreign xml:lang="sa">Śāntideva</foreign>，7世紀末至8世紀中期）所著
+                    《學處要集》（<hi rend="italic">
+                        <foreign xml:lang="sa">Śikṣāsamuccaya</foreign>
+                        </hi>）第十二章，對應<foreign xml:lang="sa">§§</foreign>17－32。<note>賓達<ref type="biblio" target="Bendall1970">第206.11－209.2句</ref>。除此之外，還有一段以引文形式見於《學處要集》<!--（<hi rend="italic">
+                        <foreign xml:lang="sa">Śikṣāsamuccaya</foreign></hi>）-->
+                            <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka-sūtra</foreign>
+                            </hi>，無相近平行文本，相關討論見下文。</note>
+                    </item>
+                </list>
+                <p>討論五個版本（包括部分梵文本）的“這部”<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> 之前，需要首先了解廣泛的語境，以便確定討論框架。</p>
+                <p>首先，此經對比了勝軍王的帝王威嚴和佛陀的超凡榮光，以及最寶貴的世俗財物的危險誘惑和增長功德的真正利益。經文開場描述勝軍王爲瞻仰佛陀，盛裝出行，佛陀坐於樹下，光芒萬丈，掩其帝王光彩。在大部分版本中，勝軍王面見佛陀前脱去刹帝利種灌頂大王随身所配五標尊飾，以示其態度謙卑（義净譯本甚至描述其“着常人服”<note>
+                    《佛爲勝光天子説王法經》T#593，15：125b3。</note>）。隨後佛陀向勝軍王宣講教義，主旨是所有的奢靡生活、權力和國君享有的特權都稍縱即逝，歸於虚無，唯有修行和供養纔能帶來持久的福祉。國君的理想生活在此處代表最高的世俗幸福。國君不但富有，有權力，受人愛戴，還享有自由和無限歡愉。這些描述旨在强調善行所帶來的優越的圓滿生活。</p>
+                <p>
+                    <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>對比了王權和佛果、解脱及逝後所得之功德，使其在許多闡述同類主題的經文之中擁有一席之地。其他例子可見於不斷更新的佛陀本行故事，如《佛所行贊》（<hi rend="italic">
+                        <foreign xml:lang="sa">Buddha­carita</foreign>
+                    </hi>）。“大出離”之前，菩薩在宫闈盡享人間的天堂之樂。但他隨後心生幻滅，弃之離家。戲劇性地遇到摩竭陀國的國王瓶沙王（<foreign xml:lang="sa">Śreṇya</foreign>）後，故事情節又迂迴至世俗生活。瓶沙王以贈予他半壁江山或助他征服另一方國土爲餌，誘勸他放弃尋求解脱。菩薩果斷回絶，言辭尖鋭地唾弃世俗歡樂。<note>《佛所行贊》第2－4品、10－11品。奥利維樂<ref type="biblio" target="Olivelle2009">第37－123頁和第280－327頁</ref>。</note>廣而言之，這些佛教傳統元素中已出現遭捨弃的王權和受推崇的精神圓滿這兩種理想間的博弈，如衹有轉輪王和佛陀這兩類生物擁有“大丈夫”的三十二相，又如佛教徒重新釋讀“法”這個概念而隨之産生的一詞多義現象，<hi rend="italic">
+                        <foreign xml:lang="sa">Rājā­vavādaka</foreign>
+                    </hi>也有類似體現。</p>
+                <p>
+                    <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>當屬“教誡君王”這類更寬泛的經文範式。這類見於主流佛教藏經的經典頗多，多描繪佛陀應某國王之請，宣講佛法。廣爲人知的莫過於《沙門果經》（<hi rend="italic">
+                        <foreign xml:lang="sa">Śrāmaṇyaphala-sūtra</foreign>
+                    </hi>）中佛陀爲阿闍世王講法。<note>《長部》（<hi rend="italic">
+                        <foreign xml:lang="sa">Dīghanikāya</foreign>
+                        </hi>）第2册。梅晞<ref type="biblio" target="Meisig1987"/>。麥昆<ref type="biblio" target="MacQueen1988"/>。</note> 許多這類經典，如<hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>，都不衹關注如何成爲一個好君王這一問題。君王反而更像一位佛陀的理想型對話者，大多宣講面向在家信徒的一般性佛法。在一些經典中，佛言（<hi rend="italic">
+                        <foreign xml:lang="sa">buddhavacana</foreign>
+                    </hi>）也借其他權威人士之口説出，如彌蘭王（<foreign xml:lang="sa">Milinda­pañha</foreign>）<note>崔因克納<ref type="biblio" target="Trenckner1880"/>。霍納<ref type="biblio" target="Horner1963-1964"/>。戴密微<ref type="biblio" target="Demieville1924"/>。</note> 或寶行王（<foreign xml:lang="sa">Ratnā­va­lī</foreign>），“教誡君王”類經典甚至可以看作這些經典的延伸。<note>韓恩<ref type="biblio" target="Hahn1982"/>。</note>
+                </p>
+                
+                <p>
+                    <anchor xml:id="Rajavavadaka_start_zh"/>在廣義的“教誡君王”類佛經的範圍内，可更具體地將<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>歸入以勝軍王爲主要談話對象的子類佛經，<note>這類經文或非佛教獨有。學者對耆那教經本《王問經》（<hi rend="italic">
+                    <foreign xml:lang="sa">Rājapraśnīya-sūtra</foreign>
+                        </hi>）的主角普拉德希（<foreign xml:lang="sa">Pradeśi</foreign>）是否等同於勝軍王（<foreign xml:lang="sa">Prasenajit/Paseṇadi</foreign>）有爭議，見卓詩<ref type="biblio" target="Joshi1980"/>。</note> 本文稱之爲“勝軍王經”。<note>本文的相關探討大多參考巴羅<ref type="biblio" target="Bareau1993">第21－28頁</ref>的研究。巴羅還論述了這些不同經本中架構和引出問題的叙事情節，但由於除了最早的漢譯本《諫王經》T#514外，本文討論的經文没有比“勝軍王欲瞻仰請問佛”更詳細的情節，因而無需討論此類經文的這一特徵。</note>這一主題的經文集中見於《相應部》（<hi rend="italic">
+                    <foreign xml:lang="sa">Saṃyutta-nikāya</foreign>
+                    </hi>）中《拘薩羅相應》（<hi rend="italic">
+                    <foreign xml:lang="sa">Kosalasaṃyutta</foreign>
+                    </hi>）25篇。<note>《相應部》<hi rend="italic">
+                    <foreign xml:lang="sa">Saṃyutta-nikāya</foreign>
+                        </hi>（巴利聖典協會<foreign xml:lang="en">Pāli Text Society</foreign>） 第一册，第68－102頁。英語譯本見菩提<ref type="biblio" target="Bodhi2000">第164－194頁</ref>。</note>
+                    其他經文散見於巴利語藏經和其他主流佛教藏經。此類經文的主角勝軍王有一些角色特徵：他通常是個愛好和平的好國王，<note xml:id="eleven_zh">然而，勝軍王亦有其暗黑的一面，在《增壹阿含經》52［8］中，佛陀的施教背景較特殊（參見下文注<ptr type="footnote" target="thirteen_zh"/>）。波斯匿王爲保王位而殘殺其父妾室所生百子，隨後爲此舉的報應所擾：“爾時，波斯匿王殺庶母百子，即懷變悔：我造惡源（《資福藏》本、《普寧藏》本、《徑山藏》本、日本宫内省圖書寮藏本、《聖語藏》本作‘原’字），極爲甚多，復用此爲？由王位故，殺此百人，誰能堪任除我愁憂？”《增壹阿含經》T#125，2：827c29－828a2。</note>是倍受稱贊的佛陀供養人，他樂於請示佛陀并視其爲精神導師。這類佛經也有回歸共同主題的傾向，最突出的正是<hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>的核心思想，即物質財富和歡樂的誘惑與危險，節欲和抑制激情的必要，出家較之於感官快樂的優越，以及無常和人固有一死之警示。 <note>無常和死亡是《祖母經》（<hi rend="italic">
+                        <foreign xml:lang="sa">Āryikā-sūtra</foreign>
+                        </hi>）的中心主題，見哈特曼<ref type="biblio" target="Hartmann2017"/>。巴羅在其研究中（巴羅<ref type="biblio" target="Bareau1993">第24－27頁</ref>）還發現，這類主題是“布施”（<hi rend="italic">
+                        <foreign xml:lang="sa">dāna</foreign>
+                        </hi>）的正確模式和果報，并且與積纍功德的思想相關，也與一些更系統的常見教義元素有關，如無我（<hi rend="italic">
+                        <foreign xml:lang="sa">anātman</foreign>
+                        </hi>）、不放逸（<hi rend="italic">
+                        <foreign xml:lang="sa">apramāda</foreign>
+                        </hi>）和“不可説”的問題。還有一些涉及夢境的佛經也與勝軍王相關，學者曾討論這類佛經在比較夢學方面的研究價值：沙畹<ref type="biblio" target="Chavannes1906"/>；盧帕什庫<ref type="biblio" target="Lupascu2001"/>；金慶坤<ref type="biblio" target="KimKyongKon2016"/>（此文把此處討論的漢譯佛經譯成法文，但其參考價值受到錯誤方法的限制）；第一尊佛像興建的傳説亦與勝軍王有關，見岡布里奇<ref type="biblio" target="Gombrich1978"/>；宋柏<ref type="biblio" target="Soper1959">第259－265頁</ref>；勒維雷<ref type="biblio" target="Revire2020"/>。</note>
+                </p>  
+                <p>我們還可在“勝軍王經”這一子類中識别一些至少具有如下元素的經文：勝軍王受教的内容包括無常，無法避免的死亡以及通過修行積纍更多福報；教義將主要的“苦”（老、病和死等）比喻爲從四方移來，無情摧毁沿途一切的大山。以此經的巴利語本常見經題爲範例，暫定這類經文爲“山喻經”（<hi rend="italic">
+                    <foreign xml:lang="sa">*Parvatopamā-sūtras</foreign>
+                    </hi>），最爲經典的是《相應部》的《拘薩羅相應》之《磐石經》（<hi rend="italic">
+                    <foreign xml:lang="sa">Saṃyutta-nikāya</foreign>
+                    </hi>
+                    <foreign xml:lang="en"> I </foreign> 25［5］），各部《阿含經》（<hi rend="italic">
+                        <foreign xml:lang="sa">Āga­mas</foreign>
+                    </hi>）也有平行文本。<note xml:id="thirteen_zh">《磐石經》I25（5）（<hi rend="italic">
+                        <foreign xml:lang="sa">Saṃyutta-nikāya </foreign>
+                        </hi>
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Pabbatūpama</foreign>
+                        </hi>），見《相應部》<hi rend="italic">
+                            <foreign xml:lang="sa">Saṃyutta-nikāya</foreign>
+                        </hi>（巴利聖典協會<foreign xml:lang="en">Pāli Text Society</foreign>）第一册，第224－229頁；菩提<ref type="biblio" target="Bodhi2000">第192－194頁</ref>；《雜阿含經》T#99（1147），2：305b11－22，305c4－6；《别譯雜阿含經》T#100(70)，2：398c14－26，399a2－8；《增壹阿含經》26（7），T#125，2：638a2－c29；《增壹阿含經》52(8)，828b1－10。出自《阿含經》以外的平行文本，見《大般涅槃經》T#374，12：536c8－18。與此巧妙譬喻和《如來示教勝軍王經》T#515的其他特徵相關的平行文本出自《波斯匿王太后崩塵土坌身經》T#122，見<ptr type="infrafootnote_zh" target="fiftyeight"/>。和《波斯匿王太后崩塵土坌身經》一樣，此處列出的經文亦與《祖母經》平行。這些平行文本的出處大都參考林隆嗣<ref type="biblio" target="Hayashi2014"/>和哈特曼<ref type="biblio" target="Hartmann2017"/>。參照鄭鎮一<ref type="biblio" target="Chung2008">第220頁</ref>。</note>
+                </p>
+                <p>“這部”<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>同樣類屬“山喻經”，上文提及的現存五個全本都以大山比喻爲主要特徵（參照本卷譯文<foreign xml:lang="sa">§</foreign>17）。而這個比喻也在《經集論》（<hi rend="italic">
+                    <foreign xml:lang="sa">Sūtrasamuccaya</foreign>
+                    </hi>）中的一段引文中起重要作用（見下文）。正如林隆嗣<ref type="biblio" target="Hayashi2014">第853頁</ref>指出，來自第一個千年的後巴利語經藏的證據表明，巴利語佛典有一部《諫王經》（<hi rend="italic">
+                    <foreign xml:lang="sa">Rājovāda-sutta</foreign>
+                    </hi>），這部佛經雖未入藏，但仍廣爲人知。<note>《善見律毗婆沙》（<hi rend="italic">
+                    <foreign xml:lang="sa">Samantapāsādikā</foreign>
+                        </hi>）將該經列入藏外經典。林隆嗣<ref type="biblio" target="Hayashi2014"/>，第853頁指出，亞地柯蘭（E.W.<foreign xml:lang="en">Adikaram</foreign>）早在1946年就已經注意到該經可能和漢譯本<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                        </hi>（尤其是《諫王經》T#514）相對應。他還注意到，巴利文佛經的注疏家引用《諫王經》（<hi rend="italic">
+                    <foreign xml:lang="sa">Rājovāda</foreign>
+                        </hi>）時，明顯未將其來源和可信性納入考量。斯基林<ref type="biblio" target="Skilling2010">第23－24頁</ref>通過聲聞乘中對經文權威性的判定標准討論了包括《諫王經》在内的藏外經典類型。
+                </note> 佛音（<foreign xml:lang="sa">Buddhaghosa</foreign>）在其《相應部》注疏中特意比較巴利語《諫王經》和《磐石經》（<hi rend="italic">
+                    <foreign xml:lang="sa">Saṃyutta-nikāya </foreign>
+                    </hi>
+                    <hi rend="italic">
+                        <foreign xml:lang="sa">Pabbatūpama</foreign>
+                    </hi>），可知該經亦有與大山比喻相關的内容。</p>
+                <p>我們還在竺法護（<foreign xml:lang="sa">Dharmarakṣa</foreign>，活動於266－308?年）所譯《生經》（<hi rend="italic">
+                    <foreign xml:lang="sa">Jātaka</foreign>
+                    </hi>，T#154）的第17篇，即《迦旃延無常經》（ <hi rend="italic">
+                        <foreign xml:lang="sa"> Kātyāyanānitya-sūtra </foreign>
+                    </hi>，《資福藏》本、《普寧藏》本、《徑山藏》本作《迦旃延説無常經》）中找到一個不同尋常的段落，這個段落可能是<hi rend="italic">
+                    <foreign xml:lang="sa">Rā­jā­vavādaka</foreign>
+                    </hi>的“前身”。 <note>《生經》T#154(17)，3：82c7－83b8。</note>這段經文内容簡短，宣講人爲佛陀高徒迦旃延（<foreign xml:lang="sa">Kātyā­yana</foreign>），他在阿和提國<note>“阿和提”是<hi rend="italic">
+                            <foreign xml:lang="en">hapax
+                    legomenon</foreign>
+                        </hi>（孤語），該詞條收録於《翻梵語》T#2130，54：1037b17。其他由迦旃延主講的經皆無相同地理背景。</note>向比丘宣講“一切合會，皆歸無常”，用博喻手法揭示無常，諸如“朝露花日出即墮”，“日出照於天下，不久則没”，“樹果熟，尋有墮憂”，“陶家作諸瓦器，生者熟者，無不壞敗”。有關疾病所致和將死之人面臨的痛苦、尸骨毁朽的悲慘命運和生者在喪葬上徒勞之悲等描述是全文的高潮。經文的主旨是，衆生應“知身無常，孝順父母，恭敬沙門諸道士和布施持戒齋肅守禁修行”。這些内容的細節都有與之匹配者，且出現順序與其他經文相同，此文顯然是<hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>的另一個版本。但是，有些細節（見下文）頗爲不同：没有關於勝軍王的叙事模式，宣講者非佛陀，有關無常的類比不同，無<hi rend="italic">
+                            <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>中的一些情節（如以大山爲喻）。此文與宋代譯本和藏文本一樣，以偈頌結尾，但其内容與這兩個本子出入極大。 </p>
+                <p>本文開頭所列包括玄奘譯本《如來示教勝軍王經》在内的五部經可姑且稱爲<hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka-sūtras</foreign>
+                    </hi>經組。此處强調“組”是因目前無法確定這五部經文是否都代表“同一”文本。從時間順序考察這些經文有助於了解<hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka-sūtras</foreign>
+                    </hi>的版本源流。</p>
+                <p>這五部<hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka-sūtras</foreign>
+                    </hi>經典與更寬泛的“山喻”類經文有共同元素，即叙事和教義細節均有增補并相當穩定，五個版本無一例外（括号中的序号<foreign xml:lang="sa">§</foreign>表示本卷《如來示教勝軍王經》英語譯文的節序號）：</p>
+                <list>
+                    <item>勝軍王前去瞻仰佛陀（<foreign xml:lang="sa">§</foreign>2）。</item>
+                    <item>佛陀示教勝軍王，國王必須依法（<hi rend="italic">
+                        <foreign xml:lang="sa">dharma</foreign>
+                        </hi>）治國，好國王得獎賞，壞國王則受罰（<foreign xml:lang="sa">§</foreign>7）。</item>
+                    <item>好國王應爲臣民實踐四攝（<foreign xml:lang="sa">§</foreign>9）。</item>
+                    <item>以博喻表述世事無常，如夢中所見<lb/>（<foreign xml:lang="sa">§§</foreign>10－11）。</item>
+                    <item>……如樹之花、果實和葉（<foreign xml:lang="sa">§</foreign>12）。</item>
+                    <item>……如大火聚（<foreign xml:lang="sa">§</foreign>13）。</item>
+                    <item>……如日（月）輪（<foreign xml:lang="sa">§</foreign>14）。（除《諫王經》T#514，他本均有“月輪”之喻。）</item>
+                    <item>老、病、死這類苦如聚攏而來摧毁一切沿途之物的大山（<foreign xml:lang="sa">§</foreign>17）。</item>
+                    <item>無常如吞食衆生之獅（<foreign xml:lang="sa">§</foreign>18）。</item>
+                    <item>細緻描述將死之時的可怖情景（<foreign xml:lang="sa">§</foreign>19）。</item>
+                    <item>由此可見，唯有信仰功德能作皈依（<foreign xml:lang="sa">§</foreign>20）。</item>
+                    <item>爲表“正法能拔衆生之苦”而給出的一系列類比（<foreign xml:lang="sa">§</foreign>21）。</item>
+                    <item>人的身軀所附有的灾禍無法避免，如，臨終時没有任何飲食可免飢渴，洗浴和熏香不可免於命終産生的污穢和惡臭等等（<foreign xml:lang="sa">§§</foreign>23－26）。</item>
+                    <item>葬尸之地的可怖和宫室生活的愉悦，皇家出行的盛况和喪葬過程之間呈現强烈的對比（<foreign xml:lang="sa">§§</foreign>27－29）。</item>
+                    <item>所得訓示：人生世事無常與修行之絶對必要性（<foreign xml:lang="sa">§§</foreign>33－35）。</item>
+                </list> 
+                <p>從3、4或5世紀（取决於《諫王經》T#514形成的時間）一直到11世紀的轉折點（《勝軍王所問經》T#516），體量如此之大的核心内容一直一以貫之地保持穩定。</p>
+                <p>但是，此經不同版本或修訂本的差异程度同樣不容忽視。上述羅列的元素好似堅韌的主幹，經文的主體繞其而生，甚至變化，有時也不幸丢失。</p>
+                <p>最早的漢文譯本《諫王經》T#514與所有後出譯本差异最大，“闕失”一些元素。這些元素似乎在玄奘本之前加入（按時間順序排列，玄奘本處於五個譯本中的第二位），此後一直保持不變：</p>   
+                <list>
+                    <item>勝軍王覲見佛陀，出行排場盛大（<foreign xml:lang="sa">§</foreign>2）。<note>這一項巧妙呼應了後來反復出現并與葬禮過程形成對比的皇家巡游（<foreign xml:lang="sa">§</foreign>29）。</note>
+                    </item>
+                    <item>描述佛陀的榮光（<foreign xml:lang="sa">§</foreign>3）（《諫王經》T#514闕）。</item>
+                    <item>勝軍王靠近佛陀前解下五標尊飾（<foreign xml:lang="sa">§</foreign>4）。</item>
+                    <item>勝軍王請求宣法，佛陀連連稱贊（<foreign xml:lang="sa">§§</foreign>5－6）。</item>
+                    <item>“四攝”之前要求國王愛民如獨子（<foreign xml:lang="sa">§</foreign>8）。</item>
+                    <item>死亡的重擊猶如毒箭（<foreign xml:lang="sa">§</foreign>19）。</item>
+                    <item>以不同的血腥程度細緻描述尸體消亡的各種方式（<foreign xml:lang="sa">§§</foreign>28－32）。</item>
+                </list>
+                <p>其中某幾項可能體現出“格式化擴展”，即在經文中插入受叙事情節推動的標准段落（<foreign xml:lang="sa">§§</foreign>3、4、5－6）。<note> 或可推測，文中所添入的這些細節性的模式化元素暗示，該文在修訂過程中有意與主要出現在（根本）説一切有部語境中的傳統元素保持一致，或者該文屬於一個處於（根本）説一切有部的文本系統中。尤其是有關佛陀榮光的冗長描寫（<foreign xml:lang="sa">§</foreign>3）未見於《諫王經》T#514，却在《天業譬喻》（<hi rend="italic">
+                            <foreign xml:lang="sa">Divyāvadāna</foreign>
+                        </hi>）和其他經文中有平行文本。《天業譬喻》與《根本説一切有部律》（<hi rend="italic">
+                            <foreign xml:lang="sa">Mūlasarvāstivāda Vinaya</foreign>
+                        </hi>）（如羅特曼<ref type="biblio" target="Rotman2008">第3頁</ref>；塔特爾曼<ref type="biblio" target="Tatelman2005">第18－19頁</ref>）及梵文本《大般涅槃經》（<hi rend="italic">
+                            <foreign xml:lang="sa">Mahāparinirvāṇa-sūtra</foreign>
+                        </hi>）中的材料有不少是相同的。瓦爾德施密特<ref type="biblio" target="Waldschmidt1950">第268頁</ref>指出，梵文本《大般涅槃經》中可見與《根本説一切有部律》相應的内容（<ptr type="infrafootnote_zh" target="epithets"/>）。                   
+                                            國王脱去五標尊飾之主題（<foreign xml:lang="sa">§</foreign>4）（《諫王經》T#514闕）的罕見顯然是合理的，即便如此，這一主題亦見於《天業譬喻》和《根本説一切有部律》中（見<ptr type="infrafootnote_zh" target="fiftytwo"/>）。其他實例亦見於可能屬於根本説一切有部的《雜阿含經》（<hi rend="italic">
+                        <foreign xml:lang="sa">Saṃyuktāgama</foreign>
+                        </hi>）（無著比丘<ref type="biblio" target="Analayo2015">第55頁</ref>）卷第四十T#99(1115)，2：294c22－25（未詳部派歸屬的《别譯雜阿含經》中也有平行文本，無著比丘<ref type="biblio" target="Analayo2015">第55頁</ref>，《别譯雜阿含經》卷第三T#100〈44〉，2：388b3－5）。在很可能屬於説一切有部一脈的《中阿含經》（<hi rend="italic">
+                        <foreign xml:lang="sa">Madhyamāgama</foreign>
+                        </hi>）中，同樣的經文有三例（無著比丘<ref type="biblio" target="Analayo2015">第53頁</ref>）：《中阿含經》卷第十一T#26(62)，1：497b19－21（此處少見地結合了對佛陀榮光的模式化描寫）；《中阿含經》卷第十五T#26(69)，1：519a7－9（列舉五標尊飾是爲了類比，而非處於國王走近佛陀之前的叙述場景中）；《中阿含經》卷第五十九T#26(213)，1：795c12－14。在《鼻奈耶》T#1464這一被公認屬於説一切有部的律（關於此律的部派歸屬，見克拉克<ref type="biblio" target="Clarke2015">第72頁</ref>）中還有兩例：《鼻奈耶》T#1464，24：867a1－4和897c3－5。相似的用例還見於義净所譯的根本説一切有部律中（與《中阿含經》一樣，所處的語境不同），《善見律毗婆沙》T#1462，24：687c12－14。除了和（根本）説一切有部（其部派隸屬關係不明）有關繋的源材料之外，該主題還見於單譯經《鴦崛髻經》T#119，2：511a26－28；不太尋常的《增壹阿含經》T#125，52（8）（參見注<ptr type="footnote" target="eleven_zh"/>和注<ptr type="footnote" target="thirteen_zh"/>）；《增壹阿含經》2：828a12－13（這是<hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                        </hi>組經之外能找到的唯一包含這一主題的“山喻”類型經文）；《增壹阿含經》23(1)
+                    2：609a20－22（衆所周知，《增壹阿含經》的部派歸屬是個棘手的問題，無著比丘<ref type="biblio" target="Analayo2015">第56頁</ref>）以及與《增壹阿含經》異譯的另一獨立經本《頻毗娑羅王詣佛供養經》T#133，2：856b18－20。另一個例子是據稱爲竺法護所譯的《琉璃王經》T#513，14：783c9－11，此經同樣難以確定其與任何特定部派之間的聯繋。這些例子都不足以切實證明（根本）説一切有部壟斷了這些標准化元素，但它們的確有力地表明，兩者都以與該傳承路綫相關的材料爲中心。 
+                    另一個可能佐證相同結論的更小元素是描述四大山的一系列模式化形容詞（<ptr type="infrafootnote_zh" target="sixtyone"/>）。
+                </note>玄奘譯本的内容雖然更穩定，但仍可見一些陸續添入的元素，貫穿於更晚的版本，因而這并非個别版本的獨有特徵。</p>
+                <p>如上文所示，寂天著《學處要集》<hi rend="italic">
+                        <foreign xml:lang="sa">Śik­ṣā­sa­muccay</foreign>
+                    </hi>引用了大段<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>（<foreign xml:lang="sa">§§</foreign>17－32）。通常認爲，寂天的活動年代晚於玄奘，因此，寂天所引大致接近玄奘本<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>。但玄奘本的細節較之寂天引文更爲豐富，諸如臨終之苦（<foreign xml:lang="sa">§</foreign>19）、各類苦楚（<foreign xml:lang="sa">§</foreign>21）、宫闈之樂（<foreign xml:lang="sa">§</foreign>27）、尸體的去向（<foreign xml:lang="sa">§§</foreign>30—32）。另外，玄奘本有大量内容在經文<foreign xml:lang="sa">§</foreign>22反復出現。由此可見，玄奘本和寂天引文很可能是該經本的兩個版本系統。在内容上，7世紀的玄奘本所在系統比百年後的寂天引文系統更爲詳盡。這同時表明，玄奘譯場在經文中添加了生動的修飾語，使其更具詩意。然而，兩個經本中<foreign xml:lang="sa">§</foreign>23—<foreign xml:lang="sa">§</foreign>25三個情節的順序也不同，梵文本是<foreign xml:lang="sa">§</foreign>23—<foreign xml:lang="sa">§</foreign>25—<foreign xml:lang="sa">§</foreign>24，這説明這兩個經本應該是梵文本的平行文本。</p>
+                <p>義净譯本 <note xml:id="seventeen_zh">我們必須時時警覺；義净的翻譯可能大量借鑒了已有的漢譯本。以他所譯《金光明最勝王經》T#665的幾品爲例，我們甚至有理由相信“重譯本”事實上可能絶非真正的“翻譯”作品。同時代的其他“重譯本”有經實叉難陀（<foreign xml:lang="sa">Śikṣānanda</foreign>）修訂的《仁王般若波羅蜜經》T#245、《仁王護國般若波羅蜜多經》T#246、《大乘起信論》T#1666及其同本T#1667。見何書群<ref type="biblio" target="Radich2014b"/>和<ref type="biblio" target="Radich2015b"/>。如李華德<ref type="biblio" target="Liebenthal1935"/>所示，確定爲義净譯本的《成唯識寶生論》T#1591（玄奘譯《唯識二十論》T#1590）實屬例外。我們確實可在《佛爲勝光天子説王法經》T#593中找到義净可能參考《如來示教勝軍王經》T#515的一些證據。《佛爲勝光天子説王法經》和玄奘譯本的同一部分逐字吻合，如“大王！譬如父母憐……”《佛爲勝光天子説王法經》T#593，15：125b19。《如來示教勝軍王經》
+                    T#515，14：787a27 （<foreign xml:lang="sa">§</foreign>8）；或獅子之喻中的“……入鹿群中……”，《佛爲勝光天子説王法經》T#593，15：126a10－11；《如來示教勝軍王經》T#515，15：788a1－2
+                    （<foreign xml:lang="sa">§</foreign>18）。和《勝軍王所問經》T#516一樣，若説有异常之處，最突出的莫過於義净對前人譯本的依賴程度如此之低，參見注<ptr type="footnote" target="twentynine_zh"/>和<ptr type="footnote" target="thirtythree_zh"/>。</note>
+                    最引人注目的新元素是枯樹和火焰合而爲一的類比（<foreign xml:lang="sa">§§</foreign>12－13）：“譬如大樹初生葉華，次當結實，果既熟，已漸當墮落，青葉次黄，後悉零墜，終至皆盡，唯有空樹。其樹乾枯，有大火至，熾然猛焰，不久燒盡。”（125c22－25）。藏文本未作更動，宋代譯本在玄奘譯本的基礎上略有補充：“其樹忽爲大火所焚，四面倶熾紅，焰光明映蔽日月，四方上下都一大光。其可愛樹悉無所有，唯火光現。而彼火光非久，即爲大雨所滅，雲雷掣電交映而出。是時火聚，悉無所有，唯彼大雨連霔不息，其雨非久，亦復停止。”這一過程中的每一步驟都證實了無常法則（對照<foreign xml:lang="sa">§§</foreign>12－15）。另外，義净本在處理尸體的清單中增加了水葬，這一内容亦見於藏文本，而宋代譯本無。</p> 
+                <p> 總體而言，玄奘譯本和藏文本頗爲接近，幾乎每一個未見於《諫王經》T#514，而見於玄奘譯本的新元素均見於藏文本（義净譯本和藏文本的匹配度則非如此，詳見下文）。此外，藏文本另有兩個新的主要元素。一是在經文接近結尾處（即總體與<foreign xml:lang="sa">§§</foreign>34－36相應内容之後的部分）有講解十二因緣的内容（分講兩次，分别解釋苦如何形成和如何消止），二是經文以偈頌結束。
+                    <note>《德格藏經》（<foreign xml:lang="en">Derge</foreign>）<hi rend="italic">
+                            <foreign xml:lang="en">mdo sde </foreign>
+                        </hi>
+                        <foreign xml:lang="en">dza</foreign> 83b－84b。</note>
+                    儘管細節有异（尤其是偈頌），宋代譯本保存了所有這些元素。<note>《勝軍王所問經》T#516，14：791a10－18/790b9－10（此處的特殊行數反映出《大正藏》的底本《再雕高麗藏》闕失了十二緣起的大部分内容。《資福藏》本、《普寧藏》本、《徑山藏》本、日本宫内省圖書寮藏本的十二緣起部分在底本的文末）；《勝軍王所問經》T#516，14：790b17－c1。在最後的偈頌部分，有部分句子的内容在細節上大致相同，舉例如下：“<hi rend="italic">
+                            <foreign xml:lang="en">chos ma yin pa spyod cing bag med
+                        pa</foreign>
+                        </hi> | <hi rend="italic">
+                            <foreign xml:lang="en">'di nas shi 'phos
+                            ngan 'gro mi bzad 'gro</foreign>
+                        </hi> || <hi rend="italic">
+                            <foreign xml:lang="en">gang du gnas na 'chi bas mi tshugs pa'i</foreign>
+                        </hi> | <hi rend="italic">
+                            <foreign xml:lang="en">sa phyogs de ni yod pa ma yin
+                                te</foreign>
+                        </hi> || <hi rend="italic">
+                            <foreign xml:lang="en">bar snang ma yin
+                                    rgya mtsho'i nang ma yin</foreign>
+                        </hi> | <hi rend="italic">
+                            <foreign xml:lang="en">ri yi phug tu zhugs kyang mi phan
+                                        no</foreign>
+                        </hi>；彼死法若來，普遍於一切，虚空并大海，深穴與高山。大地及諸方，無處可逃避。”《勝軍王所問經》T#516，14：790b22－24。</note>
+                </p>
+                <p>另一方面，隨着叙述順序的遞進，後續各版丢失了少量結構性元素。<note>義净譯本無與雲雷（<foreign xml:lang="sa">§</foreign>15）有關的類比。</note>
+                    例如，與玄奘譯本、義净譯本和藏文本相比，宋代譯本大大簡化了葬儀的流程和處理尸體的可選方式。<note>《勝軍王所問經》T#516，14：791a2－5。</note>
+                </p>  
+                <p>上文所述五個版本或修訂本可以作爲一個綫性發展的“祖本群”（德語：<hi rend="italic">
+                        <foreign xml:lang="en">Vorlagen</foreign>
+                    </hi>），無論哪個本子出現的新元素都由其後出的本子沿襲。我們可觀察到此經圍繞已穩定的核心内容而形成，其代表是最早的漢譯本《諫王經》T#514。然而，這種一貫性并非是全部情况。與此同時，所有的版本各有特點，我們可以由此設想一系列因素。</p>
+                <p>《諫王經》T#514與其他版本不匹配的特有内容如下：該經的叙事框架是勝軍王見佛陀時因故而身蒙塵土（此處是因“屬行國界有况异者”。785c7－10）。在“教誡君王”經組之外，其他有關勝軍王的經組都有相同叙事框架，該經組中的其他經文則無。該版本的另一個獨特之處在於勢不可當的大山比喻，喻體是六座大山，而非四座。儘管此比喻的本體仍然是四苦，而比喻的各部分之間産生了一些不匹配的現象。第四苦是“所有珍寶皆當弃捐不可得保”（786a7－13），其他版本則是“老”。對比更鮮明的是有關“四意”（<foreign xml:lang="sa">saṃgrahavastu</foreign>）的闡釋，第四意（“同事”<note>《如來示教勝軍王經》T#515，14：787b2。</note>，後文翻譯爲“<foreign xml:lang="en">practicing what you preach</foreign>”）<note>關於這一術語的複雜性，請進一步參閲<ptr type="infrafootnote_zh" target="fiftyfive"/>。</note>是“占［《聖語藏》本作‘瞻’字］視老病及諸鰥［《聖語藏》本作‘孤’字］寡”（785c22）。該經解釋説唯有宗教善行有助於應對死亡，這反映了中國特色價值觀在此處得到加强：</p>
+                <quote>
+                    <p>唯有孝順慈養<note>《聖語藏》本作“孝慈育養”字。</note>二親，供事高行清潔沙門，見凡<note>《聖語藏》本爲互文。</note>老人當尊敬之，所有財寶與民同歡，當以慈<note>《聖語藏》本作“善”字。</note>心施惠於民，無以讒言殘害民命，<note>《聖語藏》本作“殘賊人命”字。</note>爲王之法當宣聖道，教民爲善，唯守一心，心存三尊。<note>《佛説諫王經》T#514，14：786b2－6。</note>
+                    </p>
+                </quote>
+                <p>上述《諫王經》T#514和該經中其他更細微的差異應是翻譯的産物，或是由於遵循有意使印度經本可傳達符合中國同等價值觀的“文化翻譯”策略，<note>關於這種“文化翻譯”現象，另有一涉及地獄觀念的典型例子，其漢譯爲：“身死魂［《聖語藏》本脱此字］神常［《資福藏》本、《普寧藏》本、《徑山藏》本、日本宫内省圖書寮藏本作‘當’字，《聖語藏》本脱此字］入太山地獄”，《佛説諫王經》T#514，14：785c15。“（死後）入太山”的遐想是康僧會（活動於247－280?年）譯經的最具特色之處，見那體慧<ref type="biblio" target="Nattier2014">第52頁和注57</ref>，那體慧<ref type="biblio" target="Nattier2008">第151頁和注113</ref>。但是，“入太/泰山地獄”這一表達還見於一小部分出處不詳的經文。這個細節提供了關於《諫王經》T#514成書過程的有用綫索。</note>
+                    或者由個别例子可知，是因不解底本細節所致。<note>這正是經文作“六大山”而非“四大山”的原因。譯者可能誤解了大山下達地心，上至天際（<hi rend="italic">
+                        <foreign xml:lang="sa">yāvac ca pṛthivī yāvac ca nabho</foreign>
+                        </hi> ，<ptr type="infrafootnote_zh" target="sixtyone"/>）的模式，而猜想另有兩座大山從各自方向而來。</note>
+                </p>
+                <p>不論玄奘譯本如何，義净譯本的細節有許多特别之處，難以在此一一列舉，但有兩個無平行文本的顯著特徵值得一提。首先，佛陀向勝軍王傳授一種君王指南（“作天子”），是有關賦斂、徭役、設官分職、懲罰惡人、罷黜不忠良者等具體的政策指示。同一段還預言佛陀涅槃後，好“國王”應“燃正法炬，轉正法輪”等等。
+                    <note>《佛爲勝光天子説王法經》T#593，15：125b26－c11。這可能是後人植入的内容，不禁使人聯想到義净的贊助人武則天（690－705在位）在意識形態上利用佛教這一廣爲人知之事，見富安敦<ref type="biblio" target="Forte2005"/>和羅漢<ref type="biblio" target="Rothschild2015"/>。《佛爲勝光天子説王法經》譯於武則天逝世當年（705年），《續古今譯經圖紀》T#2152，55：370b15－18，《開元釋教録》T#2154，55：567b3－4。出於政治宣傳目的，勝軍王以模範人皇的形象出現於《大方等大雲經》T#387（<hi rend="italic">
+                        <foreign xml:lang="sa">*Mahāmegha-sūtra</foreign>
+                        </hi>）中，爲武則天所用，富安敦<ref type="biblio" target="Forte2005">第40、263頁</ref>。</note>
+                    其次，該經還有一段獨有的名爲“勝幡”的陀羅尼。<note>《佛爲勝光天子説王法經》T#593，15：126a23－29。陀羅尼：“南謨釋迦牟奈曳<space n="1"/>怛他揭多也<space n="1"/>阿羅<g rend="specialfont">𠿒</g>帝三藐三勃陀也<space n="1"/>怛姪他唵<space n="1"/>苫䜝苫䜝[《資福藏》本、《普寧藏》本、《徑山藏》本、日本宫内省圖書寮藏本作“苫謎苫謎”字]<space n="1"/> 薩婆波跛<space n="1"/>鉢羅苫末泥(去)莎訶。（<hi rend="italic">
+                        <foreign xml:lang="sa">*namo śākyamunaye tathāgatāya arhate saṃyaksambuddhāya
+                                tadyathā śama śama sarva­pāpapraśamane svāhā.</foreign>
+                        </hi>）”參考義净《根本説一切有部尼陀那》對短咒<hi rend="italic">
+                            <foreign xml:lang="sa">Nidāna-mātr̥kā</foreign>
+                        </hi>的翻譯，此咒體現了三個主要特殊元素中的兩個：“又復咒曰：怛姪他 苫謎 苫末泥(去) 莎訶”，《根本説一切有部尼陀那》T#1452，24：420c5－6。關於“波跛”
+                        = <hi rend="italic">
+                            <foreign xml:lang="sa">pāpa</foreign>
+                        </hi>，見義净《金光明經》T#665，16：433c19，注24。桑拓（<foreign xml:lang="en">Péter-Dániel
+                            Szántó</foreign>）在非公開場合指出，這則陀羅尼的核心與部分克塔克1（<foreign xml:lang="en">Cuttack
+                            </foreign>1）（……<hi rend="italic">
+                                <foreign xml:lang="sa">śama śama</foreign>
+                        </hi> [<hi rend="italic">
+                                <foreign xml:lang="sa">praśama praśama</foreign>
+                        </hi>] <hi rend="italic">
+                                <foreign xml:lang="sa">sarvapāpapraśamane</foreign>
+                        </hi>……）和那爛陀14（<foreign xml:lang="sa">Nālandā</foreign> 14）（<hi rend="italic">
+                                <foreign xml:lang="sa">śama śama sarvapāpapraśamane</foreign>
+                        </hi>）的銘文相匹配；亦見塚本啓祥<ref type="biblio" target="Tsukamoto_Keisho1996">第一册，第160和206頁</ref>。</note>正因如此，這段陀羅尼隨後與佛法提供的各種關於解脱的譬喻相聯繫（玄奘譯本<foreign xml:lang="sa">§</foreign>21），這些比喻就此變成了陀羅尼可帶來的利益清單。
+                </p>
+                <p>除宣講十二因緣和上文討論的結束宣講話題的偈頌之外，藏文本驚人地接近玄奘譯本，衹在一些細節上有异：一系列關於佛法可帶來解脱的類比（玄奘<foreign xml:lang="sa">§</foreign>21），包括許多其他譯本没有的類比。藏文本尤爲獨特的部分是詳盡描述了將死之人對來生命運的駭人想象。<note xml:id="note31_zh">
+                    <hi rend="italic">
+                            <foreign xml:lang="en">rgyal po chen po</foreign>
+                        </hi> | <hi rend="italic">
+                            <foreign xml:lang="en">de'i tshe 'di snyam du sems te</foreign>
+                        </hi>
+                    | <hi rend="italic">
+                            <foreign xml:lang="en">kye hud gang du 'gro bar
+                        'gyur</foreign>
+                        </hi> …… <hi rend="italic">
+                            <foreign xml:lang="en">chu'i sgra
+                            'ang mi thos na</foreign>
+                        </hi> | <hi rend="italic">
+                            <foreign xml:lang="en">mthong ba lta ci smos par 'gyur ro</foreign>
+                        </hi>。《德格藏經》<hi rend="italic">
+                            <foreign xml:lang="en">mdo sde </foreign>
+                        </hi>
+                    <foreign xml:lang="en">dza</foreign> 82a。</note>
+                </p>
+                <p>最後，宋代譯本如同《諫王經》T#514一樣，也有許多可能因翻譯而出現的獨特之處，這些獨特之處主要表現在細節上。不像義净譯本，宋代譯本或多或少都有平行文本。有關熱情洋溢地贊美佛陀榮光的描寫（下文<foreign xml:lang="sa">§</foreign>3）借由勝軍王之口發出（790c9－15），其他譯本模式化地表述勝軍王脱去五標尊飾（<foreign xml:lang="sa">§</foreign>4），而宋代譯本則描寫他將這些五標尊飾呈給佛陀，後者受之。在“四大山”之喻中，宋代譯本的山是“從空而來”。“邪行”取代“老”，成爲構成比喻主旨的四種苦之一，且升至首位（789c9－20）。另一有意思的細節是，佛陀建議勝軍王修養的善行變成强調“修行出世善法”和“捨堅執見作破壞想，如水聚沫”（呼應“空”的意象，或許可與引用的梵本經文之間建立微弱的聯繫，詳見下文）。和《諫王經》T#514一樣，這些异文很可能因翻譯所致，并不反映所依印度經本的某一特定傳統。<note xml:id="twentynine_zh">精准評價宋代譯本的特徵稍有些困難。我們首先應該回顧，十二因緣的宣講内容和偈頌結尾部分都有藏文平行文本（包括一些在具體内容上相匹配的偈頌）。這説明宋代譯者翻譯時所用的底本與前人不同，確實是印度原本。若無此實證，有關佛陀榮光和五標尊飾的描寫尤其讓人懷疑這是一個有輕微“宋代翻譯綜合徵”的版本。根據布勞（<foreign xml:lang="en">Brough</foreign>）的説法，“宋代翻譯綜合徵”是指譯經人由於無法理解其所譯經本，便基於已識别的關鍵詞杜撰一些内容添入譯本，布勞<ref type="biblio" target="Brough1965"/>。布勞就此舉了一例：宋代譯經人見一個段落有“vyāghrī”（虎）字，就照抄義净《金光明最勝王經》T#665的《捨身品》。在《勝軍王所問經》中確實可找到有限的證據，即在經文相同地方完全匹配的特殊措辭，從而佐證宋代譯本的譯者一定參考了該經的較早漢譯本。例如佛陀對王權之惡的可怖後果的表述“……法者[，]於現世中人所輕……”表明宋代的譯者肯定參考過義净譯本，《佛爲勝光天子説王法經》T#593，15：125b13－14。《勝軍王所問經》T#516，14：789b2－3。在四座大山的比喻中，宋譯本表述爲“……中所有一切草木……”，説明他們必定參考過玄奘譯本，《如來示教勝軍王經》T#515，14：787c20－21，《勝軍王所問經》T#516，14：789c11。最出乎意料的是，相較於同時期和歷史上普遍依賴前人譯本的的譯經團體，他們對早期漢文譯本的依賴程度居然如此之低，何離巽<ref type="biblio" target="Harrison2010a"/>。關於《如來示教勝軍王經》和《佛爲勝光天子説王法經》的情况對比，見注<ptr type="footnote" target="seventeen_zh"/>和注<ptr type="footnote" target="thirtythree_zh"/>。</note>
+                </p>
+                <p> 因此，上文所討論的經文核心部分的一貫性平衡着每個本子若干經文中無關緊要的异文。若觀察幾部經集中此經的引文，异文的數量更多。  </p>
+                <p>《學處要集》（<hi rend="italic">
+                    <foreign xml:lang="sa">Śikṣāsamuccaya</foreign>
+                    </hi>）、《修習次第》（ <hi rend="italic">
+                    <foreign xml:lang="sa">Bhāvanākrama</foreign>
+                    </hi>）和《大乘寶要義論》（<hi rend="italic">
+                    <foreign xml:lang="sa">Sūtrasamuccaya</foreign>
+                    </hi>）顯然也保留了出自<hi rend="italic">
+                    <foreign xml:lang="sa">Rājā­vavādaka</foreign>
+                    </hi>某些版本的引文（可從引用的標題或内容知曉引文出自該經）。就内容而言，《學處要集》和《修習次第》一段引自<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>的内容與我們討論的經文僅在主題上有模糊關聯：重點仍是勸誡國王應勤勉履行宗教義務，但這些建議的確切内容帶有現存全本都没有的大乘色彩。<note>
+                    <hi rend="italic">
+                        <foreign xml:lang="sa">Apararājāvavādaka-sūtra</foreign>
+                        </hi>。本達爾<ref type="biblio" target="Bendall1970">第9－10頁</ref>；本達爾和盧梭 <ref type="biblio" target="Bendall_Rouse1922">第10－11頁</ref>；圖齊 <ref type="biblio" target="Tucci1958">第191－192頁</ref>。這是引自上文所提《學處要集》（<hi rend="italic">
+                        <foreign xml:lang="sa">Śikṣāsamuccaya</foreign>
+                        </hi>）中兩處平行文本的第二處引文，其内容與《學處要集》<!--<hi rend="italic">
+                        <foreign xml:lang="sa">Śikṣāsamuccaya</foreign></hi>-->頗爲不同，此引文疑似出自另一篇經題與<hi rend="italic">
+                        <foreign xml:lang="sa">Śikṣāsamuccaya</foreign>
+                        </hi>相似的不同經本。有鑒於此，將<hi rend="italic">
+                        <foreign xml:lang="sa">Apararājāvavādaka-sūtra</foreign>
+                        </hi>的出處識别爲<hi rend="italic">
+                        <foreign xml:lang="sa">apararājāvavādaka</foreign>
+                        </hi>，或“另一<hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                        </hi>”，也許有重要意義。本段在不同版本中的核心内容是，由於國事繁重，勝軍王無暇持續修習六度。因此，佛陀敦促他修行等正覺和正信，爲衆生在三世所種一切善根心生喜悦，并將由此産生的功德迴向給敬奉佛陀與菩薩，以及衆生的究竟覺悟與佛果。但在當下，他仍得繼續履行國王的義務并積纍功德（<hi rend="italic">
+                        <foreign xml:lang="sa">saṃbhāra</foreign>
+                        </hi>）。修行此法的回報將是轉生爲人或神，并在這些輪迴中擁有王權。此處必須考慮一種可能性，即該引文實際上出自另一部經本。《學處要集》（<hi rend="italic">
+                        <foreign xml:lang="sa">Śikṣāsamuccaya</foreign>
+                        </hi>）表明此引文出自題爲<hi rend="italic">
+                        <foreign xml:lang="sa">Apararājāvavādaka</foreign>
+                        </hi>的經文，可理解爲“另一<hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                        </hi>”。然而，我們也應該注意到《學處要集》<!--<hi rend="italic">
+                        <foreign xml:lang="sa">Śikṣāsamuccaya</foreign></hi>-->中一則引文的大乘色彩。其他證據則表明，我們肯定是在處理《諫王經》T#514的“同一”文本和平行文本，見下文。經工藤順之<ref type="biblio" target="Kudo_Noriyuki2014"/>釋讀，吉爾吉特寫本第51e，FE 3292－3295號有引自《學處要集》<!--<hi rend="italic">
+                        <foreign xml:lang="sa">Śikṣāsamuccaya</foreign></hi>-->的内容。十力聖友（<foreign xml:lang="sa">Daśabalaśrīmitra</foreign>）的《有爲無爲抉擇》（<hi rend="italic">
+                        <foreign xml:lang="sa">Saṃskr̥tāsaṃskr̥ta-viniścaya</foreign>
+                        </hi>）也引用了<hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                        </hi>，斯基林<ref type="biblio" target="Skilling1987">第10頁</ref>。其内容與《學處要集》<!--<hi rend="italic">
+                        <foreign xml:lang="sa">Śikṣāsamucaya</foreign></hi>-->引文一致。</note> 漢譯本《大乘寶要義論》（<hi rend="italic">
+                        <foreign xml:lang="sa">Sūtra­samu­ccaya</foreign>
+                    </hi>）所引《勝軍王問經》也帶有大乘色彩，例如，衆生皆可得無上正等覺，或存在無量的佛陀。<note>《大乘寶要義論》T#1635，32：52a19－b4。釋微妙<ref type="biblio" target="Pasadika1989">第19－20頁</ref>。《大乘寶要義論》還有一些引自<hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                        </hi>的内容，因其與<foreign xml:lang="sa">§§</foreign>10、12、17、18、19和20相合且排序相同，58b28－59a15，釋微妙<ref type="biblio" target="Pasadika1989">第19－20頁</ref>。 </note>綜合這些證據可知，<hi rend="italic">
+                            <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>還有更多的傳本或有此經題的某個經本，其核心教義在這些版本中轉向大乘佛教。<note>除以上討論過的段落之外，《修習次第》<hi rend="italic">
+                            <foreign xml:lang="sa">Bhāvanākrama</foreign>
+                        </hi>（D3933） 還有兩段出自<hi rend="italic">
+                            <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                        </hi>：（1）一段是對將死之人懼怕來世墮入畜生或餓鬼道的描述（《德格藏經》<hi rend="italic">
+                            <foreign xml:lang="en">dbu ma，ki</foreign>
+                        </hi>130b），内容與玄奘本有出入（見上文注<ptr type="footnote" target="note31_zh"/>）。（2）一段是偈頌（《德格藏經》131a2），不見於藏文本和玄奘本。這兩段引文是司空竺（<foreign xml:lang="en">Jonathan
+                            Silk</foreign>）的研究成果，感謝他分享尚未發表的文章。</note> 
+                </p>
+                <p> 除此之外，此經還有回鶻語譯本，其流行之廣，由此可見一斑。在拉德洛夫（<foreign xml:lang="en">Wilhelm Radloff</foreign>）1911年的專著中，此譯本首次以附録形式出版。 <note>李蓋蒂<ref type="biblio" target="Ligeti1962"/>。拉德洛夫<ref type="biblio" target="Radloff1911">第69－90頁</ref>。回鶻語譯本殘片的題記稱其譯自藏文本。文末有偈頌。李蓋蒂認爲此本産生於蒙古時期，上引書第319頁。如上文所論，漢譯本中衹有宋代譯本以偈頌結尾。</note>
+                </p>
+                <p>現代佛教學界對<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>的全面歷史了解得相當不清晰。該經版本衆多，從大約3世紀（以《諫王經》T#514和其後不久成篇的未入藏巴利語經本爲代表）到至少11世紀間流傳着各個版本，其流傳範圍涵蓋南亞、東亞佛教盛行地區以及中國西藏，該經本還被當作承載一系列新的或更多的當地信息的重要載體。
+                </p>
+                <p>本文還提出一個疑問，即究竟何爲“這部”經？我在以上的討論中一直小心地以經文“版本”或“修訂本”代之。尤其是植入義净本的君王指南和陀羅尼，但其他版本也同樣存在自身獨有的核心内容，例如，宋代譯本和藏文本的偈頌，抑或藏文本中關於來世命運的憂懼的段落，不容忽視的還有引文保存下來的與大乘教義相關的内容。這類文段清楚表明，現有的不同版本的“這部”經衹代表其流傳過程中的某個階段，它們都是祖本由後人重編的結果，我們也必須意識到，譯者有時也參與了“編輯”。同時，即便是<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>最早的版本也已經在《磐石經》中大量新的編輯内容的基礎之上成型。這説明，“這部” <hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>在一定程度上是千變萬化之物。它在生命之旅中變化無窮的模樣挫敗着語文學家想實現規整分類和管理離散標本的努力。<anchor xml:id="Rajavavadaka_end_zh"/>
+                </p>
+                <p>由玄奘譯文的習慣用語可看到，金川灣石窟墻壁上的經文代表<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>生命中的某一瞬間。<note>關於這個類比，見那體慧<ref type="biblio" target="Nattier2003">第14－15頁</ref>。何書群<!--<ref type="biblio" target="Radich"/>-->嘗試更大範圍地再現另一部石經的文本史，待刊。
+                </note>讓我們的目光從漫長時光中新版本形成的推動力轉向接受和使用此經的情况。圍繞金川灣石窟和玄奘譯場的背景，可以獲得一些綫索，了解該經對於當時刻經者的意義。
+                </p>
+                <p> 金川灣石窟還刻有《大方廣十輪經》（<hi rend="italic">
+                    <foreign xml:lang="sa">*Daśacakrakṣitigarbha</foreign>
+                    </hi>）T#410一篇，是另一謎題。和<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>一樣，《大方廣十輪經》早於玄奘譯場所譯《大乘大集地藏十輪經》T#411。然而金川灣選刻的<hi rend="italic">
+                    <foreign xml:lang="sa">Daśacakrakṣitigarbha</foreign>
+                    </hi>是較早的譯本，即《大方廣十輪經》，而選刻的<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>是較晚的玄奘譯本。<note xml:id="thirtythree_zh">
+                    我們可能會問，這是否是因爲《諫王經》T#514在玄奘所處的時代已不受關注。由於《如來示教勝軍王經》裏難以尋見玄奘譯場參考了《諫王經》T#514的證據，比如在用語方面便無迹可尋（注 <ptr type="footnote" target="twentynine_zh"/>比較了《勝軍王所問經》和早於它的譯經之間的關係），這個猜想的可能性進一步增加了。然而，同時代的道宣（596－667）明顯知道《諫王經》T#514和《如來示教勝軍王經》爲同本别出，見《大唐内典録》T#2149，55：298b6－8。因此，玄奘譯場及其同時代熟知佛教經典的人不太可能不知《諫王經》T#514的存在。</note>出現這種特殊情况的原因可能是三階教創始人信行（540－594）在其著作中引用了《大方廣十輪經》，據我所知，他從未提及<hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>。也就是説，信行引用較早譯出的《大方廣十輪經》可能促使石窟建造者偏好此譯本。而這種情况衹會使“ <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>究竟爲何刻於金川灣”這個疑問更尖鋭。
+                </p>
+                <p>且置這個疑問於一旁，先討論這兩篇玄奘譯經之間一些不同尋常的緊密聯繋。首先，一些證據表明，在玄奘的譯經中，這兩篇經文有异常緊密的關聯。一者，它們共享衆多玄奘其他譯經所未見的用語。<note>此處涉及的用語乃特定的模式化譯法： “眷屬圍繞”（常見於早期經本，3－5c，不見於《大方廣十輪經》和《諫王經》T#514，所以不能用轉借自較早的譯本來解釋）、“刹帝利種灌頂大王”（<hi rend="italic">
+                    <foreign xml:lang="sa">rājā kṣatriyo mūrdhabhiṣikta</foreign>
+                        </hi>）、“投竄”、“紹隆三寶”、“乘馭”、“寶傘蓋”、“哀愍教
+                    （授/誡）”、“扇拂”、“時勝軍王”、“隨無常觀”、“……久熾盛”、“后妃婇女”、“强佷”、“皆悉摧（壞/滅）”、“神劍”、“織成寶履”、“大溟海”、“捨邪法”、“天中受諸妙樂”、“雖以種種上妙”。</note>
+                    <anchor xml:id="translationteam_zh"/>這個特徵使這對文本成爲全部玄奘譯經的特殊子譯本組。<note xml:id="Sinbangnote_zh"> 我們没有理由懷疑兩篇經文不是玄奘譯場所譯（不同於智如  <ref type="biblio" target="Zhiru2007">第62頁，注38</ref>之意見；智如曲解了王微<ref type="biblio" target="Wang-Toutain1998">第114－115頁</ref>的表述）。如下文所示，兩經譯出的時間非常接近，而《大乘大集地藏十輪經》T#411有异常可靠的外部證據可證實這一點。經文共享的模板和反復出現的特殊詞組或許暗示着兩個經本的譯者相同。至於相同詞組并未出現在玄奘其他的經文中，因而或出自另外的譯者之手，其他相同措辭的類型和數量不足以支持這個猜想。</note>二者，兩個譯本完成的時間相差無幾。<note xml:id="thirtysix_zh">《大乘大集地藏十輪經》序，（《大乘大集地藏十輪經》T#411，13：777a17－c3。見王微<ref type="biblio" target="Wang-Toutain1998">第115－116頁</ref>，智如<ref type="biblio" target="Zhiru2007">第62頁</ref>）詳細描述了翻譯的確切情况，撰者顯然是參與譯經的（見脚注<ptr type="footnote" target="thirtyseven_zh"/>）神昉（活動於645－651年）（昉以薄業不偶真應……，777b20－22）。此序有譯本完成的准確紀年：此經譯於651年（“粵以永徽二年歲次辛亥正月乙未，盡其年十二月甲寅翻譯始畢。”根據《開元釋教録》T#2154，55：555c27－556a1，《如來示教勝軍王經》譯於貞觀二十三年（649）。</note>或可推測，翻譯這兩篇經文的譯場成員無大變動。由兩經相似的譯經風格可推知，兩經共有的不常見用語出自參與兩部譯經的同一人，如筆受。<note xml:id="thirtyseven_zh">據智昇撰《開元釋教録》所載，大乘光（又稱普光，?－664）是《如來示教勝軍王經》的筆受之一：“大乘光等筆受”，《開元釋教録》T#2154，55：555c27－556a1，555c7－8。此記載的可靠性可由聖語藏本《大乘大集地藏十輪經》第一卷卷末所附譯經記（或爲智昇之信息來源）證實：“大慈恩寺沙門大乘光筆受、法海寺沙門神昉筆受、大總持寺沙門道觀筆受”，《大乘大集地藏十輪經》T#411，13：728a13（a14－15?）。因此，普光參與了兩篇經文的産出。</note>
+                </p>
+                <p>
+                    <anchor xml:id="pastlifenarratives_start_zh"/>另一個聯繋兩經的元素是《大乘大集地藏十輪經》<!--<hi rend="italic">
+                        <foreign xml:lang="sa">Daśacakrakṣitigarbha</foreign></hi>-->中與勝軍同名的國王。這位勝軍不與釋迦牟尼處於同一時代，而是佛本生故事的主角（是統領般遮羅的王，而非憍薩羅）。故事概况是，一大丘壙爲許多食人藥叉、羅刹所擾。有一罪犯被綁送至此處喂食羅刹。爲保性命，他剃去鬚髮，繫一袈裟於頸。見此佛門標志，羅刹對其極爲尊敬，不食其身，歡喜放還。他匆忙向勝軍王上報此事，後者歡喜踴躍，遂敕令，無論僧人賢德還是邪惡，不得害之，若有違者，死刑處置。此舉深得民心，民衆逐漸歸順，推舉勝軍王統領南瞻部洲，皆敬三寶。<note xml:id="narrative1_zh">《大乘大集地藏十輪經》T#411，13：742b12－743b6。《大方廣十輪經》也有相同故事，《大方廣十輪經》T#410，13：698b6－699a21。</note>
+                </p>
+                <p>這個故事的寓意是，不管比丘表面上的道德品質如何，都應得到尊重和善待。<hi rend="italic">
+                    <foreign xml:lang="sa">Daśa­cakra­kṣiti­garbha</foreign>
+                    </hi>還有另一個有同樣寓意的本生故事，用以對比勝軍的故事。一個邪惡的獵人夥同其他四人，身披赤袈裟，僞裝成沙門，欺瞞并獵殺六牙象王。象王既中毒箭，得知來人的目的後，出於對法衣和佛法的敬畏，遂將象牙歡喜相送。<note xml:id="narrative2_zh">《大乘大集地藏十輪經》T#411，13：741c7－742a18，平行文本見
+                    《大方廣十輪經》T#410，13：697c10－698a20。</note>
+                    象王和“未來世”之人的態度對比鮮明，其中包括不敬僧團的刹帝利旃荼羅王。另外，象王故事和這兩個故事的寓意都被序文作者（可能是神昉）特意列爲《大乘大集地藏十輪經》<!--<hi rend="italic">
+                        <foreign xml:lang="sa">Daśacakrakṣitigarbha</foreign></hi>-->的核心主題。序文明確説明這一文本使用於末法時期：“是以菩薩示聲聞之形，象王敬出家之服，以此幢相化彼無慚，顯二事之護持，成三乘之道果。”<note>《大乘大集地藏十輪經》T#411，13：777b2－4。</note>
+                </p>
+                <p>
+                    <anchor xml:id="Sinbang_zh"/>綜合來看，《大乘大集地藏十輪經》<!--<hi rend="italic">
+                        <foreign xml:lang="sa">Daśacakrakṣitigarbha</foreign></hi>-->的本生故事和序文提及的其中一個故事都表明，至少某些譯經成員在翻譯時，將勝軍的名字與核心文旨，即在末法時代尊重僧團聯繫在一起。此外，序文將所有主題都結合在一起，其撰者可能是神昉，有學者認爲神昉很有可能是聯繫玄奘譯場和三階教的人物。<note xml:id="Sinbangnote2_zh"> 矢吹慶輝矢吹慶輝 <ref type="biblio" target="Yabuki1927"/>最先提出此觀點，後有王微<ref type="biblio" target="Wang-Toutain1998">第115－117頁</ref>和智如<ref type="biblio" target="Zhiru2007">第61－68頁</ref>在其基礎上有所補充，據載，神昉曾爲《大乘大集地藏十輪經》作注疏（已佚），還曾參與類似三階教的修行。現存殘缺的注疏也有類似三階教的語彙。</note>雖無法證實，但明顯暗示金川灣選刻<hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> 是因爲勝軍王乃善王之典範，尊崇佛法和僧團，與《大方廣十輪經》中受到痛責的末法時代的邪惡君王形成鮮明對比。<anchor xml:id="pastlifenarratives_end_zh"/>
+                </p>
+                <p>有關<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>的意義的另一組綫索，可以從玄奘的高徒（窺）基<note>有關（窺）基名字的討論，見魏斯坦<ref type="biblio" target="Weinstein1959"/> 和何歡歡的最新研究<ref type="biblio" target="HeHuanhuan2017"/>。</note>的著作中獲得。（窺）基的著作大量逐字挪用玄奘《如來示教勝軍王經》，這表明，玄奘經文的措辭和内容都深得（窺）基之心。<note>在這一層面上，（窺）基的著作和普光的代表作《俱舍論記》T#1821形成了非常有趣的對比。儘管智昇將普光列爲《如來示教勝軍王經》的筆受（見注<ptr type="footnote" target="thirtyseven_zh"/>），但我在普光的任何作品中都没有找到與此經相關的内容。</note>而最引人注目的例子是，（窺）基的注疏在形容“死苦”時以額外的篇幅來描述蓮花。在某一短小段落中（文中插入引自《大般涅槃經》[<hi rend="italic">
+                    <foreign xml:lang="sa">Mahāparinirvāṇa-mahāsūtra</foreign>
+                    </hi>]的内容），<note> 《妙法蓮華經玄贊》T#1723，34：753b23－c10。</note>（窺）基從<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>六個描述臨終和葬禮場景的段落中（<foreign xml:lang="sa">§§</foreign>10、19、29、30、31）精選出一系列語彙，但没有提及出處。他還回應了其他并不是很獨特但出現在同一語境中的語彙。他也轉述了本文討論的經文中的相關内容。<note>（窺）基的著述中逐字相同的語彙次序被打亂，不同於《如來示教勝軍王經》）：“張口太息手足紛亂；……捨獨往後世無一相隨；横尸偃仰；埋殯墳陵（……）肉消骨腐；或有露尸”“或……火焚，臭烟蓬㶿，四面充塞……”其他對應本經的字句并不完全匹配：“卧置床枕”，“號慕”，“揸掣”，“解支節”，“推胸哽咽”，“披髮拍頭”。與本文經文大致相似的觀念有：身體雖經清洗，但終究不潔净；身體雖施以香氣，但仍發惡臭；君主雖享受王權，但終究孤獨（<foreign xml:lang="sa">§§</foreign>23，24）。</note>其他更多較常見或不甚獨特的匹配意味着（窺）基在他處也被本文經文的語言所吸引，并對此非常熟悉，見《大般若波羅蜜多經般若理趣分述贊》和《説無垢稱經疏》。<note>
+                    《大般若波羅蜜多經般若理趣分述贊》：“剛强佷戾”，《大般若波羅蜜多經般若理趣分述贊》T#1695，33：31b11（也見於《大方廣十輪經》，其异文“剛强很戾”見於《輪轉五道罪福報應經》T#747b，17：564b2）；“……之所鼓動”，32b17－18；“户牖軒窗”，38a26（也見於澄觀之《大方廣佛華嚴經隨疏演義鈔》T#1736，36：198b27和另兩部經，《彌勒下生成佛經》T#454，14：423c24與《金色童子因緣經》T#550，14：889c8
+                    [晚於（窺）基]）。除此之外，在鋪排佛陀之莊嚴的語句中也有着完全相同的措辭（見下文<foreign xml:lang="sa">§</foreign>3。［窺］基重新排列了分段的編號）：（1）具三十二大丈夫相圓滿莊嚴。八十隨好間飾支體。（2）光明照耀如大金山。（3）……静端嚴殊妙諸根閑寂。其心晏然。已能善得最上調順寂止究竟。已能善到第一調順寂止彼岸。善能密護降伏諸根。爲丈夫龍。25a121－9。</note>
+                </p>
+                <p>（窺）基對 <hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>的回應表明此經對於他必有特殊意義，但從行文中看不出是何緣由。有關此問題的綫索可從（窺）基其他作品中明確引用《如來示教勝軍王經》（引用經文的經題）的用例尋獲一二。（窺）基再次在《大般若波羅蜜多經般若理趣分述贊》給出了一串表達“學佛法者，以信爲手”的類比。其中，第五和第六爲：“五、泛大溟海，假手以行舟，渡生死河，須信以發慧。”“六、游大曠野，以手持杖，捍御群賊，游生死原，以其信手持智慧刀御煩惱賊。”（窺）基對此所做解讀包含兩個與《如來示教勝軍王經》相同的語彙。<note>
+                    這兩個語彙是“泛大溟海”和“游大曠野”，《大般若波羅蜜多經般若理趣分述贊》T#1695，33：28a5－8。</note>
+                    （窺）基在《説無垢稱經疏》和《觀彌勒上生兜率天經贊》中也對此作了相同解讀。<note>《説無垢稱經疏》T#1782，38：1003c28－1004a1（類比序有别）；《觀彌勒上生兜率天經贊》T#1772，38：280a14－16。</note>  
+                </p>
+                <p>總而言之，<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>凸顯了勝軍王這位出自早期主流佛教經典的名人，經常請教佛陀的國王。正如示教勝軍王的幾部經典，其主題强調世間萬物的無常性和不可靠性，以及宗教實踐所獲獎賞的優越性。從這方面來説，勝軍王代表着一類理想人物，代表世間可能達到的至高榮福，以此襯托佛法可帶來的真正善益。此外，這部經與刻於金川灣石窟的《大方廣十輪經》有聯繫，即此經<!--<hi rend="italic">
+                    <foreign xml:lang="sa">Daśa­cakra­kṣitigarbha</foreign></hi>-->中也有勝軍王這一角色，一位無條件尊重僧團的模範國王，與後世道德敗壞的國王相對。《大方廣十輪經》序文中强調了在末法時代無條件尊重僧團的主題，意味着此乃玄奘僧團接受此經之主要原因，并且暗示着金川灣刻經可能有意挑選以勝軍王爲主角的經文。此外，（窺）基著述中的蛛絲馬迹還暗示着<hi rend="italic">
+                    <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> 可能在同一背景下與作爲救贖推手的“信仰”有關聯。
+                    </p>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">Xuanzang’s <hi rend="italic"> Rājāvavādaka-sūtra </hi>
+                </head>
+                <head type="author">Michael Radich</head>
+                <p>The third text carved on the bottommost register of the west wall at Jinchuanwan is the <hi rend="italic">Sutra in Which the Thus Come One Exposes a Teaching for King Prasenajit</hi> (<hi rend="italic">Rulai shijiao Shengjun wang jing </hi>
+                    <foreign xml:lang="zh">如來示教勝軍王經</foreign>; T#515), a translation of the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka-sūtra</foreign>
+                    </hi> by Xuanzang <foreign xml:lang="zh">玄奘</foreign> (602–664).<note>I am grateful to
+                        participants in a class taught by Claudia Wenzel and myself at Heidelberg University
+                        in the Summer Semester 2021, for suggestions and reflections that improved our
+                        understanding of the text, and especially to Sueyling Tsai, <hi rend="nb">Sharon</hi> Chi <foreign xml:lang="zh">紀子茵</foreign>, and Lin Xueni <foreign xml:lang="zh">林雪妮</foreign>
+                        for substantive points reflected in the annotations. I am also very grateful to
+                        Jens-Uwe Hartmann for pointing me to a number of parallels and citations in Sanskrit,
+                        Tibetan and Uyghur.</note> This text presents something of a puzzle: Why was it
+                    selected for inclusion in the cave? Does it somehow fit into the programme of the cave as
+                    a whole? It is not possible for us to answer these questions definitively, but in
+                    considering them, it is relevant to consider the way that the text relates to various
+                    other texts.</p>
+                <p>In addition to Xuanzang’s version, four other versions of this text are extant.<note>
+                        <ref type="biblio" target="Hayashi2014"/>; <ref type="biblio" target="Sugawara2000">83–85</ref>.</note>
+                </p>
+                <list type="ordered">
+                    <item>The <hi rend="italic">Sutra of Admonishment to the
+                            King</hi> (<hi rend="italic">Jian wang jing </hi>
+                        <foreign xml:lang="zh">諫王經</foreign>; T#514), implau­sibly ascribed to Juqu Jingsheng <foreign xml:lang="zh">沮渠京聲</foreign> (?–464).<note>
+                            <ref type="biblio" target="Hayashiya1941">732–734</ref>, points out that a text
+                            with this title is already listed as an anonymous translation by Dao’an <foreign xml:lang="zh">道安</foreign> (312/314–385), which would make the ascription to
+                            Juqu Jingsheng anachronistic; he also suggests that the text shows stylistic
+                            hallmarks of the earlier Western Jin period. On these and other grounds, he holds
+                            that the ascription to Juqu Jingsheng must be wrong. In another part of his study,
+                            707–714, he argues that none of the ascriptions of extant texts to Juqu Jingsheng
+                            are reliable. <ref type="biblio" target="Sakaino1935">866–871</ref>, uses
+                            ascriptions to Juqu Jingsheng in Fei Zhangfang’s <foreign xml:lang="zh">費長房</foreign> (fl. 562–598) <hi rend="italic">Lidai san bao ji </hi>
+                            <foreign xml:lang="zh">歷代三寶紀</foreign> T#2034 as a reference example to
+                            demonstrate a broader pattern in which this catalog assigned new ascriptions to
+                            texts previously regarded as anonymous.</note>
+                    </item>
+                    <item>The <hi rend="italic">Sutra in Which the
+                            Buddha Teaches the Dharma of Kings for the Son of Heaven Shengguang</hi> (<hi rend="italic">Fo wei Shengguang tianzi shuo wangfa jing </hi>
+                        <foreign xml:lang="zh">佛爲勝光天子説王法經</foreign>; T#593),
+                        translated by Yijing <foreign xml:lang="zh">義净</foreign> (635–713).</item>
+                    <item>The <hi rend="italic">Sutra of the Questions of
+                            King Shengjun</hi> (<hi rend="italic">Shengjun wang suowen jing </hi>
+                        <foreign xml:lang="zh">勝軍王所問經</foreign>; T#516), translated by <foreign xml:lang="sa">Dānapāla </foreign>
+                        <foreign xml:lang="zh">施護</foreign> (?–1017).</item>
+                    <item>
+                        <hi rend="italic">Sutra of
+                            Admonishment to the King</hi> ([<hi rend="italic">phags pa</hi>] <hi rend="italic">rGyal po la gdams pa zhes bya
+                        ba</hi> [<hi rend="italic">theg pa chen po</hi>]'<hi rend="italic">i mdo</hi>; transcribed/reconstructed Sanskrit title *<hi rend="italic">
+                            <foreign xml:lang="sa">Ārya-rājā­vavā­daka nāma mahā­yāna-sūtra</foreign>
+                        </hi>; D221/Q887), translated by <foreign xml:lang="sa">Jinamitra</foreign>, <foreign xml:lang="sa">Śīlendra­bodhi</foreign>, and Ye shes sde (early ninth
+                        century).</item>
+                </list>
+                <p>In addition, it is important to note that we have a rather extended Sanskrit citation (section numbers in
+                    parentheses refer to our divisions of the translation below):</p>
+                <list type="ordered" n="5">
+                    <item>Citation in <foreign xml:lang="sa">Śāntideva</foreign> (late 7th to mid-8th century), <hi rend="italic">
+                            <foreign xml:lang="sa">Śikṣāsamuccaya</foreign>
+                        </hi> Ch. 12, cor­re­spond­ing to §§17–32.<note>
+                            <ref type="biblio" target="Bendall1970">206.11–209.2</ref>. I also discuss below
+                            an additional <hi rend="italic">
+                                <foreign xml:lang="sa">Śikṣāsamuccaya</foreign>
+                            </hi> citation without close parallel in any of our texts.</note>
+                    </item>
+                </list>
+                <p>We will return below to these five versions of “the” <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> (plus the partial Sanskrit). First, however, we can frame our discussion of the text
+                    by reference to various broader contexts.</p>
+                <p>First, our text contrasts the regal splendor of Prasenajit with the spiritual glory of the
+                    Buddha, and the treacherous allure of even the highest worldly goods with the true
+                    benefits accruing to religious merit. The opening scene presents Prasenajit in full pomp,
+                    but he is outshone by the radiant Buddha, as he sits under a tree; in most versions,
+                    Prasenajit responds by removing the trappings of his royal office and humbling himself
+                    (Yijing’s version even specifies that he “puts on the garb of an ordinary man”<note>
+                        <foreign xml:lang="zh">着常人服</foreign>, T#593, 15: 125b3.</note>). The Buddha then
+                    preaches to Prasenajit that all the luxuries, power and privileges of kingship are
+                    transitory and vain, and only religious practice and service leads to reliable well-being.
+                    Here, the ideal life of a king represents the highest worldly felicity. The king is rich,
+                    powerful, adored, and free, and enjoys unlimited access to all possible pleasures. This
+                    depiction serves as a foil to highlight the superior, perfect fulfillment that rewards
+                    good religious action.</p>
+                <p>The contrast so formed between kingship and buddhahood or liberation, or post-mortem
+                    rewards for religious merit, places the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> in a wide family of texts united by and illustrating this theme. Other examples are
+                    found in developed versions of the narrative of the life of the bodhisattva like the <hi rend="italic">
+                        <foreign xml:lang="sa">Buddhacarita</foreign>
+                    </hi>. Before his “great departure”, the bodhisattva enjoys a kind of heaven on earth in
+                    the palace and harem, but then grows disillusioned, and spurns that life to go forth; the
+                    point is further driven home by a subsequent dramatic encounter with <foreign xml:lang="sa">Śreṇya</foreign>, the king of Magadha, who offers to give the
+                    bodhisattva half his kingdom, or help him conquer another one, if he will relinquish his
+                    quest, whereupon the bodhisattva sternly refuses and delivers a scathing condemnation of
+                    worldly plea­sures.<note>
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Buddhacarita</foreign>
+                        </hi>, Canto 2–4, 10–11; <ref type="biblio" target="Olivelle2009">37–123,
+                            280–327</ref>.</note> Even more broadly, the playoff between these two ideals, to
+                    the ultimate detriment of kingship and the advantage of spiritual perfection, can be seen
+                    in such elements of the tradition as the idea that the thirty-two marks of the <hi rend="italic">
+                        <foreign xml:lang="sa">mahāpuruṣa</foreign>
+                    </hi> characterize two and only two classes of beings, a <hi rend="italic">
+                        <foreign xml:lang="sa">cakravartin</foreign>
+                    </hi> and a Buddha; or the fundamental polysemy stemming from the Buddhist retooling of
+                    the concept of <hi rend="italic">
+                        <foreign xml:lang="sa">dharma</foreign>
+                    </hi> itself, which is also exploited in our text.</p>
+                <p>The <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> can also be seen as belonging to a broad genre of texts presenting “teachings to
+                    kings.” In Mainstream canonical sutras too numerous to survey here, the Buddha is depicted
+                    giving many teachings in response to the request of a king—to name only a single,
+                    particularly famous example, the <hi rend="italic">
+                        <foreign xml:lang="sa">Śrāmaṇyaphala-sūtra</foreign>
+                    </hi> or <hi rend="italic">Sutra on the Fruits of the Ascetic Life</hi>, in which the
+                    Buddha preaches to King <foreign xml:lang="sa">Ajātaśatru</foreign>.<note>
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Dīghanikāya</foreign>
+                        </hi> 2; <ref type="biblio" target="Meisig1987"/>; <ref type="biblio" target="MacQueen1988"/>.</note> In many exemplars of this genre, as in our text,
+                    the focus is not only (or not primarily) on the question of what it takes to be a good
+                    king. Rather, the king often functions as an ideal interlocutor for the delivery of
+                    generic, perhaps broadly lay-oriented sermons about religious themes. This “teachings to
+                    kings” genre can even be seen as extending beyond sutras (<hi rend="italic">
+                        <foreign xml:lang="sa">bud­dha­vacana</foreign>
+                    </hi>) to other famous exemplars in which the advice is placed in the mouths of other
+                    authorities, such as the <hi rend="italic">
+                        <foreign xml:lang="sa">Milindapañha</foreign>
+                    </hi>
+                    <note>
+                        <ref type="biblio" target="Trenckner1880"/>; <ref type="biblio" target="Horner1963-1964"/>; <ref type="biblio" target="Demieville1924"/>.</note>
+                    or the <hi rend="italic">
+                        <foreign xml:lang="sa">Rat­nā­valī</foreign>
+                    </hi>.<note>
+                        <ref type="biblio" target="Hahn1982"/>.</note>
+                </p>
+                <p>
+                    <anchor xml:id="Rajavavadaka_start"/>Within this broader genre of “teachings to kings,”
+                    the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> belongs to a more specific sub-genre in which the interlocutor is
+                        Prasenajit,<note>In fact, this genre of texts may not be a Buddhist monopoly. Scholars
+                        have disputed whether the protagonist of the Jain <hi rend="italic">
+                            <foreign xml:lang="sa">Rājapraśnīya-sūtra</foreign>
+                        </hi>, <foreign xml:lang="sa">Pradeśi</foreign>, is to be equated with
+                            Prasenajit/<foreign xml:lang="sa">Paseṇadi</foreign>. See <ref type="biblio" target="Joshi1980"/>.</note> which we might label “Prasenajit sutras.”<note>Our
+                        discussion here is heavily indebted to <ref type="biblio" target="Bareau1993">21–28</ref>. Bareau also surveys narrative occasions framing or precipitating the
+                        question in these various texts, but since (except in the earliest Chinese
+                        translation, T#514) our text does not feature any occasion more specific than
+                        “Prasenajit wished to see the Buddha and receive his teaching,” we need not broach
+                        that feature of the genre here.</note> Indeed, an entire section of the <hi rend="italic">
+                        <foreign xml:lang="sa">Saṃyutta-nikāya</foreign>
+                    </hi>, the <hi rend="italic">
+                        <foreign xml:lang="sa">Kosalasaṃyutta</foreign>
+                    </hi>, is dedicated to such <hi rend="italic">sutta</hi>s (twenty-five in all);<note>
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Saṃyutta-nikāya</foreign>
+                        </hi> (<foreign xml:lang="sa">Pāli</foreign> Text Society) 1: 68–102. For an English
+                        translation, see <ref type="biblio" target="Bodhi2000">164–194</ref>.</note> others
+                    are scattered in other parts of the <foreign xml:lang="sa">Pāli</foreign> and other
+                    Mainstream canons. In such sutras, Prasenajit, as a literary figure, takes on certain
+                    characteristic traits: he is generally a peaceable and good king,<note xml:id="eleven">Note, however, the dark note introduced by a text like <hi rend="italic">
+                            <foreign xml:lang="sa">Ekottarikāgama</foreign>
+                        </hi> 52(8) (for which see also note <ptr type="footnote" target="thirteen"/> below).
+                        There, the unusual occasion of the Buddha’s teaching is that Prasenajit has killed a
+                        hundred children of his father’s concubines in order to secure his throne, and is
+                        troubled about the consequences of his actions: <foreign xml:lang="zh">爾時，波斯匿王殺庶母百子，即懷變悔：我造惡源 </foreign>[<foreign xml:lang="zh">原</foreign>SYMPSh]<foreign xml:lang="zh">，極爲甚多，復用此爲？由王位故，殺此百人，誰能堪任除我愁憂？</foreign>
+                        (T#125, 2: 827c29–828a2).</note> and an admiring patron of the Buddha who readily seeks
+                    the Buddha’s counsel and treats him as a kind of spiritual advisor. Such sutras also have
+                    a tendency to return to a common set of themes, among which loom large themes at the heart
+                    of our text: the temptations and dangers of material wealth and pleasure; the necessity
+                    for continence and restraint of the passions; the superiority of renunciation over sense
+                    pleasures; and impermanence and <hi rend="italic">memento mori</hi>.<note>For the theme of
+                        impermanence and death as central to the <hi rend="italic">
+                            <foreign xml:lang="sa">Āryikā-sūtra</foreign>
+                        </hi>, see also <ref type="biblio" target="Hartmann2017"/>. Bareau also discovers in
+                        his survey (<ref type="biblio" target="Bareau1993">24–27</ref>) such themes as the right mode and fruits of <hi rend="italic">
+                            <foreign xml:lang="sa">dāna</foreign>
+                        </hi>, and connected ideas about merit-making; and some rather generic elements of
+                        more systematic doctrine, such as <hi rend="italic">
+                            <foreign xml:lang="sa">anātman</foreign>
+                        </hi>, <hi rend="italic">
+                            <foreign xml:lang="sa">apramāda</foreign>
+                        </hi>, and the “questions that do not tend to edification.” 
+                        Prasenajit is also
+                        associated with sutras about dreams, which scholars have discussed for their interest
+                        for comparative oneirology; <ref type="biblio" target="Chavannes1906"/>; <ref type="biblio" target="Lupascu2001"/>; <ref type="biblio" target="KimKyongKon2016"/> (this study gives translations of a couple of the sutras in question from Chinese,
+                        but is compromised by errors in method); and with some legends about the creation of
+                        the first Buddha images; <ref type="biblio" target="Gombrich1978"/>; <ref type="biblio" target="Soper1959">259–265</ref>; <ref type="biblio" target="Revire2020"/>.</note>
+                </p>
+                <p>Within this sub-genre of “Prasenajit sutras,” again, we might identify, as a recurring
+                    type, texts with the following minimal elements: Prasenajit receives a teaching about
+                    impermanence, the inevitability of death, and the superior merits of religious action;
+                    that teaching is underlined by a parable <hi rend="nb">liken</hi>­ing the main classes of suffering (age, sickness, death, etc.) to mobile mountains, inexorably bearing down upon us from all
+                    directions. After the model of a common title for a <foreign xml:lang="sa">Pāli</foreign>
+                    version of this text, we might provisionally label this class *<hi rend="italic">
+                        <foreign xml:lang="sa">Parvatopamā-sūtras</foreign>
+                    </hi> (<hi rend="italic">Sutras on the Parable of the Mountains</hi>). The <hi rend="italic">locus classicus</hi> of this sutra is found in the <hi rend="italic">
+                        <foreign xml:lang="sa">Saṃyutta-nikāya</foreign>
+                    </hi> I 25(5), and we find parallels in various <hi rend="italic">
+                        <foreign xml:lang="sa">Āgamas</foreign>
+                    </hi>.<note xml:id="thirteen">
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Saṃyutta-nikāya</foreign>
+                        </hi> I 25(5), <foreign xml:lang="sa">Pāli</foreign> Text Society 1: 224–229; <ref type="biblio" target="Bodhi2000">192–194</ref>; <hi rend="italic">
+                            <foreign xml:lang="sa">Saṃyuktāgama</foreign>
+                        </hi> T#99(1147), 2: 305b11–22, 305c4–6; <hi rend="italic">
+                            <foreign xml:lang="sa">Saṃyuktāgama</foreign>
+                        </hi> T#100(70), 2: 398c14–26, 399a2–8; <hi rend="italic">
+                            <foreign xml:lang="sa">Ekottarikāgama</foreign>
+                        </hi> 26(7), T#125, 2: 638a2–c29; <hi rend="italic">
+                            <foreign xml:lang="sa">Ekottarikāgama</foreign>
+                        </hi> 52(8), 828b1–10. For a parallel outside the <hi rend="italic">
+                            <foreign xml:lang="sa">Nikāyas</foreign>
+                        </hi>/<hi rend="italic">
+                            <foreign xml:lang="sa">Āgamas</foreign>
+                        </hi>, see <hi rend="italic">
+                            <foreign xml:lang="sa">Mahāparinirvāṇa-mahāsūtra</foreign>
+                        </hi>, T#374, 12: 536c8–18. See also <ptr type="infrafootnote" target="fiftyeight"/>
+                        below on parallels to this conceit and other features of T#515 in T#122; note that
+                        like T#122, other texts listed here are also parallels to the *<hi rend="italic">
+                            <foreign xml:lang="sa">Āryikā-sūtra</foreign>
+                        </hi>. I owe many of these parallels to <ref type="biblio" target="Hayashi2014"/> and
+                            <ref type="biblio" target="Hartmann2017"/>. Cf. also <ref type="biblio" target="Chung2008">220</ref>.</note>
+                </p>
+                <p>“The” <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> is itself unmistakably a subset again of this class of <hi rend="italic">
+                        <foreign xml:lang="sa">Parvatopamā-sūtras</foreign>
+                    </hi>—the parable of the mountains features centrally in all five extant full versions of
+                    the text listed above (cf. §17 in our translation). The parable, moreover, also features
+                    in a citation from the text in the <hi rend="italic">
+                        <foreign xml:lang="sa">Sūtra­sa­muccaya</foreign>
+                    </hi> (see further below).</p>
+                <p>As Hayashi has shown, evidence in first millennium post-canonical <foreign xml:lang="sa">Pāli</foreign> literature indicates that a <foreign xml:lang="sa"> Pāli</foreign>
+                    <hi rend="italic">
+                        <foreign xml:lang="sa ">sutta</foreign>
+                    </hi> was also known under the cognate title <hi rend="italic">
+                        <foreign xml:lang="sa">Rājovāda-sutta</foreign>
+                    </hi>, and fairly well accepted, though not admitted to the canon.<note>The text is
+                        included in a list of <hi rend="italic">
+                            <foreign xml:lang="sa">sutta</foreign>
+                        </hi>s not admitted to the canon in the <hi rend="italic">
+                            <foreign xml:lang="sa">Samantapāsādikā</foreign>
+                        </hi> (the commentary to the <foreign xml:lang="sa">Vinaya</foreign>). <ref type="biblio" target="Hayashi2014">853</ref>, points
+                        out that the probable correspondence of this text to Chinese versions of the text
+                        (particularly with T#514) was already noted in 1946 by Adikaram. He also notes that
+                            <foreign xml:lang="sa">Pāli</foreign> commentators apparently cite the <hi rend="italic">
+                            <foreign xml:lang="sa">Rājovāda</foreign>
+                        </hi> without any qualms about the authenticity or authority of the text. The same
+                        list of texts, including the <hi rend="italic">
+                            <foreign xml:lang="sa">Rājovāda</foreign>
+                        </hi>, is discussed in relation to the problem of criteria of scriptural authenticity
+                        in the <foreign xml:lang="sa">Śrāvaka</foreign> Schools by <ref type="biblio" target="Skilling2010">23–24</ref>.</note> This text also featured content related
+                    to the parable of the four mountains, as shown by the fact that <foreign xml:lang="sa">Buddhaghosa</foreign> compares it on this point with the <hi rend="italic">
+                        <foreign xml:lang="sa">Saṃyutta-nikāya </foreign>
+                    </hi>
+                    <hi rend="italic">
+                        <foreign xml:lang="sa">Pabba­tūpama</foreign>
+                    </hi> in his commentary on the <hi rend="italic">
+                        <foreign xml:lang="sa">Saṃyukta-ni­kā­ya</foreign>
+                    </hi>.</p>
+                <p>We also find a curious chapter in the “prehistory” of our text in the <hi rend="italic">Jiazhanyan (shuo) wuchang jing </hi>
+                    <foreign xml:lang="zh">迦旃延[説</foreign>+SYM<foreign xml:lang="zh">]無常經</foreign> (*<hi rend="italic">
+                        <foreign xml:lang="sa">Kātyāyanānitya-sūtra</foreign>
+                    </hi>), the seventeenth text collected in <foreign xml:lang="sa">Dharmarakṣa</foreign>’s
+                        (<foreign xml:lang="zh">竺法護</foreign>, fl. 266–308?) *<hi rend="italic">
+                        <foreign xml:lang="sa">Jātaka </foreign>
+                    </hi>
+                    <foreign xml:lang="zh">生經</foreign> T#154.<note>T#154(17), 3: 82c7–83b8.</note> In this
+                    short text, set at Avanti <foreign xml:lang="zh">阿和提</foreign>,<note>
+                        <foreign xml:lang="zh">阿和提</foreign> is a <hi rend="italic">hapax legomenon</hi>. Cf.
+                        the gloss at <hi rend="italic">Fan fan yu </hi>
+                        <foreign xml:lang="zh">翻梵語</foreign> T#2130, 54: 1037b17. I have been able to find no
+                        other sutras preached by <foreign xml:lang="sa">Kātyāyana</foreign> that have this
+                        setting.</note> the Buddha’s eminent disciple <foreign xml:lang="sa">Kātyāyana</foreign> is depicted teaching that all compounded things are impermanent.
+                    He poses a series of analogies: the morning dew; the, sun, which sets; fruit on a tree; a
+                    pot made by a potter. The bulk of the text is then occupied by a detailed description of
+                    the horrors of sickness, the deathbed, the grim fate of the corpse, and the futile grief
+                    of mourners in the funeral procession. The lesson drawn is that we should practice
+                    awareness of impermanence, filial piety, respect toward monks and renunciants, charity,
+                    and the precepts. Various matches in precise details of content, and their sequence, show
+                    clearly that this is a version of some of the same material as the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> proper. However, other details (for which see further below) differ significantly:
+                    the frame narrative with Prasenajit is missing; the speaker is not the Buddha; the
+                    analogies for impermanence differ; and some sections of the discourse itself are also
+                    missing (e.g., notably, the analogy of the mountains). Like the Song and Tibetan versions
+                    of the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> (only), the text ends with verses, but there is no noticeable match in the content
+                    of the verses with these other versions. </p>
+                <p>We can now return to the texts we listed at the outset—the group to which Xuanzang’s T#515
+                    belongs. These five texts represent our extant evidence for something we might
+                    provisionally call <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka-sūtras</foreign>
+                    </hi>, in the plural—precisely with the intent of leaving open, for the moment, the
+                    question of whether or not they all represent “the same” text. Examination of these texts
+                    in chronological sequence will allow us incidentally to make some useful observations
+                    about textual history.</p>
+                <p>In these five <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka-sūtras</foreign>
+                    </hi>, the shared features of the broader <hi rend="italic">
+                        <foreign xml:lang="sa">Parvatopamā-sūtra</foreign>
+                    </hi> class are supplemented by an extended and remarkably stable sequence of further
+                    narrative and doctrinal specifics, shared by all five versions<!-- (section numbers in
+                    parentheses refer to our divisions of the translation below)-->:</p>
+                <list>
+                    <item>Prasenajit goes to see the Buddha (§2);</item>
+                    <item>the Buddha teaches him that a king must rule according to Dharma—good kings are
+                        rewarded, and bad kings punished (§7);</item>
+                    <item>a good king should practice the four <hi rend="italic">
+                        <foreign xml:lang="sa">saṃ­grahavastu</foreign>
+                        </hi>s with regard to his people (§9);</item>
+                    <item>the impermanence of the things of the world is illustrated by analogies: to things
+                        in a dream (§§10–11);</item>
+                    <item>. . .to flowers, fruit and leaves on trees (§12);</item>
+                    <item>. . .to a fire (§13);</item>
+                    <item>. . .to the sun [and moon, in all versions but T#514] (§14);</item>
+                    <item>types of suffering like aging, sickness and death are likened to converging
+                        mountains that obliterate all in their path (§17);</item>
+                    <item>impermanence is likened to a lion preying on beings (§18);</item>
+                    <item>the horrors of the deathbed are described in detail (§19);</item>
+                    <item>the moral is drawn that the religious merit is the only refuge (§20);</item>
+                    <item>a series of analogies is given for the relief from suffering afforded by the Dharma
+                        (§21);</item>
+                    <item>the calamities the body is heir to cannot be avoided—no food or drink can fend off
+                        hunger and thirst at death, no bathing or perfume can fend off the foulness and stench
+                        of death, etc. (§§23–26);</item>
+                    <item>the horrors of the charnel ground are contrasted starkly to the pleasures of palace
+                        life, and the pomp of a royal parade to the funeral procession (§§27–29);</item>
+                    <item>morals are drawn: the impermanence of world­ly goods, and the imperative of reli­gious
+                        practice (§§33–35).</item>
+                </list>
+                <p>This is a substantial core of material, which remains steady at least from the third,
+                    fourth or fifth century (depending upon when T#514 might have been produced) through to
+                    the turn of the eleventh century (T#516).</p>
+                <p>Equally noteworthy, though, is the degree of variation we see between different versions or
+                    redactions of the text. It is as if the elements listed above are an enduring backbone,
+                    around which the body of the text grows, or even mutates, and sometimes suffers loss.</p>
+                <p>The overall scale of difference is greatest between the first Chinese translation, T#514,
+                    and all later versions. T#514 is “missing” a number of elements which appear to have been
+                    added to the text between T#514 and Xuanzang’s version (only the second of our five texts
+                    in chronological order), and then remain stable thereafter:</p>
+                <list>
+                    <item>Prasenajit proceeds in royal pomp to see the Buddha (§2);<note>Once added to the
+                            text, this item forms an artful echo with the later recurrence of the royal parade
+                            in contrast to the funeral procession (§29).</note>
+                    </item>
+                    <item>the Buddha’s glory is described (§3) (missing T#514);</item>
+                    <item>Prasenajit puts off his fivefold regalia before approaching the Buddha (§4);</item>
+                    <item>Prasenajit requests a teaching, and the Buddha praises his request (§§5–6);</item>
+                    <item>the four <hi rend="italic">
+                            <foreign xml:lang="sa">saṃgrahavastu</foreign>
+                        </hi>s are preceded by an injunction for a king to love his subjects like an only son
+                        (§8);</item>
+                    <item>the blow struck by death is likened to a poisoned arrow (§19);</item>
+                    <item>different modes of disposal of the corpse are described in varying levels of gory
+                        detail (§§28–32).</item>
+                </list>
+                <p>Some of these items probably represent “formulaic expansion,” i.e. the insertion into the
+                    text of standard passages prompted by a triggering element of narrative action (§§3, 4, 5–6).<note>
+                        <p>We might tentatively suggest that some details of the formulaic elements so added
+                            even indicate a reworking of the text in conformity with conventions predominantly
+                            found in (<foreign xml:lang="sa">Mūla</foreign>)<foreign xml:lang="sa">Sarvāstivāda</foreign> contexts, or a version standing in a (<foreign xml:lang="sa">Mūla</foreign>)<foreign xml:lang="sa">Sarvāstivāda</foreign>
+                            line of transmission. In particular, the lengthy description of the Buddha’s glory
+                            (§3), missing in T#514, has parallels (among other places) in the <hi rend="italic">
+                                <foreign xml:lang="sa">Divyāvadāna</foreign>
+                            </hi>, which often shares materials with the <foreign xml:lang="sa">Mūlasarvāstivāda Vinaya</foreign> (see e.g. <ref type="biblio" target="Rotman2008">3</ref>; <ref type="biblio" target="Tatelman2005">18–19</ref>), and in the Sanskrit <hi rend="italic">
+                                <foreign xml:lang="sa">Mahāparinirvāṇa-sūtra</foreign>
+                            </hi>, which<!-- Waldschmidt --> <ref type="biblio" target="Waldschmidt1950">268</ref>, shows to be paralleled in the same Vinaya (see below <ptr type="infrafootnote" target="epithets"/>).</p>
+                        <p>Similarly, the motif of the king putting off his fivefold regalia (§4), likewise
+                            missing from T#514, is apparently reasonable rare, but is also paralleled in the
+                                <hi rend="italic">
+                                <foreign xml:lang="sa">Divyāvadāna</foreign>
+                            </hi> and the <foreign xml:lang="sa">Mūlasarvāstivāda Vinaya</foreign> (see below
+                                <ptr type="infrafootnote" target="fiftytwo"/>). Other instances are found in
+                            the <hi rend="italic">
+                                <foreign xml:lang="sa">Saṃyuktāgama</foreign>
+                            </hi>, which is also regarded as having a probable <foreign xml:lang="sa">Mūlasarvāstivāda</foreign> affiliation (<ref type="biblio" target="Analayo2015">55</ref>), T#99(1115), 2: 294c22–25 (also in the parallel
+                            to the same discourse in the partial second SĀ, of uncertain school affiliation,
+                                <ref type="biblio" target="Analayo2015">55</ref>, T#100[44], 2: 388b3–5);
+                            three times in the <hi rend="italic">
+                                <foreign xml:lang="sa">Madhyamāgama</foreign>
+                            </hi>, also very probably from a <foreign xml:lang="sa">Sarvāstivāda</foreign>
+                            line of transmission (<ref type="biblio" target="Analayo2015">53</ref>): T#26(62),
+                            1: 497b19–21 (appearing here, rarely, in combination with a version of the formula
+                            describing the Buddha’s glories), T#26(69), 1: 519a7–9 (the regalia are listed,
+                            but for the purposes of an analogy, not in a narrative situation where a king
+                            approaches the Buddha), T#26(213), 1: 795c12–14; twice in a <foreign xml:lang="sa">Vinaya</foreign> generally thought to be of <foreign xml:lang="sa">Sarvāstivāda</foreign> affiliation (on which see <ref type="biblio" target="Clarke2015">72</ref>), T#1464, 24: 867a1–4, 897c3–5; and in Yijing’s
+                                <foreign xml:lang="sa">Mūlasarvāstivāda Vinaya</foreign> itself (again, listed
+                            without the same narrative context), T#1462, 24: 687c12–14. Outside sources with a
+                            known connection to the (<foreign xml:lang="sa">Mūla</foreign>)<foreign xml:lang="sa">Sarvāstivāda</foreign> (where school affiliation is unknown),
+                            this motif also appears in an independent translation of the <hi rend="italic">
+                                <foreign xml:lang="sa">Aṅgulimālika</foreign>
+                            </hi> T#119, 2: 511a26–28; in the somewhat unusual <hi rend="italic">
+                                <foreign xml:lang="sa">Ekottarikāgama</foreign>
+                            </hi> 52(8) (on which see also notes <ptr type="footnote" target="eleven"/> and
+                                <ptr type="footnote" target="thirteen"/>), T#125, 2: 828a12–13 (this is the
+                            only case in which I was able to find a *<hi rend="italic">
+                                <foreign xml:lang="sa">Parvatopamā-sūtra</foreign>
+                            </hi> outside the <hi rend="italic">
+                                <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                            </hi> group that includes this motif), and also in <hi rend="italic">
+                                <foreign xml:lang="sa">Ekottarikāgama</foreign>
+                            </hi> 23(1) 2: 609a20–22 (the <hi rend="italic">
+                                <foreign xml:lang="sa">nikāya</foreign>
+                            </hi> affiliation of <hi rend="italic">
+                                <foreign xml:lang="sa">Ekottarikāgama</foreign>
+                            </hi> is a notoriously slippery problem; <ref type="biblio" target="Analayo2015">56</ref>); and also in an independent <hi rend="italic">
+                                <foreign xml:lang="sa">Ekottarikāgama</foreign>
+                            </hi> translation, T#133, 2: 856b18–20. Another instance, similarly difficult to
+                            connect with any particular school, is found in a <hi rend="italic">
+                                <foreign xml:lang="sa">Vaiḍūryarāja-sūtra </foreign>
+                            </hi>
+                            <foreign xml:lang="zh">琉璃王經</foreign> ascribed to *<foreign xml:lang="sa">Dharmarakṣa</foreign>, T#513, 14: 783c9–11. None of this suffices to
+                            demonstrate a clear and certain (<foreign xml:lang="sa">Mūla</foreign>)<foreign xml:lang="sa">Sarvāstivāda</foreign> monopoly on these formulaic elements, but
+                            it does strongly suggest that both have a centre of gravity in materials
+                            associated with that line of transmission.</p> <p>Another minor element that may
+                        point in the same direction is the formulaic series of adjectives added to the
+                        description of the four mountains (see <ptr type="infrafootnote" target="sixtyone"/>).</p>
+                    </note> Once we reach the form of the text thus represented by Xuanzang’s version,
+                    the text reaches an even more stable form, but it is still the case that elements continue
+                    to be added, which follow through to subsequent versions/recensions, and so are clearly
+                    not just idiosyncratic features of a single version.</p>
+
+                <p>As already noted, <foreign xml:lang="sa">Śāntideva</foreign>’s <hi rend="italic">
+                        <foreign xml:lang="sa">Śikṣāsamuccaya</foreign>
+                    </hi> cites a long portion of the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> (§§17–32). <foreign xml:lang="sa">Śāntideva</foreign> is generally thought to have
+                    lived sometime in the century after Xuanzang’s time. In this light, it is interesting to
+                    note that his version of he <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> and that of Xuanzang generally track one another closely—but
+                    nonetheless, Xuanzang’s version appears in fact to be on the whole somewhat more detailed
+                    than that cited by <foreign xml:lang="sa">Śāntideva</foreign>: for example, in the
+                    torments of the deathbed in §19, respites from various torments in §21, the delights of
+                    the palace in §27, or the different fates that await the corpse in §§30–32. We also see
+                    <!--much -->more extensive repetition in Xuanzang in §22. This might mean that Xuanzang and
+                        <foreign xml:lang="sa">Śāntideva</foreign> witness two parallel lines in the
+                    development of the text, and the line attested in Xuanzang was by his time already more
+                    elaborate than that attested in <foreign xml:lang="sa">Śāntideva</foreign> approximately a
+                    century later. Alternatively, it could <!--also -->mean that Xuanzang’s group exercised some
+                    poetic license, adding vivid flourishes as they worked. However, we also find some
+                    difference in the ordering of sections—according to our numbering of sections in Xuanzang,
+                    Skt. runs §23–§25–§24. This may indicate that it is more likely we are dealing with
+                    reflexes of parallel (Indic) text versions.</p>
+                <p>In Yijing,<note xml:id="seventeen">When treating retranslations by Yijing, we must always
+                        be aware of the possibility that the text may be heavily indebted to earlier Chinese
+                        translations. Indeed, in the case of some chapters of his <hi rend="italic">
+                            <foreign xml:lang="sa">Suvarṇabhāsottama</foreign>
+                        </hi>, we even have reason to believe that the “retranslation” might not in fact
+                        really be a translation at all (reminding us of other “retranslations” of the same
+                        period, like <foreign xml:lang="sa">Śikṣānanda</foreign>’s <foreign xml:lang="zh">實叉難陀</foreign> reworkings of the <hi rend="italic">Sutra of Humane Kings</hi>,
+                        T#245, T#246, or of the <hi rend="italic">
+                            <foreign xml:lang="sa">Mahāyāna</foreign> Awakening of Faith</hi>, T#1666,
+                        T#1667); <ref type="biblio" target="Radich2014b"/> and <ref type="biblio" target="Radich2015b"/>. A lesser example, for a genuine translation, is Yijing’s
+                        version of the <hi rend="italic">
+                            <foreign xml:lang="sa">Viṃśikā</foreign>
+                        </hi> and <hi rend="italic">
+                            <foreign xml:lang="sa">Vr̥tti</foreign>
+                        </hi> thereto (Xuanzang: <foreign xml:lang="zh">唯識二十論</foreign> T#1590; Yijing:
+                            <foreign xml:lang="zh">成唯識寶生論</foreign> T#1591), as studied by <ref type="biblio" target="Liebenthal1935"/>. And indeed, in T#593, too, we do find some evidence
+                        that Yijing was probably consulting T#515. T#593 features unique, verbatim matches in
+                        wording with Xuanzang, in the same portion of the text, e.g. <foreign xml:lang="zh">大王！譬如父母憐……</foreign> (the conceit of loving beings like an only son, introducing
+                        the four <hi rend="italic">
+                            <foreign xml:lang="sa">saṃgrahavastu</foreign>
+                        </hi>s), T#593, 15: 125b19; T#515, 14: 787a27 (§8); or <foreign xml:lang="zh">……入鹿群中……</foreign> in the analogy of the lion, T#593, 15: 126a10–11; T#515, 15:
+                        788a1–2 (§18). However, as in T#516, if anything, the most striking thing here is how
+                        little Yijing relies on his predecessors; compare notes <ptr type="footnote" target="twentynine"/> and <ptr type="footnote" target="thirtythree"/>.</note> the
+                    most striking new element is that the analogies of the trees and the flame are merged into
+                    one (§§12–13): the tree itself catches fire, and then the fire soon thereafter goes out
+                    (125c22–25). This modification is not found in the Tibetan, but in the Song version, it is
+                    extended further (based upon a sequence of elements slightly different from Xuanzang): the
+                    tree catches fire, then the fire is extinguished by the rain (from the cloud), and then
+                    the rainwater is dried up by the sun, all steps in this single long process exemplifying
+                    the principle of impermanence (cf. §§12–15). Yijing also adds to the list of possible
+                    modes of disposal of a corpse a kind of water burial, which is also found in the Tibetan
+                    (but not the Song).</p>
+                <p>Generally speaking, the match between Xuanzang and the Tibetan version is very
+                    close—virtually every element that is new in Xuanzang against T#514 is also found in the
+                    Tibetan. (The same is not true, to the same degree, of the relation between Yijing and the
+                    Tibetan—see below.) At the same time, we also see for the first time in the Tibetan two
+                    additional major new elements. Near the end of the text (following material broadly
+                    equivalent to §§34–36 below), a sermon presents the twelvefold <hi rend="italic">
+                        <foreign xml:lang="sa">pratītyasamutpāda</foreign>
+                    </hi> (twice, in terms of how suffering arises, and how it ceases respectively); and the
+                        <foreign xml:lang="sa">Tathāgata</foreign> speaks some final verses.<note>Derge <hi rend="italic">mdo sde</hi> dza 83b–84b.</note> Despite differences in detail
+                    (especially in the <hi rend="nh">verses</hi>), these elements are conserved through to the Song.<note>T#516,
+                        14: 791a10–18/790b9–10 (the peculiar line numbering here reflects the fact that most
+                        of the <hi rend="italic">
+                            <foreign xml:lang="sa">pratītyasamutpāda</foreign>
+                        </hi> <hi rend="nh">section</hi> is missing in the <!--second Koguryŏ--> Second Goryeo <foreign xml:lang="zh">高麗</foreign> edition serving as the base text for <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi>;
+                        the same section, as found in SYMP, is reproduced at the end of the base text);
+                        790b17–c1. In the final verses, we even see rough matching in detailed content for
+                        some but not for all verses: e.g. <hi rend="italic">chos ma yin pa spyod cing bag med
+                            pa</hi> | <hi rend="italic">'di nas shi 'phos ngan 'gro mi bzad 'gro</hi> || <hi rend="italic">gang du gnas na 'chi bas mi tshugs pa'i</hi> | <hi rend="italic">sa
+                            phyogs de ni yod pa ma yin te</hi> || <hi rend="italic">bar snang ma yin rgya
+                            mtsho'i nang ma yin</hi> | <hi rend="italic">ri yi phug tu zhugs kyang mi phan
+                            no</hi>; <foreign xml:lang="zh">彼死法若來/普遍於一切/虚空并大海/深穴與高山/大地及諸方/無處可逃避</foreign>,
+                        T#516, 14: 790b22–24.</note>
+                </p>
+                <p>On the other hand, some structural elements, though few, are also lost from subsequent
+                    versions as the sequence progresses.<note>The analogy of the storm cloud (§15) is missing
+                        in Yijing.</note> For example, the funeral sequence, and the treatment of options for
+                    disposal of the corpse, is radically simplified in the Song version, compared to Xuanzang,
+                    Yijing and the Tibetan.<note>T#516, 14: 791a2–5.</note>
+                </p>
+                <p>Thus, on the whole, all five versions or redactions of the text represent, to some degree,
+                        <hi rend="italic">Vorlagen</hi> standing in a single linear development, in which new
+                    elements attested in any given version are conserved through to subsequent versions. We
+                    are able to watch as the text grows around the stable core already represented by the
+                    earliest version, T#514. However, this stability is only half of the <hi rend="nh">picture</hi>. At the same
+                    time, all versions, to a greater or lesser degree, display idiosyncrasies not found in any
+                    other version, which we might speculatively trace back to a range of factors.</p>
+                <p>The main unparalleled idiosyncrasies of T#514 are as follows:</p>
+                <p>The sutra carries a narrative
+                    frame (also found in other “Prasenajit sutras” outside the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> group, but in no other sutra within that group) in which Prasenajit comes to the
+                    Buddha covered with dust, for one reason or another (here, because he has been inspecting
+                    border regions stricken by disaster) (785c7–10). Another quirk of this version is that, in
+                    the parable of the juggernaut mountains, the vehicle of the analogy features six
+                    mountains, not four—despite the fact that the tenor of the analogy still counts four types
+                    of suffering, producing some mismatch between the parts of the analogy; the fourth of the
+                    types of suffering, moreover—elsewhere decrepitude—is here “all riches must be discarded,
+                    and cannot be kept” <foreign xml:lang="zh">所有珍寶皆當弃捐不可得保</foreign> (786a7–13). Perhaps most
+                    strikingly, in the exposition of the four <hi rend="italic">
+                        <foreign xml:lang="sa">saṃgrahavastu</foreign>
+                    </hi>s, the fourth (<hi rend="italic">
+                        <foreign xml:lang="sa">sāmānarthatā</foreign>
+                    </hi>, “sharing the same aim,” translated below as “practicing what you preach”)<note>On
+                        the complexities of this item in particular, see further <ptr type="infrafootnote" target="fiftyfive"/>.</note> is rendered “having regard for (‘looking after’) the
+                    old, the sick, and the widowed” (<foreign xml:lang="zh">占</foreign>[<foreign xml:lang="zh">瞻</foreign>Sh]<foreign xml:lang="zh">視老病及諸鰥</foreign>[<foreign xml:lang="zh">孤</foreign>Sh]<foreign xml:lang="zh">寡</foreign>, 785c22). The echo that we might
+                    hear of characteristically Chinese values here is reinforced when the text explains that
+                    only good religious works can help us at death:</p>
+                <quote>There is only filial obedience and care for one’s parents, and serving and making
+                    offerings to pure <hi rend="italic">
+                        <foreign xml:lang="sa">śramaṇa</foreign>
+                    </hi>s of eminent conduct; whenever you see the elderly, you should respect them; you
+                    should share the enjoyment of all your riches with the common people; you should practice
+                    charity toward the common people with a kind heart; do not plunder the lives of the people
+                    with cunning speech(?); it is the law (*<hi rend="italic">
+                        <foreign xml:lang="sa">dharma</foreign>
+                    </hi>) of kingship that you should espouse the sagely Way (or: ‘path of the noble ones’),
+                    instruct the people to do good, exclusively hold (to) singleness of mind, and keep the
+                    Three Venerables (viz., the Three Jewels) in your heart.<note>
+                        <foreign xml:lang="zh">唯有孝順慈養</foreign>[<foreign xml:lang="zh">孝慈育養</foreign>Sh]<foreign xml:lang="zh">二親，供事高行清潔沙門，見凡</foreign>[<foreign xml:lang="zh">凡見</foreign>Sh]<foreign xml:lang="zh">老人當尊敬之，所有財寶與民同歡，當以慈</foreign>[<foreign xml:lang="zh">善</foreign>Sh]<foreign xml:lang="zh">心施惠於民，無以讒言殘害民命</foreign>[<foreign xml:lang="zh">殘賊人命</foreign>Sh]<foreign xml:lang="zh">，爲王之法當宣聖道，教民爲善，唯守一心，心存三尊。</foreign>
+                        T#514, 14: 786b2–6.</note>
+                </quote>
+                <p>On the whole, these and other minor idiosyncrasies of T#514 can best be explained as
+                    artefacts of translation—either a kind of translation policy of “cultural translation,”
+                    matching Indic content with items that convey equivalent value in a Chinese
+                        context;<note>Another striking example of this phenomenon is the translation of the
+                        idea of being reborn in a hell by the phrase, “When the body dies, the soul will enter
+                        the earth-prison of Mount Tai” <foreign xml:lang="zh">身死魂</foreign>[-Sh]<foreign xml:lang="zh">神常</foreign>[<foreign xml:lang="zh">當</foreign>SYMP, -Sh]<foreign xml:lang="zh">入太山地獄.</foreign> T#514, 14: 785c15. This specific conceit of “(dying
+                        and) entering Mount Tai” is most characteristic of Kang Senghui <foreign xml:lang="zh">康僧會</foreign> (fl. 247–280?); see <ref type="biblio" target="Nattier2014">52 and
+                            n. 57</ref>, <ref type="biblio" target="Nattier2008">151 and n. 113</ref>; but the
+                        exact phrase <foreign xml:lang="zh">入太</foreign>/<foreign xml:lang="zh">泰山地獄</foreign>
+                        also appears in a small handful of other texts of uncertain provenance. This detail
+                        may thus provide us with a valuable clue to the context in which T#514 was
+                        produced.</note> or perhaps, in a few cases, difficulties understanding details in the
+                    root text.<note>This may be the case with the appearance of six mountains rather than
+                        four: the translators may have misunderstood the part of the formula stating that the
+                        mountains reach down as far as the earth extends, and up as far as the sky, <hi rend="italic">
+                            <foreign xml:lang="sa">yāvac ca pṛthivī yāvac ca nabho</foreign>
+                        </hi> (see <ptr type="infrafootnote" target="sixtyone"/>), and guessed that there were
+                        two more mountains coming from those directions.</note>
+                </p>
+                <p>Setting aside the Xuanzang version for the moment, Yijing is quite idiosyncratic on points
+                    of detail too numerous to list here, but features two most significant unparalleled
+                    elements. First, the Buddha preaches to Prasenajit a kind of manual of good governance
+                    (“acting as the Son of Heaven” <foreign xml:lang="zh">作天子</foreign>), replete with
+                    concrete policy advice about taxation <foreign xml:lang="zh">賦斂</foreign>, the corvée
+                        <foreign xml:lang="zh">徭役</foreign>, and the bureaucracy <foreign xml:lang="zh">設官分職</foreign>, and urging the punishment of evildoers and the exiling of the
+                    disloyal. The same passage also makes prophetic reference to the period after the Buddha’s
+                        <hi rend="italic">
+                        <foreign xml:lang="sa">parinirvāṇa</foreign>
+                    </hi>, in which the good “emperor” should “light the torch of the Dharma, and turn the
+                    wheel of the Dharma” <foreign xml:lang="zh">燃正法炬，轉正法輪</foreign>; and so on.<note xml:id="twentysix">T#593, 15: 125b26–c11. It is tempting to link this probable
+                        interpolation to the well-known ideological use of Buddhism under Yijing’s patron Wu
+                        Zetian <foreign xml:lang="zh">武則天</foreign> (Wu Zhao <foreign xml:lang="zh">武曌</foreign>, 625–705, r. 690–705). See e.g. <ref type="biblio" target="Forte2005"/>; <ref type="biblio" target="Rothschild2015"/>. T#593 was
+                        translated at the very end of Wu Zetian’s life, in 705; T#2152, 55: 370b15–18; T#2154,
+                        55: 567b3–4. Prasenajit figures as a paragon of human kings in the *<hi rend="italic">
+                            <foreign xml:lang="sa">Mahāmegha-sūtra</foreign>
+                        </hi> T#387, of which Wu Zetian made such ample propagandistic use; <ref type="biblio" target="Forte2005">40, 263</ref>.</note> Second, the text also features a <hi rend="italic">
+                        <foreign xml:lang="sa">dhāraṇī</foreign>
+                    </hi>, called “Banner of Victory” <foreign xml:lang="zh">勝幡</foreign>.<note>T#593, 15:
+                        126a23–29. The <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> reads: <foreign xml:lang="zh">南謨釋迦牟奈曳<space n="1"/>怛他揭多也<space n="1"/>阿羅<g rend="specialfont">𠿒</g>帝三藐三勃陀也<space n="1"/>怛姪他唵<space n="1"/>苫䜝苫䜝</foreign>[<foreign xml:lang="zh">苫謎苫謎</foreign>SYMP] <foreign xml:lang="zh">
+                            <space n="1"/> 薩婆波跛<space n="1"/>鉢羅苫末泥(去)莎訶</foreign>, <hi rend="italic">
+                            <foreign xml:lang="sa">*namo śākyamunaye tathāgatāya arhate saṃyaksambuddhāya
+                                tadyathā śama śama sarvapāpapraśamane svāhā</foreign>
+                        </hi>. Cf. the following simple spell in Yijing’s MSV, <hi rend="italic">
+                            <foreign xml:lang="sa">Nidāna-mātr̥kā</foreign>
+                        </hi>, which features two of the three principal unique elements seen here: <foreign xml:lang="zh">又復咒曰：怛姪他 苫謎 苫末泥(去) 莎訶</foreign>, T#1452, 24: 420c5–6. For <foreign xml:lang="zh">波跛</foreign> = <hi rend="italic">
+                            <foreign xml:lang="sa">pāpa</foreign>
+                        </hi>, see Yijing’s <hi rend="italic">
+                            <foreign xml:lang="sa">Suvarṇabhāsottama</foreign>
+                        </hi> T#665, 16: 433c19 with n. 24. Péter-Dániel Szántó points out (private
+                        communication) that the kernel of this <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> appears to match parts of the inscriptions (in Tsukamoto’s numbering) Cuttack 1
+                            (. . .<hi rend="italic">
+                            <foreign xml:lang="sa">śama śama</foreign>
+                        </hi> [<hi rend="italic">
+                            <foreign xml:lang="sa">praśama praśama</foreign>
+                        </hi>] <hi rend="italic">
+                            <foreign xml:lang="sa">sarvapāpapraśamane</foreign>
+                        </hi>. . .) and <foreign xml:lang="sa">Nālandā</foreign> 14 (<hi rend="italic">
+                            <foreign xml:lang="sa">śama śama sarvapāpapraśamane</foreign>
+                        </hi>); <ref type="biblio" target="Tsukamoto_Keisho1996">1: 160, 206</ref>.</note>
+                    This <hi rend="italic">
+                        <foreign xml:lang="sa">dhāraṇī</foreign>
+                    </hi> is then linked to the various analogies for the relief provided by the Dharma (§21
+                    in Xuanzang), inasmuch the analogies are turned into a list of benefits brought by the <hi rend="italic">
+                        <foreign xml:lang="sa">dhāraṇī</foreign>
+                    </hi> itself.</p>
+                <p>With the exception of the sermon on <hi rend="italic">
+                    <foreign xml:lang="sa">pra­tī­tya­sa­mut­pāda</foreign>
+                    </hi> and the closing verses already discussed above, the Tibetan version on the whole
+                    cleaves remarkably close to Xuanzang, aside from a few details: for example the series of
+                    analogies for the relief brought by the Dharma (Xuanzang §21) includes a number of
+                    analogies not found in any other version. The most striking unique portion included in the
+                    Tibetan elaborates in some detail on the fearful thoughts of a dying person about their
+                    next rebirth destiny.<note xml:id="note31">
+                        <hi rend="italic">rgyal po chen po</hi> | <hi rend="italic">de'i tshe 'di snyam du
+                            sems te</hi> | <hi rend="italic">kye hud gang du 'gro bar 'gyur</hi> . . . <hi rend="italic">chu'i sgra 'ang mi thos na</hi> | <hi rend="italic">mthong ba lta ci
+                            smos par 'gyur ro</hi>. Derge <hi rend="italic">mdo sde</hi> dza 82a.</note>
+                </p>
+                <p>Finally, the Song version, like T#514, features a number of peculiarities that we might
+                    conjecture were produced by translation. These peculiarities are largely matters of
+                    detail—unlike Yijing, the text contains no whole unparalleled sections. The description of
+                    the Buddha’s glories (§3 below) is placed in Prasenajit’s mouth, as an outburst of
+                    effusive praise (790c9–15). Where other versions formulaically present Prasenajit putting
+                    off his fivefold regalia (§4), the Song version has him make an offering of these items to
+                    the Buddha, which the Buddha accepts (790c15–20). In the parable of the four mountains,
+                    the Song version has the mountains falling out of the sky <foreign xml:lang="zh">從空而來</foreign>; and in the four types of suffering forming the tenor of the analogy,
+                    decrepitude has been replaced by “evil conduct” <foreign xml:lang="zh">邪行</foreign>
+                    (promoted to the head of the list) (789c9–20). Another curious detail is that the good
+                    religious practices recommended to Prasenajit have shifted to an emphasis on “cultivating
+                    supramundane good <hi rend="italic">
+                        <foreign xml:lang="sa">dharma</foreign>
+                    </hi>s” <foreign xml:lang="zh">修行出世善法</foreign>, and the refrain about the impermanence of
+                    things features the standard image of a clump of foam on the water <foreign xml:lang="zh">水聚沫</foreign> (*<hi rend="italic">
+                        <foreign xml:lang="sa">phenapiṇḍa</foreign>
+                    </hi>; this echoes emptiness imagery, and might provide a weak link to versions of the
+                    text cited in Sanskrit compendia, discussed below). As with T#514, however, it seems most
+                    likely that these peculiarities stem from translation procedure, rather than reflecting
+                    developments in an underlying Indic textual tradition.<note xml:id="twentynine">It is
+                        somewhat difficult to evaluate these features of the Song version precisely. We must
+                        first recall that the sermon on <hi rend="italic">
+                            <foreign xml:lang="sa">pratītyasamutpāda</foreign>
+                        </hi> and the closing verses are paralleled in the Tibetan (including detailed
+                        matching in the content of some verses). This shows that the Song translators must
+                        have been working from a genuine Indic <hi rend="italic">Vorlage</hi>, which differed
+                        from those used by all their predecessors. Were it not for this factor, especially the
+                        treatment of the formulae regarding the Buddha’s glory and the fivefold regalia might
+                        have tempted us to suspect a milder version of the Song translation syndrome exposed
+                        by Brough, in which translators poorly understood their texts, and plugged in what
+                        they imagined the text should say on the basis of recognition of some keywords; <ref type="biblio" target="Brough1965"/>. Brough gives the example of a passage where
+                        the translators found the word <hi rend="italic">
+                            <foreign xml:lang="sa">vyāghrī</foreign>
+                        </hi> (“tigress”), and simply copied the “<foreign xml:lang="sa">Vyāghrī-parivarta</foreign>” from Yijing’s <hi rend="italic">
+                            <foreign xml:lang="sa">Suvarṇabhāsottama-sūtra</foreign>
+                        </hi> T#665. We do find some limited evidence in T#516 that our Song translators must
+                        have consulted earlier Chinese versions of their text: unique, exact matches in
+                        wording, at the same places in the text. For example, in the Buddha’s words about the
+                        dire consequences of bad kingship, the phrase <foreign xml:lang="zh">……法者 </foreign>[<foreign xml:lang="zh">，</foreign>] <foreign xml:lang="zh">於現世中人所輕……</foreign> shows that the Song translators must have consulted Yijing,
+                        T#593, 15: 125b13–14; T#516, 14: 789b2–3; and in the parable of the four mountains,
+                        the phrase <foreign xml:lang="zh">……中所有一切草木……</foreign> shows that they must have
+                        consulted Xuanzang, T#515, 14: 787c20–21, T#516, 14: 789c11. This being so, however,
+                        perhaps the most remarkable thing is how little they appear to have leaned on earlier
+                        Chinese translations, especially compared to practice known to have been common in
+                        other translation groups and periods in history; <ref type="biblio" target="Harrison2010a"/>. Compare the situation for T#515 and T#593, for which see
+                        note <ptr type="footnote" target="seventeen"/> and note <ptr type="footnote" target="thirtythree"/>.</note>
+                </p>
+                <p>Thus, the remarkable stability of the core of the text, discussed above, is balanced out by
+                    a peripheral variation in a considerable number of elements in each version. And indeed,
+                    the range of this variation is increased still further when we turn to citations of the
+                    text preserved in several sutra anthologies.</p>
+                <p>Quotations apparently from some versions of our text are also preserved in the <hi rend="italic">
+                        <foreign xml:lang="sa">Śikṣāsamuccaya</foreign>
+                    </hi>, the <hi rend="italic">
+                        <foreign xml:lang="sa">Bhāvanākrama</foreign>
+                    </hi>, and the <hi rend="italic">
+                        <foreign xml:lang="sa">Sūtrasamuccaya</foreign>
+                    </hi> (the identification of these quotes with the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> is suggested variously by title, or content, or both). In content, however, one
+                    citation from a <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> in the <hi rend="italic">
+                        <foreign xml:lang="sa">Śikṣāsamuccaya</foreign>
+                    </hi> and the <hi rend="italic">
+                        <foreign xml:lang="sa">Bhāvanākrama</foreign>
+                    </hi> bears only a vague thematic relation to our text: the emphasis is still on
+                    persuading the king that he should diligently fulfill religious duties, but the precise
+                    content of those recommendations has taken on a <foreign xml:lang="sa">Mahāyāna</foreign>
+                    colouring seen in none of the full versions of the text extant.<note>
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Apararājāvavādaka-sūtra</foreign>
+                        </hi>. <ref type="biblio" target="Bendall1970">9–10</ref>; <ref type="biblio" target="Bendall_Rouse1922">10–11</ref>; <ref type="biblio" target="Tucci1958">191–192</ref>. This is a different citation from the extensive <hi rend="italic">
+                            <foreign xml:lang="sa">Śikṣāsamuccaya</foreign>
+                        </hi> parallel already mentioned above, and differs so much in content that we might
+                        suspect it <!--from--> coming from a different, but similarly entitled text. In this
+                        light, it may be significant that the source is identified as <hi rend="italic">
+                            <foreign xml:lang="sa">apararājāvavādaka</foreign>
+                        </hi>, perhaps “the alternate <hi rend="italic">
+                            <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                        </hi>”. The gist of the passage in these versions is that due to his heavy royal
+                        duties, Prasenajit has insufficient time to continually cultivate the six perfections.
+                        For that reason, the Buddha urges him to cultivate constant mindfulness of the
+                        aspiration for <hi rend="italic">
+                            <foreign xml:lang="sa">saṃyaksambodhi</foreign>
+                        </hi> and faith, and rejoice in all the good roots accumulated by all beings in the
+                        three times; to transfer the merit so generated to the worship of Buddhas and
+                        bodhisattvas, and to perfect awakening and buddhahood for all beings; but in the
+                        present, nonetheless to continue fulfill his royal duties, and accumulate the <hi rend="italic">
+                            <foreign xml:lang="sa">saṃbhāra</foreign>
+                        </hi>s. The rewards of this practice will be rebirth among men and gods, and kingship
+                        in those rebirths. We must here reckon with the possibility that the reference is in
+                        fact marked as coming from a different text—in the <hi rend="italic">
+                            <foreign xml:lang="sa">Śikṣāsamuccaya</foreign>
+                        </hi>, the text is cited under the title <hi rend="italic">
+                            <foreign xml:lang="sa">Apararājāvavādaka</foreign>
+                        </hi>, which could be read “the alternate <hi rend="italic">
+                            <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                        </hi>”. However, we should also note the <foreign xml:lang="sa">Mahāyāna</foreign>
+                        colouring in one of the <hi rend="italic">
+                            <foreign xml:lang="sa">Sūtrasamuccaya</foreign>
+                        </hi> citations, where other evidence shows that we are certainly dealing with “the
+                        same” text as T#515 and parallels; see immediately below. <ref type="biblio" target="Kudo_Noriyuki2014"/> has identified Gilgit Manuscripts fragments No. 51e,
+                        FE 3292–3295 with the citation in the <hi rend="italic">
+                            <foreign xml:lang="sa">Śikṣāsamuccaya</foreign>
+                        </hi>. The <hi rend="italic">
+                            <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                        </hi> is also cited in <foreign xml:lang="sa">Daśabalaśrīmitra</foreign>’s <hi rend="italic">
+                            <foreign xml:lang="sa">Saṃskr̥tāsaṃskr̥ta-viniścaya</foreign>
+                        </hi>; <ref type="biblio" target="Skilling1987">10</ref>. In content, this citation
+                        also corresponds to the <hi rend="italic">
+                            <foreign xml:lang="sa">Śikṣāsamucaya</foreign>
+                        </hi> citation.</note> Citations of a *<hi rend="italic">
+                        <foreign xml:lang="sa">Prasenajit-paripr̥cchā </foreign>
+                    </hi>
+                    <foreign xml:lang="zh">勝軍王問經</foreign> in the Chinese translation of the <hi rend="italic">
+                        <foreign xml:lang="sa">Sūtrasamuccaya</foreign>
+                    </hi> also have <foreign xml:lang="sa">Mahāyāna</foreign> colouring, speaking, for
+                    instance, of the attainment of <hi rend="italic">
+                        <foreign xml:lang="sa">anuttarasaṃyaksambodhi</foreign>
+                    </hi> for all beings, or of countless Buddhas.<note>T#1635, 32: 52a19–b4; <ref type="biblio" target="Pasadika1989">19–20</ref>. Another citation elsewhere in the
+                        same collection makes it clear that this title corresponds to our *<hi rend="italic">
+                            <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                        </hi>, since the content cited corresponds to §§10, 12, 17, 18, 19, 20 in our text,
+                        and appears in the same order; 58b28–59a15, <ref type="biblio" target="Pasadika1989">61–69</ref>.</note> In combination, this evidence shows clearly that still
+                    further versions of our text (or some text with a virtually identical title) circulated in
+                    which the doctrinal tenor of the text was turned in the direction of the <foreign xml:lang="sa">Mahāyāna</foreign>.<note>In addition to the passage already discussed, two other citations to a/the <hi rend="italic">
+                            <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                        </hi> are known in the <hi rend="italic">
+                            <foreign xml:lang="sa">Bhāvanākrama</foreign>
+                        </hi> D3933: (1) A passage describing fears in the mind of a dying person that they
+                        will be reborn in the animal or <hi rend="italic">preta</hi> realms, Derge, <hi rend="italic">dbu ma, ki</hi> 130b; not exactly paralleled in Xuanzang (see note <ptr type="footnote" target="note31"/> above). (2) A verse, Derge 131a2; not found in the independent Tibetan translation; also unparalleled in Xuanzang. I am grateful to
+Jonathan Silk for access to unpublished work in which he identifies these citations.</note>
+                </p>
+                <p>Further evidence of the wide currency that the text enjoyed is seen in a Uyghur
+                    translation, which is attested in a fragment published by Radloff in 1911.<note>
+                        <ref type="biblio" target="Ligeti1962"/>; <ref type="biblio" target="Radloff1911">69–90</ref>. A colophon indicates that the translation is from the Tibetan. The
+                        fragment encompasses the verse portion at the end of the text. Ligeti states that it
+                        dates from the Mongol period; 319. As discussed above, the only Chinese version that
+                        features such closing verses is the Song.</note>
+                </p>
+                <p>Understudied though it might be in modern scholarship, when we survey the full range of
+                    this history, it is obvious that the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> was far from obscure. Versions circulated from as early as the third century(?)
+                    (represented by T#514, and, not long after, the non-canonical <foreign xml:lang="sa">Pāli </foreign>
+                    <hi rend="italic">sutta</hi>), right through until at least the eleventh; in parts of the
+                    Buddhist world as widely separated as Southeast Asia, Tibet and East Asia; and were
+                    regarded as a worthwhile vehicle for a range of new or more local messages.</p>
+                <p>This survey also poses the question: What exactly is “the” text? Above, I have been careful
+                    to write of either “versions” of the text, or “redactions”. I had in mind particularly the
+                    governance manual and <hi rend="italic">
+                        <foreign xml:lang="sa">dhāraṇī</foreign>
+                    </hi> incorporated into the Yijing version of the text, but other versions of the text
+                    also include loci similarly unparalleled in any other version: some individual verses in
+                    each of the Song and Tibetan versions, for example; or the section in the Tibetan about
+                    fears for the next rebirth; to this we must surely add the <foreign xml:lang="sa">Mahāyāna</foreign> sections we glimpse in the otherwise lost versions preserved in
+                    citations. Such passages show clearly that some new redaction had probably taken place in
+                    the <hi rend="italic">Vorlagen</hi> at each stage of the chain of transmission represented
+                    by our different versions of “the” text—even though we must also recognize that
+                    translators were also sometimes engaging in activity closer to “redaction.” Meanwhile, at
+                    the other end of textual history, it is clear that even our earliest version of “the” <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> was already produced on the basis of considerable new redaction of “the” *<hi rend="italic">
+                        <foreign xml:lang="sa">Par­vatopamā</foreign>
+                    </hi>. “The” text, then, is to some degree a protean creature. It lives and changes over a
+                    long lifetime, in a manner that frustrates the efforts of philologists to achieve tidy
+                    classification and curate discrete specimens.<anchor xml:id="Rajavavadaka_end"/>
+                </p>
+                <p>On the wall in the cave at Jinchuanwan, then, we see represented a snapshot of a moment in
+                    the life of this text, seen through the lens of the Xuanzang translation idiom.<note>For
+                        this analogy, see <ref type="biblio" target="Nattier2003">14–15</ref>. See Radich
+                        (forthcoming) for an attempt to contextualize another sutra carved in stone in the
+                        larger life of the text.</note> Here, we turn from the dynamics driving the production
+                    of new versions of the text over time, to its reception and use. In the contexts
+                    surrounding the cave at Jinchuanwan and the Xuanzang translation group, we can derive some
+                    clues to the meanings of the text for contemporary actors.</p>
+                <p>Another of the texts carved at Jinchuanwan is the <hi rend="italic">Dafangguang shi lun
+                        jing </hi>
+                    <foreign xml:lang="zh">大方廣十輪經</foreign> (*<hi rend="italic">
+                        <foreign xml:lang="sa">Daśa­cakra­kṣitigarbha</foreign>
+                    </hi>) T#410. Here we confront another puzzle. Like the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>, the <hi rend="italic">
+                        <foreign xml:lang="sa">Daśa­ca­kra­kṣitigarbha</foreign>
+                    </hi> is an earlier text that was retranslated by the Xuanzang group, as the <hi rend="italic">Dasheng daji Dizang shi lun jing </hi>
+                    <foreign xml:lang="zh">大乘大集地藏十輪經</foreign> T#411. But the earlier version of the <hi rend="italic">
+                        <foreign xml:lang="sa">Daśa­ca­kra­kṣi­ti­garbha</foreign>
+                    </hi> was carved at Jinchuanwan, whereas in the case of the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājā­va­vādaka</foreign>
+                    </hi>, the architects of the cave chose to carve Xuanzang’s retranslation.<note xml:id="thirtythree">We might ask whether this was perhaps because T#514 had fallen
+                        into obscurity in Xuanzang’s time. This suspicion is lent some weight by the fact that
+                        it is difficult to discover in T#515 any clear signs that Xuanzang’s group referred to
+                        T#514, i.e. are indebted to its wording (compare the situation for the relation of
+                        T#516 to its predecessors, discussed in note <ptr type="footnote" target="twentynine"/>). However, it was clear to Daoxuan <foreign xml:lang="zh">道宣</foreign> (596–667)
+                        that T#514 and T#515 are alternate versions of the same text, T#2149, 55: 298b6–8.
+                        This makes it highly unlikely that Xuanzang’s team, or anyone else at the time
+                        well-informed about canonical texts, was unaware of T#514.</note> One possible reason
+                    for this peculiar situation is that Xinxing <foreign xml:lang="zh">信行</foreign> (540–594),
+                    the founder of the Sanjie <foreign xml:lang="zh">三階</foreign> movement, cites the <hi rend="italic">
+                        <foreign xml:lang="sa">Daśacakrakṣitigarbha</foreign>
+                    </hi> in his writings (meaning, of course, T#410), but so far as I can discover, never
+                    mentions the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi>. Xinxing’s use of the older of the <hi rend="italic">
+                        <foreign xml:lang="sa">Daśacakrakṣitigarbha</foreign>
+                    </hi>, that is to say, may have led the architects of the cave to prefer it over
+                    Xuanzang’s version. (This circumstance, of course, only makes all the sharper the question
+                    of why the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> was carved at Jinchuanwan at all.)</p>
+                <p>Setting aside this problem, it is possible to discover some unusually close connections
+                    between Xuanzang’s versions of these two texts. First, one set of evidence indicates that
+                    the two texts are unusually closely related within the Xuanzang corpus. They share a
+                    rather rich set of phraseology otherwise never found in the entire Xuanzang
+                    <hi rend="nb">oeuvre</hi>.<note>The items of phraseology in question are: a particular rendering of the formulaic “surrounded by an entourage” <foreign xml:lang="zh">眷屬圍繞</foreign>
+                        (typically found in earlier texts, 3–5c; in neither T#410 nor T#514, so not to be
+                        explained as carry-over from the earlier <hi rend="nh">translation</hi>); “a great <hi rend="italic">
+                            <foreign xml:lang="sa">kṣatriya</foreign>
+                        </hi> king anointed on the crown of the head” <foreign xml:lang="zh">刹帝利種灌頂大王</foreign> (<hi rend="italic">
+                            <foreign xml:lang="sa">rājā kṣatriyo mūrdhabhiṣikta</foreign>
+                        </hi>); “to flee” <foreign xml:lang="zh">投竄</foreign>; “ensure the succession of the
+                        Three Jewels” <foreign xml:lang="zh">紹隆三寶</foreign>; “to ride (a carriage or similar
+                        vehicle)” <foreign xml:lang="zh">乘馭</foreign>; “jeweled canopy” <foreign xml:lang="zh">寶傘蓋</foreign>; “instruct me/us in your mercy” <foreign xml:lang="zh">哀愍教</foreign> (<foreign xml:lang="zh">授/誡</foreign>); “chowry (yak-tail fly
+                        whisk)” <foreign xml:lang="zh">扇拂</foreign>; “at that time, King Prasenajit. . .”
+                            <foreign xml:lang="zh">時勝軍王</foreign>; “the contemplation that follows
+                        impermanence” <foreign xml:lang="zh">隨無常觀</foreign>; “burns long and vigorously”
+                            <foreign xml:lang="zh">……久熾盛</foreign>; “concubines and courtesans” <foreign xml:lang="zh">后妃婇女</foreign>; “strong, sturdy” <foreign xml:lang="zh">强佷</foreign>; “are all obliterated” <foreign xml:lang="zh">皆悉摧</foreign>(<foreign xml:lang="zh">壞</foreign>/<foreign xml:lang="zh">滅</foreign>); “sacred scimitar”
+                            <foreign xml:lang="zh">神劍</foreign>; “jeweled slippers woven from silk” <foreign xml:lang="zh">織成寶履</foreign>; “the vast deep” <foreign xml:lang="zh">大溟海</foreign>; “abandon perversions of <hi rend="italic">
+                            <foreign xml:lang="sa">dharma</foreign>
+                        </hi>” <foreign xml:lang="zh">捨邪法</foreign>; “(be reborn) among the gods, to
+                        experience wondrous happiness” <foreign xml:lang="zh">天中受諸妙樂</foreign>; “although
+                        . . . with all sorts of exquisite (clothes, perfumes)” <foreign xml:lang="zh">雖以種種上妙</foreign>.</note>
+                    <anchor xml:id="translationteam"/>These features constitute this pair of texts as a
+                    distinct sub-group within the Xuanzang corpus as a whole.<note xml:id="Sinbangnote">We
+                        have no reason to doubt the ascription of either text to Xuanzang’s group (<hi rend="italic">pace </hi>
+                        <ref type="biblio" target="Zhiru2007">62 n. 38</ref>, for T#411; Zhiru’s remarks
+                        mischaracterize the remarks of <ref type="biblio" target="Wang-Toutain1998">114–115</ref>). As we see below, the ascription of both texts is attested very
+                        close in time to the translation itself, and in the case of T#411, by unusually strong
+                        external evidence. Further, though generally speaking, a pattern of shared, recurring
+                        distinctive phrasing might suggest a common ascription for these two texts, and the
+                        fact that the same phrasing is not found elsewhere in Xuanzang that they are by
+                        someone else, the type and quantity of phraseology at issue in this case is not of the
+                        right kind to support such a suspicion.</note> The texts were also translated quite
+                    close in time to one another.<note xml:id="thirtysix">T#411 bears a preface (<foreign xml:lang="zh">大乘大集地藏十輪經序</foreign>, T#411, 13: 777a17–c3; see <ref type="biblio" target="Wang-Toutain1998">115–116</ref>, <ref type="biblio" target="Zhiru2007">62</ref>), detailing precise circumstances of translation, apparently authored by
+                        a figure known to have been involved in the translation (see note <ptr type="footnote" target="thirtyseven"/>), Sinbang <foreign xml:lang="zh">神昉</foreign> (fl. 645–651)
+                            (<foreign xml:lang="zh">昉以薄業不偶真應</foreign> etc., 777b20–22). This preface gives
+                        quite precise dates in 651 for the translation of T#411 <foreign xml:lang="zh">粵以永徽二年歲次辛亥正月乙未，盡其年十二月甲寅翻譯始畢</foreign>. The <hi rend="italic">Kaiyuan lu
+                        </hi>reports of T#515 that it was translated in <foreign xml:lang="zh">貞觀二十三年</foreign> = 649, T#2154, 55: 555c27–556a1.</note> We might speculate,
+                    then, that the composition of the translation team remained somewhat similar for both
+                    texts, and that the stylistic closeness might reflect that fact—perhaps, even, that the
+                    shared, rare turns of phrase are the fingerprint of a single person involved in producing
+                    both texts, like an amanuensis <foreign xml:lang="zh">筆受</foreign>.<note xml:id="thirtyseven">Indeed, in the 
+                        <hi rend="italic">Kaiyuan lu</hi>, Zhisheng
+                        reports that the <hi rend="italic">bishou</hi> for T#515 was Dashengguang <foreign xml:lang="zh">大乘光</foreign>
+                        (usually identified with Puguang <foreign xml:lang="zh">普光</foreign>, ?–664), and that he and “others” were <hi rend="italic">bishou</hi>
+                        for T#411: <foreign xml:lang="zh">大乘光等筆受</foreign>, 555c27–556a1, T#2154, 55: 555c7–8.
+                        For T#411, this information is confirmed by a colophon at the end of the first
+                        fascicle, carried in Sh (which may have been Zhi­sheng’s source), saying that the <hi rend="italic">bishou</hi> were Dashengguang, Sinbang, and Daoguan <foreign xml:lang="zh">道觀</foreign>, T#411, 13: 728a13. Thus, Puguang was involved in the
+                        production of both texts.</note>
+                </p>
+                <p>
+                    <anchor xml:id="pastlifenarratives_start"/>Another element connecting the two texts is
+                    that a king named Prasenajit also figures in the <hi rend="italic">
+                        <foreign xml:lang="sa">Daśa­cakra­kṣitigarbha</foreign>
+                    </hi>. This Prasenajit is not the same king who lived at the same time as <foreign xml:lang="sa">Śākyamuni</foreign>. Rather, this Prasenajit is the protagonist of a
+                    past life narrative (where he is, oddly, depicted as ruling over <foreign xml:lang="sa">Pañcāla </foreign>
+                    <foreign xml:lang="zh">般遮羅</foreign> rather than <foreign xml:lang="sa">Kośala</foreign>).
+                    A great tomb <foreign xml:lang="zh">丘壙</foreign> is haunted by man-eating <hi rend="italic">
+                        <foreign xml:lang="sa">rakṣasa</foreign>
+                    </hi>s. A criminal is sentenced to be bound, and sent there to be devoured. He shaves off
+                    his hair and beard, and ties a scrap of a monastic robe to his neck. Seeing these signs of
+                    monastic status, the <hi rend="italic">
+                        <foreign xml:lang="sa">ra­kṣa­sa</foreign>
+                    </hi>s venerate him instead of eating him, and then release him. He rushes to tell King
+                    Prasenajit, who <!--jumps for joy, and -->promulgates an edict decreeing that anyone who harms a
+                    monk incurs the death penalty, however virtuous or vicious the monk. This wins the people
+                    over and gives Prasenajit dominion over <foreign xml:lang="sa">Jam­bud­vīpa</foreign>, and
+                    all venerate the three jewels.<note xml:id="narrative1">T#411, 13: 742b12–743b6. The story
+                        is paralleled in the earlier <hi rend="italic">
+                            <foreign xml:lang="sa">Daśacakrakṣitigarbha</foreign>
+                        </hi> at T#410, 13: 698b6–699a21.</note>
+                </p>
+                <p>The moral of this story is clearly that all monks should be respected and well treated,
+                    regardless of their apparent moral qualities. In fact, the same moral is shared by a
+                    second past life narrative paired with the Prasenajit story in the <hi rend="italic">
+                        <foreign xml:lang="sa">Daśa­cakra­kṣitigarbha</foreign>
+                    </hi>. An evil hunter disguises himself and his band as monks, in order to trick and hunt
+                    a six-tusked elephant king. When the ruse is exposed, the elephant king voluntarily gives
+                    the hunters his tusks, out of respect for the monastic robe and office.<note xml:id="narrative2">T#411, 13: 741c7–742a18. The story is paralleled at T#410, 13:
+                        697c10–698a20.</note> His attitude is contrasted with those of people of “future
+                    times” <foreign xml:lang="zh">未來世</foreign>, including “<hi rend="italic">
+                        <foreign xml:lang="sa">kṣatriya caṇḍāla</foreign>
+                    </hi> kings” (sic!) <foreign xml:lang="zh">刹帝利旃荼羅王</foreign>, who fail to properly respect
+                    the monastic order. Moreover, this second past life tale (of the elephant king), and the
+                    accompanying moral attached to both tales, is singled out as central to the theme of the
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Daśa­ca­kra­kṣitigarbha</foreign>
+                    </hi> by the author of the preface (probably Sinbang). The preface specifies that the text
+                    is especially suited to the period of the <hi rend="italic">mofa </hi>
+                    <foreign xml:lang="zh">末法惡時</foreign>, and then states, “For this reason, the bodhisattva
+                    showed himself in the form of a <hi rend="italic">
+                        <foreign xml:lang="sa">śrāvaka</foreign>
+                    </hi>, and the elephant king respected the robes of the renunciant, in order to transform
+                    that shamelessness [of the endtimes] with those standards and ensigns, show the twofold
+                    protection, and bring to completion the fruits of the three vehicles.”<note>
+                        <foreign xml:lang="zh">是以菩薩示聲聞之形，象王敬出家之服，以此幢相化彼無慚，顯二事之護持，成三乘之道果。</foreign> T#411, 13:
+                        777b2–4. For previous translations, see references in note <ptr type="footnote" target="thirtysix"/>.</note>
+                </p>
+                <p>
+                    <anchor xml:id="Sinbang"/>In combination, then, these past life narratives in the <hi rend="italic">
+                        <foreign xml:lang="sa">Daśacakrakṣitigarbha</foreign>
+                    </hi>, and the reference to one of them in the preface, suggest that for at least some
+                    members of the very group that translated it, the name of Prasenajit was connected to the
+                    central purport of the text, and that purport had to do with respecting the <foreign xml:lang="sa">Saṅgha</foreign> in the endtimes. Further, the preface in which these
+                    themes are brought together was probably authored by Sinbang, whom prior scholars have
+                    treated as the most likely point of contact between Xuanzang’s group and the Sanjie
+                        movement.<note xml:id="Sinbangnote2">The links were originally discussed by Yabuki
+                            Keiki, <ref type="biblio" target="Yabuki1927"/>, who is followed and expanded upon by <ref type="biblio" target="Wang-Toutain1998">115–117</ref>, and <ref type="biblio" target="Zhiru2007">61–68</ref>. Sinbang is said to have written a commentary to T#411 (now lost); he
+                        is reported to have engaged in Sanjie-like practices; and fragmentary extant writings
+                        evince a Sanjie-like vocabulary.</note> These links are only circumstantial, but they
+                    suggest quite strongly that the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> may have fitted into the programme of Jinchuanwan because Prasenajit was taken as a
+                    paragon of good kingship, who serves the <hi rend="italic">
+                        <foreign xml:lang="sa">bud­dha­dharma</foreign>
+                    </hi> and respects the <foreign xml:lang="sa">Saṅgha</foreign>, in opposition to the evil
+                    kings of the endtimes excoriated in the <hi rend="italic">
+                        <foreign xml:lang="sa">Daśacakrakṣitigarbha</foreign>
+                    </hi>.<anchor xml:id="pastlifenarratives_end"/>
+                </p>
+                <p>An additional set of clues about the significance of the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> in this context is found in the works of Xuanzang’s eminent disciple (Kui-)Ji
+                    <foreign xml:lang="zh">（窺）</foreign>
+                    <foreign xml:lang="zh">基</foreign>.<note>On the
+                        problem of Ji’s name, see <ref type="biblio" target="Weinstein1959"/> and, most
+                            recently, <ref type="biblio" target="HeHuanhuan2017"/>.</note> Ji’s works feature an
+                    unusual number of unique verbatim matches with Xuanzang’s T#515, showing that the wording
+                    of the text was close to his heart, and probably, therefore, also its content.<note>In
+                        this respect, Ji’s works form an interesting contrast with Puguang’s <hi rend="italic">magnum opus</hi>, his commentary on the <hi rend="italic">
+                            <foreign xml:lang="sa">Abhidharmakośabhāṣya</foreign>
+                        </hi>, <foreign xml:lang="zh">俱舍論記</foreign> T#1821. Despite the fact that Puguang is
+                        listed by Zhisheng as the <hi rend="italic">bishou</hi> for T#515 (see note <ptr type="footnote" target="thirtyseven"/>), I have not been able to discover echoes
+                        of the text in his work, as in Ji’s.</note> The most striking instance is an extended
+                    passage in Ji’s commentary on the <hi rend="italic">Lotus</hi> describing the “sufferings
+                    of death” <foreign xml:lang="zh">死苦</foreign>. In a single passage of a little under two
+                        <hi rend="italic">
+                        <foreign xml:lang="sa">Taishō</foreign>
+                    </hi> registers (interrupted by a citation from the <hi rend="italic">
+                        <foreign xml:lang="sa">Mahāparinirvāṇa-mahāsūtra</foreign>
+                    </hi>),<note>T#1723, 34: 753b23–c10.</note> and without mentioning the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājā­va­vādaka</foreign>
+                    </hi> by name, Ji uses six unique phrases cherry-picked mainly from descriptions of the
+                    deathbed and funeral scenes in our text (from §§10, 19, 29, 30, 31); he also echoes other
+                    items of phrasing not unique, but found in the same close contexts; and he paraphrases
+                    other related content from our text.<note>The verbatim phrases, which are “shuffled” in Ji
+                        (do not appear in the same order as in T#515), are: <foreign xml:lang="zh">張口太息手足紛亂；……捨獨往後世無一相隨；横尸偃仰；埋殯墳陵（……）肉消骨腐；或有露尸</foreign>; and
+                        <foreign xml:lang="zh">或……火焚，臭烟蓬㶿，四面充塞……</foreign> Other words or phrases that echo our text,
+                        sometimes without matching exactly, are <foreign xml:lang="zh">卧置床枕</foreign>;
+                        <foreign xml:lang="zh">號慕</foreign>; <foreign xml:lang="zh">揸掣</foreign>; <foreign xml:lang="zh">解支節</foreign>; <foreign xml:lang="zh">推胸哽咽</foreign>; and <foreign xml:lang="zh">披髮拍頭</foreign>. Periphrastic parallels to our text include the idea
+                        that the body was once washed, but ends impure; it was perfumed, but ends in stench;
+                        you enjoyed the privileges of the throne, but end alone (§§23, 24).</note> Other more
+                    minor rare or unique matches seem to indicate that Ji elsewhere also felt himself drawn to
+                    the language of our text, and was certainly somehow very familiar with it: in his hymn on
+                    the <hi rend="italic">
+                        <foreign xml:lang="sa">Adhyardhaśatikā prajñāpāramitā</foreign>
+                    </hi>, the <foreign xml:lang="zh">大般若波羅蜜多經般若理趣分述贊</foreign>; and in his commentary on the
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Vima­lakīrti-nirdeśa</foreign>
+                    </hi>.<note>In the <hi rend="italic">
+                                <foreign xml:lang="sa">Prajñāpāramitā</foreign>
+                        </hi> hymn: <foreign xml:lang="zh">剛强佷戾</foreign>, T#1695, 33: 31b11 (the same
+                            phrase is found in T#411, and the variant form <foreign xml:lang="zh">剛强很戾</foreign> is also found in T#747b, 17: 564b2); <foreign xml:lang="zh">……之所鼓動.</foreign>, 32b17–18; <foreign xml:lang="zh">户牖軒窗</foreign>, 38a26
+                            (this phrase also found in Chengguan <foreign xml:lang="zh">澄觀</foreign>, T#1736,
+                            36: 198b27; and in two other sutras, T#454, 14: 423c24, T#550, 14: 889c8
+                            [postdating Ji]); and exact forms of wording in the lengthy pericope describing
+                            the visual splendor of the Buddha (cf. §3 below; numbering used to separate parts
+                            of the pericope that Ji presents in a new order): (1)<foreign xml:lang="zh">具三十二大丈夫相圓滿莊嚴。八十隨好間飾支體。</foreign>(2)<foreign xml:lang="zh">光明照耀如大金山。</foreign>(3)<foreign xml:lang="zh">……静端嚴殊妙諸根閑寂。其心晏然。已能善得最上調順寂止究竟。已能善到第一調順寂止彼岸。善能密護降伏諸根。爲丈夫龍。</foreign>
+                            25a12–19. In the <hi rend="italic">
+                            <foreign xml:lang="sa">Vimalakīrti</foreign>
+                        </hi> commentary: <foreign xml:lang="zh">終必歸於不净臭穢</foreign>, T#1782, 38: 1040a8
+                            (glossing the phrase <foreign xml:lang="zh">是身不净……必歸磨滅</foreign> in the <hi rend="italic">
+                                <foreign xml:lang="sa">Vimalakīrti</foreign>
+                        </hi> root text, where <foreign xml:lang="zh">磨滅</foreign>, translated
+                            “obliterate” below where it appears—five times—in the parable of the marauding
+                            mountains, may have sparked the association).
+                    </note>
+                </p>
+                <p>These echoes of our text in Ji’s work show us that the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> must have been meaningful to him, but not yet why he found it meaningful. Clues to
+                    this question are provided by other instances in which Ji refers to our text, this time
+                    explicitly (citing the text by name). Once more in his hymn on <hi rend="italic">
+                        <foreign xml:lang="sa">Prajñāpāramitā</foreign>
+                    </hi>, Ji gives a list of various analogies that show that faith is like a hand for the
+                    sentient being, without which it would not be possible to achieve certain vital tasks. The
+                    fifth and sixth of these are: faith is like the hand that grasps the tiller, to see us
+                    safely across a vast ocean; and faith is like the hand that grasps a staff to fend off
+                    bandits, that we might safely cross a wilderness, or the hand that grasps a sword, with
+                    which to cut down the defilements. Ji’s explanation of these two conceits includes two
+                    more unique matches with T#515.<note>T#1695, 33: 28a5–8. The unique matching phrases are
+                        <foreign xml:lang="zh">泛大溟海</foreign> and <foreign xml:lang="zh">游大曠野</foreign>
+                        respectively.</note> Ji returns to this same explanation in other works: again, in his
+                    commentary on the <hi rend="italic">
+                        <foreign xml:lang="sa">Vima­la­kīr­ti-nirdesa</foreign>
+                    </hi>; and his hymn on the <hi rend="italic">Sutra of Maitreya’s Ascent to Rebirth in
+                            <foreign xml:lang="sa">Tuṣita</foreign> Heaven</hi>.<note>T#1782, 38: 1003c28–1004a1 (analogies in a different order); <foreign xml:lang="zh">《觀彌勒上生兜率天經贊》</foreign>, T#1772, 38: 280a14–16.</note>
+                </p>
+                <p>In sum, the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> features Prasenajit, a stock figure known from early Mainstream literature as a good
+                    king who regularly seeks advice from the Buddha. As in a number of texts taught to
+                    Prasenajit, the thematic focus is the impermanence and unreliability of even the best
+                    worldly goods, and the superiority of the rewards that accrue to religious works. In this
+                    respect, Prasenajit functions as a kind of ideal figure, representing the vanities of the
+                    highest possible worldly felicity, as a foil for the true good brought by the Dharma. The
+                    text is linked to the <hi rend="italic">
+                        <foreign xml:lang="sa">Daśacakrakṣitigarbha</foreign>
+                    </hi>, also carved at Jinchuanwan, by the fact that the <hi rend="italic">
+                        <foreign xml:lang="sa">Daśacakrakṣitigarbha</foreign>
+                    </hi> also features a King Prasenajit, a figure in the remote past who was a model king
+                    specifically in that he respected the <foreign xml:lang="sa">Saṅgha</foreign>
+                    unconditionally, in contrast to the bad kings of the latter day. The theme of
+                    unconditional respect for the <foreign xml:lang="sa">Saṅgha</foreign> in the endtimes is
+                    highlighted in the preface to the <hi rend="italic">
+                        <foreign xml:lang="sa">Daśa­cakra­kṣitigarbha</foreign>
+                    </hi>, indicating that it was central to the reception of the text in Xuanzang’s group,
+                    and hinting that the same theme may have had a hand in the selection of a sutra with
+                    Prasenajit as protagonist for carving at Jinchuanwan. Clues in the works of Ji hint that
+                    the <hi rend="italic">
+                        <foreign xml:lang="sa">Rājāvavādaka</foreign>
+                    </hi> may have been associated, in the same context, with the necessity of faith as a
+                    handmaiden to the work of salvation.</p>
+
+
+
+
+
+
+
+
+
+            </div>
+        </body>
+    </text>
+</TEI>

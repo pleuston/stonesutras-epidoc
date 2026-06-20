@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JKB_3">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">兗州金口壩碑３號：兖州《文殊師利所說般若波羅蜜經》碑正法節文殘片</title>
+                <title xml:lang="en">JKB 3: Passage from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī on the Correct Law</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JKB（摩崖原石）</repository>
+                        <idno type="inventory">JKB_3</idno>
+                        <idno type="EDEp">JKB_3</idno>
+                        <idno type="jinshi">sutra-000126</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JKB 3: Passage from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī on the Correct Law</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="24.5"/>
+                                        <height quantity="31.5"/>
+                                    </dimensions>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="8" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="6" max="8"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-yanzhoustelae"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">167</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2013"/><citedRange unit="page">44</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 73</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2017"/><citedRange unit="page">125</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">13</citedRange></bibl>
+                        <bibl><ref target="#Lai_Hu2006b"/><citedRange unit="page">133–134</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">167</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2013"/><citedRange unit="page">43–44</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 73</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2017"/><citedRange unit="page">125</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="JKB_3_NEU.tif">JKB 3; photograph taken in 2000</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JKB_3"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><supplied reason="lost">尒時文殊師利白佛言：“世尊！我觀正法，无</supplied>
+<lb n="2"/><supplied reason="lost">為无相，无得无利，无生无滅，无來无去，无知者、 无見</supplied>
+<lb n="3"/><supplied reason="lost">者、无作者。不見般若波羅蜜，亦不見般若波羅蜜境</supplied>
+<lb n="4"/><supplied reason="lost">界，非證非不證。不作戲論，无有分別。一切法无盡離</supplied>
+<lb n="5"/><supplied reason="lost">盡，无凡夫法，无聲聞法，无辟支佛法、佛法。非得非不</supplied>
+<lb n="6"/><supplied reason="lost">得，不捨生死，不證涅槃。非思議非不思議，非作非不</supplied>
+<lb n="7"/><supplied reason="lost">作。法相如是。不知云</supplied>何當<supplied reason="lost">學般若波羅蜜？”尒時佛告</supplied>
+<lb n="8"/><supplied reason="lost">文殊師利：“若能如</supplied>是知諸<supplied reason="lost">法相，是名 當 學般若波羅蜜。”</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>At that time, Mañjuśrī addressed the Buddha, and said: “ World-Honored One , I regard the Correct Law as unconditioned, as without attributes, as unobtainable, as without benefit, as unproduced, as unextinguished, as without coming or going, as without knower, as without viewer, as without doer. I do not see prajñāpāramitā [Perfection of Wisdom] nor do I see the perceptual sphere of prajñāpāramitā . It is neither confirmation nor disconfirmation, it does not engage in frivolous discourse, it is without differentiation. The Law in its entirety is inexhaustible, it transcends exhaustibility. It is without the law of ordinary people, without the law of Voice-Hearers, without the law of Pratyeka-Buddhas or the law of Buddhas. It is neither obtainable nor unobtainable. It does not relinquish life and death and does not confirm nirvana. It is neither conceivable nor inconceivable, neither conditioned nor unconditioned. If the attributes of the Law are like this, I do not know how one should study prajñāpāramitā .” At that time the Buddha told Mañjuśrī , “If one can in this way know the attributes of the Law, this is named studying prajñāpāramitā .”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

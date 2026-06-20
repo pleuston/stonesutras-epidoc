@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LS_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《文殊師利所説般若波羅蜜經》九十八字節文</title>
+                <title xml:lang="en">Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>LS（摩崖原石）</repository>
+                        <idno type="inventory">LS_1</idno>
+                        <idno type="EDEp">LS_1</idno>
+                        <idno type="jinshi">sutra-000217</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="24.5"/>
+                                        <height quantity="19.5"/>
+                                    </dimensions>
+                                </support>
+                                <condition>劣 / poor</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="16" writtenLines="6" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法和“U”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="6" max="8"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate n="北齊，北周" cert="low" datingMethod="#gregorian-converted">北齊，北周</origDate>
+                            <origPlace corresp="place-long"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：龍山1號2008年拓片，滕州博物館藏品。2008年拍攝。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LaiFei2013"/><citedRange unit="page">33</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2014b"/><citedRange unit="page">151</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 52</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#LaiFei2013"/><citedRange unit="page">31–33</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2014b"/><citedRange unit="page">150–151</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 52</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="LS_1.jpg">Rubbing A of LS 1</ref></bibl>
+                        <bibl><ref target="LS_2_DSC0851_stitch.jpg">Rubbing A of colophon below LS 1; photograph taken in 2008</ref></bibl>
+                        <bibl><ref target="LS_DSC0833.JPG">Mount Long, a rubbing of LS 1 is being taken for the Shandong Stone Carving Art Museum; photograph taken in 2008</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:LS_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/><supplied reason="lost">文殊白佛言：“世</supplied>
+<lb n="02"/><supplied reason="lost">尊，何故名般若</supplied>
+<lb n="03"/><supplied reason="lost">波羅蜜？”佛言：“般</supplied>
+<lb n="04"/><supplied reason="lost">若波羅蜜，無邊、</supplied>
+<lb n="05"/><supplied reason="lost">無際，無名、無相，</supplied>
+<lb n="06"/><supplied reason="lost">非思量、無歸依、</supplied>
+<lb n="07"/><supplied reason="lost">無洲渚，無犯、無</supplied>
+<lb n="08"/><supplied reason="lost">福，無晦、無明，如</supplied>
+<lb n="09"/><supplied reason="lost">法界無有分，齊</supplied>
+<lb n="10"/><supplied reason="lost">亦無限數。是名</supplied>
+<lb n="11"/><supplied reason="lost">般若波羅蜜，亦</supplied>
+<lb n="12"/><supplied reason="lost">名菩薩摩訶薩</supplied>
+<lb n="13"/><supplied reason="lost">行處。非行，非不</supplied>
+<lb n="14"/><supplied reason="lost">行處，悉入一乘，</supplied>
+<lb n="15"/><supplied reason="lost">名非行處。</supplied>何<g>以</g>
+<lb n="16"/><supplied reason="lost">故？無念無作</supplied>故。”
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>[Mañjuśrī addressed the Buddha, saying: “World-Honored One, why is it named prajñāpāramitā?” The Buddha said: “Prajñāpāramitā is without boundary, without bourn; without name, without attributes; inconceivable, without refuge, without sandbank; without sin, without merit; without obscurity, without illumination. Like the Realm of the Law, it is without demarcation and also limitless in number. This is named prajñāpāramitā. It is also named the Site of Bodhisattva-Mahāsattva Practice. Since it is neither a site of practice nor of non-practice—all [Sites of Bodhisattva-Mahāsattva Practice] belonging to the One Vehicle—it is named the Site of Non-Practice.] Why is this? Because [it is unthought and unconditioned.”]</p>
+            </div>
+        </body>
+    </text>
+</TEI>

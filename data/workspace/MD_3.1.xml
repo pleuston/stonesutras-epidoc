@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MD_3.1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">明道寺 3.1號：SLF 106菩薩像側面法王子名刻銘</title>
+                <title xml:lang="en">MD 3.1: Names of Dharma Princes on the Narrow Side of the Bodhisattva Statue SLF 106</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>MD（摩崖原石）</repository>
+                        <idno type="inventory">MD_3.1</idno>
+                        <idno type="EDEp">MD_3.1</idno>
+                        <idno type="jinshi">sutra-000237</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>MD 3.1: Names of Dharma Princes on the Narrow Side of the Bodhisattva Statue SLF 106</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="2" writtenLines="19" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="1" max="2"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-mingdaomonasterysculptures"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>拓本A：明道寺3.1號。刊於宫德杰第487頁，圖版17。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#GongDejie2016a"/><citedRange unit="page">488</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">6</citedRange></bibl>
+                        <bibl><ref target="#Kuramoto2008c"/><citedRange unit="page">78, pl. 5</citedRange></bibl>
+                        <bibl><ref target="#Kuramoto2016"/><citedRange unit="page">297</citedRange></bibl>
+                        <bibl><ref target="#Kuramoto2016"/><citedRange unit="page">297</citedRange></bibl>
+                        <bibl><ref target="#Linqujinshizhi2023"/><citedRange unit="page">551</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="MD3-1_2007_2025_2025-SamsungGalaxy.jpg">MD 3.1; photograph taken in 2007 + 2025 + 2025</ref></bibl>
+                        <bibl><ref target="MD3_1_rubbing_2006_bearb.jpg">MD 3.1; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:MD_3.1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>Zhang Zong adds 釋迦佛 before 文殊師利 in this column and毗沙門 before 法王子 in the second column; that means each column has three morecharacters before the first one noted by us. The Taisho edition reads釋迦牟尼佛(南無)文殊師利 and 毗沙門法王子 respectively. Why does Zhang transcribe just 釋迦佛instead of the full 釋迦牟尼佛? Because he has seen the characters? or becausejudged from the second column there is only space for three more characters?The photos taken in the museum do not show that there is still space beforethe first characters noted.<persName>文殊師利法王子</persName>、<persName>虛空藏法王子</persName>、 <persName>觀世音法王子</persName>
+<lb n="2"/>……法王子、<persName>虛空法王子、</persName><persName>破闇法王子</persName>、 <persName>普聞法王子</persName>……
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Mañjuśrī Dharma Prince, Ākāśagarbha Dharma Prince, Avalokiteśvara Dharma Prince, [Vaiśravaṇa]The sutra text contains the characters for Vaiśravaṇa 毘沙門 here. These characters are not found on the stone. Note too that in the sutra Vaiśravaṇa’s name is later repeated in translation as “Universally Hearing” 普聞. Dharma Prince, Akāśa Dharma Prince, Tamovadha Dharma Prince, and Vaiśravaṇa Dharma Prince . . ..</p>
+            </div>
+        </body>
+    </text>
+</TEI>

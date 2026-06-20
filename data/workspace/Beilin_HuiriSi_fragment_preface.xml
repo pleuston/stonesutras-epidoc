@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Beilin_HuiriSi_fragment_preface">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">慧日寺石壁真言之序</title>
+                <title xml:lang="en">Preface to the True Word Stone Wall of Huiri Monastery</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">Beilin_HuiriSi_fragment_preface</idno>
+                        <idno type="EDEp">Beilin_HuiriSi_fragment_preface</idno>
+                        <idno type="jinshi">sutra-000027</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Preface to the True Word Stone Wall of Huiri Monastery</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Xianbeilin_qj"/><citedRange unit="page">2: 2409</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2013"/><citedRange unit="page">184–185</citedRange></bibl>
+                        <bibl><ref target="#MuramatsuKoichi2019"/><citedRange unit="page">34</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Huirisi_shibi_zhenyan_einleitung_foto.jpg">Preface to the True Word Stone Wall of Huiri Monastery; photograph taken in 2020</ref></bibl>
+                        <bibl><ref target="Huirisi_shibi_zhenyan_einleitung_rubbing.jpg">Rubbing of the preface to the True Word Stone Wall of Huiri Monastery; photograph taken in 2019</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Beilin_HuiriSi_fragment_preface"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>……□□□撰。■■■■■登仕郎試太常寺奉禮郎趙<g>従</g>師書。■■中書省<g>刻</g>。■玉<g>冊</g>官賜<g>緑</g>強<g>瓊刻</g>■■■■■
+<lb n="2"/>……慈巨魔干其至正，我雖無害，彼亦可哀。故大聖<g>設</g>閟法以制之，<g>隱微</g>其詞，謂之<g>真</g>言。<g>真</g>言者，詞不可<g>詰</g>，理不可推。
+<lb n="3"/>……■■天下之大，則立《<g>尊勝</g>》為<g>數</g>。 尋之幢小，則略《大悲》<g>扵</g>咫尺之版。猶期<g>豊</g>福，以<g>報将来慧</g>日寺石<g>壁</g>真言者， 試右金吾<g>衛</g>……
+<lb n="4"/>……□且曰：<g>勤</g>其道不如聞其事，聞其事不如質諸詞。彼金口十二部，<g>寳</g>裝千萬軸，深<g>蔵</g>閟<g>蔵</g>。誰得恣討，必使來瞻去仰，不煩卷 ……
+<lb n="5"/>……刻其類<g>壁扵脩</g>廊。<g>堅</g>是<g>啚</g>久之功，闡其<g>𢮋</g>物之道。仁人之績，不其<g>偉</g>歟？弘止女弟、釋子也。其師<g>游</g>兵<g>曹</g>之門，<g>假</g>予<g>賛</g>云：■■
+<lb n="6"/>……有大士<g>謀</g>彼<g>勝緣，</g>盡<g>勒</g><g>扵</g>石，如日斯懸。■■■皇都福地，憧憧闐闐。瞻敬<g>所</g>在，<g>微</g>妙以宣。地<g>獄</g>登仙，火宅生蓮同。■■■■
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>. . . Composed by . . .. Written by the Court Gentleman for Promoted Service and Probationary Vice Director for Ceremonials in the Court of Imperial Sacrifices, Zhao Congshi. Carving executed by the Secretariat. Carved by the Official of the [Bureau] of Nomination Bestowed with the Green Ribbon, Qiang Qiong. . . . taking pity on the numerous demons, seeking for their perfect correction. Although I myself have not been harmed by them, others might still be worried. Therefore, the Great Sage [i.e., the Buddha] set up secret methods in order to control them. Concealing his words, he called them “true words” (mantras). In such “true words,” it is impossible to join the syllables [into meaningful words], or to deduce the sense of the meaning. . . . In the vastness of all under Heaven, numerous [pillars with] the Dhāraṇī of the Jubilant Corona An abbreviation for the Dhāraṇī Sutra of the Buddha’s Jubilant Corona ( Uṣṇīṣavijayādhāraṇī ; Foding zunsheng tuoluoni 佛頂尊勝陀羅尼). were erected. In the small space offered by a dhāraṇī pillar of one xun,One xun corresponds to eight chi 尺, and thus to about about 240 cm., the brief Dhāraṇī of the Great Compassionate [Guanyin] Da bei 大悲 is an abbreviation for the Spell of the Great Compassionate Thousand-Armed and Thousand-Eyed [ Avalokiteśvara Bodhisattva] (Qianshou qianyan dabei zhou 千手千眼大悲咒), see 357. was carved on the confined space of the side panels. Arranging for the abundant merit, and in order to inform and lead those who come to the true word stone wall of Huiri Monastery, the Probationary Imperial Insignia Guard to the Right . . . . . . and reads: Carving the [Buddha’s] Way is not the same as hearing about his acts; hearing about his acts is not the same as materializing all words. Other [editions] of the twelve divisions of the [words spoken by] the [Buddha’s] golden mouth are preciously mounted on ten million scrolls and then stored away in a hidden place. Whoever attains them through personal request has to go back and forth [to the storage] to rever and look up [at the scriptures] without harming the scrolls . . . . . . carving such kinds of walls on passageways for practice, in order to maintain the long-term merit of these signifiers, and to elaborate on the way of saving beings. Does the achievement of a humane person not lie in his greatness/excellence? It even extends to female disciples and children of the Buddha. Their teacher befriended (?) the acolytes of the Military Service Section. Availing of myself, the laudation was made to read: . . . a great being, seizing this excellent opportunity, had [the text] completely carved in stone, to make it resemble the sun that hangs in the sky. The blessed grounds [i.e., monasteries] in the imperial capital are prospering, and in places for reverence, the subtle truth is displayed, which, at the same time, [releases beings] from hell to ascend [the realm of] immortals, and which, in [this] house of fire, grows lotuses.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

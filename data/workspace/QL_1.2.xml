@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="QL_1.2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《佛頂尊勝陀羅尼咒》</title>
+                <title xml:lang="en">Spell of the Victorious Uṣṇīṣa Dhāraṇī</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">QL_1.2</idno>
+                        <idno type="EDEp">QL_1.2</idno>
+                        <idno type="jinshi">sutra-000253</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Spell of the Victorious Uṣṇīṣa Dhāraṇī</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#MaDezhi1989"/><citedRange unit="page">260</citedRange></bibl>
+                        <bibl><ref target="#TNM_AS2004"/><citedRange unit="page">257</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#ZGKXYKGYJS_XiAn1974"/></bibl>
+                        <bibl><ref target="#MaDezhi1989"/><citedRange unit="page">257–260</citedRange></bibl>
+                        <bibl><ref target="#TNM_AS2004"/><citedRange unit="page">154</citedRange></bibl>
+                        <bibl><ref target="#JinminChugoku2004-10"/><citedRange unit="page">17–18</citedRange></bibl>
+                        <bibl><ref target="#AsahiShinbun2004"/><citedRange unit="page">14</citedRange></bibl>
+                        <bibl><ref target="#Osawa2008"/><citedRange unit="page">620</citedRange></bibl>
+                        <bibl><ref target="#NNM_et_al_2010"/><citedRange unit="page">346</citedRange></bibl>
+                        <bibl><ref target="#ShenHsuehman2019"/><citedRange unit="page">122</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="QLS_Linke-Seite_Rueckseite_Dharani_rubbing_Zeilennummern.jpg">Rubbings of the Victorious Uṣṇīṣa Dhāraṇī (QL 1.2) taken from the left and rear sides of the Azure Dragon Monastery shrine; image modified after photographs taken in 2018</ref></bibl>
+                        <bibl><ref target="QLS_Linke-Seite_Rueckseite_Dharani_foto_Zeilennummern.jpg">Victorious Uṣṇīṣa Dhāraṇī (QL 1.2) on the left and rear side of the Azure Dragon Monastery shrine; image modified after photographs taken in 2018</ref></bibl>
+                        <bibl><ref target="QLS_Rueckseite_linke-Seite_Verteilung_QL_1_2.jpg">Position of the Victorious Uṣṇīṣa Dhāraṇī on the left (first part) and rear side (second part) of the Azure Dragon Monastery shrine; image modified after photograph taken in 2018</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:QL_1.2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+佛頂尊<g>勝陁</g>羅<g>尼呪</g>
+<lb n="3"/>佛頂尊<g>勝陁</g>羅<g>尼呪</g>録文根據碑刻抄録，并以《大正藏》本《佛頂尊勝陀羅尼經》（T#967，19：350b24－351b4）對勘出校。碑刻經題後空格，録文以墨釘（■）標示。■ <g>那謨薄</g>伽<g rend="specialfont">䟦</g>帝（一）。啼<g>隷</g>路迦 
+<lb n="4"/><g>𡀖</g>囉<g>底</g><g>毗</g>失瑟咤（引。折佉及。下同）此六字爲雙行夾注。耶（二）。<g>勃陁</g>（引）耶（三）。<g>薄</g>伽<g rend="specialfont">䟦</g>帝（四）。<g>怛</g>姪 
+<lb n="5"/>他（五）。<g>唵</g>（引。六）。爲雙行夾注。<g>毗</g>輸<g>䭾</g>耶（七）。<g>娑</g>摩三<g>澷</g>多<g>皤</g>婆<g>娑</g>（八）。<g>娑</g>破囉拏<g>掲底</g>
+<lb n="6"/>伽訶<g>那</g>娑婆（引）<g>皤</g>輸地 （九）。阿<g rend="specialfont">𦤓</g>詵者<g>蘓掲</g>多伐折（時<g>設反</g>。下同）爲雙行夾注，“時設反”一行，“下同”一行。<g>那</g>阿
+<lb n="7"/><g>蜜唎</g>多<g>毗曬</g>雞（十。<g>此</g>取<g rend="specialfont">𦋺</g>字呼<g>聲</g>）爲雙行夾注，前四字作第一行。阿（引）訶<g>囉</g>阿訶囉（十一）。爲雙行夾注。下文數字均作兩行，不另出校。阿（引）瑜<g>散陁</g>（引）羅<g rend="specialfont">𡰱</g>（十二）。輸 
+<lb n="8"/><g>䭾耶</g>輸<g>䭾耶</g>（十三）。伽伽<g>那</g><g>毗</g>輸（輸律反。下同）爲雙行夾注，前三字作第一行。提（十四）。<g>烏</g>瑟<g rend="specialfont">𡰱</g>沙毗<g>逝耶</g>輸提（十五）。<g>娑</g>訶 
+<lb n="9"/><g>娑</g>囉<g>喝</g>囉濕<g>弭珊</g>珠地帝（十六）。<g>薩</g>（引）婆<g>怛</g>他<g>掲</g>多地瑟咤（引）<g>那</g>頞地 
+<lb n="10"/>瑟<g>恥</g>帝<g>慕姪</g><g>隷</g>（十七）。<g>拔</g>折囉迦（引）<g>耶僧</g>訶多<g>那</g>輸提（十八）。<g>薩</g>婆伐囉拏 
+<lb n="11"/><g>毗</g>輸提（十九）。<g>鉢</g>囉<g>底你</g>伐<g>怛</g>耶阿瑜輸提（廿）。<g>薩</g>末<g>耶</g>頞地瑟<g>恥</g>帝（廿一）。末 
+<lb n="12"/><g>你</g>末<g>你</g>（廿二）。<g>怛闥</g>多部多俱<g rend="specialfont">𦙁</g><g>鉢</g>唎輸提（廿三）。<g>毗</g><g>薩</g>普<g>吒勃</g>地輸提（廿四）。<g>社</g>
+<lb n="13"/><g>耶社耶</g>（廿五）。 <g>毗</g><g>社耶</g> （廿六）。<g>薩</g>末囉<g>薩</g>末囉<g>勃陁</g>頞地瑟<g>恥</g>多輸提 
+<lb n="14"/>（廿七）。<g rend="specialfont">䟦</g>折梨<g rend="specialfont">䟦</g>折囉<g>掲鞞</g>（廿八）。<g rend="specialfont">䟦</g>折<g>藍</g>婆伐都（廿九）。麼麼（某甲）爲雙行夾注。<g>冩</g><supplied reason="lost">薩婆</supplied>
+<lb n="15"/><g>薩埵</g><g>那</g>（上<g>聲</g>）迦（引）邪<g>毗</g>輸提（卅）。<g>薩</g>婆<g>掲底鉢唎</g>輸提（卅一）。<g>薩</g>婆<supplied reason="lost">怛他掲</supplied>龕背面呈舟形，經文也隨龕形刻作舟形。
+<lb n="16"/>多三摩濕婆<g>娑</g>頞地瑟<g>恥</g>帝（卅二）。<g>勃</g>地<g>勃</g>地（卅三。地耶<g>反</g>）。爲雙行夾注，前三字作第一行。<g>蒲䭾</g>邪<g>蒲䭾</g>邪三<g>澷</g>多<g>鉢</g>
+<lb n="17"/><g>唎</g>輸提（卅四）。<g>薩</g>婆怛他<g>掲</g>多地瑟咤（引）<g>那</g>頞地瑟<g>恥</g>帝（卅五）。<g>娑</g>婆訶 ■■■ 
+<lb n="18"/><g>佛</g>告帝<g>釋</g>言：“<g>此呪</g>名‘<g>浄除</g>一<g>切悪</g>道’ 。<g>能除</g>一<g>切</g>罪業<g>䒭</g>障。<g>能</g>破一<g>切穢悪</g>道 
+<lb n="19"/><g>苦</g>。  八十八<g rend="specialfont">𣩦</g>伽<g>沙</g>俱<g rend="specialfont">𦙁</g>百千諸<g>佛</g>同共宣<g>說</g>，<g>随喜</g>受<g>持</g>。大如<g>来</g>《大正藏》本作“大日如來”，其校勘本宋本、明本和甲本均無“日”字。智印印之，<g>為</g>■破
+<lb n="20"/>一<g>切</g><g>衆</g>生<g>穢悪</g>道<g>義</g>《大正藏》本作“苦”字，南宋《思溪藏》與石刻本同，作“義”字。故，<g>為</g>一<g>切</g>地<g>獄</g>畜生<g rend="specialfont">𨵻</g><g>羅</g>王界<g>衆</g>生得解<g>脫</g>故，臨急<g>苦難堕</g>
+<lb n="21"/>生<g>死海</g>中<g>衆</g>生得<g>解脫</g>故，短命<g>薄福</g>無<g>救護衆</g>生<g>樂</g>造雜染<g>悪</g>業<g>衆</g>生故說《大正藏》本作“得饒益故”；南宋《思溪藏》、《大正藏》甲本校勘本與石刻本同，作“故説”；《大正藏》本甲本校异本作“得饒益故説”。。又<g>此陁</g>
+<lb n="22"/><g>羅</g><g rend="specialfont">𡰱</g><g>扵贍</g>部洲住持力故，<g>能</g>令地<g>獄悪</g>道<g>衆</g>生，種種<g>流轉</g>生死<g>薄福</g><g>衆</g>生，不信<g>善悪</g>
+<lb n="23"/>業失<g>正</g>道<g>衆</g>生<g>䒭</g>，得解<g>脫義</g>故。” <g rend="specialfont">𠰥</g>人<g>湏㬰</g>得<g>聞此</g><g>呪</g>，千<g>刧</g>巳<g>来</g>積造<g>悪</g>業重障， 
+<lb n="24"/> 應受種種<g>流轉</g>三<g>途</g> ，乃至<g>蟻</g>子之身更不重受。<g>即</g>得<g>轉</g>生諸<g>佛</g>、一生<g>𥙷䖏</g>菩<g>薩</g>同 
+<lb n="25"/><g>㑹䖏</g>生，<g>㦯淂</g>大姓婆<g>羅</g>門家生，<g>㦯</g>得大<g rend="specialfont">𠛴</g>利種家生，<g>㦯淂豪</g>貴<g>最勝</g>家生。天帝，<g>此</g>
+<lb n="26"/>人<g>淂</g>如上貴<g>䖏</g>生者，<g rend="specialfont">𣅜</g>由<g>聞此陁羅</g><g rend="specialfont">𡰱</g>故。<g>轉𠩄</g>生<g>䖏</g><g rend="specialfont">𣅜</g><g>淂</g>清<g>浄</g>，乃至<g>淂</g>到<g>菩</g>提道<g>場</g>
+<lb n="27"/><g>最勝</g>之<g>䖏</g>，<g rend="specialfont">𣅜</g>由<g>讃羙</g><g>此陁羅</g><g rend="specialfont">𡰱</g>（<g>㓛</g>）<g>徳</g>。如是，<g>此呪</g><g>猶</g>如日<g>蔵</g>摩<g rend="specialfont">𡰱</g>之<g>寳</g>，<g>浄</g>無<g>瑕穢</g>，<g>浄</g>
+<lb n="28"/><g>䒭虛</g>空，光<g>焔照徹，无</g>不周遍。<g rend="specialfont">𠰥</g>諸<g>衆</g>生持<g>此陁羅</g><g rend="specialfont">𡰱</g>，<g>亦</g><g rend="specialfont">𣸪</g>如是。 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Spell of the Victorious Uṣṇīṣa Dhāraṇī [The Chinese transliteration of the actual Sanskrit spell is not translated here.] The Buddha said to Indra: “This spell is called [Spell] that Can Purify All Bad [Rebirth] Destinations. It can eradicate the obstacles of the karma of all sins. It can destroy all of the suffering of the filthy, inferior [rebirth] destinations. Tens of millions ( koṭī ) of hundreds of thousands of Buddhas, as many as there are grains of sand in eighty-eight Ganges rivers, have all proclaimed it, taken delight in it, and received and upheld it. The Great [Sun] Thus-Come-One [Mahāvairocana] sealed it with the seal of insight, that it might destroy the suffering of the filthy inferior destinies; that it might liberate all beings in the hells, in the animal destiny, and in the realm of King Yama, that it might deliver those in dire need and distress who have fallen into the sea of the cycle of life and death; it is taught for those beings of short life-spans and meager merit who have nothing else to save them, beings who delight in creating contaminated, evil karma, and also, in order to “empower” (*adhi/ sthā )Chn. 住持力 is probably here for * adhisthāna , a complex concept commonly represented in English-language scholarship by the translation “empower(ment),” more usually translated into Chinese as 加持（力）. A Buddha transfers his power into a person or object, in order that they can act as a proxy to achieve some of the typical salvific acts of a Buddha. this dhāraṇī in the continent of Jambudvīpa; in order that it might bring about liberation for beings in hells and [other] evil [rebirth] destinies, for beings with meager merit transmigrating through the cycle of life and death, and for beings who do not believe in the power of good and evil karma, and have lost their way on the true path. If one can for but an instant hear this spell, one will not again assume those many and various bodies, right down to [rebirth as] an ant, which one should experience cycling through the three evil destinies, due to the heavy obstructions generated and accumulated by bad karma over thousands of kalpas. [Instead,] they will be reborn in the place of congregation for all of the Buddhas and the bodhisattvas limited to one more birth; or they may be born into great brahmin families; or they may be born into great families of the kṣatriya class; or they may be born into a noble, distinguished family. Indra, those who are reborn into such noble stations do so because of hearing this dhāraṇī . The places they are reborn to will all be pure; right down until [such time as] they arrive at the bodhi seat (* bodhimaṇḍa ), which is supreme among all locations—all because they praised the merits of this dhāraṇī . In this way, this spell is like a “sun store” maṇi jewel—pure and without blemish, pure like empty space; its blazing flame shining forth to penetrate to all quarters [of the cosmos]—for beings who keep this dhāraṇī it is also like this.Translation after 2: 120–123, for §14–16, with modifications.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

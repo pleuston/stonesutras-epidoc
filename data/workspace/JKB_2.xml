@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JKB_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">兗州金口壩碑２號：兖州《文殊師利所說般若波羅蜜經》碑九十八字節文殘片</title>
+                <title xml:lang="en">JKB 2: Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JKB（摩崖原石）</repository>
+                        <idno type="inventory">JKB_2</idno>
+                        <idno type="EDEp">JKB_2</idno>
+                        <idno type="jinshi">sutra-000125</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JKB 2: Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="20"/>
+                                        <height quantity="19"/>
+                                    </dimensions>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="10" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="2" max="5"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-yanzhoustelae"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">166</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2013"/><citedRange unit="page">40–41</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 72</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2017"/><citedRange unit="page">118</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">13</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">184</citedRange></bibl>
+                        <bibl><ref target="#Lai_Hu2006b"/><citedRange unit="page">133–134</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">166</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2013"/><citedRange unit="page">40–41</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 72</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2017"/><citedRange unit="page">118</citedRange></bibl>
+                        <bibl><ref target="#JungLu2018"/><citedRange unit="page">1: 96</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="JKB_2_NEU.tif">JKB 2; photograph taken in 2000</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JKB_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><supplied reason="lost">文殊師利 白佛</supplied>言： “<persName>世 尊</persName>，何 
+<lb n="2"/><supplied reason="lost">故名般若波羅蜜？”</supplied><persName>佛</persName> 言：“<g>般</g>
+<lb n="3"/><supplied reason="lost">若波羅蜜無邊、無際、</supplied> 無<g>名</g>、 
+<lb n="4"/><supplied reason="lost">無相、非思量，无歸依，無洲</supplied>
+<lb n="5"/><supplied reason="lost">渚，無犯、無福、無晦、無明，如</supplied>
+<lb n="6"/><supplied reason="lost">法界無有分齊，亦無限數，</supplied>
+<lb n="7"/><supplied reason="lost">是名般若波羅蜜。亦名菩</supplied>
+<lb n="8"/><supplied reason="lost">薩摩訶薩行處。非行、非不</supplied>
+<lb n="9"/><supplied reason="lost">行處，悉入一乘，名非行處。</supplied>
+<lb n="10"/><supplied reason="lost">何以故？無念無作故。”</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Mañjuśrī addressed the Buddha, saying: “ World-Honored One , why is it named prajñāpāramitā ?” The Buddha said: “ Prajñāpāramitā is without boundary, without bourn; without name, without attributes; inconceivable, without refuge, without sandbank; without sin, without merit; without obscurity, without illumination. Like the Realm of the Law it is without demarcation and also limitless in number. This is named prajñāpāramitā . It is also named the Site of Bodhisattva-Mahāsattva Practice. Since it is neither a site of practice nor of non-practice—all [Sites of Bodhisattva-Mahāsattva Practice] belonging to the One Vehicle—it is named the Site of Non-Practice. Why is this? Because it is unthought and unconditioned.”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

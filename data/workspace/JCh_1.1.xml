@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JCh_1.1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">上都薦福寺臨壇 大戒德律師之碑</title>
+                <title xml:lang="en">Stele of the Preceptor, the Fully Ordained Vinaya Master De of Jianfu Monastery in the Upper Capital of the Tang</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">JCh_1.1</idno>
+                        <idno type="EDEp">JCh_1.1</idno>
+                        <idno type="jinshi">sutra-000119</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Stele of the Preceptor, the Fully Ordained Vinaya Master De of Jianfu Monastery in the Upper Capital of the Tang</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Jingyangxianzhi1911"/><citedRange unit="page">1: 172–174</citedRange></bibl>
+                        <bibl><ref target="#caolvning2007"/><citedRange unit="page">32–33</citedRange></bibl>
+                        <bibl><ref target="#TangShangduJianfusiLintanDajiedelvshi_bei2018"/><citedRange unit="page">23</citedRange></bibl>
+                        <bibl><ref target="#Ge_Zhang2022"/><citedRange unit="page">23</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Baokecongbian2012"/><citedRange unit="page">2: 465</citedRange></bibl>
+                        <bibl><ref target="#LeibianChanganzhi1990"/><citedRange unit="page">141; 312</citedRange></bibl>
+                        <bibl><ref target="#Jingyangxianzhi1911"/><citedRange unit="page">1: 171–172</citedRange></bibl>
+                        <bibl><ref target="#Kamata1991"/><citedRange unit="page">27–28</citedRange></bibl>
+                        <bibl><ref target="#Xiongfei1996"/><citedRange unit="page">59–62</citedRange></bibl>
+                        <bibl><ref target="#caolvning2007"/><citedRange unit="page">32–36</citedRange></bibl>
+                        <bibl><ref target="#Zhuansun2018"/><citedRange unit="page">3–4</citedRange></bibl>
+                        <bibl><ref target="#Ge_Zhang2022"/><citedRange unit="page">19; 21; 23</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="TKS_stele_south_Zhizhou-S_small.jpg">Front (south) side of the Taikun Monastery Stele of the Preceptor, the Fully Ordained Vinaya Master De of Jianfu Monastery in the Upper Capital of the Tang; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="Taikun-Si_stele_Vorderseite_Aufsatz.jpg">Title of the Stele of the Preceptor, the Fully Ordained Vinaya Master De of Jianfu Monastery in the Upper Capital of the Tang on the front (south) side of Taikun Monastery stele; photograph taken in 2018</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JCh_1.1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+唐上都薦福寺臨壇大戒德律師之碑
+<lb n="1"/>上都<g>薦</g>福寺<g>臨壇</g>大戒<g>徳</g>律<g>師</g>之<g rend="specialfont">𥓓</g>
+<lb n="2"/>■■■■■■■<g>朝議</g>郎、守禮部郎中、上柱<g>國韓</g>雲<g>𠨞</g>撰，
+<lb n="3"/>■■■■■■■<g rend="specialfont">𨤾</g>紫光<g>祿</g>大夫、守太子少<g>𠈃</g>致 仕、上柱<g>國</g>、昌<g>𪏵</g>郡開<g>國</g>公韓<g>擇</g><supplied reason="lost">木書</supplied>，
+<lb n="4"/>■■■■■■■<g>朝散</g>大夫、守都水使者，集賢<g>殿</g>學士、<g>翰</g>林待■<g>詔</g>史惟則<g>篆</g>額。
+<lb n="5"/>西域之<g>敎</g>，流<g>于</g>中<g>國</g>六百<g>秊</g>，有僧<g>智</g>舟，<g>服専𦀰</g>律，<g>不</g>卧衽席，弗<g>乘</g>馬牛。<g>年</g>算益高，精□□□，□ 
+<lb n="6"/><g>敎</g>立論，<g>爲</g>人之<g>師</g>。蒙者<g>發</g>焉，迷者反<g>焉</g>，<g>知</g>者楙焉，<g>朙</g>者晦<g>焉</g>。享<g>秊八</g>十有七，僧<g>臘</g>六十<supplied reason="lost">有三</supplied>。<supplied reason="lost">大</supplied>
+<lb n="7"/><g>曆</g>四<g>年</g>十二月示<g>疾</g>於長安，曰：“吾<g>夢</g>浴於大海，水府<g>族𩔖</g>，<g>曒</g>如在目。大海，水所積也。<g>隂</g>事□□ 
+<lb n="8"/><g>𩔖</g>畢覩，<g>隂𩔖</g>交也。 形者，道之<g>贅聚</g>也；浴者，滌<g>澣</g>垢污也。<g>𢍌将</g>息<g>隂</g>以滅形，<g>除</g>垢以<g>歸</g>淨。吾□□ 
+<lb n="9"/>乎？<g>涇陽</g>，吾父母之郷。先是，門人<g>爲余</g>兆宅<g>圡</g>壙，地形高<g>𠁊</g>，<g>不敢専美</g>，因<g>搆塔</g>立像。■■■■■ 
+<lb n="10"/>天子聞之，<g>錫</g>名曰‘<g>涇</g>川佛寺’。<g>𩕾歸于斯</g>，莞<g>葦</g>單車，<g>不</g>在<g>𧃡飾</g>，勿<g>擇</g>時日。” 學流法徒，敬奉指約。囗
+<lb n="11"/>是，天宮聖賢，<g>𠔱</g><g>香</g>名<g>花</g>，<g>迭</g>至<g>牗</g>戶。<g>𢍌</g>月二十九日而終，謚曰“大戒<g>徳</g>律<g>師</g>”,<g>賻</g>以縑布，<g>喪儀</g>禮物，
+<lb n="12"/><g>𢘻</g>以公給。門生弟子，千里<g>赴喪</g>；都人士女，<g>㑹</g>葬川流。五雲<g>翔</g>空，<g>羣鸖舞</g>譟。所謂<g>秊</g>徂<g>性𢛢</g>，形<g>蛻</g>
+<lb n="13"/><g>道傳</g>也。比<g>𠀌𡰱</g>德<g>超</g>，佩荷訓<g>義</g>，詳<g>具</g>業行。<g>𩕾刊石銘</g>德，<g>𢍌辭</g>曰：■■■■■■■■■■■■ 
+<lb n="14"/><g rend="specialfont">𧡪𧡪</g>碩僧，<g>秉</g>醇<g>含輝</g>。正己全德，<g>爲</g>人宗<g>師</g>。 於惟碩僧，<g>知</g>道之元。 變化<g>往還</g>，孰由<g>𢍌</g>門。蒸蒸道<g>眾</g>， 
+<lb n="15"/><g>隨𨤥</g>有<g>獲</g>。<g>渉</g>川<g>無梁</g>，<g>𢍌</g>道中息。秦山<g>峨峨</g>，<g>涇</g>流活活。吾<g>師</g>則亡，遺<g>徳昭𤉩</g>。<g>斵石</g>紀<g>銘</g>，用貽<g>後</g>學。 
+<lb n="16"/>■■■■■■■■大<g>曆</g>六<g>秊歲</g>在<g>𨐌𠅆</g>七月乙酉<g>朔</g>十五日己<g>𠅆䢖</g>。■■<g>刊</g>者<g>强勗</g>。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Stele of the Preceptor, the Fully Ordained Vinaya Master De We take lintan 臨壇 here as an abbreviation for lintan shi 臨壇師, a denomination for a monk acting as a witnesses at an ordination ceremony ( upasaṃpadā ) to guarantee its legality. In total, seven of these preceptor witnesses assist the three main preceptors who actively conduct the ceremony, and thus complete the required number of ten fully ordained members of the saṃgha . The term dajie 大戒 refers to the full set of monastic precepts that bhikṣu s 比丘 and bhikṣuṇī s 比丘尼 take during ordination. Note that “De” 德 [“virtue”] needs here to be read as a personal name of the vinaya Master (lüshi 律師) for whom this stele was erected. Further down, the stele text reports that the deceased “was conferred the posthumous title of ‘Fully Ordained Vinaya Master De’,” (謚曰“大戒德律師”). Therefore, we should not confuse Zhizhou’s posthumous name with the title of lintan dade 臨壇大德 that Chen Jinhua translates as “Bhadanta-preceptor”; see 221. of Jianfu Monastery in the Upper Capital of the Tang Composed by the Gentleman for Court Discussion, Acting Secretary of the Ministry of Rites, and Supreme Pillar of State, Han Yunqing. Calligraphy by the Grand Master for Splendid Happiness with Golden Seal and Purple Ribbon, Acting Junior Guardian of the Heir Apparent in Retirement, Supreme Pillar of State, and Dynasty-Founding Duke from Changli, Han Ze[mu]. The stele head [was written] in Seal Script by the Grand Master for Closing Court, Acting Commissioner of Waterways, Academician of the Hall of Gathering Worthies, and Hanlin Academician Awaiting Orders, Shi Weize. Six hundred years after the teaching from the Western Regions was disseminated to China, there was the monk Zhizhou. He dedicated himself exclusively to the Vinaya and the sutras (* sūtravinaya ), and neither reclined on a mat, nor rode a horse or an ox. When he got older, he applied himself energetically to […]. He […] the teaching, and composed his own treatises, and he served as a teacher for [many] people. The ignorant were aroused by him, the deluded were brought back by him, the knowledgeable were made to flourish by him, and the brilliant were outshone by him. His life span encompassed eighty-seven years, and he attained an ‘ordination age’ of sixty-[three].This calculation is based on the information gained from The Preceptor’s Admonitions to Posterity carved on the west side of the stele. In the twelfth lunar month of the fourth year of the [da]li era [January 770], he developed symptoms of a sickness in Chang’an, saying: “I dreamed that I was bathing in the great ocean.It may not be surprising that Zhizhou chose the metaphor of the great ocean to describe his impending death, as his name literally means “Wisdom Boat.” All the species of water denizens were as clear as if they were right before my eyes. The great ocean is produced by the accumulation of water. Things made up of aggregates Yin 陰 here refers to the five skandhas (wu yin 五陰 or wu yun 五藴). Each living being is an accumulation of these five compositional elements. The first skandha is form or matter (se 色), followed by sensation (shou 受), perception (xiang 想), intention (xing 行), and consciousness (shi 識). are all seen by [beings?] of the […] class, [so that] aggregate meets aggregate.The meaning of this sentence is far from clear. Master De’s dream or vision of the ocean may be understood as an allegory for our world [i.e., the ocean] in general, which is nothing but a constant interplay between or encounter of (jiao 交) entities that are all made up of the five aggregates, perceiving one another in a world in which there is in reality no demarcation line between “perceiver/subject” and “the perceived/object.” This body [of mine] is an accumulation of the Way (?); and bathing [as in the ocean of the dream] cleans away its filth. [Now] the aggregates are about to come to rest so that [my] body is extinguished, and defilements will be eliminated, so that [I] return to purity. How could I […]?These remarks of the fatally ill Master De, quoted in direct speech, are an example for a typical deathbed statement of a Buddhist monk. The master relates his recent dream to his approaching death, and he finds solace in the thought that death will be like bathing in the ocean, which will purify him of the defilements necessarily associated with carrying a body. At the same time, his deathbed words are a final occasion for teaching the peers who wait upon him. As a well-reputed Vinaya Master, he is an authority for bathing and the rituals associated with cleansing the body, which throws some light on the ocean metaphor in his dream. Jingyang [County] is the hometown of my parents. Formerly, my disciples selected by divination the site of my grave, a place so lofty and pleasant that I did not dare to take sole possession of its beauty. Therefore, I had a pagoda built and a statue erected. When the emperor [Daizong, r. 762–779] heard about this, he bestowed the name ‘Jing River Buddha Monastery.’ It is my wish to return there, on a straw mat in a simple carriage, without any embellishments, and without choosing [by prognostication a special] hour or day.” The Dharma disciples of his lineage respectfully accepted his frugal intent. Thereupon, sages and worthies from the celestial palaces arrived one after another on the doorstep [of the monastery] with rare incense and celebrated flowers. When [Zhizhou] had passed away on the twenty-ninth day of that same [twelfth] lunar month [January 30, 770], he was conferred the posthumous title of “Fully Ordained Vinaya Master De,” and he was bestowed with silken cloth. The rites and requisites for the funeral were all donated by the court. Disciples of his lineage came a thousand miles for the funeral; a constant stream of men and women from the capital gathered for his burial. Five[-colored] clouds soared in the sky: a flock of cranes danced and sang. The saying ‘the years pass by, but the inner essence lingers on,’ means that body is sloughed off are cast off, but the Way is transmitted. Bhikṣuṇī Dechao assumed responsibility for [realizing] the intent [Zhi­zhou’s] admonitions and provided the details of his account of conduct. She made a vow to carve the stone to inscribe his virtues. His eulogy reads: Behold (?) this great monk, who maintained purity and embodied luminosity! Rectifying himself and perfecting his virtues, he became a respected teacher of [many] people. Solely from this excellent monk could the origin of the Way be known. As transient phenomena come and go, who passes through that gate? The flourishing followers of the Way have attainments commensurate with their capacity. One who crosses a river without a bridge will reach a dead end halfway. Lofty, so lofty is Mount Qin! Lively, so lively is River Jing! Although my master has died, the legacy of his virtue shines brightly. [Therefore, I] engraved the stone and recorded the inscription, in order to bequeath [this] to later students. Erected on the fifteenth day, a jihai day, of the seventh month, which started on an yiyou day, in the sixth year, a xinhai year, of the dali era [August 29, 771]. Carver: Qiang Xu.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,29 @@
+{
+  "volume": "culaishan",
+  "title": { "en": "Mount Culai — Buddhist Stone Sutras", "zh": "徂徠山佛教石經" },
+  "tocStart": 1,
+  "lang": "bilingual",
+  "nodes": [
+    { "type": "front-matter-article", "id": "Preface_LL", "nameEn": "Preface", "nameZh": "前言" },
+    { "type": "category", "nameEn": "Sites", "nameZh": "刻經址", "separated": true, "children": [
+      { "type": "chapter", "site": "place-culaishan", "nameEn": "Mount Culai", "nameZh": "徂徠山", "children": [
+        { "type": "front-matter-article", "id": "Site_CLS", "nameEn": "Mount Culai — Introduction", "nameZh": "徂徠山導論" },
+        { "type": "inscription", "id": "CLS_1", "nameZh": "徂徠山1號" },
+        { "type": "inscription", "id": "CLS_2", "nameZh": "徂徠山2號" },
+        { "type": "inscription", "id": "CLS_3", "nameZh": "徂徠山3號" },
+        { "type": "inscription", "id": "CLS_4", "nameZh": "徂徠山4號" },
+        { "type": "inscription", "id": "CLS_5", "nameZh": "徂徠山5號" },
+        { "type": "inscription", "id": "CLS_6", "nameZh": "徂徠山6號" },
+        { "type": "inscription", "id": "CLS_7", "nameZh": "徂徠山7號" },
+        { "type": "inscription", "id": "CLS_8", "nameZh": "徂徠山8號" },
+        { "type": "group", "id": "CLS_9", "nameZh": "徂徠山9號（三則）", "children": [
+          { "type": "inscription", "id": "CLS_9.1", "nameZh": "徂徠山9.1號" },
+          { "type": "inscription", "id": "CLS_9.2", "nameZh": "徂徠山9.2號" },
+          { "type": "inscription", "id": "CLS_9.3", "nameZh": "徂徠山9.3號" }
+        ] },
+        { "type": "inscription", "id": "CLS_10", "nameZh": "徂徠山10號" }
+      ] }
+    ] },
+    { "type": "bibliography", "nameEn": "Bibliography", "nameZh": "參考文獻" }
+  ]
+}

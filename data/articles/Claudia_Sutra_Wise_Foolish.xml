@@ -1,0 +1,531 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+    <seriesStmt>
+        <!-- Titel und Kürzel des Bandes in @n -->
+        <title n="sichuan_volume2" xml:lang="en">Sichuan Volume 2</title>
+        <title n="sichuan_volume2" xml:lang="zh">四川省第二卷</title>
+        <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+        <biblScope unit="chapter" n="6"/>
+    </seriesStmt>
+    <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date/>
+                <respStmt>
+                    <name/>
+                </respStmt>
+                <item/>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Claudia_Sutra_Wise_Foolish">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">《佛說出家功德經》</head>
+                <head type="author">蔡穗玲  溫狄婭</head>
+                <p>安岳縣臥佛院<hi rend="bold">33</hi>號窟所刻《佛說出家功德經》是經過修改並略加擴充的經文集《賢愚經》<!--（<hi rend="italic">
+                        <foreign xml:lang="sa">*Damamūka nidāna-sūtra</foreign>
+                    </hi>）-->“出家功德尸利苾提品”第一部分。<note>《賢愚經》T#202, 4: 349a2－445a6。“出家功德尸利苾提品”，見T#202, 4: 376b2－380a11。</note>
+                    著名的經錄家智昇（約669－740）在《開元釋教錄略出》註明了此兩部經的關係。他認為《賢愚經》是一部獨立的經典，
+                    而稱《佛說出家功德經》為“別生”，<note>中土經錄家以此術語定義由大部佛經選輯而成的小部佛經。</note>因而沒有收錄在《開元大藏經》。
+                    <note>智昇寫道：“《出家功德經》一卷：佛在迦蘭陀竹園者，抄《賢愚經》‘出家功德品’。右……一十五部二十四卷，既從眾流出，即是別生，准眾經錄。
+                        別生之經不須抄寫，故入藏錄除之不載。” T#2155, 55: 747b20－24。</note>
+                    由於智昇無可置疑的權威之論，後世所有的藏經均收錄了含“尸利苾提品”的《賢愚經》，而<hi rend="bold">33</hi>號窟《佛說出家功德經》
+                    則未收入藏經。《高麗藏》再雕本是唯一的例外，精明而博學超群的經錄家守其（活動於13世紀中葉）編纂的這部著名藏經，視《佛說出家功德經》為一部獨立的佛經。<note>《高麗藏》再雕本
+                        <ref type="biblio" target="TripitakaKoreana">38: 61a－c</ref>，經名為《佛說出家功德因緣經》。《中華大藏經》所收此經即《高麗藏》再雕本（ZH#874, 36: 188a－189a）。</note>《高麗藏》再雕本刻於1236至1251年，共81258塊木刻經板，今存韓國海印寺。
+                </p>
+                <p>“尸利苾提品”以佛陀宣講出家功德為開篇，並敘述一家之長尸利苾提不顧百歲高齡毅然決定出家的故事。由此衍生的《佛說出家功德經》變異頗為顯著；
+                    《佛說出家功德經》篇幅較短，更簡潔有力，且有不同的版本。下文將就此討論。<note>《高麗藏》再雕本（<ref type="biblio" target="TripitakaKoreana">38: 169－171</ref>），以及其他雕本《大藏經》皆收入一篇看似不同的經本，其標題同為《佛說出家功德經》（T#707, 16: 813c7－815a27）。這兩部同名佛經之間的關係，待考。<!--它的出處即使在最早的經錄文獻中也存爭議。費長房（活動於562－597年）在他597年完成的《歷代三寶紀》（T#2034, 49: 22c25－127c18）中記錄，該經由吳代（222－280）支謙（活動於223－253年）所譯，見《歷代三寶紀》T#2034, 49: 58b22。智昇在其《開元釋教錄略出》中則否認此說（T#2154, 55: 663a12－14）。-->
+                    </note>
+                </p>
+                <div>
+                    <head>《賢愚經》</head>
+                    <p>《賢愚經》乃彙輯編纂成書，
+                        僧祐（445－518）編撰於505年至515年的目錄學著作《出三藏記集》<note>《出三藏記集》T#2145, 55: 1a2－114a23。</note>詳述此經流變，這一點早已為人所知。
+                        據僧祐記載，曇學、<note>生卒年不詳。費長房（活動於562－597年）的《歷代三寶紀》和智昇的《開元釋教錄》稱這位和尚為曇覺，又名慧覺（T#2034, 49: 85a13－14和T#2154, 55: 539b25）。其推斷的梵文名，見梅維恆<ref type="biblio" target="Mair2012">第155頁，註44</ref>。</note>威德<note>生卒年不詳。</note>等中土僧人參加了在中亞于闐國大寺舉辦的佛教盛會，他們聽講時做了筆記並將其譯成漢文。
+                        歸國途中，他們在高昌（今吐魯番）逗留，並於445年<note>《出三藏記集》T#2145, 55: 67c22－23。</note>在那裡將各人的筆記和譯文彙輯為一。當他們最終抵達涼州（今甘肅武威）時，當地大和尚慧朗<note>生卒年不詳。</note>將這部集子定名為《賢愚經》。<note>《出三藏記集》T#2145, 55: 12c15－18和67c9－68a1，英譯本及註釋見梅維恆 <ref type="biblio" target="Mair1993">第3－4</ref>頁和<ref type="biblio" target="Mair2012">第151－155</ref>頁。高楠順次郎<ref type="biblio" target="Takakusu1901">第458－459頁</ref>也翻譯了智昇《開元釋教錄略出》引用的經文（T#2154, 55: 539c3－7）。</note>
+                    </p><!--<p>雖然佛經編纂的時間無可爭議，但關於其編輯地點卻說法不一。僧祐記載此經最初彙輯的時間是445年，在南朝劉宋（420－479）境內。<note>《出三藏記集》 T#2145, 55: 67c22－23。</note> 但智昇不認可這一說法。他記錄了相同的彙輯年代，卻認為該經完成於高昌。<note> 《開元釋教錄》T#2154, 55: 522a19－20和539c1－3。</note>智昇的根據可能是每卷卷端下題“元魏涼州沙門慧覺等在高昌郡譯”。</p>-->
+                    <p>《賢愚經》由“品”而不是“經”組成，不過，每一品都以佛經的慣用語“如是我聞”開篇，<note>妻木直良在1911年已經指出，敦煌寫本和藏文本《賢愚經》品端未以“如是我聞”四字開篇，妻木認為這些本子較之後來的刻本保存了更多舊本的面貌。轉引三宅徹誠<ref type="biblio" target="Miyake2011">第37頁和第43頁，註 4</ref>。</note>表明阿難是在回憶佛說法的內容。《賢愚經》編者通過這個慣用語，掩飾其彙編性質，並同時加強連貫性，                      
+                        成為一部佛經選集，這種做法與《灌頂經》的編纂者如出一輒。
+                        <note>關於《灌頂經》，見本卷第<ptr type="infra" target="RRO_CS_Anfang_zh RRO_CS_Ende_zh"/>頁。</note>
+                        鑒於流傳路線，文集中的各則故事在中國很有可能曾經單獨流傳。如費長房597年在《歷代三寶紀》中記載：《賢愚經》“今有五經離出別行”。
+                            <note xml:id="lidaisanbaoji_wujinglichubiexing_zh">《歷代三寶紀》T#2034, 49: 115c14。</note>
+                    </p>
+                    <p>經中各品的語言各異，以及同一外國名稱卻使用不同的文字記錄或不同的譯名，這顯然表明經文中的故事出處不一。
+                        正如梅維恆（<foreign xml:lang="en">Victor Mair</foreign>）所說，這些印度故事很可能是以帶有于闐特色的犍馱羅普拉克利特語（<foreign xml:lang="en">Prakrit</foreign>，一種中古時期的印度雅利安俗語）流傳，<note>梅維恆<ref type="biblio" target="Mair1993">第9－12頁</ref>和<ref type="biblio" target="Mair2012">第162－168頁</ref>。</note>
+                        但他未能證明是否存有于闐文本。他得出結論說，5世紀時佛教文獻仍以印度語言（梵文、巴利文及普拉克利特語）傳播，口頭講經則採用中亞當地語言。
+                        <note>梅維恆<ref type="biblio" target="Mair1993">第18頁</ref>和 <ref type="biblio" target="Mair2012">第177－178頁</ref>。</note>
+                    </p>
+                    <p>佛教典籍傳播和翻譯的複雜性進一步反映在《賢愚經》的藏文本中，這個本子是由居住於敦煌的法成（<foreign xml:lang="en">'Gos Chos-grub</foreign>，活動於833－859年）自漢文本譯就。<note>這位精通雙語的僧人也以漢語著有《六門陀羅尼經論》。《六門陀羅尼經》亦刻鑿於<hi rend="bold">33</hi>號窟，見本卷第<ptr type="infra" target="SSG_zh"/>頁。</note>
+                        藏文本與漢文本雖然十分接近，但故事的數量和順序有所不同，這說明法成可能參考了多個漢文本，
+                        甚至參考過那些他在世時可見的于闐語、粟特語、回鶻語和吐火羅語等中亞語言版本的相關故事集。
+                        <note>梅維恆<ref type="biblio" target="Mair1993">第15－16頁</ref>和<ref type="biblio" target="Mair2012">第172－174頁</ref>。</note>
+                        此外，在藏文本的基礎上，1269年之後出現了一個蒙古文本，題為“譬喻之海”（<foreign xml:lang="en">Üliger-ün dalai</foreign>）
+                        <!--它實際上比藏文本多出一品-->。<note>高楠順次郎<ref type="biblio" target="Takakusu1901">第459</ref>頁注意到蒙古文本的第二品有一處誤讀，這應當是中文底本的問題。因而，蒙古文譯本所依據的底本或許不止藏文本。</note>
+                    </p>
+                    <p>《賢愚經》是印度佛教文學中的“阿波陀那”（<foreign xml:lang="sa">avadāna</foreign>）文體的一個典型範例。此文體以佛陀著名弟子的前世事蹟闡釋業的運轉，中國佛教徒稱之為“譬喻”。
+                        這一類型的佛教文本早就引起了一些西方學者和讀者的興趣，他们試圖通過它們找到進入異域宗教的直接途徑。
+                        早在1843年，荷裔俄羅斯學者修彌篤（<foreign xml:lang="en">Isaak Jakob Schmidt</foreign>，1779－1847）將藏文本譯為德語。<note>
+                            <ref type="biblio" target="Schmidt1843">尤其第107－109</ref>頁.</note>其他的早期學者則因其以多種語言的形式傳播而為之著迷。
+                        1901年，後來成為《大正藏》的兩位主要編者之一、備受尊敬的佛學家高楠順次郎（1866－1945）比較了這部經的不同版本，列出了不同語種的品數：漢文本六十九品、高麗本六十二品、藏文本五十一品和蒙古文本五十二品。<note>高楠順次郎 <ref type="biblio" target="Takakusu1901">第447－452</ref>頁。</note>
+                        1981年，史丹利·弗瑞（<foreign xml:lang="en">Stanley Frye</foreign>）把蒙古文本譯成英文。<note>
+                            <ref type="biblio" target="Frye1981">尤其第69－71</ref>頁。</note>
+                        他的譯本揭示，蒙古文本和漢文本之間存在頗多差異，而修彌篤的譯本（該譯本固然準確，但採用的是古德語）則顯示藏文本更接近漢語原本。
+                        迄今為止，這部佛經的漢文本尚未譯成西方語言。因此，本卷提供的
+                        <hi rend="bold">33</hi>號窟刊刻佛經的英譯本不失為新的嘗試。<note>見本卷第<ptr type="infra" target="SWF SWFend"/>頁。</note>
+                    </p>
+                </div>
+                <div>
+                    <head>尸利苾提品</head>
+                    <p>“出家功德尸利苾提品”乃《賢愚經》卷四第二十二品，
+                        對應藏文本第十五品、蒙古文本第十六品。該品敘述佛陀宣講出家可積無邊功德。較之慷慨施捨財物、高築寶塔、拯救並保護生靈，如避免犯罪者受挑眼之罰，這一切都比不上讓子女或僕從加入僧團或自己出家的功德。
+                        原因在於佛陀讓他的聽眾確信，塔會灰飛煙滅，肉身只能持續此生，出家的功德福祉則是無限的；此經可以消彌出生和死亡的痛苦，並最終引導至涅槃。</p><!--p>在<hi rend="bold">33</hi>號窟的<foreign xml:lang="en">f</foreign>壁刻有《賢愚經》（T#202,4: 376b4－c13）第四卷第22品“出家功德尸利苾提品”的起首部分。
+                        <note>相應於《賢愚經》藏文本的第15品和蒙古文本的第16品。</note>
+                        關於尸利苾提和他因出家而修積功德的故事是印度文學中以寓言講道的“譬喻”（<foreign xml:lang="sa">avadāna</foreign>）文體的一個典型例子。
+                        《大正大藏經》所錄高麗藏版的《賢愚經》中，這類宣揚因緣果報的佛教故事共有62個，被編撰為三十卷。<note>
+                            <ref type="biblio" target="Takakusu1901">447－452</ref>頁給出了一張比較該經不同版本所含章節的表格，
+                                中國的版本含69品，高麗藏62品，藏文51品，蒙古文52品。</note>
+                    </p-->
+                    <p>受佛陀佈道的感召，一家之長尸利苾提發心要出家為僧。但佛陀的弟子們擔心已逾百歲的他身心過於虛弱，難以在佛道修行中精進，不願意為他剃度。在佛陀干預之下，目犍連才收他為徒。
+                        隨後，目犍連運用他飛翔的神通，帶尸利苾提作了一次奇異的旅行，將他領到陰森可怖之處，苦難的靈魂正在那裡為前生的罪孽遭受業報。尸利苾提甚至親眼目睹了自己前生的故事，
+                        這個經歷激發他潛心修行，最終達到阿羅漢果位，令早先拒絕度他出家的僧侶們羞愧不已。</p>
+                </div>
+                <div>
+                    <head>刊刻於<hi rend="bold">33</hi>號窟的佛經</head>
+                    <p>接續於<hi rend="bold">33</hi>號窟<foreign xml:lang="en">e</foreign>壁《佛臨般涅槃略說遺教經》之後，《佛說出家功德經》六行刻在<foreign xml:lang="en">f</foreign>壁右邊。雖然出自《賢愚經》“出家功德尸利苾提品”，這裡的經文與該品內容大不相同。
+                        雖然<foreign xml:lang="en">f</foreign>壁還剩下足夠的空間，但刻文根本未提尸利苾提的名字，並略而不提這位老僧歷險的內容，
+                        取而代之的是《金剛般若波羅蜜經》（<hi rend="italic">
+                            <foreign xml:lang="sa">Vajra-cchedikā-prajñāpāramitā-sūtra</foreign>
+                        </hi>）。</p>
+                    <p>上文提到，《賢愚經》各品，包括“出家功德尸利苾提品”，都以“如是我聞”開篇，因此每一品都像是一部佛經。臥佛院<!--的經文較之“出家功德尸利苾提品”更有力地說明了這一點。-->
+                        刻經的第一行稱“佛說出家功德經”。接著以描述說法的場景為開頭，以強調此文作為佛經的獨立地位：“尒時世尊在王舍城迦蘭陁竹林園中，
+                        天龍八部大衆圍遶。”同樣，一個例行的佛經結尾也附加於此：“一切大眾，聞佛所說，皆發道意，歡喜奉行，作礼而去。”
+                        其後很可能如通常那樣，重複一遍經名。<note>見本卷下文隸定錄文中的註<ptr type="footnote" target="chujiagongdejing_Titel_Ende"/>。</note>
+                    </p>
+                    <p>《佛說出家功德經》與“出家功德尸利苾提品”在其他方面也有所不同：將要失去雙目的人數，由百改為千；而對那些阻止別人捨棄在家生活的人在地獄中的可怕命運也作了更詳細地描述。其中一句經文出自《辯意長者子經》；
+                        <note>《辯意長者子經》T#544, 14: 838a9－10。見本卷註<ptr type="footnote" target="chujiagongdejing_bianyizhangzhezijing"/>。</note>
+                        另兩句經文，如三宅徹誠指出，<note>三宅徹誠<ref type="biblio" target="Miyake2011">第38－42頁</ref>。</note>引自鳩摩羅什（344－413）譯於406年的《妙法蓮華經》。
+                        <note>《妙法蓮華經》T#262, 9: 15b23和62a20。見本卷註<ptr type="footnote" target="chujiagongdejing_miaofalianhuajing_1"/>和<ptr type="footnote" target="chujiagongdejing_miaofalianhuajing_2"/>。</note>
+                    </p>
+                    <p>三宅徹誠還舉出現存的六本《佛說出家功德經》。以下按年代順序臚列：</p>
+                    <list>
+                        <item>房山0026號，紀年631年<note>略稱房山<foreign xml:lang="en">A</foreign>本。拓片見《房山石經》<ref target="FS_SJ2000" type="biblio">第1冊: 第229b頁</ref>。隸定錄文見本卷第<ptr type="infra" target="cjgdj_FS_A_Anfang"/>頁。</note>
+                        </item>
+                        <item>房山0052號，紀年694年<note>略稱房山<foreign xml:lang="en">B</foreign>本。拓片見《房山石經》<ref target="FS_SJ2000" type="biblio">第2冊: 第408b頁</ref>。隸定錄文見本卷第<ptr type="infra" target="cjgdj_FS_B_Anfang"/>頁。</note>
+                        </item>
+                        <item>敦煌寫本北八七一六號背面，9或10世紀<note>《敦煌寶藏》<ref type="biblio" target="Dunhuangbaozang1981_1986">第111冊: 第270b－271a頁</ref>。隸定錄文見本卷第<ptr type="infra" target="cjgdj_DH_Anfang"/>頁。</note>
+                        </item>
+                        <item>七寺（<foreign xml:lang="en">Nanatsu-dera</foreign>）寫本，12世紀下半葉<note>三宅徹誠<ref type="biblio" target="Miyake2011">第38a頁和第43a頁</ref>，註10。</note>
+                        </item>
+                        <item>《高麗藏》再雕本，1236－1251<note>《高麗藏》再雕本
+                            <ref type="biblio" target="TripitakaKoreana">38: 61a－c</ref>。</note>
+                        </item>
+                        <item>石山寺（<foreign xml:lang="en">Ishiyama-dera</foreign>）寫本，年代不詳
+                            <note>三宅徹誠<ref type="biblio" target="Miyake2011">第38a頁和第43a頁</ref>，註11。三宅徹誠稱，他本人沒有見到該寫本，因此，他並不確定該寫本是否為本文所討論的《佛說出家功德經》。</note>
+                        </item>
+                    </list>
+                    <p>如今，臥佛院<hi rend="bold">33</hi>號窟內所刻佛經也可以歸入此列。臥佛院的版本最接近房山631年的刻經，而房山刻經對於校訂33號窟刻經脫文極有助益。18世紀的金石學家段松苓（1745－1800）記錄了一通可能刻有該經的石碑。
+                        <note>段松苓在他1796年完成的《山左碑目》記錄了一通“北齊《佛說出家功德經》碑”，據載該碑出自山東省嘉祥縣洪福院。見<ref type="biblio" target="SKSLXB">第2輯, 第20卷: 14851b</ref>。但原碑與拓片均不存。不過，通過碑文字數，我們認為，段松苓所錄為本文討論的佛經的另一版本。他描述碑文刻字21行，行40字，即約840字。因此，它不太可能是具有相同經名但內容不同的佛經（《大正藏》T#707），因為此經含有2145字。段松苓記錄的佛經比臥佛院678字的刻經多了162字。不過，它接近於目前《高麗藏》再雕本836字的佛經版本。
+                    </note>
+                    </p>
+                    <p>通過比較《佛說出家功德經》和《賢愚經》“出家功德尸利苾提品”的細節，三宅徹誠得出結論，《佛說出家功德經》為6世紀末或7世紀初在“出家功德尸利苾提品”的基礎上新編而成。
+                        <note>三宅徹誠<ref type="biblio" target="Miyake2011">第38頁</ref>。</note>他認為，北周武帝滅佛之後，創造一個重修的、看似獨立的佛經，其原因之一可能是為了鼓勵元氣大傷的佛教團體重振。</p>
+                    <p>我們甚至可以更加確切地推斷《出家功德經》的成書年代。如上所述，597年費長房記載，從《賢愚經》衍生出五部獨立流傳的佛經，但他未指出這五部經的經名。
+                        <note>見上文註<ptr type="footnote" target="lidaisanbaoji_wujinglichubiexing_zh"/>。
+                        </note>
+                        而在別處，他兩次提到《佛說出家功德經》經名，儘管他沒有提及該經的內容，
+                        <note>《歷代三寶紀》T#2034, 49: 58b22和111b9。</note>但智昇在《開元釋教錄略出》指出，費長房提到的《佛說出家功德經》，其中一部指的是從《賢愚經》節輯而成的佛經。
+                        <note>“《出家功德經》一卷，右一經，出《賢愚經》‘出家功德品’初。《長房錄》云‘吳代優婆塞支謙譯者’，謬也。” T#2154, 55: 663a12－14。</note>
+                        由此推論，《佛說出家功德經》很可能在597年費長房著《歷代三寶紀》之前就已經以單行本傳世。另外，假如段松苓有關上述“北齊《佛說出家功德經》碑”的斷代無誤，則此經在北齊時已經獨立流傳。</p>
+                    <p>研習並遵守戒律的律宗作者經常引用這部佛經。這一教派的創立者道宣（596－667）開此先河。他於626年至630年編纂的《四分律刪繁補闕行事鈔》是東亞律宗傳統的經典。
+                        在這部作品中，道宣引用《出家功德經》論說幫助人們捨棄在家的身份所帶來的好處以及不這樣做會帶來的災難。
+                        <note>助人出家的功德，見《四分律刪繁補闕行事鈔》T#1804, 40: 148c18－22。妨礙一個人出家所帶來的惡報，見同書T#1804, 40: 148c28－149a2。</note>
+                        道宣也通過訂立一條規則對此經加以闡釋，即要求奴婢在受剃度前須證明他們已獲自由身：“律中不明放者，但言自來投法度之是非。”
+                        <note>《四分律刪繁補闕行事鈔》T#1804, 40: 28a18－19。</note>
+                    </p>
+                    <p>關於這一點，道宣從者眾多。道宣最重要的合作者道世（？－683）的主要作品中都提到了《出家功德經》，例如《法苑珠林》、
+                        <note>《法苑珠林》T#2122, 53: 447c29－448a4；448a7－10。</note>《諸經要集》<note>《諸經要集》T#2123, 54: 29a7－27。</note>
+                        和《毗尼討要》。<note>《毗尼討要》R 70: 360b13－361a2。</note>另一位追隨者大覺<note>生卒年不詳。</note>在712年編寫了卷帙龐大的《四分律行事鈔批》，
+                        <note>《四分律行事鈔批》R 67: 217a－1030b；68: 1a－105b。</note>其中寫道：“明知主放者，彼此俱得度也。”
+                        <note>《四分律行事鈔批》R 67: 478b1－2。</note>這一傳統歷經宋代僧人學者允堪（？－1061）、<note>《四分律隨機羯磨疏正源記》R 64: 364a8－12。</note>
+                        明代論疏家性祗（1569－1636）<note>《毗尼日用錄》R 106: 124b16－18。</note>和清代律宗大師書玉（1645－1681），
+                        <note>《沙彌律儀要略述義》R 106: 358 a4－6。</note>賡續至今。<note>例如釋妙蓮（1922－2008）《靈巖甘露》<ref type="biblio" target="shimiaolian2014">第168頁</ref>。</note>
+                    </p><!--p>經文第一行聲明引自《佛說出家功德經》，該經名未收錄于大正藏本的《賢愚經》。
+                        <note>大正藏中收錄有同名佛經，經號為T#707, 16: 813c－815a。但内容與此全不相關。</note>
+                        實際上，《賢愚經》由“品”而不是獨立的“經”組成。中國的編者借此掩飾了該經的匯集特徵，同時加強了它的連貫性。
+                        不過，每一品都以佛經的慣用開篇形式“如是我聞”開頭，表明阿難是在回憶佛説法的内容。
+                        不難想象，刊刻佛經的僧人根據自己的理解，虔誠地在經名前加上了“佛說經”三個字，或者他們所用的原始文本上就是這樣寫的。
+                        而且，標題中刪去了尸利苾提的名字，因為他要到第22品的后半部分才出現，而這部分内容並未刊刻。</p-->
+                    <p>
+                        <anchor xml:id="cw99zh"/>這段關於出家人殊勝功德的經文與該窟修功德的核心主題相呼應。對面的<foreign xml:lang="en">d</foreign>壁刻有《灌頂經》中的兩品，
+                        論述亡者往生淨土，以及為確保往生而修功德的方法。<foreign xml:lang="en">e</foreign>壁的
+                        《六門陀羅尼經》提供了修行的另一個法門，但這裡則是針對生者，尤其勸誡“清信善男子、善女人”，即在家信眾誦讀陀羅尼。
+                        <foreign xml:lang="en">f</foreign>壁的《佛說出家功德經》提醒虔誠的參拜者，踐行佛教教義最為殊勝的途徑是出家為僧，追隨佛陀。
+                        這樣，他就可以像旁邊所刻《金剛經》中的須菩提一樣，與佛陀本人對話，得到入室指導。</p>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">
+                    The <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi>
+                </head>
+                <head type="author">Tsai Suey-Ling and Claudia Wenzel</head>
+                <p>
+                    <anchor xml:id="chujiagongde1"/>The <title>
+                        <hi rend="italic">Sutra Spoken by the Buddha on the Merit and Virtue in Renouncing the Householder’s Life</hi>
+                    </title> (<hi rend="italic">Fo shuo chujia gongde jing </hi>
+                    <foreign xml:lang="zh">佛說出家功德經</foreign>), as it is engraved in cave <hi rend="bold">33</hi> of the Grove of the Reclining Buddha (Wofoyuan <foreign xml:lang="zh">臥佛院</foreign>)
+                    is here referred to as <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi>.
+                    It is a revised and slightly enlarged version of the first part of the “Chapter on <foreign xml:lang="sa">Sirī-vaddhi’s</foreign> Merit and Virtue in Renouncing the Householder’s Life”
+                    (<hi rend="italic">Chujia gong­de shilibiti pin</hi>
+                    <foreign xml:lang="zh">出家功德尸利苾提品</foreign>) in the anthology <hi rend="italic">Sutra
+                        of the Wise and the Foolish</hi> (<hi rend="italic">Xian­yu jing </hi>
+                    <foreign xml:lang="zh">賢愚經</foreign>).<note>T#202, 4: 349a2–445a6. For the “Chapter on <foreign xml:lang="sa">Sirī-vaddhi’s</foreign> Merit and Virtue in Renouncing the Householder’s Life”, see T#202, 4: 376b2–380a11.</note> The eminent bibliographer, Zhisheng <foreign xml:lang="zh">智昇</foreign> (ca. 669–740), had noted this interrelation in his <title>
+                        <hi rend="italic">Abbreviated Issue of the Kaiyuan-Era Catalog of <foreign xml:lang="sa">Śākyamuni’s</foreign> 
+                            Teachings</hi> (<hi rend="italic">Kaiyuan shijiao lu luechu </hi>
+                        <foreign xml:lang="zh">開元釋教錄略出</foreign>
+                    </title>). Zhisheng granted the <hi rend="italic">Sutra of the Wise and the Foolish</hi> the status of an independent sutra, but he called
+                    the <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi> a “derived work (<hi rend="italic">biesheng</hi>
+                    <foreign xml:lang="zh">別生</foreign>)”<note>Chinese bibliographers use this expression for small texts that have been extracted from larger works.</note> and did not include it in his canon.<note>Zhisheng writes: “<foreign xml:lang="zh">《出家功德經》一卷：佛在迦蘭陀竹園者，抄《賢愚經》‘出家功德品’。右……一十五部二十四卷，既從眾流出，即是別生，准眾經錄。別生之經不須抄寫。故入藏錄除之不載。</foreign>” T#2155, 55: 747b20–4.</note>  
+                    On account of Zhi­sheng’s authority, the <hi rend="italic">Sutra
+                        of the Wise and the Foolish</hi>, including its <foreign xml:lang="sa">Sirī-vaddhi</foreign> chapter, is contained in all subsequent canons, but the <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi> as seen in cave <hi rend="bold">33</hi> is not. An exception is the <!--celebrated-->Second Goryeo Canon  <foreign xml:lang="zh">高麗藏再雕本</foreign>, which was compiled by the eminently learned bibliographer Sugi <foreign xml:lang="zh">守其</foreign> (mid-13th century). 
+                    He treated the <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi> as a sutra in its own right.<note>
+                        <ref type="biblio" target="TripitakaKoreana">38: 61a–c</ref>, under the title <title>
+                            <hi rend="italic">Sutra Spoken by the Buddha on the Cause and Condition of the Merit and Virtue in Renouncing a Householder's Life</hi> (<hi rend="italic">Foshuo chujia gongde yinyuan jing </hi>
+                            <foreign xml:lang="zh">佛說出家功德因缘經</foreign>)</title>. The <title>
+                            <hi rend="italic">Zhonghua edition of the Buddhist Canon</hi>
+                        </title>
+                        <foreign xml:lang="zh">中華大藏經</foreign> follows the Second Goryeo Canon and includes the sutra. ZH#874, 36: 188a–189a.</note> It is found among the 81,258 wooden printing blocks in Haeinsa <foreign xml:lang="zh">海印寺</foreign> in Korea, which were carved in the years 1236–1251.
+                </p>
+                <p>The <foreign xml:lang="sa">Sirī-vaddhi</foreign> chapter starts with the Buddha expounding on the benefits of joining the clergy and narrates how the centenarian householder <foreign xml:lang="sa">Sirī-vaddhi</foreign> desired to become a monk. The <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi>, which derives from it, differs significantly; it is shorter, terse and emphatic, and it exists in different recensions, as discussed
+                    below.<note xml:id="T707">The Goryeo Buddhist Canon (<ref type="biblio" target="TripitakaKoreana">38: 169–171</ref>), as well as other woodblock printed canons (see T#707, 16: 813c7–815a27), also include a seemingly different text with the title <title>
+                            <hi rend="italic">Sutra Spoken by the Buddha on the Merit and Virtue in Renouncing the Householder’s Life</hi>
+                        </title> (<hi rend="italic">Fo shuo chujia gongde jing </hi>
+                        <foreign xml:lang="zh">佛說出家功德經</foreign>). The relationship between these texts remains to be determined. <!--Its origin was in dispute even in the earliest bibliographical sources. Whereas Fei Zhangfang <foreign xml:lang="zh">費長房</foreign> (fl. 562–597) says in his <title>
+                            <hi rend="italic">Record of the Three Jewels throughout
+                            Successive Generations</hi> (<hi rend="italic">Lidai sanbao
+                                ji </hi>
+                        </title>
+                        <foreign xml:lang="zh">歷代三寶紀</foreign>; T#2034, 49: 22c25–127c18) of 597, that the sutra was translated by Zhiqian <foreign xml:lang="zh">支謙</foreign> (fl. 223–253) in the Wu dynasty (222–280), T#2034, 49: 58b22, Zhisheng, in his <hi rend="italic">Abbriviated Issue of the Kaiyuan Era Catalog of <foreign xml:lang="sa">Śākyamuni’s</foreign> Teachings</hi> does
+                        not accept this information (T#2154, 55: 663a12–14).-->
+                    </note>
+                </p>
+                <div>
+                    <head>The Anthology
+                    </head>
+                    <p>The composite nature of the <hi rend="italic">Sutra
+                                            of the Wise and the Foolish</hi> has long been known
+                                            from the detailed record of its transmission in the bibliographical
+                                            work <hi rend="italic">Compilation of Notes on the Issuing of the
+                                                Tripitaka</hi> (<hi rend="italic">Chu sanzang jiji </hi>
+                        <foreign xml:lang="zh">出三藏記集</foreign>),<note>T#2145, 55: 1a2–114a23.</note> which
+                        Seng­you <foreign xml:lang="zh">僧祐</foreign> (445–518) compiled between 505 and 515.
+                        According to Seng­you, the Chinese monks, Tanxue <foreign xml:lang="zh">曇學</foreign>,<note>Dates unknown. The <hi rend="italic">Record of the Three Jewels throughout
+                            Successive Generations</hi> (<hi rend="italic">Lidai sanbao ji </hi>
+                            <foreign xml:lang="zh">歷代三寶紀</foreign>) by Fei Zhangfang <foreign xml:lang="zh">費長房</foreign> (fl. 562–597)
+                            and the <title>
+                                <hi rend="italic">Kaiyuan-Era Catalog of <foreign xml:lang="sa">Śākyamuni’s</foreign> Teachings</hi>
+                            </title> (<hi rend="italic">Kaiyuan shijiao lu </hi>
+                            <foreign xml:lang="zh">開元釋教錄</foreign>) by
+                            Zhisheng call this monk Tanjue <foreign xml:lang="zh">曇覺</foreign>, who was also known as  Huijue <foreign xml:lang="zh">慧覺</foreign>.
+                            T#2034, 49: 85a13–14, and T#2154, 55: 539b25. For the hypothetical Sanskrit reconstructions of the name, see <ref type="biblio" target="Mair2012">155, note 44</ref>.</note> Weide <foreign xml:lang="zh">威德</foreign>,<note>Dates unknown.</note> and others, took
+                                            notes on lectures held on the occasion of a celebration at the Great
+                                            Monastery (Da Si <foreign xml:lang="zh">大寺</foreign>) in the Central Asian
+                                            kingdom of Khotan (Yutian <foreign xml:lang="zh">于闐</foreign>), and
+                                            translated what they had heard. On their way back to China, they spent time at
+                                            Kocho (Gaochang <foreign xml:lang="zh">高昌</foreign>), today’s
+                        Turfan, where they assembled their notes and translations into a single work in the year 445.<note>T#2145, 55: 67c22–23.</note>
+                        When they had finally returned to Liangzhou <foreign xml:lang="zh">涼州</foreign>, Gansu, the leading monk, Huilang <foreign xml:lang="zh">慧朗</foreign>,<note>Dates unknown.</note>
+                                            assigned the title <hi rend="italic">Sutra of the Wise and the Foolish</hi> to
+                        the collection.<note>T#2145, 55: 12c15–18 and 67c9–68a1; for a translation with notes see                              
+                            <ref type="biblio" target="Mair1993">3–4</ref>; <ref type="biblio" target="Mair2012">151–155</ref>.
+                            <ref type="biblio" target="Takakusu1901">458–459</ref>, also translated the text cited by Zhisheng
+                            in his <hi rend="italic">Kaiyuan-Era Catalog of <foreign xml:lang="sa">Śākyamuni’s</foreign> Teachings</hi>. T#2154, 55: 539c3–7.</note>
+                    </p><!--p>While the date of the compilation is undisputed, the sources give ambiguous information on where it was made.
+                        Zhisheng claims that the compilation was completed in Kocho.<note>T#2154, 55: 522a19–20 and 539c1–3.</note> He likely based his judgement
+                        on the note at the beginning of each scroll: 
+                        “Translated at Kocho by the Renunciant Huijue <foreign xml:lang="zh">慧覺</foreign> from Liangzhou and others of the Yuan Wei
+                        dynasty <foreign xml:lang="zh">元魏涼州沙門慧覺等在高昌郡譯</foreign>”.
+                    </p-->
+                    <p>Although the text is an assemblage of chapters, <hi rend="italic">pin </hi>
+                        <foreign xml:lang="zh">品</foreign>, and not of sutras, <hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">經</foreign>, each of the chapters starts with the formula “thus have I heard” (<hi rend="italic">rushi wowen </hi>
+                        <foreign xml:lang="zh">如是我聞</foreign>).<note>Already in 1911 Tsumaki Naoyoshi <foreign xml:lang="zh">妻木直良</foreign> pointed out that in the Dunhuang manuscripts and the Tibetan version of the <hi rend="italic">Sutra of the Wise and the Foolish</hi>, the chapters do not start with “thus have I heard". He holds that these versions preserve the more archaic form of the sutra than the later printed versions. Cited from <!-- Miyake Tetsujo <foreign xml:lang="zh">三宅徹誠</foreign>,-->
+                            <ref type="biblio" target="Miyake2011">37 and 43, note 4</ref>.</note> This, of course, is the classic beginning of a sutra, indicating that <foreign xml:lang="sa">Ānanda</foreign> recalled the sutra as it was preached by the <hi rend="nh">Buddha</hi>. With this formula, the Chinese compilers thus disguised the text’s composite nature and, at the same time, enhanced its coherence. They turned it into an anthology of sutras, as the <hi rend="nh">compilers</hi> of the <hi rend="italic">Consecration Sutra </hi>had done.<note>For this sutra see above, pp. <ptr type="infra" target="RRO_CS_Anfang RRO_CS_Ende"/>.</note> 
+                                              In view of this route of transmission, it is quite likely that single stories of the collection may have circulated separately in China. Indeed, in his <title>
+                            <hi rend="italic">Record of the Three Jewels throughout
+                                                    Successive Generations</hi> (<hi rend="italic">Lidai sanbao
+                                                        ji </hi>
+                        </title>
+                        <foreign xml:lang="zh">歷代三寶紀</foreign>) of 597, Fei Zhangfang <foreign xml:lang="zh">費長房</foreign> says that five sutras deriving from the <hi rend="italic">Sutra of the Wise and the Foolish</hi> circulated independently.<note xml:id="lidaisanbaoji_wujinglichubiexing">“<foreign xml:lang="zh">今有五經離出別行</foreign>”. T#2034, 49:
+                                                115c14.</note>
+                    </p><!--p>Against the background of this transmission account, it is quite likely that single stories of the collection
+                                            may have circulated separately in China. In cave <hi rend="bold">33</hi> at the Grove of the Reclining Buddha, only a short section of the sutra was carved.
+                                            It is a sermon praising the religious benefits of ordination. The title placed in front of the passage names it the <title>
+                                                <hi rend="italic">Sutra Spoken by the Buddha on the Merit and Virtue in Renouncing the Householder’s Life</hi>
+                                            </title> (<hi rend="italic">Fo shuo chujia gongde jing </hi>
+                                            <foreign xml:lang="zh">佛說出家功德經</foreign>).</p-->
+                    <p>A disparity in the language between the chapters and between different
+                            transcriptions or translations of the same foreign names clearly demonstrates that
+                            the sutra’s tales derived from diverse sources. These Indian tales were, in
+                            all likelihood, delivered in a Khotanized form of Northwestern Prakrit, as Victor Mair has shown.<note>
+                            <ref type="biblio" target="Mair1993">9–12</ref>; <ref type="biblio" target="Mair2012">162–168</ref>.</note>
+                            However, he was unable to <hi rend="nh">confirm</hi> the existence of a source text written
+                            in Khotanese. In the fifth century, he concludes, Buddhist literature was still
+                            transmitted in Indian languages (Sanskrit, Pali, or Prakrit) and orally interpreted in local, Central
+                            Asian languages.<note>
+                            <ref type="biblio" target="Mair1993">18</ref>; <ref type="biblio" target="Mair2012">177–178</ref>.</note>
+                    </p>
+                    <p>The complexity of the transmission and translation of Buddhist texts is
+                            further reflected in the Tibetan edition of the <hi rend="italic">Sutra of
+                                the Wise and the Foolish</hi>. It was translated  from the Chinese text <!--in 51 chapters -->
+                        by 'Gos Chos-grub (fl. 833–859), who resided at Dunhuang <foreign xml:lang="zh">敦煌</foreign>, and whose Chinese name was
+                            Facheng <foreign xml:lang="zh">法成</foreign>.<note>This bilingual monk also wrote a Chinese commentary on the <hi rend="italic">
+                                <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six
+                                    Gates</hi>, which is also carved in cave <hi rend="bold">33</hi>; see above p. <ptr type="infra" target="SSG"/>.</note> While the
+                            Tibetan text is very similar to the Chinese
+                            versions, the number and order of the stories are different and imply that
+                            'Gos Chos-grub<!-- , who resided at Dunhuang, --> may have consulted multiple versions
+                            of the Chinese text, or even other related collections of stories
+                            in different Central Asian languages, such as Khotanese,
+                            Sogdian, Uighur, and Tocharian, which were available at his time.<note>
+                            <ref type="biblio" target="Mair1993">15–16</ref>; <ref type="biblio" target="Mair2012">172–174</ref>.</note>
+                    On the basis of the Tibetan text, a Mongolian version emerged after 1269 under the title <hi rend="italic">Üliger-ün dalai</hi>
+                            (<hi rend="italic">Ocean of Narratives</hi>).<note>
+                            <ref type="biblio" target="Takakusu1901">459</ref>, noted that a certain misreading in
+                                the second chapter of the Mongolian version must have its origin in the
+                                Chinese text. Therefore, the Tibetan text may not have been the only
+                                source for the Mongol translation.</note>
+                    </p>
+                    <p> The <hi rend="italic">Sutra of
+                                            the Wise and the Foolish</hi> is an example of the <hi rend="italic">
+                            <foreign xml:lang="sa">avadāna</foreign>
+                        </hi> genre of Indian Buddhist literature, which explains the working of karma through the
+                                             past life deeds of famous disciples of the Buddha.
+                                             Chinese Buddhists described such texts as <hi rend="italic">piyu </hi>
+                        <foreign xml:lang="zh">譬喻</foreign>, parables.
+                        Buddhist texts of this kind have long caught the interest of scholars and readers in the west, who tried to find through them direct routes of access to the alien religion. As early as 1843, the Dutch-Russian scholar,
+                        Isaak Jakob Schmidt (1779–1847), translated the Tibetan <hi rend="nh">version</hi> into German.<note>
+                            <ref type="biblio" target="Schmidt1843">especially 107–109</ref>.</note> Other early scholars were fascinated by the text, because it existed in different languages. 
+                                            In 1901, the distinguished Buddhologist <foreign xml:lang="ja">Takakusu Junjirō</foreign>
+                        <foreign xml:lang="zh">高楠順次郎</foreign> (1866–1945), who later became one of the two main editors of the giant <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> canon, 
+                        compared the different versions of the sutra and listed the numbers of chapters: Chinese, 69 chapters, Korean, 62 chapters, Tibetan, 51 chapters, and Mongolian, 52 chapters.<note>
+                            <ref type="biblio" target="Takakusu1901">447–452</ref>.</note>
+                                            In 1981, Stanley Frye translated the Mongolian text into English.<note>
+                            <ref type="biblio" target="Frye1981">especially 69–71</ref>.</note> While his translation has revealed quite a few differences between the <hi rend="nh">Mongolian</hi> and the Chinese texts, Schmidt’s translation, which is accurate, but in antiquated German, has shown, that the Tibetan text is much closer to its Chinese original. 
+                                            To date, no translation in a Western language is available for the Chinese
+                            version of the sutra. Therefore, an English translation of the sutra carved in cave <hi rend="bold">33</hi> is
+                        offered below at pp. <ptr type="infra" target="SWF SWFend"/>.
+                    </p>
+                </div>
+                <div>
+                    <head>The <foreign xml:lang="sa">Sirī-vaddhi</foreign> Chapter</head>
+                    <p>The “Chapter on <foreign xml:lang="sa">Sirī-vaddhi’s</foreign> Merit and Virtue in Renouncing the Householder’s Life” 
+                        is chapter 22 in scroll 4 of the sutra and corresponds to chapter 15 of the Tibetan version, and
+                                chapter 16 of the Mongolian version. <!--  This narrative on <foreign xml:lang="sa">Sirī-vaddhi</foreign> and the
+                            merit obtained by ordination is a typical tale of the <hi rend="italic">
+                            <foreign xml:lang="sa">avadāna</foreign>
+                        </hi> (<hi rend="italic">piyu </hi>
+                        <foreign xml:lang="zh">譬喻</foreign>)
+                            genre of Indian literature, which
+                            teaches in parables. In the Korean version of the <hi rend="italic">Sutra of
+                                the Wise and the Foolish</hi>, as contained in the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> edition,
+                            62 of such edifying Buddhist tales on karmic causation and retribution are compiled
+                            in 30 scrolls.<note>
+                            <ref type="biblio" target="Takakusu1901">447–452</ref>
+                                offers a table comparing the chapter numbers of the Chinese
+                                (69 chapters), the Korean (62 chapters), and the Tibetan (51 chapters)
+                                editions of the sutra. The Mongolian version has 52
+                                chapters.</note>-->
+                        It narrates how the Buddha preached a sermon on the boundless merit and virtue that are obtained by ordination. 
+                        Generously giving away material wealth, building stupas reaching up to the heavens, saving and protecting the physical integrity of 
+                        living beings, such as preventing criminals from being blinded, all these deeds do not compare with allowing one’s children or 
+                        dependents to join the clergy or with becoming a monk oneself.</p>
+                    <p>The reason is, the Buddha assures his listeners, that pagodas can be smashed, 
+                        and that bodily well-being only lasts for this life, while the virtue and merit of joining the clergy are immeasurable; they will eliminate the sufferings 
+                        of birth and death and eventually lead to nirvana.</p>
+                    <p>Inspired by the Buddha’s
+                            sermon, the householder <foreign xml:lang="sa">Sirī-vaddhi</foreign><!-- , who was already one hundred
+                            years old,--> desired to become a monk. Yet none of the Buddha’s
+                            disciples was willing to ordain him, fearing that the physical and mental
+                            frailty of this centenarian would prevent him from advancing on the Buddhist Way.
+                            Only after the Buddha’s intervention, did <foreign xml:lang="sa">Maudgal­yā­ya­na</foreign> accept him as a disciple.
+                        Making use of his supernatural ability to fly, <foreign xml:lang="sa">Maudgal­yā­ya­na</foreign> then
+                            took <foreign xml:lang="sa">Sirī-vaddhi</foreign> on a fantastic journey to terrifying
+                            places, where unfortunate souls endure karmic retribution for former sins.
+                            <foreign xml:lang="sa">Sirī-vaddhi</foreign> was even confronted with
+                            the story of his own former incarnations, and this experience spurred his
+                            zealousness in practice, so that he finally achieved the fruit of arhatship,
+                            shaming the monks who had earlier resisted his ordination.
+                    </p>
+                </div>
+                <div>
+                    <head>The Text Carved in Cave <hi rend="bold">33</hi>
+                    </head>
+                    <p>Preceded by the <hi rend="italic">Deathbed Injunction Sutra</hi> on wall e, the <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi> is carved in six long columns on the right-hand section of wall f in cave <hi rend="bold">33</hi>.
+                        Although derived from
+                        the <foreign xml:lang="sa">Sirī-vaddhi</foreign> chapter in the <hi rend="italic">Sutra of the Wise and the Foolish</hi>,
+                        the text differs markedly 
+                        from it. The name <foreign xml:lang="sa">Sirī-vaddhi</foreign> is not even mentioned, nor are the adventures of the aged monk, although they would have fitted on the remaining space of wall f. 
+                        Instead, the
+                                <title>
+                            <hi rend="italic">Diamond Perfection of Insight Sutra</hi>
+                        </title> (<hi rend="italic">
+                            <foreign xml:lang="sa">Vajra­cchedikā-prajñā­pāramitā-sūtra</foreign>
+                        </hi>, <hi rend="italic">Jingang bore boluomi jing </hi>
+                        <foreign xml:lang="zh">金剛般若波羅蜜經</foreign>)
+                           was placed there.</p><!--p>In the first column, the text claims to quote from a sutra by the name of <title>
+                            <hi rend="italic">Sutra on the Merit and Virtue Obtained in Renouncing the Householder’s Life Spoken by the Buddha</hi>
+                        </title>. This sutra title is not transmitted in the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> version of the <title>
+                            <hi rend="italic">Sutra of the Wise and the Foolish</hi>
+                        </title>.<note>The <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi> edition
+                                    has a text with exactly the same title, located at T#707, 16: 813c–815a. However, this text is completely different in content.</note>
+                            In fact, the <title>
+                            <hi rend="italic">Sutra of the Wise and the Foolish</hi>
+                        </title> is formally composed of chapters, <hi rend="italic">pin </hi>
+                        <foreign xml:lang="zh">品</foreign>, and not of sutras, <hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">經</foreign>. In this way, the Chinese compilers disguised the sutra’s composite nature
+                        and, at the same time, enhanced its coherence.
+                            However, each of the chapters starts with the formula “thus have I heard” (<hi rend="italic">rushi wowen </hi>
+                        <foreign xml:lang="zh">如是我聞</foreign>),
+                            the classical beginning of a sutra, indicating that <foreign xml:lang="sa">Ānanda</foreign> recalled the sutra as it was preached by the Buddha.
+                            The monks, who had the text carved, may have piously <hi rend="nh">added</hi> the words “Sutra Spoken by the Buddha” (<hi rend="italic">Fo shuo jing</hi>
+                        <foreign xml:lang="zh">佛說經</foreign>)
+                            to the title; alternatively, the textual source that they used may already have included this addition. Moreover, <foreign xml:lang="sa">Sirī-vaddhi’s</foreign> name was
+                        omitted from the title, as he makes his appearance only in the latter part of chapter 22, which was not carved.</p-->
+                    <p>
+                        As mentioned above, the chapters in the <title>
+                            <hi rend="italic">Sutra of the Wise and the Foolish</hi>
+                        </title>, including the <foreign xml:lang="sa">Sirī-vaddhi</foreign> chapter, begin with the formula “thus have I heard”, thereby likening them each to a sutra. The engraving at the Grove of the Reclining Buddha, which in the first line calls itself “<hi rend="italic">Sutra Spoken by the Buddha on the Merit and Virtue in Renouncing the Householder’s Life</hi>”, emphasizes its independent status as a sutra with the opening words, which describe in more detail the setting:
+                        “At that time, the World-Honored One
+                        was in the city of <foreign xml:lang="sa">Rājagṛha</foreign> in [the Elder]
+                            <foreign xml:lang="sa">Karaṇḍa’s</foreign>
+                                                        bamboo grove garden,
+                            surrounded by the Eight Classes Including Gods and Dragons
+                            (<hi rend="italic">Tianlong babu</hi>
+                        <foreign xml:lang="zh">天龍八部</foreign>)
+                        and the great assembly.” Likewise, a routine sutra ending is added: “The entire great assembly, 
+                        having heard the Buddha speak, all put forth the intention [to attain] the Way. 
+                        They joyfully accepted this teaching, and, having bowed, they left.” This was most likely followed by the usual repetition of the title.<note>See note <ptr type="footnote" target="chujiagongdejing_Titel_Ende"/> below in the transcription.</note>
+                    </p>
+                    <p>The <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi> 
+                        differs from the text of the <foreign xml:lang="sa">Sirī-vaddhi</foreign> chapter in other ways as well: the numbers of people, 
+                        who are going to lose their eyes, are increased from one hundred to a thousand, and the frightening fate in hell that awaits those who do not allow others to renounce
+                        the householder’s life is described in richer detail.
+                        
+                        One sentence is taken from the <hi rend="italic">Sutra of [the Questions of] the Son of <foreign xml:lang="sa">Pratibhāna</foreign>
+                        </hi> 
+                        (<hi rend="italic">Bianyi zhangzhe zi jing</hi>
+                        <foreign xml:lang="zh">辯意長者子經</foreign>);<note>T#544, 14: 838a9–10. See note <ptr type="footnote" target="chujiagongdejing_bianyizhangzhezijing"/> below in the transcription.</note> 
+                        and two sentences, as Miyake Tetsujo <foreign xml:lang="zh">三宅徹誠</foreign>  has shown,<note>
+                            <ref type="biblio" target="Miyake2011">38–42</ref>.</note>  are phrases from the 
+                        <hi rend="italic">Lotus Sutra of the Wonderful Law</hi> (<hi rend="italic">Miaofa lianhua jing </hi>
+                        <foreign xml:lang="zh">妙法蓮華經</foreign>), in the translation which <foreign xml:lang="sa">Kumārajīva</foreign>
+                        (Jiumoluoshi <foreign xml:lang="zh">鳩摩羅什</foreign>; 344–413) completed in the year 406.<note>For the passages in the Lotus sutra see T#262, 9: 15b23 and 62a20. See notes <ptr type="footnote" target="chujiagongdejing_miaofalianhuajing_1"/> and <ptr type="footnote" target="chujiagongdejing_miaofalianhuajing_2"/> below in the transcription.</note>
+                    </p>
+                    <p>Miyake Tetsujo has also listed six other examples of the <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi>.
+                        
+                        In chronological order they are:</p>
+                    <list>
+                        <item>Fangshan <foreign xml:lang="zh">房山</foreign> no. 0026, dated 631<note>Abbreviated below as Fangshan A. 
+                                <ref target="FS_SJ2000" type="biblio">1: 229b</ref>. For the transcription see below p.  <ptr type="infra" target="cjgdj_FS_A_Anfang"/>.</note>
+                        </item>
+                        <item>Fangshan <foreign xml:lang="zh">房山</foreign> no. 0052, dated 694<note>Abbreviated below as Fangshan B. 
+                                <ref target="FS_SJ2000" type="biblio">2: 408b</ref>. For the transcription see below p.  <ptr type="infra" target="cjgdj_FS_B_Anfang"/>.</note>
+                        </item>
+                        <item>Dunhuang manuscript <hi rend="italic">Bei</hi>
+                            <foreign xml:lang="zh">北</foreign> 8716v, 9th or 10th century<note>
+                                <ref type="biblio" target="Dunhuangbaozang1981_1986">111: 270b–271a</ref>. For the transcription see below p.  <ptr type="infra" target="cjgdj_DH_Anfang"/>.</note>
+                        </item>
+                        <item>Nanatsu-dera <foreign xml:lang="zh">七寺</foreign> manuscript, second half of the 12th century<note>
+                                <ref type="biblio" target="Miyake2011">38a and 43a, note 10</ref>.</note>
+                        </item>
+                        <item>The Second
+                                Goryeo Canon, 1236–1251<note>
+                                <ref type="biblio" target="TripitakaKoreana">38: 61a–c</ref>.</note>
+                        </item>
+                        <item>Ishiyama-dera <foreign xml:lang="zh">石山寺</foreign> manuscript (date unclear)<note>
+                                <ref type="biblio" target="Miyake2011">38a and 43a, note 11</ref>. Miyake Tetsujo notes that he did not see the manuscript and is not sure whether it is the sutra in question.</note>
+                        </item>
+                    </list>
+                    <p>To these versions the example engraved in cave <hi rend="bold">33</hi> at the Grove of the Reclining Buddha can now be added. Its text comes closest to the version of 631 at Fangshan, 
+                        and the latter has been profitably used in reconstructing the missing passages of the former. The eighteenth century epigrapher, Duan Songling <foreign xml:lang="zh">段松苓</foreign> (1745–1800), recorded a stele that may also have carried this text.<note>Duan Songling, in his <hi rend="italic">List of Stelae in Shandong</hi> (<hi rend="italic">Shanzuo
+                            beimu </hi>
+                            <foreign xml:lang="zh">山左碑目</foreign>) of 1796, records an inscription: “Stele of the <title>
+                                <hi rend="italic">Sutra  Spoken by the Buddha on the Merit and Virtue in Renouncing the Householder’s Life</hi>
+                            </title> (Bei Qi <hi rend="italic">Fo shuo chujia gongde jing</hi> bei <foreign xml:lang="zh">北齊佛說出家功德經碑</foreign>)
+                            from the Northern Qi Dynasty (550–577).” Duan says that this stele came from the Monastery of Extensive Bliss (Hongfu Yuan <foreign xml:lang="zh">洪福院</foreign>) in Jiaxiang <foreign xml:lang="zh">嘉祥</foreign>, Shandong Province. See <ref type="biblio" target="SKSLXB">series 2, vol. 20:14851b</ref>. Neither the stele nor a rubbing have survived. However, on the basis of the numbers of characters, we can suggest that Duan Songling was recording a version of the sutra under discussion. The stele version he describes had 21 columns, 40 characters per column (ca. 840 characters). It is therefore not likely to have been the sutra with the same title, T#707, <!-- see above note <ptr type="footnote" target="T707", --> because the latter has 2,145 characters. Duan Songling’s sutra had some 162 characters more than the sutra engraved at the Grove with 678 characters. Yet the number of characters on Duan’s stele is close to that of the version of the present sutra in the Second Goryeo Canon, which has 836 characters.
+                            </note>
+                    </p>
+                    <p>Having compared in detail the <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi> with the <foreign xml:lang="sa">Sirī-vaddhi </foreign> chapter in the <hi rend="italic">Sutra of the Wise and the Foolish</hi>, 
+                        Miyake concludes that the sutra was newly crafted based on the <foreign xml:lang="sa">Sirī-vaddhi </foreign> chapter at the end of the sixth century or the beginning of the seventh century.<note>
+                            <ref type="biblio" target="Miyake2011">38</ref>.</note>
+                        He argues that, in the wake of the Buddhist persecution by Emperor Wu <foreign xml:lang="zh">武帝</foreign> (r. 561–78) of the Northern Zhou <foreign xml:lang="zh">北周</foreign> dynasty (557–581), one reason for creating a revised, semi-independent version may have been to encourage the faithful to revive the Buddhist community, which had been so severely diminished by the hostility of the Emperor.</p>
+                    <p>We can be even more precise on the date of the composition. As mentioned, in 597, Fei Zhangfang says that five sutras deriving from the <hi rend="italic">Sutra of the Wise and the Foolish</hi> circulated separately.<note>See above, note <ptr type="footnote" target="lidaisanbaoji_wujinglichubiexing"/>.</note> 
+                        Fei does not specify the titles of the five sutras, but elsewhere he mentions twice the title <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi>, although in neither case does he describe the contents of the sutras.<note>T#2034, 49: 58b22 and 111b9.</note> 
+                        Yet Zhisheng notes in his <hi rend="italic">Kaiyuan Era Catalog of <foreign xml:lang="sa">Śākyamuni’s</foreign> Teachings</hi> that one of Fei Zhangfang’s references to the <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi> alludes to a sutra excerpted from the <hi rend="italic">Sutra of the Wise and the Foolish</hi>.<note>“<foreign xml:lang="zh">《出家功德經》一卷，右一經，出《賢愚經》‘出家功德品’初。《長房錄》云‘吳代優婆塞支謙譯者’，謬也</foreign>。” T#2154, 55: 663a12–14.</note> 
+                        Therefore, it is most likely that the <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi> existed as a separate text before 597, the date of Fei Zhangfang’s <hi rend="italic">Record</hi>. Further, if Duan Songling was right about the dating of the stele mentioned above, then the sutra already circulated indepently during the Northern Qi dynasty, 550–577. </p>
+                    <p>The sutra has been frequently cited by the authors of the <hi rend="italic">Vinaya</hi> school, which stresses the study and observance of precepts, rules and discipline. The founder of the school, Daoxuan <foreign xml:lang="zh">道宣</foreign> (596–667), started this practice. In his seminal text of the East Asian <hi rend="italic">Vinaya</hi> tradition, <hi rend="italic">Commentaries of Hand­ling Affairs Abridged and Supplemented in the Four Part Regulations</hi> (<hi rend="italic">Sifen lü shanfan buque xingshi chao</hi>
+                        <foreign xml:lang="zh">四分律刪繁補闕行事鈔</foreign>) composed between 626–630, he used the sutra to present the benefits that result from assisting a person
+                        to renounce the householder’s life and the disasters that will follow from not doing so.<note>For the benefits of assisting a person to renounce
+                            the householder’s life, see T#1804, 40: 148c18–22. For the retributions of preventing a person from leaving the householder’s life,
+                            see T#1804, 40: 148c28–149a2.</note> 
+                        Yet Daoxuan also interpreted the sutra by propagating a rule that, before being ordained, <!-- a bound retainer<note>For a discussion of slavery in the Tang dynasty see <ref type="biblio" target="Pulleyblank1958">211–219</ref>.</note--> dependents had to demonstrate that they had been freed:
+                        “It is against the precepts, if they do not make it clear who released them and merely say that they came on their own to seek refuge in the practices and rules.”<note>“<foreign xml:lang="zh">律中不明放者，但言自來投法度之是非。</foreign>”  T#1804, 40: 28a18–19.</note>
+                    </p>
+                    <p>More authors followed Daoxuan. Daoshi <foreign xml:lang="zh">道世</foreign> (?–683), Daoxuan’s most important collaborator, mentioned the sutra in all his main works, such as the <hi rend="italic">Pearl Grove in the Garden of the Law</hi> (<hi rend="italic">Fayuan zhulin</hi>
+                        <foreign xml:lang="zh">法苑珠林</foreign>),<note>T#2122, 53: 447c29–448a4; 448a7–10.</note> the <hi rend="italic">Compendium of the Essentials of the Sutras</hi> (<hi rend="italic">Zhu jing yaoji</hi>
+                        <foreign xml:lang="zh">諸經要集</foreign>),<note>T#2123, 54: 29a7–27.</note>  and <hi rend="italic">Enquiries into the Essentials of the Vinaya</hi> (<hi rend="italic">Pini taoyao</hi>
+                        <foreign xml:lang="zh">毗尼討要</foreign>).<note>R 70: 360b13–361a2.</note>  
+                        In 712, another follower, Dajue <foreign xml:lang="zh">大覺</foreign>,<note>Dates unknown.</note>  completed a voluminous sub-commentary to Daoxuan’s <hi rend="italic">Commentaries of Handling Affairs Abridged and Supplemented in the Four Part Regulations</hi>,  in which he stated outright that:
+                        “If someone makes known the master who released them, both will be saved together.”<note>“<foreign xml:lang="zh">明知主放者，彼此俱得度也。</foreign>” R 67: 478b1–2.</note>
+                        The tradition continued with the Song scholar-monk Yunkan <foreign xml:lang="zh">允堪</foreign> (?–1061),<note>
+                            <hi rend="italic">Notes on the Origins of the Commentaries on and Corrections of the Service According with Faculties in Four Part Regulations</hi> (<hi rend="italic">Sifen lü suiji jiemo shuzheng yuan ji</hi>
+                            <foreign xml:lang="zh">四分律隨機羯磨疏正源記</foreign>). R 64: 364a8–12.</note>  the Ming commentator Xingzhi <foreign xml:lang="zh">性祗</foreign>
+                        (1569–1636),<note>
+                            <hi rend="italic">Records of Vinaya for Daily Use</hi>  (<hi rend="italic">Pini riyong lu</hi>
+                            <foreign xml:lang="zh">毗尼日用錄</foreign>). R 106: 124b16–18.</note> the Qing <hi rend="italic">vinaya</hi> master Shu­yu <foreign xml:lang="">書玉</foreign> (1645–1681)<note>
+                            <hi rend="italic">Summarized and Abbreviated Meanings of Rules and Observances for Novice Monks</hi> (<hi rend="italic">Shami lüyi yaolue shuyi</hi>
+                            <foreign xml:lang="zh">沙彌律儀要略述義</foreign>). R 106: 358 a4–6.</note> down to the present.<note>
+                            <hi rend="italic">Nectar from the Numinous Cliff</hi> (<hi rend="italic">Lingyan ganlu</hi>
+                            <foreign xml:lang="zh">靈巖甘露</foreign>) by Shi Miaolian <foreign xml:lang="zh">釋妙蓮</foreign> (1922–2008). <ref type="biblio" target="shimiaolian2014">168</ref>.</note>
+                    </p>
+                    <p>
+                        <anchor xml:id="cw99"/>The engraved sermon on the advantageous status
+                        of a monk resonates with the cave’s central motif of merit-making. On the opposite wall d, two
+                        chapters from the <hi rend="italic">Consecration Sutra</hi> discuss
+                        paradisiacal destinations for the departed, as well as the merit-generating
+                        techniques for ensuring rebirth in such destinations. On wall e, the <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six
+                            Gates</hi> offers another method for achieving spiritual advancement, this time
+                        for the living, instructing, in particular, “good men and good women of pure
+                        faith,” namely lay people, in <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> recitation. The <hi rend="italic">Sutra on Renouncing the Householder’s Life</hi> on wall f reminds the pious visitor of the best
+                         way to practice the Buddhist teaching, namely to become a monk
+                        himself, an ordained follower of the Buddha. As such, the monk can
+                        establish a dialogue with the Buddha and will be instructed, as
+                            <foreign xml:lang="sa">Subhūti</foreign> is in the neighboring <hi rend="italic">
+                            <hi rend="nh">Diamond</hi> Sutra</hi>.</p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

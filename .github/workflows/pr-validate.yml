@@ -1,0 +1,91 @@
+# Validates EpiDoc-CN editions changed by a pull request — and ONLY those.
+#
+# Why "only changed files": the imported corpus carries pre-existing gaps that
+# CI cannot fix without the (absent) source corpus — 220/428 editions don't yet
+# satisfy strict EpiDoc RNG (a nested-<listBibl> migration shape), and 112
+# cross-refs dangle (source-data typos, locked into known-dangling-refs.json).
+# Gating the WHOLE corpus would red-line every PR for problems the contributor
+# didn't introduce. Diffing against the PR base means a contributor is judged
+# only on the editions they touched.
+#
+# Gates:
+#   • well-formed XML        BLOCKING — every changed edition must parse.
+#   • cross-reference integrity  BLOCKING — no NEW unresolved <bibl>/place ref
+#     (allow-listed pre-existing danglers don't count).
+#   • EpiDoc RNG             ADVISORY — reported in the job summary, never blocks
+#     (half the corpus predates strict conformance; surfacing it guides cleanup).
+name: Validate edition PR
+
+on:
+  pull_request:
+    paths:
+      - 'data/workspace/**'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # need the PR base commit to diff against
+
+      - name: Install xmllint
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libxml2-utils
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Determine changed editions
+        id: changed
+        run: |
+          base='${{ github.event.pull_request.base.sha }}'
+          # added/copied/modified/renamed editions (exclude deletions)
+          files=$(git diff --name-only --diff-filter=ACMR "$base" HEAD -- 'data/workspace/*.xml' || true)
+          {
+            echo 'files<<EOF'
+            echo "$files"
+            echo 'EOF'
+          } >> "$GITHUB_OUTPUT"
+          n=$(printf '%s\n' "$files" | grep -c . || true)
+          echo "count=$n" >> "$GITHUB_OUTPUT"
+          echo "### Changed editions: $n" >> "$GITHUB_STEP_SUMMARY"
+          [ "$n" -gt 0 ] && printf '%s\n' "$files" | sed 's/^/- /' >> "$GITHUB_STEP_SUMMARY" || echo '_No edition files changed — validation skipped._' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Well-formedness (BLOCKING)
+        if: steps.changed.outputs.count != '0'
+        run: |
+          fail=0
+          printf '%s\n' "${{ steps.changed.outputs.files }}" | while read -r f; do
+            [ -z "$f" ] && continue
+            if xmllint --noout "$f" 2>/tmp/err; then
+              echo "ok: $f"
+            else
+              echo "✗ NOT well-formed: $f"; cat /tmp/err; exit 1
+            fi
+          done
+
+      - name: Cross-reference integrity (BLOCKING)
+        if: steps.changed.outputs.count != '0'
+        run: |
+          files=$(printf '%s\n' "${{ steps.changed.outputs.files }}" | grep . | tr '\n' ' ')
+          node scripts/check-crossrefs.mjs $files
+
+      - name: EpiDoc RNG (ADVISORY — does not block)
+        if: steps.changed.outputs.count != '0'
+        run: |
+          echo '### EpiDoc RNG (advisory)' >> "$GITHUB_STEP_SUMMARY"
+          ok=0; bad=0
+          while read -r f; do
+            [ -z "$f" ] && continue
+            if EPIDOC_RNG=schema/tei-epidoc.rng sh scripts/validate-epidoc.sh "$f" >/tmp/rng 2>&1; then
+              ok=$((ok+1)); echo "- ✅ \`$f\`" >> "$GITHUB_STEP_SUMMARY"
+            else
+              bad=$((bad+1)); echo "- ⚠️ \`$f\` — not strict-RNG-valid (advisory)" >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done <<< "$(printf '%s\n' "${{ steps.changed.outputs.files }}")"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "RNG: $ok valid, $bad with advisory findings (non-blocking)." >> "$GITHUB_STEP_SUMMARY"

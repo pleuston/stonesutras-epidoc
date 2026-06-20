@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_16">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪16號：萬恭《聽泉枕》刻銘，明隆慶六年至萬曆元年之間，已佚</title>
+                <title xml:lang="en">JSY 16: Wan Gong, Pillow for Listening to Water from the Spring, 1572–1573, lost</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_16</idno>
+                        <idno type="EDEp">JSY_16</idno>
+                        <idno type="jinshi">sutra-000158</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 16: Wan Gong, Pillow for Listening to Water from the Spring, 1572–1573, lost</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="1" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notBefore="1572" notAfter="1573" n="明隆慶六年至萬曆元年之間" period="sino:dynasty:ming" cert="low" datingMethod="#gregorian-converted">明隆慶六年至萬曆元年之間</origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_postcard_03_20cm.jpg">The original position of JSY 16 north of the Lofty Mountain Flowing Water Pavilion; after Pillow for Listening to Water from the Spring; photograph taken by the Liangyou Photographer Team in 1930s</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_16"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><supplied reason="lost">總督河道軍務、兵部左侍郎萬恭書</supplied>有關萬恭官職，經石峪15號刻銘作“總理河道”，此官職名見於《明穆宗實録》卷65，第1568頁；李東辰葉19a，有“總”字。而《泰山石刻記》葉17a，無“總”字。
+<lb n="2"/><supplied reason="lost">聽</supplied>
+<lb n="3"/><supplied reason="lost">泉</supplied>
+<lb n="4"/><supplied reason="lost">枕</supplied>
+<lb n="5"/><supplied reason="lost">工部都水“工部都水”爲“工部都水清吏司”的簡稱，見賀凱第7279頁。李東辰葉19a，脱“工部都水”四字，而經石峪17號刻銘及《泰山石刻記》葉17a，皆有此官名。郎中汪審、主事張克文、</supplied>
+<lb n="06"/><supplied reason="lost">泰安知州李逢暘刻石李東辰葉19a同經石峪15號，有此“石”字，《泰山石刻記》葉17a未載此字。</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Written by the Superintendent of the Grand CanalIn JSY 15, Wan Gong refers to this position as Zongli hedao 總理河道, which is the title also found in juan 65: 1568. 19a has zong 總, 17a does not. in charge of Military Affairs, Left Vice Minister of War Wan Gong.</p>
+                <p>PILLOW FOR LISTENING TO WATER FROM THE SPRING</p>
+                <p>Director of the Bureau of Irrigation and Transportation in the Ministry of Works 工部都水 is an abbreviation for 工部都水清吏司, see 7279. 19a omits the four characters 工部都水, but they appear in 17a, and in JSY 17. Wang Shen, Secretary Zhang Kewen, and Subprefectural Magistrate of Tai’an Li Fengyang had the stone carved. 19a has “stone” (shi 石), as has JSY 17. 17a does not.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

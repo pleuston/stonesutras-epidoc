@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="SNS_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《文殊師利所説摩訶般若波羅蜜經》五十二字節文</title>
+                <title xml:lang="en">Passage of 52 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>SNS（摩崖原石）</repository>
+                        <idno type="inventory">SNS_1</idno>
+                        <idno type="EDEp">SNS_1</idno>
+                        <idno type="jinshi">sutra-000267</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Passage of 52 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="171"/>
+                                        <height quantity="234"/>
+                                    </dimensions>
+                                </support>
+                                <condition>除起首二字，保存狀况極佳 / excellent, except for the first two characters</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="6" writtenLines="9" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="14" max="28"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notBefore="0558" notAfter="0661" n="公元五五八到六六一年" period="sino:dynasty:sui" cert="low" datingMethod="#gregorian-converted">公元五五八到六六一年</origDate>
+                            <origPlace corresp="place-shuiniu"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：水牛山1號拓片。山東省石刻藝術博物館藏品。1998年拓製，2007年拍攝。見《山東北朝摩崖刻經全集》水牛山：第1－10頁；安廷山第127頁；賴非第59頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9251–9252</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">126</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">71</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 49</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14843</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14484</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19873</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21151</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4353</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9251–9252</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">301</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">37–38</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">12</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">126–127</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">21</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">70–71</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 49</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="SNS_1.JPG">Rubbing A of SNS 1</ref></bibl>
+                        <bibl><ref target="SNS_1_Kyoto_rub.jpg">Rubbing C of SNS 1</ref></bibl>
+                        <bibl><ref target="SNS_r_1_total_G7SB6693.JPG">Mount Shuiniu, rock carving SNS 1; photograph taken in 2007</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:SNS_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>
+<lb n="T08n0232_0728a26"/><persName>舍利弗</persName>！汝問：‘云何名佛？
+<lb n="02"/> 云何觀佛者？’<g>不</g>
+<lb n="T08n0232_0728a27"/>生、<g>不</g>滅， 
+<lb n="03"/><g>不</g>來、<g>不</g>去，非名、非相，是 
+<lb n="04"/> 名<g>爲</g>佛。如自
+<lb n="T08n0232_0728a28"/>觀身實相， 
+<lb n="05"/> 觀佛亦<g rend="variant">然</g>。<g>唯</g>有智者，乃 
+<lb n="06"/><g rend="variant">能</g><g rend="variant">知</g>耳，是
+<lb n="T08n0232_0728a29"/>名觀佛。” 
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem/><rdg wit="T_232_1 T_310">“復次</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>“ Śāriputra , you ask, what is it that is named the Buddha? How does one contemplate the Buddha? Not produced, not extinguished; not come, not gone; not a name, not an attribute—this is called the Buddha. As one contemplates the real attributes of one’s body, just so one contemplates the Buddha. Only those with wisdom can understand this. This is named contemplating the Buddha.”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

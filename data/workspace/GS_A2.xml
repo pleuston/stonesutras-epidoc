@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="GS_A2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">崗山A2號</title>
+                <title xml:lang="en">Segment GS A2</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">GS_A2</idno>
+                        <idno type="EDEp">GS_A2</idno>
+                        <idno type="jinshi">sutra-000438</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Segment GS A2</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="176"/>
+                                        <height quantity="183"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="7" writtenLines="8" style="writing-mode: vertical-rl">
+                                    <ab>同崗山A1號</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="2" max="27"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0580" n="大象二年七月三日" when-custom="大象:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted">大象二年七月三日</origDate>
+                            <origPlace corresp="place-gang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of GS A2. Shandong Stone Carving Art Museum in Jinan, photograph taken in 2005. Published in Mount Gang: 26, 29–33; Mount Gang: 26, 29–33; 236.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="GS_A2.jpg">Mount Gang, rubbing A of GS A2</ref></bibl>
+                        <bibl><ref target="GS_r_A1-A2_total_KA14.JPG">Mount Gang, rock carving GS A1 and GS A2; photograph taken in 2005</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:GS_A2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/><g>薗</g>香樹，
+<lb n="T16n0671_0514c11"/><g rend="variant">皆</g><g>寳</g>香林。
+<lb n="02"/><g rend="variant">微</g>風吹<g rend="variant">擊</g>，<g rend="variant">搖</g><g rend="variant">枝</g>動<g rend="variant">葉</g>，
+<lb n="03"/>百千妙<g rend="variant">香</g>，一
+<lb n="T16n0671_0514c12"/>時流布， 
+<lb n="04"/>百千妙音，一時<supplied reason="lost">俱</supplied><g>發</g>。 
+<lb n="05"/>重<g rend="variant">巖</g>屈<g rend="variant">曲</g>，處處
+<lb n="T16n0671_0514c13"/><g>皆</g>有 
+<lb n="06"/><g rend="variant">仙</g><g rend="variant">堂</g>、靈室、<g>堪</g>窟，<g>无</g><g rend="variant">數</g>
+<lb n="07"/><g rend="variant">衆</g><g>寳</g><g rend="variant">所</g><g rend="variant">成</g>。<g>内</g>外<g rend="variant">朙</g>
+<lb n="T16n0671_0514c14"/><g rend="variant">徹</g>， 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>gardens and fragrant trees, veritable gems in fragrant groves, where light breezes blow, rustling the branches and moving the leaves. Hundreds and thousands of wondrous fragrances all at once spread afar, and hundreds and thousands of wondrous tones all at once sound together. Within the layered cliffs that twist and turn, there are everywhere halls of transcendents and numinous abodes, innumerable grottoes and caves formed of masses of gems. Inside and outside, they are so utterly luminous</p>
+            </div>
+        </body>
+    </text>
+</TEI>

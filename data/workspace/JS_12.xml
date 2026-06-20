@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JS_12">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《思益梵天所問經》六波羅蜜節文</title>
+                <title xml:lang="en">Passage on the Six Perfections from the Sutra of the Questions of Viśeṣacintibrahma</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JS（摩崖原石）</repository>
+                        <idno type="inventory">JS_12</idno>
+                        <idno type="EDEp">JS_12</idno>
+                        <idno type="jinshi">sutra-000135</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Passage on the Six Perfections from the Sutra of the Questions of Viśeṣacintibrahma</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="315"/>
+                                        <height quantity="685"/>
+                                    </dimensions>
+                                </support>
+                                <condition>佚失 / stone lost</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="6" writtenLines="13" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法、“U”形刻法和“凵”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="34" max="49"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0575" n="武平六年紀年" when-custom="武平:6" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">武平六年紀年</origDate>
+                            <origPlace corresp="place-jian"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Set of 77 sheets of rubbings of single characters of JS 12. Shandong Museum in Jinan. Assembled into a reconstruction of the sutra passage in 78 characters, </condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9247</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">195</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">287</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">87</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 54</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14844a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14482b–14483a</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">469a</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14194a</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 35</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21152b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">135b</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">1, 26: 19551</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">135b</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9247a</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">294</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">32</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">204–205</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">253</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">15–16</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">5</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">10</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">53</citedRange></bibl>
+                        <bibl><ref target="#XuHongguo2003"/><citedRange unit="page">247–248</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">195–196</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2005"/><citedRange unit="page">27–28</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">87</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2015a"/><citedRange unit="page">54</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="JS_12.jpg">Reconstruction of JS 12 from 77 sheets of rubbings of set A. Missing rubbing supplemented by unicode character</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JS_12"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>佛<g>言</g>：
+<lb n="T15n0586_0046a26"/>若菩<g rend="variant">薩</g><g>能</g><g>捨</g>諸相，<g>名</g> 爲 <supplied reason="lost">檀</supplied><g>波</g>
+<lb n="02"/><g>羅</g><g>蜜</g>；<g>能</g>滅諸<g>所</g>
+<lb n="T15n0586_0046a27"/><g rend="variant">受</g><g>持</g>， <g>名</g> 爲 尸 <g>波</g><g>羅</g>
+<lb n="03"/><g>蜜</g>；不<g>為</g>六<g>塵</g><g>所</g><g rend="variant">傷</g>， <g>名</g>
+<lb n="T15n0586_0046a28"/><g>為</g><g rend="variant">羼</g>提<g>波</g><g>羅</g>
+<lb n="04"/><g>蜜</g>；離諸<g>所</g>行，<g>名</g><g>為</g><g>毗</g>梨耶<g>波</g><g>羅</g>
+<lb n="T15n0586_0046a29"/><g>蜜</g>；
+<lb n="05"/>不<g>憶</g><g>念</g>一切法，<g>名</g><g>為</g>禪 <g rend="variant">那</g><g>波</g><g>羅</g><g>蜜</g>；
+<lb n="06"/>知諸
+<lb n="T15n0586_0046b01"/>法<g>无</g>生<g rend="variant">性</g>，<g>名</g><g>為</g><g>般</g>若<g>波</g><g>羅</g><g>蜜</g>。 
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="rub">佛言：</lem><rdg wit="T_586"/></app>
+<app><lem>薩</lem><rdg wit="Zouxian">提</rdg></app>
+<app><lem>捨</lem><rdg wit="Zouxian">舍</rdg></app>
+<app><lem wit="rub">知</lem><rdg wit="T_586_3">能忍</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>The Buddha said: “If a bodhisattva can give up all attributes, it is called Perfection of Generosity ( dānapāramitā ). [If he] can extinguish all he has received and held on to, it is called Perfection of Discipline ( śīlapāramitā ). [If he] is not hurt by the six kinds of dust, it is called Perfection of Patience ( kṣāntipāramitā ). [If he] leaves behind all taking action, it is called Perfection of Vigorous Effort ( vīryapāramitā ). [If he] does not cherish all entities, it is called Perfection of Meditation ( dhyānapāramitā ). [If he] knows all entities have no inborn nature, it is called Perfection of Wisdom ( prajñāpāramitā ).”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

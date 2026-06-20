@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research &amp; essays · Stone Sutras</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <h1 id="page-h"></h1>
+    <p class="lede" id="lede"></p>
+    <div class="pill-row" id="filters"></div>
+    <div id="groups"><div class="spinner">…</div></div>
+  </main>
+
+  <script>
+  SS.ready(async () => {
+    const { el, T, fetchJSON, onLang, DATA } = SS;
+
+    let index = [], volumes = {};
+    try {
+      [index, volumes] = await Promise.all([
+        fetchJSON(DATA + '/articles/index.json'),
+        fetchJSON(DATA + '/articles/volumes.json')
+      ]);
+    } catch (e) {
+      console.error(e);
+      document.getElementById('groups').innerHTML =
+        `<p class="notice">${T('Could not load the essay index.', '無法載入論文索引。')}</p>`;
+      return;
+    }
+
+    // drop records that aren't publishable: no rendered prose, or a scaffold/placeholder
+    // stub (unfilled "XY" templates, GA_LL test scraps, 2018 listing artifacts, empty
+    // titles). `publish` is computed by build-articles.mjs; filtering here means the
+    // Research index never lists a dead link or placeholder junk.
+    index = index.filter(r => r.publish !== false);
+
+    // id -> record map
+    const byId = new Map();
+    for (const r of index) byId.set(r.id, r);
+
+    // type labels
+    const TYPE_LABEL = {
+      'article':     () => T('Essay', '論文'),
+      'site-intro':  () => T('Site introduction', '遺址導論'),
+      'preface':     () => T('Preface', '前言'),
+      'intro':       () => T('Introduction', '導論'),
+      'conventions': () => T('Editorial conventions', '編例'),
+      'impressum':   () => T('Impressum', '版權頁'),
+      'teaser':      () => T('Teaser', '提要')
+    };
+    const typeLabel = t => (TYPE_LABEL[t] ? TYPE_LABEL[t]() : t);
+
+    // prettify a volume key for the group heading (shared helper: "Shandong Volume 2")
+    const prettyVolume = SS.prettyVolume;
+
+    // distinct types present, in a stable preferred order
+    const TYPE_ORDER = ['article', 'site-intro', 'preface', 'intro', 'conventions', 'impressum', 'teaser'];
+    const presentTypes = TYPE_ORDER.filter(t => index.some(r => r.type === t));
+
+    // build groups: volumes (in object order) then a final "Other / unassigned"
+    const assigned = new Set();
+    const groups = [];
+    for (const key of Object.keys(volumes)) {
+      const recs = volumes[key]
+        .map(id => byId.get(id))
+        .filter(Boolean);
+      for (const r of recs) assigned.add(r.id);
+      if (recs.length) groups.push({ name: prettyVolume(key), recs });
+    }
+    const orphans = index.filter(r => !assigned.has(r.id));
+
+    let activeType = 'all';
+
+    function itemRow(r) {
+      const bi = (r.langs || []).includes('zh') && (r.langs || []).includes('en');
+      return el('li', null,
+        el('a', { href: 'article.html?id=' + encodeURIComponent(r.id), text: r.title || r.id }),
+        el('span', { class: 'tag', text: typeLabel(r.type) }),
+        bi ? el('span', { class: 'small', text: ' ' + T('EN · 中文', '中英對照') }) : null);
+    }
+
+    function renderGroups() {
+      const box = document.getElementById('groups');
+      box.innerHTML = '';
+
+      let shown = 0, total = 0;
+      const CAP = 300;
+
+      const blocks = [];
+      const allGroups = groups.concat(
+        orphans.length ? [{ name: T('Other / unassigned', '其他'), recs: orphans }] : []);
+
+      for (const g of allGroups) {
+        const recs = g.recs.filter(r => activeType === 'all' || r.type === activeType);
+        total += recs.length;
+        if (!recs.length) continue;
+        const ul = el('ul', { class: 'list' });
+        for (const r of recs) {
+          if (shown < CAP) { ul.append(itemRow(r)); shown++; }
+        }
+        blocks.push(el('section', null,
+          el('h2', { class: 'group-h', text: g.name }),
+          ul));
+      }
+
+      if (!blocks.length) {
+        box.append(el('p', { class: 'muted', text: T('No items of this type.', '無此類型之項目。') }));
+        return;
+      }
+      for (const b of blocks) box.append(b);
+      if (total > CAP) {
+        box.append(el('p', { class: 'muted',
+          text: T(`Showing ${shown} of ${total}.`, `顯示 ${shown} / ${total} 項。`) }));
+      }
+    }
+
+    function renderFilters() {
+      const row = document.getElementById('filters');
+      row.innerHTML = '';
+      const chips = [['all', T('All', '全部')]]
+        .concat(presentTypes.map(t => [t, typeLabel(t)]));
+      for (const [val, label] of chips) {
+        const b = el('button', {
+          class: 'btn' + (activeType === val ? ' primary' : ''),
+          text: label
+        });
+        b.onclick = () => { activeType = val; renderFilters(); renderGroups(); };
+        row.append(b);
+      }
+    }
+
+    function render() {
+      document.getElementById('page-h').textContent = T('Research & essays', '研究與論文');
+      document.getElementById('lede').textContent = T(
+        'Introductions, prefaces and scholarly essays accompanying the corpus.',
+        '隨附於語料庫之導論、前言與學術論文。');
+      renderFilters();
+      renderGroups();
+    }
+    onLang(render);
+  });
+  </script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JCh_1.3">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">佛說彌勒成佛經</title>
+                <title xml:lang="en">Sutra Spoken by the Buddha on Maitreya Accomplishing Buddhahood</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">JCh_1.3</idno>
+                        <idno type="EDEp">JCh_1.3</idno>
+                        <idno type="jinshi">sutra-000121</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Sutra Spoken by the Buddha on Maitreya Accomplishing Buddhahood</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Ge_Zhang2022"/><citedRange unit="page">24–26</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Ge_Zhang2022"/><citedRange unit="page">21–22; 24</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Taikun-Si_stele_Rueckseite_ohne-Aufsatz.jpg">Rear (north) side of the Taikun Monastery stele with the Sutra on Maitreya Accomplishing Buddhahood; photograph taken in 2018</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JCh_1.3"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《佛説彌勒成佛經》
+<lb n="1"/> 佛<g>說</g><g>弥勒</g>《大正藏》本此處有“下生”二字。成佛<g>經</g>録文根據碑刻抄録，并以《大正藏》本《佛説彌勒下生成佛經》（T#454，14：423c5－425c23）對勘出校。碑刻經題後空格，録文以墨釘（■）標示。■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■門人<g rend="specialfont">𦀇</g><g>川</g>寺<g>寳</g>林、都維<g>那</g><g>廣濟</g>、<g>僧</g>見<g>海</g>、■■■<g>僧慧海</g>、<g>僧</g>法<g>建</g>、<g>僧</g>用<g>真</g>/■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■□前試大理評<g rend="specialfont">𦀇</g><g>事</g>歐<g>陽</g>价書碑身略呈上窄下寬狀，第一行經題下方題名分作兩行。
+<lb n="2"/> 大智<g>舎利</g>弗，<g>能</g><g>随</g>佛<g>轉</g>法輪，佛法之大<g>将</g>，憐<g rend="specialfont">𢚢</g><g>衆</g>生故，<g>白</g>佛言：“世<g>尊</g>！如前<g>後</g><g rend="specialfont">𦀇</g>中<g>說</g>，<g>弥</g><g>勒</g>當下<g>作</g>佛，<g>願</g>欲廣聞<g>弥</g><g>勒</g><g>㓛</g>德、神力、<g>國</g>土<g>㽵</g>嚴之<g>事</g>，<g>衆</g>生以何施、何戒、何<g>慧</g>得見<g>弥</g><g>勒</g>？” <g>尒</g>時，<g>佛</g>告<g>舎利</g>弗：“我<g>今廣</g><g>為</g><supplied reason="lost">汝說，</supplied>
+<lb n="3"/> 當一心聴。<g>舎</g>利弗！四大海水，<supplied reason="lost">以</supplied>漸減少，三千由旬。是時，<g rend="specialfont">𨵁</g>浮提地，長十千由旬，廣八千由旬，平<g>坦</g>如鏡，名華<supplied reason="lost">軟</supplied>草，遍<g>䨱</g>其地；種種樹木，華<g>菓</g>茂<g>盛</g>，其樹悉<g rend="specialfont">𣅜</g><g>髙</g>三十里，城<g>邑</g>次比，鷄<g>飛</g>相及。人<g>夀</g>八<g>萬嵗</g> ，智<g>慧</g><supplied reason="lost">威德，</supplied>
+<lb n="4"/><g>色</g>力<g>具</g><g rend="specialfont">𠯁</g>，安<g rend="specialfont">𨼆</g><g>快</g>樂。唯有三病：一者，便利；二者，飲食；三者，<g>衰</g>老。女人<g>年</g>五百<g>嵗</g>，<g>尒</g>乃行嫁。”“是時有一大城，名翅頭末，長十二由旬，<g>廣</g>七由<supplied reason="lost">旬，</supplied>端<g>嚴</g>殊妙，<g>㽵餝</g>《大正藏》本作“嚴”字，其校勘本宋本、元本、明本和宫本均作“飾”字。清<g>浄</g>，福德之人<g>充</g><g rend="specialfont">𣺏</g>其中。以福<g>徳</g>人故，<g>豊</g>樂安<supplied reason="lost">隠。其城</supplied>
+<lb n="5"/> 七<g>寳</g>，上有<g>樓</g>閣，户<g>牗軒窓</g>，<g rend="specialfont">𣅜</g>是<g>衆</g><g>寳</g>，真珠羅<g>䋄</g>，<g>弥䨱</g>其上；街<g>巷</g>道陌，<g>廣</g>二十里，掃<g>灑</g>清<g>浄</g>。有大力<g>龍</g>王，名曰多羅尸<g>棄</g>；其池近城，<g>龍</g>王<g>宮</g>殿在<g>此</g>池中；常<g>扵夜</g>半，<g>降</g><g rend="specialfont">𢕄</g>細雨，用淹<g>塵</g>土，其地潤澤，譬如《大正藏》本作“若”字，其校勘本宋本、元本、明本和宫本均作“如”字。油<g>塗</g>，<supplied reason="lost">行人往</supplied>《大正藏》本作“行人來往”，其校勘本宋本、元本、明本和宫本均作“行人往來”。此處可容三字，下行第一字是“來”，此依校本補出。
+<lb n="6"/>來，<g>無</g>有坌<g>塵</g>《大正藏》本作“塵坌”，其校勘本元本和宫本均作“坌塵”。。時世人民，福德<g rend="specialfont">𠩄</g><g rend="specialfont">𦤺</g>，巷陌<g>䖏</g><g>䖏</g>，有<g>眀</g>珠柱，<g rend="specialfont">𣅜</g><g>髙</g>十里，其光<g>照</g>《大正藏》本作“明”字，其校勘本宋本、元本、明本和宫本均作“照”字。<g>耀</g>，<g>晝</g>夜<g>无異</g>，燈燭之<g>眀</g>，不復<g>為</g>用。城<g>邑舎</g>宅，及諸里<g>巷</g>，乃至<g>无</g>有細<g rend="specialfont">𢕄</g>土<g>塊</g>，<g rend="specialfont">𥾑</g>以金沙<g>䨱</g>地，<g>䖏</g><g>䖏</g><g rend="specialfont">𣅜</g>有金銀之<g>聚</g>。有大<g>夜</g>叉神，名<supplied reason="lost">跋陁波</supplied>
+<lb n="7"/> 羅<g>賖</g>塞迦，秦言<g rend="specialfont">𠵊</g>教“秦言善教”四字爲雙行夾注。，常<g>護此</g>城，掃<g>除</g>清<g>浄</g>；<g rend="specialfont">𠰥</g>有便利不<g>浄</g>，地裂<g>受</g>之，<g>受巳還</g>合。人命<g>将终</g>，自<g>然</g>行<g>詣塜閒</g>而死。時世<g>安</g>樂，無有怨賊<g>刧竊</g>之患；城<g>邑聚</g>落，<g>无</g><g>閇</g>門者，亦<g>无</g><g>衰</g><g rend="specialfont">𢙉</g>、水火刀兵，及諸飢饉、<g>毒</g><g rend="specialfont">𡧱</g>之<g>難</g>。<supplied reason="lost">人常慈心，</supplied>
+<lb n="8"/><g>恭</g>敬和順，調伏諸根，語言<g>謙</g>遜。”“<g>舎</g>利弗！我<g>今為</g>汝，<g>粗</g>略<g>說</g>彼<g>國</g>界城<g>邑</g>富樂之<g>事</g>。其諸<g>園</g>林，池泉之中，自<g>然</g>而有八㓛<g>徳</g>水，青、紅、赤、白、<g>雜色</g>蓮 華 ，遍<g>䨱</g>其上。其池四<g>邊</g>，四<g>寳</g><g>階</g>道，<g>衆鳥</g>和集，<g>鵝</g>、<g>鴨</g>、<g>鴛鴦</g>、孔<supplied reason="lost">雀、翡翠、鸚</supplied>
+<lb n="9"/><g>鵡</g>、<g>舎利</g>利、鳩<g>那</g>羅、<g>耆</g>婆<g>耆</g>婆<g>䓁</g>，諸妙音<g>鳥</g>，常在其中；<g rend="specialfont">𣸪</g>有<g>異類</g>妙音之鳥，不可<g>稱</g><g rend="specialfont">𢿘</g>。<g>菓樹</g>香樹，<g>充</g><g rend="specialfont">𣺏</g>國內。<g>尒</g>時<g rend="specialfont">𨵁</g>浮提中，常有好香，譬如香山，流水<g>羙</g>好，味甘<g>除患</g>，雨澤<g>随</g>時，<g>䅽</g>稼滋<g>茂</g>，不生草<g>穢</g>，一種七<supplied reason="lost">穫，用㓛甚</supplied>
+<lb n="10"/> <g>少</g>，<g rend="specialfont">𠩄</g><g rend="specialfont">𠬧</g><g>甚</g>多，食之香<g>羙</g>，<g rend="specialfont">𣱖</g>力<g>充</g>實。”“其<g>國尒</g>時，有<g>轉</g>輪王，名曰<g>蠰</g>佉，有四種兵，不以威武治四天下。其王千子，<g>勇</g>健多力，<g>能</g>破怨敵。王有七<g>寳</g>：金輪<g>寳</g>、<g rend="specialfont">𤉢</g><g>寳</g>、馬<g>寳</g>、珠<g>寳</g>、女<g>寳</g>、主<g>蔵</g><g>寳</g>、主兵<g>寳</g>。又其<g>國</g>土，有七<supplied reason="lost">寳臺，舉髙</supplied>
+<lb n="11"/>千丈，千頭千輪，<g>廣</g>六十丈。又有四大<g>蔵</g>，一一大<g>蔵</g>，各有四億小<g>蔵</g><g>圍遶</g>：伊<g>勒鉢</g>大<g>蔵</g>在<g>乹</g><g>陁</g>羅<g>國</g>、<g>般</g>軸迦大<g>蔵</g>在<g>弥</g>提《大正藏》本作“緹”字，其校勘本宋本、元本、明本和宫本均作“提”字。羅<g>國</g>、<g>賔</g>伽羅大<g>蔵</g>在<g>湏</g>羅<g>咤國</g>、蠰佉王大<g>蔵</g>在波羅 奈<g>國</g>。<g>此</g>四大<g>蔵</g>，<g>縱廣</g>千由<supplied reason="lost">旬，𣺏中珍寳，</supplied>
+<lb n="12"/>各有四億小<g>蔵</g>附之；有四大<g>龍</g>王，各自守<g>護</g>。<g>此</g>四大<g>蔵</g>及諸小<g>蔵</g>，自<g>然</g>踊出，<g>形</g>如蓮華，<g>无</g>殃<g rend="specialfont">𢿘</g>人，<g rend="specialfont">𣅜</g>共<g>往</g><g>觀</g>。是時<g>衆</g><g>寳</g>，<g>无</g>守<g>護</g>者，<g>衆</g>人見之，心不<g>貪着</g>，<g>棄</g>之<g>扵</g>地，<g>猶</g><g rend="specialfont">𠰥</g><g>瓦</g>石、草木、土<g>塊</g>。時人見者，<g rend="specialfont">𣅜</g>生<supplied reason="lost">猒心，而作是</supplied>
+<lb n="13"/><g rend="specialfont">𢗁</g>：<g>往</g>昔<g>衆</g>生，<g>為此寳</g>故，共相<g>殘</g><g rend="specialfont">𡧱</g>，更相偷<g>刧</g>、欺誑、<g>妄</g>語，<g>令</g>生<g>死</g>罪<g>縁</g>，展<g>轉増</g>長。翅頭末城，<g>衆</g><g>寳</g>羅<g>䋄</g>，<g>弥䨱</g>其上，<g>寳</g>鈴<g>㽵</g>嚴，<g rend="specialfont">𢕄</g>風吹動，其聲和雅，如扣鐘<g>磬</g>。”“其城中有大婆羅門主，名曰妙<g>梵</g>；婆羅門<supplied reason="lost">女，名曰梵摩波</supplied>
+<lb n="14"/> 提；<g>弥</g><g>勒</g>託生，以<g>為</g>父<g>母</g>，身<g>紫</g>金<g>色</g>，三十二相，<g>衆</g>生視之，<g>无</g>有<g>猒</g><g rend="specialfont">𠯁</g>，身力無量，不可思議，光<g>眀照耀</g> ，<g>无</g><g rend="specialfont">𠩄</g><g>鄣</g>碍，日月火珠，都不<g rend="specialfont">𣸪</g>現。身長千尺，<g>胸廣</g>三十丈，面長二 丈四尺，身<g>體具</g><g rend="specialfont">𠯁</g>，端正<g>无</g>比，成<g>就</g><supplied reason="lost">相好，如鑄金像。</supplied>
+<lb n="15"/><g>肉</g>眼清<g>浄</g>，見十由旬，常<g>光</g>四<g>照</g>；面百由旬，日月珠火，光不復現，<g>但</g>有佛光，殊妙<g>苐</g>一。“<g>弥</g><g>勒</g>菩<g>薩</g>，<g>觀</g>世<g>五</g>欲，<g rend="specialfont">𦤺</g>患<g>甚</g>多，<g>衆</g>生<g>沉歿</g>，在大生<g>死</g>，<g>甚</g>可憐<g rend="specialfont">𢚢</g>；自以如是正<g rend="specialfont">𢗁</g><g>觀</g>故，不<g>樂</g>在家。時<g>蠰</g>佉王，共諸<supplied reason="lost">大臣，持此寳臺，</supplied>
+<lb n="16"/> 奉上<g>弥</g><g>勒</g>；<g>弥</g><g>勒</g><g>受</g><g>巳</g>，施諸婆羅門；婆羅門<g>受</g><g>巳</g>，即便<g>毀壊</g>，各共<g>分</g>之。<g>弥</g><g>勒</g>菩<g>薩</g>，見<g>此</g>妙臺，<g>湏㬰無</g>常，知一<g>切</g>法，<g rend="specialfont">𣅜</g>亦磨滅；<g>脩</g><g>无</g>常相 ，出家<g>學</g>道，生<g>扵</g><g></g><g>龍</g>華菩提<g>樹</g>下，樹莖枝<g>葉</g>，<g>髙</g>五十里，<g>即</g>以<supplied reason="lost">出家日，得阿耨多</supplied>
+<lb n="17"/>羅三<g rend="specialfont">𦴭</g>三菩<g>提</g>。<g>尒</g>時，諸天<g>龍</g>神王，不現其身，而<g>雨</g>華香，供<g>飬扵</g>佛；三千大千世界，<g rend="specialfont">𣅜</g>大<g>震</g>動，佛身出<g>光</g>，<g>照</g><g>无</g>量<g>國</g>，應可<g>度</g>者，<g rend="specialfont">𣅜</g><g>淂</g>見佛。“<g>尒</g>時，人民各作是<g rend="specialfont">𢗁</g>：‘ 我<g>䓁</g> <g>雖</g>復千萬億<g>嵗</g>，受五欲<g>樂</g>，不<g>能</g><supplied reason="lost">得免，三悪道苦，妻</supplied>
+<lb n="18"/>子<g>財産</g>，<g rend="specialfont">𠩄</g>不<g>能救</g>，世<g>閒無</g>常，命<g>難</g>久<g>保</g>；我等<g>今</g>者，宜於佛法，<g>脩</g>行梵行。’<g>作</g>是<g rend="specialfont">𢗁</g><supplied reason="lost">巳，</supplied>出家<g>學</g>道。時<g>蠰</g>佉王，亦共八<g>萬</g>四千大臣，<g>恭</g>敬<g>圍遶</g>，出家<g>學</g>道；復有八<g>萬</g>四千諸婆羅門，<g>聡眀</g>大智，<g>扵</g>佛法<supplied reason="lost">中，亦共出家；復有長</supplied>
+<lb n="19"/>者，名<g>湏</g>達<g>那</g>，<g>今湏</g>達長者是，是人亦<g>與</g>八<g>萬</g>四千人，俱共出家。<g>復</g>有梨<g>師</g>達多、<g rend="specialfont">𠖐</g><g>蘭那</g>兄弟，亦<g>與</g>八<g>萬</g>四千人出家。<g rend="specialfont">𣸪</g>有二大臣，一名<g rend="specialfont">𣃼</g><g rend="specialfont">𣞀</g>，二名<g>湏</g><g>㬅</g>，王<g rend="specialfont">𠩄</g><g>受</g> 重，亦<g>與</g>八<g>萬</g>四千人<g>俱</g>，<g>扵</g>佛法<supplied reason="lost">中出家；蠰佉王寳女，</supplied>
+<lb n="20"/> 名<g>舎</g><g>弥</g>婆帝，<g>今毗</g><g>舎</g>佉是 ，亦<g>與</g>八<g>萬</g>四千 <g>綵</g>女，俱共出家。<g>蠰</g>佉王太子，名曰天<g>色</g>，<g>今提</g>婆娑<g>那</g>是，亦<g>與</g>八<g>萬</g>四千人，俱共出家。<g>弥</g><g>勒</g>佛親族，婆羅門子，名<g>湏</g>摩提，利根智<g>慧</g>，<g>今</g>欝多<g>羅</g>是，亦<g>與</g><supplied reason="lost">八萬四千人俱，扵佛法中出</supplied>
+<lb n="21"/> 家。如是<g>䓁無</g>量千<g>萬</g>億<g>衆</g>，見世苦<g>惱</g>，<g rend="specialfont">𣅜</g><g>扵</g><g>弥</g><g>勒</g>佛法中出家。”“<g>尒</g>時<g>弥</g><g>勒</g>佛，見諸大<g>衆</g>，<g>作</g>是<g rend="specialfont">𢗁</g>言：‘<g>今</g>諸人<g>䒭</g>，不以生天<g>樂</g>故，亦復不<g>為今</g>世<g>樂</g>故，來至我<g rend="specialfont">𠩄</g>，<g>但為</g><g rend="specialfont">𣵀</g><g>槃</g>常<g>樂</g>因<g>縁</g>。是諸人<g>䒭</g>，<g rend="specialfont">𣅜</g><supplied reason="lost">扵佛法中，種諸𠵊根，釋</supplied>
+<lb n="22"/>迦<g rend="specialfont">𠫚</g><g rend="specialfont">𡰱</g>佛遣來付我，是故<g>今</g>者，<g rend="specialfont">𣅜</g><g>来</g>至我<g rend="specialfont">𠩄</g>，我<g>今受</g>之。是諸人<g>䓁</g>，<g>㦯</g>以<g>讀</g>誦，<g>分</g>別決<supplied reason="lost">定，</supplied><g>脩姤</g>路、<g>毗</g><g rend="specialfont">𡰱</g>、阿<g>毗</g>曇<g>蔵</g>，<g>脩</g>諸<g>㓛</g>德，<g>来</g>至我<g rend="specialfont">𠩄</g>。<g>㦯</g>以<g>衣</g>、食施人，持戒智<g>慧</g>，<g>脩此</g>㓛德，<g>来</g>至我<g rend="specialfont">𠩄</g>。<g>㦯</g>以<g>幡</g>蓋、<supplied reason="lost">華香，供飬扵佛，脩此㓛</supplied>
+<lb n="23"/>德，來至我<g rend="specialfont">𠩄</g>。<g>㦯</g>以布施、持<g>齋</g>，<g>脩習</g>慈心，行<g>此㓛</g>德，來至我<g rend="specialfont">𠩄</g>。<g>㦯為</g>苦<g>惱衆</g>生，令其得樂，<g>脩</g><g>此㓛</g>德，來至我<g rend="specialfont">𠩄</g>。<g>㦯</g>以持戒、<g>忍辱</g>，<g>脩</g>清<g>浄</g>慈，以<g>此㓛</g>德，<g>来</g>至我<g rend="specialfont">𠩄</g>。<g>㦯</g>以施<g>僧</g>常食，<g>齋講設㑹</g>供<supplied reason="lost">飬飯食，脩此㓛德，來至我</supplied>
+<lb n="24"/><g rend="specialfont">𠩄</g>。<g>㦯</g>以持戒、多聞，<g>脩</g>行禪定，<g>无</g>漏智<g>慧</g>，以<g>此㓛</g>德，<g>来</g>至<g>我</g><g rend="specialfont">𠩄</g>。<g>㦯</g>有<g>起塔</g>、供<g>飬舎</g>利，以<g>此</g>㓛德，來至我<g rend="specialfont">𠩄</g>。<g rend="specialfont">𠵊</g><g>㦲</g>，<g>釋</g>迦<g rend="specialfont">𠫚</g><g rend="specialfont">𡰱</g>佛！<g>能</g><g rend="specialfont">𠵊</g>教化如是<g>䓁</g>百千<g>萬</g>億<g>衆</g>生，令至我<g rend="specialfont">𠩄</g>。’”“<g>弥</g>勒佛如是三稱<supplied reason="lost">讃釋迦𠫚 𡰱佛，然後說法，</supplied>
+<lb n="25"/>而<g>作</g>是言：‘汝等<g>衆</g>生，<g>能為</g>難<g>事</g>，於彼<g>悪</g>世，<g>貪</g>欲、嗔恚、<g>愚</g>癡、迷<g>惑</g>、短命人中，<g>能</g><g>脩</g>持戒，作諸㓛德，<g>甚為㠻</g>有。<g>尒</g>時<g>衆</g>生，不識父<g>母</g>；沙門、婆羅門，不知道法，<g>互</g>相<g>惱</g><g rend="specialfont">𡧱</g>，近刀兵<g>刧</g>，<g>深着五</g>欲，嫉<supplied reason="lost">妬諂曲，佞濁邪僞，無憐𢚢</supplied>
+<lb n="26"/> 心，更相 <g>煞</g><g rend="specialfont">𡧱</g>，食<g>肉</g>飲血。汝<g>䓁</g><supplied reason="lost">能扵其</supplied>中，<g>脩</g>行<g rend="specialfont">𠵊</g><g>事</g>，是<g>為㠻</g>有。<g rend="specialfont">𠵊</g><g>㦲</g>，<g>釋</g>迦<g rend="specialfont">𠫚</g><g rend="specialfont">𡰱</g>佛！以<supplied reason="lost">大</supplied>悲心，<g>能</g>於苦<g>惱衆</g>生之中，<g>說</g>誠實語，示我當來，<g>度脫</g>汝<g>䓁</g>；如是之<g>師</g>，<g>甚為難遇</g>，<g>深</g>心<g>憐</g><g rend="specialfont">𢚢</g>，<g>悪</g>世<g>衆</g>生，<supplied reason="lost">救𢬌苦惱，令得安隠。釋迦</supplied>
+<lb n="27"/><g rend="specialfont">𠫚</g><g rend="specialfont">𡰱</g>佛，<g>為</g>汝<g>䓁</g>故，以頭布施，<g>割截</g>耳、鼻、手、<g rend="specialfont">𠯁</g>、支體，<g>受</g>諸苦<g>惱</g>、以利汝<g>䓁</g>。’”“<g>弥</g><g>勒</g>佛如是<g rend="specialfont">𨳩</g>導，安慰<g>无</g>量<g>衆</g>生，令其<g>歡</g><g rend="specialfont">𠶮</g>，<g>然後說</g>法；福德之人，<g>充</g><g rend="specialfont">𣺏</g>其<g rend="specialfont">𠩄</g>，<g>恭</g>敬信<g>受</g>，<g>渇</g>仰大<g>師</g>，各欲<g>聞</g>法，<g rend="specialfont">𣅜</g><supplied reason="lost">作是𢗁：‘五欲不淨，衆苦之本，</supplied>
+<lb n="28"/> 又<g>能</g><g>除捨憂</g> 戚 愁<g>惱</g>，知苦樂法<g rend="specialfont">𣅜</g>是<g>无</g>常。’<g>弥</g><g>勒</g>佛觀<g>察</g>，時<g>㑹</g>大<g>衆</g>，心<g>凈調</g>柔，<g>為說</g>四諦，聞者同時<g>淂</g><g rend="specialfont">𣵀</g><g>槃</g>道。”“<g>尒</g>時<g>弥</g><g>勒</g>佛<g>扵</g>華林<g>園</g>，其<g>園縱廣</g>，一百由旬，大<g>衆</g><g rend="specialfont">𣺏</g>中。初<g>㑹</g><g>說</g>法，九十六<supplied reason="lost">億人得阿羅漢；苐二大㑹說法，九</supplied>
+<lb n="29"/> 十四億人得<g>阿</g>羅<g>漢</g>；<g>苐</g>三大<g>㑹</g>，九十二億人得<g>阿</g>羅漢。<g>弥</g><g>勒</g>佛既<g>轉</g>法輪，<g>度</g>天人已，<g>将</g>諸弟子，入城<g rend="specialfont">𠧒</g>食。<g>无</g>量<g>浄</g>居天<g>衆</g>，<g>恭</g>敬從佛，入翅頭末城。當入城時，現種種神力，<g>无</g>量<g>變</g>現。<g>釋</g><supplied reason="lost">提桓因與欲界諸天，梵天王</supplied>
+<lb n="30"/> <g>與色</g>界諸天，作百千<g rend="specialfont">𠇞</g>樂，歌詠佛德，<g>雨</g>天諸<g>華</g>，<g rend="specialfont">𣃼</g><g rend="specialfont">𣞀</g>末香，供<g>飬</g>於佛；街巷道陌，樹諸<g>幡</g><g>盖</g>，<g>燒衆</g>名香，其<g rend="specialfont">𤇆</g><g rend="specialfont">𠰥</g>雲。世<g>尊</g>入 時，大梵天王<g>釋</g>提桓因，合掌<g>恭敬</g>以<g>偈讃</g>言 ：■“‘<g>正</g>遍知者二<g rend="specialfont">𠯁</g><supplied reason="lost">尊，天人世閒無與䓁，十</supplied>
+<lb n="31"/>力世<g>尊甚㠻</g>有，■<g>无</g>上<g>㝡勝</g>良福田；■其供<g>飬</g>者生天上，■<g rend="specialfont">𥟵</g>首<g>无</g>比大精進。’”■“<g>尒</g>時，天、人、羅<g rend="specialfont">𠛴</g><g>䓁</g>，見大力<g>魔</g>，佛降伏之，千<g>萬</g>億<g>无</g>量<g>衆</g>生，<g rend="specialfont">𣅜</g>大<g>歡</g><g rend="specialfont">𠶮</g>，合掌唱言：‘<g>甚為㠻</g>有！<g>甚為㠻</g><supplied reason="lost">有！如來神力，㓛德具𠯁，不可思</supplied>
+<lb n="32"/> 議。’是時，天人以種種<g>雜色</g>蓮 華 ，及<g>㬅陁</g>羅 華，散佛前地，積至于<g>膝</g>，諸天<g>空</g>中，<g>作</g>百千<g rend="specialfont">𠇞</g>樂，歌<g>歎</g>佛德。<g>尒</g>時，<g>魔</g>王於初<g>夜</g>、後<g>夜</g>，<g>覺</g>諸人<g>民</g>，作如是言：‘汝<g>䓁</g>既<g>得</g>人身，值<g>遇</g>好時，不應竟<supplied reason="lost">夜，眠睡覆心；汝䓁𠰥立、𠰥坐，常</supplied>
+<lb n="33"/><g>勤</g>精進<g>正</g><g rend="specialfont">𢗁</g>，諦<g>觀</g>五<g>隂</g>，無常、苦、空、無我。汝<g>䓁</g>勿<g>為</g>放<g>𨓜</g>，不行佛教，<g rend="specialfont">𠰥</g><g>起悪</g>業，<g>後</g>必<g rend="specialfont">𦤺</g><g>悔</g>。’時街<g>巷男</g>女，<g rend="specialfont">𣅜</g><g>効此</g>語言：‘汝<g>䓁</g>勿<g>為</g>放<g>𨓜</g>，不行佛教，<g rend="specialfont">𠰥</g><g>起悪</g>業，<g>後</g>必有<g>悔</g>；<g>當勤</g>方便，精進求<supplied reason="lost">道，莫失法利，而徒生徒死也；如</supplied>
+<lb n="34"/>是大<g>師</g>，<g rend="specialfont">𢬌</g><g>苦</g><g rend="specialfont">𢙉</g>者，<g>甚為難遇</g>，堅固精進，當得常樂<g rend="specialfont">𣵀</g><g>槃</g>。’”“<g>尒</g>時，<g>弥</g><g>勒</g>佛諸弟子，普<g rend="specialfont">𣅜</g>端<g>正</g>，威儀<g>具</g><g rend="specialfont">𠯁</g>，<g>猒</g>生老病<g>死</g>，多聞廣<g>學</g>，守護法<g>蔵</g>，行<g>扵</g>禪定，得<g>離</g>諸欲，如鳥出<g rend="specialfont">𣫘</g>。<g>尒</g>時，<g>弥</g><g>勒</g>佛<supplied reason="lost">欲往長老大迦葉𠩄，即與四衆俱，</supplied>
+<lb n="35"/>就耆闍崛山，扵山頂上，見大迦<g>葉</g>。時<g>男</g>女大<g>衆</g>，心<g rend="specialfont">𣅜</g><g>驚怪</g>。<g>弥</g><g>勒</g>佛<g>讃</g>言：‘大迦<g>葉</g>比丘，是<g>釋</g>迦<g rend="specialfont">𠫚</g><g rend="specialfont">𡰱</g>佛大弟子，<g>釋</g>迦<g rend="specialfont">𠫚</g><g rend="specialfont">𡰱</g>佛<g>扵</g>大<supplied reason="lost">衆</supplied>中，常<g rend="specialfont">𠩄</g><g>讃</g>歎，頭<g>陁</g><g>苐</g>一；通達禪<g>㝎解脫</g>三昧，是人<supplied reason="lost">雖有大神力，而無髙心，能令衆</supplied>
+<lb n="36"/> 生，得大<g>歡</g><g rend="specialfont">𠶮</g>，常<g rend="specialfont">𢚢</g>下賤、<g>貧</g><g rend="specialfont">𢙉</g><g>衆</g>生， ’<g>弥</g><g>勒</g>佛<g>讃</g>大迦<g>葉骨</g>身言：‘<g rend="specialfont">𠵊</g><g>㦲</g>，大神德，<g>釋師</g>子大弟子大迦<g>葉</g>，於彼<g>悪</g>世，<g>能</g><g>脩</g>其心。’<g>尒</g>時，大<g>衆</g>見大迦<g>葉</g><g>為弥</g><g>勒</g>佛<g rend="specialfont">𠩄</g><g>讃</g>，百千億人，因是<g>事巳</g>，<g>猒</g><supplied reason="lost">世得道；是諸人䓁，𢗁釋迦𠫚 𡰱</supplied>
+<lb n="37"/>佛，於<g>悪</g>世中，教化<g>无</g>量<g>衆</g>生，令得具六神通，成<g>阿</g>羅<g>漢</g>。<g>尒</g>時，<g>說</g>法之<g>䖏</g>，<g>廣</g>八十由旬，長百由旬；其中大<g>衆</g>，<g rend="specialfont">𠰥</g>坐<g rend="specialfont">𠰥</g>立，<g rend="specialfont">𠰥</g>近<g rend="specialfont">𠰥</g><g>遠</g>，各各自見佛在其前，<g>獨為說</g>法。”“<g>弥</g><g>勒</g>佛住世六<g>萬嵗</g>，<supplied reason="lost">憐𢚢衆生，令得法眼；滅度之後，</supplied>
+<lb n="38"/>法住<g>扵</g>世，<g>亦</g>六<g>萬嵗</g>。汝<g>䓁冝</g>應精進，<g rend="specialfont">𤼲</g>清<g>浄</g>心，<g>起</g>諸<g rend="specialfont">𠵊</g>業，得見世間燈<g>眀</g><g>弥</g><g>勒</g> 身，必無<g>疑</g>也。”佛<g>說</g>是<g rend="specialfont">𦀇</g><g>巳</g>，<g>舎</g>利弗<g>䓁歡</g><g rend="specialfont">𠶮</g><g>受</g>持。
+<lb n="39"/> 《佛<g>說</g><g>弥</g><g>勒</g><supplied reason="lost">成佛</supplied><g>經</g>》一卷 
+<lb n="40"/> 俗弟子田<g>瓊</g>琳、方<g>景</g>順、焦仙童、張濯、倪閏、張澄、聶言。 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The Taishō version of this sutra, the Sutra Spoken by the Buddha on Maitreya’s Rebirth Below and Accomplishing Buddhahood (Fo shuo Mile xiasheng chengfo jing 佛説彌勒下生成佛經; T#454, 14: 423c5–425c23) has been translated into English in 15–25.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

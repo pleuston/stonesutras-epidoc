@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HSY_8">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">趙勝、習仵興和二年造像題記</title>
+                <title xml:lang="en">Votive Inscription of 540 by Zhao Sheng and Xi Wu</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>HSY（摩崖原石）</repository>
+                        <idno type="inventory">HSY_8</idno>
+                        <idno type="EDEp">HSY_8</idno>
+                        <idno type="jinshi">sutra-000106</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Votive Inscription of 540 by Zhao Sheng and Xi Wu</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0540" when-custom="興和:2" period="sino:dynasty:dongwei" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-huangshicliff"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：黄石崖8號拓片。中國國家圖書館藏品，繆荃孫舊藏。刊於《北京圖書館藏中國歷代石刻拓本匯編》第6册：第66頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4278</citedRange></bibl>
+                        <bibl><ref target="#Lichengjinshixukao"/><citedRange unit="page">396</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong1996"/><citedRange unit="page">44</citedRange></bibl>
+                        <bibl><ref target="#Okada1997"/><citedRange unit="page">37</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">7</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="HSY_8.jpg">Rubbing A of HSY 8</ref></bibl>
+                        <bibl><ref target="HSY_8_scenery_DSC3036.jpg">Niche 12 with four standing Buddha figures and the votive inscription HSY 8 below</ref></bibl>
+                        <bibl><ref target="HSY_8_Kyoto.jpg">Rubbing C of HSY 8</ref></bibl>
+                        <bibl><ref target="HSY_8_stone_DSC3034.jpg">Yellow Stone Cliff, votive inscription HSY 8; photograph taken in 2012</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HSY_8"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>興和二<g>年</g>九月十七日，清信
+<lb n="2"/>士女<g>趙</g><g>勝</g>、<g>習</g>仵二人，<g>敬</g>造
+<lb n="3"/><g>弥</g><g>勒</g>石像三軀。<g>願</g>生生
+<lb n="4"/>世世直遇<g>弥</g><g>勒</g>，現在
+<lb n="5"/>居<g>眷</g>，常<g>与</g>居，一時成佛。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>On the seventeenth day of the ninth month of the second year of the xinghe era [November 1, 540], the lay man and woman of pure faith, Zhao Sheng and Xi Wu, both respectfully made three stone images of Maitreya. They pray that they will, life after life, directly encounter Maitreya, and that their family members in this life will forever be granted [good] abodes, and that they will become Buddhas at the same time.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,519 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+    <seriesStmt>
+        <!-- Titel und Kürzel des Bandes in @n -->
+        <title n="sichuan_volume2" xml:lang="en">Sichuan Volume 2</title>
+        <title n="sichuan_volume2" xml:lang="zh">四川省第二卷</title>
+        <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+        <biblScope unit="chapter" n="5"/>
+    </seriesStmt>
+    <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date/>
+                <respStmt>
+                    <name/>
+                </respStmt>
+                <item/>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Chen_Deathbed_Injunction">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">《佛臨般涅槃略說遺教經》</head>
+                <head type="author">陳 世 崇</head>
+                <p>《佛臨般涅槃略說遺教經》，<note>《大正藏》作《佛垂般涅槃略說教誡經》，T#389, 12: 1110c12－1112b22。感謝船山徹教授在拙文撰稿期間，就相關研究資料給予寶貴的建議。</note>通常略稱為《遺教經》，是數本關於佛陀入涅槃前最後教誨的涅槃部類經典之一。臥佛院<hi rend="bold">33</hi>號窟內正面<foreign xml:lang="en">e</foreign>牆刻有完整的該經經文。在其兩側，分別有《六門陀羅尼經》和<foreign xml:lang="en">d</foreign>牆《灌頂經》卷十二與卷十一，以及<foreign xml:lang="en">f</foreign>牆《金剛經》和《賢愚經》刻經。
+                    《遺教經》敘述佛陀於入滅前，對諸比丘，就出家眾的戒律、道德約束、實踐佛陀所說法等議題，作最後的教諭。在東亞許多佛教寺院，這部簡短的佛經是關於僧侶戒律的必讀經典。該經特別為禪宗所重，自宋朝以降，與《四十二章經》、《溈山警策》並稱“佛祖三經”。<note>《佛光大辭典》<ref type="biblio" target="foguang_cidian2012">第2652頁</ref>。《電子佛教辭典》<ref type="biblio" target="Muller_Yijiaojing"/>。</note>
+                    唐太宗（626－649年在位）與宋真宗（997－1022年在位）都頒行過流通該經的敕令，<note>《遺教經補註》R, 59: 9a1－b3。</note>該經常見於南北朝和隋唐時期的佛教刻經碑。<note>張總<ref type="biblio" target="ZhangZong2009"/>。路遠<ref type="biblio" target="LuYuan2009"/>。趙洲<ref type="biblio" target="ZhaoZhou2010a">第21頁；第55－57頁</ref>。</note>
+                </p>
+                <div>
+                    <head>《遺教經》之緣起</head>
+                    <p>關於《遺教經》起源的議題，學者們對此關注已久，這是由於該經與據稱為公元1、2世紀、
+                        傳說中的印度偉大哲學家與詩人馬鳴菩薩所著知名佛傳史詩《佛所行讚》（梵文 <hi rend="italic">
+                            <foreign xml:lang="en">Buddhacarita</foreign>
+                        </hi>）<note>二十八品《佛所行讚》T#192, 4: 1a2－54c8，亦稱《佛本行經》，《大正藏》中另有同名三十一品《佛本行經》T#193, 4: 54c11－115b12。</note>第二十六品的內容極為相似。<note>境野黃洋<ref type="biblio" target="Sakaino1928">第189－204頁</ref>。《新·仏典解題事典》<ref type="biblio" target="ShinButtenkaidaijiten1993">第74－75頁</ref>。</note>《佛所行讚》現存梵文、漢文和藏文三個版本。
+                        在《大正藏》中，漢譯本《佛所行讚》據傳為與鳩摩羅什（344－413）同時代的曇無讖（385－433）所譯。不過大南竜升根據對現存早期漢譯佛經經錄所做比對研究，
+                        認為該經應為涼州出身的寶雲（376－449）所譯，而非曇無讖。<note>大南竜昇<ref type="biblio" target="Ominami2002"/>，轉引魏查理<ref type="biblio" target="Willemen2009">第xiv－xv頁</ref>。</note>現存該經的漢文與藏文譯本（藏譯本現存卷本約為13世紀所寫）皆有二十八卷，<note>
+                            <ref type="biblio" target="Jackson1997">第54頁</ref>。魏查理<ref type="biblio" target="Willemen2009">第xiii頁</ref>。</note>敘述內容涵蓋佛陀的一生，直到佛陀入滅以及之後佛遺骨舍利的分配為止。
+                        相較之下，梵文本內容僅有十四卷。關於這個問題，畢爾（<foreign xml:lang="en">Samuel Beal</foreign>） 認為：</p>
+                    <quote>[相較於其他文體]，一篇詩作的原本是較不容易被另一個作者加以擴充延伸的，再者，我們難以想像，像馬鳴這樣傑出的作家，
+                        會在其所撰寫的佛傳裡，略過了他最敬重的英雄釋尊入滅的情節，尤其是相關的資料唾手可得，而且無庸置疑，會因增添這段引人的情節而增加詩的戲劇性效果。
+                        因此，我們似乎能夠較為合理地推論，現存梵文本<hi rend="italic">
+                            <foreign xml:lang="en">Buddhacarita</foreign>
+                        </hi>是原本的殘抄本，而漢文本所呈現的，則譯自完整的原稿本。<note>畢爾
+                            <ref type="biblio" target="Beal1883">第xxxii－xxxiii頁</ref>。</note>
+                    </quote>
+                    <p>就語言學上來講，藏文本在語意結構上相當接近梵文本，相較之下漢文本只是單純簡化版的意譯。<note>
+                            <ref type="biblio" target="Cowell1893">第v頁</ref>。<ref type="biblio" target="Johnston1935">第xviii－xxii頁</ref>。</note>
+                        魏查理（<foreign xml:lang="en">Charles Willemen</foreign>） 認為，
+                        梵文本呈現的史詩般的文學造詣屬於世界文學範疇的等級，而漢譯本則每每簡化梵文本較複雜深奥的敘述，其較平易近人的語文風格，
+                        應是針對一般讀者。<note>魏查理
+                            <ref type="biblio" target="Willemen2009">第xiv頁</ref>，轉引<ref type="biblio" target="Johnston1935">第一卷：第xxi頁</ref>。</note>藉由參考<foreign xml:lang="en">Friedrich Weller</foreign>未完成的藏文譯本，
+                        以及比對藏文與漢文譯本（特別是藏文本）的內容，<foreign xml:lang="en">Edward H. Johnston</foreign>嘔心瀝血的努力讓現存梵文本中遺缺的《遺教經》的後半部得以重現。
+                        重構的全本第二十六品在內容上與《遺教經》的確極為相似。</p>
+                    <p>至於《遺教經》的內容，根據保坂玉泉的分析，可以區分為關於佛陀入寂過程的敘述與佛陀最後闡述的教誨兩個部分。
+                        他的研究表明，這兩部分所包含的所有章節幾乎都可在法顯所譯《大般涅槃經》<note>法顯譯《大般涅槃經》T#7, 1: 191b1－207c12。</note>和漢譯《阿含經》
+                        等找到相對應的內容。<note>保坂玉泉<ref type="biblio" target="Hosaka1939"/>。</note>在現存佛教經錄裡，《遺教經》最早出現在僧祐所著《出三藏記集》，<note>《出三藏記集》T#2145, 55: 1a2－114a23。</note>
+                        著錄為鳩摩羅什所譯佛經之一。<note>《出三藏記集》T#2145, 55: 11a10。</note>此後兩部隋代編著的《眾經目錄》，
+                        該經歸類為小乘經單本一類。<note>法經《眾經目錄》T#2146, 55: 128c15。彥琮《眾經目錄》T#2147, 55: 154b26。</note>不過，後來因為受到真諦
+                        （499－569）所譯，傳為天親（或世親）菩薩所著《遺教經論》<note>《遺教經論》T#1529, 26: 283a2－291a26。</note>的影響，
+                        視《遺教經》為小乘經的看法產生了戲劇化的轉變。《遺教經論》從大乘佛教的角度解讀《遺教經》，<note>《遺教經論》T#1529, 26: 283c9。</note>這樣的觀點深切地改變了中國佛教徒對《遺教經》的理解。
+                        因此，自《開元釋教錄》（編纂於730年）以降，佛教經錄把《遺教經》皆歸為大乘經典。<note>《開元釋教錄》T#2154, 55: 604a26。</note>此外，《遺教經》末節佛陀的最後教諭提到
+                        “如來法身常在而不滅”。“法身不滅”的概念在大乘佛教裡得到進一步強調，特別是在大乘《涅槃經》等與如來藏學派相關的經典中，
+                        與認為由於法身等同於如來、法身亦等同於如來藏（佛性），以至佛性也是永恆不滅的“佛性觀”密切地結合。<note>廣興<ref type="biblio" target="GuangXing2005">第87－89頁</ref>。</note>
+                        在歷史上，《遺教經》為大乘抑或是小乘經，不斷引起不同意見的佛教僧侶和學者的爭論。<note>張火慶<ref type="biblio" target="ZhangHuoqing1990">第215－218頁</ref>。</note>
+                    </p>
+                </div>
+                <div>
+                    <head>《遺教經》之內容</head>
+                    <p>《遺教經》的敘述背景與巴利文本《大涅槃經》和法顯（或是佛陀跋陀羅）的漢譯本《大般涅槃經》中
+                        “世尊最終的教誡”的章節相同，不過《遺教經》關於佛陀最後教誡的內容與後兩者有顯著不同。依照《遺教經論》的解釋，
+                        《遺教經》的內容可分為七個段落。<note>《遺教經論》T#1529, 26: 283a15。<foreign xml:lang="en">Philip Karl Eidmann</foreign>在他的《遺教經》英文譯本中依據真諦的專著也將經文內容分為七個段落，見<ref type="biblio" target="Eidmann2004">第110－117頁</ref>。</note>
+                    </p>
+                    <p>首段“序分”，陳述“世尊最終教誡”的背景，起於佛陀度化最後弟子須跋陀羅之後，於娑羅雙樹間、臨般涅槃之際。
+                        第二段落始於佛陀向諸弟子宣示，在其滅度之後，諸弟子應當以波羅提木叉為師，即佛教僧侶所應遵守的戒律。
+                        此一宣示，依巴利文本《大涅槃經》和《大般涅槃經》所述，除了戒律之外，包括佛所說的種種妙法也應為眾比丘之師。
+                        於此宣告之後，接下來巴利文本與《大般涅槃經》皆有記述佛陀指示諸比丘在其入滅後應按照各自次第，相互稱謂；
+                        廢除針對細過的處罰規定；以及對車匿比丘處以“勿與共語”的重懲等內容。相較之下，在《遺教經》中，
+                        佛陀教誡的內容與此兩者截然不同。在第二、三、四段，佛陀分別就“修集世間功德”、“修集出世間大人功德”、
+                        “顯示畢竟甚深功德”三個議題教誡諸弟子。<note>《遺教經論》T#1529, 26: 283a16－17；283b29－289c28。</note>
+                    </p>
+                    <p>首先，“修集世間功德分”包含七項與世俗議題相關的告誡。<note>釋道霈《佛祖三經指南》R, 59: 357a7－363a5。</note>保坂玉泉指出，除了“誡諂曲”，
+                        在《佛說長阿含經》中，《阿摩晝經》<note>《佛說長阿含經》T#1, 1: 82a3－88b8。</note>和內容相同的《佛開解梵志阿颰經》，<note>《佛開解梵志阿颰經》T#20, 1: 259c3－264a17。</note>
+                        其餘六誡都可以找到相對應的教誡。<note>保坂玉泉<ref type="biblio" target="Hosaka1939">第34－38頁</ref>。</note>
+                        不過，巴利文本《長部》（<hi rend="italic">
+                            <foreign xml:lang="sa">Dīgha­ nikāya</foreign>
+                        </hi>；又稱《長尼迦耶》）中《阿摩晝經》（<foreign xml:lang="sa">
+                            <hi rend="italic">Ambaṭṭha-sutta</hi>
+                        </foreign>，《長部》DN 3）並未提及此六誡。
+                        七誡之首“誡邪業”列舉一連串僧侶不宜介入的世俗事務，其中包括“不得販賣貿易、安置田宅、畜養人民奴婢畜生，一切種殖及諸財寶，
+                        ……不得斬伐草木、墾土掘地，合和湯藥、占相吉凶、仰觀星宿、推步盈虛、曆數算計，……不得參預世事、通致使命，咒術仙藥、
+                        結好貴人、親厚媟嫚等等”，其餘六誡則分別為誡制根心、誡多求、誡睡眠、誡瞋恚、誡貢高、誡諂曲。</p>
+                    <p>其次，“修集出世間大人功德分”闡述出家僧眾成就出世間之法，也就是所謂大人之學的八念功德，意即：少欲、知足、遠離
+                        （獨處閒居靜處）、精進、正念、禪定、智慧、究竟（不戲論）。此“大人八念”的內容與漢譯本《中阿含經》的《八念經》、<note>《中阿含經》T#26, 1: 540c18－542b2。</note>
+                        《佛說阿那律八念經》<note>《佛說阿那律八念經》T#46, 1: 835c11－837a2。</note>以及巴利文本《增支部》（<hi rend="italic">
+                            <foreign xml:lang="sa">Aṅguttara­ nikāya</foreign>
+                        </hi>；又稱《增一尼迦耶》）中《阿那律經》（<foreign xml:lang="en">
+                            <hi rend="italic">Anuruddha-sutta</hi>
+                        </foreign>，《增支部》AN 8.30）相同。<note>保坂玉泉<ref type="biblio" target="Hosaka1939">第34頁</ref>。</note> 
+                        接下來“顯示畢竟甚深功德分”一段，佛陀告誡諸比丘當自勉，精進修行，一心究竟如來所說法利。佛陀在此喻己為良醫，
+                        知眾生之病，為之配藥，然服與不服，實為病者之責，非醫之咎。
+                    </p>
+                    <p>最後第五、六、七這三段“顯示入證決定分”、“分別未入上上證為斷疑分”、“離種種自性清淨無我分”的敘述，
+                        與巴利文本以及《大般涅槃經》中“世尊最終的教誡”章節的尾段基本上相對應。佛陀給予弟子對四諦有所疑者發問的最後機會，
+                        不過經過三次唱名之後，無人發問。阿菟樓馱（即阿那律尊者）在觀察眾比丘以後，稟告佛陀，
+                        這是因諸比丘對佛所說法皆已了悟之故。見諸弟子因其即將入滅而感到不安，為了堅定他們的信念，佛陀安慰諸弟子，
+                        如來於此世所已說足所有法，雖然其身即將滅度，但如來法身常在而不滅。佛陀入滅之前，最後告誡諸比丘：“常當一心勤求出道，一切世間動、不動法，皆是敗壞不安之相。”</p>
+                    <p>在《遺教經》以及漢譯《佛所行讚 》和《佛本行經》中，阿菟樓馱尊者於最後發問時，在佛陀與諸比丘間扮演溝通的角色，
+                        不過在巴利文本以及《大般涅槃經》裡，則是記述為阿難尊者。另外只有《遺教經》特別言明是“如來法身”而不只是稱
+                        “法”，是常在而不滅。</p>
+                </div>
+                <div>
+                    <head>另一部大乘版本的《大涅槃經》？</head>
+                    <p>臥佛院石窟刻經共有三部關於佛陀大般涅槃的佛經，即《佛臨般涅槃略說遺教經》、曇無讖譯《大乘涅槃經》（即北本《大般涅槃經》）<note>曇無讖譯《大般涅槃經》T#374, 12: 365a1－603c25。</note>和《佛性海藏智慧解脫破心相經》。<note>《佛性海藏智慧解脫破心相經》T#2885, 85: 1391a2－1401c9。</note>
+                        這三部經敘述的情節背景正好與臥佛院因之得名、巨大宏偉的涅槃臥佛摩崖造像的主題相呼應，無怪乎不僅北本《大般涅槃經》
+                        數個章節的刻經佔據了<hi rend="bold">66</hi>號和<hi rend="bold">59</hi>號兩石窟大部分牆面，甚至被視為疑偽經的《佛性海藏智慧解脫破心相經》也和《遺教經》一樣，分別刻在<hi rend="bold">46</hi>號和<hi rend="bold">33</hi>號石窟正中央<foreign xml:lang="en">e</foreign>牆的顯著位置。北本《大般涅槃經》與《佛臨般涅槃略說遺教經》
+                        都是宣揚大乘佛性思想的經典。相較之下，《遺教經》原本被視為小乘經。在《遺教經論》以大乘觀點解讀該經的影響下，
+                        我們可以想像，當初建造臥佛院石窟時，該經很可能已被當地佛教徒視為如北本《大般涅槃經》、
+                        《佛性海藏智慧解脫破心相經》一樣的另一部大乘版本的《大涅槃經》。</p>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The <title>
+                        <hi rend="italic">Deathbed Injunction Sutra</hi>
+                    </title>
+                </head>
+                <head type="author">Chen Frederick Shih-Chung</head>
+                <p>The sutra that is commonly known, in East Asia, as the <hi rend="italic">Sutra of the Teaching Left Behind [by the Buddha]</hi>
+                    (<hi rend="italic">Yijiao jing </hi>
+                    <foreign xml:lang="zh">遺教經</foreign>) is carved in its entirety in cave <hi rend="bold">33</hi>.
+                    The title of the sutra in this cave reads in full <title>
+                        <hi rend="italic">Sutra of the Deathbed Injunction Briefly Spoken by the Buddha on the Point of
+                    <foreign xml:lang="sa">Parinirvāṇa</foreign>
+                        </hi>
+                    </title> (<hi rend="italic">Fo lin boniepan lueshuo                   
+                      yijiao jing </hi>
+                    <foreign xml:lang="zh">佛臨般涅槃略說遺教經</foreign>; henceforth: <hi rend="italic">Deathbed Injunction Sutra</hi>).
+                    It is thus closer to the common short
+                    title <hi rend="italic">Yijiao jing </hi>
+                    <foreign xml:lang="zh">遺教經</foreign> than the sutra title as
+                    contained in the printed <hi rend="italic">
+                        <foreign xml:lang="ja">Taishō</foreign>
+                    </hi> edition.<note>The title in <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi>
+                        has <hi rend="italic">chui </hi>
+                        <foreign xml:lang="zh">垂</foreign> instead of <hi rend="italic">lin </hi>
+                        <foreign xml:lang="zh">臨</foreign>, and <hi rend="italic">jiaojie </hi>
+                        <foreign xml:lang="zh">教誡</foreign> instead of
+                        <hi rend="italic">yijiao </hi>
+                        <foreign xml:lang="zh">遺教</foreign>.
+                        It reads: <title>
+                            <hi rend="italic">Sutra of Teachings and Injunctions Briefly Spoken by the Buddha on the Point of
+                            <foreign xml:lang="sa">Parinirvāṇa</foreign>
+                            </hi>
+                        </title> (<hi rend="italic">Fo chui boniepan lueshuo jiaojie jing </hi>
+                        <foreign xml:lang="zh">佛垂般涅槃略說教誡經</foreign>, T#389, 12: 1110c12–1112b22). I would like to express my sincere gratitude to Professor <foreign xml:lang="ja">Funayama Tōru</foreign>
+                        for his generous advice on the research sources related to the sutra.</note> 
+                    The <hi rend="italic">Deathbed Injunction Sutra</hi> is one among the several Mahayana sutras that claim to be the last sermon delivered by the
+                    Buddha as he approached <hi rend="italic">
+                        <foreign xml:lang="sa">parinirvāṇa</foreign>
+                    </hi>.</p>
+                <p>The inscription is located on wall e, the rear wall of cave <hi rend="bold">33</hi>, preceded by the <title>
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates</hi>
+                    </title>; it ends the engraving on this wall. In the <hi rend="italic">Deathbed Injunction Sutra</hi>, the Buddha gives a concise instruction to
+                    the monastic community on the rules of discipline for mendicant monks, the
+                    Buddhist moral restraints, and the core of his teaching. This short sutra is
+                    essential reading in many Buddhist monasteries in East Asia. It was
+                    particularly emphasized by the Chan School <foreign xml:lang="zh">禪宗</foreign>
+                    as one of the three patriarchal scriptures.<note>
+                        <ref type="biblio" target="foguang_cidian2012">2652</ref>; <ref type="biblio" target="Muller_Yijiaojing"/>.</note> Both Emperor Taizong of the Tang dynasty <foreign xml:lang="zh">唐太宗</foreign> (r. 626–49) and
+                    Emperor Zhenzong of the Song Dynasty <foreign xml:lang="zh">宋真宗</foreign> (r. 997–1022) issued imperial
+                    edicts ordering the circulation of the sutra throughout the empire.<note>See <hi rend="italic">Supplementary Notes on the Sutra of the Teaching Left Behind [by the Buddha]</hi>
+                        (<hi rend="italic">Yijiao jing buzhu </hi>
+                        <foreign xml:lang="zh">遺教經補註</foreign>), R, 59: 9a1–b3.</note> The sutra was frequently engraved in the
+                    early mediaeval and mediaeval periods.<note>See <ref type="biblio" target="ZhangZong2009"/>; <ref type="biblio" target="LuYuan2009"/>; <ref type="biblio" target="ZhaoZhou2010a">21; 55–57</ref>.</note>
+                </p>
+                <div>
+                    <head>The Origin of the Sutra</head>
+                    <p>The <title>
+                            <hi rend="italic">Deathbed Injunction Sutra</hi>
+                        </title> has captured the attention of scholars on account
+                        of its striking resemblance to the narration of
+                        the Buddha’s <hi rend="italic">
+                            <foreign xml:lang="sa">parinirvāṇa</foreign>
+                        </hi> in chapter 26 of an epic version of
+                        the <title>
+                            <hi rend="italic">Eulogy on the Deeds of the Buddha</hi>
+                        </title> (<hi rend="italic">Fo suo­xing zan</hi>
+                        <foreign xml:lang="zh">佛所行讚</foreign>.<note>T#192, 4: 1a2–54c8.</note> The latter is also known as the
+                        <title>
+                            <hi rend="italic">Sutra on the Original Deeds of the Buddha</hi>
+                        </title> (<hi rend="italic">
+                            <hi rend="nh">Buddhacarita</hi>
+                        </hi>, <hi rend="italic">Fo ben­xing jing </hi>
+                        <foreign xml:lang="zh">佛本行經</foreign>),<note>T#193, 4: 54c11–115b12.</note> in 31 chapters
+                        allegedly written by the eminent Indian philosopher-poet, <foreign xml:lang="sa">Aśvaghoṣa </foreign>
+                        (Ma­ming <foreign xml:lang="zh">馬鳴</foreign>, 1st–2nd century).<note>
+                            <ref type="biblio" target="Sakaino1928">189–204</ref>; <ref type="biblio" target="ShinButtenkaidaijiten1993">74–75</ref>.</note>
+                        The <title>
+                            <hi rend="italic">Buddhacarita</hi>
+                        </title> is extant in three languages, 
+                        in Sanskrit, Chinese and Tibetan. In the <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi>
+                        </title>, the Chinese
+                        version, the <hi rend="italic">Eulogy on the Deeds of the Buddha</hi>, is said to have been translated by <foreign xml:lang="sa">Kumārajīva’s</foreign>
+                        (Jiumoluoshi 
+                        <foreign xml:lang="zh">鳩摩羅什</foreign>, 344–413)
+                        contemporary, the Indian <foreign xml:lang="sa">Dharmakṣema</foreign> (Tan Wuchen <foreign xml:lang="zh">曇無讖</foreign>, 385–433). Yet, by reexamining
+                        the extant early Chinese Buddhist catalogs, <foreign xml:lang="ja">Ōminami Ryūshō </foreign>
+                        <foreign xml:lang="zh">大南竜昇</foreign> holds
+                        that it was Baoyun <foreign xml:lang="zh">寶雲</foreign> (376–449) from Liangzhou <foreign xml:lang="zh">涼州</foreign>, Gansu <foreign xml:lang="zh">甘肅</foreign>, not <foreign xml:lang="sa">Dharmakṣema</foreign>,
+                            who translated the sutra.<note>
+                            <ref type="biblio" target="Willemen2009">xiv–xv</ref>, quoting <ref type="biblio" target="Ominami2002"/>.</note> Both, the Chinese version
+                         and the Tibetan version (which probably dates to the thirteenth century),<note>
+                            <ref type="biblio" target="Jackson1997">54</ref>; <ref type="biblio" target="Willemen2009">xiii</ref>.</note> consist of 28 chapters and narrate the
+                        whole life of the Buddha up to his <hi rend="italic">
+                            <foreign xml:lang="sa">parinirvāṇa</foreign>
+                        </hi> and the subsequent event of
+                        the distribution of his relics. The Sanskrit version, on the other hand,
+                        ends half way through the Buddha’s life in the fourteenth chapter. On this,
+                        Samuel Beal has commented as follows:</p>
+                    <quote>A poem does not easily admit of ‘a continuation’ by another author; nor can
+                        we think that a distinguished writer like Asvaghosha would omit in his
+                        biography the account of the death of his hero, especially as the materials
+                        were at hand, and the dramatic effect of the poem would be undoubtedly
+                        increased by the addition of such a popular record. It seems therefore more
+                        natural to suppose that the Sanskrit MSS. are incomplete copies of the
+                        original, and that the Chinese version before us is in fact a translation of
+                        the entire poem as it came from its author’s hands.<note>
+                            <ref type="biblio" target="Beal1883">xxxii–xxxiii</ref>.</note>
+                    </quote>
+                    <p>Linguistically speaking, the Tibetan version is closer to the Sanskrit
+                        version, while the Chinese version is more of a paraphrase.<note>
+                            <ref type="biblio" target="Cowell1893">v</ref>;
+                            <ref type="biblio" target="Johnston1935">1: xviii–xxii</ref>.</note> Charles Willemen
+                        held that, while the Sanskrit version belonged to world literature,
+                        the Chinese version was addressed to the general reader.<note>
+                            <ref type="biblio" target="Willemen2009">xiv</ref>; referring to
+                            <ref type="biblio" target="Johnston1935">1: xxi</ref>.</note>
+                        With painstaking effort, Johnston reconstructed
+                        the missing second half of the <title>
+                            <hi rend="italic">Sutra on the Original Deeds of the Buddha</hi>
+                        </title> in Sanskrit through consulting
+                        the unfinished translation of the Tibetan version by Friedrich Weller and
+                        the original texts in both Tibetan and Chinese, particularly the Tibetan
+                        version. The content of the twenty-sixth chapter in Johnston’s complete translation is similar to that of the <hi rend="italic">Deathbed Injunction Sutra</hi>.</p>
+                    <p>With respect to the Buddhist instruction in the <hi rend="italic">Deathbed Injunction Sutra</hi>,
+                        Hosaka Gyokusen <foreign xml:lang="zh">保坂玉泉</foreign> has demonstrated that almost all
+                            sections had roots in the Chinese <hi rend="italic">
+                            <foreign xml:lang="sa">āgamas</foreign>
+                        </hi>, scriptures transmitted from ancient times, and the <hi rend="italic">Great <foreign xml:lang="sa">Parinirvāṇa</foreign> Sutra</hi> (<hi rend="italic">
+                            <foreign xml:lang="sa">Mahāparinirvāṇa-sūtra</foreign>
+                        </hi>, <hi rend="italic">Da boniepan jing </hi>
+                        <foreign xml:lang="zh">大般涅槃經</foreign>).<note>T#7, 1: 191b1–207c12; <ref type="biblio" target="Hosaka1939"/>.</note>
+                    </p>
+                    <p>
+                        The <hi rend="italic">Deathbed Injunction Sutra</hi> was first mentioned
+                        in the catalog compiled by Seng­you <foreign xml:lang="zh">僧祐</foreign> (445–518) between 505 and 515, the <title>
+                            <hi rend="italic">Compilation of Notes on the Issuing of the Tripitaka</hi>
+                        </title> (<hi rend="italic">Chu sanzang jiji </hi>
+                        <foreign xml:lang="zh">出三藏記集</foreign>), as one of the sutras translated by <foreign xml:lang="sa">Kumārajīva</foreign>.<note>T#2145, 55: 1a2–114a23, see 11a10.</note>
+                        In the subsequent two versions of the <title>
+                            <hi rend="italic">Catalog of All Sutras</hi>
+                        </title> (<hi rend="italic">Zhongjing mulu </hi>
+                        <foreign xml:lang="zh">眾經目錄</foreign>) dated to the Sui
+                        dynasty, the sutra is classified as a Hinayana scripture on
+                            <hi rend="italic">vinaya</hi>, the precepts.<note>Fajing <foreign xml:lang="zh">法經</foreign> in his <hi rend="italic">Zhongjing mulu </hi>
+                            <foreign xml:lang="zh">眾經目錄</foreign>, T#2146,
+                                55: 128c15; Yancong <foreign xml:lang="zh">彥琮</foreign> in his
+                            <title>
+                                <hi rend="italic">Zhongjing mulu </hi>
+                            </title>
+                            <foreign xml:lang="zh">眾經目錄</foreign>, T#2147, 55: 154b26.</note> Nonetheless, this later
+                            interpretation of the sutra as a Hinayana scripture had not been adopted in the 
+                            <hi rend="italic">Treatise on the Sutra of the Teaching Left Behind [by the Buddha]</hi> (<hi rend="italic">Yijiao jing lun </hi>
+                        <foreign xml:lang="zh">遺教經論</foreign>),<note>T#1529, 26: 283a2–291a26.</note> whose authorship is attributed to Vasubandhu 
+                        (Tianqin <foreign xml:lang="zh">天親</foreign> or Shiqin <foreign xml:lang="zh">世親</foreign>, ca. 320–400) in
+                        India and was translated into Chinese by <foreign xml:lang="sa">Paramārtha</foreign> (Zhendi <foreign xml:lang="zh">真諦</foreign>, 499–569). This
+                        treatise has had a significant impact on the understanding by
+                        Chinese Buddhists of the <hi rend="italic">Deathbed Injunction Sutra</hi>. The treatise imposes a Mahayana
+                        interpretation on the sutra.<note>T#1529, 26: 283c9.</note> As a result, in the later catalogs,
+                            beginning with the <hi rend="italic">Kaiyuan Era Catalog of <foreign xml:lang="sa">Śākyamuni’s</foreign> Teachings</hi> (<hi rend="italic">Kaiyuan shijiao lu </hi>
+                        <foreign xml:lang="zh">開元釋教錄</foreign>) of 730, the <hi rend="italic">Deathbed Injunction Sutra</hi> has been listed as 
+                            a Mahayana scripture.<note>
+                            <hi rend="italic">Kaiyuan
+                                shijiao lu </hi>
+                            <foreign xml:lang="zh">開元釋教錄</foreign>, T#2154, 55: 604a26.</note>
+                    </p>
+                    <p>
+                            Since then, there have been debates among Buddhist masters and
+                            scholars over the classification of this sutra.<note>
+                            <ref type="biblio" target="ZhangHuoqing1990">215–218</ref>.</note> For, at the end of the sutra,
+                            is a line in which the Buddha declares that the Dharma body of the <hi rend="italic">
+                            <foreign xml:lang="sa">tathāgata</foreign>
+                        </hi> is eternal.
+                            The idea of the eternity of the Dharma body is central to Mahayana Buddhism,
+                            particularly in the doctrine of Buddha-nature (<hi rend="italic">
+                            <foreign xml:lang="sa">tathāgatagarbha</foreign>
+                        </hi>；<hi rend="italic">rulai zang </hi>
+                        <foreign xml:lang="zh">如來藏</foreign>). In the sutras on the concept of Buddha-nature,
+                            such as the Mahayana <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Mahāparinirvāṇa-sūtra</foreign>
+                            </hi>
+                        </title>,
+                            the idea is emphasized; the Dharma body is
+                            eternal and identical with the Buddha and the Buddha-nature.<note>
+                            <ref type="biblio" target="GuangXing2005">87–89</ref>. </note>
+                    </p>
+                </div>
+                <div>
+                    <head>The Content of the Sutra</head>
+                    <p>The narrative of the <hi rend="italic">Deathbed Injunction Sutra</hi> is similar to that of the episode
+                        of <title>
+                            <hi rend="italic">The World Honored One’s Final Exhortation</hi><!-- (<hi rend="italic">Shizun zuizhong de jiaojie</hi>
+                            <foreign xml:lang="zh">世尊最終的教誡</foreign>) -->
+                        </title> in the Pali 
+                        <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Mahāpari­nib­bāna</foreign> Sutta</hi>
+                        </title> and the same episode in the Chinese versions of the <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Mahāparinirvāṇa-sūtra</foreign>
+                            </hi>
+                        </title>,<note>T#7, 1: 204b5–205c7</note> translated by Faxian <foreign xml:lang="zh">法顯</foreign> (ca. 337–442) or
+                        Buddhabhadra (Fotuobatuoluo <foreign xml:lang="zh">佛陀跋陀羅</foreign>, fl. 406–421), albeit the content of the Buddha’s last discourse is
+                        very different. The most influential commentary on the <hi rend="italic">Deathbed Injunction Sutra</hi> is the 
+                        treatise by <foreign xml:lang="sa">Paramārtha</foreign> mentioned above, which divides the content of the sutra into seven
+                        sections.<note>T#1529, 26: 283a15. In his English translation of the <hi rend="italic">Deathbed Injunction Sutra,</hi> Philip Karl Eidmann also divided the text
+                            into seven sections in accordance with the treatise by <foreign xml:lang="sa">Paramārtha</foreign>, see <ref type="biblio" target="Eidmann2004">110–117</ref>.</note>
+                    </p>
+                    <p>The introductory section describes the backdrop to the injunction, which took
+                        place after the conversion of the Buddha’s last disciple, Subhadra
+                        (Xubatuoluo <foreign xml:lang="zh">須跋陀羅</foreign>). 
+                        </p>
+                    <p>The second section of the sutra starts with the Buddha’s proclamation to his
+                        monastic community that the <hi rend="italic">
+                            <foreign xml:lang="sa">prātimokṣa</foreign>
+                        </hi> (<hi rend="italic">po­luo­ti­mu­cha</hi>
+                        <foreign xml:lang="zh">波羅提木叉</foreign>), the disciplinary rules for the monastic
+                        community, should be the guide for all monks after he has passed away. This
+                        declaration in both the <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Mahāparinibbāna</foreign> Sutta</hi>
+                        </title> and the <hi rend="italic">Da boniepan jing</hi>
+                        includes not only <hi rend="italic">
+                            <foreign xml:lang="sa">prātimokṣa</foreign>
+                        </hi>, but also the Buddha’s Dharma. After this
+                        proclamation, the
+                        Buddha explains how to address fellow
+                        monks according to the hierarchy in the sangha. He further proclaims the abolishment of punishment for 
+                       minor offenses, and the imposition of punishment on the arrogant monk, Chandaka (Cheni <foreign xml:lang="zh">車匿</foreign>; Pali:
+                        Channa), <hi rend="nh">alloting</hi> to him the highest penalty of isolation, so that no one could converse
+                        with him. 
+                            </p>
+                    <p>By contrast, in the <hi rend="italic">Deathbed Injunction Sutra</hi>, the introduction is followed by completely different
+                        injunctions on the “Section of Cultivation and Collection of Virtue and Merit in this World”
+                        (Xiuji shijian gongde fen <foreign xml:lang="zh">修集世間功德分</foreign>), “Section of Cultivation and Collection of Merit and Virtue of Great Men who have Renounced this
+                        World” (Xiuji chu shijian daren gongde fen <foreign xml:lang="zh">修集出世間大人功德分</foreign>), and the
+                        “Section of Showing the Ultimate Profound Merit and Virtue” (Xianshi bijing shenshen gongde fen <foreign xml:lang="zh">顯示畢竟甚深功德分</foreign>).
+                        All of these are classified by the <hi rend="italic">Treatise on the Sutra of the Teaching Left Behind [by the Buddha]</hi> as themes of the second,
+                        third and fourth sections of the sutra.<note>T#1529, 26: 283a16–17; 283b29–289c28.</note>
+                    </p>
+                    <p>The second section of the sutra, which deals with the “Cultivation and Collection of Virtue and Merit in this World”,
+                        comprises seven major injunctions on secular issues.<note>See Shi Daopei <foreign xml:lang="zh">釋道霈</foreign>
+                            <hi rend="italic">Fozu sanjing zhinan</hi>
+                            <foreign xml:lang="zh">佛祖三經指南</foreign> R, 59: 357a7–363a5.</note> Hosaka Gyokusen points
+                        out that parallel narrations of six out of the seven injunctions (except the
+                        exhortation on flattery) can be found in the <title>
+                            <hi rend="italic">Sutra on <foreign xml:lang="sa">Ambaṭṭha</foreign>
+                            </hi>
+                        </title>
+                            (<title>
+                            <hi rend="italic">Amozhou jing </hi>
+                        </title>
+                        <foreign xml:lang="zh">阿摩晝經</foreign>, Pali:
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Ambaṭṭha-sutta</foreign>
+                        </hi> DN 3) of the <title>
+                            <hi rend="italic">Longer <foreign xml:lang="sa">Āgama</foreign> Sutra
+                                </hi>
+                        </title> (<hi rend="italic">Chang ahan jing </hi>
+                        <foreign xml:lang="zh">長阿含經</foreign>, T#1, 1: 82a3–88b8)
+                        of the Chinese <hi rend="italic">
+                            <foreign xml:lang="sa">Dīrgha Āgama</foreign>
+                        </hi>, and in its equivalent version, the <title>
+                            <hi rend="italic">Sutra on the Buddha’s Enlightening of Brahmin <foreign xml:lang="sa">Ambaṭṭha</foreign>
+                            </hi>
+                        </title> (<hi rend="italic">Fo kaijie fanzhi aba jing </hi>
+                        <foreign xml:lang="zh">佛開解梵志阿颰經</foreign>).<note>T#20, 1: 259c3–264a17; <ref type="biblio" target="Hosaka1939">34–38</ref>.</note> However, six of these injunctions listed in these two Chinese <hi rend="nh">versions</hi> are not mentioned in the <foreign xml:lang="sa">Pāli </foreign>
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Ambaṭṭha-sutta</foreign>
+                        </hi>. The first injunction in the second section comprises a list of inappropriate
+                        business activities and practices, in which a mendicant monk is forbidden to engage, including trade, the acquisition of property, the
+                        accumulation of servants and animals, agriculture, medical
+                        practice, divination and sorcery, involvement in worldly affairs, and attachment
+                        to powerful people. The remaining six exhortations
+                        elucidate issues related to the control of the mind and the body, the
+                        admonishments against having many wishes, against sleeping, on refraining from anger
+                        and ill-will, on refraining from arrogance, contempt, and 
+                        flattery.</p>
+                    <p>The third section of the sutra on the “Cultivation and Collection of Merit and Virtue of Great Men who have Renounced this
+                        World” gives instructions on the Eight Virtues to be
+                        achieved by a mendicant monk: few wishes, contentment,
+                        seclusion, energetic striving, attentiveness, and absorption (<hi rend="italic">
+                            <foreign xml:lang="sa">samādhi</foreign>
+                        </hi>),
+                        wisdom, and restraint from idle talk. The Eight Virtues are identical with
+                        the “Eight Thoughts of a Great Person”, presented in the <title>
+                            <hi rend="italic">Sutra on the Eight Kinds of Mindfulness</hi>
+                        </title>
+                            (<hi rend="italic">Ba nian jing </hi>
+                        <foreign xml:lang="zh">八念經</foreign>), contained in
+                            the <title>
+                            <hi rend="italic">Middle Length <foreign xml:lang="sa">Āgama</foreign> Sutras</hi>
+                        </title>
+                            (<hi rend="italic">
+                            <foreign xml:lang="sa">Madhyamāgama</foreign>
+                        </hi>, <hi rend="italic">Zhong ahan jing </hi>
+                        <foreign xml:lang="zh">中阿含經</foreign>, [T#26, 1: 540c18–542b2]),
+                        and its equivalent, the <title>
+                            <hi rend="italic">Sutra Spoken by the Buddha on the Eight Kinds of Mindfulness of Aniruddha</hi>
+                        </title> (<hi rend="italic">Fo shuo Analü ba nian jing </hi>
+                        <foreign xml:lang="zh">佛說阿那律八念經</foreign>),<note>T#46, 1: 835c11–837a2.</note> and the
+                        <hi rend="italic">Anuruddha Sutta</hi> in the Pali
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">Aṅguttaranikāya</foreign>
+                        </hi> (AN 8.30).<note>
+                            <ref type="biblio" target="Hosaka1939">34</ref>.
+                        </note>
+                    </p>
+                    <p>In the fourth section of the sutra on “Showing the Ultimate Profound Merit and Virtue”, the Buddha
+                        exhorts monks to exert themselves in practicing the Dharma diligently
+                        wherever they are. He likens himself to a good doctor, who had diagnosed an
+                        illness and prescribed medicine. Now, it is not the responsibility of the
+                        doctor, but on the contrary, up to the patient to implement it.</p>
+                    <p>The last three sections of the <hi rend="italic">Deathbed Injunction Sutra</hi> are parallel with the final
+                        account of the episode on “The World Honored One’s Final Exhortation” in the
+                        <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Mahāparinibbāna</foreign> Sutta</hi>
+                        </title> and the <hi rend="italic">Great <foreign xml:lang="sa">Parinirvāṇa</foreign> Sutra</hi>. Here, the Buddha offers
+                        his followers a last opportunity to raise questions and doubts on the Four Noble
+                        Truths. After asking three times, none of the monks replies.
+                        Venerable Aniruddha said that this was, because all the monks
+                        were certain and had no doubt about the teaching. To comfort the monks, who
+                       all grieved at the Buddha’s impending <hi rend="italic">
+                            <foreign xml:lang="sa">parinirvāṇa</foreign>
+                        </hi>, the Buddha further
+                        assured them that he had taught them all the Dharma and that the Dharma body of
+                        the <hi rend="italic">
+                            <foreign xml:lang="sa">tathāgata</foreign>
+                        </hi> was eternal.</p>
+                    <p>At the end of his final teaching, the Buddha
+                        reminded all monks that nothing in the world was everlasting, and that they were
+                        to continue practicing the Dharma and strive for their own enlightenment with
+                        earnestness and diligence. By comparison with the
+                        <title>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">Mahāparinibbāna</foreign> Sutta</hi>
+                        </title> and the <hi rend="italic">Great <foreign xml:lang="sa">Parinirvāṇa</foreign> Sutra</hi>, the role of Aniruddha in
+                        this account and in the <title>
+                            <hi rend="italic">Sutra on the Original Deeds of the Buddha</hi>
+                        </title> is parallel to that of <foreign xml:lang="sa">Ānanda</foreign> in the
+                        other two versions. In the <hi rend="italic">Deathbed Injunction Sutra</hi>, the Buddha further speaks about the
+                        eternity of the Dharma body.</p>
+                </div>
+                <div>
+                    <head>Mahayana Sutras on the <hi rend="italic">
+                            <foreign xml:lang="sa">Mahāparinirvāṇa</foreign>
+                        </hi> at the Grove</head>
+                    <p>Three sutras on the Buddha’s <hi rend="italic">
+                            <foreign xml:lang="sa">mahāparinirvāṇa</foreign>
+                        </hi> are engraved at the Grove of the Reclining Buddha, namely the <hi rend="italic">Deathbed Injunction Sutra</hi> in cave <hi rend="bold">33</hi>, the Northern Edition of the Mahayana
+                            <title>
+                            <hi rend="italic">Great <foreign xml:lang="sa">Parinirvāṇa</foreign> Sutra </hi>
+                        </title>
+                        <note>T#374, 12: 365a1–603c25. The caves are here listed in the sequence that accords with the section of the text carved in them.</note> in caves <hi rend="bold">59</hi>, <hi rend="bold">66</hi>, <hi rend="bold">83</hi>, <hi rend="bold">51</hi>, and <hi rend="bold">46</hi>, and the
+                        apocryphal version of the Mahayana <title>
+                            <hi rend="italic">Great <foreign xml:lang="sa">Parinirvāṇa</foreign> Sutra</hi>
+                        </title>,
+                            namely the <title>
+                            <hi rend="italic">Sutra of Liberation and Breaking the Attributes of the Mind through the Wisdom from the Ocean Womb of the Buddha Nature</hi>
+                        </title>
+                            (<title>
+                            <hi rend="italic">Foxinghaizang zhihui jietuo po xinxiang jing </hi>
+                        </title>
+                        <foreign xml:lang="zh">佛性海藏智慧解脫破心相經</foreign>)<note>T#2885, 85:   1391a2–1401c9.</note> in cave <hi rend="bold">46</hi>. Given that these three
+                        texts reflect the theme of the gigantic cliffside statue of the reclining
+                        Buddha, it is not surprising
+                            that they dominate on the
+                            walls of caves <hi rend="bold">59</hi> and <hi rend="bold">66</hi> and are conspicuous on the prominent rear walls in caves <hi rend="bold">46</hi>
+                            and <hi rend="bold">33</hi>.</p>
+                    <p>Only the <hi rend="italic">Deathbed Injunction Sutra</hi> was initially considered a Hinayana scripture.
+                        Due to the influence of the Mahayana interpretation of this sutra in the <hi rend="italic">Treatise on
+                            the Sutra of the Teaching Left Behind [by the Buddha]</hi>, by the time when the Grove of the Reclining Buddha was
+                        constructed the <hi rend="italic">Deathbed Injunction Sutra</hi> was regarded as a significent
+                        Mahayana sutra on the Buddha’s <hi rend="italic">
+                            <foreign xml:lang="sa">parinirvāṇa</foreign>
+                        </hi>, alongside the other two.</p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

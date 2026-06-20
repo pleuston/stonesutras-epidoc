@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_27">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪27號：崔應麒《題晒經石水簾》刻銘，明萬曆十九年</title>
+                <title xml:lang="en">JSY 27: Cui Yingqi, Commenting on Sutra-Drying Rock and Water Curtain, 1591</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_27</idno>
+                        <idno type="EDEp">JSY_27</idno>
+                        <idno type="jinshi">sutra-000169</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 27: Cui Yingqi, Commenting on Sutra-Drying Rock and Water Curtain, 1591</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="112"/>
+                                        <height quantity="207"/>
+                                    </dimensions>
+                                </support>
+                                <condition>基本完好 / fairly good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="4" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>V形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="12" max="17"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1591" n="明萬曆十九年" when-custom="萬曆:19" period="sino:dynasty:ming" cert="high" datingMethod="#gregorian-converted">明萬曆十九年</origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D19_r_C20_B18_G7SB5536.jpg">Mount Tai, inscription JSY 27; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D19_r_C20_22__940.jpg">Location of JSY 27 on the northern end of the escarpment west of the sutra field; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_27"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>題<g>晒</g>經石水簾
+<lb n="2"/><g>晒</g>經石上水簾泉，誰挽銀河
+<lb n="3"/>落半天。新月控鈎朝掛玉，長
+<lb n="4"/>風吹浪暮<g>疑</g>烟。梵音濺沫
+<lb n="5"/>乾還濕，曲澗流雲斷復連。選
+<lb n="6"/>勝具觴恣幽賞，題詩愧乏筆如椽。
+<lb n="7"/>萬曆歲辛卯，鹿泉<persName>瑞軒 崔 應麒</persName>題。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Commenting on Sutra-Drying Rock and Water Curtain</p>
+                <p>Above Sutra-Drying Rock, a Water Curtain spring; Who pulled the Milky Way down through half the heavens? The crescent moon curves its hook—in the morning, a pendant jade. A steady wind blows the waves—in the evening, condensed mist. The Brahmanic tones amid spraying foam, now dry, now wet. Winding brook and streaming clouds, now parting, now joined. Finding a scenic spot and setting out wine cups, indulging in tranquil enjoyment, I inscribe this poem, ashamed that I lack a brush the size of a rafter.</p>
+                <p>In the xinmao year of the Wanli era [1591], inscribed by Cui Yingqi, Ruixuan, from Luquan.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_32">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪32號：程守訓《銘心淘慮》刻銘，明萬曆三十一年</title>
+                <title xml:lang="en">JSY 32: Cheng Shouxun, Engrave on the Heart to Wash Away Care, 1603</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_32</idno>
+                        <idno type="EDEp">JSY_32</idno>
+                        <idno type="jinshi">sutra-000174</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 32: Cheng Shouxun, Engrave on the Heart to Wash Away Care, 1603</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="172"/>
+                                        <height quantity="68"/>
+                                    </dimensions>
+                                </support>
+                                <condition>基本完好 / fairly good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="2" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>V形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="8" max="27"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1603" when-custom="萬曆:31" period="sino:dynasty:ming" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D33r_C19_part_895.jpg">Mount Tai, inscription JSY 32; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D33_r_C19_part_0553.jpg">Signature of JSY 32; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D33_r_C19_part_G7SB3046.jpg">Date of JSY 32; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_32"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>癸卯孟冬之吉。
+<lb n="2"/>銘
+<lb n="3"/>心
+<lb n="4"/>淘
+<lb n="5"/><g>慮。</g>
+<lb n="6"/>佛子<persName>無念 賴非第69頁，注20讀此字作“含”。周郢中册：第784頁讀此字作“念”，本録文從之。</persName>守訓。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>An auspicious day of the first month of winter [i.e. tenth month] of the guimao year [1603].</p>
+                <p>ENGRAVE ON THE HEART TO WASH AWAY CARE</p>
+                <p>Disciple of the Buddha, Wunian Shouxun.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

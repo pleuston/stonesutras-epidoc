@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_19">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪19號：張位《過暴經石》刻銘，明萬曆二年，已佚</title>
+                <title xml:lang="en">JSY 19: Zhang Wei, Passing by Sutra-Sunning Rock, 1574, lost</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_19</idno>
+                        <idno type="EDEp">JSY_19</idno>
+                        <idno type="jinshi">sutra-000161</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 19: Zhang Wei, Passing by Sutra-Sunning Rock, 1574, lost</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1574" when-custom="萬曆:2" period="sino:dynasty:ming" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="JSY_old_Peking_7003_005_numbers.tif">The lost JSY 19, 25, and 43; National Library of China, Beijing (J424), photograph taken in the 1910s by Deng Zhicheng (1887–1960)</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_19"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<supplied reason="lost">過暴經石，高山流水，徘徊久之，</supplied><supplied reason="lost">因思奇勝，待人而顯，口占紀焉。</supplied><supplied reason="lost">亂石巖前蹲虎豹，</supplied><supplied reason="lost">鳴泉澗底隱龍蛇。</supplied><supplied reason="lost">世間多少清幽境，</supplied><supplied reason="lost">常被紅塵對面遮。</supplied><supplied reason="lost">萬曆二年十月朔日，豫章……</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>I passed by Sutra-Sunning Rock and Lofty Mountain Flowing Water, pacing back and forth a long time; thinking that its marvelous scenery was waiting for someone to manifest it, I immediately record it here:</p>
+                <p>First day of the tenth month of the second year of the Wanli reign [October 15, 1574], Yuzhang . . ..</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,516 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shaanxi_volume1" xml:lang="en">Shaanxi Volume 1</title>
+                <title n="shaanxi_volume1" xml:lang="zh">陝西省第一卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="3"/>
+            </seriesStmt>
+            
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>22.03.2018</date>
+                <respStmt>
+                    <name>SHG</name>
+                </respStmt>
+                <item/>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Han_JCW_Surveying_Conservation">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">中德合作保護金川灣石窟</head>
+                <head type="author">韓建武  閻敏  王永進  張剛</head>
+                <p><!--金川灣石窟位於淳化縣石橋鄉金川灣村西側，是唐代初期建造的刻經石窟。石窟面臨冶峪河，背依仲山，林木豐茂，幽谷雅静。在1981年文物普查中，當地文物部門發現窟中的刻經，從而將此窟確定爲刻經窟。 窟中南壁有大佛坐像一尊，東西兩壁滿刻佛經。其中，有三階教祖信行所撰四種經典，兩部爲存世孤本。由刻經的内容可確定此窟是目前發現唯一的三階教刻經窟。石窟中刻經的珍稀度、刻文數量之大，實爲現存中國最重要的刻經窟之一（<ptr target="YanMin_01.jpg"/>； <ptr target="YanMin_02.jpg"/>）。-->自2007年3月開始，陝西省文物保護研究院與德國慕尼黑工業大學勘察金川灣石窟寺，協商製訂了中德合作金川灣石窟保護工作計劃。合作的内容主要包括展開關於金川灣石窟歷史、宗教、藝術價值的研究、病害調查、病變機理、具體保護材料與工藝及最佳保存環境的探索，製定適合金川灣石窟的保護方法與實施工藝，以及完善的綜合治理、預防、保護方案。另外，通過合作研究，對國際前沿的磚石文物保護材料與方法作出全面調查與研究，建立一套相對完善的磚石文物保護方法及程式，爲中國國家磚石文物保護重點科研基地的順利運作奠定堅實的基礎。 </p>
+                <figure rend="center" n="figure" xml:id="YanMin_02.jpg">
+                    <head xml:lang="zh">1986年修建的保護磚墻，2012年拆除。2006年拍攝</head>
+                    <head xml:lang="en">Protective brick wall in front of the entrance, build in
+                        1986, removed in 2012; photograph taken in 2006</head>
+                    <graphic url="YanMin_02.jpg"/>
+                </figure>
+                <!-- <div>
+                    <head>考古清理和發掘</head><!-\-<p>
+                        金川灣石窟由一窟室構成，現存平面爲外收内敞的梯形，面寬1020厘米，高750米，現進深672厘米；平頂。正壁（南壁）有坐佛像一尊，曾損毁，2000年修復。像通高 4.46 米；螺狀髮髻；面部長圓，目平視，眉間白毫相；身披袈裟，内有僧祇支；右手施無畏印，左手仰置於左膝上；結跏趺坐於高 1.8、寬 3 米的懸裳座上。佛像身後設有舟形背光，塗朱色；項光爲同心圓的兩圈棱起，棱間浮雕7尊結跏趺坐於蓮花座上的小化佛，著袈裟，神態各異（<ptr target="YanMin_03.jpg"/>）。 主像兩側的石臺上有三個小佛龕，東側二、西側一。東西兩壁均刻滿與三階教密切相關的佛經，因此，此窟應是三階教教徒所爲。
+                </p>
+                    <p>
+                        據縣誌，該石經窟乾隆時期名爲“石佛堂”。其原窟口由於早期山洪沖毁而殘缺。東西兩壁陰刻楷書佛經，字形秀麗端莊，呈典型初唐風格。刻文的分布據佛經卷次分層，從下向上逐層刻出；每層文字豎列。因窟口殘毁，兩壁北端刻經均毁滅不全。 </p>-\->
+                    <p>
+                        2000年7至9月，中國社會科學院世界宗教研究所、陝西省考古研究所和淳化縣文化館，對石窟進行了科學清理和測繪攝録。清理工作據窟内狀况，將地平面劃分爲5×5米的發掘探方進行。窟内的泥土堆積層，是開窟後多次暴發的山洪造成。經發掘可將窟内土質堆積分爲三層：第一層，踩踏面。即現今實用地面，厚5－35厘米。土質乾且鬆散，裏面含大量煙花、爆竹紙屑和石雕佛像殘塊，以及兩側壁落下的刻經殘塊。第二層，淤土層。厚30－80厘米。土色黄褐，土質乾净細膩，雜質很少，爲多年河水及雨水夾帶淤泥層累而成。第三層，唐代地面。土質堅硬，有很深的踩踏面。有些部分連同山體石底出現。上層有修鑿洞窟時所殘留下的小石渣。石渣之上有一處因傾倒而毁廢的泥塑造像殘迹，像身原應在南壁大佛右側龕内，塑像彩繪及少量塗金尚存。<note>張總和王保平<ref type="biblio" target="Zhangzong_Wangbaoping2003">第66頁</ref>。</note>
+                    </p>
+                    <p>
+                        石窟對岸臺地上，有寺院遺址，其地有泉，因傳昔時有人在此汲水得金，故名金泉。寺因泉名，稱 “金泉寺 ”。從遺址現存的磚瓦遺石，可知約是明代建構。金泉寺遺址鄰近另有一石窟，規模較金川灣刻經窟小，内亦有造像和刻字。1958年文物普查表中記爲 “唐代 ”，惜毁於之後爲拓寬道路的開山取石工程。<note>姚生民<ref type="biblio" target="YaoShengmin2005">第3頁</ref>。</note>臺地後面塬上的史家塬村中，發現兩件雕造精美的石佛造像底座，且存有隋代開皇九年(589年) 與十四年（594年)題記。<note>張總和王保平<ref type="biblio" target="Zhangzong_Wangbaoping2003">第66頁</ref>。</note>
+                    </p><!-\-<figure rend="center" n="figure" xml:id="YanMin_01.jpg">
+                        <head xml:lang="zh">2012年實施保護前的金川灣石窟北向遠景。2006年拍攝</head>
+                        <head xml:lang="en">The Jinchuanwan Cave before the restoration of 2012, seen from the North; photograph taken in 2006</head>
+                        <graphic url="YanMin_01.jpg"/>
+                    </figure>-\->
+                </div>-->
+                <div>
+                    <head>金川灣石窟的保護項目</head>
+                    <p>
+                            由於自然環境、人爲破壞和石窟本身質等因素，石窟窟壁岩石風化嚴重：表層孔隙率變大，岩石局部起翹、空鼓、脱落，刻經面局部區域的表面粉化脱落，刻字已經模糊不清。針對金川灣石窟嚴重的風化問題，陝西省文物保護研究院聯合德國巴伐利亞文物保護局<!--（<foreign xml:lang="en">Bayerisches Landesamt für Denkmalpflege</foreign>）-->、慕尼黑工業大學<!--（<foreign xml:lang="en">Technische Universität München</foreign>）-->、海德堡科學院<!--（<foreign xml:lang="en">Heidelberger Akademie der Wissenschaften</foreign>）-->、美因茲科技應用大學<!--（<foreign xml:lang="en">Hochschule Mainz</foreign>）-->、西安建築科技大學、西北有色金屬研究院、淳化縣文物旅游局等多家單位先後調查和勘探金川灣石窟的環境、水文、地質，保存現狀的照相記録，窟壁經文的多結構光掃描及校對，建立了防風化實驗區，對毛細水活動作了紅外熱像掃描分析，以及石窟地形的三維激光測繪。在此基礎上，對整個石窟作了危岩評估及危岩體加固、東刻經壁的防風化加固、東壁補砌牆體的復原性修復。2012年拆除了1986年搭建的臨時性磚墻入口（<ptr target="YanMin_02.jpg"/>），重新修建了唐代風格的木質防護性窟簷及入口（見封面圖），妥善地保護金川灣石窟及窟内刻經。</p>
+                    <div>
+                        <head>岩相分析</head>
+                        <p>
+                            金川灣石窟的岩性有三種，最多的爲灰質細粒長石砂岩。其整體細微性相對均匀，以細砂爲主，主顆粒以石英和長石爲主，填隙物爲方解石，緻密膠結。其中石英含量爲33%、鉀長石含量5%、斜長石含量28%、雲母含量爲2%，岩屑爲火成岩，約占4%，填隙物中有28%的方解石膠結。分選性中等，磨圓度較差，主要粒徑0.13－0.3毫米不等，未見原生及次生空隙，也未見裂隙發育。</p>
+                        <p> 深灰色含砂粗晶灰岩多位於石窟上中部，主要由方解石、石英、白雲母和鐵質礦物組成。方解石多呈他形晶粒狀，晶體大小一般爲0.5－1毫米（粗晶），少數爲
+                            0.25－0.5毫米（中晶）。聚片雙晶和菱形解理發育；石英多呈他形粒狀，粒徑多小於0.3毫米；白雲母多呈他形片狀，片徑多小於0.2毫米；鐵質礦物可能是一些黄鐵礦或磁鐵礦，不規則粒狀，粒徑多小於0.2毫米。</p>
+                        <p> 這兩種岩石有較多赤鐵礦夾層，後者尤爲集中。并且在水源補給充分的地方可溶鹽異常富集。</p>
+                        <p> 石窟頂部爲墨緑色含砂泥雲質細礫岩（<ptr target="YanMin_06.jpg"/>）：主要由2－6毫米的礫級顆粒組成，礫屑的成分主要是泥岩和泥晶白雲岩，礫屑間填充細砂粒，砂粒間方解石完全膠結，樣品内裂隙發育。<note>關於中德合作保護組對岩石結構和成分更詳細的采樣分析結果和詮釋，見<ref type="biblio" target="Snethlage_Emmerling_Kocher_Tucic_Klukas_Eibl2010">第119－215頁</ref>。</note>
+                        </p>
+                    </div>
+                    <div>
+                        <head>主要病害及分析</head>
+                        <p> 經現場調查分析，金川灣石窟窟内主要有以下幾種病害。</p>
+                        <p>（1）岩體開裂（結構裂隙，<ptr target="YanMin_04.jpg"/>）。此類病害主要發生於灰質細粒長石砂岩層，<!--其礦物成分中易風化的長石含量較高，方解石膠結物雖然提高了岩石的相對强度，但遇水較易發生化學風化；同時，岩石内部及夾層中少量黄鐵礦的存在加速了岩石的腐蝕速率。以上因素使得長石砂岩内部礦物成分發生變化，孔徑增大，從而爲硫酸鹽等可溶鹽向岩石表層運移提供的更加便利的通道。再加上-->表現爲垂向貫穿裂隙發育。導致該病害的原因是岩體承力不均、自身岩石性質，以及外力擾動等。由於整個石窟位於岩體邊部，岩體上覆壓力作用於石窟，在其內部持續產生的對抗力作用之下，石窟兩壁外側的岩石發生壓剪破壞，進而産生縱向的裂隙。另外，岩石的礦物成分、膠結物，以及密度、顆粒間的接觸關係等因素，也都影響了岩石的抗壓强度。地震等外力作用會加速裂隙的産生。目前，這些裂隙<!--内壁發生酥粉、層片狀脱落以及由於應力失衡産生且多數-->已産生位移，一旦發生與裂隙的横向交切，極可能構成岩壁大面積的坍塌與脱落，對石窟構成威脅。 </p>
+                        <!--<figure rend="center" n="figure" xml:id="YanMin_03.jpg">
+                            <head xml:lang="zh">金川灣石窟南壁大佛。2009年拍攝</head>
+                            <head xml:lang="en">The Great Buddha on the south wall; photograph taken in 2009</head>
+                            <graphic url="YanMin_03.jpg"/>
+                        </figure>-->
+                        <figure rend="center" n="figure" xml:id="YanMin_04.jpg">
+                            <head xml:lang="zh">東壁修復前的裂隙。2006年拍攝</head>
+                            <head xml:lang="en">Cracks on the east wall before restauration;
+                                photograph taken in 2006</head>
+                            <graphic url="YanMin_04.jpg"/>
+                        </figure>
+                        <p>（2）條帶狀侵蝕與酥粉、剥落。<!--由於金川灣石窟-->條帶狀侵蝕發生於石窟中上部的含砂粗晶灰岩層。該岩石的主要成分爲方解石，赤鐵礦集中分布於該岩層。赤鐵礦在發生氧化水解過程中産生大量硫酸鹽，加上毛細水的運移，使該層岩石的風化作用異常强烈，最深侵蝕度達到20厘米。</p>
+                        <p>酥粉與剥落主要集中在灰質細粒長石砂岩部分。該類岩石的性質决定了這一現象的發生，砂岩由礦物成分不同的碎屑和填充物組成。易風化礦物在温差、冰劈、可溶鹽等因素的作用下，隨水溶液離開母岩，使得岩石結構從内向外逐漸鬆散，孔隙率增加。鬆散的結構又進一步加速了岩石的風化。<!--此外，當地冬季氣温常低於0℃，由冰劈作用而産生的酥堿和剥落，也不容忽視。造成了岩壁明顯的層塊狀結構，這些薄弱夾雜層多延伸到山體内部，與山體積水相連結。由於毛細水的頻繁活動，所以此處病害表現爲垂直方向上的貫穿性裂隙、岩石表面的片狀剥落、酥粉。--></p>
+                        <p>（3）大面積脱落。窟頂的含砂泥雲質細礫岩總體爲軟弱岩層，且該岩層的主要成分泥晶白雲岩，遇水同樣容易發生化學反應，泥晶的存在更加速了岩石侵蝕速率。同時，由於泥質成分含量較多，遇水後膨脹率明顯增加，岩石中較發育的裂隙爲水的進入提供了便利，受重力作用的影響，最終導致該岩層發生大面積脱落。</p>
+                        <p>（4）表面污染。由於石窟爲佛事活動場所，煙熏火烤，以及灰塵、風化物表面堆積和游人刻畫，都對石刻表面構成不同程度的污染。 </p>
+                        <p>（5）石窟周邊崩塌與失衡。金川灣石窟前壁及東、西兩壁北端約六分之一處的壁面早已塌毁，由於山體結構及外力擾動的作用，窟壁北端出現大面積岩體崩塌和底部懸空。
+                        </p>
+                    </div>
+                    <div>
+                        <head>砂岩防風化材料選取</head>
+                        <p>砂岩防風化材料的實驗室篩選試驗由德國慕尼黑工業大學完成。 2008 年 10
+                                月，分别對選自金川灣石窟外山岩的5厘米×5厘米×5厘米方塊和直徑爲8厘米的圓柱落石樣品作理化性能分析、孔隙率檢測、吸水率檢測、砂岩吸水膨脹性測試，以及抗折、抗鑽强度等項測試，并在此基礎上選擇<foreign xml:lang="en">Remmers</foreign> 公司生産的<foreign xml:lang="en">KSEOH</foreign>、<foreign xml:lang="en">KSE100</foreign>、<foreign xml:lang="en">KSE300</foreign>三種加固材料作加固實驗。綜合各種加固試驗結果表明，<foreign xml:lang="en">KSEOH</foreign> 對砂岩具有最好的浸潤效果，比較適合用作已風化砂岩表面的加固劑。
+                                    <note>參見<ref type="biblio" target="Snethlage_Emmerling_Kocher_Tucic_Klukas_Eibl2010">第134－152頁</ref>。</note>
+                        </p>
+                    </div>
+                    <div>
+                        <head>加固材料現場標準區實驗</head>
+                        <p>
+                                2012年8月，慕尼黑工業大學的技術人員在金川灣石窟東壁靠近頂部一處（34厘米×30厘米）和下部一處（30厘米×70厘米）無字迹、風化嚴重的區域，用<foreign xml:lang="en">KSEOH</foreign>加固劑作局部加固試驗，取得了良好的效果。<note>關於東壁表面加固具體措施，參見<ref type="biblio" target="Kocher_Kolba_MeierzuVerl_Scheder2013">第35－46頁</ref>。</note> 另外，對經文表面的泥土附着物作<foreign xml:lang="en">X</foreign>射綫衍射（<foreign xml:lang="en">XRD</foreign>）分析，確定其組成主要爲硫酸鈣（<foreign xml:lang="en">CaSO<hi rend="smaller">4</hi>·2H₂O</foreign>）和一些泥土礦物。<note>見 <ref type="biblio" target="Klukas_Kocher2010">第226頁</ref>和<ref type="biblio" target="Snethlage_Emmerling_Kocher_Tucic_Klukas_Eibl2010">第138－186頁</ref>。</note>
+                        </p>
+                    </div>
+                    <div>
+                        <head>石窟滲水紅外熱像分析</head>
+                        <p>
+                                岩石的風化除與自身物理性質相關外，所處的環境，特别是水對砂岩有重要影響。因金川灣石窟毗鄰冶峪河河道，河水常年不斷，窟内山體滲水。因此，我們針對金川灣石窟風化病害特徵，采用紅外熱像掃描整個石窟，以期解决毛細水及層理水對石窟的危害；展開金川灣石窟水鹽遷移規律的相關研究；提出金川灣石窟堵鹽阻水的綜合治理措施。紅外熱像圖的檢測結果説明，石窟的毛細水主要分布在主佛像的背光，即沿岩石層理方向的毛細水活動比較頻繁；石窟底部和東南角、西南角都有毛細水滲出。<note>
+                                    見<ref type="biblio" target="Center_Xian2013">第93－94頁</ref>。</note>不過，此次檢測是在一月份，天氣寒冷，窟内文物與環境温度温差小，儀器精度對分析結果影響較大，其結果尚待驗證。
+                        </p>
+                    </div>
+                    <div>
+                        <head>東壁外傾危岩體加固及牆體復原性修復</head>
+                        <p> 2012 年 7 月 31 日 到 8 月 21 日
+                            ，中德合作金川灣石窟保護專案小組在現場開展保護修復工作。中方工作人員先加固東壁的外傾危岩體，再完成了東壁補砌牆體的復原性修復。德方工作人員在現場保護標準區作了加固保護岩壁的示範。 </p>
+                        <p>
+                                （1）危岩體加固。東壁北端外傾危岩體傾倒方向大致向西，即向窟内傾倒。爲防止造成文物的二次傷害，盡可能少干預文物本體，我們采取多個受力點拉錨的固定方法。操作流程如下：選擇危岩體受力點<hi rend="dash">──</hi>鑽孔<hi rend="dash">──</hi>植筋（長20厘米，直徑0.2厘米的長絲杆）<hi rend="dash">──</hi>不銹鋼板固定<hi rend="dash">──</hi>鋼絲繩（直徑0.2厘米）拉錨<hi rend="dash">──</hi>窟外側岩體固定。具體操作如下。</p>
+                        <list>
+                            <item>窟内東壁危岩體通過鑽孔、植筋，結合拉鉚固定方法完成岩體機械穩定工作；</item>
+                            <item>石窟東壁外傾危岩體經現場勘測，目前狀况比較穩定。爲防止地震或者山體滑坡等破壞，根據文物保護最小干預及風險最小原則，外側面用鋼板和鋼絲繩固定在外面崖體上（已確定崖體穩固），頂部通過鋼板和鋼絲横向和斜向上將岩體拉住。受力點衹起到預防性固定作用，正常狀態下不受力，一旦危岩體發生傾倒，鋼絲繩纔會受力。通過三個受力點將其拉住，達到危岩體穩固作用（<ptr target="YanMin_07.jpg"/>）。<note>見<ref type="biblio" target="Chinese_German_Cooperation2013">第65－73頁</ref>和<ref type="biblio" target="Zhou_Wang_Yan_Ma2017">第188－189頁</ref>。</note>
+                            </item>
+                        </list>
+                        <p>（2）補砌牆體復原性修復 ：
+                                窟内東壁北側采用安裝不銹鋼支架，固定蜂窩鋁板，修復砂漿罩面等工藝，使壁面保持整體協調。復原性修復工藝流程如下：不銹鋼支架安裝<hi rend="dash">──</hi>蜂窩鋁板安裝<hi rend="dash">──</hi>鋁板表面掛膠處理<hi rend="dash">──</hi>膠面豆石處理<hi rend="dash">──</hi>專用修復砂漿罩面<hi rend="dash">──</hi>表面補色處理。牆體的補砌采用框架結構結合蜂窩鋁板，既美觀又不會因爲自重給原牆體造成負擔，最後通過砂漿罩面處理，使補砌壁面與窟壁本體岩石遠觀顔色較統一，近觀可辨識（<ptr target="YanMin_08.jpg"/>）。<note> 見<ref type="biblio" target="Chinese_German_Cooperation2013">第74－76頁</ref>和<ref type="biblio" target="Zhou_Wang_Yan_Ma2017">第190－191頁</ref>。</note>
+                        </p>
+                        <p>（3）裂隙修補及防風化加固。防風化加固前需將壁面上的大裂縫用碎石結合水硬石灰修補。對於空鼓起翹部分的小裂縫用<foreign xml:lang="en">Remmers</foreign> 公司的<foreign xml:lang="en">KSEOH</foreign>系列加固劑結合顔料勾縫灌漿加固。固化以後將裂隙修復平整。然後對整個壁面用修復專用海綿擦除表面灰塵、粉筆等污染物，對於難清理的油墨采用高温蒸汽清洗。最後用<foreign xml:lang="en">Remmers</foreign> 公司的<foreign xml:lang="en">KSEOH</foreign> 加固劑進行加固（<ptr target="YanMin_09.jpg"/>）。<note>參見<ref type="biblio" target="Kocher_Kolba_MeierzuVerl_Scheder2013">第39－43頁</ref>。</note>
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <head>資料的數字化保存</head>
+                    <p>資料留取的三種方式：</p>
+                    <p>（1）拍攝高清晰照片。 </p>
+                    <p>（2）石窟空間結構的三維激光掃描。2009年1月由西安建築科技大學負責完成。 </p>
+                    <p>（3）對東西兩壁刻經文字作結構光掃描。2010年3月1日到20日，德國海德堡科學院與美因玆科技應用大學的測繪人員在金川灣石窟對窟壁現存經文作校對和掃描。掃描前對壁面上需要貼標誌點的部位用環十二烷作隔離預處理。兩個月後，環十二烷會自動完全揮發，不會殘留在文物表面。 </p>
+                    <figure rend="center" n="figure" xml:id="YanMin_05.jpg">
+                        <head xml:lang="zh">東壁表面風化的細部。2009年拍攝</head>
+                        <head xml:lang="en">Detail of eroded surface of the east wall; photograph
+                            taken in 2009</head>
+                        <graphic url="YanMin_05.jpg"/>
+                    </figure>
+                </div>
+                <?pb?>
+                <div>
+                    <head>保護性窟簷建築的修建</head>
+                    <p>金川灣石窟保護性窟簷工程嚴格按照不改變文物原狀、保護石窟的真實性和完整性，以及最大可能使用傳統材料和傳統工藝等原則，由陝西省文化遺産研究院設計，咸陽三木文物保護有限公司施工建造。工程從2010年6月動工，2011年12月2日落成。 </p>
+                    <p>工程主要内容： </p>
+                    <list>
+                        <item>對金川灣石窟采取安全有效的防護措施；</item>
+                        <item>拆除1986年修砌的臨時青磚護牆、防護鐵窗、防護鐵門、鐵護欄；</item>
+                        <item>清除窟内地面雜物，在窟内原地面至保護窟檐建築之間的地面上鋪青方磚；</item>
+                        <item>建造保護性窟簷建築；</item>
+                        <item>在石窟與窟簷的對應部位加裝支撑鋼梁、鋼柱；</item>
+                        <item>重鋪窟前空地的青石板地面，新修排水溝。</item>
+                    </list>
+                    <p> 完成效果：</p>
+                    <p>（1）窟檐建築立面：窟檐建築仿唐式，重檐素板瓦廡殿頂，建築面積約二百平方米。下檐柱頭斗拱爲四鋪作，單抄單昂；上檐爲六鋪作，雙抄單昂；補間用人字拱。木構架屋面檐椽、飛椽、望板等采用東北紅松；<note>木構架木材含水率不小於18%。</note>
+                            木基層采用白松和東北紅松；木裝修采用進口白松。<note>木基層、木裝修木材含水率不小於15%。</note>
+                            檐面采用以改性瀝青作防水的深灰色素板瓦。牆體用280厘米×140厘米×70厘米的青磚砌築，内牆面用1:3水泥砂漿<note>1:3水泥砂漿：水泥:砂:水以1:3:0.6比例的混合的建築材料。</note>抹底，麻刀灰<note>麻刀灰：加入麻纖維的石灰膏
+                                （<foreign xml:lang="en">Ca(OH)<hi rend="smaller">2</hi>
+                            </foreign>）。</note>粉白，外牆面爲青磚淌白牆<note>淌白牆：磚縫平直，填縫與牆面平齊的墻。</note>。 </p>
+                    <p>
+                        （2）窟檐建築平面：窟檐平面呈長方形，面闊三間，進深二間，明間390厘米，次間330厘米，側廊寬165厘米。臺明邊緣距外檐柱150厘米；外檐柱距内檐柱165厘米；内檐柱据金柱240厘米。檐柱直徑45厘米，金柱直徑50厘米。木板門寬244厘米，硬雜木製作；直欞窗寬280厘米，用5厘米×5厘米方鋼製作。青磚檻牆和側牆厚32厘米。窟内地面標高±0.0厘米，先以3:7
+                                灰土<note>灰土：石灰（<foreign xml:lang="en">CaO</foreign>）與黏土以3:7的比例混合的建築材料。</note>夯實，再用2厘米厚防潮砂漿找平層<note>原結構面因存在高低不平或坡度，需要實施找平而鋪設的基層。</note>，3厘米厚混合砂漿作底灰，其上用40厘米×40厘米×6厘米的方磚細墁地面，清油灰勾縫。臺明地面標高爲±0.0厘米，先以素土夯實，3厘米厚3:7灰土夯實，接着用1:3水泥砂漿找坡層<note>按照設計的排水方向壘出一定的緩坡，以將屋面雨水（此處是山體滲水）疏導到建築物外。</note>，3厘米厚1:3乾硬性水泥砂漿作結合層（内摻建築膠），其上用40厘米×40厘米×3厘米的青石板鋪地，白灰漿勾縫。臺明外地面標高爲－540厘米，先以素土夯實，其上用15厘米厚3:7灰土夯實，10厘米厚<foreign xml:lang="en">C</foreign>15
+                        混凝土，25厘米厚1:3乾硬性水泥砂漿粘接層，上撒素水泥；其上用50厘米×50厘米×3厘米青石板鋪地，縫寬15厘米，用1:1水泥砂漿填縫。階條石用100厘米×35厘米×18厘米的青石鋪設。</p>
+                    <p>（3）剖面：一層檐高 445厘米，二層檐高
+                        914厘米，正脊標高1268厘米。上層抱頭梁一端插入窟檐上部的岩體内，起到拉結固定防護檐的作用。檐柱高39厘米，金柱高853厘米。門高297厘米，檻窗净高206厘米，側牆高316厘米，檻牆高11厘米。金柱南側加設四根30厘米×40厘米鋼柱（用於支撑加固石窟洞頂檐口），鋼柱下用獨立基礎。鋼柱、鋼梁用2厘米厚鋼板製作。</p>
+                    <p>（4）傳統工藝：土紅色的木構架、木基層、斗拱和淺土紅色門窗均用桐油刷兩遍，起到防蟲及加固地仗的作用。上架木構架用血料膩子<note>血料膩子：用油滿（一種由麵粉、石灰水和灰油混合的建築材料）、血料（以豬血、稻草和石灰水混合凝結的建築材料）和磗灰配製成的地仗材料。</note>做一麻一布六灰<note>一麻一布六灰：用磗灰混合物、麻絲、苧麻布層層貼敷的傳統地仗工藝。</note>地仗。下架木構架用血料膩子做一麻二布七灰地仗。底層油漆兩遍；面層油漆兩遍
+                        。</p>
+                    <p>保護性窟檐的建成，使千年石窟免受風雨侵蝕，窟内温濕環境趨於穩定，游覽設施得到改善。在有效保護洞窟的同時，也可以更長久地保存石窟中現存的十分珍貴的三階教刻經。</p>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">Chinese-German Cooperation in Conservation</head>
+                <head type="author">Han Jianwu, Yan Min, Wang Yongjin, and Zhang Gang</head>
+                <!--<p>The Jinchuanwan Cave, a Buddhist text cave of the Early Tang dynasty, is located west of Jinchuanwan Village <foreign xml:lang="zh">金川灣村</foreign> in Shiqiao Community <foreign xml:lang="zh">石橋鄉</foreign> in Chunhua County <foreign xml:lang="zh">淳化縣</foreign>. Situated in a quiet valley, the cave is backed by the densely forested Mount Zhong <foreign xml:lang="zh">仲山</foreign>, and faces Yeyu River <foreign xml:lang="zh">冶峪河</foreign> in front. During a general survey conducted in 1981, the local department for cultural relics discovered the engraved sutras; since then, the cave was classified as a sutra text cave. In front of its south wall sits a large Buddha statue; the eastern and western side walls were carved with Buddhist sutra texts. Among them are four scriptures composed by Xin­xing <foreign xml:lang="zh">信行</foreign> (540–594), the founder of the Teaching of the Three Levels (Sanjiejiao <foreign xml:lang="zh">三階教</foreign>); two of them constitute the only surviving text versions in the world. The content of the texts carved inside the cave establishes it as the only text cave of the Three Levels Teachings so far discovered. The large number of carved characters and the great rarity of the text versions make this cave one of the most important text caves in China (fig. <ptr target="YanMin_01.jpg"/>; fig. <ptr target="YanMin_02.jpg"/>).</p>-->
+                <p>In March 2007, the Shaanxi Provincial Institute of Cultural Relics Protection
+                        <foreign xml:lang="zh">陝西省文物保護研究院</foreign> and the Technical University of
+                    Munich <!--<foreign xml:lang="zh">慕尼黑工業大學</foreign> --> drafted a joint plan for
+                    the protection of the cave at Jinchuanwan, consisting of the following: research
+                    on the cave’s historical, religious, and art historical value; an examination of
+                    the cave’s damage and its various causes; a review of the most appropriate
+                    conservation materials and technology; how best to preserve the surrounding
+                    environment; and the designing of a comprehensive conservation plan. The two
+                    institutions conducted a thorough investigation into stone conservation methods,
+                    resulting in a scientific program for stone conservation meeting international
+                    standards, which could suitably be adopted throughout China as a whole. </p>
+                <!--<div>
+                    <head>Archaeological Excavation</head><!-\-<p>The Jinchuanwan Cave is box-shaped with a trapezoid ground plan that slightly narrows toward the outside and widens toward the interior. The cave measures 1020 cm in width, 750 cm in height, and 672 cm in depth; it has a flat ceiling. On the main wall, i.e. the south wall, is a large seated Buddha statue, which it had before been destroyed, and was reconstructed only in 2000. The statue alone measures 4.46 m in height. The Buddha, with spiral-shaped curls and an oval face, looks straight ahead; an <hi rend="italic">
+                            <foreign xml:lang="sa">ūrṇā</foreign>
+                        </hi> manifests between his eyebrows. He is dressed in an upper garment, the <hi rend="italic">
+                            <foreign xml:lang="sa">kāṣāya</foreign>
+                        </hi>, and an under garment, the <hi rend="italic">
+                            <foreign xml:lang="sa">saṅghāṭī</foreign>
+                        </hi>; his right hand is raised to the <hi rend="italic">
+                            <foreign xml:lang="sa">abhaya-mudrā</foreign>
+                        </hi> of fearlessness, while his left hand rests on his left knee. He sits cross-legged on a seat covered by an overhanging cloth, measuring 1.8 m in height, and 3 m in width. Behind the statue is a boat-shaped mandorla painted in red. The nimbus consists of two concentric circles; in the outer circle, seven small meditating Buddhas appear, sitting on Lotus thrones, each wearing the <hi rend="italic">
+                            <foreign xml:lang="sa">kāṣāya</foreign>
+                        </hi> differently (fig. <ptr target="YanMin_03.jpg"/>). To both sides of the main image are stone platforms with a total of three small Buddha niches, two on the east side, and one on the west side. The east and the west walls of the cave are both carved with Buddhist sutras intimately connected with the Three Levels Teaching; therefore, the cave must have been excavated by followers of this particular teaching.</p>-\-><!-\-<p>According to the County gazetteers, during the Qianlong <foreign xml:lang="zh">乾隆</foreign> era (1736–1795), the cave was called Hall of the Stone Buddha <foreign xml:lang="zh">石佛堂</foreign>. Its original entrance has collapsed as a result of earlier flooding by mountain torrents. The east and the west walls are both incised with texts in regular script (<hi rend="italic">kaishu </hi>
+                        <foreign xml:lang="zh">楷書</foreign>); the characters are elegant and neat, representative for the writing style of the early Tang dynasty. The texts are arranged in registers which follow the division into scrolls, with each register containing exactly one scroll of text, aligned from bottom to top. The registers are filled with vertical text columns. Because the cave entrance collapsed, the northern ends of both walls have been damaged, and the carved texts are thus incomplete. </p>-\->
+                    <p>From July to September 2000, the Institute of World Religions of the Chinese Academy of Social Sciences <foreign xml:lang="zh">中國社會科學院世界宗教研究所</foreign>, the Archaeological Institute of Shaanxi Province <foreign xml:lang="zh">陝西省考古研究所</foreign>, and the Cultural Bureau of Chunhua County <foreign xml:lang="zh">淳化縣文化館</foreign> conducted an archaeological survey of the cave. Inside, they divided the ground plane into exploration ditches of 5 x 5 meters, and discovered stratified deposits of muddy soil, which showed evidence of repeated flooding of the cave’s interior. The survey identified three layers of soil that had accumulated inside the cave after it was completed.</p>
+                    <p>The uppermost layer is a tamped surface, 5–35 cm thick, which serves now as the floor. The soil texture is dry and loose, with numerous paper scraps from fireworks or firecrackers, as well as fragments of sculpted images; there are also fragments of the inscription which have fallen down from the side walls. The second layer consists of silt and is 30–80 cm thick. It is ochre-colored, clean, and of a fine texture, with little pollution. It clearly accumulated over many years when silt piled up due to flooding from the river or from heavy rain. The third layer corresponds to the Tang surface. For the most part it is thick and tamped hard, but in some areas one can see the rock beneath. The upper part of this layer contains small stone fragments from the time when the cave was first excavated. There are also remnants of a broken clay sculpture that was originally placed in one of the niches to the right of the large Buddha statue on the south wall. Some traces of its coloring and a small amount of its gilding have been recovered.<note>
+                            <ref type="biblio" target="Zhangzong_Wangbaoping2003">66</ref>.</note>
+                    </p><!-\-<p>On a plateau on the river bank opposite of the cave are the ruins of a monastery. It was named Gold Spring Monastery after a legend which says that someone who was drawing water obtained gold instead. The remains of bricks and tiles found in the ruins indicate that the monastery was probably constructed in Ming times. In the vicinity of the ruins of Gold Spring Monastery was yet another cave, smaller in size than the Jinchuanwan text cave, which also housed statues and texts. The cultural relics report of 1958 classified it as “Tang”; unfortunately it was afterward destroyed when stones were quarried from the mountain for road construction.<note>
+                            <ref type="biblio" target="YaoShengmin2005">3</ref>.</note> In nearby Shijia Yuan Village <foreign xml:lang="zh">史家塬村</foreign>, situated behind the plateau on another elevation, two beautifully carved pedestals of stone statues were unearthed, with inscriptions from the Sui dynasty, dating to the years 589 and 594.<note>
+                            <ref type="biblio" target="Zhangzong_Wangbaoping2003">66</ref>.</note>
+                    </p>-\->
+                </div>-->
+                <div>
+                    <head>Conservation Project</head>
+                    <p>Due to environmental factors, man-made damage, or poor rock quality, the cave
+                        walls are severely eroded. Because of increasing surface porosity, parts of
+                        the rock have lifted up, bulged outward, and fallen off. Some areas of the
+                        inscribed surface have become powdery and flaked off, with the carved
+                        characters becoming blurred or illegible. To combat the problem of severe
+                        erosion inside the cave, the Shaanxi Provincial Institute of Cultural Relics
+                        Protection worked with several institutions, namely the German Bavarian
+                        State Office for Monument Protection (Bayerisches Landesamt für
+                        Denkmal­pflege), the Technical University of Munich (Technische Universität
+                        München), the Heidelberger Akademie der Wissenschaften, the University of
+                        Applied Sciences in Mainz (Hochschule Mainz), the Xi’an University of
+                        Architecture and Technology <foreign xml:lang="zh">西安建築科技大學</foreign>, the
+                        Northwest Nonferrous Metal Academy <foreign xml:lang="zh">西北有色金屬研究院</foreign>, and the Bureau for Cultural Relics and Tourism in
+                        Chunhua County <foreign xml:lang="zh">淳化縣文物旅游局</foreign>, to conduct
+                        environmental, hydrological and mineralogical surveys; to provide
+                        photographic documentation of the cave’s current condition and scan the
+                        carved texts; to set up test areas to investigate how best to protect
+                        against erosion; to analyze the flow of capillary water in the rock, using
+                        infrared thermography scanning, and to survey the cave’s topography using
+                        3D-laser scanning.</p>
+                    <p>As a result, the entire cave was assessed and areas of the rock that were in
+                        critical condition were reinforced; the inscription-bearing rock surface of
+                        the east wall was consolidated; and the brick patches in the east wall were
+                        reconstructed. In 2012, the old brick wall of 1986 in front of the cave
+                        (fig. <ptr target="YanMin_02.jpg"/>) was demolished; and a new façade in
+                        Tang style was erected to protect the entrance to the cave in its entirety
+                        (see frontispiece).</p>
+                    <div>
+                        <head>Mineralogical Analysis of the Jinchuanwan Cave </head>
+                        <p>There are three kinds of rocks in Jinchuanwan Cave. The most common is a
+                            fine-grained calcific feldspar sandstone. Generally, its granularity is
+                            relatively well-distributed, with granules the size of fine sand; the
+                            granules are mainly quartz and feldspar, and the interstitial material
+                            is a dense, binding calcite. The components of the rock are quartz
+                            (33%), orthoclase (5%), plagioclase (28%), and mica (2%). The debris is
+                            igneous rock (approximately 4%), and the interstitial material is a
+                            binding calcite (28%). The sphericity is relatively poor; the diameter
+                            of the main granules varies from 0.13 to 0.3 mm; and there are no
+                            primary or secondary cracks or developing fissures. </p>
+                        <figure rend="left" n="figure" xml:id="YanMin_06.jpg">
+                            <head xml:lang="zh">金川灣含砂泥雲質細礫岩岩相顯微照片。2017年拍攝</head>
+                            <head xml:lang="en">Photomicrograph of Jinchuanwan arenaceous
+                                fine-grained conglomerate including mudstone and dolostone;
+                                photograph taken in 2017</head>
+                            <graphic url="YanMin_06.jpg"/>
+                        </figure>
+                        <p>The second type of rock is a dark grey, arenaceous coarse-grained
+                            limestone, mainly located in the middle and upper parts of the cave. It
+                            is composed principally of calcite, quartz, muscovite, and ferrous
+                            minerals. The calcite has a xenomor­phic granular structure, with an
+                            average crystal size of 0.5–1 mm (coarse); a small quantity has a
+                            crystal size of 0.25–0.5 mm (medium). There is evidence of twin crystal
+                            formation and rhombic splitting. For the most part, the quartz has a
+                            xeno­morphic granular structure with a grain diameter generally less
+                            than 0.3 mm, and the muscovite a xenomorphic granular structure with a
+                            grain diameter generally less than 0.2 mm. The ferrous minerals are
+                            probably pyrite or magnetite, with an irregular granular size, the
+                            diameter of the grains generally being less than 0.2 mm. </p>
+                        <p>In between these two kinds of rocks are numerous layers of hermatite,
+                            mostly concentrated in the limestone. Moreover, in places that are quite
+                            wet, much of the salt in the rock has been dissolved. </p>
+                        <p>The ceiling of the cave is a dark green fine-grained conglomerate
+                            containing mudstone and dolostone (fig. <ptr target="YanMin_06.jpg"/>),
+                            composed mainly of gravel­grade granules 2–6 mm in size, the granules
+                            consisting mainly of mudstone and dolomicrite. The interstices are
+                            filled with fine grains of sand, bound with calcite. A sample showed the
+                            growth of cracks.<note>For a more detailed analysis of the rock
+                                structure, and the results of an examination of the stone samples
+                                taken during the Chinese-German cooperation, see <ref type="biblio" target="Snethlage_Emmerling_Kocher_Tucic_Klukas_Eibl2010">119–215</ref>.</note>
+                        </p>
+                    </div>
+                    <div>
+                        <head>An Analysis of the Main Damage to the Cave</head>
+                        <p>The field survey brought to light several types of damage.</p>
+                        <p>(1) Development of cracks in the rock (structural cracks; fig. <ptr target="YanMin_04.jpg"/>). This type of damage is principally seen
+                            in the layers of fine-grained calcific feldspar sandstone, which exhibit
+                            cracks extending in a vertical direction. The cause is an uneven
+                            distribution of pressure on the rock, the nature of the rock itself, and
+                            disruption by external forces. The cave is located at the side of the
+                            rocky massif, so that it is affected by the weight of the rock above;
+                            under this persistent pressure, the portions of the cave’s side walls
+                            closest to the entrance are under particular stress, becoming damaged
+                            and developing vertical cracks. In addition, the mineral composition of
+                            the rock, its binding material, its density, as well as factors like the
+                            cohesion of the granules, all influence the rock being compressed.
+                            External forces like earthquakes may also accelerate the development of
+                            cracks. Currently, the cracks have already caused displacement in the
+                            rock walls; if the vertical cracks further intersect with horizontal
+                            cracks, the result will very likely be an extensive fall of rock,
+                            endangering the cave’s stability. </p>
+                        <p>(2) Bands of erosion, crumbling, and delamination. Bands of erosion have
+                            developed in the upper parts of the cave in layers of arenaceous
+                            coarse-grained limestone. The essential component of this rock is
+                            calcite, with an additional concentration of hematite. When hematite
+                            oxidizes, a large quantity of sulfate is produced by hydrolysis;
+                            together with the migration of capillary water, this causes an unusually
+                            strong efflorescence of the affected rock, with erosion reaching to a
+                            depth of up to 20 cm. </p>
+                        <p>Crumbling and delamination mainly occur in areas with calcific
+                            fine-grained feldspar sandstone. The nature of this rock determines the
+                            appearance of these phenomena, as sandstone is composed of stone
+                            fragments containing different minerals and interstitial material. Due
+                            to factors like differences in temperature, splitting caused by
+                            freezing, or salin­ity, minerals that easily dissolve in water leave the
+                            mother rock, thus causing the rock structure to loosen up from the
+                            inside, with an increase in porosity. The porosity of the rock further
+                            accelerates erosion. </p>
+                        <figure rend="left" n="figure" xml:id="YanMin_07.jpg">
+                            <head xml:lang="zh">危岩體加固。2012年拍攝</head>
+                            <head xml:lang="en">Reinforcement of dangerous rocks; photograph taken
+                                in 2012</head>
+                            <graphic url="YanMin_07.jpg"/>
+                        </figure>
+                        <p>(3) Delamination of large areas. The fine-grained conglomerate of
+                            mudstone and dolostone of the cave ceiling is generally a weak rock
+                            stratum; moreover, the main component of this stratum, dolomicrite, is
+                            prone to react chemically with water. Micrite deposits further
+                            accelerate the rock’s erosion rate. At the same time, because the soil
+                            component is rather high, the expansion rate increases after contact
+                            with water. Cracks already extant in the rock facilitate the entrance of
+                            water, and with the impact of pressure, the ultimate result is the
+                            delamination of large areas in the rock stratum.</p>
+                        <p>(4) Soiling of the surfaces. Because the cave was a site of Buddhist
+                            ceremonies, ashes and dust from the burning incense and firecrackers, as
+                            well as debris caused by weathering, have adhered to the surfaces;
+                            these, together with graffiti by visitors, have caused the surface of
+                            the stone carvings to become soiled.</p>
+                        <p>(5) Instabilities and collapsing in the periphery of the cave. The front
+                            wall and about one fifth of the wall surface of the northern ends of the
+                            east and west walls collapsed long ago. Because of the composition of
+                            the massif and the impact of external forces, large portions of the rock
+                            mass at the northern end of the cave have collapsed or hang in mid-air
+                            without support. </p>
+                    </div>
+                    <div>
+                        <head>Selection of Sandstone Consolidation Materials</head>
+                        <p>Laboratory tests on the sandstone consolidation materials were conducted
+                            at the Technical Univer­sity of Munich. Tests on physical and chemical
+                            properties, porosity, water absorption, hygric dilatation, biaxial
+                            flexural strength, and drilling resistance were conducted on two kinds
+                            of samples taken in October 2008: cube samples collected outside the
+                            cave, measuring 5 x 5 x 5 cm, and cylindrical samples, measuring 8 cm in
+                            diameter, which had already become detached. On the basis of these
+                            tests, three kinds of stone consolidation products manufactured by the
+                            company Remmers, namely Funcosil stone con­solidant (KSEOH), Funcosil
+                            stone consolidant 100 (KSE 100), and Funcosil stone consilidant 300
+                            (KSE300), were tested experimentally. The summarized results of these
+                            laboratory experiments indicated that KSEOH showed the best saturation
+                            effect on the sandstone; it was found suitable for consolidation of the
+                            eroded sandstone surfaces.<note>For detailed test results, see <ref type="biblio" target="Snethlage_Emmerling_Kocher_Tucic_Klukas_Eibl2010">134–152</ref>.</note>
+                        </p>
+                        <figure rend="left" n="figure" xml:id="YanMin_08.jpg">
+                            <head xml:lang="zh">東壁牆體的修復。2012年拍攝</head>
+                            <head xml:lang="en">Restoration of the east wall; photograph taken in
+                                2012</head>
+                            <graphic url="YanMin_08.jpg"/>
+                        </figure>
+                    </div>
+                    <div>
+                        <head>Standardized Experiments with Stone Consolidation Materials</head>
+                        <p>In August 2012, the personnel of the Technical University of Munich
+                            carried out experimental consolidation with KSEOH in two severely
+                            weathered test areas without any characters, located on the east wall,
+                            one on the upper part of the wall (measuring 34 x 30 cm), and one on the
+                            lower part (measuring 30 x 70 cm). Good results were achieved.<note>On
+                                the consolidation of the east wall, see also <ref type="biblio" target="Kocher_Kolba_MeierzuVerl_Scheder2013">35–46</ref>.</note> In addition, an X-ray diffraction analysis
+                            (XRD) was conducted on a crust-like layer on the surface of the
+                            inscriptions, showing that it was composed mainly of CaSO<hi rend="smaller">4</hi>·2H₂O and some clay minerals.<note>
+                                <ref type="biblio" target="Klukas_Kocher2010">226</ref>. See also
+                                    <ref type="biblio" target="Snethlage_Emmerling_Kocher_Tucic_Klukas_Eibl2010">138–186</ref>.</note>
+                        </p>
+                    </div>
+                    <div>
+                        <head>Analysis of Thermal Images of Percolating Water Inside the Cave</head>
+                        <p>Apart from the physical qualities of the rock, both water and the
+                            environment have a large impact on sandstone erosion. Because the
+                            Jinchuanwan Cave sits close to the course of the Yeyu River (<foreign xml:lang="zh">冶峪河</foreign>), which flows all year long, percolation
+                            water is found in the interior of the cave. In order to address erosion
+                            in the cave, infrared thermography scanning of the entire cave was
+                            undertaken with three aims in view: to provide a solution for the
+                            problem of capillary water and water contained in the rock strata; to
+                            identify patterns of salt and water migration inside the cave; and to
+                            suggest comprehensive measures of water and salinity control. The
+                            results of the thermal image analysis show that the cave’s capillary
+                            water is found mainly in the aureole of the large Buddha statue, where
+                            for the most part it moves in accordance with the rock’s stratification.
+                            Capillary water also appears at the bottom of the cave, as well as in
+                            its southeastern and southwestern corners. The survey, however, was done
+                            in the month of January, when the weather was very cold and there was
+                            little difference in temperature between the sculpted parts of the cave
+                            and the interior; thus further verification is needed.<note>See also
+                                    <ref type="biblio" target="Center_Xian2013">93–94</ref>.</note>
+                        </p>
+                        <figure rend="right" n="figure" xml:id="YanMin_09.jpg">
+                            <head xml:lang="zh">刻銘的表面加固。2012年拍攝</head>
+                            <head xml:lang="en">Stone consolidation of inscriptions; photograph
+                                taken in 2012</head>
+                            <graphic url="YanMin_09.jpg"/>
+                        </figure>
+                    </div>
+                    <div>
+                        <head>Reinforcement of Rocks in Danger of Collapse at the Outer Edge of the
+                            East Wall and Reconstruction of the Wall</head>
+                        <p>From July 31 to August 21, 2012, the special Chinese-German investigation
+                            team cooperating on the conservation of Jinchuanwan Cave conducted
+                            restoration work on the site. The Chinese members of the team began by
+                            reinforcing the rocks in danger of collapse at the outer edge of the
+                            east wall, and then reconstructed the portions of the east wall that had
+                            been patched with bricks. The German personnel tested their method of
+                            stone consol­idation on selected areas inside the cave. </p>
+                        <list type="ordered">
+                            <item>Reinforcement of rocks in danger of collapse. The pull anchor
+                                method with multiple joints was used to stabilize the northern end
+                                of the east wall (fig. <ptr target="YanMin_07.jpg"/>).<note>See also
+                                        <ref type="biblio" target="Chinese_German_Cooperation2013">65–73</ref>; <ref type="biblio" target="Zhou_Wang_Yan_Ma2017">188–189</ref>.</note>
+                            </item>
+                            <item>Patch wall reconstructive restoration. In front of the patch wall,
+                                an aluminum honeycomb panel was fixed on a stainless steel support
+                                to restore the northern end of the east wall. Then the panel was
+                                coated with repair mortar to match the physical appearance of the
+                                original cave wall (fig. <ptr target="YanMin_08.jpg"/>).<note>See
+                                    also <ref type="biblio" target="Chinese_German_Cooperation2013">74–76</ref>; <ref type="biblio" target="Zhou_Wang_Yan_Ma2017">190–191</ref>.</note>
+                            </item>
+                            <item>Filling of cavities and stone consolidation. Before consolidating
+                                the stone wall, large cracks on the wall were filled with stone
+                                fragments mixed with lime. For the con­so­lidation of smaller cracks
+                                caused by bulging, a plaster from the Remmers OH series, mixed with
+                                pigments, was used for pointing the wall. After the plaster had
+                                hardened, the entire wall surface was cleaned of dirt, dust, and
+                                other contaminants using special sponges. To remove black grease
+                                that was more resistant, affected areas were cleaned with water
+                                vapor. Finally, the entire wall was consolidated with Remmers KSEOH
+                                (fig. <ptr target="YanMin_09.jpg"/>).<note>See also <ref type="biblio" target="Kocher_Kolba_MeierzuVerl_Scheder2013">39–43</ref>.</note>
+                            </item>
+                        </list>
+                    </div>
+                </div>
+                <div>
+                    <head>Digital Archiving of the Material</head>
+                    <p>Three methods were used for documentation and digital archiving:</p>
+                    <list type="ordered">
+                        <item>High resolution digital photographs.</item>
+                        <item>3D laser scans of the interior of the cave, provided by Xi’an
+                            University of Architecture and Technology <foreign xml:lang="zh">西安建築科技大學</foreign>. </item>
+                        <item>Structured light scans, provided by the Heidelberger Akademie der
+                            Wissenschaften and the University of Applied Sciences in Mainz, which
+                            were taken of the inscriptions on the east and west walls of the cave
+                            from March 1 to March 20, 2010.</item>
+                    </list>
+                </div>
+                <div>
+                    <head>Construction of a Protective Façade</head>
+                    <p>The protective façade at Jinchuanwan Cave was designed by the Shaanxi
+                        Research Institute for Cultural Heritage <foreign xml:lang="zh">陝西省文化遺産研究院</foreign> and realized by Sanmu Cultural Relics Conservation
+                        Company, Ltd., of Xianyang <foreign xml:lang="zh">咸陽三木文物保護有限公司</foreign>.
+                        The designers, adhering to the principle of preserving the original
+                        appearance of a cultural relic, used, as far as possible, only traditional
+                        materials and techniques. The construction started in June 2010 and was
+                        completed on December 2, 2011.</p>
+                    <p>The main phases were as follows:</p>
+                    <list>
+                        <item>safe and effective conservation of Jin­chuan­wan Cave;</item>
+                        <item>the demolishing of iron railings, the iron door and windows, and the
+                            protective dark brick wall that had been erected in front of the cave in
+                            1986;</item>
+                        <!-- <item>paving of the area just outside the cave with square dark green bricks;</item>-->
+                        <item>the installation of supporting steel pillars and a steel beam between
+                            the cave and the façade;</item>
+                        <item>construction of the façade in Tang style;</item>
+                        <item>paving of the terrace in front of the façade with square dark green
+                            stone slabs; and </item>
+                        <item>construction of a new water drainage system.</item>
+                    </list>
+                    <!-- <p>The Result:</p>-->
+                    <p>The façade in Tang style, was built with the following specifications:</p>
+                    <list>
+                        <item>A double-eaved hip roof with plain tiles.</item>
+                        <item>A rectangular ground-plan, three bays in width and two bays in depth.
+                            The central bay is 3.90 m wide, and the side bays are each 3.30 m wide.
+                            The side porches are 1.65 m wide. In total, the building covers 200
+                            square meters. </item>
+                        <item>A first storey 4.45 m high, and a second storey 9.14 m high. The main
+                            ridge of the roof is 12.68 m in height. </item>
+                        <item>Just within the cave’s entrance, a row of four square steel pillars,
+                            with a cross-section 30 x 40 cm. The pillars stand on independent bases
+                            and support a horizontal beam beneath the ceiling. The pillars and beam
+                            are made of steel plates, 2 cm thick.</item>
+                        <item>The use everywhere of Tung oil paint, to protect the building from
+                            insect infestation and for durability. A dark red color was applied to
+                            the wooden frame, wooden bases, and the bracketing system; a lighter red
+                            color was used for the entrance and the windows.</item>
+                    </list>
+                    <p>With the completion of the façade, facilities for visitors have been
+                        improved; the cave henceforth is protected from rain and erosion; and the
+                        humidity inside the cave is stabilized. The façade thus secures the
+                        preservation of the precious stone sutras of the Three Levels Teaching.</p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

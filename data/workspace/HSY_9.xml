@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HSY_9">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">喬伏香無紀年造像題記</title>
+                <title xml:lang="en">Undated Votive Inscription by Qiao Fuxiang</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>HSY（摩崖原石）</repository>
+                        <idno type="inventory">HSY_9</idno>
+                        <idno type="EDEp">HSY_9</idno>
+                        <idno type="jinshi">sutra-000107</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Undated Votive Inscription by Qiao Fuxiang</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-huangshicliff"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：黄石崖2號和9號拓於同一紙。中國國家圖書館藏品，繆荃孫舊藏。刊於《北京圖書館藏中國歷代石刻拓本匯編》第4册：第147頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Lichengjinshixukao"/><citedRange unit="page">396–397</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4236</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong1996"/><citedRange unit="page">44</citedRange></bibl>
+                        <bibl><ref target="#Okada1997"/><citedRange unit="page">37</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">7</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21101</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">3963–3964; 4235–4236; 4278–4279</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19540, 19546</citedRange></bibl>
+                        <bibl><ref target="#Shanzuonanbeichaoshikecunmu"/><citedRange unit="page">14885–14886</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeichaoshicunmu"/><citedRange unit="page">2a–4a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">9055, 9058</citedRange></bibl>
+                        <bibl><ref target="#Lichengjinshixukao"/><citedRange unit="page">395–397</citedRange></bibl>
+                        <bibl><ref target="#Sekino_Tokiwa1925_31"/><citedRange unit="page">Text 2: 158–161; Plates 3: 100–104</citedRange></bibl>
+                        <bibl><ref target="#TaoLiangjin1934"/></bibl>
+                        <bibl><ref target="#Drake1936"/><citedRange unit="page">198–203</citedRange></bibl>
+                        <bibl><ref target="#Jingsanlin1955"/><citedRange unit="page">22–26</citedRange></bibl>
+                        <bibl><ref target="#ZhangHeyun1957"/><citedRange unit="page">75–77</citedRange></bibl>
+                        <bibl><ref target="#BJTSG1989"/><citedRange unit="page">4: 147; 5: 65, 84; 6: 54, 55, 66</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong1996"/><citedRange unit="page">43–46</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong1998a"/><citedRange unit="page">33–36</citedRange></bibl>
+                        <bibl><ref target="#Okada1997"/><citedRange unit="page">86–88</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">5</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">6–7</citedRange></bibl>
+                        <bibl><ref target="#Li_Hou2015"/><citedRange unit="page">61</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="HSY_9.jpg">HSY 9; detail of rubbing A</ref></bibl>
+                        <bibl><ref target="HSY_9_stone_DSC3041.jpg">Yellow Stone Cliff, votive inscription HSY 9; photograph taken in 2012</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HSY_9"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><g>喬</g><g>伏</g>香<g>敬</g>造 
+<lb n="2"/><g>釋</g>迦像一軀， 
+<lb n="3"/>敬心共<g>養</g>。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Qiao Fuxiang respectfully made one image of Śākya[muni], offering it with a respectful heart.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

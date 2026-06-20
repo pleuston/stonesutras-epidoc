@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="CLS_5">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">光化寺《摩訶般若波羅蜜經》十七空節文</title>
+                <title xml:lang="en">Passage on Seventeen Kinds of Emptiness from the Great Perfection of Wisdom Sutra on the Boulder near Guanghua Monastery</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>CLS（摩崖原石）</repository>
+                        <idno type="inventory">CLS_5</idno>
+                        <idno type="EDEp">CLS_5</idno>
+                        <idno type="jinshi">sutra-000005</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Passage on Seventeen Kinds of Emptiness from the Great Perfection of Wisdom Sutra on the Boulder near Guanghua Monastery</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="126"/>
+                                        <height quantity="97"/>
+                                    </dimensions>
+                                </support>
+                                <condition>尚可 / reasonable</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="13" writtenLines="10" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法和“凵”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="2" max="23"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0570" n="武平元年" when-custom="天統:6" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">武平元年</origDate>
+                            <origPlace corresp="place-culaishan"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of CLS 5, CLS 6, CLS 7 and CLS 8 on one sheet of paper. Shandong Stone Carving Art Museum in Jinan; photograph taken in 2007.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Tokiwa1923"/><citedRange unit="page">95–96</citedRange></bibl>
+                        <bibl><ref target="#Sekino_Tokiwa1925_31"/><citedRange unit="page">2: 163</citedRange></bibl>
+                        <bibl><ref target="#Tokiwa1938"/><citedRange unit="page">272</citedRange></bibl>
+                        <bibl><ref target="#Adachi1972"/><citedRange unit="page">65</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">38</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">275</citedRange></bibl>
+                        <bibl><ref target="#Taishanshikedaguan"/><citedRange unit="page">1: no. 3: 53</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">40</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 45</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Taianfuzhi"/><citedRange unit="page">64: 229</citedRange></bibl>
+                        <bibl><ref target="#Taishandaoliji_b"/><citedRange unit="page">9: 66–67</citedRange></bibl>
+                        <bibl><ref target="#Taishantuzhi"/><citedRange unit="page">5: 155, 215</citedRange></bibl>
+                        <bibl><ref target="#Qianyantangjinshiwenbawei"/><citedRange unit="page">18767</citedRange></bibl>
+                        <bibl><ref target="#Taishanshuji"/><citedRange unit="page">8: 94</citedRange></bibl>
+                        <bibl><ref target="#Dailan_b"/><citedRange unit="page">4: juan 22, 480–481</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14828</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14478</citedRange></bibl>
+                        <bibl><ref target="#Taishanzhi_b"/><citedRange unit="page">7: 365</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19871</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21119</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 33</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19550</citedRange></bibl>
+                        <bibl><ref target="#Shanzuonanbeichaoshikecunmu"/><citedRange unit="page">14887</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4342</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">9071</citedRange></bibl>
+                        <bibl><ref target="#Tokiwa1923"/><citedRange unit="page">95–96</citedRange></bibl>
+                        <bibl><ref target="#Sekino_Tokiwa1925_31"/><citedRange unit="page">2: 163</citedRange></bibl>
+                        <bibl><ref target="#Xubuhuanyufangbeilu"/><citedRange unit="page">20343</citedRange></bibl>
+                        <bibl><ref target="#Tokiwa_Sekino1939-1941"/><citedRange unit="page">Text 11: 73</citedRange></bibl>
+                        <bibl><ref target="#Fushimi1971"/><citedRange unit="page">2–3</citedRange></bibl>
+                        <bibl><ref target="#Adachi1972"/><citedRange unit="page">64–65</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">11</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">37–39</citedRange></bibl>
+                        <bibl><ref target="#Taishanshikedaguan"/><citedRange unit="page">1: no. 3: 53–54</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">20</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">40–41</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 45</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="CLS_5.jpg">Part of rubbing A with CLS 5</ref></bibl>
+                        <bibl><ref target="CLS_5-8_rub_B.jpg">Rubbing B of CLS 5, CLS 6, CLS 7 and CLS 8</ref></bibl>
+                        <bibl><ref target="CLS_5_r_DSC2024.jpg">Mount Culai, rock carving CLS 5: photograph taken in 2007</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:CLS_5"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/> 大<g>般</g>若<g>經</g> 曰：
+<lb n="02"/>
+<lb n="T08n0223_0383a26"/>内空、外空、内外空， 
+<lb n="03"/>空空、大空、<g>苐</g>一
+<lb n="T08n0223_0383a27"/><g rend="variant">義</g>
+<lb n="04"/>空， 有<g>爲</g>空、<g>無</g><g>爲</g>空，
+<lb n="05"/><supplied reason="lost">畢竟</supplied>空、<g>無</g>始此字上部漫漶不清，拓本及大多數録文作“如”字。本録文從《大正藏》本，作“始”字。 空，散
+<lb n="06"/>空、性空，
+<lb n="T08n0223_0383a28"/>諸法空、自
+<lb n="07"/>法空、<g>無</g>法空、有法
+<lb n="08"/>空、<g>無</g>法
+<lb n="T08n0223_0383a29"/>有法空。
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="R1 R2">大般若經 曰：</lem><rdg wit="T_1"/></app>
+<app><lem wit="R1">法</lem><rdg wit="T_1">相</rdg></app>
+<app><lem/><rdg wit="T_1 HDS">不可得空</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>The Great Perfection of Wisdom Sutra states: Emptiness of the Internal, Emptiness of the External, Emptiness of both Internal and External, Emptiness of Emptiness, Great Emptiness, Emptiness of the Primary Truth, Emptiness of the Conditioned, Emptiness of the Unconditioned, Emptiness of the Ultimate, Emptiness of the Beginningless, Emptiness of the Analyzed, Emptiness of Nature, Emptiness of Dharmas, Emptiness of Self-Dharmas, Emptiness of Non-existent Dharmas, Emptiness of Existent Dharmas, Emptiness of Dharmas that are both Existent and Non-existent.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪1號：《金剛經刻銘》</title>
+                <title xml:lang="en">JSY 1: The Diamond Sutra</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_1</idno>
+                        <idno type="EDEp">JSY_1</idno>
+                        <idno type="jinshi">sutra-000143</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 1: The Diamond Sutra</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="3130"/>
+                                        <height quantity="6210"/>
+                                    </dimensions>
+                                </support>
+                                <condition>風化嚴重 / heavily weathered</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="45" writtenLines="91" style="writing-mode: vertical-rl">
+                                    <ab>V形、凵形、U形、雙鈎刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="12" max="77"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notBefore="0550" notAfter="0577" n="北齊（550-577），570s" period="sino:dynasty:beizhou" cert="low" datingMethod="#gregorian-converted">北齊（550-577），570s</origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Set of 38 strips of rubbings and 20 rubbings of single characters. Shandong Stone Carving Art Museum, Jinan; photographs taken in 2006.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shandong_tongzhi1918"/><citedRange unit="page">juan 149, 43–45</citedRange></bibl>
+                        <bibl><ref target="#Shanzuohanweiliuchaozhenshimu"/><citedRange unit="page">143–152</citedRange></bibl>
+                        <bibl><ref target="#LiDongchen1946"/><citedRange unit="page">7b–13a</citedRange></bibl>
+                        <bibl><ref target="#JiangFengrong1991"/><citedRange unit="page">235–240</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">275–277</citedRange></bibl>
+                        <bibl><ref target="#Taishanshikedaguan"/><citedRange unit="page">1: no. 3: 61–65</citedRange></bibl>
+                        <bibl><ref target="#Shenweijin2005"/><citedRange unit="page">64–69</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">48–65</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 48</citedRange></bibl>
+                        <bibl><ref target="#ZhangYongheng2015"/><citedRange unit="page">1: 367–372</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#ZhouYing2021A"/><citedRange unit="page">2: 411</citedRange></bibl>
+                        <bibl><ref target="#Taianzhouzhi_hongzhi"/><citedRange unit="page">282</citedRange></bibl>
+                        <bibl><ref target="#Taianzhouzhi_hongzhi"/><citedRange unit="page">230b</citedRange></bibl>
+                        <bibl><ref target="#Shandongtongzhi_Jiajing"/><citedRange unit="page">303</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">363–364</citedRange></bibl>
+                        <bibl><ref target="#Taishanzhi_jz"/><citedRange unit="page">5–6 and 642</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">368</citedRange></bibl>
+                        <bibl><ref target="#Taishansouyuji"/><citedRange unit="page">12a</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">373</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">395</citedRange></bibl>
+                        <bibl><ref target="#Taishansouyuji"/><citedRange unit="page">7a</citedRange></bibl>
+                        <bibl><ref target="#danshengtangji"/><citedRange unit="page">1: 985</citedRange></bibl>
+                        <bibl><ref target="#Taishansouyuji"/><citedRange unit="page">86a–b</citedRange></bibl>
+                        <bibl><ref target="#Taishansouyuji"/><citedRange unit="page">120b–121a</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">288</citedRange></bibl>
+                        <bibl><ref target="#Taishansouyuji_chaoben"/><citedRange unit="page">51a</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">321</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">324</citedRange></bibl>
+                        <bibl><ref target="#Quantaishanshi"/><citedRange unit="page">2: 723–724</citedRange></bibl>
+                        <bibl><ref target="#Guchengshanguan"/><citedRange unit="page">40, 438</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">377–378</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">382</citedRange></bibl>
+                        <bibl><ref target="#Quantaishanshi"/><citedRange unit="page">3: 843</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">386</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">39</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">399</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">393</citedRange></bibl>
+                        <bibl><ref target="#Daishijiaozhu"/><citedRange unit="page">402</citedRange></bibl>
+                        <bibl><ref target="#Gujinshikebeitiemu"/><citedRange unit="page">150</citedRange></bibl>
+                        <bibl><ref target="#Dengtaishanji_Fengshike"/><citedRange unit="page">102a–b</citedRange></bibl>
+                        <bibl><ref target="#huimingwenji"/><citedRange unit="page">1357: 207b</citedRange></bibl>
+                        <bibl><ref target="#Taishantuzhi"/><citedRange unit="page">137</citedRange></bibl>
+                        <bibl><ref target="#Daiji_zhongxing"/><citedRange unit="page">338</citedRange></bibl>
+                        <bibl><ref target="#Nanjipian"/><citedRange unit="page">541b–542a</citedRange></bibl>
+                        <bibl><ref target="#Dongxundengtaishanji"/><citedRange unit="page">419–420</citedRange></bibl>
+                        <bibl><ref target="#Taishansouyuji"/><citedRange unit="page">69b–70a</citedRange></bibl>
+                        <bibl><ref target="#Daizhi"/><citedRange unit="page">406</citedRange></bibl>
+                        <bibl><ref target="#Huangyanji"/><citedRange unit="page">336, 338</citedRange></bibl>
+                        <bibl><ref target="#Sansoutongyouji"/><citedRange unit="page">446a</citedRange></bibl>
+                        <bibl><ref target="#xinketaishanxiaoshi"/><citedRange unit="page">52–53</citedRange></bibl>
+                        <bibl><ref target="#Taishansouyuji"/><citedRange unit="page">juan 1, 65b</citedRange></bibl>
+                        <bibl><ref target="#tushanxuji"/><citedRange unit="page">176a, 233a</citedRange></bibl>
+                        <bibl><ref target="#Quantaishanshi"/><citedRange unit="page">3: 1038</citedRange></bibl>
+                        <bibl><ref target="#Taianzhouzhi1671"/><citedRange unit="page">19</citedRange></bibl>
+                        <bibl><ref target="#taishanjisheng"/><citedRange unit="page">1</citedRange></bibl>
+                        <bibl><ref target="#Jinshilubu"/><citedRange unit="page">9134b</citedRange></bibl>
+                        <bibl><ref target="#Haidairiji"/><citedRange unit="page">443–444</citedRange></bibl>
+                        <bibl><ref target="#Dailan_Jiaodianjizhu2007"/><citedRange unit="page">1:juan 11: 368</citedRange></bibl>
+                        <bibl><ref target="#Gujintushujicheng"/><citedRange unit="page">11: 596; 23: 139, 146</citedRange></bibl>
+                        <bibl><ref target="#shandongtongzhi_1736"/><citedRange unit="page">juan 6, 49a</citedRange></bibl>
+                        <bibl><ref target="#Taianfuzhi"/><citedRange unit="page">juan 28, 4a-b</citedRange></bibl>
+                        <bibl><ref target="#yandongyoushiji"/><citedRange unit="page">652b–653a</citedRange></bibl>
+                        <bibl><ref target="#Taishandaoliji"/><citedRange unit="page">60–61</citedRange></bibl>
+                        <bibl><ref target="#Taishantuzhi"/><citedRange unit="page">6, 8, 99–100</citedRange></bibl>
+                        <bibl><ref target="#Taian_Xianzhi1782_BJ"/><citedRange unit="page">juan 11, 5a–b</citedRange></bibl>
+                        <bibl><ref target="#Dailan_Jiaodianjizhu2007"/><citedRange unit="page">2: juan 32: 844</citedRange></bibl>
+                        <bibl><ref target="#Taishanshuji"/><citedRange unit="page">179–180</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">2, 20: 14828</citedRange></bibl>
+                        <bibl><ref target="#WuXiqi1797"/><citedRange unit="page">39</citedRange></bibl>
+                        <bibl><ref target="#XiaocanglangBitan"/><citedRange unit="page">2: 40b–41a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14483–14484</citedRange></bibl>
+                        <bibl><ref target="#Xiaopenglaigejinshimu"/><citedRange unit="page">1: 667</citedRange></bibl>
+                        <bibl><ref target="#Xuzhaiminghualu"/><citedRange unit="page">4: 2097–2098</citedRange></bibl>
+                        <bibl><ref target="#Taishanzhi_JinQi_Harvard"/><citedRange unit="page">juan 15, 8a–b.</citedRange></bibl>
+                        <bibl><ref target="#Zhutingxianshengrijichao"/><citedRange unit="page">juan 2, 2b–3a</citedRange></bibl>
+                        <bibl><ref target="#Qianyantangjinshiwenbawei"/><citedRange unit="page">18767b</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19872</citedRange></bibl>
+                        <bibl><ref target="#Dailan_Jiaodianjizhu2007"/><citedRange unit="page">1: juan 11: 363–368</citedRange></bibl>
+                        <bibl><ref target="#Taishanshikeji"/><citedRange unit="page">6</citedRange></bibl>
+                        <bibl><ref target="#YT_TSJGJ1984"/><citedRange unit="page">168–169</citedRange></bibl>
+                        <bibl><ref target="#hongxueyinyuantuji"/><citedRange unit="page">1: unpaginated</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">1, 28: 21119</citedRange></bibl>
+                        <bibl><ref target="#Taian_Xianzhi1828_BJ_NLC"/><citedRange unit="page">juan 11, 5a-b</citedRange></bibl>
+                        <bibl><ref target="#BaoShichen_Yizhoushuangji"/><citedRange unit="page">79, 83, 90</citedRange></bibl>
+                        <bibl><ref target="#Yijiashishiwenchao2016"/><citedRange unit="page">175</citedRange></bibl>
+                        <bibl><ref target="#Weiyuan_ji"/><citedRange unit="page">732–733</citedRange></bibl>
+                        <bibl><ref target="#Zengguofan_qj"/><citedRange unit="page">7: 1253</citedRange></bibl>
+                        <bibl><ref target="#shieryanzhai_wl"/><citedRange unit="page">784–785</citedRange></bibl>
+                        <bibl><ref target="#Jisufeiqinggepingtieji"/><citedRange unit="page">562</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">2, 19: 14194</citedRange></bibl>
+                        <bibl><ref target="#Wangyirong1881"/><citedRange unit="page">555</citedRange></bibl>
+                        <bibl><ref target="#Yunwotangshiji"/><citedRange unit="page">243</citedRange></bibl>
+                        <bibl><ref target="#jieshenzhaiwencun"/><citedRange unit="page">287a</citedRange></bibl>
+                        <bibl><ref target="#ChaxiangshiCongchao1995"/><citedRange unit="page">3: 1011</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">1, 26: 19551</citedRange></bibl>
+                        <bibl><ref target="#YT_TSJGJ1984"/><citedRange unit="page">170–173</citedRange></bibl>
+                        <bibl><ref target="#Yangshoujingji"/><citedRange unit="page">10: 251–252</citedRange></bibl>
+                        <bibl><ref target="#Shandong_tongzhi1918"/><citedRange unit="page">juan 43–46,149</citedRange></bibl>
+                        <bibl><ref target="#YT_TSJGJ1984"/><citedRange unit="page">174–175</citedRange></bibl>
+                        <bibl><ref target="#XueshuEryan"/><citedRange unit="page">482</citedRange></bibl>
+                        <bibl><ref target="#GuangYizhoushuangji2007"/><citedRange unit="page">286, 287, 289–300</citedRange></bibl>
+                        <bibl><ref target="#Shijiaolu"/><citedRange unit="page">475</citedRange></bibl>
+                        <bibl><ref target="#Tschepe1906"/><citedRange unit="page">66–67</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">2, 12: 9071</citedRange></bibl>
+                        <bibl><ref target="#laocanyouji"/><citedRange unit="page">275</citedRange></bibl>
+                        <bibl><ref target="#Matsudaira1905"/><citedRange unit="page">34</citedRange></bibl>
+                        <bibl><ref target="#Uno_tetsuto1912"/><citedRange unit="page">143</citedRange></bibl>
+                        <bibl><ref target="#Chavannes1910"/><citedRange unit="page">82</citedRange></bibl>
+                        <bibl><ref target="#Yushi"/><citedRange unit="page">11935</citedRange></bibl>
+                        <bibl><ref target="#TS_JSY_jgjmt"/><citedRange unit="page">s.p.</citedRange></bibl>
+                        <bibl><ref target="#TS_JSY_jgjmt"/><citedRange unit="page">s.p.</citedRange></bibl>
+                        <bibl><ref target="#TS_JSY_jgjmt"/><citedRange unit="page">s.p.</citedRange></bibl>
+                        <bibl><ref target="#Matsumoto1918"/><citedRange unit="page">90–91</citedRange></bibl>
+                        <bibl><ref target="#SekiSeisetsu1919"/><citedRange unit="page">132–133</citedRange></bibl>
+                        <bibl><ref target="#Miaorunfu1918a"/><citedRange unit="page">40a–41b</citedRange></bibl>
+                        <bibl><ref target="#watanabe_minojiro1921"/><citedRange unit="page">371</citedRange></bibl>
+                        <bibl><ref target="#JiangShunan_youji"/><citedRange unit="page">181–182, 187–191, 208 notes 1–4</citedRange></bibl>
+                        <bibl><ref target="#ZhuangYu1921"/><citedRange unit="page">213–214</citedRange></bibl>
+                        <bibl><ref target="#Shanzuohanweiliuchaozhenshimu"/><citedRange unit="page">41–43, 143–152</citedRange></bibl>
+                        <bibl><ref target="#Tokiwa1923"/><citedRange unit="page">10–11, 16, 98–99</citedRange></bibl>
+                        <bibl><ref target="#Santo_kokogakkai1924"/><citedRange unit="page">5–6, plate 22–25</citedRange></bibl>
+                        <bibl><ref target="#Shibukawa1925"/><citedRange unit="page">40, 174–175</citedRange></bibl>
+                        <bibl><ref target="#Sekino_Tokiwa1925_31"/><citedRange unit="page">213–214</citedRange></bibl>
+                        <bibl><ref target="#taizan_ajiataikan_1929"/><citedRange unit="page">no. 630</citedRange></bibl>
+                        <bibl><ref target="#Taian_Xianzhi_Minguochongxiu"/><citedRange unit="page">juan 13,9-10</citedRange></bibl>
+                        <bibl><ref target="#Zhangdaqian_hy"/><citedRange unit="page">170–171</citedRange></bibl>
+                        <bibl><ref target="#FuZhenlun1931"/><citedRange unit="page">515–521</citedRange></bibl>
+                        <bibl><ref target="#ShodoZenshu1930_32"/><citedRange unit="page">7: plates 6, 196–199; transcription and explanation: 5, 16–17</citedRange></bibl>
+                        <bibl><ref target="#xinketaishanxiaoshi"/><citedRange unit="page">52–53, 158–159</citedRange></bibl>
+                        <bibl><ref target="#MaMingchu1989"/><citedRange unit="page">101–102</citedRange></bibl>
+                        <bibl><ref target="#Uda_Ikashimaro1941"/><citedRange unit="page">111–112</citedRange></bibl>
+                        <bibl><ref target="#Fujiwara1941"/><citedRange unit="page">50–54</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">299–300</citedRange></bibl>
+                        <bibl><ref target="#LiDongchen1946"/><citedRange unit="page">passim</citedRange></bibl>
+                        <bibl><ref target="#ShodoZenshu1954_68"/><citedRange unit="page">6: 191, plates 92 and 93</citedRange></bibl>
+                        <bibl><ref target="#ChinesischeKunst1965"/><citedRange unit="page">208–209, plate 89</citedRange></bibl>
+                        <bibl><ref target="#Honda1981"/><citedRange unit="page">18–58</citedRange></bibl>
+                        <bibl><ref target="#Matsumura1991"/><citedRange unit="page">30–46</citedRange></bibl>
+                        <bibl><ref target="#OuyangZhongshi1991"/><citedRange unit="page">222–226</citedRange></bibl>
+                        <bibl><ref target="#JiangFengrong1989"/><citedRange unit="page">81–93</citedRange></bibl>
+                        <bibl><ref target="#CuiJingtao1991"/><citedRange unit="page">279–283</citedRange></bibl>
+                        <bibl><ref target="#SDSKYS_bwg1992"/><citedRange unit="page">1, 5–8 and 12</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">275–286</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000b"/><citedRange unit="page">7–9</citedRange></bibl>
+                        <bibl><ref target="#Taishanshikedaguan"/><citedRange unit="page">3: 65–68</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan2003b"/><citedRange unit="page">3–387</citedRange></bibl>
+                        <bibl><ref target="#LiuTao2003a"/><citedRange unit="page">240</citedRange></bibl>
+                        <bibl><ref target="#Shenweijin2005"/><citedRange unit="page">64–107</citedRange></bibl>
+                        <bibl><ref target="#Taishanshikedaquan2006"/><citedRange unit="page">1: 21–30</citedRange></bibl>
+                        <bibl><ref target="#TsaiChungming2006"/><citedRange unit="page">125–140</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2006b"/><citedRange unit="page">93–108</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">46–65</citedRange></bibl>
+                        <bibl><ref target="#MaZhenkai2010"/><citedRange unit="page">105–108</citedRange></bibl>
+                        <bibl><ref target="#Shenweijin_Jifa"/><citedRange unit="page">passim</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 47–48</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan2015"/><citedRange unit="page">46–54</citedRange></bibl>
+                        <bibl><ref target="#WangJiakui2017"/><citedRange unit="page">40–45</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2019a"/><citedRange unit="page">s.p.</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_1_ortho_overview.jpg">Orthophotographic view of JSY 1, composed of terrestrial photographs taken in 2006</ref></bibl>
+                        <bibl><ref target="taishan_ortho_final_version_5000pix_width.jpg">Rubbing set A of JSY 1 mapped on orthophotographic view of JSY 1, supplemented with set B and J (see above, )</ref></bibl>
+                        <bibl><ref target="taishan_ortho_final_version_5000pix_width_sections.jpg">Rubbings of JSY 1 mapped on orthophotographic view of JSY 1 with sections</ref></bibl>
+                        <bibl><ref target="Tai_1_1A_s.tif">Orthophotographic view of JSY 1, Section 1A (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_1A_r.tif">Rubbings of JSY 1, Section 1A (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_1B_s.tif">Orthophotographic view of JSY 1, Section 1B (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_1B_r.tif">Rubbings of JSY 1, Section 1B (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_2A_s.tif">Orthophotographic view of JSY 1, Section 2A (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_2A_r.tif">Rubbings of JSY 1, Section 2A (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_2B_s.tif">Orthophotographic view of JSY 1, Section 2B (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_2B_r.tif">Rubbings of JSY 1, Section 2B (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_2C_s.tif">Orthophotographic view of JSY 1, Section 2C (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_2C_r.tif">Rubbings of JSY 1, Section 2C (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_3A_s.tif">Orthophotographic view of JSY 1, Section 3A (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_3A_r.tif">Rubbings of JSY 1; Section 3A (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_3B_s.tif">Orthophotographic view of JSY 1, Section 3B (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_3B_r.tif">Rubbings of JSY 1, Section 3B (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_3C_s.tif">Orthophotographic view of JSY 1, Section 3C (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_3C_r.tif">Rubbings of JSY 1, Section 3C (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_4A_s.tif">Orthophotographic view of JSY 1, Section 4A (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_4A_r.tif">Rubbings of JSY 1, Section 4A (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_4B_s.tif">Orthophotographic view of JSY 1, Section 4B (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_4B_r.tif">Rubbings of JSY 1, Section 4B (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_4C_s.tif">Orthophotographic view of JSY 1, Section 4C (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_4C_r.tif">Rubbings of JSY 1, Section 4C (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_5A_s.tif">Orthophotographic view of JSY 1, Section 5A (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_5A_r.tif">Rubbings of JSY 1, Section 5A (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_5B_s.tif">Orthophotographic view of JSY 1, Section 5B (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_5B_r.tif">Rubbings of JSY 1, Section 5B (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_5C_s.tif">Orthophotographic view of JSY 1, Section 5C (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_5C_r.tif">Rubbings of JSY 1, Section 5C (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_5D_s.tif">Orthophotographic view of JSY 1, Section 5D (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_5D_r.tif">Rubbings of JSY 1, Section 5D (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_5E_s.tif">Orthophotographic view of JSY 1, Section 5E (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_1_5E_r.tif">Rubbings of JSY 1, Section 5E (detail of fig. )</ref></bibl>
+                        <bibl><ref target="Tai_r_01_detail_jin_z06_15_nian_23_37.jpg">Character jin (6/15) and character nian (23/37); photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_r_01_detail_fo_23_22_luo_6_32.jpg">Character fo (23/22) and character luo (6/32); photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_r_01_detail_ci_22_19_wo_23_38.jpg">Character ci (22/19) and character wo (23/38); photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_r_01_detail_man_21_19_shuo_20_40.jpg">Character man (21/19) and character shuo (20/40); photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_r_01_detail_ren_21_33__ren_21_18.jpg">Two ren characters; above (21/18), below (21/33); photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_r_01_detail_ren_22_17_sa_41_71.jpg">Character ren (22/17) and character sa (41/71) in double outlines; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_r_01_detail_da_30_57_yi_25_2.jpg">Character da (30/57) and character yi (25/2); photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_r_01_detail_ming_41_86_suo_39_88.jpg">Character suo (39/86) and character ming (41/86); photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>
+<lb n="T08n0235_0748c17"/>《佛<g>說</g>金剛般若波<g rend="variant">羅</g>蜜<g rend="variant">經</g>》經石峪刻經未刊譯者名，經對勘而確定爲鳩摩羅什（<foreign xml:lang="sa">Kumārajīva</foreign>，344－413）。録文據刻經過録，以《大正藏》本《金剛般若波羅蜜經》上半部分（T#235, 8:748c16－750c23）并出校。關於字形與補録文字的處理，詳見本卷“凡例”。《大正藏》本經題無“佛說”二字。
+<lb n="2"/>
+<lb n="T08n0235_0748c20"/>如是<g rend="variant">我聞</g>：一時有關“如是我聞一時”梵文語法的斷句問題，見船山徹。<persName>佛</persName>在舍<g>衛</g>國<g rend="variant">祇</g><g rend="standard">樹</g><g rend="variant">給孤</g>獨<g rend="variant">園</g>，
+<lb n="T08n0235_0748c21"/>與大比<supplied reason="lost">丘眾千二百</supplied>五十人俱。尒時，<persName>世 尊</persName>食
+<lb n="T08n0235_0748c22"/>時，<g>著</g>衣持<g>鉢</g>
+<lb n="3"/>入舍<g>衛</g>大城乞食。<g>扵</g>其城中，<g rend="variant"></g>乞<g>己</g>，<g rend="variant">還</g>至<g rend="variant">本</g><g rend="standard">處</g>。飯食<supplied reason="lost">訖，收</supplied>衣此字筆畫漫漶，今描紅爲“金”字（）。以界格中心軸綫判斷殘存筆畫之位置，此字應爲“衣”字（）。《大正藏》本作“衣”字。鉢，洗<g rend="standard">足</g>
+<lb n="T08n0235_0748c24"/><g>己</g>，<g rend="variant">敷坐</g><g>而</g><g rend="standard">坐</g>。時<g>長</g><g rend="variant">老</g><persName>須菩提</persName><g>在</g>大<g rend="variant">眾</g>
+<lb n="4"/>中即
+<lb n="T08n0235_0748c25"/><g rend="variant">従</g><g rend="standard">坐</g><g rend="variant">起</g>，偏袒右肩，右膝<g>著</g>地，合掌<supplied reason="lost">恭</supplied>敬 <g>而</g>
+<lb n="T08n0235_0748c26"/><unclear>白</unclear><persName>佛</persName>言：“<supplied reason="lost">希有，</supplied><persName>世 尊</persName>！<persName>如 来</persName>善<g rend="variant">護</g><g rend="variant">念</g>諸<g rend="variant">菩薩</g>，善
+<lb n="T08n0235_0748c27"/>付<g>囑</g>諸<g rend="variant">菩薩</g>。<persName>世 尊</persName>！ 
+<lb n="5"/>善<g rend="variant">男</g><g rend="variant">子</g>、善女人<g rend="standard">發</g>阿<g rend="standard">耨</g><g rend="variant">羅</g>三<g rend="standard">藐</g>三<g>菩</g>提心，應云何  住？云何<g>降</g>伏
+<lb n="T08n0235_0748c29"/>其心？”<persName>佛</persName>言：“善<g>哉</g>善<g>哉</g>！<persName>須菩提</persName>！如汝<g rend="variant">所</g><g rend="variant">說</g>：‘<persName>如 來</persName>善<g rend="variant">護</g><g rend="variant">念</g>諸<g rend="variant">菩薩</g>，善付<g>囑</g>諸<g rend="variant">菩薩</g>。’汝<g rend="variant">今</g>諦
+<lb n="T08n0235_0749a02"/>聴，當<g>為</g>汝<g rend="variant">說</g>。 善<g rend="variant">男</g>子、<g rend="variant">善</g>女人<g rend="standard">發</g>阿<g rend="standard">耨</g>多
+<lb n="T08n0235_0749a03"/><g rend="variant">羅</g>三<g rend="standard">藐</g>三<g>菩</g>提心，應如是 
+<lb n="7"/>住，如是<supplied reason="lost">降</supplied><unclear>伏</unclear>其
+<lb n="T08n0235_0749a04"/>心。”“<g>唯</g><g rend="variant">然</g>，<persName>世 尊</persName>！<g rend="variant">願</g><g rend="variant">樂</g><g rend="variant">欲聞</g>。” 
+<lb n="T08n0235_0749a05"/><persName>佛</persName><g>告</g><persName>須菩提</persName>：“諸<g>菩</g><g rend="variant">薩</g><supplied reason="lost">摩訶</supplied><unclear>薩</unclear><g>應</g>如是<g>降</g>伏
+<lb n="T08n0235_0749a06"/>其心：<g rend="variant">所</g>有一<g rend="variant">切</g><g rend="variant">眾</g>生<g rend="variant">之類</g>， 
+<lb n="8"/><g>若</g><g>卵</g>生、<supplied reason="lost">若胎</supplied>生、<g rend="variant">若</g>生、<g rend="variant">若化</g>生，<g>若</g>有色、<g>若</g><g>无色</g>，<g>若</g>有想、<g>若无</g>想、
+<lb n="T08n0235_0749a08"/>若 非有想<g rend="variant">非</g><g>无</g> 想， <g rend="variant">我</g>皆令入<g>无</g>餘<g rend="variant">涅槃</g>而
+<lb n="T08n0235_0749a09"/>滅 
+<lb n="9"/><g rend="variant">度</g><supplied reason="lost">之。如是滅</supplied><g rend="variant">度</g><g>无量</g><g>无數无邊</g><g rend="variant">眾</g>生，<g>實</g><g rend="variant">眾</g>生得滅<g>度</g> 者。何<supplied reason="lost">以</supplied>故？<persName>須菩提</persName>！若<g>菩</g><g rend="variant">薩</g>
+<lb n="T08n0235_0749a11"/>有<unclear>我</unclear>相、人相、<g rend="variant">眾</g>生相、<g>壽</g>
+<lb n="10"/><supplied reason="lost">者相，即非菩</supplied><g rend="variant">薩</g>。
+<lb n="T08n0235_0749a12"/><g>復</g><g rend="variant">次</g>，<persName>須菩提</persName>！<g>菩</g><g rend="variant">薩</g><g>扵</g>法，應<g>无所</g><supplied reason="lost">住，</supplied>行<g>扵</g>布
+<lb n="T08n0235_0749a13"/>施，<unclear>所</unclear><g rend="variant">謂</g><g>不</g><supplied reason="lost">住</supplied>色布施 ，<g>不</g>住<g rend="variant">聲</g>、 <unclear>香</unclear>、味、<g>觸</g>、<supplied reason="lost">法</supplied>布
+<lb n="T08n0235_0749a14"/><unclear>施</unclear>。<persName>須 菩提</persName>！<g>菩</g><g rend="variant">薩</g><unclear>應</unclear>如是布施，<g>不</g>住<g>扵</g>相。<g>何</g>
+<lb n="T08n0235_0749a15"/>以<g>故</g>？<g>若菩</g><g rend="variant">薩</g><g>不</g>住相布<g>施</g>，<g>其</g><g rend="variant">福</g><g>徳</g><g>不</g>可思
+<lb n="T08n0235_0749a16"/><g rend="standard">量</g> 。<persName>須菩提</persName>！<g>扵</g>意云<g>何</g>？<g>東</g>方<g rend="variant">虛</g>
+<lb n="12"/>空可思<g rend="standard">量</g><g>不</g>？” 
+<lb n="T08n0235_0749a17"/>“<g>不</g>也，<unclear>世</unclear><g rend="variant">尊</g>！” “<g>須菩</g>提！南<g>西</g>北方、四<g rend="variant">維</g>上下<g rend="variant">虛</g>空，
+<lb n="T08n0235_0749a18"/><g rend="variant">亦復</g>如<g>是</g>，不可思<supplied reason="lost">量。</supplied>”“ <supplied reason="lost">須菩提！菩</supplied><g rend="variant">薩</g><unclear>无</unclear><unclear>住</unclear>
+<lb n="T08n0235_0749a19"/>布<unclear>施</unclear>，<g rend="variant">福</g><g>徳</g>
+<lb n="13"/><g rend="variant">亦</g><g rend="variant">復</g>如是，不可思<supplied reason="lost">量。</supplied><persName>須菩提</persName>！<g>菩</g>
+<lb n="T08n0235_0749a20"/><g rend="variant">薩</g>但應如<supplied reason="lost">所</supplied><g rend="variant">教</g>住。<persName>須 菩提</persName>！<unclear>扵意</unclear>云何？可以身相<g>見</g>如<g>来</g><g>不</g>？” 
+<lb n="T08n0235_0749a22"/> “不也， <g rend="variant">世</g><g rend="variant">尊</g>！不可<g>以</g>身相得見 
+<lb n="14"/>如<g>来</g>。<supplied reason="lost">何</supplied>以
+<lb n="T08n0235_0749a23"/>故？如<supplied reason="lost">来所說身相，即</supplied>非身相。”佛告<persName>須菩提</persName>：
+<lb n="T08n0235_0749a24"/>“凡 <g rend="variant">所</g>有相，皆是<g rend="variant">虛</g><g>妄</g>。<g>若</g>見諸相非相，則見
+<lb n="T08n0235_0749a25"/>如<g>来</g>。”<persName>須菩提</persName>白佛言：“<g rend="variant">世</g><supplied reason="lost">尊！</supplied>頗有 
+<lb n="15"/><g rend="variant">眾</g>生<g>得</g>聞如
+<lb n="T08n0235_0749a27"/>是言<g rend="variant">說</g><g rend="variant">章</g>句，生<g>實</g>信<g>不</g>？” 佛<supplied reason="lost">告須</supplied><g>菩</g>提：“<g>莫</g>
+<lb n="T08n0235_0749a28"/>作是<g rend="variant">說</g>！如来<g>滅</g><g rend="variant">後</g> 五百<g>嵗</g>，有持<g rend="standard">戒</g><g rend="variant">脩</g><g>徳</g>
+<lb n="T08n0235_0749a29"/>者，<g>扵此</g><g rend="variant">章</g>句<g rend="variant">能</g>生信心，<g rend="variant">以</g>此<g rend="variant">為</g><g>實</g>，<unclear>當</unclear>
+<lb n="16"/>知
+<lb n="T08n0235_0749b01"/>是人<g>不扵</g>一佛、二佛、三、<g>四</g>、五佛而種善根，
+<lb n="T08n0235_0749b02"/><g>己</g><unclear>扵</unclear><supplied reason="lost">无</supplied><g rend="standard">量</g>千万佛<g rend="variant">所</g><g>種</g>諸<g>善</g>根，<g>聞</g>是<g rend="variant">章</g>句，
+<lb n="T08n0235_0749b03"/>乃至一<g rend="variant">念</g>生<g>浄</g>信者，<g>須菩</g>提！如来<g>悉</g>知<g>悉</g>
+<lb n="T08n0235_0749b04"/>見，是<g>諸</g>
+<lb n="17"/><g rend="variant">眾</g>生得如是<g>无</g><g rend="standard">量</g>福<g>徳</g>。何<g rend="variant">以</g>故？是
+<lb n="T08n0235_0749b05"/>諸<g rend="variant">眾</g>生<g>无</g>復<g rend="variant">我</g>相、人<supplied reason="lost">相、</supplied><g rend="variant">眾</g><g>生</g><g>相</g>、<g>壽</g>者相，<g>无</g>法
+<lb n="T08n0235_0749b06"/>相，<g rend="variant">亦</g><g>无</g>非法相。何<g rend="variant">以</g>故？是諸<g rend="variant">眾</g>生<g>若</g>心<g rend="variant">取</g> ，<g>則</g><g>為</g><g>著</g><g rend="variant">我</g>、<supplied reason="lost">人、</supplied>
+<lb n="18"/><g rend="variant">眾</g><g>生</g>、<g>壽</g>者。<g>若</g><unclear>取</unclear>法 者，即<g>著</g>
+<lb n="T08n0235_0749b08"/><g rend="variant">我</g>、人、<g rend="variant">眾</g><g>生</g>、<g>壽</g>者。何<g rend="variant">以</g>故？<g>若取</g>非<supplied reason="lost">法者，</supplied>“者”，《大正藏》本作“相”字 (T#235, 8: 749b)。此字漫漶，録文據上注復原。即<g>著</g>
+<lb n="T08n0235_0749b09"/><g rend="variant">我</g>、人、<g rend="variant">眾</g>生、<g>壽</g>者，  是故<g>不</g>應<g rend="variant">取</g>法，<g>不</g>應<g rend="variant">取</g><g>非</g>
+<lb n="T08n0235_0749b10"/>法。以是義故，如来常<g rend="variant">說</g>： ‘汝
+<lb n="19"/><unclear>等</unclear>比丘，知<g>我</g><g rend="variant">說</g>
+<lb n="T08n0235_0749b11"/>法，如<g>栰</g><g>喻</g>者，法尚應<g>捨</g>，何况非法。
+<lb n="T08n0235_0749b12"/><g>須菩</g>提！<g>扵</g>意<g>云</g>何？如<g>来</g>得阿<g rend="standard">耨</g>多<g rend="variant">羅</g>三<g rend="standard">藐</g>
+<lb n="T08n0235_0749b13"/>三<g>菩</g>提 也 ？如<g>来</g>有<g rend="variant">所</g><g rend="variant">說</g>法耶？” <g>須菩</g>提言：“
+<lb n="T08n0235_0749b14"/><g rend="variant">我</g><g rend="variant">解</g>佛<g rend="variant">所</g>
+<lb n="20"/><g rend="variant">說</g><g>義</g>，<g>无</g>有<g rend="variant">定</g>法<g rend="variant">名</g>阿<g rend="standard">耨</g>多<g rend="variant">羅</g>三
+<lb n="T08n0235_0749b15"/><g rend="standard">藐</g>三<g>菩</g>提，<g rend="variant">亦</g><g>无</g>有<g rend="variant">定</g>法如<g>来</g>可<g rend="variant">說</g>。何以故？
+<lb n="T08n0235_0749b16"/>如<g>来</g><g rend="variant">所</g><g rend="variant">說</g>法，<g>皆不</g>可<g rend="variant">取</g>、<g>不</g>可<g rend="variant">說</g>，<g>非</g>法、<g>非非</g>法。
+<lb n="T08n0235_0749b17"/><g rend="variant">所</g><g rend="variant">以</g>者何？一<supplied reason="lost">切</supplied>賢<g>聖</g>皆
+<lb n="21"/><g rend="variant">以</g><g>无</g><g>為</g>法而有<g rend="variant">差</g>
+<lb n="T08n0235_0749b18"/>別。”“<g>須菩</g>提！<g>扵</g>意<g>云</g>何？<g>若</g>有 人滿三千大千<g rend="variant">世</g>
+<lb n="T08n0235_0749b19"/><g rend="variant">界</g>七<g rend="variant">寳</g><g rend="variant">以</g><g rend="variant">用</g>布施，是人<g rend="variant">所</g>得<g rend="variant">福</g><g>徳</g>，寧<g rend="variant">為</g>多不？” 
+<lb n="T08n0235_0749b20"/><g>須菩</g>提言：“甚多，<g rend="variant">世</g><g rend="variant">尊</g>！何以故？是<g rend="variant">福</g><supplied reason="lost">徳</supplied>
+<lb n="22"/>即<g>非</g><supplied reason="lost">性，</supplied>是故如<g>来</g><g rend="variant">說</g><g rend="variant">福</g><g>徳</g><g>多</g>。” “<g>若</g><g>復</g>有人，<g>扵</g><g rend="variant">經</g>中<g rend="variant">受</g>持，乃至四句<g rend="variant">偈</g><g rend="standard">等</g>，<g>為</g>他人 <g>說</g>，其
+<lb n="T08n0235_0749b23"/><g rend="variant">福</g><g>勝佊</g>。何<g>以</g>故？<g>須菩</g>提！一<g rend="variant">切</g>諸佛，及諸佛
+<lb n="T08n0235_0749b24"/>阿<g rend="standard">耨</g><g>多</g><supplied reason="lost">羅</supplied>
+<lb n="23"/>三<g rend="standard">藐</g>三菩<supplied reason="lost">提法，</supplied><unclear>皆</unclear><supplied reason="lost">従此</supplied><unclear>經</unclear>出。<g>須菩</g>
+<lb n="T08n0235_0749b25"/>提！<g rend="variant">所</g>謂佛法者，即<g>非</g>佛法。
+<lb n="T08n0235_0749b26"/><g>須菩</g>提！<g>扵</g>意<g>云</g>何？<g>須阤</g>洹<g>能</g>作是<g rend="variant">念</g>‘<g rend="variant">我</g>得
+<lb n="T08n0235_0749b27"/><g>須</g><g>阤</g>洹果’不？” <g>須菩</g>提言：“<g>不</g>也，<g rend="variant">世</g><g rend="variant">尊</g>！何以 
+<lb n="24"/>故？
+<lb n="T08n0235_0749b28"/><g>須</g><supplied reason="lost">阤洹名為入流，而无所</supplied><unclear>入</unclear>，不入<g>色</g>、<g rend="variant">聲</g>、香、
+<lb n="T08n0235_0749b29"/>味、 <g>觸</g> 、法，<g>是</g><g rend="variant">名</g><unclear>須</unclear>阤洹。” “<g>須菩</g>提！<g>扵</g>意云何？斯
+<lb n="T08n0235_0749c01"/><g>阤</g><g rend="varoamt">含</g><g rend="variant">能</g>作是<g rend="variant">念</g>‘<g rend="variant">我</g>得斯<g>阤</g><g rend="variant">含</g>果’不？” <g>須</g><g>菩</g>提
+<lb n="T08n0235_0749c02"/>言：“不也，<g rend="variant">世</g><g rend="variant">尊</g>！ 
+<lb n="25"/>何<g rend="variant">以</g>故？斯<g>阤</g><supplied reason="lost">含名一往来，而實无往来，</supplied>是<g rend="variant">名</g>斯<g>阤</g><g rend="variant">含</g>。” “<g>須菩</g>提！<supplied reason="lost">扵意云何？阿那</supplied><g rend="variant">含</g><g rend="variant">能</g>作是<g>念</g>‘<g rend="variant">我</g>得阿<g rend="variant">那</g><g>含</g>果’<g>不</g>？” <g>須菩</g>提
+<lb n="T08n0235_0749c05"/>言：“<g>不</g>也，<g rend="variant">世</g><g rend="variant">尊</g>！何<g>以</g>
+<lb n="26"/>故？阿<g rend="variant">那</g><g>含</g><g>名</g><g>為不来</g>，而
+<lb n="T08n0235_0749c06"/>實<g>无来</g>，<unclear>是</unclear><supplied reason="lost">故名阿那含。” “須菩提！扵意云何？</supplied>阿<g rend="variant">羅</g><g>漢</g><g rend="variant">能</g><unclear>作</unclear><supplied reason="lost">是念‘我得阿羅漢道’</supplied>不？” 
+<lb n="T08n0235_0749c08"/><g>須菩</g>提言：“<g>不</g>也，<g rend="variant">世</g><g rend="variant">尊</g>！何<g rend="variant">以</g>故？<unclear>實</unclear>无<unclear>有</unclear>法名<supplied reason="lost">阿</supplied>
+<lb n="T08n0235_0749c09"/><g rend="variant">羅</g>漢。<g rend="variant">世</g><g rend="variant">尊</g>！<g>若</g>
+<lb n="27"/>阿<g rend="variant">羅</g> 漢作是<g rend="variant">念</g> ‘<g rend="variant">我</g>得阿<g rend="variant">羅漢</g>
+<lb n="T08n0235_0749c10"/><g>道</g>’，<supplied reason="lost">即為著我、人、眾生、壽者。世尊！佛</supplied>說“說”字見於今存斗母宫的殘石（）。<supplied reason="lost">我</supplied>得
+<lb n="T08n0235_0749c11"/>无<supplied reason="lost">諍三昧，</supplied><supplied reason="lost">人中最為苐一，是</supplied><g>苐</g>一  離<g rend="variant">欲</g>阿<g rend="variant">羅</g>
+<lb n="T08n0235_0749c12"/><g>漢</g>。<g>我不</g>作是<g rend="variant">念</g> ‘我是<supplied reason="lost">離欲阿羅漢’。世尊！我</supplied>
+<lb n="28"/><supplied reason="lost">若作是念‘我得阿</supplied><unclear>羅漢道</unclear>’，<g rend="variant">世</g><g rend="variant">尊</g><supplied reason="lost">則不說</supplied>‘須
+<lb n="T08n0235_0749c14"/>菩<supplied reason="lost">提是樂</supplied>阿<supplied reason="lost">蘭那</supplied> 行者“行者”二字見於今存斗母宫的殘石（）。’。<supplied reason="lost">以須菩提實无</supplied>所<supplied reason="lost">行，</supplied>而<supplied reason="lost">名須菩提是</supplied><g rend="variant">樂</g>阿<g>蘭</g><g rend="variant">那</g>行。”
+<lb n="T08n0235_0749c16"/>佛告<g>須菩</g>提：“<supplied reason="lost">扵意</supplied>云何？<supplied reason="lost">如来昔在然燈佛</supplied>所，<supplied reason="lost">扵</supplied>
+<lb n="29"/><unclear>法</unclear><supplied reason="lost">有所得不？”“世尊！如来在然燈佛所，扵法實无所得。” “須菩提！扵意</supplied>云<supplied reason="lost">何？菩薩</supplied>莊嚴佛<supplied reason="lost">土不？” “不也，</supplied>世尊！<supplied reason="lost">何以故？莊嚴佛土</supplied>者，<supplied reason="lost">則</supplied>非<supplied reason="lost">莊嚴，是名</supplied>莊嚴。”“是故，<g>須菩</g>提！諸
+<lb n="T08n0235_0749c21"/><g>菩</g><g rend="variant">薩</g>摩訶<supplied reason="lost">薩</supplied>應如<supplied reason="lost">是生</supplied>清<supplied reason="lost">浄心，不</supplied>應<supplied reason="lost">住</supplied>色
+<lb n="T08n0235_0749c22"/>生<supplied reason="lost">心，不</supplied>
+<lb n="30"/><unclear>應</unclear> 住<supplied reason="lost">聲、香、味、觸、法生心，應</supplied><unclear>无</unclear><supplied reason="lost">所住而生</supplied>其<supplied reason="lost">心。 須菩提！譬如有人身</supplied><unclear>如</unclear><unclear>須彌</unclear><supplied reason="lost">山</supplied>王，<g>扵</g>意云<supplied reason="lost">何？是身為大不？” 須菩提言：“甚大，世尊！何以故？佛說非</supplied>身，<g rend="variant">是</g> 名大身。”“<g>須菩</g>
+<lb n="T08n0235_0749c26"/><g rend="variant">提</g>！如洹河中<unclear>所有</unclear><supplied reason="lost">沙數，如是沙等</supplied>洹<supplied reason="lost">河，扵意</supplied>云<supplied reason="lost">何？是</supplied>
+<lb n="31"/><unclear>諸</unclear>洹<supplied reason="lost">河沙寧為</supplied>多不？” <supplied reason="lost">須</supplied>菩 <unclear>提</unclear><supplied reason="lost">言：“甚多，世</supplied>尊！<supplied reason="lost">但諸洹河尚</supplied><unclear>多</unclear><supplied reason="lost">无</supplied><unclear>數</unclear>，<supplied reason="lost">何况其</supplied><unclear>沙</unclear>。” “須<unclear>菩</unclear>
+<lb n="T08n0235_0749c29"/>提！<g rend="variant">我</g><unclear>今</unclear>實言告<supplied reason="lost">汝。若有善男子、善女人以七寳滿尒所 洹河沙</supplied><unclear>數</unclear>三千大千世界，<unclear>以</unclear> 用 <unclear>布施，得</unclear><supplied reason="lost">福多不？” 須菩提言：“甚多，世尊！” 佛告須</supplied>此行下方有“如”字，應爲後人添刻。
+<lb n="32"/><g>菩</g>提：“<supplied reason="lost">若善男子、</supplied><unclear>善</unclear><supplied reason="lost">女人扵此經中，</supplied>乃<supplied reason="lost">至 受持四句偈等，</supplied>為<supplied reason="lost">他</supplied>人說，<supplied reason="lost">而此</supplied><unclear>福徳勝前</unclear>
+<lb n="T08n0235_0750a05"/>福<g>徳</g>。
+<lb n="T08n0235_0750a06"/>復<supplied reason="lost">次，</supplied><g>須菩</g><supplied reason="lost">提！隨說是經，乃</supplied>至<supplied reason="lost">四句偈等，當知</supplied>
+<lb n="T08n0235_0750a07"/>此處<unclear>一切</unclear><g rend="variant">世</g><unclear>間</unclear>天、人、阿<g>脩</g><g rend="variant">羅</g>，皆應<unclear>供</unclear><supplied reason="lost">養，如佛塔</supplied><unclear>廟</unclear>，<supplied reason="lost">何</supplied>况<supplied reason="lost">有人盡能受持讀誦。須菩</supplied>
+<lb n="33"/><unclear>提</unclear>！當<supplied reason="lost">知是</supplied><unclear>人</unclear><supplied reason="lost">成就最上第一希有之法，若是經典所在之處，則</supplied><unclear>為</unclear><supplied reason="lost">有佛，若尊重</supplied><unclear>弟</unclear><supplied reason="lost">子。”</supplied>
+<lb n="T08n0235_0750a11"/>尒<unclear>時，須菩提</unclear><supplied reason="lost">白佛言：“世尊！當何名此經？我等云何</supplied><unclear>奉</unclear><supplied reason="lost">持？”</supplied><unclear>佛</unclear><supplied reason="lost">告</supplied>須 <unclear>菩提：“是</unclear><supplied reason="lost">經</supplied><unclear>名為</unclear><supplied reason="lost">《金剛般若波羅蜜》，以是名字，汝當奉持。所以者何？須</supplied>
+<lb n="34"/><supplied reason="lost">菩提！佛</supplied><unclear>說</unclear><unclear>般</unclear><g>若</g><unclear>波羅</unclear><supplied reason="lost">蜜，</supplied><supplied reason="lost">則非般若波羅蜜。 須菩提！扵意云何？如来有所說法</supplied><unclear>不？” 須菩</unclear> 提<supplied reason="lost">白佛言：</supplied>“世 <unclear>尊！如来无所說。” “須</unclear><supplied reason="lost">菩提！扵意云何？三千大千世界所</supplied><unclear>有微塵是</unclear> 為<supplied reason="lost">多</supplied><unclear>不</unclear>？” 
+<lb n="T08n0235_0750a18"/>須<unclear>菩提言：“甚</unclear><supplied reason="lost">多，世尊！” “須菩提！諸微塵，如来說非微塵，是名微</supplied>
+<lb n="35"/><unclear>塵。如来說世</unclear><supplied reason="lost">界，</supplied><unclear>非</unclear>世<g rend="variant">界</g> ，
+<lb n="T08n0235_0750a20"/>是名<supplied reason="lost">世</supplied><g rend="variant">界</g>。<supplied reason="lost">須菩提！扵意云何？可以卅二相見如来</supplied>不？” “不<supplied reason="lost">也，世尊！</supplied>《大正藏》本“尊”字下有“不可以三十二相得見如來”字(T#235，8：750a21－22)。四川省安岳縣卧佛院46號窟f壁、71號窟d壁均無此十一字。卧佛院33號窟f壁此處漶漫不清，但按照行格計算，亦應無此十一字。<unclear>何</unclear><supplied reason="lost">以</supplied><unclear>故</unclear>？<supplied reason="lost">如</supplied><unclear>来</unclear><supplied reason="lost">說</supplied>卅二相，即
+<lb n="T08n0235_0750a23"/>是非相，<unclear>是</unclear>名卅<unclear>二</unclear><supplied reason="lost">相。” “須菩提！若有善男子、善</supplied><unclear>女人</unclear><g rend="variant">以</g>洹河沙等身命布施，若復<unclear>有</unclear><supplied reason="lost">人扵此</supplied><g rend="variant">經</g><unclear>中</unclear>，<supplied reason="lost">乃至受持四句偈等，為他人</supplied>
+<lb n="36"/>
+<lb n="T08n0235_0750a26"/><g rend="variant">說</g>，其<g rend="variant">福</g>甚多。”
+<lb n="T08n0235_0750a27"/>尒時，<g>須菩</g>提<g>聞</g><g rend="variant">說</g>是<supplied reason="lost">經，深解義趣，涕淚悲泣，而白佛言： “希有，世尊！佛說如是甚深經典，我従昔来所得慧眼，未曾得聞如是之經。世尊！若復有人得聞是經，信心清浄，則生 實相，當知是人成就第一希有功徳。世尊！是實相者，則</supplied>
+<lb n="37"/><supplied reason="lost">是非相，是故如来說名實相。世尊！我今得聞如是經典，信解受持不足為難。若當来世，後五百歲，其有眾生，得聞是經，信解受持，是人則為第一希有。何以故？此人无我相、人相 、眾生相 、 壽者相。所以者何？我相即是非相，人相、眾生相、</supplied>
+<lb n="38"/> 壽<supplied reason="lost">者相即是非相。何以故？離一切諸相，則名諸佛。” 佛告須菩提：“如是如是！若復有人，得聞是經，不驚、不怖、不畏，當知是人甚為希有。何以故？須菩提！如来說第一波羅蜜， 非第一波羅蜜，是名第一波羅蜜。須菩提！忍辱波羅蜜，如来說</supplied>
+<lb n="39"/><unclear>非</unclear><supplied reason="lost">忍辱波羅蜜 。何以故？</supplied><unclear>須</unclear><g>菩</g><supplied reason="lost">提！如我昔為歌利王割截身體，我扵尒時，无我相、无人相、无眾生相、</supplied>此行第一、第十和第十一個字“非”“須”“菩”，清晰可辨。自第十一字“菩”至下一個可辨識的字（“壽”）之間的石面可容26字，綜合安岳縣卧佛院71號窟8世紀初的石刻本（“無我相、無人相、無眾生相、無壽者相”）及《大正藏》本（“無我相、人相、眾生相、壽者相”）録文復原爲“无我相、无人相、无眾生相、壽者相”。參見。 壽<supplied reason="lost">者相。何以故？我往昔節節支解</supplied>從上一個可辨識的字（“壽”）至下一個可辨識的字（“時”）之間，若字體號等同鄰行，石面可容12字，而《大正藏》本此處有13個字：“者相。何以故？我於往昔節節支解……”録文删去標出灰底色的不傷文意的“於”字。不過，不能排除擠字的可能。時，若<supplied reason="lost">有</supplied><g rend="variant">我</g>相、人相、<supplied reason="lost">眾生相、壽者相，應生瞋恨。須</supplied><g>菩</g>提！又<g rend="variant">念</g><unclear>過</unclear><supplied reason="lost">去扵五百</supplied><g>世</g><unclear>作</unclear><persName>忍辱仙人</persName>，<g>扵</g>尒<g rend="variant">所</g><g rend="variant">世</g>，<g>无</g><g rend="variant">我</g><supplied reason="lost">相、</supplied>
+<lb n="40"/><g>无</g><supplied reason="lost">人相、</supplied><g>无</g><supplied reason="lost">眾生相、壽者</supplied>此行第一和第四個字清晰可辨，皆爲“无”字。自第四字“无”至下一個可辨識的字（“相”）之間，石上可容5字，綜合安岳縣卧佛院71號窟8世紀初的石刻本（“無我相、無人相、無眾生相、無壽者相”）及《大正藏》本（“無我相、人相、眾生相、壽者相”）録文復原爲“<g>无</g>我相、<g>无</g>人相、<g>无</g>眾生相、壽者相”。亦參見。相。是故，<supplied reason="lost">須</supplied>菩<supplied reason="lost">提！菩薩應離一切相，發阿耨多羅三藐三菩提 心，不</supplied><unclear>應</unclear> 住<supplied reason="lost">色生心，不應住</supplied><g rend="variant">聲</g>、 <unclear>香</unclear>、 <supplied reason="lost">味、觸、</supplied><unclear>法</unclear><supplied reason="lost">生心，應生无</supplied><g rend="variant">所</g>住<supplied reason="lost">心。</supplied>若<supplied reason="lost">心</supplied>有<supplied reason="lost">住，則為非住，是故佛</supplied><g rend="variant">說</g>：‘<g>菩</g><g rend="variant">薩</g>心<g>不</g> 住<g>色</g>布施。’<g>須</g><g>菩</g>
+<lb n="T08n0235_0750b25"/>提！<supplied reason="lost">菩</supplied><unclear>薩為利益</unclear><supplied reason="lost">一</supplied>切<supplied reason="lost">眾</supplied>生，<g>應</g><supplied reason="lost">如是</supplied>
+<lb n="41"/><unclear>布</unclear><supplied reason="lost">施。如来說：‘一切諸相，即是</supplied>非<supplied reason="lost">相。’</supplied><supplied reason="lost">須菩提！如来是真語者、實語者、如語者、不誑語者、不異語者。 如来所得此</supplied><unclear>法</unclear>，兩個可辨識的“非”“法”字之間，若字號等同鄰行，石面可容29字。《大正藏》本此處有43個字。録文以《大正藏》本爲基礎，作出可能的復原，以下用灰底色標出録文删去的《大正藏》本文字：“……相。又說：‘一切眾生，則非眾生。’須菩提，如來是真語者、實語者、如語者、不誑語者、不異語者。 須菩提，如來所得法，此法无實无虚。”此處經文“一切眾生，則非眾生”部分，與《金剛經》早期版本闕無的《冥司偈》内容相關。據此，本録文提出假設，6世紀的經石峪石刻本亦無此部分經文。<supplied reason="lost">无實无虛。</supplied><unclear>須菩提！若</unclear><supplied reason="lost">菩薩心住扵</supplied>法<supplied reason="lost">而行布施，</supplied><supplied reason="lost">如人入暗，則无所見；若</supplied>菩 
+<lb n="T08n0235_0750c02"/><g rend="variant">薩</g>心不<supplied reason="lost">住法</supplied>而行布施，<supplied reason="lost">如</supplied>人<supplied reason="lost">有目，日</supplied>光<g>朙</g>
+<lb n="T08n0235_0750c03"/><g>照</g>，<g>見</g>種<supplied reason="lost">種</supplied>
+<lb n="42"/><supplied reason="lost">色。須菩提！當来之世，若</supplied>有<supplied reason="lost">善</supplied><g rend="variant">男</g>
+<lb n="T08n0235_0750c04"/>子、<supplied reason="lost">善女人能扵此</supplied><unclear>經</unclear><supplied reason="lost">受持讀誦，則為如来以佛智慧悉知是人，悉見是人，皆得成就无量无</supplied><unclear>邊功徳</unclear>。<supplied reason="lost">須菩提！</supplied><unclear>若</unclear><supplied reason="lost">有善男子、</supplied>善<supplied reason="lost">女人初日分以洹河沙等身</supplied>布施，中日<supplied reason="lost">分復以</supplied><unclear>洹</unclear><supplied reason="lost">河</supplied><supplied reason="lost">沙等身布施，後日分亦以洹</supplied>
+<lb n="43"/><supplied reason="lost">河沙等身布施，如是无量百千</supplied>万<supplied reason="lost">億劫以身布施。若復有人聞此經典，信心不逆，其</supplied>福<supplied reason="lost">勝</supplied> 佊，<supplied reason="lost">何况書寫、受持、讀誦、為人解說。須菩提！以</supplied><unclear>要言之</unclear>，<supplied reason="lost">是經有不可</supplied><unclear>思</unclear><supplied reason="lost">議、不可稱量、无邊功徳。</supplied>如来<g>為</g><supplied reason="lost">發大乘 者說，為發最上乘者說。若有人能受持</supplied>
+<lb n="44"/>
+<lb n="T08n0235_0750c15"/><supplied reason="lost">讀</supplied><unclear>誦</unclear>，<supplied reason="lost">廣為人說，如来悉知是人，悉見是人，皆得成就不可量、不可稱、无有邊、不可思議功徳。如是人等，即</supplied>“即”，《大正藏》本作“則”字 (T#235, 8:750c17)。録文復原據曲阜勝果寺大魏天平四年（537）《金剛般若波羅蜜經》節文碑復原録文。<supplied reason="lost">為</supplied>荷<supplied reason="lost">擔如来阿耨多羅三藐三菩提。何以故？須菩提！若樂小法者，著我見、人見、眾生見、壽者見，則扵此經不能聴受、讀誦、為人解說。</supplied>
+<lb n="45"/> 須<supplied reason="lost">菩提！在在處處，若有此經，一切</supplied><g rend="variant">世</g><supplied reason="lost">間天、人、阿脩羅所應供養。當知此處，即</supplied>“即”，《大正藏》本作“則”字 (T#235, 8:750c22)。録文復原據曲阜勝果寺東魏天平四年（537）《金剛般若波羅蜜經》節文碑復原録文。<supplied reason="lost">為是塔，皆應恭敬，作禮圍繞，以諸華香而散其處。</supplied>Dies ist eine alte Transckiption: 
+<lb n="41"/><unclear>布</unclear><supplied reason="lost">施。如來</supplied><unclear>說一切諸相，即是非相</unclear><supplied reason="lost">又說：‘一切眾生， 則 即</supplied>非<supplied reason="lost">眾生。’須菩提！如來是真語者、實語者、如語者、不誑語者、不異語者。 須菩提， 如來所得法 此</supplied><unclear>法</unclear><supplied reason="lost">无實无虛</supplied>。<unclear>須菩提！若</unclear><supplied reason="lost">菩薩心住扵法而行布施</supplied>， <supplied reason="lost">如人入闇，則无所見；若菩</supplied><g rend="variant">薩</g>心不<supplied reason="lost">住法</supplied>而行布施，<supplied reason="lost">如</supplied>人<supplied reason="lost">有目，日</supplied>光朙照，見種<supplied reason="lost">種</supplied>
+<lb n="42"/><supplied reason="lost">色。須菩提！當來之世，若有善</supplied><g rend="variant">男</g>子、<supplied reason="lost">善女人能扵此</supplied><unclear>經</unclear><supplied reason="lost">受持讀誦，則為如來以佛智慧悉知是人，悉見是人，皆得成就无量无</supplied><unclear>邊功徳</unclear>。” <supplied reason="lost">“須菩提！</supplied><unclear>若</unclear><supplied reason="lost">有善男子、善女人初日分以洹河沙等身</supplied>布施，中日<supplied reason="lost">分復以</supplied><unclear>洹</unclear><supplied reason="lost">河</supplied><supplied reason="lost">沙等身布施，後日分亦以洹</supplied>
+<lb n="43"/><supplied reason="lost">河沙等身布施，如是无量百千</supplied>万<supplied reason="lost">億劫以身布施。若復有人，聞此經典，信心不逆，其</supplied>福 <supplied reason="lost">勝</supplied>佊，<supplied reason="lost">何况書寫、受持、讀誦、為人解說。須菩提，以</supplied><unclear>要言之</unclear>，<supplied reason="lost">是經有不可</supplied><unclear>思</unclear><supplied reason="lost">議、不可稱量、无邊功徳。</supplied>如來為<supplied reason="lost">發大乘者說，為發最上乘者說。若有人能受持</supplied>
+<lb n="44"/><supplied reason="lost">讀</supplied><unclear>誦</unclear>，<supplied reason="lost">廣為人說，如來悉知是人，悉見是人，皆得成就不可量、不可稱、无有邊、不可思議功徳，如是人等，即</supplied>《大正藏》本作“則”字 (T#235, 8:750c17)，此處根據大魏天平四年（537）《金剛般若波羅蜜經》節文碑補。<supplied reason="lost">為荷擔如來阿耨多羅三藐三菩提。何以故？須菩提，若樂小法者，著我見、人見、眾生見、壽者見，則扵此經，不能聴受讀誦、為人解說。</supplied>
+<lb n="45"/> 須菩<supplied reason="lost">提，在在處處，若有此經，一切</supplied><g rend="variant">世</g><supplied reason="lost">間天、人、阿脩羅所應供養。當知此處，即</supplied>《大正藏》本作“則”字 (T#235, 8:750c22)，此處根據東魏天平四年（537）《金剛般若波羅蜜經》節文碑補。<supplied reason="lost">為是塔，皆應恭敬，作禮圍繞，以諸華香而散其處。”</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

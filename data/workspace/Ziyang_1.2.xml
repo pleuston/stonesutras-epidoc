@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Ziyang_1.2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">僧眾題記</title>
+                <title xml:lang="en">Colophon by Monks</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Ziyang（摩崖原石）</repository>
+                        <idno type="inventory">Ziyang_1.2</idno>
+                        <idno type="EDEp">Ziyang_1.2</idno>
+                        <idno type="jinshi">sutra-000429</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Colophon by Monks</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate n="六世紀下半" cert="low" datingMethod="#gregorian-converted">六世紀下半</origDate>
+                            <origPlace corresp="place-ziyang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of ZY 1.2. Academia Sinica, Taibei. Part of rubbing accession number 12493-2. Measurements: Height 179.6 cm, width 87.4 cm.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Jinshisuo"/><citedRange unit="page">4: 787</citedRange></bibl>
+                        <bibl><ref target="#Saohongting_yingao"/><citedRange unit="page">296, 412</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21141</citedRange></bibl>
+                        <bibl><ref target="#Ziyangxianzhi_Guangxu"/><citedRange unit="page">99a</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshi_JSBZXB"/><citedRange unit="page">899: 388a</citedRange></bibl>
+                        <bibl><ref target="#Xubuhuanyufangbeilu"/><citedRange unit="page">20345</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">7–8 and 34</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2015"/><citedRange unit="page">101 and 112, note 14</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="ZYS_02._Tapei.jpg">Rubbing A of ZYS 1.2; Courtesy of the Institute of History and Philology, Academia Sinica, Taibei</ref></bibl>
+                        <bibl><ref target="ZY-Jinshisuo_1.jpg">Rubbing B of ZYS 1.2, woodcut reproduction</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Ziyang_1.2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>［佛主］僧□、佛主僧鳳、
+<lb n="2"/>佛主僧萇、佛主道懷。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>[Donor of the Buddha name], Seng[...], Donor of the Buddha [name], Sengfeng, Donor of the Buddha [name], Sengchang, and Donor of the Buddha [name] Daohuai.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

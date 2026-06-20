@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MD_3.2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">明道寺3.2號：SLF 106菩薩像背面四弟子名刻銘</title>
+                <title xml:lang="en">MD 3.2: Names of Four Disciples of the Buddha Plus Line Drawings Carved on the Back of the Bodhisattva Statue SLF 106</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>MD（摩崖原石）</repository>
+                        <idno type="inventory">MD_3.2</idno>
+                        <idno type="EDEp">MD_3.2</idno>
+                        <idno type="jinshi">sutra-000238</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>MD 3.2: Names of Four Disciples of the Buddha Plus Line Drawings Carved on the Back of the Bodhisattva Statue SLF 106</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="4" writtenLines="5" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="1" max="2"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-mingdaomonasterysculptures"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>拓本A：明道寺3.2號。刊於《臨朐佛教造像藝術》第99頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">6</citedRange></bibl>
+                        <bibl><ref target="#Linqu_fojiao2010"/><citedRange unit="page">99</citedRange></bibl>
+                        <bibl><ref target="#Kuramoto2008c"/><citedRange unit="page">78, pl. 5</citedRange></bibl>
+                        <bibl><ref target="#Kuramoto2016"/><citedRange unit="page">297</citedRange></bibl>
+                        <bibl><ref target="#GongDejie2016a"/><citedRange unit="page">488</citedRange></bibl>
+                        <bibl><ref target="#LiuJianjun2016"/><citedRange unit="page">19</citedRange></bibl>
+                        <bibl><ref target="#Linqujinshizhi2023"/><citedRange unit="page">551</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="MD3-2_Ausschnitt_Foto.jpg">MD 3.2; photograph taken in 2007</ref></bibl>
+                        <bibl><ref target="MD3-2_Ausschnitt_rubbing.jpg">MD 3.2; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:MD_3.2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><persName>利波多</persName>
+<lb n="2"/><persName>畢 陵伽婆蹉</persName>
+<lb n="3"/><persName>薄 居羅</persName>
+<lb n="4"/><persName>摩訶居絺羅</persName>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Revata Pilindavatsa Bakkula Mahākauṣṭhila</p>
+            </div>
+        </body>
+    </text>
+</TEI>

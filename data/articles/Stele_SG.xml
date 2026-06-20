@@ -1,0 +1,373 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Introduction to Stele from Shengguo Monastery in Qufu</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>30.07.2013</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>file established</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Stele_SG">
+        <body>
+            <div xml:lang="zh">
+                <head>曲阜勝果寺碑（537）</head>
+                <div rend="onecolumn">
+                    <head>概述</head>
+                    <p>此碑紀年爲“大魏天平四年”（537），據傳出自曲阜勝果寺，於20世紀初被携至日本，現藏於東京大學。此碑《金剛經》節文或爲中國現存年代最早且有紀年的刻經碑。《金剛經》在山東省僅見於兩處刻石，另一處在泰山經石峪，是中國規模最宏大的摩崖石刻。（《中國佛教石經·山東省第四卷》<ref type="biblio" target="Shandong_4"/>）。</p>
+                    <!-- <figure xml:id="Shengguo_map.jpg" rend="center" n="figure">
+                        <head>Location of Shengguo Monastery; provided by Google™ Earth</head>
+                        <head xml:lang="zh">勝果寺所在位置</head>
+                        <graphic url="Shengguo_map.jpg"/>
+                    </figure> -->
+                    <figure xml:id="Shenguo_map_tianditu.jpg" rend="center" n="figure">
+                        <head>Location of Shengguo Monastery; provided by map.tianditu.gov.cn</head>
+                        <head xml:lang="zh">勝果寺所在位置。采自國家地理資訊公共服務平台天地圖map.tianditu.gov.cn</head>
+                        <graphic url="Shenguo_map_tianditu.jpg"/>
+                    </figure>
+                </div>
+
+                <div>
+                    <div rend="onecolumn">
+                        <head>造像碑</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <p>造像碑由質地堅硬的灰色石灰岩製成，高46厘米，輪廓呈蓮花瓣形，立於圓錐形插銷之上，插銷橫截面爲圓形，原應插於現已佚失的蓮座中（<ptr target="SG_1_P1000125.jpg"/>；<ptr target="SG_IMG_5570_5580.tif"/>和<ptr target="SG_P1000104_seitenbreit.jpg"/>)）。碑陽雕有一尊釋迦牟尼佛高浮雕立像，碑陰所刻《金剛經》節文即釋迦牟尼所宣。立像左手結與願印，右臂斷裂，原應施結無畏印。下衫衣緣觸及足背；外袍披於手臂，褶皺平行，落於身體兩側。</p>
+
+
+                        <!--  <note>例如比較波士頓伊莎貝拉-斯圖爾特-加德納博物館（<foreign xml:lang="en">Isabella Stewart Gardner Museum</foreign>）中的543號碑。</note>-->
+                        <p>佛像保存完好，鼻梁修長，唇形分明，眼瞼平直，髮無螺紋，肉髻高聳。佛首雙圈頭光環繞，内圈爲雙排蓮瓣紋，外圈爲起伏的卷草紋。蓮瓣形碑額頂端飾有一對游龍。</p>
+                        <p>佛像的兩側各伴有一座立於蓮蓬之上的淺浮雕弟子像。與佛陀的肩部持平之處有二比丘，左右對稱，作跪拜狀，頭手觸地。二比丘上方各有一尊小佛像，正面盤坐於蓮花座上。佛衣下擺處尚存暗紅色痕迹。</p>
+                        <p>此碑曾斷爲兩截，裂縫斜穿碑體，始於碑陽佛陀右側的弟子身後方，經佛陀肩後，延至佛陀左側跪像上方。碑陰裂縫較碑陽更爲平直。該裂縫於1915年首次公開的照片中業已可見，<note xml:id="Kubota1915_zh"><!--《雕刻之部〈東洋美術大觀第十三册〉》-->窪田勘六<ref type="biblio" target="Kubota1915">第13頁，圖76</ref>。</note>但日本淑德大學所藏拓本卻不可見（見下文，拓片<foreign xml:lang="en">B</foreign>），此拓本或拓於該碑原石從山東運往日本之前，裂縫爲此行運輸途中意外所致。 </p>
+                        <p>克利夫蘭藝術博物館藏有一座與勝果寺碑極其相似的石碑（<ptr target="Cleveland_537_AV_1914.567_for_comparison.tif"/>）。其紀年亦爲大魏天平四年（非1月，而是12月），但雕造工藝更爲精湛，因其爲皇子出資，且由東魏首都鄴城的工匠雕造。</p>
+                        <p>東京大學的所藏勝果寺碑爲關野貞（1868－1935）於1907年9月至1908年1月第二次赴華考察期間在天津和曲阜一帶訪得。<note>関野貞<ref type="biblio" target="Sekino1916">第1頁</ref>；東京大學<ref type="biblio" target="TokyoTeikokuDaigaku1928">第14頁</ref>；青柳正規和西野嘉章<ref type="biblio" target="Aoyagi_Nishino1994">第99頁</ref>；徐蘇斌<ref type="biblio" target="Xusubin2002">第55頁，表1；第61頁，地圖1；第62頁 附録1；第64－67頁</ref>；田中淡<ref type="biblio" target="TanakaTan2005">第361頁</ref>。<!--[email removed] 1996 (how to quote?); http://umdb.um.utokyo.ac.jp/DKankoub/Publish_db/1994collection1/tenji_bukkyo_18.html-->
+                        </note>大村西崖（1868－1927）於1915在其《支那美術史彫塑篇》中刊布此碑照片，關野貞即爲該叢書撰序。大村西崖提及此碑來自山東曲阜，但未詳述寺廟之名。<note>大村西崖<ref type="biblio" target="Omura1915">第一册，第254頁（正文）；第二册，第228頁，圖559</ref>。</note>同年，此碑照片收入《東洋美術大觀》<note>參見<ptr type="infrafootnote_zh" target="Kubota1915_zh"/>。</note>
+                            金石學家繆荃孫（1844–1919）可能早在1898年就著録過此碑，然未記其所在，故無法確認所指是否爲曲阜勝果寺碑。此碑到達日本不久就引起了兩位中國學者的注意。<note>見討論部分。</note>此碑隨後在日本聲名漸著。喜龍仁（1879－1966）在訪日期間（或是1918年初）於東京大學親見此碑。<note>托瑪<ref type="biblio" target="Toermae2013">第37頁</ref>。</note>他將此碑的照片收録於1926年出版的《西洋鏡：5－14世紀中國雕塑》第二册，重申其出自山東曲阜，並評述其石質堅硬。喜龍仁推測，此碑原石或已於1923年毀於關東大地震。<note>喜龍仁<ref type="biblio" target="Siren1925-26">第2册：第15頁和圖198</ref>。</note>
+                            然此碑幸免於難，此後在日本多次出版。比起碑陰刻經，日本學者更關注碑陽造像的風格，廣引同期造像相加以比較。但他們從未評價過其工藝水平，與1914年入藏克利夫蘭博物館相似的造像碑相比，此碑工藝平平，且出處不詳。
+                                <note>見下文討論部分。</note>2006年賴非首次提出該碑來自曲阜勝果寺。<note>賴非<ref type="biblio" target="LaiFei2006">第10頁</ref>。此觀點已被廣泛接受，如張總<ref type="biblio" target="ZhangZong2015">第101頁</ref>。</note>
+                        </p>
+                    </div>
+
+                </div>
+                <div>
+                    <div rend="onecolumn">
+                        <head>寺院</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <p>曲阜勝果寺曾爲當地名刹，香火鼎盛。寺院遺址位於孔林東南隅，地處周朝和漢代魯國都城故址内。1123或1124年於中國最早石刻城市地圖之一的《魯國之圖》已標有勝果寺。<note>李零<ref type="biblio" target="LiLing2016"/>；陳筱、孫華和劉汝國<ref type="biblio" target="Chen_Sun_Liu2020"/>。</note>1958年10月，在該寺出土了6尊小型金銅佛像。其中兩尊有北齊武平三年（572年）的紀年。<note>王思禮和楊子範<ref type="biblio" target="Wang_Yang1959"/>。</note> 如今，勝果寺遺址位於魯國故城國家考古遺址公園内。 </p>
+                        <p>寺名“勝果”，意指“殊勝之果報”，象徵證得佛果（杭州亦有一寺名爲“勝果寺”），1924年編修《民國續修曲阜縣志》稱其爲“盛果寺”。<note>《民國續修曲阜縣志》<ref type="biblio" target="Qufu_xianzhi_minguo"/>。</note>此世俗化寺名的深意不言而喻，其選字或源於排佛之心態。1989年10月，盛果村民委員會於魯城以北1.3公里處所立的匾牌也采用此名（<ptr target="SG_IMG_9636.JPG"/>）。該匾牌稱，唐玄宗（713－756）曾於此以果樹之木建寺。不過，這種世俗化的解釋可信度不高。紀年爲572的金銅佛像表明，此寺的歷史遠早於玄宗時期，且帶有佛教意味的“勝果”之名顯然才是更貼切的原名。<note>1959年出版的考古報告仍然沿用“勝果寺”一名。</note>
+                        </p>
+                        <ab>
+                            <abbr>雷德侯</abbr>
+                        </ab>
+                        <figure rend="full" xml:id="SG_1_P1000125.jpg">
+                            <head>Front of the stele from Shengguo Monastery in Qufu, now kept at the Faculty
+                                of Letters, Tōkyō University; photograph taken in 2015</head>
+                            <head xml:lang="zh">曲阜勝果寺碑碑陽，現藏日本東京大學文學部。2015年拍攝</head>
+                            <graphic url="SG_1_P1000125.jpg"/>
+                        </figure>
+                    </div>
+                </div>
+
+                <div>
+                    <div rend="onecolumn">
+                        <head>刻經</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <p>碑陰的經文刻於等高細線界格中，與整體的蓮瓣形相應。界格區域最大高度爲30厘米，最大寬度爲23厘米。一欄十一行，凡276字。第六行和第七行最長，均有28字。第十二行最短，共10字，内容爲紀年：“大巍天平四年正月敬造。”</p>
+                        <p>刻字書體爲楷書，與克利夫蘭碑精緻大氣的刻字相較，更顯樸拙。字勢微呈扁平，界格平均尺寸爲1.5×2厘米，是當時已過時的隸書風格。</p>
+                        <p>此碑紀年中指代北魏的“魏”字作“巍”字，其上方有“山”字頭。克利夫蘭碑中亦出現此異體字（<ptr target="SG_1_und_Cleveland_Ausschnitte.jpg"/>）。此外，如紐約大都會博物館紀年的“赫蓮子悦碑”（533-543年，又名“圖伯碑”，<foreign xml:lang="en">the Trübner
+                                Stele</foreign>）。<note>萊迪<ref type="biblio" target="Leidy2010"/>。</note>
+                                再者有巴基斯坦喀喇昆侖公路“洪扎靈岩”（<foreign xml:lang="en">Hunza
+                                    Haldeikish</foreign>）上大魏使者魏龍刻名一例，魏龍刻其姓氏爲“巍”。<note>完整刻銘讀作：“大魏使者（？）巍龍今向迷密使去”。更多討論，見馬雍<ref type="biblio" target="MaYong1989"/>；賀東勱<ref type="biblio" target="Hoellmann1993">第62頁</ref>。</note>
+                        </p>
+                        <figure rend="left" xml:id="SG_IMG_9636.JPG">
+                            <head>Plaque from 1989 at the ancient site of the monastery in Shengguo Village</head>
+                            <head xml:lang="zh">盛果村遺址1989年標示碑</head>
+                            <graphic url="SG_IMG_9636.JPG"/>
+                        </figure>
+                        <p>刻經内容是《金剛般若波羅蜜經》（以下簡稱《金剛經》）節文。經石峪刻經即以此段作結（<ref type="biblio" target="Shandong_4"/>）。此處，佛陀向弟子須菩提宣説《金剛經》之威力：</p>
+                        <quote>
+                            <p>若有人能受持讀誦，廣爲人説，如來悉知是人，悉見是人，皆得成就不可量、不可稱、無有邊、不可思議功徳。 </p>
+                        </quote>
+                        <p>凡有此經所在之處， </p>
+                        <quote>
+                            <p>則爲是塔，皆應恭敬，作禮圍繞，以諸華香而散其處……須菩提，以要言之，是經有不可思議、不可稱量、無邊功徳。 </p>
+                        </quote>
+                        <p>因此，石碑上的刻經實爲繞佛儀軌之邀。作爲佛教的基礎儀式，佛教信衆既可於空曠的經石峪繞行，又可在勝果寺殿内繞行此造像碑。</p>
+                    </div>
+                    <ab>
+                        <abbr>蔡穗玲</abbr>
+                    </ab>
+                </div>
+            </div>
+
+            <div xml:lang="en">
+                <head>Stele from Shengguo Monastery in Qufu (537)</head>
+                <div rend="onecolumn">
+                    <head>Overview</head>
+                    <p>This stele with a date of 537 of the Eastern Wei Dynasty <foreign xml:lang="zh">東魏</foreign> (534–550) is said to have come from Shengguo Monastery <foreign xml:lang="zh">勝果寺</foreign> in Qufu <foreign xml:lang="zh">曲阜</foreign>. It was
+                        brought to Japan at the beginning of the twentieth century and is now at <foreign xml:lang="ja">Tōkyō</foreign> University. Containing a section of the <hi rend="italic">Diamond Sutra</hi>, this is probably the earliest dated votive stele
+                        with a carved sutra text in China. The <hi rend="italic">Diamond Sutra</hi> is only
+                        seen twice in Shandong. The other instance, in Sutra Stone Valley <foreign xml:lang="zh">經石峪</foreign> on Mount Tai <foreign xml:lang="zh">泰山</foreign>, is
+                        the most monumental of all carvings in China.<note>See <ref type="biblio" target="Shandong_4"/>
+                        </note>
+                    </p>
+                </div>
+                <div>
+                    <div rend="onecolumn">
+                        <head>The Stele</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <p>The small stele of a hard grey limestone (<hi rend="italic">shihuiyan</hi>
+                            <foreign xml:lang="zh">石灰岩</foreign>), with a height of 46 cm and an overall form
+                            of a lotus petal, stands on a cone-shaped socket with a circular cross-section
+                            which was certainly inserted into a lotus base that is now lost (fig. <ptr target="SG_1_P1000125.jpg"/>, fig. <ptr target="SG_IMG_5570_5580.tif"/>, and
+                            fig. <ptr target="SG_P1000104_seitenbreit.jpg"/>). On the front, a standing figure
+                            of <foreign xml:lang="sa">Śākyamuni</foreign> Buddha is carved in high relief. It
+                            was he who preached the sutra, a section of which is carved on the stele’s back.
+                                <foreign xml:lang="sa">Śākyamuni</foreign>’s left hand shows the <hi rend="italic">
+                                <foreign xml:lang="sa">varadamudrā</foreign>
+                            </hi>, the gesture of wish-fulfilling, and his broken right arm showed the <hi rend="italic">
+                                <foreign xml:lang="sa">abhayamudrā</foreign>
+                            </hi>, the gesture of fearlessness. The hem of the lower garment touches the feet;
+                            the upper garment is draped over the arms and falls in parallel folds on either
+                            side of the body.</p>
+                        <p>The face, with its long nose, articulated lips and horizontal eyelids, is well
+                            preserved. The hair is without curls, and with a prominent <foreign xml:lang="sa">uṣṇīṣa</foreign>. Behind <foreign xml:lang="sa">Śākyamuni</foreign>’s head is
+                            a double halo. The inner ring is filled with lotus petals, and the outer with an
+                            undulating palmette scroll. A pair of cavorting dragons fills the tip of the lotus
+                            leaf shape.</p>
+                        <p>On both sides of the Buddha figure, a disciple in low relief stands on a lotus bud.
+                            Further up, at the height of the Buddha’s shoulders, two symmetrically placed
+                            monks kneel in veneration; their heads and hands touch the ground. Above them, two
+                            small Buddha figures sit on lotus petals. Traces of a dark red color are preserved
+                            on the lower part of the Buddha’s garment.</p>
+                        <p>The stele was broken into two pieces. The crack runs diagonally through the stone,
+                            beginning at the front, behind the disciple to the Buddha’s right, continuing
+                            behind the Buddha’s shoulders and then above the kneeling figure to his left. On
+                            the back of the stele, the crack runs in a straighter line than on the front. It
+                            existed already in 1915, when the piece was first published,<note xml:id="Kubota1915_en">
+                                <ref type="biblio" target="Kubota1915"/> 13: pl. 76.</note> but it is not yet
+                            seen on a rubbing held in Shukutoku University (see below, rubbing B), which may
+                            have been made before the transport of the piece from Shandong to Japan.
+                            <!--but it is not yet seen on a rubbing held
+                        in Shukutoku University, which may have been made before the mishap occurred during
+                        the transport of the piece from Shandong to Japan.<note>See Discussion, <ref
+                                type="biblio" target="TokyoTeikokuDaigaku1928"/>.</note>-->
+                        </p>
+
+                        <div rend="figure-block">
+                            <figure rend="left" xml:id="SG_1_P1000125_for_comparison.tif">
+                                <head>Front of the stele from Shengguo Monastery in Qufu (socket hidden).
+                                    Collection of the Faculty of Letters, Tōkyō University; photograph taken
+                                    in 2015</head>
+                                <head xml:lang="zh">曲阜勝果寺碑碑陽，現藏日本東京大學文學部。2015年拍攝</head>
+                                <graphic url="SG_1_P1000125_for_comparison.tif"/>
+                            </figure>
+                            <figure rend="left" xml:id="Cleveland_537_AV_1914.567_for_comparison.tif">
+                                <head>Stele with Śākyamuni and two Bodhisattvas, dated 537. The Cleveland
+                                    Museum of Art. Gift of the John Huntington Art and Polytechnic Trust
+                                    1914.567</head>
+                                <head xml:lang="zh">釋迦牟尼與二菩薩造像碑，537年。克利夫蘭藝術博物館。約翰·亨廷頓藝術與工業信託基金捐贈（1914.567）</head>
+                                <graphic url="Cleveland_537_AV_1914.567_for_comparison.tif"/>
+                            </figure>
+                        </div>
+
+
+
+
+                        <p>A stele in the Cleveland Museum of Art (fig. <ptr target="Cleveland_537_AV_1914.567_for_comparison.tif"/>) is very similar to
+                            the Shengguo Monastery piece. It also has a date of 537 (albeit not of the first,
+                            but of the twelfth month), but it is more carefully executed, as it was
+                            commissioned by a prince of the imperial family and produced by craftsmen in the
+                            dynastic capital city Ye <foreign xml:lang="zh">鄴</foreign>.</p>
+                        <p>The stele at <foreign xml:lang="ja">Tōkyō</foreign> University was acquired by
+                            Sekino Tadashi <foreign xml:lang="zh">関野貞</foreign> (1868–1935) during his second
+                            trip to China which lasted from September 1907 to January 1908 and led him to
+                            Tianjin <foreign xml:lang="zh">天津</foreign> and Qufu <foreign xml:lang="zh">曲阜</foreign>.<note>
+                                <ref type="biblio" target="Sekino1916">1</ref>; <ref type="biblio" target="TokyoTeikokuDaigaku1928">14</ref>; <ref type="biblio" target="Aoyagi_Nishino1994">99</ref>; <ref type="biblio" target="Xusubin2002">55 table 1, 61 map 1, 62 appendix 1 and 64–67</ref>;
+                                    <ref type="biblio" target="TanakaTan2005">361</ref>.
+                                <!--http://umdb.um.u-tokyo.ac.jp/DKankoub/Publish_db/1994collection1/tenji_bukkyo_18.html (accessed February 2, 2022).-->
+                            </note>
+                            <foreign xml:lang="ja"> Ōmura</foreign> Seigai <foreign xml:lang="zh">大村西崖</foreign> (1868–1927) published it in 1915 in his comprehensive study of
+                            Chinese sculpture, for which Sekino wrote one of the prefaces. <foreign xml:lang="ja">Ōmura</foreign> notes that the stele came from Qufu, but he does
+                            not name a monastery.<note>
+                                <ref type="biblio" target="Omura1915"> 1: 254 (text), 3: 228, pl.
+                                559</ref>.</note> In the same year, a photograph was included in the lavish
+                            multi-volume <hi rend="italic">Masterpieces Selected from the Fine Arts of the Far
+                                East</hi> (<hi rend="italic">
+                                <foreign xml:lang="ja">Tōyō bijutsu taikan</foreign>
+                            </hi>
+                            <foreign xml:lang="zh">東洋美術大觀</foreign>).<note>See above, <ptr type="infrafootnote" target="Kubota1915_en"/>.</note> Possibly, the stele
+                            was listed once before, in 1898, by the Chinese epigrapher Miao Quansun <foreign xml:lang="zh">繆荃孫</foreign> (1844–1919), yet as he gives no information on its
+                            whereabouts, it is unclear whether or not he was referring to the piece from
+                            Shengguo Monastery. Soon after the stele had come to Japan, two Chinese authors
+                            still mentioned it.<note>See Discussion.</note> In Japan, the stele became
+                            well-known. Osvald Sirén (1879–1966) saw it at <foreign xml:lang="ja">Tōkyō</foreign> University, probably early in 1918, when he spent some time
+                            in Japan.<note>
+                                <ref type="biblio" target="Toermae2013">37</ref>.</note> In 1926, he included
+                            a photograph in the second volume of his monumental survey of Chinese sculpture,
+                            repeated that the stele had come from Qufu in Shandong, and commented on the
+                            quality of the hard stone. In his publication, Sirén assumed that the piece had in
+                            the meantime been lost in the disastrous earthquake of 1923, which destroyed most
+                            of <foreign xml:lang="ja">Tōkyō</foreign> University.<note>
+                                <ref type="biblio" target="Siren1925-26">2: 15 and pl. 198</ref>.</note> The
+                            stele, however, had survived and was later published in Japan several times.
+                            Japanese scholars focused on the style of the sculpture rather than on its text,
+                            comparing it extensively to other pieces of the period. Yet they never commented
+                            on the aesthetic quality, which is modest in comparison to the stele which had
+                            been in Cleveland since 1914. Nor was the monastery from which the stele had come
+                            ever identified.<note>See below, Discussion.</note> The first scholar to claim
+                            that the stele came from Shengguo Monastery was Lai Fei <foreign xml:lang="zh">賴非</foreign> in 2006.<note>
+                                <ref type="biblio" target="LaiFei2006">10</ref>.
+                                This provenance is now generally accepted, see e.g. <ref type="biblio" target="ZhangZong2015">101</ref>.</note>
+                        </p>
+
+                    </div>
+                </div>
+
+
+                <div>
+                    <div rend="onecolumn">
+                        <head>The Monastery</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <p>The Shengguo Monastery in Qufu was prominent in the region. It was situated to the
+                            southeast of the cemetery of Confucius (Konglin <foreign xml:lang="zh">孔林</foreign>) within an ancient city, which in the Zhou and the Han dynasties
+                            was the capital of the Lu State <foreign xml:lang="zh">魯國</foreign>. The monastery
+                            is already seen on a map carved in stone around 1123/1124, which is the oldest
+                            plan of a city in China.<note>
+                                <ref type="biblio" target="LiLing2016"/>；<ref type="biblio" target="Chen_Sun_Liu2020"/>.</note> In October 1958, six small
+                            Buddhist gilded bronze figures were excavated at the monastery’s site. Two have a
+                            Northern Qi date of 572.<note>
+                                <ref type="biblio" target="Wang_Yang1959"/>.</note>
+                            Today, the area is within the <hi rend="italic">National Park with the
+                                Archaeological Remains of the Ancient City of the Lu State</hi> (<hi rend="italic">Lu guo gucheng guojia kaogu yizhi gong­yuan</hi>
+                            <foreign xml:lang="zh">魯國故城國家考古遺址公園</foreign>).</p>
+                        <figure rend="left" xml:id="SG_IMG_5570_5580.tif">
+                            <head>Stele from Shengguo Monastery in Qufu (socket hidden). Collection of the
+                                Faculty of Letters, Tōkyō University; photograph taken in 2011</head>
+                            <head xml:lang="zh">曲阜勝果寺碑，現藏日本東京大學文學部。2011年拍攝</head>
+                            <graphic url="SG_IMG_5570_5580.tif"/>
+                        </figure>
+
+                        <p>The term <hi rend="italic">shengguo</hi>
+                            <foreign xml:lang="zh">勝果</foreign>, “surpassing achievement,” in the monastery’s
+                            name denotes the attainment of Buddhahood. (There is also a monastery called
+                            Shengguo Si <foreign xml:lang="zh">勝果寺</foreign> in Hangzhou <foreign xml:lang="zh">杭州</foreign>). Yet a gazetteer of 1924 names it as the Monastery
+                            of Abundant Fruit Trees <foreign xml:lang="zh">盛果寺</foreign>.<note>
+                                <foreign xml:lang="zh">民國續修曲阜縣志</foreign>
+                                <ref type="biblio" target="Qufu_xianzhi_minguo"/>.</note> This secular name
+                            needed no special knowledge to be understood, but it was perhaps also chosen out
+                            of anti-Buddhist sentiment. A plaque erected in October 1989 by the People’s
+                            Committee of Shengguo Village <foreign xml:lang="zh">盛果村民委員會</foreign>, about 1.3
+                            km north of the ancient City of Lu, also uses this name (fig. <ptr target="SG_IMG_9636.JPG"/>). The plaque explains that at the time of the Tang
+                            Emperor Xuanzong <foreign xml:lang="zh">唐玄宗</foreign> (713–756), a monastery was
+                            built here with wood from fruit trees. This mundane claim seems incorrect. As the
+                            excavated figures with dates of 572 show, the monastery is much older, and the
+                            name Shengguo Si <foreign xml:lang="zh">勝果寺</foreign>, with its Buddhist meaning,
+                            was clearly more appropriate.<note>The excavation report of 1959 still uses the
+                                name <foreign xml:lang="zh">勝果寺</foreign>.</note>
+                        </p>
+                        <ab>
+                            <abbr>LL</abbr>
+                        </ab>
+
+                    </div>
+                </div>
+
+                <div>
+                    <div rend="onecolumn">
+                        <head>The Text</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <p>The inscription on the back of the stele is framed by a thin contour line, which
+                            follows the overall lotus petal shape (fig. <ptr target="SG_1_P1000088.JPG"/>).
+                            The field of script has a maximum height of 30 cm, and a maximum width of 23 cm.
+                            There are 276 characters in a grid of twelve columns. The two longest columns,
+                            numbers six and seven, each have 28 characters. The last and shortest column, with
+                            only ten characters, records the date: “Reverently made in the first month of the
+                            fourth year of the <hi rend="italic">tianping</hi> era of the Great [Eastern] Wei
+                            [537] (<hi rend="italic">Da Wei tianping sinian zhengyue jingzao</hi>
+                            <foreign xml:lang="zh">大巍天平四年正月敬造)</foreign>.”</p>
+                        <figure rend="left" xml:id="SG_P1000104_seitenbreit.jpg">
+                            <head>Rear side of the stele from Shengguo Monastery in Qufu. Collection of the
+                                Faculty of Letters, Tōkyō University; photograph taken in 2015</head>
+                            <head xml:lang="zh">曲阜勝果寺碑碑陰，現藏日本東京大學文學部。2015年拍攝</head>
+                            <graphic url="SG_P1000104_seitenbreit.jpg"/>
+                        </figure>
+                        <p>The calligraphy is a normal standard script (<hi rend="italic">kaishu</hi>
+                            <foreign xml:lang="zh">楷書</foreign>). It looks somewhat provincial compared to the
+                            elegant metropolitan calligraphy of the Cleveland stele, and in its slightly squat
+                            proportions—the squares of the grid measure 1.5 × 2 cm on average—the flavor of
+                            clerical script (<hi rend="italic">lishu</hi>
+                            <foreign xml:lang="zh">隸書</foreign>), which was by then old-fashioned, lingers
+                            on.</p>
+                        <p> </p>
+                        <p>The name of the dynasty, Wei <foreign xml:lang="zh">魏</foreign>, in the date, is
+                            written with the mountain radical <hi rend="italic">shan</hi>
+                            <foreign xml:lang="zh">山</foreign> on top of the character’s right-hand element:
+                                <hi rend="italic">wei</hi>
+                            <foreign xml:lang="zh">巍</foreign>. The same variant is also found on the stele in
+                            Cleveland (fig. <ptr target="SG_1_und_Cleveland_Ausschnitte.jpg"/>), and
+                            elsewhere, for example, on the Trübner Stele (533-543) in the Metropolitan Museum of
+                            Art, New York,<note>
+                                <ref type="biblio" target="Leidy2010"/>.</note> and, as a family name, in an
+                            inscription by the envoy Wei Long <foreign xml:lang="zh">巍龍</foreign>, from the
+                            Great Wei <foreign xml:lang="zh">大魏</foreign>, in Hunza Haldeikish on the
+                            Karakorum Highway.<note>The inscription reads:<foreign xml:lang="zh">大魏使者（？）巍龍今向迷密使去</foreign>. For more discussion, see <ref type="biblio" target="MaYong1989"/>; <ref type="biblio" target="Hoellmann1993">62</ref>.</note>
+                        </p>
+                        <figure rend="left" xml:id="SG_1_und_Cleveland_Ausschnitte.jpg">
+                            <head>The character <hi rend="italic">wei</hi> 巍 with the small mountain <hi rend="italic">shan</hi> 山 element in the upper right. Left: Stele in Tōkyō from the Shengguo Monastery; right: Stele in Cleveland from the Capital City
+                                Ye</head>
+                            <head xml:lang="zh">有“山”字頭的“巍”字。東京勝果寺碑（左）；克利夫蘭藝術博物館藏鄴城碑（右）</head>
+                            <graphic url="SG_1_und_Cleveland_Ausschnitte.jpg"/>
+                        </figure>
+                        <p>The carved text is a passage from the middle of the <hi rend="italic">Diamond
+                                Perfection of Wisdom Sutra</hi> (<hi rend="italic">
+                                <foreign xml:lang="sa">Vajra­cchedikā prajñā­pāramitā­sūtra</foreign>
+                            </hi>, <hi rend="italic">Jingang banre bo­luo­mi jing </hi>
+                            <foreign xml:lang="zh">金剛般若波羅蜜經</foreign>; hereafter: <hi rend="italic">Diamond
+                                Sutra</hi>). With this pivotal passage the colossal engraving in Sutra Stone
+                            Valley comes to an end (<ref type="biblio" target="Shandong_4"/>). The Buddha here
+                            explains to his interlocutor <foreign xml:lang="sa">Subhūti</foreign> the power of
+                            the sutra:</p>
+                        <quote>If there were those who could (up)hold and keep, recite from memory and chant,
+                            and expound it to others at length, the Tathagata will know them all, he will see
+                            them all, and each would achieve immeasurable, incomparable, boundless, and
+                            inconceivable merit. <foreign xml:lang="zh">若有人能受持讀誦，廣爲人説，如來悉知是人，悉見是人，皆得成就不可量、不可稱、無有邊、不可思議功徳。</foreign>
+                        </quote>
+                        <p>And wherever the sutra is present,</p>
+                        <quote>such sites shall indeed become stupas, which all should be venerated by ritual
+                            circumambulation and by scattering flowers and [burning] incense all over this
+                            site. ­. ­. <foreign xml:lang="sa">Subhūti</foreign>, to summarize, there is in this
+                            sutra inconceivable, immeasurable, and boundless merit <foreign xml:lang="zh">則爲是塔，皆應恭敬，作禮圍繞，以諸華香而散其處……須菩提，以要言之，是經有不可思議、不可稱量、無邊功徳。</foreign>
+                        </quote>
+                        <p>The text on the stele is thus an invitation to the ritual of circumambulation. This
+                            fundamental Buddhist ritual could be performed under the open sky in Sutra Stone
+                            Valley, as well as around the small, free-standing stele in a hall of Shengguo
+                            Monastery.</p>
+                        <ab>
+                            <abbr>TSL</abbr>
+                        </ab>
+                    </div>
+                </div>
+
+            </div>
+        </body>
+    </text>
+</TEI>

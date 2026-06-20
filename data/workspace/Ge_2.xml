@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Ge_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">葛山2 號：葛山 1 號題記</title>
+                <title xml:lang="en">Ge 2: Colophon to Ge 1</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Ge（摩崖原石）</repository>
+                        <idno type="inventory">Ge_2</idno>
+                        <idno type="EDEp">Ge_2</idno>
+                        <idno type="jinshi">sutra-000490</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Ge 2: Colophon to Ge 1</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="199"/>
+                                        <height quantity="164"/>
+                                    </dimensions>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="6" writtenLines="7" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法 、“雙鈎”刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="12" max="22"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0580" n="大像兩秊歳玄枵律俠鐘廿六日" when-custom="大象:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted">大像兩秊歳玄枵律俠鐘廿六日</origDate>
+                            <origPlace corresp="place-ge"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>葛山2號拓本。山東省石刻藝術博物館藏，2007年拍攝。刊於《山東北朝摩崖刻經全集》葛山：第49頁；《鄒縣摩崖刻經》葛山：第49頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">126</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 39</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14196a</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">251–252</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">73–86</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">305</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">126</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Ge_2.jpg">Rubbing of Ge 2</ref></bibl>
+                        <bibl><ref target="Ge_r_2_total_G7S98749.JPG">Mount Ge, rock carving Ge 2; photograph taken in 2005</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Ge_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><supplied reason="lost">發</supplied>心主□平郡□
+<lb n="2"/>□□□□<g>髙</g>□□
+<lb n="3"/><supplied reason="lost">發</supplied>心主□□□開
+<lb n="4"/>□□□□□□□
+<lb n="5"/>□□主□□□□
+<lb n="6"/><supplied reason="lost">發</supplied>心□□□木□
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Donor putting forth the bodhi mind, [...][...][...] gao [...][...][...][...] from [...]ping Commandery. Donor putting forth the bodhi mind, [...][...][...] kai [...][...][...][...][...][...][...]. Donor [...][...][...][...][...][...]. [Donor] putting forth the bodhi mind, [...][...][...] mu [...].</p>
+            </div>
+        </body>
+    </text>
+</TEI>

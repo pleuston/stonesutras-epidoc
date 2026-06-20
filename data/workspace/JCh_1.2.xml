@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JCh_1.2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">和上遺誡</title>
+                <title xml:lang="en">The Preceptor’s Admonitions to Posterity</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">JCh_1.2</idno>
+                        <idno type="EDEp">JCh_1.2</idno>
+                        <idno type="jinshi">sutra-000120</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>The Preceptor’s Admonitions to Posterity</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Ge_Zhang2022"/><citedRange unit="page">23–24</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Kamata1991"/><citedRange unit="page">27–28</citedRange></bibl>
+                        <bibl><ref target="#Ge_Zhang2022"/><citedRange unit="page">19–21; 23–24</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Taikun-Si_stele_linke-Seite_ohne-Aufsatz.jpg">The Preceptor’s Admonitions to Posterity on the west side of the Taikun Monastery stele; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="Taikun-Si_stele_linke-Seite_oben.jpg">Upper part of The Preceptor’s Admonitions to Posterity</ref></bibl>
+                        <bibl><ref target="Taikun-Si_stele_linke-Seite_mitte.jpg">Middle part of The Preceptor’s Admonitions to Posterity</ref></bibl>
+                        <bibl><ref target="Taikun-Si_stele_linke-Seite_unten.jpg">Lower part of The Preceptor’s Admonitions to Posterity</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JCh_1.2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《和上遺誡》 
+<lb n="1"/>和上遺<g>𧪖</g>
+<lb n="2"/>吾自大<g>唐</g>中<g rend="specialfont">𦥷</g>神<g>龍</g><g rend="specialfont">𥘉</g>載（705），創入<g>釋</g>門。二<g>年景</g>午，<g rend="specialfont">𥘉</g><g>受</g>具<g rend="specialfont">𢦶</g>。<g>逮</g>于<g>今兹</g>，六十三<g>臘</g>。<g>鑑</g><g>傳</g>律部，<g>凢</g>一甲子。叨<g>昇</g><g rend="specialfont">𢦶</g><g>壇</g><g>将</g>卅載，<g rend="specialfont">𠩄</g>恨■■■聖言遺<g>訓</g>，<g>德薄</g>詎<g rend="specialfont">𠢦</g>！<g>頺</g>詎<g>雖</g><g rend="specialfont">𣸪</g>，<g>微</g>有<g>商</g>略<g rend="specialfont">𠩄</g>製。道不<g>偶</g>時，<g>正以</g>古<g>昔</g>。 
+<lb n="3"/><g>謬</g>行淺識，<g>無能</g><g rend="specialfont">𠄘</g><g>稟</g>。古人<g>云</g>：百<g>年影</g>祖，千載心在。<g>亦望</g>千載<g>之後</g>，知吾心<g rend="specialfont">𠩄</g>在<g>焉</g>？<g>畿</g>甸<g>涇陽</g>，是吾<g>故</g>里。昔開<g>元</g>末載，有<g>缁</g>素門人<g>為</g>吾營<g>访塔院</g>，以<g>俟将来</g>。<g>擇淂</g>古長<g>平坂</g>，<g>在</g><g rend="specialfont">𥘿</g><g>望</g><g rend="specialfont">𢎯</g><g>宮</g>前，<g>創</g>未營<g>塔</g>，<g>權</g>
+<lb n="4"/><g>搆虛</g><g rend="specialfont">𠅘</g>。南<g>望</g>渭川，<g>北瞻荊</g>岳。<g>覩此</g>形<g>勝</g>，<g>非凢輙</g>居，自<g>非䢖窣</g>堵波，即可<g>龕弥勒像</g>，<g>且</g>浮<g>圖髙勝</g>，山<g>原</g>盖多■<g>慈氏</g>真容，<g>涇</g>川獨 開。<g>吾</g>又宿<g>契</g>，<g>祈願</g>上<g>生</g>。不揆力<g>微</g>，智小<g>謀</g>大。以天<g>寳</g>九載九月十九日<g>創</g>摽
+<lb n="5"/>靈相<g>屢</g>有<g>竒跡</g>，詎可<g>殚論</g>。<g>屢</g>以<g rend="specialfont">𢿙</g>載不<g>稔</g>，又<g>遇</g>乱離。營<g>造</g>功□，頻<g>遭刧</g>盜。及于大<g>暦</g>二<g>年</g>，素<g>石粗畢</g>。幸<g>蒙</g>■■■天<g>㤙</g>，<g rend="specialfont">𧶽</g>以<g>正</g>額。寺<g rend="specialfont">𢴃</g>下方，<g>塔</g>居上<g>院</g>。<g>兩</g><g rend="specialfont">𠩄</g><g>雖揔</g>寺管，上下<g>各有區分</g>。下方<g>院属常</g>住，上
+<lb n="6"/>院用通道俗，唯許供養，有□不通，<g>院</g>外<g>食</g>用。諸<g>寺</g>別<g>院</g>，其例寔多，元由置<g>院</g>，施<g>心、夲脩</g>、<g>年</g>代各別。■■■大<g>像</g>坡<g>下楤充寺院</g>。上方<g>兩院</g>及西<g>坡</g>下房，<g>並属塔院</g>。上<g>下兩</g>方，<g rend="specialfont">𠩄</g><g>營</g>田<g>地</g>，先有區<g>分</g>，<g>苻契</g>各 
+<lb n="7"/>別。下方田<g>地</g>，<g>通像</g>及<g>僧</g>。<g>供僧</g>及<g>像</g>，一<g>依</g><g rend="specialfont">𢦶</g><g>律</g>。上方田<g>地</g>，<g>院東</g>及<g>西</g>及以南<g>北相續</g>連。内<g>施充尸陁林</g>，更勿令<g rend="specialfont">𥝷</g><g>種</g>。<g>僧</g><g rend="specialfont">𡰱</g><g>起塔</g>，<g>正</g>信俗<g>從</g>，各<g>施</g>一<g>塋</g>，任自<g>脩造</g>。<g>餘外</g>田<g>地</g>，<g>除未</g>賣者，<g>並</g>入■■■大<g>像</g>。工匠、
+<lb n="8"/><g>粮食</g>，及<g>看塔</g>行者，在<g>亰軽</g>資，<g>縁</g>身衣<g>缽</g>，<g>凢经着</g>用，見<g>前僧分</g>。自<g>外財帛</g>，并其什<g>物</g>，<g>無</g>問<g>軽</g>重，<g>除</g>身見<g>受</g>用之<g>外</g>，一<g>物巳</g>上，<g>並施</g>入■■■大<g>像</g>。門人寺<g>衆</g>，<g>不淂</g><g>輙</g>有<g>餘</g>用。 任貨<g>取</g>直， <g>以供</g>装飾。<g>諸供養</g>具，
+<lb n="9"/>永<g>留㽵嚴</g>律<g>院</g>。 招<g>提兩</g><g rend="specialfont">𠩄</g>供<g>養</g>，不容貨賣現在。<g>院</g>内<g>经</g>、律、<g>論</g>，及<g>疏</g>抄，并自<g>著</g>述，同付法、<g>凖䒭</g><g rend="specialfont">𠬧</g><g>獲</g>。有<g>能傳法亊</g>業同人。令在<g>院</g>中<g>讀诵</g>，不容出<g>寺</g>及賣。不<g>依此條</g>，<g>護</g>主<g>獲罪</g>。<g rend="specialfont">𠔥</g><g>記傳</g>、俗<g>典</g><g rend="specialfont">𠩄</g>畜，<g>裨</g>助<g>釋</g>門， 
+<lb n="10"/>不合<g>㫁</g>同<g>軽</g>重。 <g>殁</g><g>後</g><g rend="specialfont">𦵏</g><g>亊</g>，<g>弔贈科斂</g>，<g>廣脩凶</g>儀，<g>徒銜</g>俗流，不益真路。有<g>損無福</g>，持<g>冝</g>禁止。仍<g>為永诫</g>，<g>遽</g><g>除</g>車<g>轝</g>、<g>紙</g>素、<g rend="specialfont">𢟷</g><g>花</g>，務<g>從</g>儉<g>约</g>。古<g>之髙</g>士，<g>猶</g>尚<g>墓</g>而不墳，<g>况出家</g>道流，<g>豈</g>合<g>馳聲</g>厚<g rend="specialfont">𦵏</g>？門人<g>起塔</g>教
+<lb n="11"/>有<g>誠</g>文<g>髙</g>卑<g>随</g>力。任<g>依</g>聖教<g>经</g>文不<g>许</g>露身棺□。<g>固</g><g>屍</g>而<g>巳</g>。唯在<g rend="specialfont">𢉖</g>素，勿擇<g rend="specialfont">𦵏</g>時。告<g>凶隂陽</g>，戒<g>经</g>切<g>㫁</g>。<g>忝為釋</g>子，<g>豈</g>迷<g>正耶</g>？違<g>吾此写</g>，<g>神</g>道<g rend="specialfont">𠩄</g><g>殛</g>。仍<g>請</g>大<g>德</g><g>綱</g><g>维</g>，署名永<g>纪</g>。 
+<lb n="12"/>大<g>暦</g>四<g>年</g>十二月<g>廿</g>[九]日比<g rend="specialfont">𡰱</g>智<g>舟</g>遺<g>记</g>。 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The Preceptor’s Admonitions for Posterity In the first year of the shenlong era [705], [upon] the revival of the Great Tang, I first became a disciple of Śākya[muni]. In the second year [of the shenlong era; 706], a jingwu year,The cyclical characters of the second year of the shenlong era are bingwu 丙午. 19, explain the usage of jingwu 景午 here as an attempt to avoid the taboo character bing 昞, the personal name of Li Bing 李昞, the father of Emperor Gaozu 高祖 (566–635). I first received the full set of precepts. In the time that has since elapsed, I have attained an ‘ordination age’ of sixty-three years. I scrutinized the transmitted vinaya section [of the Buddhist canon] for a full cycle of sixty years. [Although] it is approaching thirty years since I ascended the ordination platform 19–20 think that Zhizhou became preceptor in around 739, and he exerted his duties as preceptor for 30 years, until his death in 770. [to serve as a preceptor]—undeserving though I am—to my regret, [despite] the admonitions bequeathed us in the sacred word, my virtue is meagre, and has not be rectified. Although the fragmented guidelines have been restored, only by intense evaluation could they be established. When [guidelines of] the Way do not match the times, they need to be rectified according to [the usage of] ancient times. With [only] shallow cognizance of profound practice there will be none who can transmit the tradition of instruction. The ancients said: “The century [alloted to us, viz. a lifespan, the physical body] might pass like a fleeting shadow, [but] even after a thousand years, the mind remains. Indeed! Looking ahead a thousand years, who knows if my mind will remain?”The same quotation is found in the preface to the Record of [Persons and Events] to be Used as Mirrors by the Disciples of Śākya (Shimen zijing lu 釋門自鏡録), written probably between 698 and 704, at T#2083, 51: 802c22–23: “古人云：百年影徂，千載心在。實望千載之後，知余心之所在焉。” On the identification of the alleged author of this preface, Huaixin 懷信, with Huixiang 慧祥 (active around 706), see 21. The royal domain of Jingyang was my native town. Formerly, at the end of the kaiyuan era (713–741), my disciples, ordained and unordained, were concerned with constructing [there] my tomb pagoda, in anticipation of my future [demise]. They chose the ancient Changping Hill, in front of Wangyi Palace of the Qin dynasty (221–206 BCE), where no pagoda had yet been erected, and where they provisionally built an empty precinct. To the south, [the site] looks out over the River Wei, and to the north, the view rises to Mount Jing. 20, identify this place as a spot located on the southern bank of the River Jing, north of Yujiabao Village (Yujiabao Cun 余家堡村) , Gaozhuang Community (Gaozhuang Zhen 高莊鎮) , in Jingyang County (Jingyang Xian 涇陽縣) of Xianyang Municipality (Xianyang Shi 咸陽市). I saw that this magnificent site was one where [only] supramundane beings could dwell, [so that] if [one] were not to erect a stupa, then [one] could sculpt a Maitreya image in a niche, and thus, the eminent excellence of the stupa would dominate mountains and plains, and the true likeness of the Benevolent One [Maitreya] would be extended unchallenged across the Jing River. Moreover, a long time ago, I made a promise to vow to be reborn above [in Maitreya’s Tuṣita Heaven]. Disregarding of my feeble powers, I planned great things, despite my meagre wisdom. On the nineteenth day of the ninth month of the ninth year of the tianbao era [October 23, 750], when the numinous marks [of the Buddha] were first shown, wondrous signs occurred one after the other, such that they could scarcely be described in full, and they occurred repeatedly for several years without abating. Moreover, [the work] also met with [political] disporder,The political disorder referred to is the An Lushan Rebellion (755–763). and [thus] the construction work . . . and frequently encountered banditry. It took until the second year of the dali era [767] to roughly finish the plain stone. [Afterwards,] my humble self was fortunate to [receive the] heavenly grace [of Emperor Daizong] who bestowed the formal plaque [with the name of the newly established monastery].As the stele inscription for Vinaya Master De on the front side of the stele reports, Emperor Daizong (r. 762–779) bestowed the name “Jing River Buddha Monastery” (Jingchuan Fo Si 涇川佛寺) upon the place. The bestowal of the monastery’s name plaque included financial support. The [actual] monastery occupies the lower quarter [of the entire monastic precinct], and the pagoda stands in the upper cloister. Although both sites are under a general monastic management, the upper and lower [courts] are demarcated from one another. The courts of the lower quarter are permanent living quarters [for the clerics]. The upper courts are shared by clerics and lay persons, only . . . offerings . . . are not shared. Outside the cloister, [. . . ] are used as food. For the other courts of the monastery, they are indeed of manifold types, due to the fact that in the founding of each court, the intent of the donor, the foundational practice, and the era differed respectively. [The area] below Great Statue Slope generally belongs to the monastery. The two courts of the upper quarter and the houses below the western slope belong to the pagoda cloister. The farmlands operated by the upper and lower quarter were demarcated from one another from the outset, and the land deeds are different for each. The farmlands of the lower quarter are shared by the statue and the saṃgha . They are offered to the saṃgha and the statue, who both base themselves on the monastic rules of discipline. The farmlands of the upper quarter, [situated] to the east and to the west of the cloister, are connected from south to north. The inner area is given to a śmaśāna [cemetery], where no agriculture is allowed. Each of the monks and the nuns who [wish to] erect tomb pagodas—and laypersons of correct faith who follow suit—should be given one tomb, which they construct on their own responsibility. Any other remaining farmland, except for land yet unsold, is to be absorbed into [the land belonging to] the Great Statue. As for craftsmen, food, and the watchmen who patrol the pagoda (?), moveable property held in the storehouse, and personal effects [such as] robes and bowls, everything that they have worn or used—[these] are distributed by the former monk. Any additional silk fabrics [used as money] and the other objects, regardless of their value, excepting items for personal usage, in excess of one object [for each type], is to be absorbed into [the property of] the Great Statue. The community and the members of the saṃgha should not lay down rulings for other usages [of property in bequest]. A price should be taken commensurate with the goods, and offered to provide for the ornamentation [of the monastery]. 諸供養具，永留莊嚴律院。All ritual utensils are to stay forever as the equipment of the vinaya cloister. Offerings given to the two cāturdiśa s [i.e., the lower and upper monastic precincts] may not be sold to make profit into the secular world(?). The sutras, vinaya texts, śāstra s (Abidharma), along with commentaries, and excerpts/digests (?) left behind within the cloister, including [those texts that were] composed by [the deceased] him-/herself, and likewise, [chronicles of lineages of] transmission of the Dharma are to be appropriated according to type [of text? of the recipients?]. If there are people able to transmit the Dharma, or whose work is of the same type, they should be allowed to read and recite [the texts] within the cloisters, but are not permitted to take them out of the monastery and sell them. If these rules are not obeyed, the person holding [such properties] is guilty of an infraction. In addition, it is not appropriate to adjudge contents of historical records, chronicles, and secular classics which are beneficial to the Śākya lineage [viz., Buddhism] as equivalent in gravity [of the offense]. Immodest funeral rites . . . and gifts of condolence, and the practice of a wide range of vicious ritualism, following the crass trends of the marketplace, does nothing to benefit the true path. 有損無福，持宜禁止。 It is harmful, has no merit, and for that reason, it is appropriate to prohibit. Therefore, it shall be forever proscribed and accordingly, [we] should dispense with [funerary] wagons, [offerings made of] paper and silk, banners, and flowers; [funerals must] strive to adhere to frugality and restraint. Even the exalted scholars of ancient requested [merely] a [humble] tomb, and not a burial mound; how could it be appropriate for those who have gone forth from the household state, followers of the Way, to chase after the fame of a lavish funeral? For the erection of [tomb] pagodas for [Buddhist] disciples, there are texts giving stipulations in the [holy] teachings: [it should be] done according to capacity for those of high and low rank alike, in accordance with the scriptural texts of the sacred teachings. The corpse may not be exposed naked: Just put the corpse . . . a coffin, that is all. Hold on to the unrefined and simple, do not select a [proper] time for the burial [by soothsaying]! The scripture on the monastic precepts ruled out [soothsaying by determining] the auspicious and the unauspicious through [the workings of] yin and yang. We have humbly enjoyed the privilege of being “sons of the Śākya” [viz., disciples of the Buddha]—how could we lose sight of what is right? Those who act against what I have written here will be punished by the world of spirits. Consequently, I ask the bhadantas and senior monks [of this monastery] to sign their names [beneath my admonitions] to record them forever. Recorded for posterity by bhikṣu Zhizhou on the twenty-[. . .] day of the twelfth month of the fourth year of the dali era [January 22–30, 770].</p>
+            </div>
+        </body>
+    </text>
+</TEI>

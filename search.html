@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search · Stone Sutras</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js"></script>
+  <style>
+    .search-input { width: 100%; box-sizing: border-box; font-size: 1.1rem; padding: .6rem .8rem; }
+    .card .badge { margin-right: .35rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="spinner"></div>
+  </main>
+  <script>
+  SS.ready(async () => {
+    const { el, T, onLang, param, debounce, fetchJSON, loadPlaces } = SS;
+    const main = document.querySelector('main.wrap');
+
+    let meta, ft, places, metaById;
+    try {
+      [meta, ft, places] = await Promise.all([
+        fetchJSON('./data/search/meta.json'),
+        fetchJSON('./data/search/fulltext.json'),
+        loadPlaces()
+      ]);
+    } catch (e) {
+      main.innerHTML = '';
+      main.appendChild(el('p', { class: 'notice', text: T('Could not load search data.', '無法載入檢索資料。') }));
+      return;
+    }
+
+    metaById = new Map();
+    for (const m of meta) metaById.set(m.id, m);
+
+    const CAP = 300;
+    let query = (param('q') || '').trim();
+
+    // ---- search logic ----
+    function metadataMatches(q) {
+      const ql = q.toLowerCase();
+      const out = [];
+      for (const m of meta) {
+        const hay = ((m.id || '') + ' ' + (m.zh || '') + ' ' + (m.en || '')).toLowerCase();
+        if (hay.indexOf(ql) !== -1) out.push(m.id);
+      }
+      return out;
+    }
+
+    function textMatches(q) {
+      if (q.length < 2) return [];
+      const grams = [];
+      for (let i = 0; i <= q.length - 2; i++) grams.push(q.slice(i, i + 2));
+      let acc = null;
+      for (const g of grams) {
+        const idxs = ft.grams[g];
+        if (!idxs) return []; // any missing 2-gram -> no text matches
+        if (acc === null) {
+          acc = new Set(idxs);
+        } else {
+          const s = new Set(idxs);
+          const next = new Set();
+          for (const v of acc) if (s.has(v)) next.add(v);
+          acc = next;
+        }
+        if (acc.size === 0) return [];
+      }
+      const ids = [];
+      if (acc) for (const i of acc) { const id = ft.docs[i]; if (id) ids.push(id); }
+      return ids;
+    }
+
+    // ---- DOM ----
+    const input = el('input', {
+      type: 'search',
+      class: 'search-input cjk',
+      value: query,
+      placeholder: T('Search carved text or metadata…', '檢索碑文或著録信息…'),
+      'aria-label': T('Search', '檢索')
+    });
+    const toolbar = el('div', { class: 'toolbar' }, input);
+    const results = el('div', { class: 'card-grid' });
+    const countLine = el('div', { class: 'result-count' });
+
+    function syncURL() {
+      const u = new URL(location.href);
+      if (query) u.searchParams.set('q', query); else u.searchParams.delete('q');
+      history.replaceState(null, '', u);
+    }
+
+    function renderResults() {
+      results.innerHTML = '';
+      countLine.textContent = '';
+
+      if (!query) {
+        results.appendChild(el('p', { class: 'notice', text:
+          T('Search the carved Chinese text or inscription metadata — e.g. 般若 or Mañjuśrī.',
+            '檢索碑刻文字或著録信息，例如 般若 或 文殊。') }));
+        results.appendChild(el('p', { class: 'small muted', text:
+          T('Full-text search covers the carved Chinese text (a 2-gram index); Latin terms match the inscription metadata (title, id).',
+            '全文檢索涵蓋碑刻漢字（採用二字索引）；拉丁字詞則匹配著録信息（標題、編號）。') }));
+        return;
+      }
+
+      const textIds = textMatches(query);
+      const titleIds = metadataMatches(query);
+
+      const reasons = new Map(); // id -> Set
+      const add = (id, why) => {
+        if (!metaById.has(id)) return;
+        if (!reasons.has(id)) reasons.set(id, new Set());
+        reasons.get(id).add(why);
+      };
+      for (const id of textIds) add(id, 'text');
+      for (const id of titleIds) add(id, 'title');
+
+      const all = Array.from(reasons.keys());
+      const total = all.length;
+      let byText = 0, byMeta = 0;
+      for (const s of reasons.values()) { if (s.has('text')) byText++; if (s.has('title')) byMeta++; }
+
+      if (total === 0) {
+        countLine.textContent = T('No results.', '無結果。');
+        results.appendChild(el('p', { class: 'notice', text:
+          T('Nothing matched. Try a Chinese phrase from the carved text, or a Latin word from a title.',
+            '未匹配。請嘗試碑文中的中文詞語，或標題中的拉丁字詞。') }));
+        return;
+      }
+
+      const shown = all.slice(0, CAP);
+      const head = (total > CAP)
+        ? T('Showing ' + shown.length + ' of ' + total + ' results', '顯示 ' + shown.length + ' / ' + total + ' 條結果')
+        : T(total + ' result' + (total === 1 ? '' : 's'), total + ' 條結果');
+      const breakdown = T('(' + byText + ' by carved text · ' + byMeta + ' by metadata)',
+                          '（碑文 ' + byText + ' · 著録信息 ' + byMeta + '）');
+      countLine.textContent = head + '  ' + breakdown;
+
+      for (const id of shown) {
+        const m = metaById.get(id);
+        const why = reasons.get(id);
+        const tags = [];
+        if (why.has('text')) tags.push(el('span', { class: 'tag', text: T('carved text', '碑文') }));
+        if (why.has('title')) tags.push(el('span', { class: 'tag', text: T('metadata', '著録信息') }));
+
+        results.appendChild(el('a', { class: 'card', href: 'inscription.html?id=' + encodeURIComponent(id) }, [
+          el('div', { class: 'cjk', text: m.zh || '' }),
+          m.en ? el('div', { class: 'muted small', text: m.en }) : null,
+          el('div', { class: 'pill-row' }, [
+            el('span', { class: 'badge maroon', text: id }),
+            el('span', { class: 'badge', text: SS.siteLabel(m.site, places) }),
+            tags
+          ])
+        ]));
+      }
+    }
+
+    function render() {
+      main.innerHTML = '';
+      main.appendChild(el('h1', { text: T('Search', '檢索') }));
+      main.appendChild(toolbar);
+      main.appendChild(countLine);
+      main.appendChild(results);
+      input.value = query;
+      input.placeholder = T('Search carved text or metadata…', '檢索碑文或著録信息…');
+      renderResults();
+    }
+
+    const onInput = debounce(() => {
+      query = input.value.trim();
+      syncURL();
+      renderResults();
+    }, 200);
+    input.oninput = onInput;
+
+    onLang(render);
+  });
+  </script>
+</body>
+</html>

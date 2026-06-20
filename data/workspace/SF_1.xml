@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="SF_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">石佛寺碑1號：《大方廣華嚴十惡品經》節文</title>
+                <title xml:lang="en">SF 1: Passage from the Sutra of the Chapter on the Ten Evils from the Great Extensive Flower Garland</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>SF（摩崖原石）</repository>
+                        <idno type="inventory">SF_1</idno>
+                        <idno type="EDEp">SF_1</idno>
+                        <idno type="jinshi">sutra-000259</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>SF 1: Passage from the Sutra of the Chapter on the Ten Evils from the Great Extensive Flower Garland</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="81"/>
+                                        <height quantity="229"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="8" writtenLines="26" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="3" max="9"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-shifomonasterystele"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>拓本A：石佛寺1號拓本。拓於碑斷裂後。刊於賴非《北朝摩崖刻經》第41－42頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">261–262</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">163</citedRange></bibl>
+                        <bibl><ref target="#LiuShufen2008a"/><citedRange unit="page">154–155</citedRange></bibl>
+                        <bibl><ref target="#Sakagami2013"/><citedRange unit="page">564</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 71</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="SF_1_photo_catalog.jpg">Front side of the stele from Shifo Monastery; Juye County Museum; photograph taken in 2007</ref></bibl>
+                        <bibl><ref target="SF_1_rubbing_catalog.jpg">Rubbing A of SF 1; Shandong Stone Carving Art Museum in Jinan; photograph taken in 2007</ref></bibl>
+                        <bibl><ref target="SF_1_rubbing_A_detail.jpg">Characters below columns 2 and 3; rubbing A of SF 1; Shandong Stone Carving Art Museum in Jinan; photograph taken in 2007</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:SF_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><persName>迦葉菩薩</persName>長<g rend="variant">跪</g><g rend="variant">合</g>掌，<g rend="variant">曲</g><g rend="variant">躬</g><g rend="variant">恭</g><g rend="variant">敬</g>，而<g rend="variant">白</g><persName>佛</persName>言：“<persName>世尊</persName>，<g rend="variant">維</g><g rend="variant">願</g><persName>如來</persName>爲我<g rend="variant">解</g>
+<lb n="2"/><g rend="variant">說</g>，破<g rend="variant">齋</g>者<g rend="variant">墮</g>何<g rend="variant">處</g><g rend="variant">地</g><g rend="variant">獄</g>？”<persName>佛</persName>告<persName>迦葉</persName>：“破<g rend="variant">齋</g>者，<g rend="variant">墮</g><g rend="variant">餓</g><g rend="variant">鬼</g><g rend="variant">地</g><g rend="variant">獄</g>。<g rend="variant">其</g>中<g rend="variant">餓</g><g rend="variant">鬼</g>
+<lb n="3"/><g rend="variant">身</g>長<g rend="variant">五</g><g rend="variant">百</g><g rend="variant">逰</g><g rend="variant">旬</g>，<g rend="variant">其</g><g rend="variant">咽</g>如<g rend="variant">針</g>，<g rend="variant">其</g>頭<g rend="variant">如</g>太山，<g rend="variant">手</g>如<g rend="variant">龍</g><g>抓</g>。 <g rend="variant">朝</g>食三千，暮食
+<lb n="4"/>八<g rend="variant">百</g>，<g rend="variant">壹</g><g rend="variant">呼</g>三<g>万</g><g rend="variant">驉</g>。破<g rend="variant">齋</g>者，入<g>此</g><g rend="variant">地</g><g rend="variant">獄</g>。 <g rend="standard">復</g><g rend="variant">離</g><g>此</g><g rend="variant">獄</g>，<g rend="variant">遶</g><g rend="variant">其</g>太山，<g rend="variant">猶</g>如須
+<lb n="5"/><g>弥</g>。 <g rend="variant">擔</g>火<g rend="variant">燒</g><g rend="variant">之</g>，<g rend="variant">猶</g>如非色<g rend="variant">驉</g>。破<g rend="variant">齋</g><g rend="variant">之</g>人，<g rend="variant">擔</g><g rend="variant">背</g><g rend="standard">倚</g><g rend="variant">之</g>。<g rend="variant">肝</g><g>宍</g><g rend="variant">燋</g><g rend="variant">爛</g>，<g rend="variant">受</g><g rend="variant">其</g>大
+<lb n="6"/>苦。 <g rend="standard">復</g><g rend="variant">離</g><g>此</g>苦，轉<g>刑</g>更<g rend="variant">受</g>。<g rend="variant">善</g><g rend="variant">男</g>子！若食<g rend="variant">齋</g><g rend="variant">訖</g>，<g rend="variant">就</g><g rend="variant">僕</g>據《藏外佛教文獻》ZW#13， 第1輯: 第367頁，註2，敦煌寫本北76至79號以及斯 5612背面作“或裹服”三字， 斯 S 1320 以及斯 S 6790作“或裹”二字。 <g rend="variant">齋</g>食者，<g rend="variant">與</g>父<g rend="variant">母</g>、<g rend="variant">兄</g>
+<lb n="7"/><g>苐</g>、君臣、<g rend="variant">師</g>長、<g rend="variant">朋</g>友、 知識，未<g rend="variant">來</g>世中，<g rend="variant">墮</g><g rend="variant">鐵</g><g rend="variant">輪</g><g rend="variant">地</g><g rend="variant">獄</g>，左<g rend="variant">掖</g>右脅， <g rend="variant">融</g><g rend="variant">銅</g><g rend="variant">灌</g>
+<lb n="8"/><g rend="variant">口</g>。若<g rend="variant">受</g><g rend="variant">齋</g>食，亦<g rend="variant">復</g><g rend="variant">如</g><g rend="variant">是</g>。”<persName>迦葉菩薩</persName><g rend="variant">白</g><persName>佛</persName>言：“<persName>世尊</persName>，如<g>此</g><g rend="variant">衆</g>事<g rend="variant">皆</g>當有苦。”
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="R1">長跪 合掌，曲 躬 恭 敬，而</lem><rdg wit="T_2875_1"/></app>
+<app><lem wit="R1">其</lem><rdg wit="T_2875_2"/></app>
+<app><lem wit="R1">驉</lem><rdg wit="T_2875_xu_1">驅</rdg></app>
+<app><lem wit="R1">者</lem><rdg wit="T_2875_zhiren_1">之人</rdg></app>
+<app><lem wit="R1"/><rdg wit="T_2875_shouqidaku">受其大苦</rdg></app>
+<app><lem wit="R1"/><rdg wit="T_2875_di">地</rdg></app>
+<app><lem wit="R1">猶如須 弥 。 擔火燒 之</lem><rdg wit="T_2875_youruxumi"/></app>
+<app><lem wit="R1">驉</lem><rdg wit="T_2875_xu_2">驅</rdg></app>
+<app><lem wit="R1">擔</lem><rdg wit="T_2875_jiang">將</rdg></app>
+<app><lem wit="R1"/><rdg wit="T_2875_zhe">者</rdg></app>
+<app><lem wit="R1">左掖 右脅</lem><rdg wit="T_2875_ru">左腋入右脇出</rdg></app>
+<app><lem wit="R1"/><rdg wit="T_2875_zhe_2">者</rdg></app>
+<app><lem wit="R1">迦葉菩薩 白 佛言：“ 世尊 ，如此 衆事皆當有苦。</lem><rdg wit="T_2875_end"/></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>Bodhisattva Kāśyapa knelt upright, put his palms together, bowed in respect, and addressed the Buddha, saying, “World-Honored One, it is my sole wish that the Thus Come One would explain for me: Into which hell will those who break the fast fall?” The Buddha told Kāśyapa, “Those who break the fast will fall into the hell of hungry ghosts. There the bodies of the hungry ghosts are five hundred yojanas [miles] tall. Their throats are like needles, their heads are like Mt. Tai, and their hands are like dragon claws. In the morning they eat three thousand, in the evening they eat eight hundred, and in one breath they exhale thirty thousand expulsions. Those who break the fast are driven into this hell. Further, as [the fast breakers] leave this hell, they circle around Mt. Tai which is like Sumeru. They are made to bear a fire and torch the mountain, like a reddish colored hinnie. Those men who break the fast, bearing [the mountain] on their shoulders and backs press up against it. Their liver and flesh are scorched, and they experience this great suffering. Further, once they leave this suffering, they switch their physical formMeaning that they are reborn again. and experience more of it. Those men of good families who, having finished eating the fasting meal, approach the servantsThe reading “approach the servants” (jiu pu 就僕) cannot be found in any other extant example of the text. The Dunhuang manuscripts, Bei 北 76–79 and S 5612v, read “if someone packs and wraps [the fasting food]” (huo guofu 或裹服), while S 1320 and S 6790 read “if someone packs [the fasting food]” (huo guo 或裹). ZW#13, 1: 367, note 2. for fasting food and give it to their parents, brothers, lords, teachers, friends, or spiritual mentors,The word zhishi 知識 refers to a mentor or role model on the Buddhist path. This word was often used to translate the Sanskrit kalyāṇamitra, “good [spiritual] friend.” in a future life they will fall into the hell of the iron disc, which [passes through] their left side [and out] their right side, and molten copper will be poured into their mouths. For those who receive the fasting food it will also be like this.”The following sentence is not in the sutra text. Bodhisattva Kāśyapa addressed the Buddha, saying, “World-Honored One, all those [doing] any of these things shall experience suffering.”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

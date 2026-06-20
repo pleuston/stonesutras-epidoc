@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Yi_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">嶧山2 號：嶧山1 號題記及其紀年與“般若”殘刻</title>
+                <title xml:lang="en">Yi 2: Colophon to Yi 1 with a Date and a Two Character Fragment</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Yi（摩崖原石）</repository>
+                        <idno type="inventory">Yi_2</idno>
+                        <idno type="EDEp">Yi_2</idno>
+                        <idno type="jinshi">sutra-000416</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Yi 2: Colophon to Yi 1 with a Date and a Two Character Fragment</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="224"/>
+                                        <height quantity="148"/>
+                                    </dimensions>
+                                </support>
+                                <condition>漫漶嚴重 / severely weathered</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="12" writtenLines="5" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="5" max="23"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0564" when-custom="保定:4" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-yi"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of Yi 2. Shandong Stone Carving Art Museum in Jinan; made and photographed in 2005.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#HuXinli2003"/><citedRange unit="page">166</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">101 and 122</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">33</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">76</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#HuXinli2003"/><citedRange unit="page">166–176</citedRange></bibl>
+                        <bibl><ref target="#LiuTao2003a"/><citedRange unit="page">238–241</citedRange></bibl>
+                        <bibl><ref target="#XuHongguo2003"/><citedRange unit="page">245</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">101, 111–112</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">75–76</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Yi_WHF_2.jpg">Rubbing A of Yi 2</ref></bibl>
+                        <bibl><ref target="Yi_2.3_B.tif">Parts of Yi 2; left: from rubbing C; center and right: from rubbing B</ref></bibl>
+                        <bibl><ref target="Yi_2.1_B.jpg">Rubbing D with part of Yi 2</ref></bibl>
+                        <bibl><ref target="Yi_2.1_C.tif">Rubbing E with part of Yi 2</ref></bibl>
+                        <bibl><ref target="Yi_w_LL_G7S95010.jpg">Mount Yi, rock carving Yi 2 with rubbings on stone; photograph taken in 2005</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Yi_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><g rend="variant">般</g>若
+<lb n="2"/>河清三<g rend="variant">年</g>
+<lb n="3"/>東莞<persName>何能</persName>、
+<lb n="4"/>東平<unclear>呂九斐、</unclear><unclear>□□斐</unclear><unclear>僧安</unclear>It is not certain whether this 僧安 is Sengan daoyi,though this monk is given the same ID as the Sengan daoyi, should be notedin the translation.
+<lb n="5"/>陳<g rend="standard">留</g><unclear>□仇□、</unclear><unclear>福仉</unclear>
+<lb n="6"/>河間<persName>劉廣</persName>、
+<lb n="7"/><persName>廣</persName>弟<unclear>义、</unclear><unclear>子</unclear>
+<lb n="8"/><persName>趙根</persName>、
+<lb n="9"/><persName>孟留苟茴兒</persName>、
+<lb n="10"/><unclear>沙門僧万、</unclear><unclear>鶯巧</unclear>
+<lb n="11"/><persName>王屈鳳屈鳳</persName>
+<lb n="12"/><persName>□石</persName>。□石 may mean carved the stone, should be noted in thetranslation.
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Prajñā</p>
+                <p>Third year of the heqing era [564]</p>
+                <p>He Neng from Dongguan, Lü Jiufei from Dongping, […] Chou […] from Chenliu , Liu Guang from Hejian, Guang’s younger brother Yi, Zhao Gen, Meng Liu’er, śramaṇa Sengwan, Wang Feng [carved?] the stone.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

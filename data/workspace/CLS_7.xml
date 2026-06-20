@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="CLS_7">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">光化寺刻石王世貴題名</title>
+                <title xml:lang="en">Colophon by Wang Shigui on the Boulder near Guanghua Monastery</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>CLS（摩崖原石）</repository>
+                        <idno type="inventory">CLS_7</idno>
+                        <idno type="EDEp">CLS_7</idno>
+                        <idno type="jinshi">sutra-000007</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Colophon by Wang Shigui on the Boulder near Guanghua Monastery</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="11"/>
+                                        <height quantity="27"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="3" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法和“凵”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="6" max="14"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0570" n="武平元年" when-custom="天統:6" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">武平元年</origDate>
+                            <origPlace corresp="place-culaishan"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of CLS 5, CLS 6, CLS 7 and CLS 8 on one sheet of paper. Shandong Stone Carving Art Museum in Jinan; photograph taken in 2007.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14478</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4342</citedRange></bibl>
+                        <bibl><ref target="#Adachi1972"/><citedRange unit="page">65</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">38</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">275</citedRange></bibl>
+                        <bibl><ref target="#Taishanshikedaguan"/><citedRange unit="page">1: no. 3: 53</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">40</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 45</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14478</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4342</citedRange></bibl>
+                        <bibl><ref target="#Fushimi1971"/><citedRange unit="page">2</citedRange></bibl>
+                        <bibl><ref target="#Adachi1972"/><citedRange unit="page">65</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">37–39</citedRange></bibl>
+                        <bibl><ref target="#Taishanshikedaguan"/><citedRange unit="page">1: no. 3: 53</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">40</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 45</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="CLS_7.jpg">Part of rubbing A with CLS 7</ref></bibl>
+                        <bibl><ref target="CLS_7_r_DSC2035.jpg">Mount Culai, rock carving CLS 7; photograph taken in 2007</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:CLS_7"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<persName>王 世貴</persName>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Wang Shigui</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,726 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+    
+    <seriesStmt>
+        <!-- Titel und Kürzel des Bandes in @n -->
+        <title n="sichuan_volume2" xml:lang="en">Sichuan Volume 2</title>
+        <title n="sichuan_volume2" xml:lang="zh">四川省第二卷</title>
+        <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+        <biblScope unit="chapter" n="7"/>
+    </seriesStmt> <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>2012-12-5</date>
+                <respStmt>
+                    <name>CW </name>
+                </respStmt>
+                <item>file created</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Mayer_Vajracchedika">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">《金剛般若波羅蜜經》</head>
+                <head type="author">馬  毅</head>
+                <p>東亞佛教最重要的經典之一《金剛般若波羅蜜經》（<hi rend="italic">
+                        <foreign xml:lang="sa">Vajracchedikā-prajñāpāramitā-sūtra</foreign>
+                    </hi>），簡稱《金剛經》，不論在佛教修行，還是哲學見解方面，都扮演著舉足輕重的角色。<note>有關《金剛經》最全面的資料，見如實佛學硏究室<ref type="biblio" target="Vajracchedika1995_1996"/>。</note>該經與《法華經》（<hi rend="italic">
+                        <foreign xml:lang="sa">Saddharma-puṇḍarīka</foreign>
+                    </hi>）和《心經》（<hi rend="italic">
+                        <foreign xml:lang="sa">Hṛdaya-sūtra</foreign>
+                    </hi>）並列，是中國最受關注的三部佛經。</p>
+                <div>
+                    <head>《金剛經》的譯本</head>
+                    <p>《金剛經》是一部“般若波羅蜜”（<foreign xml:lang="sa">Prajñā­pāramitā</foreign>）經典。“般若波羅蜜”經籍是最古老的大乘佛典。同時，該經與數部有關“禪”和“如來藏”的佛典共同構成傳入中國的三種體現佛法特性的主要元素。
+                        然而，直到玄奘（約 602－664）譯出六百卷《大般若波羅蜜多經》<note>《大般若波羅蜜多經》T#220，5，6，7。</note>，這一部卷帙浩繁的般若經典才廣為人知，
+                        其中《金剛經》為第五百七十七卷。<note>《大般若波羅蜜多經》T#220, 7: 980a2－985c25。</note>
+                        不過，玄奘譯本並不是最通行的，著名的鳩摩羅什（<foreign xml:lang="sa">Kumārajīva</foreign>，344－413）譯本<note>《金剛般若波羅蜜經》T#235, 8: 748c16－752c7。</note>流傳最廣。在玄奘之前，鳩摩羅什是般若思想在中國最重要的傳播者。
+                        <note>他還翻譯了包羅萬象般的《大智度論》一百卷，此論傳為龍樹菩薩（約150－250）所撰。T#1509, 25: 57c5－776b24。</note>
+                        除這兩個譯本之外，還有菩提流支（<foreign xml:lang="sa">Bodhiruci</foreign>，活動於508－535，譯於535年）、<note>《金剛般若波羅蜜經》T#236a, 8: 752c9－757a13；《金剛般若波羅蜜經》T#236b, 8: 757a22－761c29。</note>真諦（<foreign xml:lang="sa">Paramārtha</foreign>，499－569，譯於562年）、<note>《金剛般若波羅蜜經》T#237, 8: 762a2－766b28。</note>達摩笈多（<foreign xml:lang="sa">Dharmagupta</foreign>，?－619，譯於619年之前）<note>《金剛能斷般若波羅蜜經》T#238, 8: 766c13－771c18。</note>和義淨（635－713，譯於703年）<note>《佛說能斷金剛般若波羅蜜多經》T#239, 8: 771c20－775b27。</note>諸家譯本。
+                        其中，鳩摩羅什譯本一向公認為最易讀的版本，而玄奘譯本在語言上更為精準。現存的石刻本《金剛經》大都採用鳩摩羅什譯本。</p>
+                </div>
+                <div>
+                    <head>《金剛經》的生活地位</head>
+                    <p>《金剛經》向來深奧難解，在說明其哲學地位之前，當有必要提綱挈領地描述該經在“生活中的地位”及其文化史。</p>
+                    <p>首先，我們注意到，《金剛經》如同大部分大乘佛經，肯定了“末法”的概念。雖然這一概念體現出對現世的疏離，但也是加緊修行的激勵因素之一。像所有的大乘經典，《金剛經》也承諾了踐行該經的福報。</p>
+                    <p>更確切地說，這部佛經指出各種供奉經文的方法，包括信奉佛語、與人分享、廣為人說、靜修、受持、誦讀、書寫和解說，這些都有助於積累功德（*8.3－4）。
+                        <note>標有星號（*）的《金剛經》節文指的是通常認為蕭統（501－531）所作註解分段的標號。本文據孔澤<ref type="biblio" target="Conze1958"/>的標號。</note> 
+                        這也是成功走上獲得解脫之路的表現。就其自身地位而言，經文毫不自謙，稱頌此佛語的場所會因當前的佛語而尊貴，甚至超過了塔廟（<foreign xml:lang="en">caitya</foreign>
+                        ）（*15c）。
+                        因此，《金剛經》說，僅簡單重複一節偈文即可創造無限功德；即使看似微小的行為也有助於功德修行和經文的傳播（*32a）。</p>
+                    <p>在雕版印刷出現之前，抄寫是傳播文化知識最重要的形式之一。《金剛經》稱書寫該經是功德無上之擧（*15a）。因此，絕非偶然，此經確實不僅保存於貝葉、木板、縑素或紙張等易朽的材質，也刊刻於岩石之上。
+                        房山雲居寺（北京西南約70公里處）為後人留下了約一萬五千塊石經板，這無疑是石刻佛經中規模最大的一例。我們在其中發現了十四部《金剛經》。洛陽附近龍門石窟壁面也刻有這部經。
+                        另外，北齊時期山東省泰山經石峪所刻《金剛經》也很有名。</p>
+                    <p>在官方機構和宗教組織舉行並支持大型刻經活動的同時，民間和個人抄經的活動也不容忽視。例如，著名的阿彌陀佛信奉者憨山德清（1546－1623）在其《題血書〈金剛經〉後》寫道：                        
+                    </p>
+                    <quote>此經……刺血所書者。……端嚴精楷，筆意師古，纖毫不苟，……斯蓋心光流溢也。<note>《憨山老人夢遊集》<ref type="biblio" target="Hanshan_Mengyouji">1729</ref>。</note>
+                    </quote>
+                    <p>眾所周知，印刷術的發展在一定程度上得益於佛教積累功德的願望。最早帶有紀年的印本書籍就是《金剛經》，印製於868年。
+                        而最早的雕版大藏經《開寶藏》出現於10世紀晚期（971－983），早於古騰堡（<foreign xml:lang="en">Johannes Gutenberg</foreign>，約1400－1468年）的印本《聖經》（1452年左右）近五百年。</p>
+                    <p>根據許多《金剛經》註疏者的傳記，我們得知他們曾多次宣講此經。一批紀年為1036年之前的敦煌寫經也強調宣講的重要性。
+                        在其中一份寫經題記，我們看到了“講經”這一術語，說明這是一份口頭講經文本。<note>釋永有<ref type="biblio" target="YongyouShih2010">第41－42頁</ref>。</note>此外，講經的儀軌禮文也有所保存。<note>釋永有<ref type="biblio" target="YongyouShih2010">第78頁</ref>。</note>
+                        在《金剛經》註疏中，傳為居士菩薩傅大士（傅翕， 497－569）所作的頌文明顯源自講經語境，這是此類文本中最早的例子。<note>《梁朝傅大士頌金剛經》T#2732, 85: 1a2－8c20。</note>
+                    </p>
+                    <p>從論及佛經功效的專門文獻中，我們可以看到《金剛經》在實踐上的另一個方面。這類文獻名中通常都有“驗”、“持”、“功德”、“異”和“感應”等詞彙。
+                        有幾例這類文獻涉及《金剛經》。這些編年體著作也有很多證據表明信仰該經可以避免個人和國家遭遇危險或陷入困境。
+                        例如，6世紀晚期，長安瘟疫橫行，隋文帝（581－604年在位）下令在皇宮內宣講《金剛經》，以控制瘟疫的蔓延。<note>《陳書》<ref type="biblio" target="Chenshu1972">26: 338</ref>。</note>
+                        而且，該經的懺悔儀軌還具有滅罪、消災和濟度亡靈的功用。多數情況下，誦經和寫經是為了祈願，常常由僧侶代表俗人完成。
+                        敦煌寫經中的《金剛經》寫本題記說明，這些寫本是供養人為祈願而出資請人抄寫的。
+                    </p>
+                    <p>我們可以由部分《金剛經》註疏推測，信徒經常將此經同一組咒語連在一起誦讀，認為這種做法有利於祛邪、淨心並通達空無之境。</p>
+                </div>
+                <div>
+                    <head>《金剛經》的哲學地位</head>
+                    <p>《金剛經》的梵文名稱為《能斷金剛般若波羅蜜多經》（<hi rend="italic">
+                            <foreign xml:lang="sa">Vajracchedikā-prajñāpāramitā-sūtra</foreign>
+                        </hi>），表示這部經是關於釋放性的（<hi>
+                            <foreign xml:lang="sa">pāramitā</foreign>
+                        </hi>）智慧（<hi>
+                            <foreign xml:lang="sa">prajñā</foreign>
+                        </hi>
+                        ），能夠克服（<hi>
+                            <foreign xml:lang="sa">chedika</foreign>
+                        </hi>）所有關於真實的無明。
+                        與其他許多般若波羅蜜多經典不同，在《金剛經》中，“實相的本質”不是通過“空”（<hi>
+                            <foreign xml:lang="sa">śūnyatā</foreign>
+                        </hi>）這個詞表示，而是通過“無相”。
+                        <note>實際上，《金剛經》全文未見“空”（<hi>
+                                <foreign xml:lang="sa">śūnyatā</foreign>
+                            </hi>）這個詞，如同“般若”一詞不見於龍樹的《根本中論頌》。</note>
+                    </p>
+                    <p>《金剛經》以佛陀與弟子須菩提的對話形式寫成。對話關注的是“般若”（<hi>
+                            <foreign xml:lang="sa">prajñā</foreign>
+                        </hi>）與“諸法”（<hi>
+                            <foreign xml:lang="sa">dharmas</foreign>
+                        </hi>）之間的關係。般若洞見實相，實相即諸法之性
+                        （<hi>
+                            <foreign xml:lang="sa">dharmatā</foreign>
+                        </hi>），法性即空性。
+                        《金剛經》反覆出現“相”的用例：“即色、聲、香、味、觸、法”（*9a.2）。“相”指的是一切依緣而生的現象。
+                            對話由須菩提的三個關於“心”（<hi>
+                            <foreign xml:lang="sa">citta</foreign>
+                        </hi>）的問題引出，即：“云何住？”“云何修行？”“云何降伏其心？”（*2.3）
+                        佛陀回答說，一個人不應著“相”（*6.7），即人不應依附於短暫的現象。最後，《金剛經》將所有的“有為法”表述為短暫而易逝的：</p>
+                    <p>一切有為法，如（1）星、（2）翳、（3）燈、（4）幻、（5）露、（6）泡、（7）夢、（8）電及（9）雲（*32a.2－3）。</p>
+                    <p>《金剛經》中佛陀與弟子須菩提關於何為“見實相”的對話是用二十七個難題來表現的，這種形式被註疏者稱為“三句”，即“<foreign xml:lang="en">X</foreign>，即非<foreign xml:lang="en">X</foreign>，是名<foreign xml:lang="en">X</foreign>”。例如，經文寫道：</p>
+                    <quote>如來說諸相具足，即非相具足，是名諸相具足。（*20b.3）</quote>
+                    <p>這些矛盾的表述一直是對註疏者的挑戰。一些人寫到，在真正領悟之前，他們曾長時間苦苦思索經文的含義。他們也常說，人們誦經雖多，理解得卻少。</p>
+                    <p>關於其闡述（能詮）和最終所說（所詮）之間的關係，《金剛經》有很多暗示或評論。最突出但仍模棱兩可的例子是“船筏法喻”：</p>
+                    <quote>不應取法，不應取非法。是故如來密意而說筏喻法門：諸有智者，法尚應斷，何況非法。（*6.10）<note>引自玄奘譯本，《大般若波羅蜜多經》T#220, 7:980c27－28。</note>
+                    </quote>
+                    <p>如同常有人提出的那樣，《金剛經》是否表明其自身無足輕重，在被理解之後即可被抛棄？佛經是否只是一個符號，指向超越其自身的目標？
+                            佛陀在這裡真正說的是，佛法義理像一葉木筏，或像指向月亮的手指。我們沒有必要將教理製造成一個意識形態的崇拜物。
+                            應放下的是個人的執著和所有違背佛法真義的東西。</p>
+                    <p>《金剛經》的確寫道：</p>
+                    <quote>如來所說法，皆不可取、不可說，非法非非法。（*7.3）</quote>
+                    <p>這裡首先需要理解的是，佛陀所洞徹的 “佛法”（<foreign xml:lang="sa">Dharma</foreign>
+                        ），是以“法性”（<hi>
+                            <foreign xml:lang="sa">dharma­tā</foreign>
+                        </hi>）這一名相表達。“法性”就是一切諸法的本性。
+                        一切諸法的本質不可能包含於任何命題陳述之中。當然不可能，因為它既非存在，也非不存在，也就是說，實相並非依緣而生之相。關鍵是一切諸法的本質，即其“法性”：</p>
+                    <quote>所以者何？一切賢聖，皆以無為法而有差別。 (*7.4)</quote>
+                    <p>在《金剛經》中，我們再次確認了這一點：</p>
+                    <quote>若以色見我，以音聲求我，是人行邪道，不能見如來。應觀佛法性，即導師法身。法性非所識。（*26b）</quote>
+                    <p>後半部分的陳述也可解釋為，“佛陀”的“真”義是“諸物之性”。“諸物之性”不是物中之物，也不是一種可執著的“相”。</p>
+                    <p>一位晚期的註疏者徐昌治（1582－1672）於1661年曾說，長期以來，自己誦讀《金剛經》時“口為誦，而心無解”<note>《金剛經會解了義》R, 39: 411a3。</note>。他寫道：</p>
+                    <quote>欲以不解解之，初非此可解，彼不可解。又非有可解，有不可解。竊嘆義味，何如是深奧。究竟無淺，如何有深？無顯，如何有奧？
+                            大而世界，此也。細而微塵，此也。明明可舉似，明明無可舉似。繁而生類，此也。約而四相，此也。實實有係屬，實實無所係屬。法可說，而法原無法。
+                            併說，亦無說。物可度，而物無其物。併度，亦非度。上而授記，無授記。下而受持，無受持。中而演說四句偈，無從而演說。諸相不立，歸於無我。
+                            造作不生，泯於無為。總之，無可住之法，便無可住之心。有住而無住之心，即是不降而降之法。”<note>《金剛經會解了義》R, 39: 411a3－12。</note>
+                    </quote>
+                    <p>明代編纂者覺連（活動於16世紀中期）在他有關宗鏡註解《金剛經》（約1250）的箋疏<note>《銷釋金剛經科儀會要註解》，1551年序本。R, 92: 235a－447a。</note>中，論及禪僧德山宣鑒（789－865）。
+                        據說，德山正從龍潭崇信（?－838）大師手中接過蠟燭時，大師將蠟燭吹滅了，德山獲得頓悟。
+                        次日，他將自己有關道氤（668－740）《金剛經註》的筆記帶到大殿前，拿一支火炬指著筆記，說道：</p>
+                    <quote>窮諸玄辯，若一毫置於太虛；竭世樞機，似一滴投於巨壑。<note>《禪宗無門關》T#2005, 48: 296b28－29。</note>
+                    </quote>
+                    <ab>說完，他將筆記點燃，而後鞠躬告別了他的老師龍潭崇信。<note>《禪宗無門關》T#2005, 48: 296b29－c1。</note>
+                    </ab>
+                    <p>對此，覺連引無門慧開（1183－1260）的註釋作如下補充：
+                        </p>
+                    <quote>德山宣鑒……路上，見一婆子因歇息買餅點心。婆指擔云：“這個是甚麽文字？”師曰：“《青龍鈔疏》。”<note>青龍即道氤，其《金剛經》註疏存於敦煌遺書，《御注金剛般若波羅蜜經宣演》T#2733, 85: 8c23－23b23；《金剛般若經疏》T#2741, 85: 141a12－154b8。</note>婆云：“講何經耶？”師曰：“《金剛經》。”
+                        婆云：“我有一問，如若答得，吾施一齋；若答不得，別處去買。”婆問云：“《金剛經》道：‘過去心不可得，見在心不可得，未來心不可得。（*18b.7）’未審上人點那個心？”師無語。婆云：“饒汝講得千經論，一向臨機下口難。”遂指往參龍潭信禪師。
+                        <note>《銷釋金剛科儀會要註解》 R, 92: 363a5－11。無門慧開的原文稍有不同：“德山……及到澧州路上，問婆子買點心。婆云：‘大德車子內是甚麼文字?’山云：‘《金剛經抄疏》。’婆云：‘只如經中道：“過去心不可得，見在心不可得，未來心不可得。”大德要點那箇心?’德山被者一問，直得口似匾檐。然雖如是，未肯向婆子句下死却。遂問婆子，近處有甚麼宗師。婆云：‘五里外有龍潭和尚。’”《禪宗無門關》T#2005, 48: 296c3－10。</note>
+                    </quote>
+                    <p>覺連對此的評論是：</p>
+                    <quote>心出言教外，所以釋迦云，“吾四十九年，未嘗說一字。”達磨曰：“直指本心，本來是佛。不立文字，教外別傳。”使人不泥文字名相也。<note>《銷釋金剛科儀會要註解》 R, 92: 363a13－15。</note>
+                    </quote>
+                </div>
+                <div>
+                    <head>解經法</head>
+                    <p>在中國，《金剛經》可能是註疏最多的一部佛經。眾所周知，禪宗祖師弘忍（601－674）用《金剛經》取代《入楞伽經》。但事實上，中國各地的佛教徒都研讀這部經書。
+                        即使我們不採用傳為慧能所作《金剛經解義》<note>《金剛經解義》R, 38: 660a－693b。</note>的說法，即唐朝時已有八百餘種註疏存在，<note>《金剛經解義》R, 38: 660a6。</note>我們也能一窺這部佛經的註疏數量之巨。
+                        如今，清末以前的註疏僅存約八十種。《金剛經》的註疏傳統在安史之亂、會昌滅佛以及持續的歷史變遷中遭到了巨大破壞。</p>
+                    <p>傳統的寺院佛經目錄沒有記錄漢文註疏。在東亞地區，最早收錄註疏的佛經目錄應該是義天（1055－1107）的《新編諸宗教藏總錄》。<note>《新編諸宗教藏總錄》T#2184，55:1166a6－1178c8。</note>
+                        此外，我們還有幾種日本目錄和檔案，記載了來自中國的文獻。永超（1003－1094）的《東域傳燈目錄》是一部重要的索引，其中收錄了四十四本《金剛經》註疏，如今僅存六本。</p>
+                    <p>《金剛經》註疏者主要使用三種解經方法，其中有兩種源自印度瑜伽行唯識學派的傳統，在中國得到了廣泛研究，並用於《金剛經》註疏。
+                        一種傳為無著（<foreign xml:lang="sa">Asaṅga</foreign>，約310－390）所立，<note>《金剛般若論》T#1510a, 25: 757a2－766a29;《金剛般若波羅蜜經論》T#1510b, 25: 766b2－781a24。</note>
+                        另一種以世親（<foreign xml:lang="sa">Vasubandhu</foreign>，約320－400）為代表。<note>《金剛般若波羅蜜經論》T#1511, 25: 781b2－797b6。</note>
+                            他們的作品分別在6世紀和7世紀早期被譯成漢語，最終直接或間接地影響了整個解經傳統。這兩種方式直到12世紀都保持權威，甚至此後也沒有過時。
+                            第三種方式可追溯至昭明太子蕭統（501－531），此方式到12世紀才開始明確地發揮重要作用。</p>
+                    <p>無著、世親和蕭統的這三種解經方法都是以特定的框架解讀《金剛經》：</p>
+                    <div>
+                        <list>
+                            <item>無著就該經特定的修行蘊涵進行闡釋，即十八行相所住處；</item>
+                            <item>世親將該經讀解為二十七個有待解決的疑問，皆有關法空（所斷疑），而經文本身就是解答（能斷）；</item>
+                            <item>蕭統嚴格地遵照《金剛經》措辭，總結了各品經文的思想。</item>
+                        </list>
+                    </div>
+                    <p>無著和世親的解經通常是《金剛經》註釋者的基礎。無著的解經在結構上較為複雜，儘管它似乎不如世親的解經那麼常被採用，二者均收錄於佛經目錄並屬於佛經典籍。
+                            世親的著作在七十七節偈頌的基礎上討論了《金剛經》，在中國，此偈頌通常傳為彌勒所作。基於它們與未來佛彌勒的聯繫，這些印度註疏在中國總是倍受推崇。
+                            而據稱，中國的註疏則以直接源自彌勒之口的闡釋為依據。在此闡釋中，傅大士作為彌勒的化身，將《金剛經》梳理為七七四十九節。<note>《梁朝傅大士頌金剛經》T#2732, 85: 1a2－8c20。</note>
+                        這一影響深遠的註釋具有典範性，表明了中觀學派、瑜伽行唯識學派和如來藏這三種不同的解經角度之間的關係。在後期解經中，梳理該經以重新理解佛法的傾向表現得更明顯。
+                            因此，《金剛經》因其對大乘教義的簡潔陳述成為一個主要文本，為持續研究核心教義和禪修奠定了基礎。</p>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The <title>
+                        <hi rend="italic">Diamond <!-- Perfection of Insight --> Sutra</hi>
+                    </title>
+                </head>
+                <head type="author">Alexander L. Mayer</head>
+                <p>The <title>
+                        <hi rend="italic">Diamond Perfection of Insight Sutra</hi>
+                    </title>
+                        (<hi rend="italic">
+                        <foreign xml:lang="sa">Vajracchedikā-prajñāpāramitā-sūtra</foreign>
+                    </hi>), known as the <title>
+                        <hi rend="italic">Diamond Sutra</hi>
+                    </title>,
+                        is one of the most important scriptures of East Asian Buddhism. It
+                    played an enormous role, both in terms of Buddhist practice and in terms of
+                    philosophical reflection.<note>For the most complete collection of research materials on the <title>
+                            <hi rend="italic">Diamond Sutra</hi>
+                        </title>, see <ref type="biblio" target="Vajracchedika1995_1996"/>.</note> It is—along with the <title>
+                        <hi rend="italic">Lotus Sutra</hi>
+                    </title>
+                        (<hi rend="italic">
+                        <foreign xml:lang="sa">Saddharma-puṇḍarīka</foreign>
+                    </hi>) and the <title>
+                        <hi rend="italic">Heart Sutra</hi>
+                    </title> (<hi rend="italic">
+                        <foreign xml:lang="sa">Hṛdaya-sūtra</foreign>
+                    </hi>)—one of the three scriptures most commented upon in China.</p>
+                <div>
+                    <head>Translations</head>
+                    <p>The <title>
+                            <hi rend="italic">Diamond Sutra</hi>
+                        </title> is a <hi rend="italic">Perfection of Insight Sutra</hi> (<hi rend="italic">
+                            <foreign xml:lang="sa">Prajñāpāramitā-sūtra</foreign>
+                        </hi>).
+                                    The <hi rend="italic">Perfection of Insight</hi> (<hi rend="italic">
+                            <foreign xml:lang="sa">Prajñāpāramitā</foreign>
+                        </hi>)  literature forms the oldest layer of Mahayana scriptures.
+                        This literature—together with a few <hi rend="italic">
+                            <foreign xml:lang="sa">Dhyāna</foreign>
+                        </hi> and <hi rend="italic">
+                            <foreign xml:lang="sa">Tathāgatagarbha</foreign>
+                        </hi> texts—was one of the three major
+                            formative elements of the Dharma transmitted to China. However, the extraordinary volume of the <hi rend="italic">Perfection of Insight</hi> literature
+                        only became known with Xuanzang’s <foreign xml:lang="zh">玄奘</foreign>
+                        (ca. 602–664) translation of the <title>
+                            <hi rend="italic">Great Perfection of Insight Sutra</hi>
+                        </title>
+                                (<hi rend="italic">
+                            <foreign xml:lang="sa">Mahāprajñāpāramitā-sūtra</foreign>
+                        </hi>,
+                                <hi rend="italic">Da bore boluomiduo jing </hi>
+                        <foreign xml:lang="zh">大般若波羅蜜多經</foreign>) in 600 scrolls,<note>T#220, 5, 6, 7.</note>—among which the <title>
+                            <hi rend="italic">Diamond Sutra</hi>
+                        </title> figures as scroll 577.<note>T#220, 7: 980a2–985c25.</note> It is,
+                        however, not Xuanzang’s translation which has been most widely used, but
+                        rather the translation prepared by the illustrious <foreign xml:lang="sa">Kumārajīva</foreign> (Jiumoluoshi 
+                        <foreign xml:lang="zh">鳩摩羅什</foreign>; 344–413),<note>T#235, 8: 748c16–752c7.</note> who, prior to
+                        Xuanzang, was the single most important transmitter of <hi rend="italic">Perfection of Insight</hi> thought to China.<note>
+                            <foreign xml:lang="sa">Kumārajīva</foreign> also
+                                translated the encyclopedic <title>
+                                <hi rend="italic">Treatise on the Great Perfection of Insight</hi>
+                            </title> (<hi rend="italic">
+                                <foreign xml:lang="sa">*Mahāprajñāpāramitā Śāstra</foreign>
+                            </hi>, <title>
+                                <hi rend="italic">Da zhidu lun </hi>
+                                <foreign xml:lang="zh">大智度論</foreign>
+                            </title>, T#1509, 25: 57c5–776b24) in 100 scrolls, which has been ascribed to
+                            <foreign xml:lang="sa">Nāgārjuna</foreign> (Longshu <foreign xml:lang="zh">龍樹</foreign>, ca. 150–250).</note> Besides these
+                        two, we have additional translations by Bodhiruci (Putiliuzhi <foreign xml:lang="zh">菩提流支</foreign>, fl. 508–535) from 535,<note>T#236a, 8: 752c9–757a13; T#236b, 8: 757a22–761c29.</note>
+                        <foreign xml:lang="sa"> Paramārtha</foreign> (Zhendi <foreign xml:lang="zh">真諦</foreign>, 499–569) from 562,<note>T#237, 8: 762a2–766b28.</note> Dharmagupta (Damojiduo <foreign xml:lang="zh">達摩笈多</foreign>, ?–619) from before 619,<note>T#238, 8: 766c13–771c18.</note> and Yijing <foreign xml:lang="zh">義淨</foreign> (635–713) from 703.<note>T#239, 8: 771c20–775b27.</note>
+                            While <foreign xml:lang="sa">Kumārajīva’s</foreign> translation has always been preferred as the
+                        most readable, Xuanzang’s is generally considered to be linguistically the
+                        more accurate. Most extant stone engraved inscriptions of the <title>
+                            <hi rend="italic">Diamond Sutra</hi>
+                        </title> reproduce <foreign xml:lang="sa">Kumārajīva’s</foreign>
+                        translation.</p>
+                </div>
+                <div>
+                    <head>The Sutra’s Place in Life</head>
+                    <p>The <title>
+                            <hi rend="italic">Diamond Sutra</hi>
+                        </title> has the reputation, for good reasons, both past and present, that
+                        its meaning is dark and elusive. However, before trying to outline its philosophical
+                        place, it may be helpful to describe some aspects of its “place in life” and
+                        of its cultural history. </p>
+                    <p>We can first observe that the <title>
+                            <hi rend="italic">Diamond Sutra</hi>
+                        </title>, as most Mahayana sutras, affirms
+                        the notion of the “end of the Dharma” (<hi rend="italic">mofa</hi>
+                        <foreign xml:lang="zh">末法</foreign>). While this notion marks a reserved and
+                        distanced attitude to the world, at the same time it serves as one of the
+                        prompts for more urgency in practice. As all Mahayana scriptures, the <title>
+                            <hi rend="italic">Diamond Sutra</hi>
+                        </title> also holds
+                            out the promise of the benefit accrued by interacting with it.</p>
+                    <p>More specifically, the <hi rend="italic">Sutra</hi> indicates various ways of applying oneself
+                        to scripture: trusting in the meaning of the Buddha’s word, sharing it with
+                        others, speaking of and transmitting it, meditating on it, preserving,
+                        reciting, copying and expounding it; all these are conducive to the
+                        generation of the good, called “merit” (<hi rend="italic">
+                            <foreign xml:lang="sa">puṇya</foreign>
+                        </hi>) (*8.3–4).<note>
+                            <hi rend="italic">Diamond Sutra</hi> passages marked by an asterisk (*XX) refer to the numbering within
+                            the interpretative formula traditionally ascribed to Xiao Tong <foreign xml:lang="zh">蕭統</foreign> (501–531). Here we follow the codes in <ref type="biblio" target="Conze1958"/>.</note> This in turn serves as an indicator of one’s
+                        successful negotiation of the path toward liberation. The <hi rend="italic">Sutra</hi> is also not
+                        shy about clarifying its own rank: a place, where this word of the Buddha is
+                        invoked, is exalted by the presence of the word and, in that respect, even surpasses
+                        a Buddha’s burial mound (<hi rend="italic">caitya, tamiao </hi>
+                        <foreign xml:lang="zh">塔廟</foreign>) (*15c). Accordingly, the
+                        scripture suggests that the mere repetition of even only one single stanza
+                        creates infinite good, and that even apparently minor performances are conducive
+                        to meritorious practice and transmission of the scripture (*32a).</p>
+                    <p>Prior to wood-block printing, the copying of texts by hand was
+                        one of the crucial forms of transmission of cultural knowledge. The scripture itself proclaims its copying as
+                        meritorious (*15a). Thus it is certainly no accident that it, indeed, was
+                        preserved not only on perishable materials, such as palm-leaf, wood, silk or
+                        paper, but was also engraved in stone. Bequeathing some 15,000 engraved
+                        stone-slabs (<hi rend="italic">shijing</hi>
+                        <foreign xml:lang="zh">石經</foreign>) to posterity, Fangshan <foreign xml:lang="zh">房山</foreign> (ca. 70 km southwest of Beijing) is, without doubt,
+                        the most monumental example of sutra epigraphy. At Fangshan, we find 14 copies of the <title>
+                            <hi rend="italic">Diamond Sutra</hi>
+                        </title>. Likewise, scriptures were carved in stone at Longmen
+                            <foreign xml:lang="zh">龍門</foreign>, near Luoyang <foreign xml:lang="zh">洛陽</foreign>. Another famous stone inscription of the <title>
+                            <hi rend="italic">Diamond Sutra</hi>
+                        </title>, dating to the Northern Qi <foreign xml:lang="zh">北齊</foreign>
+                        (550–577), graces the so-called Sutra Stone Valley (Jingshiyu
+                            <foreign xml:lang="zh">經石峪</foreign>) at Mount Tai (Tai Shan <foreign xml:lang="zh">泰山</foreign>), in Shandong. </p>
+                    <p>At the same time, as institutions and congregations conducted and supported
+                        large-scale carving projects, private and individual copying of
+                        scripture always remained important. Thus, as an example, the well-known
+                        <foreign xml:lang="sa">Amitābha</foreign> devotee, Hanshan De­ qing
+                        <foreign xml:lang="zh">憨山德清</foreign> (1546–1623), has left us an
+                        “epilogue to a <hi rend="italic">Diamond Sutra</hi> written in blood” (Ti xueshu <hi rend="italic">Jingang
+                        jing</hi> hou
+                        <foreign xml:lang="zh">題血書《金剛經》後</foreign>) by a female believer, in which he says: </p>
+                    <quote>This sutra […] was written with blood drawn from her body. […] The refined regular script is taut and tight; the intention of her brush is guided by antiquity. Even the finest details are not loose, [...] because it is the light of her mind that flows out exuberantly!<note>“ <foreign xml:lang="zh">此經……刺血所書者。……端嚴精楷，筆意師古，纖毫不苟，……斯蓋心光流溢也。</foreign>” <ref type="biblio" target="Hanshan_Mengyouji">1729</ref>.</note>
+                    </quote>
+                    <p>The development of printing, as is well known, was to some extent rooted in
+                        the desire to generate religious merit. The oldest known printed book
+                        is the <hi rend="italic">Diamond Sutra</hi> of 868, while the oldest printing of the canon, the
+                        so-called <hi rend="italic">Kaibao Canon</hi>
+                        <foreign xml:lang="zh">開寶藏</foreign>, dates to the late tenth century (971–983), that is, about half a
+                        millenium before Johannes Gutenberg’s (ca. 1400–1468) printing of the Bible, around 1452.</p>
+                    <p>We know from
+                            the biographies of many commentators on the <hi rend="italic">Sutra</hi> that they lectured on
+                        it many times. This homiletic importance of the scripture is also born out by
+                        a series of Dunhuang manuscripts dating to before 1036. In the
+                        colophon to one of these, we come upon the term “scripture exposition”
+                            (<hi rend="italic">jiangjing </hi>
+                        <foreign xml:lang="zh">講經</foreign>), which indicates that this was a
+                        transcript of an oral exposition.<note>
+                            <ref type="biblio" target="YongyouShih2010">41–42</ref>.</note> In addition, lists survive with
+                        instructions for the liturgical procedure of scripture exposition.<note>
+                            <ref type="biblio" target="YongyouShih2010">78</ref>.</note> Among the
+                            <hi rend="italic">Diamond Sutra</hi> commentaries, the oldest one, which is expressly situated in an oral
+                        context, is the commentary in stanzas ascribed to the lay bodhisattva Fu (Fu dashi <foreign xml:lang="zh">傅大士</foreign>; Fu Yi <foreign xml:lang="zh">傅翕</foreign>, 497–569).<note>
+                            <hi rend="italic">Verses on
+                                the Diamond Sutra by Bodhisattva Fu of the Liang Dynasty</hi> (<hi rend="italic">Liang chao Fu dashi song</hi> Jingang jing 
+                            <foreign xml:lang="zh">梁朝傅大士頌金剛經</foreign>). T#2732, 85: 1a2–8c20.</note>
+                    </p>
+                    <p>Another aspect of the practice dimension of the <hi rend="italic">Diamond Sutra</hi> can be gleaned from the specialized literature devoted to
+                        the efficacy of scripture. Titles of such works often contain words such as
+                        “verification” (<hi rend="italic">yan </hi>
+                        <foreign xml:lang="zh">驗</foreign>), “preserving
+                        [scripture]” (<hi rend="italic">chi </hi>
+                        <foreign xml:lang="zh">持</foreign>), “merit and virtue” (<hi rend="italic">gongde </hi>
+                        <foreign xml:lang="zh">功德</foreign>),
+                        “extraordinary” (<hi rend="italic">yi </hi>
+                        <foreign xml:lang="zh">異</foreign>) and “address and response” (<hi rend="italic">ganying </hi>
+                        <foreign xml:lang="zh">感應</foreign>).
+                            Several examples of this type of writing refer to
+                        the <hi rend="italic">Diamond Sutra</hi>. Much evidence from the annalistic record also indicates
+                        the belief in the efficacious capacity of the scripture  to
+                        ward off dangers and predicaments, both of the individual and of the
+                        country. Thus, for example, when, in the late sixth century, Chang’an <foreign xml:lang="zh">長安</foreign>　was
+                        afflicted by plague, Emperor Wen of Sui <foreign xml:lang="zh">隋文帝</foreign> (r. 581–604) ordered the
+                            <hi rend="italic">Diamond Sutra</hi> to be expounded within the palace precinct to exorcize the pestilential
+                        contagion.<note>
+                            <ref type="biblio" target="Chenshu1972">26: 338</ref>.</note> In particular, the scriptural formulas of confession and
+                        repentance generally served the purposes of atonement (<hi rend="italic">miezui </hi>
+                        <foreign xml:lang="zh">滅罪</foreign>), of dispelling misfortune
+                            (<hi rend="italic">xiaozai </hi>
+                        <foreign xml:lang="zh">消災</foreign>) and of liberating the spirits of the dead
+                            (<hi rend="italic">jidu wangling </hi>
+                        <foreign xml:lang="zh">濟度亡靈</foreign>). Generally, scriptures were
+                        recited and copied for the fulfillment of a wish, often by the clergy on
+                        behalf of lay-people. Thus we find, within the collection of Dunhuang
+                        manuscripts, transcripts of the <hi rend="italic">Diamond Sutra</hi> whose colophons signal that they had been financed to fulfill a
+                        vow.</p>
+                    <p>We can deduce from some of its commentaries that the <hi rend="italic">Diamond Sutra</hi> was often recited together with a group of
+                        mantras, which were considered to be conducive to dispelling evil, purifying
+                        the mind and attuning it to the reality of emptiness.</p>
+                </div>
+                <div>
+                    <head>The Sutra’s Philosophical Position</head>
+                    <p>The <hi rend="italic">Sutra</hi>’s Sanskrit title, <hi rend="italic">
+                            <foreign xml:lang="sa">Vajracchedikā-prajñā-pāramitā </foreign>
+                        </hi>(<hi rend="italic">Nengduan jingang bore boluomiduo jing </hi>
+                        <foreign xml:lang="zh">能斷金剛般若波羅蜜多經</foreign>), indicates that it is
+                        concerned with liberating (<hi rend="italic">
+                            <foreign xml:lang="sa">pāramitā</foreign>
+                        </hi>) insight  (<hi rend="italic">
+                            <foreign xml:lang="sa">prajñā</foreign>
+                        </hi>, <hi rend="italic">bore </hi>
+                        <foreign xml:lang="zh">般若</foreign>), overcoming (<hi rend="italic">chedika</hi>) radically, that is, with the sharpness of a diamond
+                        (<hi rend="italic">
+                            <foreign xml:lang="sa">vajra</foreign>
+                        </hi>), all unclarity regarding
+                        reality. Unlike many other <hi rend="italic">
+                            <foreign xml:lang="sa">Prajñā­pāra­mi­tā</foreign>
+                        </hi> books, in the <title>
+                            <hi rend="italic">Diamond Sutra</hi>
+                        </title>, the “nature of reality” is not referred to by the word “emptiness”
+                            (<hi rend="italic">
+                            <foreign xml:lang="sa">śūnyatā</foreign>
+                        </hi>,
+                            <hi rend="italic">kong </hi>
+                        <foreign xml:lang="zh">空</foreign>), but rather by the word “without attributes”
+                            (<hi rend="italic">wuxiang </hi>
+                        <foreign xml:lang="zh">無相</foreign>).<note>The word “emptiness”’ (<hi rend="italic">
+                                <foreign xml:lang="sa">śūnyatā</foreign>
+                            </hi>) does not, in fact, occur at all in the <title>
+                                <hi rend="italic">Diamond Sutra</hi>
+                            </title>, as the word <hi rend="italic">
+                                <foreign xml:lang="sa">prajñā</foreign>
+                            </hi> is absent from <foreign xml:lang="sa">Nāgārjuna’s <hi rend="italic">Fundamental Verses on the Middle Way</hi> (<hi rend="italic">
+                                    <foreign xml:lang="sa">Mūlamādhyamika-kārikā</foreign>
+                                </hi>; <hi rend="italic">Genben zhong lunsong</hi>
+                                <foreign xml:lang="zh">根本中論頌</foreign>).
+                            </foreign>
+                        </note>
+                    </p>
+                    <p>The <hi rend="italic">Diamond Sutra</hi> is composed in the form of a dialogue between the Buddha and his disciple
+                            <foreign xml:lang="sa">Subhūti</foreign>. The dialogue centers on the
+                        relation between the nature of insight (<hi rend="italic">
+                            <foreign xml:lang="sa">prajñā</foreign>
+                        </hi>, <hi rend="italic">bore </hi>
+                        <foreign xml:lang="zh">般若</foreign>) regarding reality (<hi rend="italic">
+                            <foreign xml:lang="sa">dharmatā</foreign>
+                        </hi>, <hi rend="italic">faxing </hi>
+                        <foreign xml:lang="zh">法性</foreign>), and the <hi rend="italic">dharmas</hi> (<hi rend="italic">fa </hi>
+                        <foreign xml:lang="zh">法</foreign>),
+                        that is, “characteristics” constituting reality. The
+                        <hi rend="italic">Sutra</hi> repeatedly lists as examples of “characteristics”: “that which is
+                        seen, heard, smelled, tasted, touched, or thought” (*9a.2).
+                        The term “characteristics” refers to all aspects that arise due
+                        to conditions. The dialogue is triggered by <foreign xml:lang="sa">Subhūti</foreign> asking three questions regarding the mind
+                        (<hi rend="italic">citta</hi>, <hi rend="italic">xin</hi>
+                        <foreign xml:lang="zh">心</foreign>), namely: how should one abide (<hi rend="italic">yun he zhu </hi>
+                        <foreign xml:lang="zh">云何住</foreign>),
+                            how should one practice (<hi rend="italic">yun he xiuxing </hi>
+                        <foreign xml:lang="zh">云何修行</foreign>), and, finally, how should one master one’s
+                            mind (<hi rend="italic">yun he xiangfu qi xin </hi>
+                        <foreign xml:lang="zh">云何降伏其心</foreign>) (*2.3)? The Buddha answers
+                        that one should not grasp at characteristics (*6.7), that is, one should not
+                        become attached to them, that is, to ephemeral appearances. At the very end,
+                        the <hi rend="italic">Sutra</hi> speaks of all conditioned <hi rend="italic">dharmas</hi> as evanescent and ephemeral: All conditioned
+                            dharmas (<hi rend="italic">
+                            <foreign xml:lang="sa">saṃskṛta-dharma</foreign>,
+                                </hi>
+                        <hi rend="italic">youwei fa </hi>
+                        <foreign xml:lang="zh">有為法</foreign>) are to be considered to be like
+                            (1) the flicker of stars (<hi rend="italic">xing </hi>
+                        <foreign xml:lang="zh">星</foreign>), (2) a
+                            visual disorder (<hi rend="italic">yi </hi>
+                        <foreign xml:lang="zh">翳</foreign>), (3) the light of a
+                                lamp (<hi rend="italic">deng </hi>
+                        <foreign xml:lang="zh">燈</foreign>), (4) phantasmagoria (<hi rend="italic">huan </hi>
+                        <foreign xml:lang="zh">幻</foreign>),
+                                (5) dew (<hi rend="italic">lu </hi>
+                        <foreign xml:lang="zh">露</foreign>), (6) bubbles of air (<hi rend="italic">pao </hi>
+                        <foreign xml:lang="zh">泡</foreign>),
+                                (7) dreams (<hi rend="italic">meng </hi>
+                        <foreign xml:lang="zh">夢</foreign>),
+                                (8) lightning (<hi rend="italic">dian </hi>
+                        <foreign xml:lang="zh">電</foreign>), and (9) clouds (<hi rend="italic">yun </hi>
+                        <foreign xml:lang="zh">雲</foreign>). (*32a.2–3)</p>
+                    <p>The <hi rend="italic">Diamond Sutra’s</hi> dialogue between the Buddha and his disciple <foreign xml:lang="sa">Subhūti</foreign>, regarding the question of what it means to truly see
+                        reality, is presented in the form of a series of 27 <hi rend="italic">aporias</hi>, in
+                        the form of what the commentators call the “three phrases (<hi rend="italic">sanju </hi>
+                        <foreign xml:lang="zh">三句</foreign>)”: “what has been
+                        stated as X, is not actually X. That is why it is <hi rend="italic">called</hi> X” (X, <hi rend="italic">jifei</hi> X, <hi rend="italic">shi ming</hi> X;
+                        X<foreign xml:lang="zh">，即非</foreign> X<foreign xml:lang="zh">，是名</foreign> X). Thus, for example, the
+                        scripture says: </p>
+                    <quote>What the <foreign xml:lang="sa">Tathāgata</foreign> declares as perfection of characteristics, is not perfection of characteristics. That is what he calls
+                            perfection of characteristics (<foreign xml:lang="zh">如來說諸相具足，即非相具足，是名諸相具足</foreign>, *20b.3). </quote>
+                    <p>These paradoxical formulations have at all times challenged commentators.
+                        Some report that before arriving at true insight, they had struggled for a
+                        long time with their meaning. They also say that the scripture is more
+                        often recited than it is understood. </p>
+                    <p>The <hi rend="italic">Diamond Sutra</hi> contains many hints or comments regarding the relationship of its
+                        propositions with that which has been ultimately said. The most conspicuous,
+                        but still ambiguous, example compares the teachings of the Dharma to a raft
+                            (<hi rend="italic">chuanfa fayu </hi>
+                        <foreign xml:lang="zh">船筏法喻</foreign>; *6.10).  </p>
+                    <quote>You should not grasp at the Dharma, how much less at the non-Dharma
+                        (<foreign xml:lang="zh">不應取法，不應取非法</foreign>). That is why the <foreign xml:lang="sa">Tathāgata</foreign>
+                                has, with a hidden intention, declared the teachings as being like a raft (<foreign xml:lang="zh">是故如來密意而說筏喻法門</foreign>):
+                                those who understand should even give up
+                                the Dharma, how much more the non-Dharma (<foreign xml:lang="zh">諸有智者，法尚應斷，何況非法</foreign>).<note>From Xuanzang’s translation. T#220, 7: 980c27–28.</note>
+                    </quote>
+                    <p>Does that mean that the scripture, as has often been suggested, indicates its
+                        own insignificance, meaning, that it can be discarded after having been
+                        understood? Is scripture just a sign pointing to an end beyond itself? What
+                        the Buddha here really means is, rather, that the Dharma, in the sense of
+                        propositional teachings, is like a raft, or like a finger pointing at the
+                        moon. One must not make an ideological fetish out of the teachings. What is
+                        to be discarded, is one’s grasping and all that by which one contradicts the
+                        real meaning of the teaching. </p>
+                    <p>The scripture does, in fact, say the following:  </p>
+                    <quote>This Dharma
+                        of which the <foreign xml:lang="sa">Tathāgata</foreign> speaks, is ungraspable and
+                            unspeakable; it is neither a <hi rend="italic">dharma</hi> nor a non-<hi rend="italic">dharma</hi>
+                        (<foreign xml:lang="zh">如來所說法，皆不可取、不可說，非法、非非法</foreign>; *7.3).</quote>
+                    <p>Here, it first needs to be understood that the initial occurrence of the word
+                        “Dharma”, which has become completely clear to the Buddha, is the <hi rend="italic">
+                            <foreign xml:lang="sa">dharmatā</foreign>
+                        </hi>, that is the nature of all <hi rend="italic">dharmas</hi>. The nature
+                            of all <hi rend="italic">dharmas</hi> cannot be contained within any propositional statement. How
+                        could it be? It is neither a being nor a non-being, which is to say, the
+                        truth of reality is not an aspect of reality that at one point comes into
+                        being and, at another, again goes out of being. What is at stake is the
+                        nature of all <hi rend="italic">dharmas</hi>, their <hi rend="italic">
+                            <foreign xml:lang="sa">dharmatā</foreign>
+                        </hi>: </p>
+                    <quote>Why is that so? Because all noble ones are adorned through the
+                        unconditioned  <hi rend="italic">dharma</hi> (<hi rend="italic">
+                            <foreign xml:lang="sa">asaṃskṛta-prabhāvita</foreign>
+                        </hi>) (<foreign xml:lang="zh">所以者何？一切賢聖，皆以無為法而有差別</foreign>; *7.4). </quote>
+                    <p>And again, confirming this position, we read:</p>
+                    <quote>If someone were to see me in my visible aspects, or search me in
+                            my voice (<foreign xml:lang="zh">若以色見我，以音聲求我</foreign>), he would be on
+                            the wrong path, and would thus not see me (<foreign xml:lang="zh">是人行邪道，不能見如來</foreign>).
+                                The Buddha is to be seen in terms of the
+                            nature of Dharma. The <hi rend="italic">
+                            <foreign xml:lang="sa">dharma-kāya</foreign>
+                        </hi> is
+                            the guide (<foreign xml:lang="zh">應觀佛法性，即導師法身</foreign>). The nature of
+                            <hi rend="italic">dharmas</hi> (<hi rend="italic">
+                            <foreign xml:lang="sa">dharmatā</foreign>
+                        </hi>) is not accessible through cognition (<hi rend="italic">
+                            <foreign xml:lang="sa">na vijñeyā</foreign>
+                        </hi>) (<foreign xml:lang="zh">法性非所識</foreign>). (*26b)</quote>
+                    <p>The latter statement can also be glossed by saying that “Buddha” <hi rend="italic">really</hi> means the “nature of things”. “Nature of
+                        things” is not a something among somethings; is not an attribute
+                        available to the appropriative grasp. </p>
+                    <p>A later commentator, Xu Changzhi <foreign xml:lang="zh">徐昌治</foreign> (1582–1672), remarks in 1661 about
+                        himself that he had recited the scripture over a long time without properly
+                        understanding it (<foreign xml:lang="zh">口為誦，而心無解</foreign>),<note>
+                            <hi rend="italic">Comprehensive Understanding and Complete Meaning of 
+                            the Diamond [Sutra]</hi> (<hi rend="italic">Jingang jing huijie liaoyi</hi>
+                            <foreign xml:lang="zh">金剛經會解了義</foreign>). R, 39: 411a3.</note> and accordingly
+                        he says:</p>
+                    <quote>When I wanted to explain [the scripture’s meaning] without
+                            explaining it (<foreign xml:lang="zh">欲以不解解之</foreign>), I first [had to
+                            realize, that] it is not the case that one can explain this, but cannot
+                            explain that (<foreign xml:lang="zh">初，非此可解，彼不可解</foreign>); further,
+                            that it is not the case that there is something that can be explained
+                            and something that cannot be explained (<foreign xml:lang="zh">又非有可解，有不可解</foreign>). So I admired the flavor of its meaning, how
+                        deep and profound it was (<foreign xml:lang="zh">竊嘆義味，何如是深奧</foreign>).
+                            But how can there be depth, when shallowness is completely absent
+                            (<foreign xml:lang="zh">究竟無淺，如何有深</foreign>), and how can there be
+                        profundity, when there is nothing evident at all (<foreign xml:lang="zh">無顯，如何有奧</foreign>)? This scripture, regarding what is great, aims
+                            at the world; regarding what is small, aims at minute particles
+                            (<foreign xml:lang="zh">大而世界，此也。細而微塵，此也</foreign>). Its [meaning] is
+                        clearly demonstrable and it is clearly not demonstrable (<foreign xml:lang="zh">明明可舉似，明明無可舉似</foreign>).
+                            Regarding its scope, it
+                            encompasses all living beings; regarding its focus, it is contained in
+                            the four characteristics (<foreign xml:lang="zh">繁而生類，此也。約而四相，此也</foreign>). It truly establishes many relations, while
+                        there truly is no relation established (<foreign xml:lang="zh">實實有係屬，實實無所係屬</foreign>). While this Dharma on the one hand can be
+                            taught, on the other hand, this Dharma is not in and of itself a <hi rend="italic">dharma</hi>;
+                        while it is being taught, it is not being taught (<foreign xml:lang="zh">法可說，而法原無法。併說，亦無說</foreign>).
+                                While beings on the one hand can be
+                            liberated, on the other hand, beings do not have this being; while they
+                            are liberated, there is not a liberation (<foreign xml:lang="zh">物可度，而物無其物。併度，亦非度</foreign>). From above they are given the
+                            designation [of future Buddhahood], without being given any designation
+                            (<foreign xml:lang="zh">上而授記，無授記</foreign>). Below they receive and
+                        keep [the <hi rend="italic">Sutra</hi>], without receiving and keeping anything (<foreign xml:lang="zh">下而受持，無受持</foreign>).
+                                In the middle, the four-verse
+                        <hi rend="italic">
+                            <foreign xml:lang="sa">gāthā</foreign>
+                        </hi> is pronounced, even though there is no pronouncing (<foreign xml:lang="zh">中而演說四句偈，無從而演說</foreign>).
+                        None of the characteristics can be established; they all revert to non-self (<foreign xml:lang="zh">諸相不立，歸於無我</foreign>).
+                                All conditioned <hi rend="italic">dharmas</hi> are without arising
+                        and are dissolved in what is unconditioned (<foreign xml:lang="zh">造作不生，泯於無為</foreign>). Generally, if there is not a <hi rend="italic">dharma</hi> to abide
+                        in, there is also no mind that is abiding in it (<foreign xml:lang="zh">總之，無可住之法，便無可住之心</foreign>). Thus, the non-abiding mind that [in actuality] is
+                        abiding, is the very Dharma that is mastered without mastering (<foreign xml:lang="zh">有住而無住之心，即是不降而降之法</foreign>).<note>Ibid., R, 39: 411a3–12.</note>
+                    </quote>
+                    <p>The Ming dynasty compiler, Juelian <foreign xml:lang="zh">覺連</foreign> (fl. mid-16th century), in his sub-commentary (preface 1551) on
+                        the <hi rend="italic">Diamond Sutra</hi> exegete Zongjing <foreign xml:lang="zh">宗鏡</foreign> (ca. 1250),<note>
+                            <hi rend="italic">Commentary
+                            for Clearing up and Explaining the Essentials of the Ritual Amplification of 
+                            the Diamond [Sutra]</hi> (<hi rend="italic">Xiaoshi Jingang keyi huiyao zhujie</hi>
+                            <foreign xml:lang="zh">銷釋金剛科儀會要註解</foreign>). Preface 1551. R, 92: 235a–447a.</note>
+                        comments on the example of the Chan monk, Deshan Xuanjian <foreign xml:lang="zh">德山宣鑒</foreign> (789–865), who is said to have found insight when Master
+                        Longtan Chongxin <foreign xml:lang="zh">龍潭崇信</foreign> (?–838) blew out a candle
+                        right at the moment when Deshan was about to pick it up. The following day,
+                        he brought his notes on a <hi rend="italic">Diamond Sutra</hi> commentary (by Daoyin <foreign xml:lang="zh">道氤</foreign>, 668–740) to the
+                        front of the hall, pointed a flaring torch at them and said:</p>
+                    <quote>Even when all dark arguments have been exhausted, this is not more than placing a fine hair
+                            in the infinity of space (<foreign xml:lang="zh">窮諸玄辯，若一毫致於太虛</foreign>), and even when the crucial essence of the
+                            world has been studied, this is not more than letting fall a drop of water into the vast
+                            ravine (<foreign xml:lang="zh">竭世樞機，似一滴投於巨壑</foreign>).<note>
+                            <hi rend="italic">The Pass Without Gate of the Chan School</hi> (<hi rend="italic">Chanzong wumen guan</hi>
+                            <foreign xml:lang="zh">禪宗無門關</foreign>) by Wumen Huikai <foreign xml:lang="zh">無門慧開</foreign> (1183–1260). T#2005, 48: 296b28–29.</note>
+                    </quote>
+                    <ab>Having spoken
+                        thus, he set his notes on fire, bowed in respect and bade farewell to his
+                        teacher, Longtan Chongxin.<note>Ibid., T#2005, 48: 296b29–c1.</note>
+                    </ab>
+                    <p>Furthermore, Juelian cites Wumen Huikai’s <foreign xml:lang="zh">無門慧開</foreign> (1183–1260) commentary:
+                    </p>
+                    <quote>On his way, Deshan had asked an old woman
+                        to give him something to eat, in order “to refresh his mind”. She asked
+                        him: “What kind of texts are you carrying with you?” “The commentary
+                            (<hi rend="italic">chaoshu </hi>
+                        <foreign xml:lang="zh">鈔疏</foreign>) by Qinglong <foreign xml:lang="zh">青龍</foreign>.”<note>Qinglong is Daoyin <foreign xml:lang="zh">道氤</foreign>,
+                            whose <hi rend="italic">Diamond Sutra</hi> commentary is extant among the Dunhuang manuscripts: T#2733, 85: 8c23–23b23; T#2741, 85: 141a12–154b8.</note>
+                        “Which scripture does it explain?” Deshan answered: “The <hi rend="italic">
+                            Diamond Sutra</hi>.” Then the old woman
+                        said: “I have a question! If you answer well, I will offer you a
+                            refreshment, if not, go your way! The sutra says: ‘There is no
+                            attaining the mind of the past, no attaining the mind of the present,
+                            and no attaining the mind of the future’ (<foreign xml:lang="zh">過去心不可得，現在心不可得，未來心不可得</foreign>; *18b.7). Now, which mind is it that you
+                        want to refresh?” Deshan did not know how to answer, but asked the old
+                            woman to show him the way to Longtan.<note>
+                            <hi rend="italic">Commentary
+                                for Clearing up and Explaining the Essentials of the Ritual Amplification of 
+                                the Diamond [Sutra]</hi>: <foreign xml:lang="zh">“德山宣鑒……路上，見一婆子因歇息買餅點心。婆指擔云：‘這個是甚麽文字？’師曰：‘《青龍鈔疏》。’婆云：‘講何經耶？’師曰：‘《金剛經》。’婆云：‘我有一問，如若答得，吾施一齋；若答不得，別處去買。’婆問云：‘《金剛經》道：“過去心不可得，見在心不可得，未來心不可得。”未審上人點那個心？’師無語。婆云：‘饒汝講得千經論，一向臨機下口難。’遂指往參龍潭信禪師。”</foreign>  R, 92: 363a5–11. The text in <hi rend="italic">The Pass Without Gate of the Chan School</hi> by Wumen Huikai  reads slight differently: <foreign xml:lang="zh">“德山……及到澧州路上，問婆子買點心。婆云：‘大德車子內是甚麼文字?”山云：‘《金剛經抄疏》。’婆云：‘只如經中道：“過去心不可得，見在心不可得，未來心不可得。”大德要點那箇心?’德山被者一問，直得口似匾檐。然雖如是，未肯向婆子句下死却。遂問婆子，近處有甚麼宗師。婆云：‘五里外有龍潭和尚。’”</foreign> T#2005, 48: 296c3–10.
+                        </note>
+                    </quote>
+                    <p>Juelian remarks on this: </p>
+                    <quote>Only [after this break-through] did he understand
+                            that the mind is beyond the sphere of verbal teachings (<foreign xml:lang="zh">心出言教外</foreign>),
+                                as <foreign xml:lang="sa">Śākyamuni</foreign> said that he, during the 49 years [of
+                        his teaching], never uttered a single word (<foreign xml:lang="zh">所以釋迦云：“吾四十九年，未嘗說一字”</foreign>). And Bodhidharma said: “[This is] directly
+                        pointing at the intrinsic mind which is original Buddhahood (<foreign xml:lang="zh">達磨曰：“直指本心，本來是佛</foreign>); that is, 
+                                a separate transmission outside the teachings, not grounded in
+                                textual propositions” (<foreign xml:lang="zh">不立文字，教外別傳”</foreign>), in order
+                        that people may not be stuck in words and appearances (<foreign xml:lang="zh">使人不泥文字名相</foreign>).<note>
+                            <hi rend="italic">Commentary
+                            for Clearing up and Explaining the Essentials of the Ritual Amplification of 
+                            the Diamond [Sutra]</hi>. R, 92: 363a13–15.</note>
+                    </quote>
+                </div>
+                <div>
+                    <head>Interpretative Formulas</head>
+                    <p>The <hi rend="italic">Diamond Sutra</hi> is probably the scripture most widely commented on in China. It is
+                        well-known that, in the Chan school, Hongren <foreign xml:lang="zh">弘忍</foreign> (601–674) replaced the <hi rend="italic">Sutra on Arrival in <foreign xml:lang="sa">Laṅkā</foreign>
+                        </hi>
+                            (<hi rend="italic">
+                            <foreign xml:lang="sa">Laṅkā­vatāra-sūtra</foreign>
+                        </hi>, <hi rend="italic">Ru lengqie jing </hi>
+                        <foreign xml:lang="zh">入楞伽經</foreign>) by the <hi rend="italic">Diamond Sutra</hi>.
+                            But in fact, this scripture was studied everywhere by Buddhists in China.
+                        Even if we do not take literally the hint in the <hi rend="italic">
+                            Diamond Sutra</hi> commentary ascribed to Huineng <foreign xml:lang="zh">慧能</foreign>  (638–713),<note>
+                            <hi rend="italic">Explanations and Connotations of the Diamond Sutra</hi> (<hi rend="italic">Jingang jing jieyi</hi>
+                            <foreign xml:lang="zh">金剛經解義</foreign>). R, 38: 660a–693b.</note> who speaks of more than
+                        eight hundred commentaries already being available in his time,<note>Ibid., R, 38: 660a6.</note> we
+                        get a sense of the number of commentaries written on this single scripture.
+                        At present, there may be just about eighty commentaries surviving, composed before the end of the Qing dynasty (1644–1911). The tradition has suffered huge
+                        losses as a result of the An Lushan <foreign xml:lang="zh">安祿山</foreign>
+                        rebellion (756), and the Huichang <foreign xml:lang="zh">會昌</foreign>
+                        persecution of the Dharma (845), and, generally, by the vicissitudes
+                        of history.</p>
+                    <p>The traditional monastic catalogs did not record the Chinese commentaries.
+                        The oldest East Asian catalog that actually lists commentaries
+                        seems to be Uich’on’s <foreign xml:lang="zh">義天</foreign> (1055–1107) <hi rend="italic">Newly Compiled Comprehensive
+                            Record of the Canonical Works of the Various Schools</hi>  (<hi rend="italic">Sinp’yon chejong kyojang ch’ongnok</hi>
+                        <foreign xml:lang="zh">新編諸宗教藏總錄</foreign>).<note>T#2184, 55: 1166a6–1178c8.</note> In addition, we have several Japanese
+                        catalogs and archival records of texts brought from China. An important
+                        index is <foreign xml:lang="ja">Eichō’s </foreign>
+                        <foreign xml:lang="zh">永超</foreign> (1003–1094) <hi rend="italic">Catalog of the Transmission of the Light to the Eastern Regions</hi> (<hi rend="italic">
+                            <foreign xml:lang="ja">Tōiki dentō mokuroku</foreign>
+                        </hi>
+                        <foreign xml:lang="zh">東域傳燈目錄</foreign>), which lists 44 <hi rend="italic">
+                                Diamond Sutra</hi> commentaries, only six of which are extant today.</p>
+                    <p>The <hi rend="italic">Diamond</hi> commentators work with three major
+                        interpretative formulas. Two of them, widely studied in China, belong to the Indian <foreign xml:lang="sa">Yogācāra</foreign>
+                        tradition: One is ascribed to <foreign xml:lang="sa">Asaṅga</foreign>
+                        (Wuzhu <foreign xml:lang="zh">無著</foreign>, ca. 310–390),<note>T#1510a, 25: 757a2–766a29; T#1510b, 25: 766b2–781a24.</note> and the other to Vasubandhu (Tianqin <foreign xml:lang="zh">天親</foreign> or Shiqin <foreign xml:lang="zh">世親</foreign>, ca. 320–400).<note>T#1511, 25: 781b2–797b6.</note>
+                        They were translated in the sixth and the early seventh centuries, respectively,
+                        and would eventually directly or indirectly illuminate the whole exegetic
+                        tradition. These two approaches would remain authoritative until the twelfth century, and
+                        even after that did not become obsolete.
+                        
+                        There is also one interpretation ascribed to Xiao Tong <foreign xml:lang="zh">蕭統</foreign>  (501–531), crown-prince
+                            Zhaoming <foreign xml:lang="zh">昭明太子</foreign>, that began to play a
+                        demonstrably significant role only from the twelfth century onward.
+                        </p>
+                    <p>All three main interpretative formulas—by <foreign xml:lang="sa">Asaṅga</foreign>, Vasubandhu and
+                        Xiao Tong—function as exegetic
+                            frames that read the <hi rend="italic">Sutra</hi> in a particular way:</p>
+                    <div>
+                        <list>
+                            <item>
+                                <foreign xml:lang="sa">Asaṅga</foreign> interprets the scripture in
+                                terms of its specific practice implications, that is, as 18 steps of contemplation
+                                (<hi rend="italic">xingxiang suo zhu chu</hi>
+                                <foreign xml:lang="zh">行相所住處</foreign>). </item>
+                            <item>Vasubandhu reads the scripture as a sequence of 27 doubts to be overcome
+                                    (<hi rend="italic">suo duanyi</hi>
+                                <foreign xml:lang="zh">所斷疑</foreign>),
+                                regarding the emptiness of all phenomena, while the scripture itself
+                                enables the over­ coming (<hi rend="italic">nengduan </hi>
+                                <foreign xml:lang="zh">能斷</foreign>). </item>
+                            <item>Xiao Tong summarizes the thought of the respective sutra passages,
+                                all the while closely following the wording of the sutra.
+                            </item>
+                        </list>
+                    </div>
+                    <p>
+                        <foreign xml:lang="sa">Asaṅga’s</foreign> and Vasubandhu’s interpretations
+                        often served as a point of departure for the <hi rend="italic">Diamond Sutra</hi> commentators.
+                            Although <foreign xml:lang="sa">Asaṅga’s</foreign>,
+                        which was structurally more complex, seemed to be used slightly less often
+                        than Vasubandhu’s, both treatises are listed in the catalogs and were
+                        included in the collections of scriptures. Vasubandhu’s treatise discusses
+                        the scripture on the foil of the 77 stanzas (<hi rend="italic">
+                            <foreign xml:lang="sa">gāthā</foreign>
+                        </hi>), which in China were traditionally ascribed
+                        to Maitreya. Due to their connection to the Buddha Maitreya of the future,
+                        these Indian commentaries always enjoyed a particular appreciation in China.
+                        The Chinese exegesis, allegedly, relied on a further interpretation directly
+                        from the mouth of Maitreya, in that bodhisattva Fu—an incarnation of Maitreya—had clarified the scripture in seven times seven
+                        stanzas.<note>
+                            <hi rend="italic">Verses on
+                                the Diamond Sutra by Bodhisattva Fu of the Liang Dynasty</hi>. T#2732, 85: 1a2–8c20.</note> This influential commentary shows, in an exemplary fashion, the connections between
+                        distinct exegetic positions, that is, <foreign xml:lang="sa">Mādhyamika</foreign>, <foreign xml:lang="sa">Yogācāra</foreign>
+                             and <foreign xml:lang="sa">Tathā­gata­garbha</foreign>. This trend toward working with the scripture in
+                        order to reformulate one’s understanding of the Dharma becomes ever more pronounced
+                        with the later exegesis. The <hi rend="italic">Diamond Sutra</hi> in its succinct statement of the primary Mahayana
+                            teachings had thus come to serve as a major foil supporting the ongoing study of and meditation on the Buddha’s core
+                        teachings.</p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

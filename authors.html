@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Names index · Stone Sutras</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <h1 id="page-h"></h1>
+    <div class="toolbar">
+      <input type="search" id="q" placeholder="">
+      <span class="pill-row" id="types"></span>
+      <span class="result-count" id="count"></span>
+    </div>
+    <div id="body"><div class="spinner">…</div></div>
+  </main>
+
+  <script>
+  SS.ready(async () => {
+    const { el, T, fetchJSON, onLang, param, debounce, DATA } = SS;
+
+    let raw = {};
+    try { raw = await fetchJSON(DATA + '/authority/index.json'); }
+    catch (e) {
+      console.error(e);
+      document.getElementById('body').innerHTML =
+        '<p class="notice">' + SS.esc(T('Could not load the names index.', '無法載入人名索引。')) + '</p>';
+      return;
+    }
+
+    // Build the filtered array once: keep only entries with a non-empty en or zh.
+    const ALL = [];
+    for (const [id, v] of Object.entries(raw)) {
+      const en = (v.en || '').trim(), zh = (v.zh || '').trim();
+      if (!en && !zh) continue;
+      const variants = Array.isArray(v.variants) ? v.variants.filter(s => (s || '').trim()) : [];
+      const hay = (en + ' ' + zh + ' ' + variants.join(' ')).toLowerCase();
+      ALL.push({ id, en, zh, type: v.type || '', variants, hay, key: (en || zh) });
+    }
+    ALL.sort((a, b) => a.key.localeCompare(b.key));
+    const TOTAL = ALL.length;
+
+    let query = (param('q') || '').trim();
+    let typeFilter = 'all';   // all | personal | corporate
+
+    const TYPES = [
+      ['all', 'All', '全部'],
+      ['personal', 'Persons', '人名'],
+      ['corporate', 'Corporate bodies', '團體']
+    ];
+    const tagLabel = t => t === 'corporate'
+      ? T('Corporate body', '團體')
+      : T('Person', '人物');
+
+    function filtered() {
+      const q = query.toLowerCase();
+      return ALL.filter(r => {
+        if (typeFilter !== 'all' && r.type !== typeFilter) return false;
+        if (q && !r.hay.includes(q)) return false;
+        return true;
+      });
+    }
+
+    function renderRows(rows) {
+      const ul = el('ul', { class: 'list' });
+      for (const r of rows) {
+        const main = el('span', null,
+          r.en ? el('span', { text: r.en }) : null,
+          r.en && r.zh ? ' ' : null,
+          r.zh ? el('span', { class: 'cjk', text: r.zh }) : null,
+          el('span', { class: 'tag', text: tagLabel(r.type) }));
+        const kids = [main];
+        if (r.variants.length) {
+          kids.push(el('div', { class: 'small', text: r.variants.join(' · ') }));
+        }
+        ul.append(el('li', null, kids));
+      }
+      return ul;
+    }
+
+    const CAP = 200;
+    function render() {
+      document.getElementById('page-h').textContent = T('Names index', '人名索引');
+
+      const qi = document.getElementById('q');
+      qi.placeholder = T('Search persons and corporate bodies…', '檢索人物與團體…');
+      qi.value = query;
+      qi.oninput = debounce(() => { query = qi.value.trim(); paint(); }, 200);
+
+      const tp = document.getElementById('types'); tp.innerHTML = '';
+      for (const [val, en, zh] of TYPES) {
+        const b = el('button', {
+          class: 'btn' + (typeFilter === val ? ' primary' : ''),
+          text: T(en, zh)
+        });
+        b.onclick = () => { typeFilter = val; render(); };
+        tp.append(b);
+      }
+
+      paint();
+    }
+
+    function paint() {
+      const body = document.getElementById('body'); body.innerHTML = '';
+      const note = el('div', { class: 'small', text: T(
+        'Authorities are chiefly modern scholars and corporate bodies — the reference layer behind the bibliography.',
+        '規範記録以現代學者及團體為主，為參考文獻之底層。') });
+
+      if (!query) {
+        // Default view: hint + total count + first 100 by name.
+        body.append(el('p', { class: 'notice', text: T(
+          'Search persons and corporate bodies by name.',
+          '依名稱檢索人物與團體。') }));
+        const pool = filtered();
+        document.getElementById('count').textContent = T(
+          `${pool.length} names`, `共 ${pool.length} 條`);
+        const shown = pool.slice(0, 100);
+        body.append(renderRows(shown));
+        if (pool.length > shown.length) {
+          body.append(el('p', { class: 'muted', text: T(
+            `Showing ${shown.length} of ${pool.length} — type to search.`,
+            `顯示 ${shown.length} / ${pool.length} 條，輸入以檢索。`) }));
+        }
+        body.append(el('p', null, note));
+        return;
+      }
+
+      const pool = filtered();
+      document.getElementById('count').textContent = T(
+        `${pool.length} of ${TOTAL} names`, `${pool.length} / ${TOTAL} 條`);
+      if (!pool.length) {
+        body.append(el('p', { class: 'muted', text: T('No names match.', '無符合條件的名稱。') }));
+        body.append(el('p', null, note));
+        return;
+      }
+      const shown = pool.slice(0, CAP);
+      body.append(renderRows(shown));
+      if (pool.length > shown.length) {
+        body.append(el('p', { class: 'muted', text: T(
+          `Showing ${shown.length} of ${pool.length}. Refine your search.`,
+          `顯示 ${shown.length} / ${pool.length}，請縮小檢索範圍。`) }));
+      }
+      body.append(el('p', null, note));
+    }
+
+    onLang(render);
+  });
+  </script>
+</body>
+</html>

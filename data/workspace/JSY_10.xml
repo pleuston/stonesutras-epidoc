@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_10">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪10號：汪坦《汪玉〈文論〉》刻銘，明嘉靖四十一年</title>
+                <title xml:lang="en">JSY 10: Wang Tan, Wang Yu’s “Discourse on Literature,” 1562</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_10</idno>
+                        <idno type="EDEp">JSY_10</idno>
+                        <idno type="jinshi">sutra-000152</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 10: Wang Tan, Wang Yu’s “Discourse on Literature,” 1562</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="303"/>
+                                        <height quantity="374"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="7" writtenLines="11" style="writing-mode: vertical-rl">
+                                    <ab>U形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="9" max="11"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1562" when-custom="嘉靖:41" period="sino:dynasty:ming" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D5_r_05_total_G7SB5630.tif">Mount Tai, inscription JSY 10; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D05_r_C05_total_G7S99962.jpg">Position of JSY 10 on top of the Confucian Rock; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_10"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>二《典》、三《謨》之文，旭日之初升也。文王、周公、孔子之文，大明之麗天也。“先甲
+<lb n="2"/>三日，後甲三日。先庚三日，後庚三日。”“<g>皷</g>之以雷霆，潤之以風雨。日月運行，
+<lb n="3"/>一寒一暑。” 出之自然，而<g>與</g>造化同其妙。子思、孟子之文，如江河之行地，混 
+<lb n="4"/>混乎，迎之不知其所來，<g>随</g>之不知其所止。董仲舒，漢文之純者乎。賈<g></g>，漢
+<lb n="5"/>文之傑者乎。韓愈之文，唐之雄。歐氏、蘇氏之文，宋之選。韓<g>與</g>歐、蘇，亦殫厥
+<lb n="6"/>力矣。宋之文，不及唐。唐之文，不及漢。然皆時物也。不及而後成文，妄欲加
+<lb n="7"/>焉，則非文矣。周子、張子，得子思、孟子之心。而其生也，則固後之千數百年
+<lb n="8"/>矣。生<g>扵</g>千<g>数</g>百年之後，而欲出其言<g>扵</g>千數百年之前。可同者，心也。不可
+<lb n="9"/>同者，氣也。是故發<g>扵</g>外也，同；而充乎其内也，異。周之淳，張之勁，則又南北
+<lb n="10"/>之分也。程子，得其心而<g>随</g>其時者也。是故發<g>扵</g>外也，異；而充乎其内也，同。
+<lb n="11"/>朱子之文，比之程子，加飾焉。子思、孟子之文，未有意<g>扵</g>飾而自飾。周、程、朱
+<lb n="12"/>子之文，有意<g>扵</g>飾而後飾，時也。程子，得其意而不計其飾者也。由孟子而 
+<lb n="13"/>上，由周子而下，其文也，所以載道。是故文<g>與</g>道合之而為一。韓氏、歐、蘇氏
+<lb n="14"/>之文，所以勝道。是故文<g>與</g>道<g>離</g>之而為二。餘子者，<g>就</g>其所至，而文從焉者
+<lb n="15"/>也。王通之《中說》、楊雄之《法言》，何為者邪？不得其心而徒襲<g>取</g>其口語，譬則
+<lb n="16"/>木雕<g>泥</g>塑，而不自知其為無用之物也。悲夫！夫文以時為至，老子、孫子皆
+<lb n="17"/>時而至焉者也。道其道，術其術，故君子羞<g>稱</g>焉。時也者，天地不<g>能</g>違，而况
+<lb n="18"/><g>扵</g>人乎！况<g>扵</g>人之言乎！<persName>默休居士 汪 玉</persName>著。不肖男<persName>坦</persName>書，<g>并</g>禮約摹勒登
+<lb n="19"/>石。 明嘉靖壬戌歲仲秋朔日。 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The two Canons and the three Counsels are the rising of the morning sun.“The two Canons and the three Counsels 二《典》、三《謨》” refer to the Canon of Yao 堯典, the Canon of Shun 舜典 and to the Counsel of the Great Yu 大禹謨, the Counsel of Gao Tao 皋陶謨, and Yi and Ji 益稷, in the Book of Documents (Shangshu 尚書). Translation in 15–90; 1–12. The author accepts the traditional attribution of these texts to semi-legendary emperors, but these parts of the Book of Documents are now believed to date from the last centuries BCE. See Edward L. Shaughnessy “Shang shu 尚書 (Shu ching 書經)” in 376–393; 120–167. The writings of King Wen [Ji Chang 姬昌; first half of eleventh century BCE], of the Duke of Zhou [Ji Dan 姬旦; middle of eleventh century BCE], and of Confucius [Kong Qiu 孔丘; 551–479 BCE] are the great brightness that makes the sky beautiful. “Three days before a jia day, three days after a jia day; three days before a geng day, three days after a geng day.” “Arouse them with thunder and lightning; nourish them with wind and rain. Sun and moon follow their courses, so it is now hot, now cold.” [Their writings] emerge in a natural process, sharing in the wonders of creation itself. The writings of Zisi 子思 [Kong Ji 孔伋; ca. 483–402 BCE] and Mencius [Meng Ke 孟軻; 372–289 BCE] are like the coursing of rivers and streams over the earth, mingling. Encountering them, we do not know where they come from; following them, we do not know where they end. The writings of Dong Zhongshu [董仲舒; 179–104 BCE] are truly the purity of the Han. The writings of Jia [Yi 賈誼; 200–168 BCE] are truly the excellence of the Han. The writings of Han Yu [韓愈; 768–824] are the heroism of the Tang. The writings of Mr. Ou [Ouyang Xiu 歐陽脩; 1007–1072], and Mr. Su [Su Shi 蘇軾; 1037–1101] are the select of the Song. Han, Ou, and Su put forth their utmost. But the writings of the Song do not reach those of the Tang; and those of Tang do not reach those of the Han. Yet these [writings] are all products of their time. If those who do not reach [the ancients] later compose writings and foolishly desire to add [ornamentation], then this is not [true] writing.</p>
+                <p>Master Zhou [Zhou Dunyi 周敦頤; 1017–1073] and Master Zhang [Zhang Zai 張載, 1020–1077] attained the mind of Zisi and Mencius. Yet they were undoubtedly born a thousand and several hundred years later. Born a thousand and several hundred years later, yet they wanted to bring forth their words as [those who wrote] a thousand and several hundred years earlier. Yet where [Zhou and Zhang] could be equal [with the ancients], was only the mind; where they could not be equal, was the power of expression. Hence, what they expressed outwardly looked the same, but what filled [their texts] inwardly was different. Zhou’s mellowness and Zhang’s forcefulness were due to the differences between the south and the north.</p>
+                <p>Masters Cheng [Cheng Yi 程頤; 1036–1107, and Cheng Hao 程顥; 1032–1085] also attained their [Zisi’s and Mengzi’s] mind but followed their own time. Hence what they expressed outwardly was different, but what filled them inwardly was the same. Compared with those of Masters Cheng, Master Zhu’s [Zhu Xi 朱熹; 1130–1200] writings are more embellished. The writings of Zisi and Mencius were not intended to be embellished, but were beautiful in themselves. The writings of Masters Zhou, Cheng, and Zhu were intended to be embellished, and thus were then embellished—such was the time. Masters Cheng were those who realized their intentions but disregarded embellishment.</p>
+                <p>As to Mencius and those before him, Master Zhou and those after him—their writings are intended to convey the Way. Therefore their writings and the Way were integrated and one. The writings of Mr. Han, Messrs. Ou and Su are intended to surpass the Way. Therefore their writings and the Way were separate and of two natures.</p>
+                <p>The other masters reached as far as they could, but their writings only followed along. Wang Tong’s [王通; 584–617] Talking about the Mean (Zhong shuo 中説) and Yang Xiong’s [揚雄; 53–18 BCE] Stern Sayings (Fa yan 法言)—what do they accomplish? They do not attain the mind [of Zisi and Mencius], but only parrot their speech, like wooden carvings or clay statues that do not have the self-awareness that they are useless things. How sad!</p>
+                <p>Now, in literature the aim is to be in tune with the time. Laozi 老子 [sixth century BCE] and Sunzi 孫子 [545–470? BCE] were both in tune with their time, and thereby reached their aim, but one talks way too much about his own way and the other crafts his own craft. Thus men of noble character are embarrassed to give them praise. Time is something that even Heaven and Earth cannot act against. How much less can human beings? How much less can the words of human beings!</p>
+                <p>Composed by the Silently Resting Retired Scholar 默休居士 Wang Yu 汪玉 [1481–1529]. Calligraphy by his unworthy son [Wang] Tan 汪坦, copied and carved into the rock by [Wang] Liyue 汪禮約. First day of the middle month of autumn, in the renxu year of the Jiajing reign of the Ming Dynasty [August 30, 1562].We are grateful to Paul Copp and Hans van Ess for critical remarks on the translation.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

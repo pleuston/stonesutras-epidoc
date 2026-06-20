@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="XL_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《佛説金剛般若波羅蜜經》</title>
+                <title xml:lang="en">Diamond Perfection of Wisdom Sutra</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">XL_2</idno>
+                        <idno type="EDEp">XL_2</idno>
+                        <idno type="jinshi">sutra-000402</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Diamond Perfection of Wisdom Sutra</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                                <condition>相當良好，但是上方數排中多字被風蝕或被磨滅 / fairly good; but in the upper rows, many characters are eroded or effaced</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19577</citedRange></bibl>
+                        <bibl><ref target="#Omura1915"/><citedRange unit="page">1: 542</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2000fID"/><citedRange unit="page">8</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Xianling_shrine_rub_sutras_DSC_8715_cut2.jpg">Rubbing of the Diamond Sutra taken from the west side of the Xianling shrine; photograph taken in 2018</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:XL_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《佛説金剛般若波羅蜜經》
+<lb n="29"/><supplied reason="lost">佛説</supplied>録文據石室刻文抄録，并以《大正藏》本《金剛般若波羅蜜經》（T#235，8：748c17－749c15）對勘出校。《大正藏》本無“佛説”二字。原石和拓片上此二字已不可辨識，但拓片中“波”字前有六字位置，故據時代相近的金川灣石窟所刻《金剛般若波羅蜜經》補“佛説”二字。<supplied reason="lost">金剛般若</supplied>波羅蜜<g>經</g>一卷■如是我聞：一時<g>佛</g>在<g>舍</g>衛國祇樹給孤獨園，與大比丘<g>衆</g>千二百五十人俱。<g>尒</g>時，<g rend="specialfont">𠀍</g><g>尊</g><g>食時</g>，著衣<g>持鉢</g>，入<g>舍</g>衛大城<g rend="specialfont">𠧒</g>本録文根據石室刻文抄録，并以《大正藏》本《佛説金剛般若波羅蜜經》（T#235）對勘出校。經題後或分段處空格，本録文以墨釘（■）標示。碑文的標准行字數是58字，個别行字數不等者，另外出校。
+<lb n="30"/><supplied reason="lost">食。扵其城中，次第乞已，還至</supplied><g>夲</g><supplied reason="lost">䖏。</supplied>飯食<g>訖</g>，<supplied reason="lost">收</supplied>衣<supplied reason="lost">鉢</supplied>，洗<g>足巳</g>，敷 坐 而<supplied reason="lost">坐。時，長</supplied>老湏菩提在大<g>衆</g>中即従坐<g>起</g>，偏袒右肩，右<g rend="specialfont">𦜔</g><g>著</g>地，合掌<g>恭敬</g>而白佛言：“<g>㠻</g>有！
+<lb n="31"/><g rend="specialfont">𠀍</g><g>尊</g>！<supplied reason="lost">如</supplied><g>来善</g><supplied reason="lost">護𢗁諸菩薩，</supplied>善付嘱諸<g>菩薩</g>。<g rend="specialfont">𠀍</g><g>尊</g>！<g>善男</g>子、善女人，發<supplied reason="lost">阿耨多羅</supplied>三<supplied reason="lost">𦴭</supplied>三<g>菩</g>提心，應云何住？云何<g>降伏</g>其心？”佛言：“<g>善㦲</g>，<g>善㦲</g>！<g>湏菩</g>提！如汝<g rend="specialfont">𠩄</g><g>說</g>：
+<lb n="32"/><supplied reason="lost">‘如来善護𢗁諸菩薩，善</supplied>付<supplied reason="lost">囑諸</supplied>菩<g>薩</g>。汝<g>今</g>諦聴，當<supplied reason="lost">為汝說。</supplied>善<g>男</g>子、<supplied reason="lost">善女</supplied>人，<g>發</g>阿<supplied reason="lost">耨多</supplied>羅三<g rend="specialfont">𦴭</g>三<g>菩</g>提心，應如是住，如是<g>降</g>伏其心。’唯然。<g rend="specialfont">𠀍</g><g>尊</g>！<g>願</g>樂欲<g>聞</g>。”■
+<lb n="33"/><supplied reason="lost">佛告湏菩提：“諸菩薩摩訶薩應如是降</supplied>伏其<supplied reason="lost">心：‘ 𠩄 有一切</supplied><g>衆</g>生<supplied reason="lost">之，</supplied><g>類</g><g rend="specialfont">𠰥</g>卵生、<g rend="specialfont">𠰥</g>胎生、<g rend="specialfont">𠰥</g>濕生、<g rend="specialfont">𠰥</g>化生，<g rend="specialfont">𠰥</g>有色、<g rend="specialfont">𠰥</g><g>无</g>色，<g rend="specialfont">𠰥</g>有想、<g rend="specialfont">𠰥</g><g>无</g>想、<g rend="specialfont">𠰥</g>非有想、 <g>若</g>非<g>无</g>想，
+<lb n="34"/><supplied reason="lost">我𣅜令入无餘涅槃而</supplied>滅度<supplied reason="lost">之。’如是滅</supplied>度<g>无</g>量<g>无</g><g rend="specialfont">𢿘</g><g>无</g><supplied reason="lost">邊衆</supplied>生，<supplied reason="lost">實</supplied><g>无</g><supplied reason="lost">衆</supplied>生<supplied reason="lost">得</supplied>滅<supplied reason="lost">度</supplied>者。何<supplied reason="lost">以</supplied>故？<g>湏菩</g>提！<g rend="specialfont">𠰥</g><g>菩薩</g>有我相、人相、<g>衆</g>生相、夀者相，即非<g>菩薩</g>。■<g rend="specialfont">𣸪</g>
+<lb n="35"/><supplied reason="lost">次，湏菩提！菩薩扵法，應无𠩄住，</supplied>行<supplied reason="lost">扵</supplied>布施，<supplied reason="lost">𠩄謂</supplied>不住<g>色</g>布<supplied reason="lost">施，</supplied>不住<supplied reason="lost">聲、香、未、觸、法布施。湏菩提！</supplied><g>菩</g><supplied reason="lost">薩</supplied>應如是布施，不住<g>扵</g>相。何以故？<g rend="specialfont">𠰥</g><g>菩薩</g>不住相布施，其
+<lb n="36"/><supplied reason="lost">福徳不可思量。湏菩提！扵意云</supplied>何？<supplied reason="lost">東方虚空</supplied>可思量不？”“不也，<g rend="specialfont">𠀍</g><supplied reason="lost">尊！”“湏</supplied>菩提！<supplied reason="lost">南</supplied>西<supplied reason="lost">北方</supplied>四維上下<g>虛</g>空可思量不？”“不也，<g rend="specialfont">𠀍</g><g>尊</g>！”“<g>湏</g>菩提！<g>菩薩无</g>住相布施<g>福徳</g>，
+<lb n="37"/><supplied reason="lost">亦𣸪如是不可思量。湏菩提！菩薩但</supplied>應如<supplied reason="lost">𠩄</supplied>教住。<supplied reason="lost">湏</supplied>菩提！<supplied reason="lost">扵意云何？可以身</supplied>相見如<g>来</g>不？”“不也，<g rend="specialfont">𠀍</g><g>尊</g>！不可以<g>身</g>相得見如<g>来</g>。何以故？如<g>来</g>相，即非
+<lb n="38"/>身相。”<supplied reason="lost">佛告</supplied>湏<supplied reason="lost">菩提：凡𠩄</supplied>有相，<supplied reason="lost">𣅜</supplied>是<g>虚妄</g>。<g rend="specialfont">𠰥</g>見諸相非相，則見如来。”■<supplied reason="lost">湏菩</supplied>提白<supplied reason="lost">佛</supplied>言：“<g rend="specialfont">𠀍</g>尊！頗有<g>衆</g>生，得聞如是言<g>說章</g><g rend="specialfont">𠯶</g>，生實信不？”<g>佛</g>告<g>湏</g>菩提：“莫作是
+<lb n="39"/><supplied reason="lost">說。如来滅後，後五百歲，有持</supplied>戒<g>脩</g>福者，<supplied reason="lost">扵</supplied>此<g>章</g><g rend="specialfont">𠯶</g><g>能</g>生信心，<supplied reason="lost">以此為實，</supplied>當知是人不<g>扵</g>一<g>佛</g>、二<g>佛</g>，三、四、五佛而種<g>善</g>根，已<g>扵无</g>量千<g>万</g>佛<g>𠩄</g>種諸<g>善</g>根，聞
+<lb n="40"/><supplied reason="lost">是章𠯶，乃至一𢗁生浄信者，湏菩</supplied>提！如<g>来</g><g rend="specialfont">𢘤</g>知<g rend="specialfont">𢘤</g>見，是諸衆生得如是<g>无</g><supplied reason="lost">量</supplied>福<supplied reason="lost">徳。</supplied>何以故？是諸<g>衆</g>生<g>无</g><g rend="specialfont">𣸪</g>我相、人相、<g>衆</g>生相、<g>夀</g>者相。<g>无</g>法相，<g>亦无</g>非法相。
+<lb n="41"/><supplied reason="lost">何以故？是諸衆生𠰥心取相，</supplied>則為<supplied reason="lost">著我、</supplied>人、<g>衆</g>生、<supplied reason="lost">夀</supplied>者。<g rend="specialfont">𠰥</g><supplied reason="lost">取法</supplied>相，即<supplied reason="lost">著</supplied>我、人、<g>衆</g>生、<supplied reason="lost">夀</supplied>者。何以故？<g rend="specialfont">𠰥</g><g>取</g>非法相，即<g>著</g>我、人、<g>衆</g>生、<g>夀</g>者，是故不應<g>取</g>法，不應<g>取</g>非
+<lb n="42"/><supplied reason="lost">法。以是義故，如来常說：‘汝</supplied><g>䒭</g><supplied reason="lost">比</supplied>丘，<supplied reason="lost">知我說</supplied>法，如筏喻者，法<supplied reason="lost">尚應</supplied><g>捨</g>，何<supplied reason="lost">况</supplied>非法。’■<supplied reason="lost">湏</supplied>菩提！<g>扵</g>意云何？如<g>来</g><supplied reason="lost">得</supplied>阿<g>耨</g>多羅三<g rend="specialfont">𦴭</g>三<g>菩</g>提耶？如<g>来</g>有<g rend="specialfont">𠩄</g><g>說</g>法耶？”<g>湏</g>
+<lb n="43"/> 菩提言：<supplied reason="lost">“如我解佛𠩄說義，无有㝎法名阿耨</supplied>多羅三<g rend="specialfont">𦴭</g>三<g>菩</g><supplied reason="lost">提，</supplied>亦<g>无</g>有<g>㝎</g>法，<supplied reason="lost">如</supplied><g>来</g>可<g>說</g>。何以故？如<g>来</g>法，<g rend="specialfont">𣅜</g>不可<g>取</g>、不可<g>說</g>、非法、非 法。<g rend="specialfont">𠩄</g>以者何？一<g>切</g>
+<lb n="44"/><supplied reason="lost">賢聖，𣅜以无為</supplied>法<supplied reason="lost">而有</supplied><g>差</g><supplied reason="lost">别。”</supplied>■“<g>湏</g>菩<supplied reason="lost">提！</supplied><g>扵</g>意云何？<g rend="specialfont">𠰥</g>人滿三千大千<g rend="specialfont">𠀍</g><supplied reason="lost">界</supplied>七寳<supplied reason="lost">以</supplied>用布施，是人<g rend="specialfont">𠩄𠊚</g><supplied reason="lost">福</supplied><g>徳</g>，寧<g>為</g>多不？”<g>湏</g>菩提言：“<g>甚</g>多，<g rend="specialfont">𠀍</g><g>尊</g>！何以故？是福<g>徳</g>
+<lb n="45"/><supplied reason="lost">即非𣸪福性，是故如来說</supplied>福<g>徳</g><supplied reason="lost">多。 ■𠰥</supplied><g rend="specialfont">𣸪</g><supplied reason="lost">有人，扵此經中受持，乃至四偈䒭，</supplied>為<supplied reason="lost">他</supplied>人<g>說</g>，其福<g>勝</g>彼。何<supplied reason="lost">以</supplied>故？<g>湏菩</g>提！一<g>切</g>諸<g>佛</g>，及諸<g>佛</g>阿<g>耨</g>多羅三<g rend="specialfont">𦴭</g>三<g>菩</g>
+<lb n="46"/><supplied reason="lost">提法， 𣅜従此經出。湏菩提！ 𠩄謂佛法者，即非佛法。 ■ 湏菩提！扵意</supplied>云<supplied reason="lost">何？湏陁</supplied>洹<supplied reason="lost">能</supplied>作<supplied reason="lost">是</supplied><g rend="specialfont">𢗁</g>：‘我得<g>湏</g>陁洹果。’不？”<g>湏</g>菩提言：“不也，<g rend="specialfont">𠀍</g><g>尊</g>！何以故？<g>湏</g>陁洹名<g>為</g>入
+<lb n="47"/><supplied reason="lost">流，而无𠩄入，不入色、聲、香、味、觸、法，是名湏陁洹。”“湏菩提！扵意云何？斯陁</supplied>含<supplied reason="lost">能作是</supplied><g rend="specialfont">𢗁</g>：‘<supplied reason="lost">我得</supplied>斯陁含果。’不？”<g>湏菩</g>提言：“不也，<g rend="specialfont">𠀍</g><g>尊</g>！何以<supplied reason="lost">故？斯</supplied>陁<g>含</g>名一往<g>来</g>，而
+<lb n="48"/><supplied reason="lost">實无往来，是名斯陁含。”“湏菩提！扵意云何？阿那含能作是𢗁：‘我得阿那含果。’不？”湏菩提言：“不也，𠀍尊！</supplied>何以故？阿<g>那含</g>名<g>為</g>不<g>来</g>，而<supplied reason="lost">實</supplied><g>无来</g>，是故名阿<g>那含</g>。”
+<lb n="49"/><supplied reason="lost">“湏菩提！扵意云何？阿羅漢能作是𢗁‘我得阿羅漢道。’不？”湏菩提言：“不也，𠀍尊！何以故？實无有法名阿羅漢。𠀍尊！𠰥阿羅漢</supplied>作是<g rend="specialfont">𢗁</g>：‘我得<supplied reason="lost">阿羅漢</supplied>道。’即為著
+<lb n="50"/><supplied reason="lost">我、人、衆生、夀者。𠀍尊！佛說我得无諍三昧，人中㝡為第一，是第一離欲阿羅漢。我不</supplied>作是<g rend="specialfont">𢗁</g>：‘我<supplied reason="lost">是離欲阿</supplied>羅<supplied reason="lost">漢。’</supplied><g rend="specialfont">𠀍</g><supplied reason="lost">尊！</supplied>
+<lb n="51"/><supplied reason="lost">我𠰥作是𢗁：‘我得阿羅漢道。’𠀍尊則不說湏菩提是樂阿蘭那行者！以湏菩提實无𠩄行，而</supplied>名<g>湏</g><supplied reason="lost">菩提是樂阿蘭那行。”</supplied>
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="Rubbing">坐</lem><rdg wit="T_235_2">座</rdg></app>
+<app><lem wit="Rubbing">坐</lem><rdg wit="T_235_3">座</rdg></app>
+<app><lem wit="Rubbing">若</lem><rdg wit="T_235_4"/></app>
+<app><lem wit="Rubbing"/><rdg wit="T_235_5">非</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>The Diamond Perfection of Wisdom Sutra has been translated into Western Languages numerous times, both from the Sanskrit and the Chinese versions. An authoritative translation from the Sanskrit is . An excellent translation of the Chinese text into German is 255–313. Among the many translations into English, a fairly recent one is .</p>
+            </div>
+        </body>
+    </text>
+</TEI>

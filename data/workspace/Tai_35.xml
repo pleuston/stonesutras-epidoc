@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tai_35">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">程守訓《開法藏臺》刻銘，1603年（？）</title>
+                <title xml:lang="en">Cheng Shouxun, Opening the Platform [for Preaching] the Canon of the Law, 1603?</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tai（摩崖原石）</repository>
+                        <idno type="inventory">Tai_35</idno>
+                        <idno type="EDEp">Tai_35</idno>
+                        <idno type="jinshi">sutra-000319</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Cheng Shouxun, Opening the Platform [for Preaching] the Canon of the Law, 1603?</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="99"/>
+                                        <height quantity="75"/>
+                                    </dimensions>
+                                </support>
+                                <condition>基本完好 / fairly good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="6" writtenLines="2" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="4" max="6"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D35_r_C14_part_G7SB3053.jpg">Mount Tai, rock carving Tai 35; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D35_DSC_0869.jpg">Rubbing of Tai 35; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="Momei_Tai35_3.jpg">Upper part of column 9 of Tai 35; photograph taken in 2016</ref></bibl>
+                        <bibl><ref target="Momei_Tai35_4.jpg">Lower part of column 9 of Tai 35; photograph taken in 2016</ref></bibl>
+                        <bibl><ref target="Momei_Tai35_6.jpg">The two characters reading xiyou 西逰; photograph taken in 2016</ref></bibl>
+                        <bibl><ref target="Tai_D35_r_C14_15_16_ov_0995.jpg">Location of Tai 35 in the row of inscriptions below the waterfall to the north of the sutra field; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tai_35"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>囗囗囗囗囗囗 
+<lb n="2"/>囗，行□□□能
+<lb n="3"/>□□。□□流水
+<lb n="4"/>□纓□，□□乎
+<lb n="5"/>開法藏臺。貝葉□風 
+<lb n="6"/>時呈逸，□□□雨□□
+<lb n="7"/>哀。西逰□□□□□， 
+<lb n="8"/>箕踞<g>䧺</g>□□□□。
+<lb n="9"/>鳳池舊史程守<supplied reason="lost">訓</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>... this excursion ... ... able ... ... flowing water ... tassel ..., alas! Opening the platform [for preaching] the canon of the Law, palm leaves ... the atmosphere ... appears untrammeled ... rain ... mourning ... the Journey to the West ... sitting at ease, a hero ... Inscribed by the former official of Phoenix Pond, Cheng Shou[xun].</p>
+            </div>
+        </body>
+    </text>
+</TEI>

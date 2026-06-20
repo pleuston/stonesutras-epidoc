@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="GS_C">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">崗山C 號：《觀無量壽佛經》經首序文</title>
+                <title xml:lang="en">GS C: Opening Passage from the Sutra on the Contemplation of the Buddha of Immeasurable Life</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>GS（摩崖原石）</repository>
+                        <idno type="inventory">GS_C</idno>
+                        <idno type="EDEp">GS_C</idno>
+                        <idno type="jinshi">sutra-000475</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>GS C: Opening Passage from the Sutra on the Contemplation of the Buddha of Immeasurable Life</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0580" n="大象二年七月三日" when-custom="大象:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted">大象二年七月三日</origDate>
+                            <origPlace corresp="place-gang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shieryanzhaijinshiguoyanlu"/><citedRange unit="page">7856</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9253</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991b"/><citedRange unit="page">452–453</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">51</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">304</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">124–130</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">148–150</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14844a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14486a</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14195b</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 39</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21153a</citedRange></bibl>
+                        <bibl><ref target="#Shieryanzhaijinshiguoyanlu"/><citedRange unit="page">7856b–7857a</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4365a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">9089a</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9253b</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">19–28</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1989"/><citedRange unit="page">45–46</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">18</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991b"/><citedRange unit="page">452–453</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">250–251</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">199–200</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">51</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">304</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">131</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">148–150</citedRange></bibl>
+                        <bibl><ref target="#Ledderose2009"/><citedRange unit="page">13–14</citedRange></bibl>
+                        <bibl><ref target="#Ledderose2013b"/><citedRange unit="page">155–158</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:GS_C"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>
+<lb n="T12n0365_0340c29"/>如是我聞：一時<persName>佛</persName>在王<g>舍</g><g rend="variant">城</g><g rend="standard">耆</g>闍崛山
+<lb n="02"/>中，
+<lb n="T12n0365_0341a01"/>與大比丘<g rend="variant">衆</g>千二百五十人<g rend="variant">俱</g>，<g rend="variant">菩</g><g rend="variant">薩</g>
+<lb n="03"/>三<g>万</g>二
+<lb n="T12n0365_0341a02"/>千，<persName>文殊師利</persName>法王子而為上<supplied reason="lost">首</supplied>。
+<lb n="04"/><g>尒</g>時， 王<g>舍</g>
+<lb n="T12n0365_0341a03"/>大<g rend="variant">城</g>有一太子，名<persName>阿闍世</persName>，隨
+<lb n="05"/>順<persName>調達</persName><g>惡</g>友
+<lb n="T12n0365_0341a04"/>之教，收執父王<persName>頻婆娑羅</persName>，
+<lb n="06"/>幽<unclear>閇</unclear><unclear>閑</unclear>置<g>扵</g>七重室
+<lb n="T12n0365_0341a05"/><g>内</g>，制諸<g rend="variant">羣</g>臣，一<g rend="variant">不</g>得
+<lb n="07"/><g>往</g>。<g rend="variant">國</g>大夫人名<persName>韋提希</persName>，<g>恭</g><g rend="variant">敬</g>大王，<g rend="variant">滲</g><g rend="variant">浴</g>
+<lb n="08"/>清淨，以<g>蘓</g><g rend="variant">蜜</g>和<g>麨</g>用<g>塗</g>
+<lb n="T12n0365_0341a07"/>其身，諸<g>瓔</g>珞中
+<lb n="09"/>盛蒲桃<g rend="variant">漿</g><g rend="variant">密</g>以上王。<g>尒</g>時
+<lb n="T12n0365_0341a08"/>大王食<g>麨</g>
+<lb n="10"/>飲<g rend="variant">漿</g>，求水漱口。漱口<g rend="variant">畢</g><g>已</g>，合
+<lb n="01"/>
+<lb n="T12n0365_0341a09"/>掌<g>恭</g><g rend="variant">敬</g>，向<g rend="standard">耆</g>闍<g>崛</g>
+<lb n="02"/>山<g rend="variant">遙</g><g rend="variant">礼</g><persName>世尊</persName>，而作是
+<lb n="03"/>言：
+<lb n="T12n0365_0341a10"/>“<persName>大目揵 連</persName>，<g>是</g>吾
+<lb n="04"/>親友。<g rend="standard">願</g><g>興</g><g rend="variant">慈</g>悲，
+<lb n="05"/><g>授</g>我八<g rend="variant">戒</g>。”
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Thus have I heard: At one time, the Buddha was on Mount Gṛdhrakūṭa , near the City of Rājagṛha , with a great gathering of 1,250 monks and 32,000 bodhisattvas, with the Prince of the Law, Mañjuśrī , as their leader. At this time, the Crown Prince of the City of Rājagṛha , named Ajātaśatru , following the teachings of the false friend Devadatta, seized his father, King Bimbisāra , and imprisoned him alone in a cell behind seven walls. He commanded the host of ministers that none should visit [the King]. But the Lady of the Realm, whose name was Vaidehī , revering the great King, bathed and cleansed herself, mixed curds and honey with flour and spread these over her body; her jewelry, she filled with grape juice, and in secret presented these to the King. At that time, the great King ate the flour and drank the juice and asked for water that he might rinse his mouth. Once he had rinsed his mouth, he placed together his palms in reverence, turned toward Mount Gṛdhrakūṭa , paid homage from afar to the World-Honored One , and said these words: “May the Great Maudgalyāyana , who is my intimate friend, arouse his compassion and bestow upon me the Eight Precepts!”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

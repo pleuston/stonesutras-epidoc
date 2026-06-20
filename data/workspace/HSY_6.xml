@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HSY_6">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">乞伏鋭元象二年造像題記</title>
+                <title xml:lang="en">Votive Inscription of 539 by Qifu Rui</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>HSY（摩崖原石）</repository>
+                        <idno type="inventory">HSY_6</idno>
+                        <idno type="EDEp">HSY_6</idno>
+                        <idno type="jinshi">sutra-000104</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Votive Inscription of 539 by Qifu Rui</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0539" when-custom="元象:2" period="sino:dynasty:dongwei" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-huangshicliff"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：已佚黄石崖6號刻經拓片。中國國家圖書館藏品，繆荃孫舊藏。刊於《北京圖書館藏中國歷代石刻拓本匯編》第6册：第54頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4278</citedRange></bibl>
+                        <bibl><ref target="#Lichengjinshixukao"/><citedRange unit="page">396</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong1996"/><citedRange unit="page">44</citedRange></bibl>
+                        <bibl><ref target="#Okada1997"/><citedRange unit="page">37</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">7</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="HSY_6.jpg">Rubbing A of HSY 6</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HSY_6"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>大<g>魏</g>元象二<g>秊</g>
+<lb n="2"/><g>歲</g>次己未三月
+<lb n="3"/><supplied reason="lost">廿</supplied>三日，車<g>騎</g>將
+<lb n="4"/><supplied reason="lost">軍、</supplied>左光禄大夫、
+<lb n="5"/><supplied reason="lost">齊</supplied>州長史、鎮城
+<lb n="6"/><supplied reason="lost">大</supplied>都督、<g>挺</g>縣<g>開</g>
+<lb n="7"/><supplied reason="lost">國</supplied><g>男</g>乞伏<g>鋭</g>，<g>昔</g>
+<lb n="8"/>值<g>賊</g><g>難</g>，<g>願</g><g>年</g>常
+<lb n="9"/>造像以<g>報</g>慈<g>恩</g>，
+<lb n="10"/><g>今</g><g>謹</g><g>竭</g>家資，<g>敬</g>
+<lb n="11"/>造弥<g>勒</g>石像一
+<lb n="12"/><g>堪</g>。依山營<g>搆</g>，妙
+<lb n="13"/><g>踰</g>神造。<g>仰</g><g>願</g>
+<lb n="14"/>帝祚永隆，宰輔
+<lb n="15"/><g>休</g>哲。次<g>願</g>七世
+<lb n="16"/>父母託生<g>浄</g>土，
+<lb n="17"/><g>值</g>佛聞法。<g>願</g>居
+<lb n="18"/>家眷<g>属</g>，命延位
+<lb n="19"/>崇，常與善<g>會</g>，<g>逮</g>
+<lb n="20"/>及<g>含</g>生同沐法
+<lb n="21"/>津。息毗<g>樓</g><g>舍</g>
+<lb n="22"/><g>兒</g>。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>On the [twenty]-third day of the third month of the second year of the yuanxiang era, an jiwei year of the Great Wei dynasty [April 26, 539], the Chariot and Horse General, Grand Master for Splendid Happiness to the Left, Governor of Qi Prefecture, Area-commander-in-chief of Commanderies and Towns, Dynasty-founding Baron of Ting County, Qifu Rui, who had on one occasion encountered danger with robbers, and vowed to repay the mercy [for being saved] by making images over the years, has now, with a sincere [mind], depleted his family fortune and, respectfully made a stone image of Maitreya in a niche, availing himself of the mountain in creating the space, a wonderfully exceeding, divine creation. Looking up, [Qifu Rui] prays that the Emperor’s reign will last forever, and that the prime minister will be outstandingly wise; next, he prays that his ancestors of seven generations will be reborn in the Pure Land to meet the Buddha and hear the Dharma.In 138, this part of the votive inscription is translated as follows: “We wish that the imperial house should flourish forever, that ministers safeguard wisdom. Then, we wish that our fathers and mothers of seven generations be reborn in the Pure Land, and can directly hear the dharma from the Buddha.” He prays that his family members may have a long life in a respected social position, and may perpetually take part in Buddhist assemblies, and that also all beings may bathe in the ford of the Dharma. Xi pi lou she er.202, considers this to be either a proper name or a Sanskrit charm.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

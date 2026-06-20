@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Sili_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">無滅滅”殘經旁造像題記</title>
+                <title xml:lang="en">Colophon Close to the Three-character Fragment of the Sutra Text</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Sili（摩崖原石）</repository>
+                        <idno type="inventory">Sili_2</idno>
+                        <idno type="EDEp">Sili_2</idno>
+                        <idno type="jinshi">sutra-000272</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Colophon Close to the Three-character Fragment of the Sutra Text</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="13"/>
+                                        <height quantity="13"/>
+                                    </dimensions>
+                                </support>
+                                <condition>尚佳，唯下方被毀 / good, but lower part destroyed</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="6" writtenLines="6" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="1" max="2"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0561" when-custom="武成:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-sili"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>Rubbing of Sili 2. Shandong Stone Carving Art Museum in Jinan; photograph taken in 2006.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">89</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">104</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">186</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2005"/><citedRange unit="page">8-9</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">12</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">182</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">51</citedRange></bibl>
+                        <bibl><ref target="#WuXugang2003"/><citedRange unit="page">351-352</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">12-13</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="SL_2.jpg">Rubbing of Sili 2</ref></bibl>
+                        <bibl><ref target="SL_r_colophon_561_total_2522.jpg">Mount Sili, rock carving Sili 2, photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Sili_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>大<g rend="variant">齊</g>皇建二年□□
+<lb n="2"/>佛弟子<persName>□臨類顯□□□</persName>
+<lb n="3"/><g rend="variant">敬</g>造<persName>弥勒</persName>下生□□
+<lb n="4"/>皇家師僧父母□□
+<lb n="5"/>普為一<g rend="variant">切</g>衆生□□
+<lb n="6"/>道<g rend="variant">善</g><g rend="variant">願</g>從□□□□
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem>從</lem><rdg wit="Ki">供</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>In the second year of the huangjian era of the Great Qi [dynasty] (561) […] […], the Buddha’s disciples […] lei […] […] […] respectfully made an [image of] Maitreya’s rebirth below […] […] the Imperial House, the teachers, the sangha, the parents […] […] and universally for all living beings […] […] the Way is wholesome, [we] pray that from [...] [...] [...] [...].</p>
+            </div>
+        </body>
+    </text>
+</TEI>

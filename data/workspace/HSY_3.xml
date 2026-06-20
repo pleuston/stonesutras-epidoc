@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HSY_3">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">帝主元氏法義卅五人孝昌二年造像題記</title>
+                <title xml:lang="en">Votive Inscription of 526 by 35 Members of a Buddhist Association Under the Imperial Lord of the Yuan Clan</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>HSY（摩崖原石）</repository>
+                        <idno type="inventory">HSY_3</idno>
+                        <idno type="EDEp">HSY_3</idno>
+                        <idno type="jinshi">sutra-000101</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Votive Inscription of 526 by 35 Members of a Buddhist Association Under the Imperial Lord of the Yuan Clan</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0526" when-custom="孝昌:2" period="sino:dynasty:beiwei" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-huangshicliff"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：已佚黄石崖3號拓片。京都大學人文科學研究所藏品，編號：NAN0292X。見京都大學人文科學研究所藏石刻拓本資料庫 。http://kanji.zinbun.kyoto-u.ac.jp/db-machine/imgsrv/takuhon/type_a/html/nan0292x.html，查詢於2016年7月7日。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Lichengjinshixukao"/><citedRange unit="page">395</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4235</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong1996"/><citedRange unit="page">44</citedRange></bibl>
+                        <bibl><ref target="#Okada1997"/><citedRange unit="page">37</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">6–7</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="HSY_3_Kyoto.jpg">Rubbing A of HSY 3</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HSY_3"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>大<g>魏</g>孝昌二<g>年</g>九月丁酉<g>朔</g>八日甲<g>辰</g>，
+<lb n="2"/>帝主元<g>氏</g>法<g>義</g><g>卅</g>五人<g>敬</g>造弥<g>勒</g>像一軀。普
+<lb n="3"/>爲四<g>恩</g>三<g>有</g>法<g>界</g><g>衆</g>生，<g>願</g><g>值</g>弥<g>勒</g>。
+<lb n="4"/>都<g>維</g><g>那</g>比丘<g>静</g>志、都維<g>那</g><g>楊</g><g>鹿</g>子、都<g>維</g><g>那</g>賈
+<lb n="5"/>道順、都<g>維</g><g>那</g><g>趙</g>伏<g>念</g>、比丘道雲、比丘洪<g>休</g>、<g>馮</g>道
+<lb n="6"/>葙、<g>鄧</g>恭伯、<g>張</g><g>惠</g>銀、<g>張</g>皇<g>思</g>、<g>張</g><g>社</g>生、<g>馬</g><g>僧</g>智、
+<lb n="7"/>皇外<g>龍</g>、<g>劉</g><g>歡</g>、<g>劉</g>市奴、陳<g>宜</g>德、王<g>難</g>生，
+<lb n="8"/><g>維</g><g>那</g><g>劉</g>阿<g>母</g>女、<g>維</g><g>那</g><g>趙</g><g>勝</g>姜、崔令<g>姿</g>、魚小<g>姬</g>、
+<lb n="9"/>白<g>舍</g><g>姬</g>、<g>趙</g><g>安</g><g>姬</g>、<g>薛</g><g>男</g>生、<g>張</g>金<g>姿</g>、王<g>肆</g><g>勝</g>、<g>張</g>女
+<lb n="10"/>珠、<g>劉</g><g>齋</g>、<g>劉</g><g>勝</g>、<g>郭</g><g>男</g>、西門清姜、<g>趙</g>迎<g>男</g>、
+<lb n="11"/>賈娥、<g>張</g>外<g>姿</g>、<g>貟</g>三<g>英</g>、<g>張</g><g>勝</g>姜、王伏<g>姬</g>、
+<lb n="12"/><g>趙</g>勾<g>男</g>、<g>趙</g><g>勝</g>姿、<g>劉</g>明<g>勝</g>、<g>趙</g><g>桃</g>女。
+<lb n="13"/>趙祖<g>憘</g>。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>On the eighth day, a jiachen day, of the ninth month, which started with a dingyou day, of the second year of the xiaochang 孝昌 era of the Great Wei dynasty [September 29, 526], under the Imperial Lord of the Yuan clan, 35 members from a Buddhist association respectfully made one image of Maitreya, universally for the four [kinds of] benefactors in the three kinds of existence [in the realm of desire 欲界, the realm of form 色界, and the formless realm 無色界], all sentient beings in the Dharma realm (dharmadhatu), praying that they will encounter Maitreya.Chief Overseer, Monk Jingzhi, Chief Overseer, Yang Luzi, Chief Overseer, Jia Daoshun, Chief Overseer, Zhao Funian, Monk Daoyun, Monk Hongxiu, Feng Daoxiang, Deng Gongbo, Zhang Huiyin, Zhang Huangsi, Zhang Shesheng, Ma Sengzhi, Huang Wailong, Liu Huan, Liu Shinu, Chen Yide, Wang Nansheng, Overseer, Liu Amunü, Overseer Zhao Shengjiang, Cui Lingzi, Yu Xiaoji, Bai Sheji, Zhao Anji, Xue Nansheng, Zhang Jinzi, Wang Sisheng, Zhang Nüzhu, Liu Zhai, Liu Sheng, Guo Nan, Ximen Qingjiang, Zhao Yingnan, Jia E, Zhang Waizi, Yuan Sanying, Zhang Shengjiang, Wang Fuji, Zhao Gounan, Zhao Shengzi, Liu Ming­sheng, Zhao Taonü, Zhao Zuxi.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

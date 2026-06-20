@@ -1,0 +1,571 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Introduction to volume Shandong 2</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shandong_volume2" xml:lang="en">Shandong Volume 2</title>
+                <title n="shandong_volume2" xml:lang="zh">山東省第二卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="2"/>
+            </seriesStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>Januar, 01 2015</date>
+                <respStmt>
+                    <name>SGZ</name>
+                </respStmt>
+                <item>file created</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="BiFei_shisong">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">《石頌》與品評</head>
+                <head type="author">畢<space n="2"/>斐</head>
+                <div>
+                    <p>《石頌》（鐵山2號）與《大集經》節文“穿菩提品”（鐵山1號）同處於鐵山碑形刻經址（<ptr target="Tie_baoping074.jpg"/>；<ptr target="Tie_1_with_drawings_a.jpg"/>），即《石頌》序文部分所說“約石圖碑”。《大集經》節文有明確紀年“皇周大像元年歲大淵獻八月庚申朔十七日丙子”。
+                        《石頌》記述了匡氏家族發起刊刻《大集經》節文的動機、參與者、刻經內容與刊刻過程。這篇《石頌》無確切紀年，其相對年代有待考訂；其撰者何人，迄今說法不一。</p>
+                    <p>6世紀至18世紀的文獻迄今未見討論鐵山刻銘的隻言片語。清代乾嘉時期，金石學興盛，鐵山刻銘備受關注，探討其史學、佛學及書學意義，對這些方面的關注持續了二百餘年。
+                        近年有關鐵山刻銘，尤其是《石頌》，出現了新的看法。<note>雷德侯<ref type="biblio" target="Ledderose2013a"/>和<ref type="biblio" target="Ledderose2013hangzhou"/>。</note>
+                        雷德侯研讀山東省北朝刻經，用力精進，他首先從寫作方式分析《石頌》，認為此文不僅是一篇佛教頌文，堪稱題跋這一文體的早期範例，<note>見本卷第<ptr type="infra" target="shisong_earliest_colophon_zh"/>頁。</note>
+                        這個頗具啟發性的見解非常重要。</p>
+                </div>
+                <div>
+                    <head>經典楷模</head>
+                    <p>《石頌》除了上述價值之外，也是一篇珍貴的早期藝術文獻。</p>
+                    <p>《石頌》就《大集經》節文書丹作出評判和描繪。此處明言書丹者為“大沙門安法師”，並褒揚其作為“珤翰”。此處所謂“珤翰”，意為珍迹，即傑作。藝術品中的傑作，自有評定標準。
+                        早在4世紀，中國藝術文獻已提出藝術傑作這一概念。顧愷之討論繪畫作品，標出“達畫”、“佳作”、“名作”，這些作品堪為範本。
+                        <note>《論畫》<ref type="biblio" target="lunhua">葉五b</ref>。亦見下文註<ptr type="footnote" target="BiFei8_zh"/>。</note>
+                        細讀顧愷之，可以歸納他的看畫方式和評畫標準。</p>
+                    <p>作為藝術品的書法，較之繪畫更早關注作品品質的高下，王羲之、王獻之、羊欣、虞龢等人均有相關論述。《石頌》撰者稱“安法師”所書《大集經》節文為“珤翰”，個中自有緣由。他的評定標準見於《石頌》：</p>
+                    <quote>
+                        <lg>
+                            <l>精跨羲、誕，<note>
+                                    <ptr target="Tie_rub_JN_2_1_jingkuaxidan.jpg"/>。</note>
+                            </l>
+                            <l>妙越英、繇。<note>
+                                    <ptr target="Tie_rub_JN_2_1_part_G7S91609_section.jpg"/>。</note>
+                            </l>
+                            <l>如龍蟠霧，</l>
+                            <l>似鳳騰霄。</l>
+                        </lg>
+                    </quote>
+                    <p>“羲”、“誕”、“英”、“繇”，即王羲之（303－361）、韋誕（179－253）、張芝（卒於190年前後）、鍾繇（151－230）。他們是《石頌》撰者心中的書法楷式。張芝、鍾繇至少在王羲之所生活的公元4世紀已是公認的書法名家，王羲之評點他們的楷書和行書，並流露出後來居上的抱負。
+                        <note>
+                            虞龢《論書表》：“王羲之書云：‘頃尋諸名書，鍾、張信為絕倫，其餘不足存。’又云：‘吾書比之鍾、張當抗行，張草猶當雁行。’”《論書表》<ref type="biblio" target="lunshubiao">葉五a</ref>。</note>
+                        至公元5世紀中葉，王羲之受到尊崇，虞龢在其《論書表》一文力倡此風。<note>谷口鉄雄<ref type="biblio" target="Taniguchi1966"/><!-- 第115－132頁 -->。
+                            范景中<ref type="biblio" target="FanJingzhong1999">第57頁</ref>。</note>歷經一個世紀，由《石頌》可知，王羲之的書名已播揚大江南北。</p>
+                    <p>在虞龢所處時代，與王羲之並列的是王獻之，他們父子與鍾、張同為“百代之楷式”。<note>《論書表》<ref type="biblio" target="lunshubiao">葉五b</ref>。</note>
+                        《石頌》撰者獨出新意，以韋誕取代王獻之。韋誕乃張芝弟子，“諸書並善，尤精題署……八分、隸書、章草、飛白入妙品，草迹亞乎索靖。”
+                        <note>《書林藻鑑》引《書斷》，見馬宗霍<ref type="biblio" target="MaZonghuo2003">第41頁</ref>。</note>韋誕作為一代書法楷模，並肩與王羲之，在中國書法史上大概僅見於此。</p>
+                    <p>韋誕是三國魏時人，當時公認的堪為楷式的名家是鍾繇、張芝，這說明有關書法評判的方式和標準已形成共識，只是文獻闕如，我們無從得知而已。現存早期藝術文獻，尤其是收錄於張彥遠《歷代名畫記》的顧愷之之作，
+                    有助於理解《石頌》中的一些問題。</p>
+                </div>
+                <div>
+                    <head>“精”與“妙”</head>
+                    <p>顧愷之讀畫經驗豐富，他的《論畫》一文嫺熟地使用品評術語，把圖像轉換為文字，成為中國古代藝術史的基本寫作方式。</p>
+                    <p>品評術語是中國古代藝術理論特定的一套語言體系，兼具描繪的功能與判定功能。品評術語形成的具體過程尚有待考訂，考察早期藝術文獻，可以確認品評術語所取用的語詞出自兵書、相術、月旦清議等領域。
+                        這類語源學材料或許與早期品評術語所針對的是繪畫作品中的人物題材有關。嚴格的品評術語先後見於畫論和書論，後來畫論與書論採用的語詞相互借用，並且與文論術語也互通有無。</p>
+                    <p>就現存文獻可知，品評術語在六朝時期流行於中國南方地區。至唐代後期，即9世紀中葉，張彥遠徹底清理品評術語，首次使這套語言體系涵蓋人物、山水、花鳥諸畫科，
+                        並連同史傳、著錄這兩種寫作確立了中國藝術史寫作的基本方式。</p>
+                    <p>《石頌》撰者在評判《大集經》書丹者採用的“精”與“妙”這兩個品評術語也見於顧愷之《論畫》一文，凡四見，<note xml:id="BiFei8_zh"><!-- 《歷代名畫記》<ref type="biblio" target="LidaiMinghuajiRare">第5卷，葉六b至七a</ref>。 -->
+                        甲、“著以臨見妙裁。”《論畫》<ref type="biblio" target="lunhua">葉六b</ref>。亦見艾惟廉<ref type="biblio" target="Acker1954_74">第2冊：第58頁</ref>。
+                        乙、“巧密於精思。”《論畫》<ref type="biblio" target="lunhua">葉六b</ref>。亦見艾惟廉<ref type="biblio" target="Acker1954_74">第2冊：第59頁</ref>。
+                        丙、“纖妙之迹。”《論畫》<ref type="biblio" target="lunhua">葉七a</ref>。亦見艾惟廉<ref type="biblio" target="Acker1954_74">第2冊：第59頁</ref>。
+                        丁、“其餘無不妙合。<ref type="biblio" target="lunhua">葉七a</ref>。亦見艾惟廉<ref type="biblio" target="Acker1954_74">第2冊：第60頁</ref>。
+                    </note>是面對具體作品《孫武》、《北風詩》、《七賢》諸作品評，均與繪畫技藝有關。在此值得注意的是，顧愷之在品評時所針對的是已經完成的具體作品，而不是設想中的作品。</p>
+                    <p>“精”、“妙”，至遲在公元3世紀已經見於藝術文獻。西晉時期，衛恒《四體書勢》一文，<note>《晉書》
+                        <ref type="biblio" target="Jinshu1974">第36卷；第4冊：第1061－1066頁</ref>。                        
+                        見中華書局點校本《晉書》卷三十六“衛恒本傳”。摘引數例：
+                        “古書跡有數種，其一卷論楚事者最為工妙。……
+                        略究其妙，韋誕師淳而不及也。……
+                        漢末又有蔡邕，采斯、喜之法，為古今雜形，然精密閑理不如淳也。……
+                        弘農張伯英者，因而轉精甚巧。……
+                        機微要妙，臨時從宜。”
+                        又，衛氏文轉引蔡邕《篆勢》有“體有六，篆為真，形要妙，巧入神”句，清光緒十六年藏修堂刻《書苑菁華》，明萬曆間揚州虞德燁刻《墨池編》本引作“文體有六篆沒，妙巧入神”，
+                        清刻諸本《墨池編》作“斯篆為真形，文體有六，妙巧入神”。
+                    </note>多處使用<!-- “精”、“妙”二字，用以評論作為藝術品的書法 -->。稍後的索靖，在其《草書狀》一文也使用這兩個術語：
+                        <quote>多才之英，篤藝之彥，役心精微，耽此文憲。……忽班班而成章，信奇妙之煥爛。<note>《晉書》
+                            <ref type="biblio" target="Jinshu1974">第60卷；第6冊：第1649頁</ref>。</note>
+                        </quote>                        
+                    “精”指書法家運筆之用心，“妙”則就書法作品而言。至公元8世紀初，張懷瓘對索靖評價甚高，並作引述：
+                        <quote>時人云：精熟至極，索不及張；妙有餘姿，張不及索。<note>《書斷》<ref type="biblio" target="shuduan">第186頁</ref>。</note>
+                        </quote>
+                    按“時人”指索靖同時代人，認為索靖功力不及張芝，而作品氣息或境界勝於張芝。</p>
+                    <p>繼索靖之後，王羲之沿用“精”、“妙”二字：
+                        <quote>
+                            張精熟過人。點畫之間皆有意，自有言所不盡，得其妙者。<note>《晉王右軍自論書》<ref type="biblio" target="Jinwangyoujun">第4頁</ref>。<ref type="biblio" target="FashuYaolu">第4頁</ref>。</note>
+                        </quote>
+                        “張”即張芝，王羲之對他的書法持見同索靖時人，如張懷瓘所述。此處之“妙”，是王羲之對書法高下的認知。</p>
+                    <p>至王羲之時代，“精”、“妙”作為品評書法的術語已然普遍使用，成為基本的書論用語。此後，顧愷之創造性地把這些術語由書論推而廣之，進入畫論領域。</p>
+                </div>
+                <div>
+                    <head>品評等級</head>
+                    <p>顧愷之除了拓展這兩個術語的使用範圍，
+                        還提出劃分藝術品等級的想法。<note>“此以巧曆，不能次其品也。”《論畫》<ref type="biblio" target="lunhua">葉六b</ref>。亦見艾惟廉
+                            <ref type="biblio" target="Acker1954_74">第2冊：第60頁</ref>，以及卜壽珊和時學顏
+                            <ref type="biblio" target="Bush_Shih1985">第24頁</ref>。
+                        </note>
+                        繼顧氏之踵，南朝謝赫著《畫品》，分畫家為六個品級。稍後庾肩吾（487－551）撰《書品》，歸納漢代以來書家為三品，每品再分上中下。</p>
+                    <p>庾肩吾生活的年代接近鐵山《石頌》的寫作時間。庾氏列上品之上的書家共三人，依次為張芝、鐘繇、王羲之。他說：
+                        <quote>張工夫第一，天然次之，衣帛先書，稱為草聖。鍾天然第一，功夫次之，妙盡許昌之碑，窮極鄴下之牘。王工夫不及張，天然過之；天然不及鍾，工夫過之。
+                            <note>《書品》<ref type="biblio" target="shupin">葉三a</ref>。</note>
+                        </quote>
+                        這一看法或許受到虞龢的影響，<note>虞龢《論書表》：“洎乎漢魏，鍾、張擅美。晉末二王稱英。”《論書表》<ref type="biblio" target="lunshubiao">葉五a</ref>。</note>也為《石頌》撰者接受。不過，庾氏並不看重韋誕，把他列入上品之下的九人之中，這一點與《石頌》撰者的看法不一致。</p>
+                    <p>上引庾氏所論對理解《石頌》撰者所謂“精跨羲、誕，妙越英、繇”，頗有助益，提供了重要的線索。</p>
+                    <p>庾肩吾推重的上品之上的三位書家之作具備兩個要求，一是“工夫”，一是“天然”，張芝、鍾繇在這兩方面最出色。</p>
+                    <p>“精跨羲、誕”之“精”，是就用筆而言，可對應庾肩吾所云“工夫”。在此，《石頌》撰者的看法不同於庾肩吾，而接近羊欣，
+                        <note>虞龢《論書表》：“（羊）欣又云：‘張字形不及右軍，自然不如小王。’”《論書表》<ref type="biblio" target="lunshubiao">葉五a－b</ref>。此句可結合本文所引庾肩吾所云“王工夫不及張”索解。</note>
+                        同時又有獨到的趣味，即推崇韋誕。從字面來看，《石頌》認為，最偉大的書家非王羲之、韋誕莫屬。後者在此備受推崇，或許與其擅名榜書有關。此類榜書彷彿鐵山的大字刻經，是展示於公眾的書蹟。</p><?cb?>
+                    <p>“妙越英、繇”之“妙”則相對於庾氏所說的“天然”，是就書風而言，與藝術趣味有關。此句下文“如龍蟠霧，似鳳騰霄”屬於當時描述書體的套語。這類套語自晉室南渡以來流行彌久。
+                        <note>這類套語不僅見於刻石，在出土文獻中也有發現。《馮承素墓誌》（紀年為672年）：“由是鸞回妙迹，並究其精；狸骨仙方，必殫其美。”見胡戟和榮新江<ref type="biblio" target="Hu_Rong2012">圖版80</ref>。</note>
+                    </p>
+                    <p>《石頌》撰者推重《大集經》節文書丹者，稱其在“羲、誕”、“英、繇”之上，這應該是一種特定的修辭性表達方式。《石頌》的文體為“頌”，與“贊”體相通，均為韻文。“頌”體最初延續《詩經》頌詩，注重押韻、句式齊整的寫法，後來在內容上有所側重，
+                        偏重歌頌和誇飾。《石頌》則是這一文體處於變革之際的實例。因此，《石頌》撰者推崇“羲、誕”、“英、繇”是真，誇讚《大集經》節文書丹者為虛。從文體來看，我們對其中諛辭應當持以警覺，不必過度闡釋。</p>
+                    <p>《石頌》刻銘歷經千年，字迹漫漶。清代以降，《石頌》錄文多有異說，其中“精”字，一說為“清”，一說作“青”。因無他本對勘，各說並存。本卷則從“精”字。
+                        <note>見本卷第<ptr type="infra" target="shisong_jing"/>、<ptr type="infra" target="shisong_jing_sidebyside"/>頁。</note>上文分析了作為批評術語的“精”字，因此，《石頌》撰者此處當作此用法。其他異說，當不可取。
+                    </p>
+                    <p>品評術語旨在把圖像轉換為文字，是使用者面對已完成的藝術品而採用的特定寫作方式。《石頌》是我們閱讀鐵山《大集經》節文的一把鑰匙，結合品評術語一端，此文撰者應當見到《大集經》節文墨蹟，
+                        所以，《石頌》應該撰於《大集經》節文書丹或上石之後。</p>
+                    <p>《石頌》是研究中國書法史的珍貴文獻。其中，“精”、“妙”二字之於品評術語的形成和流布，以及王羲之書法史形象的塑造，無不值得關注。這兩點到唐代都出現了新的答案。</p>
+                    <figure rend="left" n="figure" xml:id="Tie_rub_JN_2_1_jingkuaxidan.jpg">
+                        <head xml:lang="zh">鐵山2號《石頌》拓本A局部，“精跨羲、誕”；2007年拍攝</head>
+                        <head>Detail of the last column of the <hi rend="italic">Stone Hymn</hi>, Tie 2, praising the calligraphic style; from rubbing A; photograph taken in 2007</head>
+                        <graphic url="Tie_rub_JN_2_1_jingkuaxidan.jpg" height="150mm"/>
+                    </figure>
+                    <figure rend="left" n="figure" xml:id="Tie_rub_JN_2_1_part_G7S91609_section.jpg">
+                        <head xml:lang="zh">鐵山2號《石頌》拓本A局部，“妙越英、繇”；2007年拍攝</head>
+                        <head>Detail of the last column of the <hi rend="italic">Stone Hymn</hi>, Tie 2, praising the calligraphic style; from rubbing A; photograph taken in 2007</head>
+                        <graphic url="Tie_rub_JN_2_1_part_G7S91609_section.jpg" height="150mm"/>
+                    </figure>
+                </div>
+                <div>
+                    <head>跋語：唐代</head>
+                    <p>至唐代，對“精”、“妙”這兩個品評術語貢獻最大的當屬張懷瓘與張彥遠。張懷瓘一方面沿用魏晉南北朝時期的“精”、“妙”用法，作出諸如“筆精墨妙”、<note>《書斷》<ref type="biblio" target="shuduan">第176頁</ref>。</note>
+                        “精熟神妙”<note>同上書，第184頁。</note>之論，還針對當時的書法實踐與藝術品交易，拈出“妙”字，提出書法作品分“神”、“妙”、“能”三品，“妙”字從此具有新的含義。
+                        張彥遠把張懷瓘三品之說運用於繪畫領域，提出“自然”、“神”、“妙”、“精”、“謹細”等五品，<note>《歷代名畫記》<ref type="biblio" target="LidaiMinghuajiRare">第2卷，“論畫體工用榻寫”篇，葉五b至六a</ref>。</note>
+                        其中“妙”品為上品之下，“精”品為中品之上。張懷瓘和張彥遠所立品等名稱均脫胎於品評術語，其含義有別於品評術語。</p>
+                    <p>唐人尤為推崇王羲之。這或許更多受到南方區域文化的影響。自5世紀中葉，南朝宋虞龢彪炳王羲之以來，羊欣、庾肩吾等人遵從虞說，《石頌》以王羲之為圭臬則是北朝罕見之例。
+                        北朝佛教刻經採納主要由南方精英階層所使用的特定語言，這對於了解中國藝術史也是一個值得思考的問題。</p>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The <hi rend="italic">Stone Hymn</hi> and Art Criticism
+                </head>
+                <head type="author">Bi Fei</head>
+                <p>The <hi rend="italic">Stone Hymn</hi> (Tie 2) and the passage “Piercing the Bodhi Chapter” of
+                    the <hi rend="italic">Great Collection Sutra</hi> (Tie 1) are both engraved on a site in the shape of a stele on Mount Tie
+                    (fig. <ptr target="Tie_baoping074.jpg"/>; fig. <ptr target="Tie_1_with_drawings_a.jpg"/>). The preface of the <hi rend="italic">Stone Hymn</hi> describes
+                    it as a “painted rock, picturing a stele”. The passage from the <hi rend="italic">Great Collection Sutra</hi> has a precise date:
+                    “<hi rend="nh">Second</hi> year of the <hi rend="italic">daxiang</hi> era, Jupiter in Aquarius, twenty-sixth day of the second month [March 27, 580].” 
+                    The <hi rend="italic">Stone Hymn</hi> records the reasons why the Kuang clan initiated the carving
+                    of the passage from the <hi rend="italic">Great Collection Sutra</hi>, the participants, the nature of the sutra, and the
+                    process of engraving. The <hi rend="italic">Stone Hymn</hi> has no date. The chronology is still open,
+                    and there is as yet no agreement on its author.</p><?cb?>
+                <p>Not a single comment on the engraved inscriptions on Mount Tie is to be found in the literature of the sixth
+                    to the eighteenth centuries. When epigraphic studies flourished in the Qianlong and Jia­qing eras (1736–1820),
+                    the engravings on Mount Tie attracted much attention, and their historical, philological, and calligraphic significance
+                    was examined over more than two centuries. Recently new views were put forward on the engraved inscriptions on
+                    Mount Tie and especially on the <hi rend="italic">Stone Hymn</hi>.<note>See <ref type="biblio" target="Ledderose2013a"/>, <ref type="biblio" target="Ledderose2013hangzhou"/>.</note>
+                    Lothar Ledderose, who is making a thorough study of the carved sutras of the Northern dynasties in Shandong, has in particular
+                    analyzed the composition of the <hi rend="italic">Stone Hymn</hi>. In his opinion this text is not only a Buddhist eulogy,
+                    but also an early example of the colophon genre.<note>See below, p. <ptr type="infra" target="shisong_earliest_colophon_en"/>.
+                    </note> This stimulating insight is very important.</p>
+                <div>
+                    <head>Classic Models</head>
+                    <p>In addition to the significant aspects mentioned above, the <hi rend="italic">Stone Hymn</hi> is also valuable
+                        as an early text on art.</p>
+                    <p>The <hi rend="italic">Stone Hymn</hi> provides a description and evaluation of the calligrapher of
+                        the <hi rend="italic">Great Collection Sutra</hi> passage. It names him “Great Renunciant
+                        (<hi rend="italic">
+                            <foreign xml:lang="sa">śramaṇa</foreign>
+                        </hi>), Dharma Master An <foreign xml:lang="zh">大沙門安法師</foreign>,”
+                        and applauds his “treasured brushwork (<hi rend="italic">yaohan </hi>
+                        <foreign xml:lang="zh">珤翰</foreign>).”
+                        “Treasured brushwork” should here be understood as a precious trace (<hi rend="italic">zhenji </hi>
+                        <foreign xml:lang="zh">珍蹟</foreign>), that is, as a masterpiece (<hi rend="italic">jiezuo </hi>
+                        <foreign xml:lang="zh">傑作</foreign>). There are standards for evaluation of masterpieces in calligraphy
+                        and painting. As early as the fourth century, the concept of a masterpiece occurs in the Chinese literature.
+                        After Gu Kaizhi (ca. 348–409), in his discussion of paintings, had labelled them 
+                        “accomplished painting, <hi rend="italic">dahua </hi>
+                        <foreign xml:lang="zh">達畫</foreign>”
+                        (<hi rend="italic">Sun Wu </hi>
+                        <foreign xml:lang="zh">孫武</foreign>), 
+                        “excellent work, <hi rend="italic">jiazuo </hi>
+                        <foreign xml:lang="zh">佳作</foreign>” 
+                        (<hi rend="italic">The Drunken Guest </hi>
+                        <foreign xml:lang="zh">醉客</foreign>) or 
+                        “famous work <hi rend="italic">mingzuo </hi>
+                        <foreign xml:lang="zh">名作</foreign>” 
+                        (<hi rend="italic">The Ode, the Northern Wind </hi>
+                        <foreign xml:lang="zh">北風詩</foreign>),
+                        then these works came to be regarded as masterpieces.<note>
+                            <ref type="biblio" target="lunhua"/>.
+                            For more details, see below, note <ptr type="footnote" target="BiFei8"/>.</note> From a close reading of Gu Kaizhi,
+                        we can deduce his ways of looking at paintings and standards of evaluation.</p>
+                    <p>Ahead of painting, calligraphy attracted attention as art and was graded according to levels of quality.
+                        Wang Xizhi <foreign xml:lang="zh">王羲之</foreign> (303–361), Wang Xianzhi <foreign xml:lang="zh">王獻之</foreign> (344–388),
+                        Yang Xin <foreign xml:lang="zh">羊欣</foreign> (370–442) and Yu He <foreign xml:lang="zh">虞龢</foreign> (ca. 470)
+                        all made pertinent comments. In this tradition, the author of the <hi rend="italic">Stone Hymn</hi> refers to
+                        Master An’s “treasured brushwork” in the passage from the <hi rend="italic">Great Collection Sutra</hi>.
+                        His standard of evaluation is set out in the <hi rend="italic">Stone Hymn</hi>:</p>
+                    <quote>
+                        <lg>
+                            <l>Its refinement surpasses Xi and Dan,</l>
+                            <l>its marvels exceed Ying and You;</l>
+                            <l>
+                                <foreign xml:lang="zh">精跨羲、誕，</foreign>
+                                <note>Fig. 
+                                <ptr target="Tie_rub_JN_2_1_jingkuaxidan.jpg"/>.</note>
+                            </l>
+                            <l>
+                                <foreign xml:lang="zh">妙越英、繇。</foreign>
+                                <note>Fig. 
+                                <ptr target="Tie_rub_JN_2_1_part_G7S91609_section.jpg"/>.</note>
+                            </l>
+                            <l/>
+                            <l>as dragons coiling in the mist,</l>
+                            <l>like phoenixes soaring in the sky.</l>
+                            <l>
+                                <foreign xml:lang="zh">如龍蟠霧，</foreign>
+                            </l>
+                            <l>
+                                <foreign xml:lang="zh">似鳳騰霄。</foreign>
+                            </l>
+                        </lg>
+                    </quote>
+                    <p>Xi <foreign xml:lang="zh">羲</foreign>, Dan <foreign xml:lang="zh">誕</foreign>,
+                        Ying <foreign xml:lang="zh">英</foreign>, and You <foreign xml:lang="zh">繇</foreign>,
+                        refer to Wang Xizhi (303–361), Wei Dan (179–253), Zhang Zhi (d. ca. 190), and Zhong You (151–230).
+                        These are the classic calligraphers, dear to the heart of the author of the <hi rend="italic">Stone Hymn</hi>.
+                        Certainly by Wang Xizhi’s life time, in the fourth century, Zhang Zhi and Zhong You were generally acknowledged
+                        as celebrated calligraphers, yet in assessing their regular and running script, Wang Xizhi betrayed
+                        his ambition to surpass them.<note>“Wang Xizhi talking about calligraphy, says: ‘For a while I have looked
+                        for famous calligraphers. Zhong You and Zhang Zhi are truly the best of the lot; the others need not exist.’
+                        He goes on to say: ‘When I compare my calligraphy with that of Zhong You and Zhang Zhi, I am able to fight
+                        together alongside them, but with regard to Zhang Zhi’s cursive script, I am still leading the line of wild geese
+                            <foreign xml:lang="zh">王羲之書云：‘頃尋諸名書，鍾、張信為絕倫，其餘不足存。’又云：‘吾書比之鍾、張當抗行，張草猶當雁行。’”</foreign>
+                            <ref type="biblio" target="lunshubiao">5a</ref>.</note>
+                    </p>
+                    <p>By the middle of the fifth century, Wang Xizhi was highly revered, and Yu He energetically promoted his style in
+                        the <hi rend="italic">Memorial on Calligraphy</hi> (<hi rend="italic">Lunshu biao </hi>
+                        <foreign xml:lang="zh">論書表</foreign>).<note>See <ref type="biblio" target="Taniguchi1966"/><!-- 第115－132頁 -->； <ref type="biblio" target="FanJingzhong1999">57</ref>.</note> A century later, the <hi rend="italic">Stone Hymn</hi>
+                        is testimony that Wang Xizhi’s fame as a calligrapher had already spread north and south of the Yangtze River.
+                    </p>
+                    <p>At Yu He’s time, Wang Xianzhi was linked with his father Wang Xizhi, and both of them, together with Zhang Zhi
+                        and Zhong You, were taken to be “classic models for a hundred generations (<hi rend="italic">baidai zhi kaishi </hi>
+                        <foreign xml:lang="zh">百代之楷式</foreign>).”<note>
+                            <ref type="biblio" target="lunshubiao">5b</ref>.</note>
+                        The author of the <hi rend="italic">Stone Hymn</hi> alone gives a new twist by substituting Wei Dan for Wang Xianzhi.
+                        Wei Dan, who was Zhang Zhi’s disciple, “is versed in various scripts, and his writing of tablets is especially fine...
+                        His symmetrical clerical script (<hi rend="italic">bafen </hi>
+                        <foreign xml:lang="zh">八分</foreign>), his clerical script
+                        (<hi rend="italic">lishu </hi>
+                        <foreign xml:lang="zh">隸書</foreign>), his standardized cursive script
+                        (<hi rend="italic">zhangcao </hi>
+                        <foreign xml:lang="zh">章草</foreign>), and his flying white
+                        (<hi rend="italic">feibai </hi>
+                        <foreign xml:lang="zh">飛白</foreign>), all belong into the ‘marvellous grade’
+                        (<hi rend="italic">miaopin </hi>
+                        <foreign xml:lang="zh">妙品</foreign>).
+                        Yet the traces of his cursive script (<hi rend="italic">caoji </hi>
+                        <foreign xml:lang="zh">草迹</foreign>)
+                        are inferior to those of Suo Jing <foreign xml:lang="zh">索靖</foreign>
+                        (239–303) <foreign xml:lang="zh">諸書並善，尤精題署……八分、隸書、章草、飛白入妙品，草迹亞乎索靖</foreign>.”<note>
+                            <ref type="biblio" target="MaZonghuo2003">41</ref>.</note>
+                       In the history of Chinese calligraphy, probably only here, in the <hi rend="italic">Stone Hymn</hi>, is Wei Dan
+                        taken as a calligraphic yardstick for an entire period alongside Wang Xizhi.</p>
+                    <p>Wei Dan lived in the Wei period of the Three Kingdoms (221–265). At that time, Zhong You and Zhang Zhi were widely
+                        acknowledged as famous classic masters. Thus we know that general agreement had already been reached
+                        on the patterns and standards of calligraphy theory; textual evidence for its development is lacking,
+                        and, therefore, we cannot establish more details. Early extant texts on art, especially that by Gu Kaizhi
+                        quoted in <hi rend="italic">A Record of Famous Painters in Successive Dynasties</hi>
+                        (<hi rend="italic">Lidai minghua ji </hi>
+                        <foreign xml:lang="zh">歷代名畫記</foreign>)
+                        by Zhang Yanyuan<foreign xml:lang="zh">張彥遠</foreign>, may help us to elucidate some of the topics
+                        in the <hi rend="italic">Stone Hymn</hi>.</p>
+                </div>
+                <div>
+                    <head>The Terms <hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">精</foreign> and <hi rend="italic">miao </hi>
+                        <foreign xml:lang="zh">妙</foreign>
+                    </head>
+                    <p>Gu Kaizhi had a rich experience in examining paintings. His text, <hi rend="italic">On Painting</hi> (<hi rend="italic">Lunhua </hi>
+                        <foreign xml:lang="zh">論畫</foreign>),
+                        uses critical terminology, and thereby he turns pictures into language, establishing a basic pattern for the writing on art
+                        history in early China.</p>
+                    <p>Critical terminology became a particular linguistic system within early Chinese art theory, combining the functions
+                        of description and evaluation. The actual process by which critical terminology came to be set up still awaits
+                        investigation. When examining early texts on art, it becomes clear that the vocabulary of critical terminology
+                        draws on other fields, such as military writings, analysis of physiognomy, and the appraisal of people on the
+                        first day of the month. There are, perhaps, connections between this etymological material and early critical
+                        terminology for themes in figure painting. A strict critical terminology is first found in painting 
+                        theory and then in calligraphy theory. Later the terms used in writing on painting and calligraphy came to be exchanged,
+                        and similar interactions took place with literary criticism.</p>
+                    <p>From extant texts, we know that, in the Six Dynasties period, critical terminology was current in southern China.
+                        In the latter part of the Tang dynasty (mid-ninth century), Zhang Yanyuan reorganized critical terminology.
+                        For the first time he used this linguistic system to encompass the genres of figure painting, landscape painting
+                        and flower and bird painting. By combining the two literary genres of biography and chronological accounts,
+                        he established a fundamental pattern for the writing of art history in China.</p>
+                    <p>The two terms of critical terminology, “refinement (<hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">精</foreign>)”
+                        and “marvels (<hi rend="italic">miao </hi>
+                        <foreign xml:lang="zh">妙</foreign>),” which the author of the
+                        <hi rend="italic">Stone Hymn</hi> uses in evaluating the calligrapher of the <hi rend="italic">Great Collection Sutra</hi>,
+                        are also found four times in <hi rend="italic">On Painting</hi> by Gu Kaizhi,<note xml:id="BiFei8">“[The scroll] is excellent in reproducing and making manifest
+                            the marvelous composition [of the figures] (<hi rend="italic">Sun Wu </hi>
+                            <foreign xml:lang="zh">孫武</foreign>)
+                            <foreign xml:lang="zh">著以臨見妙裁</foreign>.” <ref type="biblio" target="lunhua">6b</ref>,
+                            see also <ref type="biblio" target="Acker1954_74">2: 58</ref>.
+                            “Skillful and intense, in its refined thought (<hi rend="italic">The Ode, the Northern Wind </hi>
+                            <foreign xml:lang="zh">北風詩</foreign>)
+                            <foreign xml:lang="zh">巧密於精思</foreign>.” <ref type="biblio" target="lunhua">6b</ref>,
+                            see also <ref type="biblio" target="Acker1954_74">2: 59</ref>.
+                            “The delicate and marvelous traces (<hi rend="italic">The Ode, the Northern Wind </hi>
+                            <foreign xml:lang="zh">北風詩</foreign>)
+                            <foreign xml:lang="zh">纖妙之迹</foreign>.” <ref type="biblio" target="lunhua">7a</ref>,
+                            see also <ref type="biblio" target="Acker1954_74">2: 59</ref>.
+                            “Among the other [Sages] there is none, who is not marvelously integrated
+                            (<hi rend="italic">The Seven Sages </hi>
+                            <foreign xml:lang="zh">七賢</foreign>) <foreign xml:lang="zh">其餘無不妙合</foreign>.”
+                            <ref type="biblio" target="lunhua">7a</ref>, see also <ref type="biblio" target="Acker1954_74">2: 60</ref>.
+                        </note> when he evaluates the painting technique of specific works:
+                        “<hi rend="italic">Sun Wu </hi>
+                        <foreign xml:lang="zh">孫武</foreign>”,
+                        “<hi rend="italic">The Ode, the Northern Wind</hi> (<hi rend="italic">Beifeng shi </hi>
+                        <foreign xml:lang="zh">北風詩</foreign>)”,
+                        and “<hi rend="italic">The Seven Sages </hi> (<hi rend="italic">Qi xian </hi>
+                        <foreign xml:lang="zh">七賢</foreign>).”
+                        It is interesting that Gu Kaizhi’s evaluation was directed at specific extant works and not at imagined ones.</p>
+                    <p>At the latest, “refinement or refined” and “marvels or marvelous” appear in texts on art in the third century.
+                        In the Western Jin (265–316) period, Wei Heng <foreign xml:lang="zh">衛恒</foreign> uses the terms “refinement”
+                        and “marvels” several times to evaluate calligraphies as works of art in
+                        his <hi rend="italic">The Force of Calligraphy in the Four Types</hi> (<hi rend="italic">Siti Shushi </hi>
+                        <foreign xml:lang="zh">四體書勢</foreign>).<note>The text (<hi rend="italic">Siti Shushi </hi>
+                            <foreign xml:lang="zh">四體書勢</foreign>)
+                            is appended to the biography of Wei Heng in <ref type="biblio" target="Jinshu1974">36</ref>.
+                            The following quotations have been culled from it.
+                            “There are also several examples of ancient manuscripts. Among them, one scroll, which discusses the affairs of Chu,
+                            is done most marvelously <foreign xml:lang="zh">古書跡有數種，其一卷論楚事者最為工妙</foreign>.”
+                            (<ref type="biblio" target="Jinshu1974">36: 1061–1062</ref>).
+                            “[Handan Chun (fl. 220) <foreign xml:lang="zh">邯鄲淳</foreign>] by and large exploited its marvels,
+                                yet when Wei Dan took Handan Chun as his master, he did not come up to him <foreign xml:lang="zh">略究其妙，韋誕師淳而不及也</foreign>.”
+                            (<ref type="biblio" target="Jinshu1974">36: 1063</ref>).
+                            “At the end of the Han dynasty came Cai Yong <foreign xml:lang="zh">蔡邕</foreign> (132–192), who adopted the method from
+                            [Li] Si <foreign xml:lang="zh">李斯</foreign> (died 208 BCE) and [Cao] Xi <foreign xml:lang="zh">曹喜</foreign> (1st century AD),
+                            mixing old with new forms. But in his principles of refined intensity, he was not like [Handan] Chun.
+                                <foreign xml:lang="zh">漢末又有蔡邕，采斯喜之法，為古雜形，然精密閑理不如淳也</foreign>.” (<ref type="biblio" target="Jinshu1974">36: 1063</ref>).
+                            “It was Zhang Boying [Zhang Zhi] from Hongnong Commandery, who was then most skillful in handling
+                                refinement <foreign xml:lang="zh">弘農張伯英者，因而轉精甚巧</foreign>.” (<ref type="biblio" target="Jinshu1974">36: 1065</ref>).
+                            “Whether he was technically subtle or essentially marvelous, depended on the situation <foreign xml:lang="zh">機微要妙，臨時從宜</foreign>.”
+                            (<ref type="biblio" target="Jinshu1974">36: 1066</ref>). 
+                            Further, Wei Heng quotes, from the <hi rend="italic">Force of Seal Script</hi> (<hi rend="italic">Zhuanshi </hi>
+                            <foreign xml:lang="zh">篆勢</foreign>) by Cai Yong <foreign xml:lang="zh">蔡邕</foreign>, the sentence:
+                            “There are six types; the seal script is the true standard.
+                            Its forms are essentially marvelous; its skill partakes of the
+                            divine <foreign xml:lang="zh">體有六，篆為真。形要妙，巧入神</foreign>.” (<ref type="biblio" target="Jinshu1974">36: 1063</ref>).
+                            The <hi rend="italic">Essence from the Garden of Calligraphy </hi> (<hi rend="italic">Shuyuan qinghua </hi>
+                            <foreign xml:lang="zh">書苑菁華</foreign>) edition of 1890,
+                                carved in the Cangxiu Hall <foreign xml:lang="zh">藏修堂</foreign>, and the edition carved in the Wanli period (1573–1619)
+                            by Yu Dehua <foreign xml:lang="zh">虞德燁</foreign> in Yangzhou <foreign xml:lang="zh">揚州</foreign> read as:
+                                “There are six types of writing; the seal script
+                            is no more, but its marvelous skill partakes of the divine <foreign xml:lang="zh">文體有六篆沒, 妙巧入神</foreign>.”
+                            The Qing period editions of the <hi rend="italic">Ink Pond Tome</hi> (<hi rend="italic">Mozhi bian </hi>
+                            <foreign xml:lang="zh">墨池編</foreign>) all have:
+                            “The seal script of Li Si is the true standard form. Among the six types of writing,
+                            its skill partakes of the divine <foreign xml:lang="zh">斯篆為真形，文體有六，妙巧入神</foreign>.”
+                        </note>
+                        A little later, Suo Jing also uses these two terms in his <hi rend="italic">Shapes of Cursive Script</hi>
+                        (<hi rend="italic">Caoshu zhuang </hi>
+                        <foreign xml:lang="zh">草書狀</foreign>):
+                        “The talented elite, distinguished men of true art, have set their minds on refinement and subtlety;
+                        they have indulged themselves in such calligraphy [cursive script]. With a single sweep,
+                        they complete their work, believing in the brilliance of the fantastic and the
+                        marvelous <foreign xml:lang="zh">多才之英，篤藝之彥，役心精微，耽此文憲。忽班班而成章，信奇妙之煥爛</foreign>.<note>
+                            <ref type="biblio" target="Jinshu1974">60: 1649</ref>.</note>
+                    </p>
+                    <p>“Refinement” denotes the calligrapher’s attention to movements of the brush; “marvelous” refers to the work of
+                        calligraphy as a whole. At the beginning of the eighth century, Zhang Huaiguan <foreign xml:lang="zh">張懷瓘</foreign>
+                        gave a high evaluation of Suo Jing, and he wrote as follows:
+                        “People of the time said: at the highest levels of refinement and maturity, Suo Jing does not measure up to Zhang Zhi;
+                        in the engaging wealth of marvels, Zhang Zhi does not measure up to
+                        Suo Jing <foreign xml:lang="zh">時人云：精熟至極，索不及張；妙有餘姿，張不及索</foreign>.”<note>
+                            <ref type="biblio" target="shuduan">186</ref>.</note>
+                    </p>
+                    <p>“People of the time” refers to Suo Jing’s contemporaries, who held that in his mastery Suo Jing did not come
+                        up to the level of Zhang Zhi, but that he surpassed Zhang Zhi in his spirit and breadth.</p>
+                    <p>After Suo Jing, Wang Xizhi took over the two terms “refinement” and “marvels”:</p>
+                    <quote>In refinement and maturity, Zhang Zhi surpasses all others. A meaning always lurks between his dots
+                        and stokes; what they express is endless; this is his marvelous
+                        achievement <foreign xml:lang="zh">張精熟過人。點畫之間皆有意，自有言所不盡，得其妙者</foreign>.<note>
+                            <ref type="biblio" target="Jinwangyoujun">4</ref>.
+                            <ref type="biblio" target="FashuYaolu">1: 4</ref>.</note>
+                    </quote>
+                    <p>Here, “marvelous” is used by Wang Xizhi as a judgment of quality.
+                        His opinion on Zhang Zhi’s calligraphy is similar to that of contemporaries of Suo Jing, as reported by Zhang Huaiguan.</p>
+                    <p>By Wang Xizhi’s time “refined” and “marvelous” were already commonly used terms in calligraphy criticism and had
+                        become basic language in calligraphy theory. Thereafter, creatively, Gu Kaizhi took these terms from calligraphy
+                        theory and introduced them into the realm of painting theory.</p>
+                </div>
+                <div>
+                    <head>Grading Works of Art</head>
+                    <p>In addition to enlarging the sphere of usage for these two terms, Gu Kaizhi also put forward the idea
+                        of grading works of art.<note>“As [architectural painting] is technically skillful,
+                            it cannot be put into the grade system <foreign xml:lang="zh">此以巧曆，不能次其品也</foreign>.”
+                            <ref type="biblio" target="lunhua">6b</ref>. Translations in <ref type="biblio" target="Acker1954_74">2: 58</ref>;
+                            <ref type="biblio" target="Bush_Shih1985">24</ref>.</note> In the footsteps of Gu Kaizhi,
+                        Xie He <foreign xml:lang="zh">謝赫</foreign> (ca. 500) of the Southern dynasties wrote his
+                        <hi rend="italic">Grades of Painters </hi> (<hi rend="italic">Huapin </hi>
+                        <foreign xml:lang="zh">畫品</foreign>),
+                        in which he classified painters into six grades. Slightly later, Yu Jianwu <foreign xml:lang="zh">庾肩吾</foreign> (487–551)  
+                        wrote <hi rend="italic">Grades of Calligraphers</hi> (<hi rend="italic">Shupin </hi>
+                        <foreign xml:lang="zh">書品</foreign>),
+                        in which, starting with the Han dynasty, he devised a system of three grades for calligraphers,
+                        high, middle, and low, in addition dividing each grade into a high, middle, and low class.</p>
+                    <p>Yu Jianwu comes close in time to the date when the <hi rend="italic">Stone Hymn</hi> was written.
+                        He listed three calligraphers, Zhang Zhi, Zhong You, and Wang Xizhi, in the high class of the high grade.
+                        He says:</p>
+                    <quote>Zhang Zhi is number one in execution; his spontaneity comes second. He writes on every available piece of cloth
+                        and textile; he is called the Sage of Cursive Script. Zhong You is number one in spontaneity; his execution comes second.
+                        His marvels are fully complete on <hi rend="italic">The Stelae at Xuchang</hi>; he reached the pinnacle of letter
+                        writing in the region of Ye. Wang Xizhi does not come up to the level of Zhang Zhi in execution,
+                        but surpasses him in spontaneity; in spontaneity he does not come up to the level of Zhong You,
+                        but surpasses him in execution <foreign xml:lang="zh">張工夫第一，天然次之，衣帛先書，稱為草聖。鍾天然第一，功夫次之，妙盡許昌之碑，窮極鄴下之牘。王工夫不及張，天然過之；天然不及鍾，工夫過之</foreign>.<note>
+                            <ref type="biblio" target="shupin">3a</ref>.</note>
+                    </quote>
+                    <p>In this opinion, Yu Jianwu may have been influenced by Yu He’s <hi rend="italic">Memorial on Calligraphy</hi>;<note>
+                            <ref type="biblio" target="lunshubiao">5a–b</ref>：“From the Han and Wei periods onward,
+                        Zhong You and Zhang Zhi epitomized elegance. At the end of the Jin dynasty, the Two Wang were recognized as heroes
+                        <foreign xml:lang="zh">洎乎漢魏，鍾、張擅美。晉末二王稱英</foreign>.”</note> perhaps this view was also embraced by the author of the <hi rend="italic">Stone Hymn</hi>.
+                        But Yu Jianwu certainly did not value Wei Dan, whom he listed among nine men in the lower class of the high grade.
+                        On this point, the opinions of Yu Jianwu and of the author of the <hi rend="italic">Stone Hymn</hi> differ.</p>
+                    <p>Yu Jianwu’s verdict, mentioned here, helps us to understand the sentence in the <hi rend="italic">Stone Hymn</hi>:
+                        “its refinement surpasses Wang Xizhi and Wei Dan, its marvels exceed Zhang Zhi and Zhong You,”
+                        and has here provided us with important lines to follow.
+                        The three calligraphers, whom Yu Jianwu places in the high class of the high grade, all have two accomplishments;
+                        one is execution (<hi rend="italic">gongfu </hi>
+                        <foreign xml:lang="zh">工夫</foreign>), and the other is spontaneity
+                        (<hi rend="italic">tianran </hi>
+                        <foreign xml:lang="zh">天然</foreign>).
+                        Zhang Zhi and Zhong You are the most distinguished in these two respects.</p>
+                    <p>“Refinement” in “its refinement surpasses Wang Xizhi and Wei Dan” refers to using the brush, which is equivalent to Yu Jianwu’s “execution.”
+                        Here the author of the <hi rend="italic">Stone Hymn</hi> does not agree with Yu Jianwu, but comes close to the opinion of
+                        Yang Xin <foreign xml:lang="zh">羊欣</foreign> (370–442).<note>“(Yang) Xin also says: ‘The shapes of Zhang Zhi’s characters do not come up to the level of
+                            the General to the Right (Wang Xizhi); in spontaneity, they are not equal to those of the Younger Wang (Wang Xianzhi)
+                            <foreign xml:lang="zh">（羊）欣又云：‘張字形不及右軍，自然不如小王</foreign>.’” <ref type="biblio" target="lunshubiao">5a–b</ref>. This sentence
+                            can be linked to Yu Jianwu’s opinions quoted above: “Wang Xizhi does not come up to the level of Zhang Zhi in execution.”</note>
+                        At the same time, when elevating Wei Dan, the author displays a unique taste.
+                        In its wording, the <hi rend="italic">Stone Hymn</hi> makes it clear that, without a doubt, Wang Xizhi and Wei Dan
+                        are the greatest calligraphers. That Wei Dan was so highly esteemed<!-- here-->, was probably on account of his fame
+                        in writing large characters on tablets for buildings. Such tablets were public writing in the open air,
+                        as were the large sutra characters on Mount Tie.</p>
+                    <p>“Marvels” in “its marvels exceed Zhang Zhi and Zhong You” correspond to what Yu Jianwu calls “spontaneity,”
+                        referring to the overall calligraphic presentation and is related to artistic taste. The text below this sentence:
+                        “as dragons coiling in the mist, like phoenixes soaring in the sky” comes out of the period’s repertoire of phrases
+                        to describe calligraphic styles. Such phrases became common after the Jin Imperial
+                        house moved to the south in the year 317.<note>This kind of phrase is not only seen on stone engravings,
+                        but has also been discovered in an excavated text. The epitaph tablet of Feng Chengsu (dated 672) says:
+                        “Consequently, the marvelous traces of the fabulous gander’s turnings, fully bring out refinement;
+                        the immortal recipes of the fox’s bones, certainly devote themselves to elegance
+                            <foreign xml:lang="zh">由是鸞回妙迹，並究其精；狸骨仙方，必殫其美</foreign>.” See <ref type="biblio" target="Hu_Rong2012">pl. 80</ref>. </note>
+                    </p>
+                    <p>The author’s praise in the <hi rend="italic">Stone Hymn</hi> of the calligrapher of the passage from
+                        the <hi rend="italic">Great Collection Sutra</hi> as being greater than Wang Xizhi, Wei Dan, Zhang Zhi
+                        and Zhong You is a particular rhetorical form of expression. The literary genre of the <hi rend="italic">Stone Hymn</hi>,
+                        the hymn (<hi rend="italic">song </hi>
+                        <foreign xml:lang="zh">頌</foreign>), is close to a eulogy
+                        (<hi rend="italic">zan </hi>
+                        <foreign xml:lang="zh">贊</foreign>); both are rhymed texts.
+                        The genre of the hymn originated among the poems of the <hi rend="italic">Book of Odes</hi>
+                        (<hi rend="italic">Shijing </hi>
+                        <foreign xml:lang="zh">詩經</foreign>). Those emphazised the use of rhymes
+                        and orderly sentence structures. Later came a shift in content, with a tendency toward eulogies and exaggeration.
+                        The <hi rend="italic">Stone Hymn</hi> is an example from the time of this shift. Therefore, when the author of the
+                        <hi rend="italic">Stone Hymn</hi> praises Wang Xizhi, Wei Dan, Zhang Zhi, and Zhong You,
+                        his words are sincere; when he glorifies the calligrapher of the passage from the <hi rend="italic">Great Collection
+                            Sutra</hi>, then this is idle talk. Being conscious of this stylistic shift, we should be aware of the flattery
+                        and not take it too literally.</p>
+                    <p>The engraved inscription of the <hi rend="italic">Stone Hymn</hi> has already seen out one millennium,
+                        and the characters are eroded. Beginning with the Qing dynasty, many transcriptions have been made of the text.
+                        In place of <hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">精</foreign>,
+                        some have read <hi rend="italic">qing </hi>
+                        <foreign xml:lang="zh">清</foreign>
+                        or <hi rend="italic">qing </hi>
+                        <foreign xml:lang="zh">青</foreign>. As no other version of the text is known,
+                        these various readings exist side by side. In the present <hi rend="nh">volume</hi>,
+                        the character is read as <hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">精</foreign>.<note>For details see below, p. <ptr type="infra" target="shisong_jing"/> and p. <ptr type="infra" target="shisong_jing_sidebyside"/>.</note>
+                        Above, the character <hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">精</foreign> has been analyzed
+                        as a known critical term that the author of the <hi rend="italic">Stone Hymn</hi> must have recognized.
+                        Other readings are not acceptable.</p>
+                    <p>The contents of the <hi rend="italic">Stone Hymn</hi> are, of course, closely connected with the engraving of
+                        the <hi rend="italic">Great Collection Sutra</hi> next to it. However, the text is also highly relevant to
+                        our understanding of the history of critical terminology in early China. Critical terminology, the specific
+                        pattern of writing employed in the presence of a completed art work, aims to transform pictures into texts.</p>
+                    <p>Thus the <hi rend="italic">Stone Hymn </hi>stands as a highly valuable text for the study of the history of
+                        Chinese calligraphy. Its two characters “refined (<hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">精</foreign>)”
+                        and “marvelous (<hi rend="italic">miao </hi>
+                        <foreign xml:lang="zh">妙</foreign>),” must be taken into account
+                        in any understanding of the establishment and diffusion of critical terminology.
+                        They are also important to the molding of Wang Xizhi’s image in the history of calligraphy.
+                        On these two points, further responses are to be found in the Tang dynasty. </p>
+                </div>
+                <div>
+                    <head>Epilogue: the Tang Dynasty</head>
+                    <p>In the Tang dynasty, the greatest advances in the use of the terms “refined (<hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">精</foreign>)”
+                        and “marvelous (<hi rend="italic">miao </hi>
+                        <foreign xml:lang="zh">妙</foreign>)” were made by Zhang Huaiguan
+                        <foreign xml:lang="zh">張懷瓘</foreign> and Zhang Yanyuan <foreign xml:lang="zh">張彥遠</foreign>.
+                        Zhang Huaiguan carried on the use of “refined” and “marvelous”, from the Jin dynasty and the Northern and Southern dynasties,
+                        when he wrote “his brush is refined, and his ink is marvelous<foreign xml:lang="zh"> 筆精墨妙</foreign>”<note>
+                            <ref type="biblio" target="shuduan">176</ref>.</note>
+                        and “his refinement is mature, and his spirit is marvelous <foreign xml:lang="zh">精熟神妙</foreign>.”<note>Ibid. 184.</note>
+                        In addition, the term “marvelous” was adopted in the calligraphic practice of his time and in the trading of art works.
+                        In his division of works of calligraphy into three grades, namely divine (<hi rend="italic">shen </hi>
+                        <foreign xml:lang="zh">神</foreign>),
+                        marvelous (<hi rend="italic">miao </hi>
+                        <foreign xml:lang="zh">妙</foreign>),
+                        and competent (<hi rend="italic">neng </hi>
+                        <foreign xml:lang="zh">能</foreign>), the term “marvelous” acquired a new meaning.</p>
+                    <p>Zhang Yanyuan took the system of grades into the realm of painting and proposed five grades:
+                        spontaneous (<hi rend="italic">ziran </hi>
+                        <foreign xml:lang="zh">自然</foreign>),
+                        divine (<hi rend="italic">shen </hi>
+                        <foreign xml:lang="zh">神</foreign>),
+                        marvelous (<hi rend="italic">miao </hi>
+                        <foreign xml:lang="zh">妙</foreign>),
+                        refined (<hi rend="italic">jing </hi>
+                        <foreign xml:lang="zh">精</foreign>),
+                        and meticulous (<hi rend="italic">jinxi </hi>
+                        <foreign xml:lang="zh">謹細</foreign>).<note>
+                            <ref type="biblio" target="LidaiMinghuajiRare">2: 5b–6a</ref>.</note>
+                        In this sequence, the marvelous grade came below the high grade, and the refined grade came above the middle grade.
+                        The nomenclature of grades that Zhang Huanguan and Zhang Yanyuan established,
+                        was born out of a traditional critical terminology, but also brought about a new one.</p>
+                    <p>In the Tang period, people held Wang Xizhi in special esteem. They were probably somewhat under the influence
+                        of southern culture. After Yu He of the Song<!-- dynasty--> of the Southern dynasties had idolized Wang Xizhi in the middle
+                        of the fifth century, Yang Xin and Yu Jianwu accepted Yu He’s verdicts.
+                        To take Wang Xizhi as an exemplary model, as the author of the <hi rend="italic">Stone Hymn</hi> did,
+                        was a rare event in the Northern dynasties. Thus the engraved Buddhist inscriptions of the Northern
+                        dynasties employed some specific language that was primarily used by the southern elite.
+                        This issue is also important for the understanding of art history in China.</p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,827 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Introduction to Steles from Lingyan Monastery in Changqing County</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>30.07.2013</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>file established</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Stele_LY">
+        <body>
+            <div xml:lang="zh">
+                <head>長清縣靈巖寺刻經</head>
+
+                <div rend="onecolumn">
+                    <head>概述</head>
+                </div>
+                <div rend="twocolumn">
+                    <p>佛教自東漢傳入中國後，逐漸形成多個信仰中心，例如在北方的洛陽、長安與南方的建康等城市。山東地區自古人文薈萃，又因位居交通樞紐，成爲佛教傳播的重要交會點。可能早在東漢晚期，佛教已經傳入山東地區。根據在山東沂南東漢墓發現的頭頂圓形佛光童子，或做出佛教手勢的羽人畫像石，<note>曾昭燏、蔣寶庚和黎忠義<ref type="biblio" target="Zeng_Jiang_Li_1956_kgbg">第65—67頁</ref>。</note>以及在滕州東漢墓出土的四牙或帶翼的大象畫像石，<note>現藏於山東省博物館的滕州龍陽店畫像中出現此種形象的大象，圖見《山東石刻分類全集<!--<hi rend="smaller">•</hi>第六卷：漢代畫像石（一）-->》<ref type="biblio" target="Shandongshikefenleiquanji"><!--第六-->卷6：第229頁</ref>；朱滸<ref type="biblio" target="ZhuHu2016">第78—79頁</ref>。</note>上述這些圖像象徵著佛教在3世紀初期進入山東之後，中國民間受到影響而產生的藝術作品，但此時的佛教應該只是被視爲中國神仙信仰的一部分。上述的漢墓位於山東的南部，靠近蘇北，或許是受到南方傳來的佛教信仰行爲的影響，反映出佛教與中國本土儒家、道教信仰的碰撞與融合。自4世紀到隋朝建立（581年）之前，山東地區大部分時間都在北朝的統治下，而北朝的君主多半崇信佛教且願意推展佛教信仰，佛教得以迅速擴展。在此段時期，山東地區陸續建立了一些佛教寺院，表現出長安佛教與南方佛教在此處交會與融合的發展趨勢。<note>這種趨勢可以從佛教造像來判斷，參張義生<ref type="biblio" target="ZhangYisheng2021">第7輯，第321—322頁</ref>。</note>山東靈巖寺的歷史發展即爲一例。</p>
+
+                    <p>山東靈巖寺位於泰山西北的方山之陽，即今山東省濟南市長清區。<note>靈巖寺早期歷史考察較困難，除了所在地名有多次變更外，寺院名稱也經過幾次更動。靈巖寺所在之靈巖山又稱方山，秦屬泰山郡，唐武德初年（約618）屬河南道齊州濟南郡山茌縣，天寶元年（742）改豐齊縣，元和十五年（820）併入長清縣，宋明以後屬濟南府長清縣。靈巖寺曾經幾度易名，開皇十四年更名爲寶山寺，後改爲寶山道場、鎮國般若道場、靈巖禪寺、景德靈巖禪寺、崇善禪寺等，嘉靖年間賜敕“靈巖寺”之名、乾隆御賜
+                                “靈巖勝境”坊額並沿用至今，見《靈巖志》<ref type="biblio" target="Linyanzhi2019">卷2，第13頁</ref>；《泰山道里記》<ref type="biblio" target="Taishandaoliji">第61a—62a頁</ref>；《靈巖志略》，見《長清縣志》<ref type="biblio" target="Changqing xianzhi_Daoguang">第1021—1031頁</ref>。
+                        </note>靈巖寺有壯觀的朗公岩、巢鶴岩等天然景觀，山勢險峻而幽靜，周圍環境適合僧人修行，有一些記載將它的歷史追溯至東晉僧人竺僧朗（活動於365年左右）。據《高僧傳》所載，
+                            竺僧朗爲京兆人，生卒年不詳，他在年輕出家後曾經在各地游方問道，乃至師事佛圖澄（232―348）。<note>
+                                酈道元（466/472－527）明確指出僧朗年輕時曾師從佛圖澄。見《水經注疏》<ref type="biblio" target="Shuijingzhushu">卷8，第741頁</ref>。</note>僧朗在365年移居泰山並創建佛教寺院，由於他長期在泰山北巖宣講佛經，吸引了數百位信徒並將收到的大量捐貲都用於興建寺院，因而建立了擁有數十間殿堂與僧舍的“朗公寺”。<note>《高僧傳》T#2059，50：354b5—12。據釋道宣的記載，“西晉泰山金輿谷朗公寺”即今神通寺，《集神州三寶感通録》<!--卷2-->T#2106，52：414a15—25。</note>博學的僧朗受到多位國君的尊重，給予各種經濟上的支持以及寺院管理上的優惠措施，因此他所建立的寺院能夠避開當時那段混亂的時局，從而得到穩定的發展。<note>前秦符堅因爲仰慕僧朗“戒德冰霜，學徒清秀”，曾致贈僧朗金錢、布帛，另外如南燕慕容德曾授予僧朗暫代“東齊王”封號，並賜給兩縣的稅收作爲寺院營修之需，而北魏拓跋珪、東晉孝武帝都曾經遣人送書信問候並致贈厚禮。參閲《高僧傳》<!--卷5-->T#2059，50：354b12—19。</note>僧朗建立的寺院在金輿谷，隋代更名爲“神通寺”。<note>隋文帝開皇三年（583）下令將朗公寺改名爲神通寺，見《續高僧傳》<!--卷10-->T#2060，50：506c28—507a1。神通寺的相關考古研究可見鄭岩和劉善沂<!--《山東佛教史迹<hi
+                                rend="dash">──</hi>神通寺、龍虎塔與小龍虎塔》，-->
+                            <ref type="biblio" target="Zheng_Liu2007"/>；張幼輝<ref type="biblio" target="ZhangYouhui2013">第212—219頁</ref>。</note>然而由於僧朗曾在靈巖寺一帶弘法，他説法而頑石點頭的故事加上靈巖寺東南矗立一座酷似老僧執杖站立的巨岩（即靈巖寺著名地景之一的朗公石），<note>《靈巖志》<ref type="biblio" target="Linyanzhi2019">卷1，第4頁和第15頁</ref>。</note>因此在後人記載中將僧朗與靈巖寺直接聯繫在一起，故有僧朗建立靈巖寺的説法，但應爲訛傳錯置。</p>
+                    <p>靈巖寺建立至今超過一千六百年的時間，它的建立當在宋晉之際（420年前后），一位名爲法定的僧人來到泰山西北方的谷地建立蘭若（小型寺院），<note>李邕（675—747）爲唐代著名文人，留下《李思訓頌》等著名碑刻作品，《靈巖寺碑頌並序》刻於天寶元年（742），爲李邕的晚年作品，原碑斷裂、現藏於靈巖寺魯班洞，拓本見常盤大定和關野貞<!--，《支那文化史迹》-->
+                            <ref type="biblio" target="Tokiwa_Sekino1939-1941">第7輯，第6頁</ref>；溫玉成<!--《李邕“靈巖寺頌碑”研究》-->
+                            <ref type="biblio" target="WenYucheng2009">第512—522頁</ref>；馬叢叢<!--《山東靈巖寺史研究》-->
+                            <ref type="biblio" target="MaCongcong2020">第29—31頁</ref>。</note>北魏正光年間（520―524）開始建立寺院的殿堂，<note>據宋人張公亮所撰之《齊州景德靈巖寺記》中記載“北魏正光元年法定師始置寺”，此後多承此説，但目前未見張公亮之原碑，當以可見原碑、且年代較早之李邕碑記載爲宜。<!--張公亮-->《齊州景德靈巖寺記》，見《靈巖志》<ref type="biblio" target="Linyanzhi2019">卷3，第31頁</ref>。</note>唐貞觀年間（627―649），靈巖寺住持慧崇（生卒年不詳）遷建大殿並擴展寺院規模，<note>《靈巖志》<ref type="biblio" target="Linyanzhi2019">卷2，第23頁</ref>。</note>此後靈巖寺殿堂建築的規模逐漸擴大，吸引許多僧人來此修行參學乃至出家，例如釋法侃（551―623）、釋道因（587―658）先後在靈巖寺出家，後來道因還到長安大慈恩寺的玄奘（602―664）譯場協助翻譯佛經。<note>法侃和道因在靈巖寺出家後都曾外出參學，後來法侃先到南京寺院弘法，隋文帝仁壽年間奉敕分送舍利時接受皇家指派，唐高祖時則在興善寺宣講佛法。法侃傳見《續高僧傳》<!--卷11-->T#2060，50：513a19—c18；道因傳見《宋高僧傳》<!--卷2-->T#2061，50：716c26—717b8；道因事迹見<!--李儼撰，歐陽通書，《益州多寶寺道因法師碑文》，（清）董誥等編-->《全唐文》<ref type="biblio" target="Quantangwen">卷201，第2033—2036頁</ref>。</note>6世紀的靈巖寺已成爲山東地區重要的佛教寺院，傑出的寺院僧人爲後來的繁盛奠定基礎，7世紀初期的靈巖寺僧人已經有“僧德肅清，四方是則”的美譽。<note><!--隋代-->《續高僧傳》<!--卷15-->T#2060，50：545c1—2。</note>
+                    </p>
+
+                    <p>靈巖寺的發展也受益於在隋唐的帝王數次到泰山封禪祭祀活動，例如隋文帝（541―604）到泰山祭祀造訪靈巖寺的同時又賜華陽王（?―618）作爲靈巖寺的施主，參與寺院重建工作。<note>開皇十四年，隋文帝曾到泰山祭祀同時造訪靈巖寺；道宣也記載了隋煬帝到靈巖寺的事迹。見<!--（唐）魏徵等撰；楊家駱主編，-->《隋書<!--<hi
+                                rend="smaller">•</hi>禮儀志<hi rend="smaller">•</hi>封禪-->》<ref type="biblio" target="Suishu1980">卷7，第139頁</ref>；《續高僧傳》<!--卷18-->T#2060，50：573b14—21；《廣弘明集》<!--卷30-->T#2103，52：360a6—14。</note>唐高宗（628―683）與武則天（624―705）到泰山舉行封禪祭祀儀式之前也曾在靈巖寺停留，<note>高宗與武則天一起到泰山祭祀應當在麟德二年（665）十二月。見<!--（後晉）劉昫等，-->《舊唐書<!--<hi
+                                rend="smaller">•</hi>高宗本紀-->》<ref type="biblio" target="Jiutangshu1981">卷4，第87頁</ref>。</note>且在“高宗臨御之後，克永光堂，大悲之修，舍利之□，報身之造，禪師之崇，山上燈□□切宇内，舍那之構，六身鐵像。次者，三軀大□金剛□□增袤。遠而望也，雲霞炳煥於丹霄；即而察之，日月照明□□道。此皆帝王之力，舍以國財……。”
+                                <note>《靈巖寺碑頌並序》拓本見常盤大定和關野貞<!--，《支那文化史迹》-->
+                            <ref type="biblio" target="Tokiwa_Sekino1939-1941">第7輯，第6頁</ref>；録文參見<!--（宋）趙明誠，-->《金石録》<ref type="biblio" target="Jinshilu">卷25，第8950頁</ref>；<!--（清）畢沅，-->《山左金石志》<ref type="biblio" target="Shanzuojinshizhi">卷12，第14531頁</ref><!--《石刻史料新編》第一輯第19册，臺北：新文豐出版公司，1977年-->。</note>由上述碑文記載可知，藉由與中國傳統的山岳信仰活動結合的國家之力，靈巖寺在唐高宗之後獲得更多的發展。<note>泰山信仰的歷史相當悠久，而靈巖寺在地理位置上與泰山相鄰，從高宗、武則天到泰山封禪前會先住在靈巖寺的記載來看，靈巖寺與泰山可視爲同一信仰圈，而關於中國的泰山信仰，可以參見沙畹（<foreign xml:lang="en">Édouard Émmannuel Chavanne</foreign>）的專著Le T’ai Chan:
+                            Essai de monographie d’un culte Chinois<ref type="biblio" target="Chavannes1910"/>（見秦國帥和雷陽的中文譯本《泰山：一種中國信仰專論》<!---->
+                            <ref type="biblio" target="Chavannes1910_trl_2024"/>）；劉慧<ref type="biblio" target="LiuHui2011">第1—86頁</ref>。而泰山佛寺與山岳信仰結合的例子，如楊廣爲晉王時曾至泰山神通寺，他在寺中曾見供奉一太白山神。見《續高僧傳》<!--卷25-->T#2060，50：651c28—652a13。</note>靈巖寺的寺院建築規模得以進一步擴大，吸引許多高僧到此寺講經説法，也吸引大量信眾前來朝拜。不過，在西元845年的唐武宗（840―846在位）滅佛活動中，靈巖寺也無法免於難，據當時目睹此事件發生的日本僧人圓仁（794―864）記載，當時山東寺院確實遭受到極大的打擊。<note>《入唐求法巡禮行記》<!--卷4-->B#95，18：111a13—b1。</note>所幸這段艱難的時間並未持續很久，在846年唐武宗逝世之後，繼位的皇帝重新崇佛，佛教逐漸恢復生氣。 </p>
+
+                    <p>到宋代，靈巖寺成爲接受官方封敕的重要寺院，不僅有多位住持由官方指派，還獲賜多幅宋代皇帝御書。據載當時從三月到五月這期間，四方百姓不遠千里而來寺院朝禮崇拜塔像，他們也向寺院捐獻金錢與寶物，只怕不足以展現他們的虔誠，寺院因而每年收入大量金錢。<note><!--（宋）張公亮-->《齊州景德靈岩寺記》，見《靈巖志》<ref type="biblio" target="Linyanzhi2019">卷3，第31—32頁</ref>。</note>金朝著名的山東文人黨懷英（1134―1211）所撰《靈巖寺記》總結靈巖寺“歷隋至宋，土木丹繪之工，日增月葺，莊嚴爲天下之冠。四方禮謁，委金帛以祈福者，歲無慮千萬人，佛事益興而居者益眾，分而爲院者凡三十有六。”<note><!--（金）黨懷英-->《靈岩寺記》，見《靈巖志》<ref type="biblio" target="Linyanzhi2019">卷3，第34頁</ref>。</note>足見靈巖寺在唐宋之際的鼎盛景象。</p>
+                    <p>靈巖寺現存一批栩栩如生的彩色宋代泥塑像，包含東土禪宗初祖菩提達摩位列東璧第一位，另有皆鳩摩羅什（344－413）、廬山慧遠（334－416）、僧朗等這些彩塑坐於80厘米高的磚石底座，高超過一米，以天然顏料進行彩繪，表情寫實生動、身材比例勻稱、其姿勢多變（或拄杖、或合掌、或趺坐）、連衣飾皺褶線條都非常自然，顯示製作技術精熟且鮮明寫實的藝術風格，不僅是佛教信仰的具體表現，也展現宋代佛教藝術的高峰，被梁啟超（1873―1929）譽爲“海内第一名塑”。<note>千佛殿前立有梁啟超題寫“海内第一名塑”，見《靈巖寺》<ref type="biblio" target="Lingyansi1999">第46頁</ref>。</note>除此之外，歷代保留下來的摩崖刻經與碑刻題記等超過七百通，石刻史料的豐富内容充分表現出佛教經典在地方傳播的生命力，也表現出歷代佛教信仰者真摯、熱衷的宗教情懷，更爲學術研究提供了豐富的歷史文獻。靈巖寺遭受多次戰火、天災的破壞，也曾多次進行殿堂、僧舍的修復活動，寺院規模雖然有所縮減，但其影響力仍在社會中延續。靈巖寺的歷史發展清晰展現了佛教在山東傳播與扎根的歷史圖像，從東晉創建到唐代鼎盛，再到宋元地方化與近現代延續，現代的靈巖寺成爲泰山地區的佛教聖地之一，是泰山宗教信仰圈的一部分，同時也是知名的文化旅游名勝。</p>
+                    <p>靈巖寺位在群山環繞中的谷地，其建築布局受到當地地形影響，並非規整的中軸線設計，而是依山而建，殿堂樓閣略顯蜿蜒錯落。靈巖寺在唐朝最鼎盛時期有殿堂樓閣四十餘處，禪房五百多間，僧人二百多人；<note><!--（宋）張公亮-->《齊州景德靈巖寺記》，見《靈巖志》<ref type="biblio" target="Linyanzhi2019">卷3，第31頁</ref>。</note>然而，現存的主要建築多爲明清重修，有山門、天王殿、鐘樓、鼓樓、知客堂、韋陀院、觀音堂、大雄寶殿、千佛殿、御書閣、方丈院、辟支塔、十王殿與墓塔林，另有般舟殿、五花殿、魯班洞等遺址。<note><!--（清）舒化民《靈巖志略》，收入-->《長清縣志》<ref type="biblio" target="Changqing xianzhi_Daoguang">第1036—1057頁</ref>。</note>其中，大雄寶殿面闊五間、進深兩間，爲宋代靈巖寺住持仁欽和尚（生卒年不詳）創建，原爲五花殿之前堂，在正德年間（1506―1521）改爲大雄寶殿，現存建築爲清代重修。千佛殿面闊七間、進深四間，始建於唐代，宋代重修，目前所見之千佛殿主要爲明代重修之木結構建築；殿中供奉宋代木刻的毘廬遮那佛（742-755）爲主尊、東側爲盧舍那佛，西側爲阿彌陀佛，此兩尊佛像均爲明代銅鑄佛像。三尊佛像皆結跏趺坐，體態雍容端莊，裝飾簡潔。東西兩壁與後壁分列四十尊彩塑像，殿内梁柱留有明萬曆年間重修題記。御書閣面闊三間，進深二間，乃唐代慧崇所建、宋代重修，曾獲唐太宗（626－649年在位）、宋太宗等多位皇帝御書但均因戰亂而焚毀，現存建築爲明代重修。<note>唐太宗御書匾額在清代仍可見，但今已不存。見《靈巖志》<ref type="biblio" target="Linyanzhi2019">卷2，第24頁</ref>。</note>御書閣牆壁嵌有歷代石經與題記多處。</p>
+                    <p>辟支塔爲宋代修建的磚塔石基建築，造型精巧，保存較完整，左右石柱上保留建立者的布施名單及佛像、花蔓圖像。<note>辟支塔的外觀與石柱紋樣可見常盤大定和關野貞<!--，《支那文化史迹》-->
+                            <ref type="biblio" target="Tokiwa_Sekino1939-1941">第7輯，第3—4頁</ref>。</note>墓塔林由自北魏至清的歷代靈巖寺住持的磚石制墓塔組成，墓塔的數量多達183座，碑銘82通，<note>此數據爲濟南市考古研究院王晶最新的統計，其統計範圍包含在目前墓塔林範圍内以及大雄寶殿前的一座宋代墓幢、鐘樓東北的後晉墓幢、明代墓碑各一通，以及般舟殿北的清代墓塔一座，袈裟泉東的金代墓碑一通。見王晶<ref type="biblio" target="WangJing2024">第27頁</ref>。</note>這些墓這些墓塔的製作形式多樣，其中最早的祖師塔爲位在塔林中間甬道北端的北魏法定塔，法定塔爲青磚結構，具素面方形束腰塔基、三層方形塔身，第一層與第三層塔壁素面無裝飾，第二層則線刻如意紋，頂上承圓形寶珠、方臺與剎頂；建於天寶年間（742—755）的慧崇塔位在塔林北端山腰，與法定塔上下相峙，慧崇塔爲全石結構，束腰須彌座塔基，塔身三層三檐，南門爲真門，雕刻集中出現在東、南、西門，門楣均作壼門式火焰半圓券狀，中央雕刻龍首，東西爲半掩假門，門券火焰上雕刻伎樂舞者（東門）與飛天（西門），塔剎遺失。<note>法定塔與慧崇塔的形制可見常盤大定和關野貞<!--，《支那文化史迹》-->
+                            <ref type="biblio" target="Tokiwa_Sekino1939-1941">第7輯，第14頁</ref>。</note>慧崇塔上的雕刻承襲了北朝以來石窟造像佛龕上的藝術形式，表現出盛唐時期的風格，而法定塔雖然仍保留一些唐代的營造特徵，但可能在金元時期已經過重新翻修。<note><!--此數據爲濟南是考古研究院王晶最新的統計，其統計範圍包含在目前墓塔林範圍内以及大雄寶殿前的一座宋代墓幢、鐘樓東北的後晉墓幢、明代墓碑各一通，以及般舟殿北的清代墓塔一座，袈裟泉東的金代墓碑一通。見-->王晶<ref type="biblio" target="WangJing2024">第29—50頁</ref>。</note>
+                    </p>
+                    <p>靈巖寺重要的遺址有五花殿、般舟殿與魯班洞。其中五花殿位在大雄寶殿北，始建於宋代，樓閣雕工精美、色彩鮮艷，有天下第一之美稱；<note>五花殿示意圖見《靈巖志》<ref type="biblio" target="Linyanzhi2019">卷1，第11頁</ref>。<!--王裕-->《靈巖寺重建五花殿記》，見《靈巖志》<ref type="biblio" target="Linyanzhi2019">卷3，第36頁</ref>。</note>五花殿曾多次重修但均毀於火災，僅餘石柱、柱礎爲宋代遺物。<note>五花塔石柱紋樣拓本可見常盤大定和關野貞<!--，《支那文化史迹》-->
+                            <ref type="biblio" target="Tokiwa_Sekino1939-1941">第7輯，第5頁</ref>。</note>根據現存石柱布局推測，般舟殿原來是靈巖寺的主要建築之一，面闊三間，進深二間，被譽爲靈岩寺中“寺宇之最勝者”且藏有豐富的石刻文獻，可以“掊地得唐宋碑碣如山，累爲屏壁，鱗次而繡錯，凡一百一十通”，<note><!--（清）施閏章-->《國朝重修般舟殿碑記》<ref type="biblio" target="Linyanzhi2019">卷3，第41頁</ref>。</note>清代（1636－1912）重修時“内外皆嵌歷代石刻”，<note><!--（清）聶欽，-->《泰山道里記》<ref type="biblio" target="Taishandaoliji">第65a頁</ref>。</note>但這些石刻多已佚失，現存宋代臺基下之石砌部分爲唐代遺迹，曾發現唐代文物如開元二十三年（735）建造的小石塔，此塔雕刻相當精美且形制近似龍虎塔，另外還有一座天寶十二年（753）雕造的《佛頂尊勝陀羅尼經》經幢、一座大中十四年（860）經幢與菩薩像。<note>《靈巖寺》<ref type="biblio" target="Lingyansi1999">第26—27頁</ref>。</note>
+                    </p>
+                    <p>在靈巖寺後的山頂上有一證明功德龕，又稱“方山證盟殿”，龕内有多尊佛菩薩塑像，主尊釋迦像高約五米，東西兩側各塑協侍菩薩、羅漢一舖，均呈面容莊嚴祥和、體態豐滿之唐代風格。<note>常盤大定和關野貞<ref type="biblio" target="Tokiwa_Sekino1939-1941">第7輯，第10—13頁</ref>。王晶和劉麗麗<!--《長清境内的石佛造像》-->
+                            <ref type="biblio" target="Wang_Liu2013">第301頁</ref>。</note>龕壁上鐫有唐大中八年（854年）牟璫所撰“修方山證明功德記”<note><!--（清）畢沅，-->《山左金石志》<ref type="biblio" target="Shanzuojinshizhi">卷13，第14547頁</ref>。</note>與多處唐宋題記。</p>
+                </div>
+                <!--<div rend="onecolumn">
+                     
+                    <div></div>-->
+                <div rend="twocolumn">
+                    <head>三藏法師義淨與靈巖寺</head>
+                    <p>義淨（635―713）是繼玄奘之後著名的求法高僧，同時也是重要的漢文佛經翻譯者。據王邦維與周郢等學者的考證，義淨出生於齊州山茌縣（今濟南市長清區），<note>王邦維<!--《唐高僧義淨生平及其著作論考》-->
+                            <ref type="biblio" target="WangBangwei1996">第1—2頁</ref>；周郢<!--《西域求法高僧義淨故鄉與葬地新證》-->
+                            <ref type="biblio" target="Zhouying2023">第55—56頁</ref>。</note>七歲在住家附近的土窟寺出家爲僧，十八歲發願西行求法，二十六歲時，自齊州問佛長安，得見取經而歸的玄奘。咸亨二年（671），一直有至於西行求法的義淨受到師長的鼓勵，三十七歲的他與其他幾位僧人結伴自齊州南下廣州，乘船由海路西去印度求法，他在印度那爛陀寺刻苦學習，也曾周游印度的佛教聖迹，至垂拱元年（685），才攜帶著400多部珍貴三藏經典啟程歸國。<note>《南海寄歸内法傳》<!--卷4-->T#2125，54：231c18—27、232b27—c1。</note>咸歸國途中，曾停留在東南亞諸國傳經布道，六年後返回廣州後，被武則天迎往洛陽並舉行盛大的歡迎儀式。此後，義淨先後主持大福先寺、西明寺、大薦福寺的佛經翻譯工作，翻譯多達107部經典，成爲武則天主政時期的重要帝師。先天二年（713）正月，義淨在長安大薦福寺中圓寂，並葬在長安城外。<note>王邦維<!--《唐高僧義淨生平及其著作論考》-->
+                            <ref type="biblio" target="WangBangwei1996">第1—38頁</ref>；《貞元新定釋教目録》<!--卷13-->T#2157，55：871b3—4。</note>義淨寺在671年後一直到713年圓寂之前，沒有再見有回到山東的直接記録，然而，從義淨在晚年重病不癒時想要回到故鄉齊州，以及臨終時仍掛記在家鄉的妹妹和親屬，足見義淨爲求佛而遠離家鄉多年，但對於故鄉的掛記仍可見端倪。<note>《貞元新定釋教目録》<!--卷13-->T#2157，55：870b2—3；《貞元新定釋教目録》<!--卷13-->T#2157，55：871a15—16。</note>在義淨圓寂四十多年後，爲表彰義淨翻譯《金光明最勝王經》等功績，唐肅宗（711―762）將一所爲義淨建立的塔院改爲“金光明寺”，並賜給該寺剃度七位僧人的名額。<note>《貞元新定釋教目録》<!--卷13-->T#2157，55：872a11—13。</note>我們現在已經不知此“金光明寺”位於何處，但在濟南居住多年的南宋代金石名家趙明誠（1081―1129）記載，他曾在濟南長清縣四禪寺中見到義淨的真身舍利塔以及《唐中興聖教序》碑，<note><!--（宋）趙明誠，-->《金石録》<ref type="biblio" target="Jinshilu">卷25，第8950頁</ref>。</note>蘇轍（1039―1112）也曾游此寺並著詩云：“蛻骨儼未移，至今存石室。遺文盡法界，廣大包萬億。”<note><!--蘇轍，《游太山四首˙四禪寺》，傅璇琮等主編，-->《全宋詩》<ref type="biblio" target="Quansongshi">卷853，第9884頁</ref>。北京：北京大學出版社，1991年，頁。</note>足見在義淨舍利確實從長安被分送到他家鄉的寺院安奉，而且唐中宗爲稱頌他所寫的《唐中興聖教序》也被銘刻於此。在離四禪寺不遠的靈巖寺也發現一則題記，是一位唐代長清縣令爲祈福而鐫刻的題記，主要内容爲一段漢文音譯的呪語“唵叱洛呬焰”，<note>清代金石學家吴式芬（1796―1856）記載此刻，並説明期位置在朗公洞，供養人黃甫詮（活動於732年左右）時爲歷城縣令，但他未見原石且所據不明。見<!--（清）吴式芬，-->《金石彙目分編》條目“唐《一字王呪》刻石”<ref type="biblio" target="Jinshihuimufenbian">卷10，第21111b頁</ref>及條目“唐靈巖山《一字王呪》”<ref type="biblio" target="Jinshihuimufenbian">卷10，第21112a頁</ref>。</note>此呪出自義淨在長安三年（703）十月四日在長安西明寺所譯《曼殊室利菩薩呪藏中一字呪王經》，<note>《曼殊室利菩薩呪藏中一字呪王經》<!--卷1-->T#1182，20：781b10。此咒另有寶思惟（生卒年不詳）所譯《大方廣菩薩藏經中文殊師利根本一字陀羅尼經》及不空（705―774）譯《金剛頂經瑜伽文殊師利菩薩供養儀軌》版本，但寶思惟與不空所譯均與義淨不同。</note>題記内容除了前後説明供養人爲黃甫詮、主法僧人是靈巖寺智海（活動於732年左右）之外，僅刻有此呪語而非將整部經文從頭完整銘刻，表現出此題記之重點在呪語本身，強化了呪語的儀式性質。由於此題記刻於開元二十年（732），距義淨翻譯完成的時間相距僅三十年，可見義淨對山東佛教具有一定之影響力。</p>
+                    <ab>
+                        <abbr>張梅雅</abbr>
+                    </ab>
+                    <figure rend="center" n="figure" xml:id="LYS_1_Samsung-2023_Ansicht.jpg">
+                        <head xml:lang="zh">靈巖寺<hi rend="bold">1</hi>號。2023年拍攝</head>
+                        <head>
+                            <hi rend="bold">LYS 1</hi>; photograph taken in 2023</head>
+                        <graphic url="LYS_1_Samsung-2023_Ansicht.jpg"/>
+                    </figure>
+                    <figure rend="center" n="figure" xml:id="LYS_3_Amitabha_overview.tif">
+                        <head xml:lang="zh">靈巖寺<hi rend="bold">3</hi>號。2023年拍攝</head>
+                        <head>
+                            <hi rend="bold">LYS 3</hi>; photograph taken in 2023</head>
+                        <graphic url="LYS_3_Amitabha_overview.tif"/>
+                    </figure>
+                    <figure rend="center" n="figure" xml:id="LYS_6_gesamt_20231114_132240.tif">
+                        <head xml:lang="zh">靈巖寺<hi rend="bold">6</hi>號。2023年拍攝</head>
+                        <head>
+                            <hi rend="bold">LYS 6</hi>; photograph taken in 2023</head>
+                        <graphic url="LYS_6_gesamt_20231114_132240.tif"/>
+                    </figure>
+                </div>
+
+
+            </div>
+
+            <div xml:lang="en">
+                <head>Stone Sutras from Lingyan Monastery in Changqing County</head>
+                <div rend="onecolumn">
+                    <head>Overview</head>
+                </div>
+                <div rend="twocolumn">
+                    <p>Following the introduction of Buddhism to China during the Eastern Han
+                        dynasty, several centers of religious devotion gradually emerged, most
+                        notably in the northern cities of Luoyang <foreign xml:lang="zh">洛陽</foreign> and Chang’an <foreign xml:lang="zh">長安</foreign>, as well
+                        as Jiankang <foreign xml:lang="zh">建康</foreign> in the south. The Shandong
+                            <foreign xml:lang="zh">山東</foreign> region, long celebrated for its rich
+                        cultural heritage and situated at a critical transportation nexus, became a
+                        significant point of convergence in the transmission of Buddhism. Buddhism
+                        may have reached the Shandong region as early as the late Eastern Han
+                        dynasty. Evidence for this early presence includes pictorial stones
+                        discovered in an Eastern Han tomb at Yinan <foreign xml:lang="zh">沂南</foreign>, Shandong, depicting child figures with circular halos
+                        above their heads and feathered immortals (<hi rend="italic">yuren
+                            </hi>
+                        <foreign xml:lang="zh">羽人</foreign>) displaying Buddhist hand
+                                gestures,<note>
+                            <ref type="biblio" target="Zeng_Jiang_Li_1956_kgbg">65–67</ref>.</note> as well as carved images of four-tusked or
+                        winged elephants unearthed from an Eastern Han tomb at Tengzhou <foreign xml:lang="zh">滕州</foreign>.<note>One such elephant appears in a
+                            pictorial stone from Longyangdian <foreign xml:lang="zh">龍陽店</foreign>,
+                            Tengzhou, now in the collection of the Shandong Provincial Museum. For
+                            the image, see <ref type="biblio" target="Shandongshikefenleiquanji">6:
+                                229</ref>. For related research, see <ref type="biblio" target="ZhuHu2016">78–79</ref>.</note> These iconographic elements
+                        suggest vernacular Chinese pictorial depictions, which emerged following the
+                        arrival of Buddhism in Shandong during the early third century CE. At this
+                        stage, however, Buddhism was likely perceived merely as one component within
+                        the broader framework of Chinese immortality cults. The aforementioned tombs
+                        are located in southern Shandong, near northern Jiangsu, and may reflect the
+                        influence of Buddhist devotional practices transmitted from the south,
+                        illustrating the encounter and integration of Buddhism with indigenous
+                        Chinese traditions of Confucianism and Daoism. From the fourth century until
+                        the establishment of the Sui dynasty in 581, the Shandong region remained
+                        largely under the rule of the Northern Dynasties, whose sovereigns generally
+                        patronized Buddhism and actively promoted its dissemination, enabling the
+                        rapid expansion of the religion. During this period, a number of Buddhist
+                        monasteries were successively established throughout Shandong, demonstrating
+                        a developmental trend in which Buddhism from Chang’an and Buddhism from the
+                        south converged and merged in this region.<note>
+                            <ref type="biblio" target="ZhangYisheng2021">vol.7, 321–322</ref>.</note> The
+                        historical development of Lingyan Monastery <foreign xml:lang="zh">靈巖寺</foreign> in Shandong exemplifies this pattern.</p>
+                    <p>Lingyan Monastery in Shandong is located on the southern slope of Mount Fang,
+                        northwest of Mount Tai, in present-day Changqing District <foreign xml:lang="zh">長清區</foreign>, Jinan City <foreign xml:lang="zh">濟南市</foreign>, Shandong Province.<note>Reconstructing the early history
+                            of Lingyan Monastery presents considerable challenges, as both the place
+                            name and the monastery name underwent multiple changes over time. The
+                            mountain on which Lingyan Monastery stands, known as Lingyan Mountain
+                                <foreign xml:lang="zh">靈巖山</foreign> or Mount Fang <foreign xml:lang="zh">方山</foreign>, belonged to the Taishan Commandery
+                                <foreign xml:lang="zh">泰山郡</foreign> during the Qin dynasty. At the
+                            beginning of the <hi rend="italic">wude </hi>
+                            <foreign xml:lang="zh">武德</foreign> era of the Tang <foreign xml:lang="zh">唐</foreign>
+                            dynasty (618–907), in ca. 618, it fell under the jurisdiction of
+                            Shanchang County <foreign xml:lang="zh">山茌縣</foreign> in Jinan
+                            Commandery <foreign xml:lang="zh">濟南郡</foreign>, Qi Prefecture <foreign xml:lang="zh">齊州</foreign>, Henan Circuit <foreign xml:lang="zh">河南道</foreign>. In 742, the county was renamed Fengqi <foreign xml:lang="zh">豐齊縣</foreign>, and in 820, it was incorporated into
+                            Changqing County <foreign xml:lang="zh">長清縣</foreign>. From the Song
+                                <foreign xml:lang="zh">宋</foreign> (960–1279) and Ming <foreign xml:lang="zh">明</foreign> (1368–1644) dynasties onward, the
+                            monastery belonged to Changqing County under Jinan Prefecture <foreign xml:lang="zh">濟南府</foreign>. The monastery itself underwent several
+                            name changes: in the fourteenth year of the <hi rend="italic">kaihuang </hi>
+                            <foreign xml:lang="zh">開皇</foreign> era (594), it was renamed Baoshan
+                            Monastery <foreign xml:lang="zh">寶山寺</foreign>, later becoming Baoshan
+                                <foreign xml:lang="sa">Bodhimaṇḍa</foreign> (Baoshan daochang
+                                <foreign xml:lang="zh">寶山道場</foreign>), Zhenguo <foreign xml:lang="sa">prajñā Bodhimaṇḍa</foreign> (Zhenguo bore daochang
+                                <foreign xml:lang="zh">鎮國般若道場</foreign>), Lingyan Meditation
+                            Monastery <foreign xml:lang="zh">靈巖禪寺</foreign>, Jingde Lingyan
+                            Meditation Monastery <foreign xml:lang="zh">景德靈巖禪寺</foreign>, and
+                            Chongshan Meditation Monastery <foreign xml:lang="zh">崇善禪寺</foreign>,
+                            among other designations. During the Jiajing <foreign xml:lang="zh">嘉靖</foreign> period (1521–1567), the monastery received the
+                            imperial name “Lingyan Monastery” <foreign xml:lang="zh">靈巖寺</foreign>,
+                            and under the Qianlong <foreign xml:lang="zh">乾隆</foreign> Emperor (r.
+                            1736–1796), it was bestowed with the plaque inscription “Lingyan
+                            shengjing” <foreign xml:lang="zh">靈巖勝境</foreign>, Sacred Realm of
+                            Lingyan, both of which remain in use today. See <ref type="biblio" target="Linyanzhi2019">vol.2, 13</ref>; <ref type="biblio" target="Taishandaoliji">61a–62a</ref>; <ref type="biblio" target="Changqing xianzhi_Daoguang">1021–1031</ref>.<!--MA
+                            DAXIANG, comp., WANG YULIN and ZHAO PENG, annot., Lingyan zhi 靈巖志, juan
+                            2, Jinan: Shandong renmin chubanshe (2019): 13; Taishan daoli zhi 泰山道里志,
+                            157–59; SHU HUAMIN, comp., Lingyan zhilüe 靈巖志略, in Changqing xianzhi
+                            長清縣志, Zhongguo fangzhi congshu: Huabei difang no. 365, Taipei: Chengwen
+                            chubanshe, (1976): 1021–31.-->
+                        </note>
+                        The monastery boasts spectacular natural formations, including the Langgong
+                        Cliff <foreign xml:lang="zh">朗公岩</foreign> and the Nesting Crane Cliff
+                            <foreign xml:lang="zh">巢鶴岩</foreign>. The terrain is precipitous yet
+                        secluded, and the surrounding environment is well suited for monastic
+                        cultivation. Several accounts trace the history of the monastery back to Zhu
+                        Senglang <foreign xml:lang="zh">竺僧朗</foreign> (fl. around 365), a monk of
+                        the Eastern Jin <foreign xml:lang="zh">東晉</foreign> (317–420) dynasty.
+                        According to the <hi rend="italic">Biographies of Eminent Monks</hi> (<hi rend="italic">Gaoseng zhuan </hi>
+                        <foreign xml:lang="zh">高僧傳</foreign>), Seng­lang was a native of Jingzhao
+                            <foreign xml:lang="zh">京兆</foreign> whose dates of birth and death are
+                        unknown. After taking monastic vows at a young age, he traveled extensively
+                        in search of the Dharma, eventually studying under Fotucheng <foreign xml:lang="zh">佛圖澄</foreign> (232–348).<note>Li Daoyuan<foreign xml:lang="zh">酈道元</foreign> (466/472–527) explicitly states that
+                            Senglang studied under Fotucheng in his youth. See <ref type="biblio" target="Shuijingzhushu">vol. 8, 741</ref>.</note> In 365, Seng­lang
+                        relocated to Mount Tai and established a Buddhist monastery. Because he
+                        preached Buddhist scriptures for an extended period at the northern cliff of
+                        Mount Tai, he attracted several hundred followers, and received substantial
+                        donations. He devoted these donations entirely to monastic construction,
+                        founding Langgong Monastery <foreign xml:lang="zh">朗公寺</foreign>, a complex
+                        comprising dozens of halls and monks’ quarters.<note>
+                            <hi rend="italic">Biographies of Eminent Monks </hi>
+                            <foreign xml:lang="zh">高僧傳</foreign>; T#2059, 50: 354b5–12. According to the account by
+                            the monk Daoxuan <foreign xml:lang="zh">道宣</foreign> (596–667),
+                            “Langgong Monastery in Jinyu Valley <foreign xml:lang="zh">金輿谷</foreign>, Mount Tai, Western Jin” refers to the present-day
+                            Shentong Monastery <foreign xml:lang="zh">神通寺</foreign>. See also <hi rend="italic">Collected Records of Miraculous Responses to the Three
+                                Jewels in the Sacred Continent </hi>
+                            <foreign xml:lang="zh">集神州三寶感通録</foreign>; T#2106, 52: 414a15–25.</note>
+                        The erudite Senglang earned the respect of multiple rulers, who provided
+                        various forms of economic support and preferential treatment in monastic
+                        administration, enabling the Monastery he founded to achieve stable
+                        development despite the political turmoil of the era.<note>Fu Jian <foreign xml:lang="zh">符堅</foreign> (r. 357–385) of the Former Qin <foreign xml:lang="zh">前秦</foreign> (350–394), admiring Senglang for his
+                            “discipline and virtue pure as ice and frost, and disciples refined and
+                            outstanding <foreign xml:lang="zh">戒德冰霜，學徒清秀</foreign>,” once presented
+                            him with gold, cash, and cloth. Mu­rong De <foreign xml:lang="zh">慕容德</foreign> (r. 398–405) of the Southern Yan <foreign xml:lang="zh">南燕</foreign> (398–410) conferred upon Senglang the
+                            temporary title of “King of Eastern Qi” (Dong Qi wang <foreign xml:lang="zh">東齊王</foreign>) and granted the tax revenues of two
+                            counties for the maintenance of the monastery. Both Tuoba Gui <foreign xml:lang="zh">拓跋珪</foreign> (r. 386–409) of the Northern Wei
+                                <foreign xml:lang="zh">北魏</foreign> (386–535) and Emperor Xiaowu
+                                <foreign xml:lang="zh">孝武</foreign> (r. 373–396) of the Eastern Jin
+                            dispatched envoys bearing letters of greeting and generous gifts. See
+                                <hi rend="italic">Biographies of Eminent Monks </hi>
+                            <foreign xml:lang="zh">高僧傳</foreign>; T#2059, 50: 354b12–19.</note> The
+                        monastery established by Senglang was located in the Jinyu Valley <foreign xml:lang="zh">金輿谷</foreign> and was renamed “Shentong Monastery”
+                        (Shentong Si <foreign xml:lang="zh">神通寺</foreign>) during the Sui
+                        <!--<foreign xml:lang="zh">隋</foreign> -->dynasty (581–619).<note>In 583, an
+                            edict was issued renaming Langgong Monastery as Shentong Monastery. See
+                                <hi rend="italic">Sequel to the Biographies of Eminent Monks
+                                </hi>
+                            <foreign xml:lang="zh">續高僧傳</foreign>; T#2060, 50:
+                            506c28–507a1. For archaeological research on Shentong Monastery, see
+                                <ref type="biblio" target="Zheng_Liu2007"/>; <ref type="biblio" target="ZhangYouhui2013">212–219</ref>.</note> Later writers also
+                        associated with Senglang with Lingyan Monastery. This was both because he
+                        was known to have propagated the Dharma near Lingyan Monastery, and because
+                        of the presence of a towering rock formation—the “Langgong Rock” (Langgong
+                        Shi <foreign xml:lang="zh">朗公石</foreign>)<note>
+                            <ref type="biblio" target="Linyanzhi2019">1: 4, 15</ref>.</note>—on the southeastern
+                        side of Lingyan Monastery. The Langgong Rock, which resembles an aged monk
+                        standing with a staff, has been associated with the legend that even
+                        obdurate rocks nodded in assent to Senglang’s sermons. Thus arose the claim
+                        that Senglang founded Lingyan Monastery, though this is likely an erroneous
+                        conflation.</p>
+                    <p>Lingyan Monastery has stood for over 1,600 years. Its founding dates to the
+                        transition between the Liu Song <foreign xml:lang="zh">劉宋</foreign>
+                        (420–479) and Jin <foreign xml:lang="zh">晉</foreign> dynasties (around 420
+                        CE), when a monk named Fading <foreign xml:lang="zh">法定</foreign> arrived in
+                        the valley northwest of Mount Tai and established an <hi rend="italic">
+                            <foreign xml:lang="sa">araṇya-vihāra</foreign>
+                        </hi> (a small
+                            monastery).<note>Li Yong <foreign xml:lang="zh">李邕</foreign> (675–747)
+                            was a renowned literary figure of the Tang dynasty who left behind
+                            celebrated stele inscriptions such as the <hi rend="italic">In Praise of
+                                Li Sixun </hi>
+                            <foreign xml:lang="zh">李思訓頌</foreign>. The <hi rend="italic">Ode and Preface to the Stele in Lingyan Monastery
+                                </hi>
+                            <foreign xml:lang="zh">靈巖寺碑頌並序</foreign> was carved in 742 and
+                            represents a work from the later years of Li Yong. The original stele is
+                            now fractured and housed in the Luban Grotto <foreign xml:lang="zh">魯班洞</foreign> at Lingyan Monastery. For rubbings, see <ref type="biblio" target="Tokiwa_Sekino1939-1941">7: 6</ref>. See <ref type="biblio" target="WenYucheng2009">512–522</ref>; <ref type="biblio" target="MaCongcong2020">29–31</ref>.</note>
+                        Construction of the main halls began during the <hi rend="italic">zhengguang
+                            </hi>
+                        <foreign xml:lang="zh">正光</foreign> era (520–524) of the Northern
+                        Wei <foreign xml:lang="zh">北魏</foreign> (386–535).<note>According to the <hi rend="italic">Record of the Ling­yan Monastery of Qizhou during the
+                                Jingde Era </hi>
+                            <foreign xml:lang="zh">齊州景德靈巖寺記</foreign> composed
+                            by Zhang Gong­liang <foreign xml:lang="zh">張公亮</foreign> of the Song
+                            dynasty, “Master Fading first established the monastery in the first
+                            year of the <hi rend="italic">zhengguang</hi> era of the Northern Wei
+                                <foreign xml:lang="zh">北魏正光元年法定師始置寺</foreign>.” Subsequent accounts
+                            have generally followed this claim. However, since the original stele by
+                            Zhang Gongliang is no longer extant, it is preferable to rely on the
+                            earlier and still-visible stele inscription by Li Yong. For the <hi rend="italic">Record of the Ling­yan Monastery of Qizhou during the
+                                Jingde Era</hi> by Zhang Gongliang, see <ref type="biblio" target="Linyanzhi2019">3: 31</ref>.</note> During the <hi rend="italic">zhenguan </hi>
+                        <foreign xml:lang="zh">貞觀</foreign> era
+                        (627–649) of the Tang dynasty, the abbot Huichong <foreign xml:lang="zh">慧崇</foreign> (dates unknown) relocated and rebuilt the main hall while
+                        expanding the overall scale of the monastery.<note>
+                            <ref type="biblio" target="Linyanzhi2019">2: 23</ref>.</note> Thereafter, the
+                        architectural complex of Lingyan Monastery continued to grow, attracting
+                        numerous monks who came to practice, study, and eventually take ordination.
+                        The monks Fakan <foreign xml:lang="zh">法侃</foreign> (551–623) and Daoyin
+                            <foreign xml:lang="zh">道因</foreign> (587–658), for instance, both
+                        received ordination at Lingyan Monastery. Daoyin later traveled to the
+                        translation bureau of Xuanzang <foreign xml:lang="zh">玄奘</foreign> (602–664)
+                        at Da Ci’en Monastery <foreign xml:lang="zh">大慈恩寺</foreign> in Chang’an to
+                        assist in translating Buddhist scriptures.<note>Both Fakan and Daoyin
+                            traveled elsewhere to pursue further study after their ordination at
+                            Lingyan Monastery. Fakan later went to monasteries in Nanjing to
+                            propagate the Dharma, received an imperial commission during the <hi rend="italic">renshou </hi>
+                            <foreign xml:lang="zh">仁壽</foreign> era (601–604) of Emperor Wen of the
+                            Sui (r. 581–604) to distribute relics, and lectured on Buddhist
+                            teachings at Xingshan Monastery during the reign of Emperor Gaozu
+                                <foreign xml:lang="zh">高祖</foreign> (r. 618–626) of the Tang. For
+                            the biography of Fakan, see <hi rend="italic">Sequel to the Biographies
+                                of Eminent Monks</hi><!--<foreign xml:lang="zh">續高僧傳</foreign>-->;
+                            T#2060, 50: 513a19–c18. For the biography of Daoyin, see <hi rend="italic">Song Biographies of Eminent Monks </hi>
+                            <foreign xml:lang="zh">宋高僧傳</foreign>; T#2061, 50: 716c26–717b8. The deeds of
+                            Daoyin are also recorded in <!-- Li Yan <foreign
+                                xml:lang="zh">李儼 </foreign>, comp., calligraphy by Ouyang Tong
+                                <foreign xml:lang="zh">歐陽通 </foreign>, “Yizhou Duobao si Daoyin
+                            fashi beiwen”-->
+                            <ref type="biblio" target="Quantangwen">201: 2033–2036</ref>.</note> By the sixth
+                        century, Lingyan Monastery had become a major Buddhist monastery in the
+                        Shandong region, and its distinguished clergy laid the foundation for
+                        subsequent prosperity. By the early seventh century, the monks of Lingyan
+                        Monastery had earned the reputation of being “pure and solemn in monastic
+                        virtue, serving as a model for all quarters. <foreign xml:lang="zh">僧德肅清，四方是則。</foreign>”<note>
+                            <hi rend="italic">Sequel to the Biographies
+                                of Eminent Monks</hi><!--<foreign xml:lang="zh">續高僧傳</foreign>-->;
+                            T#2060 50: 545c1–2.</note>
+                    </p>
+                    <p> The development of Lingyan Monastery also benefited from the Imperial
+                        Sacrifices to Heaven and Earth (<hi rend="italic">fengshan </hi>
+                        <foreign xml:lang="zh">封禪</foreign>) ceremonies performed at Mount Tai
+                            <foreign xml:lang="zh">泰山</foreign> by emperors of the Sui and Tang
+                        dynasties on multiple occasions. For instance, when Emperor Wen of the Sui
+                            <foreign xml:lang="zh">隋文帝 </foreign>(541–604) visited Lingyan Monastery
+                        during his sacrificial rites at Mount Tai, he designated the Prince of
+                        Huayang <foreign xml:lang="zh">華陽王</foreign> (?–618) as a patron of Lingyan
+                        Monastery to participate in the reconstruction of the monastery. <note>In
+                            the fourteenth year of the <hi rend="italic">kaihuang</hi> era (594 CE),
+                            Emperor Wen of the Sui visited Lingyan Monastery while performing
+                            sacrificial rites at Mount Tai. Daoxuan <foreign xml:lang="zh">道宣</foreign> (596–667) also recorded the visit of Emperor Yang of
+                            the Sui <foreign xml:lang="zh">隋煬帝</foreign> (r. 604–617) to Lingyan
+                            Monastery. See <ref type="biblio" target="Suishu1980">7: 139</ref>; <hi rend="italic">Sequel to the Biographies of Eminent
+                            Monks</hi><!--<foreign xml:lang="zh">續高僧傳</foreign>-->; T#2060, 50:
+                            573b14–21; <hi rend="italic">Extension to the Collection for the
+                                Propagation and Clarification of Buddhism </hi>
+                            <foreign xml:lang="zh">廣弘明集</foreign>; T#2103, 52: 360a6–14.</note> Emperor
+                        Gaozong of the Tang <foreign xml:lang="zh">唐高宗</foreign> (628–683) and Wu
+                        Zetian <foreign xml:lang="zh">武則天</foreign> (624–705) also stayed at Lingyan
+                        Monastery before conducting <hi rend="italic">fengshan</hi><!--<foreign xml:lang="zh">封禪</foreign>--> ceremonies at Mount
+                            Tai.<note>The joint visit of Gaozong and Wu Zetian to Mount Tai for the
+                            sacrificial ceremonies should have taken place in the twelfth month of
+                            the second year of the <hi rend="italic">linde </hi>
+                            <foreign xml:lang="zh">麟德</foreign> era (665). See <ref type="biblio" target="Jiutangshu1981">4: 87</ref>.</note> Moreover, according to
+                        the stele inscription: <quote>After Gaozong ascended to the throne, he
+                            completed the Yongguang Hall, the restoration of the Great Compassion
+                            [Hall], the . . . of the relics, the construction of the Reward Body
+                                (<hi rend="italic">
+                                <foreign xml:lang="sa">samboghakāya</foreign>
+                            </hi>) [statue], and the veneration of the
+                            Chan Master. The lamps on the mountain . . . reached throughout the
+                            realm. The construction was made of grindstone (<hi rend="italic">
+                                <foreign xml:lang="sa">śāna</foreign>
+                            </hi>, <hi rend="italic">shena</hi>
+                            <foreign xml:lang="zh">舍那</foreign>) with six iron statues. Next, three
+                            great . . . Vajra . . . were further enlarged. Viewed from afar,
+                            colorful clouds blaze resplendently in the vermilion sky; examined up
+                            close, the sun and moon illuminate . . . the Way. All this was
+                            accomplished through the power of emperors, who donated the wealth of
+                            the state . . .. <foreign xml:lang="zh">高宗臨御之後，克永光堂，大悲之修，舍利之□，報身之造，禪師之崇，山上燈□□切宇內，舍那之構，六身鐵像。次者，三軀大□金剛□□增袤。遠而望也，雲霞炳煥於丹霄；即而察之，日月照明□□道。此皆帝王之力，舍以國財……</foreign>
+                            <note>For
+                                rubbings of the <hi rend="italic">Ode and Preface to the Stele in
+                                    Lingyan Monastery </hi>
+                                <foreign xml:lang="zh">靈巖寺碑頌並序</foreign>,
+                                see <ref type="biblio" target="Tokiwa_Sekino1939-1941">7: 6</ref>.
+                                For its transcription, see <hi rend="italic">Records on Metal and
+                                    Stone </hi>
+                                <foreign xml:lang="zh">金石録</foreign> complied by Zhao
+                                Mingcheng <foreign xml:lang="zh">趙明誠</foreign>, <ref type="biblio" target="Jinshilu">25: 8950</ref>; Also see <hi rend="italic">Records on Metal and Stone </hi>
+                                <foreign xml:lang="zh">山左金石志</foreign> complied by Bi Yuan <foreign xml:lang="zh">畢沅</foreign>, <ref type="biblio" target="Shanzuojinshizhi">12:
+                                    14531</ref>.</note>
+                        </quote> From this stele inscription, it is
+                        evident that through the power of the state combined with the traditional
+                        Chinese cult of sacred mountains, Lingyan Monastery achieved further
+                        development after the reign of Emperor Gaozong.<note>Lingyan Monastery is
+                            geographically adjacent to Mount Tai, which has a long history. Judging
+                            from the records that Gaozong and Wu Zetian stayed at Lingyan Monastery
+                            before performing the <hi rend="italic">fengshan</hi> ceremonies at
+                            Mount Tai, Lingyan Monastery and Mount Tai may be regarded as belonging
+                            to the same sphere of religious devotion. On the Chinese cult of Mount
+                            Tai, see Édouard Émmanuel Chavannes’ “Le T’ai Chan: Essai de monographie
+                            d’un culte Chinois” <ref type="biblio" target="Chavannes1910"/>, and its
+                            Chinese translation <ref type="biblio" target="Chavannes1910_trl_2024"/>; <ref type="biblio" target="LiuHui2011">1–86</ref>. For an example of
+                            the integration of Buddhist monasteries at Mount Tai with the cult of
+                            sacred mountains, when Yang Guang <foreign xml:lang="zh">楊廣</foreign>
+                            served as the Prince of Jin <foreign xml:lang="zh">晉王</foreign>, he once
+                            visited Shentong Monastery at Mount Tai, where he saw a shrine to the
+                            deity of Mount Taibai <foreign xml:lang="zh">太白山神</foreign>. See <hi rend="italic">Sequel to the Biographies of Eminent Monks
+                            </hi><!--<foreign xml:lang="zh">續高僧傳</foreign>-->; T#2060, 50:
+                            651c28–652a13.</note> The architectural scale of Lingyan Monastery was
+                        further expanded, attracting many eminent monks to lecture on the scriptures
+                        and expound the Dharma, while also drawing large numbers of devotees who
+                        came to pay reverence. However, Lingyan Monastery could not escape the
+                        suppression of Buddhism initiated by Emperor Wuzong <foreign xml:lang="zh">武宗</foreign> (r. 840–846) of the Tang in 845. According to the account
+                        of Ennin <foreign xml:lang="zh">圓仁</foreign> (794–864), a Japanese monk who
+                        witnessed these events firsthand, the monasteries in Shandong indeed
+                        suffered tremendous damage at the time.<note>
+                            <foreign xml:lang="sa">
+                                <hi rend="italic">Nittō guhō junrei gyōki </hi>
+                            </foreign>
+                            <foreign xml:lang="zh">入唐求法巡禮行記</foreign>; B#95, 18: 111a13–b1.</note>
+                        Fortunately, this period of hardship did not last long. After the death of
+                        Emperor Wuzong in 846, his successor restored imperial patronage of
+                        Buddhism, and the religion gradually regained its vitality.</p>
+                    <p>By the Song dynasty, Lingyan Monastery had become an important monastery
+                        receiving official imperial recognition. Not only were multiple abbots
+                        appointed by the court, but the monastery was also bestowed with several
+                        examples of calligraphy by Song emperors. According to records, during the
+                        period from the third to the fifth month, commoners from all directions
+                        would travel a thousand mile (<hi rend="italic">li </hi>
+                        <foreign xml:lang="zh">里</foreign>) or more to pay reverence to the pagodas and
+                        statues at the monastery. They also donated money and precious objects to
+                        the monastery, fearing only that their offerings might be insufficient to
+                        demonstrate their piety. Therefore, the monastery received substantial
+                        annual revenues.<note>
+                            <ref type="biblio" target="Linyanzhi2019">3:
+                                31–32</ref>.</note> The <hi rend="italic">Record of Ling­yan
+                            Monastery </hi>
+                        <foreign xml:lang="zh">靈巖寺記</foreign> composed by Dang
+                        Huai­ying <foreign xml:lang="zh">黨懷英</foreign> (1134–1211), a renowned
+                        literatus from Shandong during the Jin dynasty, summarizes: <quote>From the
+                            Sui through the Song, the craftsmanship of earthwork, woodwork, and
+                            painted decoration increased daily and was repaired monthly, making [the
+                            monastery’s] magnificence the foremost under heaven. Visitors paying
+                            reverence from all quarters, presenting gold and silk to pray for
+                            blessings, numbered no fewer than tens of millions each year. Buddhist
+                            activities flourished ever more, and the number of residents grew ever
+                            larger. The complex was divided into thirty-six subsidiary cloisters
+                                <foreign xml:lang="zh">歷隋至宋，土木丹繪之工，日增月葺，莊嚴爲天下之冠。四方禮謁，委金帛以祈福者，歲無慮千萬人，佛事益興而居者益眾，分而爲院者凡三十有六</foreign>.<note>
+                                <ref type="biblio" target="Linyanzhi2019">3: 34</ref>.</note>
+                        </quote>
+                        This vividly attests to the flourishing state of Ling­yan Monastery during
+                        the Tang and Song periods.</p>
+                    <p>Lingyan Monastery preserves a remarkable collection of lifelike polychrome
+                        clay sculptures from the Song dynasty. These include an image of
+                        Bo­dhi­dharma, the First Patriarch of Chan Buddhism in China, positioned
+                        first on the eastern wall, alongside figures of <foreign xml:lang="sa">Kumārajīva</foreign> (344–413), Huiyuan of Mount Lu <foreign xml:lang="zh">廬山慧遠</foreign> (334–416), Senglang <foreign xml:lang="zh">僧朗</foreign>, and others. These polychrome seated sculptures rest upon
+                        brick-and-stone pedestals approximately 80 centimeters in height, with the
+                        figures themselves exceeding one meter. Painted with natural pigments, these
+                        works display realistic and vivid facial expressions, well-proportioned
+                        physiques, and varied postures (some leaning on staffs, some with palms
+                        joined, and some seated in meditation). Even the folds and creases of their
+                        garments are rendered with remarkable naturalism, demonstrating consummate
+                        craftsmanship and a distinctly realistic artistic style. These sculptures
+                        not only constitute tangible expressions of Buddhist devotion but also
+                        represent the pinnacle of Song dynasty Buddhist art, earning the acclaim of
+                        Liang Qichao <foreign xml:lang="zh">梁啟超</foreign> (1873–1929), who praised
+                        them as “the finest sculptures in the realm <foreign xml:lang="zh">海内第一名塑</foreign>.”<note>A tablet inscribed with the calligraphy of
+                            Liang Qichao reading “the finest sculptures in the realm” stands before
+                            the Hall of a Thousand Buddhas. See <ref type="biblio" target="Lingyansi1999">46</ref>.</note> In addition, over seven
+                        hundred cliff-carved sutras and stele inscriptions have been preserved from
+                        successive dynasties. The rich content of these epigraphic materials amply
+                        demonstrates the vitality of Buddhist scriptures as they spread through
+                        local communities, reflects the sincere and ardent religious sentiments of
+                        Buddhist devotees across the ages, and provides abundant historical
+                        documentation for scholarly research. Although Lingyan Monastery has
+                        suffered destruction from warfare and natural disasters on multiple
+                        occasions and has undergone repeated restorations of its halls and monks’
+                        quarters, and although the scale of the monastery has diminished somewhat,
+                        its influence continues to endure within society. The historical development
+                        of Lingyan Monastery clearly illustrates the broader picture of how Buddhism
+                        spread and took root in Shandong—from its founding in the Eastern Jin,
+                        through its flourishing in the Tang, to its localization during the Song and
+                        Yuan and its continuity into the modern era. Today, Ling­yan Monastery
+                        stands as one of the Buddhist sacred sites in the Mount Tai region, forming
+                        part of the religious sphere of Mount Tai, while also serving as a renowned
+                        destination for cultural tourism.</p>
+                    <p>Lingyan Monastery is situated in a valley surrounded by mountains, and the
+                        architectural layout has been shaped by the local topography. Rather than
+                        following a regular axial design, the complex was built along the contours
+                        of the mountainside, with its halls and pavilions arranged in a somewhat
+                        meandering and staggered configuration. At the height of its prosperity
+                        during the Tang dynasty, Lingyan Monastery comprised over forty halls and
+                        pavilions, more than five hundred meditation chambers, and a monastic
+                        community of over two hundred monks.<note>
+                            <ref type="biblio" target="Linyanzhi2019">3: 31</ref>.</note> However, the principal
+                        extant structures mostly date from reconstructions undertaken during the
+                        Ming and Qing <!--<foreign xml:lang="zh">清</foreign>--> (1644–1911)
+                        dynasties. These include the Mountain Gate <foreign xml:lang="zh">山門</foreign>, the Hall of Heavenly Kings <foreign xml:lang="zh">天王殿</foreign>, the Bell Tower <foreign xml:lang="zh">鐘樓</foreign>, the
+                        Drum Tower <foreign xml:lang="zh">鼓樓</foreign>, the Guest Reception Hall
+                            <foreign xml:lang="zh">知客堂</foreign>, the Weituo Courtyard <foreign xml:lang="zh">韋陀院</foreign>, the Guanyin Hall <foreign xml:lang="zh">觀音堂</foreign>, Great Shrine Hall <foreign xml:lang="zh">大雄寶殿</foreign>,
+                        the Hall of Thousand Buddhas <foreign xml:lang="zh">千佛殿</foreign>, the
+                        Imperial Calligraphy Pavilion <foreign xml:lang="zh">御書閣</foreign>, the
+                        Abbot’s Quarters <foreign xml:lang="zh">方丈院</foreign>, the Pratyeka Pagoda
+                            <foreign xml:lang="zh">辟支塔</foreign>, the Hall of the Ten Kings <foreign xml:lang="zh">十王殿</foreign>, and the Forest of Memorial Pagodas <foreign xml:lang="zh">墓塔林</foreign>, along with archaeological remains of the
+                        Pratyutpanna Hall <foreign xml:lang="zh">般舟殿</foreign>, the Five-Flower Hall
+                            <foreign xml:lang="zh">五花殿</foreign>, and the Luban Grotto <foreign xml:lang="zh">魯班洞</foreign>.<note>
+                            <ref type="biblio" target="Changqing xianzhi_Daoguang">1036–1057</ref>.</note> Among
+                        these, the Great Shrine Hall measures five bays in width and two bays in
+                        depth. It was originally founded by the abbot Renqin <foreign xml:lang="zh">仁欽</foreign> (dates unknown) during the Song dynasty and served as the
+                        front hall of the Five-Flower Hall before being converted into the Great
+                        Shrine Hall during the <hi rend="italic">zhengde</hi>
+                        <foreign xml:lang="zh">正德</foreign> era (1506–1521). The present structure
+                        dates from a Qing dynasty reconstruction. The Hall of a Thousand Buddhas
+                        measures seven bays in width and four bays in depth. Originally constructed
+                        during the Tang dynasty and rebuilt during the Song, the hall as it exists
+                        today is primarily a wooden structure reconstructed during the Ming dynasty.
+                        The hall enshrines as its principal icon a Song dynasty wooden sculpture of
+                            <foreign xml:lang="sa">Mahāvairocana</foreign> Buddha (742–755), flanked
+                        by Vai­ro­cana Buddha on the east and <foreign xml:lang="sa">Amitābha</foreign> Buddha on the west, both of which are bronze statues
+                        cast during the Ming dynasty. All three Buddha images are depicted seated in
+                        the lotus position, displaying dignified and serene bearing with simple
+                        ornamentation. Forty polychrome clay sculptures are arrayed along the
+                        eastern, western, and rear walls. The beams and columns within the hall bear
+                        inscriptions recording restorations undertaken during the Wanli <foreign xml:lang="zh">萬曆</foreign> reign (1573–1620) of the Ming dynasty. The
+                        Imperial Calligraphy Pavilion measures three bays in width and two bays in
+                        depth. Founded by Huichong <foreign xml:lang="zh">慧崇</foreign> during the
+                        Tang dynasty and rebuilt during the Song, it once housed imperial
+                        calligraphy bestowed by Emperor Taizong of the Tang <foreign xml:lang="zh">唐太宗</foreign> (r. 626–649), Emperor Taizong of the Song <foreign xml:lang="zh">宋太宗</foreign> (r. 976–997), and several other emperors,
+                        but all were destroyed by fire during periods of warfare. The present
+                        structure dates from a Ming dynasty reconstruction.<note>The plaque bearing
+                            imperial calligraphy by Emperor Taizong of the Tang was still extant
+                            during the Qing dynasty but no longer survives today. See <ref type="biblio" target="Linyanzhi2019">2: 24</ref>.</note> The walls
+                        of the Imperial Calligraphy Pavilion are inset with numerous stone-carved
+                        sutras and inscriptions from various dynasties.</p>
+                    <p>The Pratyeka Pagoda is a brick structure on a stone foundation constructed
+                        during the Song dynasty. Elegant in design and relatively well preserved,
+                        the stone pillars flanking the pagoda retain donor lists recording the names
+                        of those who contributed to its construction, along with carved images of
+                        Buddha figures and floral scrolls.<note>
+                            <ref type="biblio" target="Tokiwa_Sekino1939-1941">7: 3–4</ref>.</note> The Forest of
+                        Memorial Pagodas comprises brick-and-stone funerary pagodas dedicated to
+                        successive abbots of Lingyan Monastery from the Northern Wei through the
+                        Qing dynasty. The forest contains as many as 183 memorial pagodas and 82
+                        stele inscriptions.<note>These figures represent the most recent survey
+                            conducted by Wang Jing <foreign xml:lang="zh">王晶</foreign> of the Jinan
+                            Municipal Institute of Archaeology. The survey encompasses the pagodas
+                            within the current boundaries of the Forest of Memorial Pagodas as well
+                            as one Song dynasty memorial pillar in front of the Great Shrine Hall,
+                            one Later Jin memorial pillar northeast of the Bell Tower, one Ming
+                            dynasty memorial stele, one Qing dynasty memorial pagoda north of the
+                            Pratyutpanna Hall, and one Jin dynasty memorial stele east of the
+                                <foreign xml:lang="sa">Kāṣāya</foreign> Spring. See <ref type="biblio" target="WangJing2024">7: 27</ref>.</note> These
+                        funerary pagodas display a wide variety of forms. The earliest among them,
+                        the Patriarch Pagoda, is the Northern Wei Fading Pagoda <foreign xml:lang="zh">法定塔</foreign> located at the northern end of the central
+                        pathway through the forest. The Fading Pagoda is constructed of gray brick
+                        and features a plain, square, waisted pedestal base supporting a
+                        three-tiered square body. The walls of the first and third tiers are
+                        unadorned, while the second tier is incised with <hi rend="italic">ruyi </hi>
+                        <foreign xml:lang="zh">如意</foreign> cloud patterns. The structure is crowned
+                        by a circular jewel, a square platform, and a finial. The Huichong Pagoda,
+                        built during the <hi rend="italic">tianbao </hi>
+                        <foreign xml:lang="zh">天寶</foreign> era (742–755), is situated on the hillside at the northern
+                        end of the forest, facing the Fading Pagoda from above. The Huichong Pagoda
+                            <foreign xml:lang="zh">慧崇塔</foreign> is constructed entirely of stone
+                        and rests upon a waisted sumeru-style pedestal base. The body comprises
+                        three tiers with three eaves. The southern doorway is a functional entrance,
+                        and the carved ornamentation is concentrated on the eastern, southern, and
+                        western doorways. The lintels of all three doorways take the form of cusped,
+                        flame-shaped semicircular arches with dragon heads carved at the center. The
+                        eastern and western doorways are half-closed false doors; above the
+                        flame-shaped arch of the eastern door are carved figures of musicians and
+                        dancers, while the western door features flying celestials. The pagoda
+                        finial has been lost.<note>For the structural forms of the Fading Pagoda and
+                            the Huichong Pagoda, see <ref type="biblio" target="Tokiwa_Sekino1939-1941">7: 14</ref>.</note> The carvings on
+                        the Huichong Pagoda carry forward the artistic forms found on Buddha niches
+                        in cave-temple sculptures dating from the Northern Dynasties onward,
+                        exhibiting the stylistic characteristics of the High Tang period. Although
+                        the Fading Pagoda retains certain Tang dynasty architectural features, it
+                        likely underwent renovation during the Jin <foreign xml:lang="zh">金</foreign> (1115–1234) or Yuan <foreign xml:lang="zh">元</foreign>
+                        (1271–1368) period.<note><!--These
+                            figures represent the most recent survey conducted by Wang Jing of the
+                            Jinan Municipal Institute of Archaeology. The survey encompasses the
+                            pagodas within the current boundaries of the Forest of Memorial Pagodas
+                            as well as one Song dynasty memorial pillar in front of the Great Shrine
+                            Hall, one Later Jin memorial pillar northeast of the Bell Tower, one
+                            Ming dynasty memorial stele, one Qing dynasty memorial pagoda north of
+                            the Pratyutpanna Hall, and one Jin dynasty memorial stele east of the
+                            Kāṣāya Spring. -->See <ref type="biblio" target="WangJing2024">29–50</ref>.</note>
+                    </p>
+                    <p>The important archaeological sites at Lingyan Monastery include the
+                        Five-Flower Hall (Wuhua Dian <foreign xml:lang="zh">五花殿</foreign>), the
+                        Pratyutpanna Hall, and the Luban Grotto (Luban Dong <foreign xml:lang="zh">魯班洞</foreign>). The Five-Flower Hall is located north of the Great
+                        Shrine Hall and was originally constructed during the Song dynasty. The
+                        pavilion featured exquisite carvings and vibrant colors, earning the
+                        reputation of being the finest under heaven.<note>For a schematic diagram of
+                            the Five-Flower Hall, see <ref type="biblio" target="Linyanzhi2019">1:
+                                11</ref>. “Record of the Reconstruction of the Five-Flower Hall at
+                            Lingyan Monastery” <foreign xml:lang="zh">靈巖寺重建五花殿記</foreign>, in <ref type="biblio" target="Linyanzhi2019">3: 36</ref>.</note> Although
+                        the Five-Flower Hall underwent multiple reconstructions, it was repeatedly
+                        destroyed by fire, and only the stone pillars and pillar bases remain as
+                        Song dynasty relics.<note>For rubbings of the decorative patterns on the
+                            stone pillars of the Five-Flower Hall, <ref type="biblio" target="Tokiwa_Sekino1939-1941">7: 5</ref>.</note> Based on the
+                        layout of the extant stone pillars, the Pratyutpanna Hall is inferred to
+                        have been one of the principal structures at Lingyan Monastery, measuring
+                        three bays in width and two bays in depth. It was praised as “the most
+                        splendid monastic building<foreign xml:lang="zh">寺宇之最勝者</foreign>” at
+                        Lingyan Monastery and housed a rich collection of stone inscriptions. As one
+                        account relates, digging into the ground yielded Tang and Song steles piled
+                        like a mountain, <quote>assembled into screen walls, arranged in rows like
+                            fish scales and embroidered patterns, totaling 110 pieces <foreign xml:lang="zh">掊地得唐宋碑碣如山，累爲屏壁，鱗次而繡錯，凡一百一十通</foreign>.<note>
+                                <ref type="biblio" target="Linyanzhi2019">3: 41</ref>.</note>
+                        </quote>
+                        During the Qing dynasty (1636–1912) reconstruction, “stone carvings from
+                        successive dynasties were inset on both the interior and exterior <foreign xml:lang="zh">內外皆嵌歷代石刻</foreign>.”<note>
+                            <ref type="biblio" target="Taishandaoliji">65a</ref>.</note> However, most of these
+                        stone carvings have since been lost. The stone-built portion beneath the
+                        extant Song dynasty platform foundation constitutes a Tang dynasty remnant.
+                        Tang dynasty artifacts have been discovered at the site, including a small
+                        stone pagoda constructed in 735, which features exceptionally fine carvings
+                        and a form closely resembling the Longhu Pagoda <foreign xml:lang="zh">龍虎塔</foreign>. Additionally, a <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> pillar carved in 753 bearing the <hi rend="italic">
+                            <foreign xml:lang="sa">Uṣṇīṣavijayā-dhāraṇī-sūtra</foreign>
+                        </hi>, another <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> pillar dated
+                        to 860, and a bodhisattva image have also been found. <note>
+                            <ref type="biblio" target="Lingyansi1999">26–27</ref>.</note>
+                    </p>
+                    <p>On the mountaintop behind Lingyan Monastery stands a Merit-Attesting Niche,
+                        also known as the “Hall of Attestation at Mount Fang <foreign xml:lang="zh">方山證盟殿</foreign>.” The niche contains multiple sculpted images of
+                        Buddhas and bodhisattvas. The principal icon, a statue of <foreign xml:lang="sa">Śākyamuni</foreign>, stands approximately five meters in
+                        height. On each side, an ensemble comprising an attendant bodhisattva and an
+                        arhat is sculpted. All of these figures display the characteristic Tang
+                        dynasty style, with solemn and serene countenances and full, rounded
+                                physiques.<note>
+                            <ref type="biblio" target="Tokiwa_Sekino1939-1941">7: 10–13</ref>. See also <ref type="biblio" target="Wang_Liu2013">301</ref>.</note> Incised on the walls of the niche are the “Record
+                        of the Merit and Verification of the Restoration of Mount Fang <foreign xml:lang="zh">修方山證明功德記</foreign>,”<note>
+                            <ref type="biblio" target="Shanzuojinshizhi">13: 14547</ref>.</note> composed by Mou
+                        Dang <foreign xml:lang="zh">牟璫</foreign> in 854, along with numerous
+                        inscriptions dating from the Tang and Song periods.</p>
+                </div>
+                <div rend="twocolumn">
+                    <p/>
+                </div>
+                <div>
+                    <div rend="onecolumn">
+                        <head>Tripiṭaka Master Yijing and Lingyan Monastery</head>
+                    </div>
+                    <div rend="twocolumn">
+                        <p>Yijing <foreign xml:lang="zh">義淨</foreign> (635–713) was a celebrated
+                            pilgrim-monk who sought the Dharma in India, second in renown only to
+                            Xuanzang, and was also a major translator of Buddhist scriptures into
+                            Chinese. According to the research of Wang Bangwei <foreign xml:lang="zh">王邦維</foreign>, Zhou Ying <foreign xml:lang="zh">周郢</foreign>, and other scholars, Yijing was born in Shanchi County
+                                <foreign xml:lang="zh">山茌縣</foreign>, Qizhou <foreign xml:lang="zh">齊州</foreign> (present-day Changqing District, Jinan Municipality
+                                <foreign xml:lang="zh">濟南市長清區</foreign>).<note>
+                                <ref type="biblio" target="WangBangwei1996">1–2</ref>; <ref type="biblio" target="Zhouying2023">55–56</ref>.</note> At the age of seven,
+                            he took monastic vows at Tuku Monastery <foreign xml:lang="zh">土窟寺</foreign> near his home. At eighteen, he formed the aspiration
+                            to travel west in search of the Dharma. At twenty-six, he journeyed from
+                            Qizhou to Chang’an to inquire about Buddhist teachings, where he had the
+                            opportunity to meet Xuanzang, who had returned from his pilgrimage to
+                            obtain scriptures. In 671, encouraged by his teachers, the
+                            thirty-seven-year-old Yi­jing, who had long cherished the ambition to
+                            seek the Dharma in the West, set out from Qizhou with several other
+                            monks and traveled south to Guang­zhou <foreign xml:lang="zh">廣州</foreign>. From there, he embarked by ship on the maritime route
+                            to India in search of the Dharma. He studied with diligence at <foreign xml:lang="sa">Nālandā</foreign> Monastery in India and also made
+                            pilgrimages to various Buddhist sacred sites throughout the
+                            subcontinent. It was not until 685 that he finally set out on his return
+                            journey, carrying with him over 400 precious <foreign xml:lang="sa">Tripiṭaka</foreign> texts.<note>
+                                <hi rend="italic">A Record of the
+                                    Buddhist Religion as Practised in India and the Malay
+                                    Archipelago </hi>
+                                <foreign xml:lang="zh">南海寄歸内法傳</foreign>;
+                                T#2125, 54: 231c18–27, 232b27–c1.</note> During his return journey,
+                            Yijing stopped in various countries of Southeast Asia to transmit
+                            scriptures and propagate the Dharma. Six years later, upon his arrival
+                            in Guangzhou, he was welcomed by Empress Wu Zetian to Luoyang, where a
+                            grand reception ceremony was held in his honor. Thereafter, Yijing
+                            successively presided over the translation of Buddhist scriptures at Da
+                            Fuxian Monastery <foreign xml:lang="zh">大福先寺</foreign>, Xi­ming
+                            Monastery <foreign xml:lang="zh">西明寺</foreign>, and Da Jianfu Monastery
+                                <foreign xml:lang="zh">大薦福寺</foreign>, producing translations of as
+                            many as 107 texts and becoming a prominent imperial preceptor during the
+                            reign of Wu Zetian. In the first month of 713, Yijing passed away at Da
+                            Jianfu Monastery in Chang’an and was buried outside the city
+                                    walls.<note>
+                                <ref type="biblio" target="WangBangwei1996">1–38</ref>; <hi rend="italic">Newly Edited Catalog of <foreign xml:lang="sa">Śākyamuni</foreign>’s Teachings Compiled
+                                    during the Zhenyuan Era </hi>
+                                <foreign xml:lang="zh">貞元新定釋教目録</foreign>; T#2157, 55: 871b3–4.</note> From 671 until
+                            his death in 713, no direct record survives indicating that Yijing ever
+                            returned to Shandong. Nevertheless, there is reason to believe that his
+                            birthplace remained on his mind even after his long travels. In his
+                            final years, when gravely ill and beyond recovery, he expressed a wish
+                            to return to his hometown of Qizhou; he also remained concerned about
+                            his younger sister and other relatives in Qizhou on his
+                                    deathbed.<note>
+                                <hi rend="italic">Newly Edited Catalog of
+                                        <foreign xml:lang="sa">Śākyamuni</foreign>’s Teachings
+                                    Compiled during the Zhenyuan
+                                Era</hi><!--<foreign xml:lang="zh">貞元新定釋教目録</foreign>-->; T#2157,
+                                55: 870b2–3;<!-- <hi rend="italic">The
+                                    Newly Compiled Catalog of Buddhist Scriptures of the Zhenyuan
+                                    Period </hi><foreign xml:lang="zh">貞元新定釋教目録</foreign>; T#2157,
+                                55:--> 871a15–16.</note> More than
+                            forty years after the death of Yijing, Emperor Suzong <foreign xml:lang="zh">肅宗</foreign> (711–762; r. 756–762) of the Tang, in
+                            recognition of Yi­jing’s achievements in translating the <hi rend="italic">Sublime Golden Light Sutra</hi> (<hi rend="italic">
+                                <foreign xml:lang="sa">Suvarṇaprabhāsottama-sūtra</foreign>
+                            </hi>, <hi rend="italic">Jinguangming Jing</hi>
+                            <foreign xml:lang="zh">金光明經</foreign>) and other works, converted a <hi rend="italic">
+                                <foreign xml:lang="sa">stūpa</foreign>
+                            </hi> cloister
+                            that had been established in honor of Yijing into “Jinguangming
+                            Monastery <foreign xml:lang="zh">金光明寺</foreign>” and granted the
+                            monastery the privilege of ordaining seven monks.<note>
+                                <hi rend="italic">Newly Edited Catalog of <foreign xml:lang="sa">Śākyamuni</foreign>’s Teachings Compiled during the
+                                    Zhenyuan
+                                Era</hi><!--<foreign xml:lang="zh">貞元新定釋教目録</foreign>-->; T#2157,
+                                55: 872a11–13.</note> The location of this Jinguangming Monastery is
+                            no longer known. However, Zhao Mingcheng <foreign xml:lang="zh">趙明誠</foreign> (1081–1129), the celebrated Southern Song epigrapher
+                            who resided in Jinan for many years, recorded that he once saw a
+                            true-body reliquary <hi rend="italic">
+                                <foreign xml:lang="sa">stūpa</foreign>
+                            </hi> of Yijing and a stele bearing the <hi rend="italic">Tang Restoration Preface to the Sacred Teachings
+                                </hi>
+                            <foreign xml:lang="zh">唐中興聖教序</foreign> at Sichan Monastery
+                            (Sichan Si<foreign xml:lang="zh">四禪寺</foreign>) in Changqing County
+                                <foreign xml:lang="zh">長清縣</foreign>, Jinan.<note>
+                                <ref type="biblio" target="Jinshilu">25: 8950</ref>.</note> Su Zhe <foreign xml:lang="zh">蘇轍</foreign> (1039–1112) also visited this monastery
+                            and composed a poem that reads: <quote>The molted bones remain unmoved,
+                                Preserved to this day within the stone chamber. The bequeathed
+                                writings encompass the entire <hi rend="italic">
+                                    <foreign xml:lang="sa">dharmadhātu</foreign>
+                                </hi>, Vast and
+                                all-embracing, containing myriad billions <foreign xml:lang="zh">蛻骨儼未移，至今存石室。遺文盡法界，廣大包萬億</foreign>.<note><!--Su Zhe, “Four Poems on
+                                Visiting Mount Tai: Sichan Monastery <foreign xml:lang="zh"
+                                    >游太山四首˙四禪寺</foreign>”, -->
+                                    <ref type="biblio" target="Quansongshi">853:
+                                9884</ref>.</note>
+                            </quote> This demonstrates that relics of Yijing
+                            were indeed distributed from Chang’an to a monastery in his hometown for
+                            enshrinement, and that the <hi rend="italic">Tang Zhong­xing shengjiao
+                                xu </hi>
+                            <foreign xml:lang="zh">唐中興聖教序</foreign>, composed by Emperor
+                            Zhongzong <foreign xml:lang="zh">唐中宗</foreign> (r. 684; 705–710) of the
+                            Tang in his praise, was also inscribed there. At Lingyan Monastery,
+                            located not far from Sichan Monastery, an inscription has also been
+                                discovered.<note>The Qing dynasty epigrapher Wu Shifen <foreign xml:lang="zh">吴式芬</foreign> (1796–1856) recorded this
+                                inscription and noted that it was located in the Langgong Grotto. He
+                                identified the donor Huangfu Quan <foreign xml:lang="zh">黃甫詮</foreign> (fl. around 732) as the magistrate of Licheng
+                                    <foreign xml:lang="zh">歷城</foreign> County at the time, though
+                                he did not see the original stone and the basis for his account is
+                                unclear. See “The One-Syllable <foreign xml:lang="sa">Dhāraṇī-Rāja</foreign> Carved Stone of the Tang dynasty
+                                    <foreign xml:lang="zh">唐《一字王呪》刻石</foreign>” in <ref type="biblio" target="Jinshihuimufenbian">vol.10: 21111b</ref>
+                                and “The One-Syllable <foreign xml:lang="sa">Dhāraṇī-Rāja</foreign>
+                                of the Tang dynasty in Lingyan Mountain <foreign xml:lang="zh">唐靈巖山《一字王呪》</foreign>” in <ref type="biblio" target="Jinshihuimufenbian">vol.10: 21112a</ref>.</note> Carved
+                            by a Tang dynasty magistrate of Changqing County as a prayer for
+                            blessings, the inscription consists primarily of a <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi>, transliterated
+                            into Chinese characters: “<foreign xml:lang="zh">唵叱洛呬焰</foreign>,” *<hi rend="italic">
+                                <foreign xml:lang="sa">Oṃ,
+                                chettṛyam</foreign>
+                            </hi>.<note>$$$Reconstructed by Chua Boon Tuan
+                                    <foreign xml:lang="zh">蔡文端</foreign> in
+                                https://www.dharanipitaka.com/MBodhisattva/Taisho1181.pdf (accessed
+                                on March 8, 2026). However, Chua suggests that only *<hi rend="italic">
+                                    <foreign xml:lang="sa">Oṃ, tṛhyam</foreign>
+                                </hi>
+                                with the Chinese transliteration <foreign xml:lang="zh">唵體哩呬淫</foreign> is the correct spell.</note> This <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi> derives
+                            from the <hi rend="italic">The One-Syllable <foreign xml:lang="sa">Dhāraṇī-Rāja Sūtra</foreign> from the <foreign xml:lang="sa">Dhāraṇī-Piṭaka</foreign> of Bodhisattva <foreign xml:lang="sa">Mañjuśrī</foreign>
+                            </hi>
+                            <foreign xml:lang="zh">曼殊室利菩薩呪藏中一字呪王經</foreign>,<note>T#1182, 20: 781b10. Alternative
+                                versions of this <hi rend="italic">
+                                    <foreign xml:lang="sa">dhāraṇī</foreign>
+                                </hi> appear in the <hi rend="italic">The
+                                    Sutra of the Fundamental One-Syllable <foreign xml:lang="sa">Dhāraṇī</foreign> of <foreign xml:lang="sa">Mañjuśrī</foreign> within the <foreign xml:lang="sa">Mahāvaipulya</foreign> Bodhisattva-<foreign xml:lang="sa">piṭaka</foreign>
+                                </hi>
+                                <foreign xml:lang="zh">大方廣菩薩藏經中文殊師利根本一字陀羅尼經</foreign>
+                                translated by <foreign xml:lang="sa">Maṇicintana</foreign> (dates
+                                unknown) and the <hi rend="italic">The Ritual Manual for the Yoga
+                                    Offering to Bodhisattva <foreign xml:lang="sa">Mañjuśrī</foreign> from the <foreign xml:lang="sa">Vajraśekhara Sūtra </foreign>
+                                </hi>
+                                <foreign xml:lang="zh">金剛頂經瑜伽文殊師利菩薩供養儀軌</foreign> translated by
+                                Amoghavajra (705–774), though the translations by <foreign xml:lang="sa">Maṇicintana</foreign> and Amoghavajra both differ
+                                from that of Yijing.</note> translated by Yijing at Ximing Monastery
+                            (Ximing Si <foreign xml:lang="zh">西明寺</foreign>) in Chang’an on the
+                            fourth day of the tenth month in 703. Apart from prefatory and
+                            concluding remarks identifying the donor as Huangfu Quan, and the
+                            presiding monk as Zhihai <foreign xml:lang="zh">智海</foreign> (fl. around
+                            732) of Lingyan Monastery, the inscription contains only this <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi> rather
+                            than a complete engraving of the entire scripture from beginning to end.
+                            This indicates that the focus of the inscription lies in the <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi> itself,
+                            thereby reinforcing the ritual nature of the <hi rend="italic">
+                                <foreign xml:lang="sa">dhāraṇī</foreign>
+                            </hi>. Since this inscription was
+                            carved in 732, only thirty years after Yijing completed his translation,
+                            it attests to the considerable influence that Yijing exerted on Buddhism
+                            in Shandong.</p>
+                        <ab>
+                            <abbr>ChMY</abbr>
+                        </ab>
+
+                        <figure rend="left" n="figure" xml:id="LYS_1_2023_Ansicht.tif">
+                            <head xml:lang="zh">靈巖寺<hi rend="bold">1</hi>號。2023年拍攝</head>
+                            <head>
+                                <hi rend="bold">LYS 1</hi>; photograph taken in 2023</head>
+                            <graphic url="LYS_1_2023_Ansicht.tif"/>
+                        </figure>
+                        <figure rend="center" n="figure" xml:id="LYS_1-1_LYS_1-2_LYS_1-3.tif">
+                            <head xml:lang="zh">靈巖寺<hi rend="bold">1</hi>號。2006年和2023年拍攝</head>
+                            <head>
+                                <hi rend="bold">LYS 1</hi>; photographs taken in 2006 and
+                                2023</head>
+                            <graphic url="LYS_1-1_LYS_1-2_LYS_1-3.tif"/>
+                        </figure>
+                        <figure rend="left" n="figure" xml:id="LYS_3_Amitabha_front-right.tif">
+                            <head xml:lang="zh">靈巖寺<hi rend="bold">3</hi>號四分之三側面圖。2023年拍攝</head>
+                            <head>Three-quarter view of <hi rend="bold">LYS 3</hi>; photograph taken in 2023</head>
+                            <graphic url="LYS_3_Amitabha_front-right.tif"/>
+                        </figure>
+                        <figure rend="left" n="figure" xml:id="LYS_3_scheme.tif">
+                            <head xml:lang="zh">靈巖寺<hi rend="bold">3</hi>號示意圖。2023年拍攝</head>
+                            <head>scheme <hi rend="bold">LYS 3</hi>; photograph taken in 2023</head>
+                            <graphic url="LYS_3_scheme.tif"/>
+                        </figure>
+                        <figure rend="left" n="figure" xml:id="LYS_3_Amitabha_back.tif">
+                            <head xml:lang="zh">靈巖寺<hi rend="bold">3</hi>號a段背面。2023年拍攝</head>
+                            <head>
+                                <hi rend="bold">LYS 3</hi>, section a, rear side; photograph taken in
+                                2023</head>
+                            <graphic url="LYS_3_Amitabha_back.tif"/>
+                        </figure>
+                        <figure rend="left" n="figure" xml:id="LYS_3_comparison_DSC0494.tif">
+                            <head xml:lang="zh">與靈巖寺<hi rend="bold">3</hi>號比對。2023年拍攝</head>
+                            <head>comparison to <hi rend="bold">LYS 3</hi>; photograph taken in
+                                2023</head>
+                            <graphic url="LYS_3_comparison_DSC0494.tif"/>
+                        </figure>
+                        <figure rend="left" n="figure" xml:id="LYS_4_DSC0548.tif">
+                            <head xml:lang="zh">靈巖寺<hi rend="bold">4</hi>號。2023年拍攝</head>
+                            <head>
+                                <hi rend="bold">LYS 4</hi>; photograph taken in 2023</head>
+                            <graphic url="LYS_4_DSC0548.tif"/>
+                        </figure>
+                    </div>
+                </div>
+
+            </div>
+        </body>
+    </text>
+</TEI>

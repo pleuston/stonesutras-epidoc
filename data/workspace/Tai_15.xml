@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tai_15">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">錢岱《天門倒瀉》刻銘，約1579年</title>
+                <title xml:lang="en">Qian Dai, The Heavenly Gate Pours Down in Torrents, about 1579</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">Tai_15</idno>
+                        <idno type="EDEp">Tai_15</idno>
+                        <idno type="jinshi">sutra-000299</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Qian Dai, The Heavenly Gate Pours Down in Torrents, about 1579</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="16"/>
+                                        <height quantity="153"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="6" style="writing-mode: vertical-rl">
+                                    <ab>凵”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="3" max="20"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D15_r_32_33_34_35__ov_G7SB561.jpg">Mount Tai, rock carving Tai 15 on the two front pillars of the Lofty Mountain Flowing Water Pavilion; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_r_D15_C33_part_G7SB5666.jpg">Left front pillar of the Lofty Mountain Flowing Water Pavilion with second line of seven-character couplet Tai 15; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_r_D15_C33_part_G7SB5664.jpg">Right front pillar of the Lofty Mountain Flowing Water Pavilion with first line of seven-character couplet Tai 15; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D15_rub_C33_detail_1301.jpg">Signature by Qian Dai next to Tai 15 on left front pillar of the pavilion; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D15_r_ov_G7S99971.jpg">View of Lofty Mountain Flowing Water Pavilion with Tai 15 in its present position after its relocation in 1965; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tai_15"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>天門倒<g>瀉</g>一<g>簾</g>雨，
+<lb n="2"/><g>梵</g><g>石</g>靈呵千載文。
+<lb n="3"/>海虞<persName>錢岱</persName>書。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The Heavenly Gate pours down in torrents a single curtain of rain,The Brahmanic rock numinously exhales a thousand-year-old text.</p>
+                <p>Written by Qian Dai [1541–1622] of Haiyu.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

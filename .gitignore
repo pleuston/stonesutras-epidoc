@@ -1,0 +1,22 @@
+# --- OS / editor cruft ---
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# --- Python build scripts ---
+__pycache__/
+*.pyc
+
+# --- Node (nothing is vendored — guard against future installs) ---
+node_modules/
+npm-debug.log*
+
+# --- Local secrets: never commit GitHub edit-loop auth tokens ---
+.env
+.env.*
+*.local
+
+# NOTE: data/** is the deployable payload (the pages fetch() it at runtime)
+# and is intentionally committed — do NOT add it here.

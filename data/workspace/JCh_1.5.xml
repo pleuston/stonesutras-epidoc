@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JCh_1.5">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">佛説六門陀羅尼經</title>
+                <title xml:lang="en">Dhāraṇī Sutra Spoken by the Buddha on the Six Gates</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">JCh_1.5</idno>
+                        <idno type="EDEp">JCh_1.5</idno>
+                        <idno type="jinshi">sutra-000123</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Dhāraṇī Sutra Spoken by the Buddha on the Six Gates</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Ge_Zhang2022"/><citedRange unit="page">24</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#"/></bibl>
+                        <bibl><ref target="#Kamata1991"/><citedRange unit="page">27–28</citedRange></bibl>
+                        <bibl><ref target="#Ge_Zhang2022"/><citedRange unit="page">21; 24</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Taikun-Si_stele_rechte-Seite_unten_Liumentuoluoni.jpg">Lower part of the east side of the stele; photograph taken in 2018</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JCh_1.5"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《佛説六門陁羅尼經》
+<lb n="1"/><g>佛說</g>《大正藏》本依麗本無“佛説”二字，元《大普寧寺藏》、明《嘉興藏》和天平時代西福寺寫本有“佛説”二字。六門<g>陁</g>羅尼<g>經</g>■■■■■沙門玄<g>奘</g>奉■詔譯録文根據碑刻抄録，并以《大正藏》本《六門陁羅尼經》（T#1360，21：878a03－878a27）對勘出校。碑刻經題後空格，録文以墨釘（■）標示。
+<lb n="2"/>如是我<g>聞</g>：一時<g>薄</g>伽梵在<g>浄</g>居天上<g>依空</g>而住<g>衆</g>妙七<g>寳</g><g>㽵嚴</g>道場，<supplied reason="lost">與无央數菩薩衆俱。爾時，世尊告</supplied>
+<lb n="3"/>諸菩<g>薩</g>：“<g rend="specialfont">𠵊</g><g>男</g>子<g rend="specialfont">𠰥</g>欲<g>利益安</g><g>樂衆</g>生，汝當<g>受此</g>《六門<g>陁</g>羅<g rend="specialfont">𡰱</g>法》。謂我<supplied reason="lost">流轉扵生死中諸𠩄受苦，勿令衆</supplied>
+<lb n="4"/>生同<g rend="specialfont">𤓾</g>斯<g>苦</g>。諸有<g>受</g><g rend="specialfont">𠩄</g><g rend="specialfont">𠖐</g>貴世<g>樂</g>，<g>願</g>諸<g>衆</g>生同<g>受</g>斯<g>樂</g>。我<g rend="specialfont">𠩄</g>作<g>悪</g><supplied reason="lost">𠰥未先悔终不發言稱无上法。我諸</supplied>
+<lb n="5"/><g rend="specialfont">𠩄</g><g>有</g><g>衆魔</g>之<g>業</g><g rend="specialfont">𠰥</g>未先<g>覺</g>，<g>終</g>不<g>舉</g>心<g>縁</g><g>无</g>上法。我諸<g rend="specialfont">𠩄</g><g>有</g>波<g>羅蜜</g><supplied reason="lost">多𠩄攝，一切世及出世廣大𠵊根。願</supplied>
+<lb n="6"/>諸<g>衆</g>生<g rend="specialfont">𣅜</g><g>當</g>速證<g>无</g>上智<g>果</g>，我證<g>解脫亦願衆</g>生<g rend="specialfont">𣅜</g><g>淂解脫</g>。勿令<supplied reason="lost">住著生死涅槃。陀羅𡰱曰：</supplied>
+<lb n="7"/><g>懴謎</g><g>懴謎</g>《大正藏》本此處有小字注音“莫閉反”字。羼諦羼諦<g rend="specialfont">𧿡</g>迭<g>麗</g><g rend="specialfont">𧿡</g>迭<g>麗</g><g>蘇</g><g rend="specialfont">𧿡</g>迭<g>麗蘇</g><g rend="specialfont">𧿡</g>迭<g>麗</g>諦<g>誓</g>諦誓<supplied reason="lost">戰迭麗戰迭麗戰迭邏伐底</supplied>《大正藏》本此處有小字注音“丁履反”字。<supplied reason="lost">低殊</supplied>
+<lb n="8"/>伐<g>底</g>達磨伐<g>底</g><g>薩</g><g>缚结隷鑠</g><g>毗</g>輸達<g>你</g><g>薩</g><g>缚阿剌</g>託娑《大正藏》本與房山石經本作“莎”字，《大正藏》校勘本宋本、元本和明本作“婆”字。達<g>你</g><g>末諾</g>僧<supplied reason="lost">輸達你莎訶</supplied>
+<lb n="9"/><g rend="specialfont">𠰥</g>有<g>浄</g>《大正藏》本作“清”字，其校勘本宋本、元本、明本和天平時代西福寺寫本均作“淨”字。信<g rend="specialfont">𠵊</g><g>男</g>子、<g rend="specialfont">𠵊</g>女人，<g>能扵</g>日<g>夜</g>六時讀誦如是《六門<g>陁羅</g><g rend="specialfont">𡰱</g>》者。<supplied reason="lost">此人一切業障𣅜悉消滅，疾悟阿</supplied>
+<lb n="10"/><g>耨</g>多<g>羅</g>三<g rend="specialfont">𦴭</g>三菩<g>提</g>。”時，<g>薄</g>伽<supplied reason="lost">梵</supplied>說是<g>经巳</g>，一<g>切</g>菩<g>薩</g>摩訶<g>薩</g>及諸<supplied reason="lost">天衆，聞佛𠩄說𣅜大歡喜，信受奉行。</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The Dhāraṇī Sutra of the Six Gates Spoken by the Buddha has been translated into English in 42–44.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

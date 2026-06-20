@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HDS_8">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">大空王佛</title>
+                <title xml:lang="en">Buddha King of Great Emptiness</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:shu">書丹</resp>
+                    <persName xml:id="prod-shu" cert="low">Seng’an Daoyi</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>HDS（摩崖原石）</repository>
+                        <idno type="inventory">HDS_8</idno>
+                        <idno type="EDEp">HDS_8</idno>
+                        <idno type="jinshi">sutra-000063</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:foming">
+                        <summary>Buddha King of Great Emptiness</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="340"/>
+                                        <height quantity="920"/>
+                                    </dimensions>
+                                </support>
+                                <condition>尚佳 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>“凵”形刻法，飛白刻</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="144" max="345"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notBefore="0550" notAfter="0564" n="天保元年至河清三年" period="sino:dynasty:beiqi" cert="low" datingMethod="#gregorian-converted">天保元年至河清三年</origDate>
+                            <origPlace corresp="place-hongdingshan"/>
+                            <certainty target="#prod-shu" locus="value" degree="0.5" resp="#stonesutras">
+                                <desc>書丹 attribution is a scholarly conjecture (stonesutras.org), not signed on the stone; contested.</desc>
+                            </certainty>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>Rubbing of HDS 8 made in 1998. Shandong Stone Carving Art Museum in Jinan, published in 50.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#ZhangZong1997"/><citedRange unit="page">113</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">266</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">108</citedRange></bibl>
+                        <bibl><ref target="#SDSKYS_HAW2006"/><citedRange unit="page">82</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">24</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">128</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong1997"/><citedRange unit="page">101</citedRange></bibl>
+                        <bibl><ref target="#DuJiwen1997"/><citedRange unit="page">6</citedRange></bibl>
+                        <bibl><ref target="#LiJingjie1997a"/><citedRange unit="page">45</citedRange></bibl>
+                        <bibl><ref target="#XuQing2000"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#YangHao2002"/><citedRange unit="page">52</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">63, 71-72</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">14</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003c"/><citedRange unit="page">125</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003c"/><citedRange unit="page">115</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">14-15</citedRange></bibl>
+                        <bibl><ref target="#Kitajima2003"/><citedRange unit="page">281</citedRange></bibl>
+                        <bibl><ref target="#XuHongguo2003"/><citedRange unit="page">241</citedRange></bibl>
+                        <bibl><ref target="#ChenKunlin2003"/><citedRange unit="page">232</citedRange></bibl>
+                        <bibl><ref target="#WuXugang2003"/><citedRange unit="page">353</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">108</citedRange></bibl>
+                        <bibl><ref target="#Lu_You2006b"/><citedRange unit="page">199, 207</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">24-25</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="HDS_08.jpg">Rubbing A of HDS 8</ref></bibl>
+                        <bibl><ref target="HDS_r_8_part_0010.jpg">Mount Hongding, rock carving HDS 8; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HDS_8"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/><persName>大空王佛</persName>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Buddha King of Great Emptiness</p>
+            </div>
+        </body>
+    </text>
+</TEI>

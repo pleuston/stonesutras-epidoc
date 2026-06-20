@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Sili_3">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《小品般若波羅蜜經》大明咒節文</title>
+                <title xml:lang="en">Passage on the Great Illuminating Spell from the Shorter Version of the Great Perfection of Wisdom Sutra</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Sili（摩崖原石）</repository>
+                        <idno type="inventory">Sili_3</idno>
+                        <idno type="EDEp">Sili_3</idno>
+                        <idno type="jinshi">sutra-000273</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Passage on the Great Illuminating Spell from the Shorter Version of the Great Perfection of Wisdom Sutra</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="328"/>
+                                        <height quantity="140"/>
+                                    </dimensions>
+                                </support>
+                                <condition>現存僅前三行，其下被毀，不知行數 / only first three rows still extant; unknown number of rows underneath destroyed</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="9" writtenLines="3" style="writing-mode: vertical-rl">
+                                    <ab>“凵”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="17" max="38"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0561" n="大齊皇建二年" when-custom="皇建:2" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">大齊皇建二年</origDate>
+                            <origPlace corresp="place-sili"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>司里山3號拓片。山東省石刻藝術博物館，2008年照片。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">205</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">103</citedRange></bibl>
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">172</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">9</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">131-132</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">103-104</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">180, 205</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">10, 37</citedRange></bibl>
+                        <bibl><ref target="#WuXugang2003"/><citedRange unit="page">351-352</citedRange></bibl>
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">172-173, 177</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">9-10</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="SL_3.jpg">Rubbing of Sili 3</ref></bibl>
+                        <bibl><ref target="SL_r_xiaopinbore_part_DSCF0090.JPG">Mount Sili, rock carving Sili 3; photograph taken in 2004</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Sili_3"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>
+<lb n="T08n0227_0543b25"/><supplied reason="lost">釋提桓因</supplied>
+<lb n="2"/>白<persName>佛</persName>言：“<supplied reason="lost">世尊</supplied>!<supplied reason="lost">般若波</supplied>
+<lb n="3"/>
+<lb n="T08n0227_0543b26"/>羅<g>蜜</g>是<supplied reason="lost">大明呪，般若波</supplied>
+<lb n="4"/>羅<g>蜜</g>是<supplied reason="lost">無上呪，般若波</supplied>
+<lb n="5"/>羅<g>蜜</g>是<supplied reason="lost">無等等呪</supplied>。”
+<lb n="6"/><persName>佛</persName>言：“<supplied reason="lost">如是如是！ 憍尸迦</supplied>！
+<lb n="T08n0227_0543b28"/>
+<lb n="7"/>
+<lb n="T08n0227_0543c01"/>過去<supplied reason="lost">諸佛、 因是明呪，得阿耨多羅三藐三菩提 未來諸佛、 亦因是呪，當得阿耨多羅三藐三菩提 今</supplied>
+<lb n="8"/>十方<supplied reason="lost">現在諸佛，亦因是</supplied>
+<lb n="9"/>呪，得<supplied reason="lost">阿耨多羅三藐</supplied>
+<lb n="10"/>三菩<supplied reason="lost">提。憍尸迦！因是</supplied>
+<lb n="11"/><supplied reason="lost">明呪，十善道出現於世</supplied>。”
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="Ta"/><rdg wit="T_2">般若波羅蜜是大明呪，般若波羅蜜是無上呪，般若波羅蜜是無等等呪。何以故？憍尸迦！</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>[Śakrodevānām Indra] addressed the Buddha and said: “World-[honored One! Perfection of] Wisdom is [the Great Illuminating Spell, Perfection of] Wisdom is [the Unsurpassed Spell, Perfection of] Wisdom is [the Unequalled Spell.]” The Buddha said: “[So it is, so it is, Kauśika! The Buddhas] of the past, [the Buddhas of the future, and the Buddhas of the present now] in the ten directions, [because of this] Spell, attain [Supreme] Enlightenment. [Kauśika! On account of this Illuminating] Spell, the Ten [kinds of] Good Ways are manifest in the world.”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

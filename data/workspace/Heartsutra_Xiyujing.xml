@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Heartsutra_Xiyujing">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">般若波羅蜜多心經</title>
+                <title xml:lang="en">Heart of the Perfection of Wisdom Sutra</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">Heartsutra_Xiyujing</idno>
+                        <idno type="EDEp">Heartsutra_Xiyujing</idno>
+                        <idno type="jinshi">sutra-000110</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Heart of the Perfection of Wisdom Sutra</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#ChangQing1998"/><citedRange unit="page">106</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Binzhoushishilu_SKSLXB"/><citedRange unit="page">10940</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Dafosi_Xinjing_rub_DSC7120.JPG">rubbing</ref></bibl>
+                        <bibl><ref target="Dafosi_Heartsutra_start_DSC2223_00103.jpg">stone</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Heartsutra_Xiyujing"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《般若波羅蜜多心經》和《佛説温室洗浴衆僧經》
+<lb n="1"/>佛<g>説般若</g>波羅<g>蜜</g>多心<g>經</g>
+<lb n="2"/>觀自在菩<g>薩</g>行深<g>般若</g>波
+<lb n="3"/>羅<g>蜜</g>多時，<g>照</g>見五<g>蕰皆</g>空，
+<lb n="4"/><g>度</g>一<g>㔹</g>苦厄。舍<supplied reason="lost">利子！色不</supplied>
+<lb n="5"/>異空，空<supplied reason="lost">不異色；色即是空，</supplied>
+<lb n="6"/>空即<supplied reason="lost">是色。受、想、行、識，亦復</supplied>
+<lb n="7"/>如<supplied reason="lost">是。舍利子！是諸法空相，</supplied>
+<lb n="8"/><supplied reason="lost">不生不滅，不垢不淨，不增</supplied>
+<lb n="9"/><supplied reason="lost">不減。是故，空中無色，無受、</supplied>
+<lb n="10"/><supplied reason="lost">想、行、識；無眼、耳、鼻、舌、身、意；</supplied>
+<lb n="11"/><supplied reason="lost">無色、聲、香、味、觸、法；無眼界，</supplied>
+<lb n="12"/><supplied reason="lost">乃至無意識界；無無明亦</supplied>
+<lb n="13"/><supplied reason="lost">無無明盡，乃至無老死亦</supplied>
+<lb n="14"/><supplied reason="lost">無老死盡；無苦、集、滅、道；無</supplied>
+<lb n="15"/><supplied reason="lost">智，亦無得。以無所得故，菩</supplied>
+<lb n="16"/><supplied reason="lost">提薩埵依般若波羅蜜多</supplied>
+<lb n="17"/><supplied reason="lost">故，心無罣礙；無罣礙故，無</supplied>
+<lb n="18"/><supplied reason="lost">有恐怖，遠離顛倒夢想，究</supplied>
+<lb n="19"/><supplied reason="lost">竟涅槃。三世諸佛依般若</supplied>
+<lb n="20"/><supplied reason="lost">波羅蜜多故，得阿耨多羅</supplied>
+<lb n="21"/><supplied reason="lost">三藐三菩提。故知般若波</supplied>
+<lb n="22"/><supplied reason="lost">羅蜜多，是大神咒，是大明</supplied>
+<lb n="23"/><supplied reason="lost">咒，是無上咒，是無等等咒，</supplied>
+<lb n="24"/><supplied reason="lost">能除一㔹苦真實不虛，故</supplied>
+<lb n="25"/><supplied reason="lost">説般若波羅蜜多咒。即説</supplied>
+<lb n="26"/><supplied reason="lost">咒曰：揭帝揭帝般羅揭帝</supplied>
+<lb n="27"/><supplied reason="lost">般羅僧揭帝菩提僧莎訶</supplied>
+<lb n="1"/>佛<g>説</g>温室洗浴衆僧<g>經</g>
+<lb n="2"/>阿難曰：吾<g>従</g>佛聞如是：一時佛在摩竭<g>囯</g>因沙掘山中，王<g>舎</g>
+<lb n="3"/>城內。有大長者<g>柰</g>女之子，名曰耆<g>域</g>，為大<g>醫</g>王，<g>療</g>治衆病少
+<lb n="4"/><supplied reason="lost">小好學，才藝過通；智達五經，</supplied>天文地<supplied reason="lost">理，其所</supplied>治者，莫不<supplied reason="lost">除</supplied>愈；
+<lb n="5"/><supplied reason="lost">死者更生，喪車得還。其徳甚多，不可具陳；八囯宗</supplied>仰，見者<g>歡</g>
+<lb n="6"/><supplied reason="lost">喜。於是耆域夜欻生念：明至佛所，當問我疑。晨旦，</supplied><g>勅</g>家大小
+<lb n="7"/><supplied reason="lost">眷屬，嚴至佛所。到精舎門，見佛炳然，光照天地。衆</supplied><g>㘴</g><supplied reason="lost">四</supplied>輩，<supplied reason="lost">數</supplied>
+<lb n="8"/><supplied reason="lost">千萬人，佛為説法，一心靜聴。耆域、眷屬下車直進，</supplied>為佛作<supplied reason="lost">礼，</supplied>
+<lb n="9"/><supplied reason="lost">各㘴一面。佛慰勞曰：善來，醫王！欲有所問，莫得疑</supplied>難！耆<g>域</g><supplied reason="lost">長</supplied>
+<lb n="10"/><supplied reason="lost">跪白佛言：雖得生世，為人疎野，隨俗衆流，未曾為</supplied><g>福</g>。今欲請
+<lb n="11"/><supplied reason="lost">佛及諸衆僧、菩薩大士，入温室澡浴。願令衆生長</supplied><g>夜</g>清<g>浄</g>，<supplied reason="lost">穢</supplied>
+<lb n="12"/><supplied reason="lost">垢消除，不遭衆患。唯佛聖旨，不忽所願！佛告醫王：</supplied>善<g>哉</g>，妙<supplied reason="lost">意！</supplied>
+<lb n="13"/><supplied reason="lost">治衆人病，皆蒙除愈，遠近慶賴，莫不歡喜。今復請</supplied>佛及衆僧，
+<lb n="14"/><supplied reason="lost">洗浴《大正藏》本“洗浴”前有“入温室”三字，其校勘本宮本無此三字，爲保持每行23字的行字數，據宮本略去“入温室”三字。，願及十方衆藥療病，洗浴除垢，其福无量。一</supplied>心<g>聴</g>法，吾
+<lb n="15"/><supplied reason="lost">當為汝先説澡浴衆僧反報之福！ 佛告耆域：澡</supplied>浴之法，當
+<lb n="16"/><supplied reason="lost">用七物，除去七病，得七福報。何謂七物？一者，然火；</supplied>二者，<g>浄</g>水；
+<lb n="17"/><supplied reason="lost">三者，澡豆；四者，蘇膏；五者，淳灰；六者，楊枝；七者，內衣。</supplied>此是澡
+<lb n="18"/><supplied reason="lost">浴之法。何謂除</supplied>《大正藏》本此處有“去”字，其校勘本宮本、宋本、元本和明本均無“去”字，為保持行字數平齊，此處亦略“去”字。<supplied reason="lost">七病？一者，四大安隱；二者，除風病；</supplied>三者，除濕
+<lb n="19"/><supplied reason="lost">痺；四者，除寒氷；五者，除熱氣；六者，除垢穢；七者，身</supplied>體<g>輕</g>便，眼
+<lb n="20"/><supplied reason="lost">目精明。是為除</supplied>《大正藏》本此處有“去”字，其校勘本宮本、宋本、元本和明本均無“去”字，為保持行字數平齊，此處亦略“去”字。<supplied reason="lost">衆僧七病。如是供養，便得七福。何</supplied>謂七<g>福</g>？一
+<lb n="21"/><supplied reason="lost">者，四大无病，所生常安，勇武丁健，衆所敬仰；二者，</supplied><g>所</g>生清<g>浄</g>，
+<lb n="22"/><supplied reason="lost">面目端正，塵水不著，為人所敬；三者，身體常香，衣</supplied><g>服</g>石刻本和《大正藏》本作“服”字，常青第106頁錄文作“眼”字。潔<g>浄</g>，見石刻本和《大正藏》本作“見”字，常青第106頁錄文作“身”字。
+<lb n="23"/><supplied reason="lost">者歡喜，莫不恭敬；四者，肌體濡澤，威光徳大，莫不</supplied><g>敬歎</g>，獨步
+<lb n="24"/><supplied reason="lost">无雙；五者，多饒人從，拂拭塵垢，自然受福，常識宿</supplied>命；六者，口
+<lb n="25"/><supplied reason="lost">齒香好，方白齊平，所説教令，莫不肅用；七者，所生</supplied>之<g>䖏</g>，自然
+<lb n="26"/><supplied reason="lost">衣裳，光飾珍寶，見者悚息。佛告耆域：作此洗浴衆</supplied>僧、開士，七
+<lb n="27"/><supplied reason="lost">福如是。從此因緣，或為人臣、或為帝王，或《大正藏》本此處有“為”字，為保持行字數平齊，此處略“為”字。日、月四</supplied>天神王，<g>或</g>
+<lb n="28"/><supplied reason="lost">為帝釋、轉輪聖王，或生梵天，受福難量；或為菩</supplied>薩，<g>發</g>意治《大正藏》本作“持”字，但其校勘本宮本、宋本、元本和明本均作“治”字。常青第106頁錄文亦作“治”字。地，
+<lb n="29"/><supplied reason="lost">功成志就，遂致作佛。斯之因緣，供養衆僧，无量</supplied>福田，旱澇不
+<lb n="30"/><supplied reason="lost">傷。於是世尊重為耆域而作頌曰：</supplied>
+<lb n="31"/><supplied reason="lost">觀諸三界中， 天人受景福， 道徳无限量， 諦</supplied><g>聴</g>次<g>説</g>之。
+<lb n="32"/><supplied reason="lost">夫人生䖏世， 端正人所敬， 體性常清浄，</supplied>斯由洗<g>衆</g>僧。
+<lb n="33"/><supplied reason="lost">若為大臣子， 財富常吉安， 勇健中賢良，</supplied>出入<g>无</g>罣<supplied reason="lost">礙</supplied>，
+<lb n="34"/><supplied reason="lost">所説人奉用， 身體常香潔， 端正色從容，</supplied> 斯由洗<g>衆</g>僧。
+<lb n="35"/><supplied reason="lost">若生天王家， 生即常潔浄， 洗浴以香湯， 苾</supplied>芬以<supplied reason="lost">熏</supplied>身，
+<lb n="36"/><supplied reason="lost">形體與衆異， 見者莫不欣， 斯造温室浴， 洗</supplied>僧之<g>福報</g>。
+<lb n="37"/><supplied reason="lost">第一四天王， 典領四方域， 光明身端正，</supplied> 威<g>徳</g>護四鎮，
+<lb n="38"/><supplied reason="lost">日月及星宿， 光照除陰冥， 斯由洗衆僧，</supplied> 福<g>報</g>如影響。
+<lb n="39"/><supplied reason="lost">第二忉利天， 帝釋名曰因， 六重之寶城，</supplied> 七寶<g>為</g>宮<g>殿</g>，
+<lb n="40"/><supplied reason="lost">勇猛天中尊， 端正壽延長， 斯由洗衆僧，</supplied> 其<g>報无䒭</g>倫。
+<lb n="41"/><supplied reason="lost">世間轉輪王， 七寶導在前， 周行四海外， 兵</supplied>馬八<g>万</g>四，
+<lb n="42"/><supplied reason="lost">明寶照晝夜， 玉女隨時供， 端正身香潔，</supplied> 斯由洗<g>衆</g>僧。
+<lb n="43"/><supplied reason="lost">第六化應天， 欲界中獨尊， 天相光影足， 威</supplied>靈震六天，
+<lb n="44"/><supplied reason="lost">自然食甘露， 妓女常在邊， 衆徳難稱譽，</supplied> 斯由洗<g>衆</g>僧。
+<lb n="45"/><supplied reason="lost">梵魔三鉢天， 浄居修自然， 行浄无垢穢，</supplied> 又<g>无</g>女人形，
+<lb n="46"/><supplied reason="lost">梵行修潔己， 志淳在泥洹， 得生彼天中，</supplied> 斯由洗<g>衆</g>僧。
+<lb n="47"/><supplied reason="lost">佛為三界尊， 修道甚苦勤， 積行无數劫，</supplied>今乃得道真，
+<lb n="48"/><supplied reason="lost">金體玉為瓔， 塵垢不著身， 圓光相具足，</supplied> 斯<supplied reason="lost">由</supplied>洗<g>衆</g>僧。
+<lb n="49"/><supplied reason="lost">諸佛從行得， 種種不勞勤， 所施三界人，</supplied><g>无所</g>不周遍，
+<lb n="50"/><supplied reason="lost">衆僧之聖尊， 四道良福田， 道徳從中出，</supplied>是行<g>㝡</g>妙真。
+<lb n="51"/><supplied reason="lost">佛説偈已，重告耆域：觀彼三界，人天品類，高下</supplied>長短，<g>福</g><g>徳</g>多
+<lb n="52"/><supplied reason="lost">少，皆由先世用心不䒭，是以所受各異，不同如</supplied><g>此</g>；受諸<g>福報</g>，
+<lb n="53"/><supplied reason="lost">皆由洗浴聖衆得之耳！佛説經已，阿難白佛言：</supplied>當何名<supplied reason="lost">此</supplied><g>經</g>？
+<lb n="54"/><supplied reason="lost">以何勸誨</supplied>《大正藏》本此處作“勸誨之”。爲保持行字數平齊，在不影響文義的前提下，略去“之”字。<supplied reason="lost">？佛告阿難：經名</supplied>《大正藏》本作“此經名曰”，其校勘本宮本、宋本、元本和明本均無“曰”字，為保持行字數平齊，在不影響文意的前提下，此處略“此”字和“曰”字。<supplied reason="lost">温室洗浴衆僧經。諸</supplied>佛<g>所説</g>，非我
+<lb n="55"/><supplied reason="lost">獨造；行者得度，非神授與。求清浄福，自當奉行。</supplied>佛<g>説經</g>《大正藏》本作“是經”，其校勘本宮本、宋本、元本和明本同石刻本，均無“是”字。竟，耆
+<lb n="56"/><supplied reason="lost">域、</supplied>眷屬聞<g>經</g><supplied reason="lost">歡喜，得</supplied>《大正藏》本作“皆得”，其校勘本宮本、宋本、元本和明本均無“皆”字，為保持行字數平齊，此處略“皆”字。<supplied reason="lost">須</supplied><g>陁</g>洹道，<g>礼</g>佛求退，嚴<supplied reason="lost">辦</supplied>洗具。<g>衆㘴</g>大
+<lb n="57"/><supplied reason="lost">小，各得道迹，皆共稽首，礼</supplied>佛而去。
+<lb n="58"/>佛<g>説</g><supplied reason="lost">温室洗浴衆僧經</supplied>
+<lb n="59"/>...以<supplied reason="lost">咸</supplied>亨貳年歲次辛<supplied reason="lost">未</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

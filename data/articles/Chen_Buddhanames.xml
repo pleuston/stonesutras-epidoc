@@ -1,0 +1,403 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="sichuan_volume2" xml:lang="en">Sichuan Volume 2</title>
+                <title n="sichuan_volume2" xml:lang="zh">四川省第二卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="2"/>
+            </seriesStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date/>
+                <respStmt>
+                    <name/>
+                </respStmt>
+                <item/>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Chen_Buddhanames">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">《佛說佛名經》</head>
+                <head type="author">陳 世 崇</head>
+                <p>在臥佛院 <hi rend="bold">29</hi>號窟內編號<foreign xml:lang="en">d</foreign>、<foreign xml:lang="en">e</foreign>、<foreign xml:lang="en">f</foreign>的三面牆壁上，刻有十二卷本《佛說佛名經》<note>《佛說佛名經》T#440, 14: 114a－184a。</note>前四卷。此十二卷本《佛說佛名經》是該經的最早版本，也是之後所有以《佛名經》為名，在內容上擴充的延伸版本，如十六卷本、十八卷本、二十卷本與三十卷本的祖本。</p>
+                <p>在《大正藏》中，另有三十卷本《佛說佛名經》。<note>《佛說佛名經》T#441, 14: 185a－311b。</note>該擴充版本，除了十二卷本中的諸佛名號外，另新增加三部分內容。首先，在誦讀的諸佛名號中，另增諸多佛經經名、十二卷本以外諸辟支佛、諸菩薩之名，以及諸羅漢之名；其次，在誦讀諸佛名號後，均添加了一段懺悔文；其三，每卷卷末均附加一段《大乘蓮華寶達菩薩問答報應沙門經》。在三十卷本《佛名經》最後一卷，除《大乘蓮華寶達菩薩問答報應沙門經》之外，<note>見方廣錩<ref type="biblio" target="FangGuangchang1998b">第139－140頁</ref>。</note>又增添一段改編過的《佛說罪業應報教化地獄經》。
+                    <note>《佛說罪業應報教化地獄經》T#724, 17: 450c－452b。</note>
+                </p>
+                <p>除了《大正藏》保存的兩種《佛名經》版本外，受惠於井ノロ泰淳藉由敦煌《佛名經》十六卷本諸殘卷，試圖復原完整十六卷本的研究成果，以及近年在日本名古屋七寺所發現的中世完整十六卷本寫經，我們現在才得以一窺十六卷本《佛說佛名經》的全貌。對這些十六卷本寫經的研究顯示，十六卷本基本上由十二卷本發展而來。此外，十六卷本的內容大體上與三十卷本內容相當，最大的差別在於七寺十六卷本中，只有在第十二卷才有引用一段等同於三十卷本頭兩卷中分別所引用的兩段《大乘蓮華寶達菩薩問答報應沙門經》經文；
+                        同時，在十六卷本各卷，誦名之後附有更
+                        長的懺悔文。
+                    <note>敦煌寫經十六卷本並沒有引用《大乘蓮華寶達菩薩問答報應沙門經》，但在其第十四卷、十五卷和十六卷均引用了《佛說罪業應報教化地獄經》。井ノロ泰淳<ref type="biblio" target="Inokuchi1959">第211－214頁</ref>。<ref type="biblio" target="Inokuchi1964">第397－437頁</ref>。<ref type="biblio" target="Forte1991">第39－41頁</ref>。真柄和人<ref type="biblio" target="Magara1995">第1022－1023頁</ref>。
+                       </note>
+                </p>
+                <p>從敦煌大量出土與《佛名經》相關的寫本，以及諸多關於中古時期在中國及日本舉行唱誦諸佛名號的懺儀法會等等的文獻記載，我們得以瞭解,《佛名經》及其相關的懺儀在當時已盛行於世。
+                    <note>郭麗英<ref type="biblio" target="Kuoliying1994">第141－147頁</ref>；郭麗英<ref type="biblio" target="Kuoliying1995">第1262－1220頁</ref>；郭麗英<ref type="biblio" target="Kuoliying1995b">第529－545頁</ref>。方廣錩<ref type="biblio" target="FangGuangchang1998b">第133頁</ref>。</note>井ノロ泰淳針對敦煌所出諸多不同版本的《佛名經》寫本殘卷與《大正藏》所收十二卷本和三十卷本詳盡比對，其嚴謹的研究結果大致上釐清了十二卷本和其他擴充版本《佛名經》，以及散見於不同敦煌寫本殘卷之間相互對應的段落。敦煌寫本殘卷中有三件篇幅較長、保存較完好，分別與十二卷本《佛名經》前四卷中的三卷相對應的卷本，編號分別是S. 4806、S. 2246和S. 577。
+                    <note>井ノロ泰淳<ref type="biblio" target="Inokuchi1964">第405－437頁</ref>。井ノロ泰淳指出，S. 4240為十二卷本《佛名經》的第四卷。事實上，該敦煌寫本與七寺十六卷本《佛名經》卷四相符。
+                           </note>
+                </p>
+                <div>
+                    <head>緣起</head>
+                    <p>在漢文佛經目錄中，十二卷本《佛名經》首見於6世紀法經（活動於594年）所著《眾經目錄》，由菩提流支（活動於508－535年）於正光年間（520－525）譯出。<note>法經《眾經目錄》T#2146, 55: 115a16。方廣錩<ref type="biblio" target="FangGuangchang1998b">第125－126頁</ref>。</note>在此經中，佛陀向諸信眾說法，宣講一系列對過去、現在、未來無數諸佛名號的誦讀。經中講述，受持誦讀諸佛名者，可達成三重目標：現世安隱遠離諸難，消滅諸般罪業以避免墮入惡道，最終得授阿耨多羅三藐三菩提，亦即在未來成就三藐三佛陀。十二卷本《佛名經》共列舉一萬零九十三個諸佛、諸菩薩名號，其中一些是同一佛之別稱。</p>
+                    <p>根據井ノロ泰淳針對從《出三藏記集》（510－514）到《貞元錄》（799）的漢文佛教經錄的研究結果，與“佛名經類”相關經典共有四十八種六十部。井ノロ泰淳以“佛名經類”一詞作為一種方便的定義來指稱這些強調唱誦諸佛名功德的佛經。<note>
+                        井ノロ泰淳<ref type="biblio" target="Inokuchi1964">第398－405頁</ref>。</note> 這類佛經有許多早已亡佚，且大部分所宣稱的譯者，其可信度也存疑。竺法護於291年翻譯的《賢劫經》，是現存最早、且其所聲稱的譯者可信度也較高的“佛名經類”經典。<note>僧祐《出三藏記集》T#2145, 55: 7b13。汪娟<ref type="biblio" target="WangJuan2007">第41頁</ref>。</note>
+                    </p>
+                    <p>我們至今尚未清楚這些“佛名經類”佛經的起源。所謂多佛思想，大致可以追溯到大乘佛教興起以前的早期印度佛教時期。經由考察印度和中國早期涉及多佛思想的經文，鹽入良道試圖還原多佛思想從印度到中國演變、衍生的可能過程，以及多佛思想這一概念的發展是如何具體呈現在“佛名經類”經典中。<note>鹽入良道<ref type="biblio" target="Shioiri1966"/>。</note>
+                    </p>
+                    <p>就語言學角度而言，在許多例子中，諸佛名號所採用的詞彙，不太可能是由古代中亞或印度語系演變而來。特別是許多佛名稱號明顯指稱同一佛或同一類型的佛，而其差異只是名號中少許個別漢字的不同，這種微妙差異的例子在該經頻繁出現。這個現象似乎意謂著十二卷本《佛名經》，與其說是從某個印度原作翻譯而來，反而更可能是在中國撰寫的佛經。對此，現代學者已有所共識，井ノロ泰淳認為這本經書可能由菩提流支的譯經團隊所編撰。<note>井ノロ泰淳<ref type="biblio" target="Inokuchi1964">第404頁</ref>。郭麗英<ref type="biblio" target="Kuoliying1995">第1249頁</ref>。</note>
+                        另一方面，柴田泰則從另一個角度研究十二卷本《佛名經》的構成，他藉由其他大乘經典追蹤十二卷本《佛名經》所列舉的諸佛名號的來源。在《佛名經》一萬零九十三個佛名之中，他辨識出大約三千五百五十個佛名與其他大乘佛典（其中包括三部很可能是晚於菩提流支時期的譯經）出現的佛名相對應。<note>柴田泰<ref type="biblio" target="Shibata1975"/>。</note>這似乎意謂，《佛名經》的撰者或編者群很可能對這些大乘經典已有相當程度的認識。</p>
+                    <p>此外，關於唱誦佛名的儀式，在釋慧皎（497－559）所撰《高僧傳》論及以唱導聞名之諸高僧的段落，“唱導”一詞釋為“以宣唱法理開導眾心也”。<note>釋慧皎《高僧傳》T#2059, 50: 417c7。</note>關於唱導的緣起，《高僧傳》提到：</p>
+                    <quote>昔佛法初傳，于時齊集止宣唱佛名，依文致禮。至中宵疲極，事資啟悟，乃別請宿德昇座說法，或雜序因緣，或傍引譬喻。<note>釋慧皎《高僧傳》T#2059, 50: 417c8－10。</note>
+                    </quote>
+                    <p>不過，單從《高僧傳》的記載，我們無法確認在釋慧遠（334－416）<note>釋慧皎《高僧傳》T#2059, 50: 417c11－12。</note>之前，最初實行宣唱佛名儀式的確切年代。
+                    </p>
+                </div>
+                <div>
+                    <head>結構與內容</head>
+                    <p>在該經中，佛陀教導信眾如何經由唱誦過去、現在、未來、十方無數世界中無數諸佛名號從而實現在現世安隱遠離諸難，消滅諸般罪業以避免墮生於惡道，以及最終得授阿耨多羅三藐三菩提等三重目標。在誦讀前，應當首先進行淨化儀式，淨洗浴，著新淨衣，然後長跪合掌，開始誦讀。</p>
+                    <p>誠如井ノロ泰淳已觀察到的，該經的內容並不是在一個很有條理的架構下組成。<note>井ノロ泰淳<ref type="biblio" target="Inokuchi1964">第404頁</ref>。</note>
+                        為了達成三重中某單一目標，而念誦來自十方或是無數三千世界抑或不同時空世界的各組佛名，常任意地混雜在一起。在一組佛名之後常附有一段成就功德文。此外，在許多段落，各組不同佛名的誦讀常交雜在諸多關於不同劫世中無數如來成佛，或是於某一世界中某佛授記某菩薩成就阿耨多羅三藐三菩提，或是佛壽以及時空長短相異的不同世界的敘述中。這些敘述呈現出一種類似“多重（平行）宇宙”概念的佛教宇宙觀，也就是大千世界建立在同時並存且相互交織的多維時間與空間，而萬千佛陀存在其中。在此同時，成佛的過程也在這些無數世界中不斷複製，反覆重現，甚至還包括史實上記載的佛陀本人成佛的歷程。此外，該經第九卷在列舉了一系列關於過去諸菩薩所做善行的例子之後，佛陀曉諭舍利弗，凡通過仿效此等憫行，即可速得授阿耨多羅三藐三菩提。
+                        <note>《佛說佛名經》T#440, 14: 166c－167a。</note>《佛名經》這些數目驚人的諸佛，以及持續重複成佛的種種範例，似乎為了要強化信眾的信念，相信通過仿效這些前人，以及念誦他們的名號，自己在未來也可成佛。</p>
+                    <p>此外，在該經第八卷，佛陀特別提醒舍利弗，求阿耨多羅三藐三菩提之前，應當先懺悔一切諸罪惡行。接著，佛陀向眾僧伽及信眾闡述一為期四十九天的懺儀，此儀式當在靜處修治室內，懸四十九枚幡，安置佛像，並焚燒種種妙香。
+                        <note>《佛說佛名經》T#440, 14: 158c－159a。</note>
+                        在同卷卷末，另提及為期二十五天的類似懺儀。<note>《佛說佛名經》T#440, 14: 161c。</note>
+                    </p>
+                </div>
+                <div>
+                    <head>十二卷本的三種版本</head>
+                    <p>鹽入良道分析十二卷本《佛說佛名經》時已經注意到，在以《高麗大藏經》再雕本（1236－1251）為底本的《大正藏》本十二卷本《佛說佛名經》中，第一卷末尾的部分佛名與第二卷開頭的部分佛名，雖然都應該屬於同一組的“杖佛”，卻被突兀地分開。
+                        <note>鹽入良道<ref type="biblio" target="Shioiri1966">第281頁</ref>。</note>在將臥佛院石刻本《佛說佛名經》頭四卷與其《大正藏》本和敦煌寫本的相對應部分對照之後，可以明顯看出，臥佛院石刻本第二、三、四卷卷首的佛名與《大正藏》本均有所不同。比如，臥佛院石刻本第二卷卷首以“南無功德寶光明佛”開篇，該佛名屬於一 “光明佛” 群組，而在《大正藏》本該佛則被放在第一卷。<note>《佛說佛名經》T#440, 14: 119a11－12。</note>臥佛院石刻本第二卷卷末以“南無金［色］華佛”作結，這與《大正藏》本一致。<note>《佛說佛名經》T#440, 14: 126b21。</note>然而臥佛院石刻本第三卷的卷首並非像《大正藏》本那樣以“南無上王佛”開篇，<note>《佛說佛名經》T#440, 14: 126c5。</note>而是“南無種種寶拘蘇摩花佛”，而該佛名在《大正藏》本中出現在一以“上王佛” 起首群組的後半段。<note>《佛說佛名經》T#440, 14: 126c7－8。</note>臥佛院石刻本第四卷開頭為“南無智作佛”，而該佛在《大正藏》本則被放在第三卷中段。<note>《佛說佛名經》T#440, 14: 130a21。</note>這一卷卷末的一組佛名亦與《大正藏》本不同。<note>《佛說佛名經》T#440, 14: 132a26。</note>在敦煌寫本中，第二卷的前半部分並未保存下來。S. 577殘片始於《佛說佛名經》第二卷卷中，終於第三卷卷末，且兩卷之間並未分卷。</p>
+                    <p>在臥佛院本中，標示有多少佛名已被念誦的數字。這些數字通常以每一百個佛名為單位。類似的標記也出現於敦煌寫本S. 4806和S. 577。不過，臥佛院本和S. 577卷本標示的數字並不相符。</p>
+                    <p>井ノロ泰淳已留意到，在唐代的最後的三本佛教經錄中，關於菩提流支所譯十二卷本《佛說佛名經》的確切經卷數目的記載，存有許多不同的說法。<note>井ノロ泰淳<ref type="biblio" target="Inokuchi1959">第212－213頁</ref>；<ref type="biblio" target="Inokuchi1964">第405頁</ref>。《大周刊定眾經目錄》T#2153, 55: 377b。
+                        《開元釋教錄》T#2154, 55: 541a。</note>根據年代最晚、8世紀的《貞元錄》，十三卷本或十四卷本的《佛說佛名經》在當時亦為人所知。<note>《貞元新定釋教目錄》T#2157, 55: 837a16和839b2。</note>                       
+                        在十六卷本和三十卷本《佛說佛名經》，懺悔文總是被添加到一組完整的佛名念誦之後。這樣的編排使得經卷的內容形式架構更為統一以及制式化，正如真柄和人所指出的，
+                        十六卷本因此變成“一部架構完整、專門用於懺悔儀軌的經典”。<note>真柄和人<ref type="biblio" target="Magara1995">第1275頁</ref>。
+                        </note>相形之下，十二卷本則缺少這些成分和特質。</p>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The <hi rend="italic">Sutra Spoken by the Buddha on the Names of the Buddhas</hi>
+                </head>
+                <head type="author">Chen Frederick Shih-Chung</head>
+                <p>A part of the <title>
+                        <hi rend="italic">Sutra Spoken by the Buddha on the Names of the
+                                    Buddhas</hi> (<hi rend="italic">Fo shuo foming jing</hi>
+                        <foreign xml:lang="zh">佛說佛名經</foreign>)</title> is carved on three walls (d, e, and f) of
+                            cave <hi rend="bold">29</hi> in the Grove of the Reclining Buddha (Wofoyuan <foreign xml:lang="zh">臥佛院</foreign>). The engraving comprises the
+                    first four scrolls of the version in twelve scrolls of the <hi rend="italic">Sutra on the Names of the Buddhas</hi>.<note>T#440, 14: 114a–184a.</note>
+                    The sutra in twelve scrolls is the earliest under this title and is regarded as the foundation for
+                        other later, expanded editions in 16, 18, 20
+                        and 30 scrolls. </p>
+                <p>The text in 30 scrolls is the longest version of the <hi rend="italic">Sutra on the Names of the Buddhas</hi> in the <hi rend="italic">
+                        <foreign xml:lang="ja">Taishō </foreign>
+                    </hi> canon.<note>T#441, 14: 185a–311b.</note> As well as the names of the Buddhas from the
+                        text in twelve scrolls, this long version comprises three additional
+                        sections: first, titles of numerous sutras, additional names of <hi rend="italic">pratyekabuddhas</hi>
+                        and bodhisattvas, and names of arhats are added to the recitation of
+                        Buddha names; secondly, after the recitation of Buddha names, follows a
+                        repentance text in every scroll; and thirdly, a section of the <title>
+                        <hi rend="italic">Sutra on Mahayana
+                                    Lotus Baoda Bodhisattva’s Question on Retribution for the <hi rend="italic">
+                                <foreign xml:lang="sa">śramaṇas</foreign>
+                            </hi>
+                        </hi> (<hi rend="italic">Dasheng Lianhua Baoda pusa wenda baoying
+                                shamen jing</hi>
+                        <foreign xml:lang="zh">大乘蓮華寶達菩薩問答報應沙門經</foreign>)</title> is usually
+                    attached to the last part of each scroll.<note>
+                        <ref type="biblio" target="FangGuangchang1998b">139–140</ref>.</note> In the middle of the last
+                        scroll, after the final section of the <hi rend="italic">Sutra on Mahayana Lotus
+                            Baoda Bodhisattva’s Question</hi>, there is
+                        an additional adapted version of the <title>
+                        <hi rend="italic">Sutra Spoken by the Buddha on Teaching on Hells in Accordance with
+                                    Retribution of Sinful Karma</hi> (<hi rend="italic">Fo shuo zuiye
+                                yingbao jiaohua diyu jing </hi>
+                        <foreign xml:lang="zh">佛說罪業應報教化地獄經</foreign>
+                    </title>).<note>T#724, 17: 450c–452b.</note>
+                </p>
+                <p>Thanks to Inokuchi Taijun’s <foreign xml:lang="zh">井ノロ泰淳</foreign>reconstruction of the version in 16 scrolls based on the
+                    Dunhuang <foreign xml:lang="zh">敦煌</foreign> manuscripts, and the discovery of the
+                        version in 16 scrolls at Nanatsu-dera <foreign xml:lang="zh">七寺</foreign>, we now also have the
+                            complete version in 16 scrolls. Examination of these manuscripts confirms
+                        that this version was developed from that in twelve scrolls. The content in 16 scrolls
+                        is, overall, equivalent to that of the version in 30 scrolls. However, there is only one quotation from
+                        the <hi rend="italic">Sutra on Mahayana
+                            Lotus Baoda Bodhisattva’s Question</hi> in the twelfth scroll of the
+                        Nanatsu-dera manuscripts, equivalent to the sections of the sutra
+                        in the first two scrolls in the 30 scroll version. Moreover, there
+                        are longer repentance texts after recitations in each scroll of the version in 16 scrolls.<note>In
+                            the version in 16 scrolls of the Dunhuang manuscripts, there is no
+                            quotation of the <hi rend="italic">Sutra on Mahayana Lotus Baoda Bodhisattva’s Question</hi>, yet
+                            there are quotations of the <hi rend="italic">Sutra on Teaching on Hells
+                                in Accordance with Retribution of Sinful Karma</hi> in the
+                            fourteenth, fifteenth and sixteenth scrolls.
+                            <ref type="biblio" target="Inokuchi1959">211–214</ref>; <ref type="biblio" target="Inokuchi1964">397–437</ref>;
+                            <ref type="biblio" target="Forte1991">39–41</ref>; <ref type="biblio" target="Magara1995">1022–1023</ref>.
+                            </note>
+                </p>
+                <p>The popularity of the <hi rend="italic">Sutra on the Names of the Buddhas</hi> during the medieval
+                        period has been testified by the large number of manuscripts related to the
+                            sutra found at Dunhuang and by the
+                        historical accounts of repentance rituals with recitation of “the Names of the
+                        Buddhas” performed in China and Japan.<note>
+                        <ref type="biblio" target="Kuoliying1994">141–147</ref>; <ref type="biblio" target="Kuoliying1995">1262–1220</ref>;
+                            <ref type="biblio" target="Kuoliying1995b">529–545</ref>; <ref type="biblio" target="FangGuangchang1998b">133</ref>. </note>
+                    Through his meticulous examination of the <hi rend="italic">Sutra on the Names of the Buddhas</hi> in the fragmentary
+                        Dunhuang manuscripts and the editions in 12 and 30 scrolls in the <hi rend="italic">
+                        <foreign xml:lang="ja">Taishō</foreign>
+                    </hi>, Inokuchi Taijun has been able to identify the corresponding sections of the
+                        edition in twelve scrolls and of the <hi rend="nh">longer</hi> editions. The longer and
+                        better preserved among the fragmentary <hi rend="nh">Dunhuang</hi> manuscripts, which are in accord with
+                        the first three out of the first four scrolls of the <hi rend="italic">Sutra on the Names of the Buddhas</hi> in twelve scrolls, are S. 4806, S. 2246, and S. 577.<note>
+                        <ref type="biblio" target="Inokuchi1964">405–437</ref>. Although the
+                            manuscript S. 4240 is noted as corresponding to the fourth scroll of
+                            the version in twelve scrolls in Inokuchi’s list, it is actually identical
+                            to the fourth scroll of the version in 16 scrolls in the
+                            Nanatsu-dera manuscripts.</note>
+                </p>
+                <div>
+                    <head>The Origin of the Sutra</head>
+                    <p>The <hi rend="italic">Sutra on the Names of the Buddhas</hi> in twelve scrolls is first mentioned in
+                        the sixth century Chinese Buddhist <hi rend="italic">Catalog of All Sutras</hi> (<hi rend="italic">Zhongjing
+                            mulu</hi>
+                        <foreign xml:lang="zh">眾經目錄</foreign>, T#2146, 55: 115–150) by Fajing <foreign xml:lang="zh">法經</foreign> (fl. 594),
+                        as being translated by Bodhiruci (Putiliuzhi <foreign xml:lang="zh">菩提流支</foreign>, fl. 508–535) during the
+                        <hi rend="italic">zhengguang </hi>
+                        <foreign xml:lang="zh">正光</foreign> era (520–525).<note>T#2146, 55:115a16; <ref type="biblio" target="FangGuangchang1998b">125–126</ref>.</note> 
+                            In this sutra, the Buddha gives instructions on a
+                        sequence of recitations of innumerable names of Buddhas of the past, present
+                        and future to his audience. It is said that, through
+                        upholding and reciting the names of innumerable Buddhas, one can achieve
+                        the threefold goals: protection in the present life, eradication of sin and
+                        bad karma to avoid evil conditions of rebirth, and the ultimate attainment in the future of
+                        the state of Unsurpassed Correct Universal Enlightenment (<hi rend="italic">
+                            <foreign xml:lang="sa">anuttarā-saṃyak-saṃbodhi</foreign>
+                        </hi>, <hi rend="italic">anouduoluo sanmiao sanputi </hi>
+                        <foreign xml:lang="zh">阿耨多羅三藐三菩提</foreign>), the quality of a perfectly and
+                        fully enlightened Buddha (<hi rend="italic">
+                            <foreign xml:lang="sa">samyak-saṃbuddha</foreign>
+                        </hi>,
+                            <hi rend="italic">sanmiao sanfotuo </hi>
+                        <foreign xml:lang="zh">三藐三佛陀</foreign>). There are 11,093
+                        names of Buddhas and bodhisattvas enumerated in the version in twelve scrolls
+                        of the <hi rend="italic">Sutra on the Names of the Buddhas</hi>, some of which are the epithets of the
+                        same Buddhas. </p>
+                    <p>According to Inokuchi Taijun, in the catalogs of Chinese Buddhist
+                        sutras dating from the <hi rend="italic">Compilation of Notes on the Issuing of the Tripitaka</hi> (<hi rend="italic">Chu sanzang jiji</hi>
+                        <foreign xml:lang="zh">出三藏記集</foreign>, T#2145, 55: 1–114) of 510–515 by Sengyou <foreign xml:lang="zh">僧祐</foreign> (445–518), down to the <hi rend="italic">Newly Edited Catalog
+                                of <foreign xml:lang="sa">Śākyamuni’s </foreign>Teachings Compiled during the Zhenyuan Era</hi>
+                            (<hi rend="italic">Zhen­yuan xinding shijiao mulu </hi>
+                        <foreign xml:lang="zh">貞元新定釋教目錄</foreign>, T#2157, 55: 771–1048), compiled in 799 by Yuanzhao <foreign xml:lang="zh">圓照</foreign> (727–809), 
+                        60 texts in 48 categories are related to the “Names of the
+                        Buddhas.” According to Inokuchi, this group of
+                        scriptures highlights the merit of the recitation of
+                        numerous Buddha names.<note>
+                            <ref type="biblio" target="Inokuchi1964">398–405</ref>.</note> Many of
+                        these texts have been lost and often their authorship is dubious. The
+                        earliest extant text with the “Names of the Buddhas”, whose
+                        authorship is fairly reliable, is the <title>
+                            <hi rend="italic">Sutra of the [Present] Worthy Eon</hi> (<hi rend="italic">Xianjie
+                                jing </hi>
+                            <foreign xml:lang="zh">賢劫經</foreign>, T#425, 14: 1a–65c)</title>, translated in 291 by <foreign xml:lang="sa">Dharmarakṣa</foreign>
+                        (Zhufahu <foreign xml:lang="zh">竺法護</foreign>, ca. 230–316).<note>Sengyou <foreign xml:lang="zh">僧祐</foreign> in T#2145, 55: 7b13; <ref type="biblio" target="WangJuan2007">41</ref>.</note>
+                    </p>
+                    <p>The origin of these Chinese scriptures on the
+                        “Names of the Buddhas” is still unclear. The concept of the existence of a
+                        plurality of Buddhas can be traced back to the period of early Buddhism in
+                        India, before the rise of Mahayana. <foreign xml:lang="ja">Shioiri Ryōdō </foreign>
+                        <foreign xml:lang="zh">鹽入良道</foreign> has attempted to reconstruct a
+                        possible evolution of the concept of a plurality of
+                        Buddhas and its proliferation from India to China. He has also considered the ways by which development of the notion of a
+                        plurality of Buddhas was further crystallized and embodied in the sutras on
+                        the Names of the Buddhas.<note>
+                            <ref type="biblio" target="Shioiri1966"/>.</note>
+                    </p>
+                    <p>From a linguistic point of view, in many cases, the terms used for the
+                        countless names of Buddhas are unlikely to have been derived from ancient Central Asian
+                        and Indic languages. The frequent 
+                        variations of Chinese characters in the names of apparently the same, or the
+                        same kind of Buddha, indicate that, rather than being a work of translation
+                        from a source of Indic origin, the sutra in twelve scrolls was probably composed in China. This is generally
+                        accepted by modern scholars. Inokuchi Taijun has argued that the sutra was
+                        probably edited by members of Bodhiruci’s team.<note>
+                            <ref type="biblio" target="Inokuchi1964">404</ref>; <ref type="biblio" target="Kuoliying1995">1249</ref>. </note>
+                        <foreign xml:lang="ja"> Shibata Tōru</foreign>
+                        <foreign xml:lang="zh">柴田泰</foreign> has surveyed the composition of the
+                            <hi rend="italic">Sutra on the Names of the Buddhas</hi> in twelve scrolls by tracing the origin of
+                        the Buddha names in other Mahayana scriptures.
+                            Among the 11,093 names in the twelve scroll <hi rend="italic">Sutra on the Names of the Buddhas</hi> (including three versions that are
+                        probably later than Bodhiruci)  around 3,550 names have been identified
+                        in other Mahayana sutras.<note>
+                            <ref type="biblio" target="Shibata1975"/>.</note> This
+                        suggests that the author or editors of the scripture were familiar with
+                        these Mahayana sutras.</p>
+                    <p> Liturgically speaking, Buddha names were used in chanting services. In the section on masters, who are mainly noted for “Guiding through Chanting” (<hi rend="italic">changdao </hi>
+                        <foreign xml:lang="zh">唱導</foreign>), in the <hi rend="italic">Biographies of Eminent Monks</hi> (<hi rend="italic">Gaoseng zhuan </hi>
+                        <foreign xml:lang="zh">高僧傳</foreign>), Shi Huijiao <foreign xml:lang="zh">釋慧皎</foreign> (497–559)  comments: “Those who guide through chanting guide people’s mind through preaching the
+                        Dharma by chanting.”<note>
+                            <foreign xml:lang="zh">“唱導者，蓋以宣唱法理開導眾心也。”</foreign> T#2059, 50: 417c7.</note>
+                    </p>
+                    <p>Further, he adds:</p>
+                    <quote>Formerly, when the Buddhist Dharma was first introduced, people 
+                        gathered together at assigned times to chant names of Buddhas in accordance
+                        with texts for worship. Approaching midnight, people would get
+                        exhausted. In order to inspire them to understand [the Buddha’s teaching], a virtuous elder would then be specially beseeched to ascend the high seat to preach the Dharma.
+                        Sometimes the sermon would blend with narratives on the topic of cause(s) and condition(s) (<hi rend="italic">
+                            <foreign xml:lang="sa">nidānas</foreign>
+                        </hi>; <hi rend="italic">yinyuan</hi>
+                        <foreign xml:lang="zh">因緣</foreign>), or quote stories from parables (<hi rend="italic">
+                            <foreign xml:lang="sa">avadānas</foreign>
+                        </hi>; <hi rend="italic">piyu</hi>
+                        <foreign xml:lang="zh">譬喻</foreign>).
+                        <note>
+                            <foreign xml:lang="zh">“昔佛法初傳，于時齊集止宣唱佛名，依文致禮。至中宵疲極，事資啟悟，乃別請宿德昇座說法，或雜序因緣，或傍引譬喻。”</foreign> T#2059, 50: 417c8–10.</note>
+                    </quote>
+                    <p>Shi Huijiao then mentions that the eminent monk, Shi Huiyuan <foreign xml:lang="zh">釋慧遠</foreign> (334–416), was known for the practice of “Guiding through Chanting”.<note>T#2059, 50: 417c11–12.</note> We have no records that would enable us to establish earlier evidence for the practice of chanting names of Buddhas.
+                    </p><!--p>According to the <hi rend="italic">Biographies of Eminent Monks</hi>, Shi Huiyuan <foreign xml:lang="zh">釋慧遠</foreign> (334–416)
+                        was the first to fulfill this role when
+                        he “ascended to the high seat” (<hi rend="italic">sheng gaozuo </hi>
+                        <foreign xml:lang="zh">昇高座</foreign>).<note>T#2059, 50: 417c11–12.</note>
+                    </p-->
+                </div>
+                <div>
+                    <head>Structure and Content</head>
+                    <p>In this sutra, the Buddha instructs his followers on how to achieve the
+                        threefold goals by the
+                        recitation of the innumerable names of Buddhas of the past, present and
+                        future, of the ten directions, and of the multiple worlds. The recitation
+                        should start after a ritual of purification. One should first take a bath to
+                        purify one’s body and dress oneself in clean clothes. One should
+                        then kneel down, join hands and start the recitation.</p>
+                    <p>As Inokuchi Taijun has noted, this sutra
+                        is not well-organized.<note>
+                            <ref type="biblio" target="Inokuchi1964">404</ref>.</note> Groups of
+                        names of the Buddhas from the ten directions, numerous worlds, or different
+                        eons, which are to be recited for one of the threefold purposes,
+                        often seem randomly mingled together. A text on rewarding virtue usually
+                        follows after the recitation of a group of Buddha names. In several sections,
+                        the recitations are blended with narratives on the countless
+                        achievements of Bud­dha­hood in different eons; with
+                        assurance of the achievement of the state of Unsurpassed Correct Universal
+                        Enlightenment of a bodhisattva; with accounts on the length of the life-span of Buddhas in
+                        different worlds; and on how the length of time varies in each of these
+                        worlds. These accounts seem to portray a Buddhist cosmological concept of
+                        “multi-universe”, where countless worlds, based on multi-dimensions of space and
+                        time, coexist and intertwine and in which myriad Buddhas are living. In
+                        addition, the process of achieving Buddhahood is constantly replicated and
+                        multiplied in these innumerable worlds, even including the same events that are known from the life of the historical Buddha. In the ninth
+                        scroll, after an enumeration of various meritorious
+                        deeds by past bodhisattvas, the Buddha instructs <foreign xml:lang="sa">Śāriputra</foreign> that, through emulating these compassionate acts,
+                        one may instantly achieve the state of Unsurpassed Correct Universal
+                        Enlightenment.<note>T#440, 14: 166c–167a.</note>
+                        The astonishing
+                        numbers of Buddhas and the constant replication of the process of achieving
+                        Buddhahood in the <hi rend="italic">Sutra on the Names of the Buddhas</hi> aim to persuade Buddhist followers that, by emulating such predecessors and reciting
+                        their names, they could themselves attain Buddhahood in the future. </p>
+                    <p>Nonetheless, the Buddha points out to <foreign xml:lang="sa">Śāriputra</foreign> in the eighth scroll that, before pursuing the
+                        ultimate goal of Unsurpassed Correct Universal
+                        Enlightenment, it is essential first to confess one’s sins and misdeeds. The
+                        Buddha then prescribes a 49 day repentance ritual for members of the sangha
+                        and lay followers. The ritual
+                        should take place in a quiet room, where 49 banners are
+                        hung, images of the Buddhas are seen, and incense is burned.<note>T#440, 14: 158c–159a. </note> A
+                        similar 25 day repentance ritual is mentioned later in the same
+                        scroll.<note>T#440, 14: 161c.</note>
+                    </p>
+                </div>
+                <div>
+                    <head>Three Twelve Scroll Versions
+                        </head>
+                    <p>Three slightly different versions of the <hi rend="italic">Sutra on the Names of the Buddhas</hi>
+                        in twelve scrolls are found respectively at the Grove, in at least three fragmentary Dunhuang manuscripts and the Goryeo
+                        text in the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi>. These versions display discrepancies between
+                        the divisions in the scrolls and the numbers of Buddha names. Such differences were brought to light by 
+                        <foreign xml:lang="ja">Shioiri Ryōdō’s</foreign> work. <foreign xml:lang="ja">Shioiri</foreign> has observed that, in the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi>, the Buddha
+                        names at the end of the first scroll of the twelve scroll version, and those at the beginning of the second scroll
+                        are clearly separated by the scroll division, 
+                            although both sets are thought to belong to the same group, known as the staff Buddhas, ‘<hi rend="italic">zhang fo</hi>
+                        <foreign xml:lang="zh">杖佛</foreign>’.<note>
+                            <ref type="biblio" target="Shioiri1966">281</ref>.</note>
+                    </p>
+                    <p>A comparison between the first four scrolls of the <hi rend="italic">Sutra on the Names of the Buddhas</hi>
+                       as carved in Wofoyuan and the corresponding scrolls in both 
+                       the woodblock edition of the Second Goryeo Canon (on which the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> is based) and the Dunhuang manuscripts shows that the second, third and fourth
+                        scrolls in Wofoyuan all start with names of Buddhas other than those
+                        in the woodblock edition of the canon. In Wofoyuan, the second scroll
+                            starts with the “Luminous Buddha, Treasure of Merit
+                            and Virtue” (Gongde bao guangming fo <foreign xml:lang="zh">功德寶光明佛</foreign>)
+                            amid a group of Luminous Buddhas (Guangming fo <foreign xml:lang="zh">光明佛</foreign>), who are placed in the
+                        first scroll of the modern printed <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> edition.<note>T#440, 14: 119a11–12.</note> The second scroll in Wofoyuan ends with the “Buddha
+                        of Golden Flower” (Jin[se]hua fo <foreign xml:lang="zh">金[色]華佛</foreign>), as in the
+                        printed edition.<note>T#440, 14: 126b21.</note> The third scroll in Wofoyuan does not start with the
+                            “Buddha Upper King” (Shangwang fo <foreign xml:lang="zh">上王佛</foreign>), as does the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi>,<note>T#440, 14: 126c5.</note> but with the “Buddha of Various Treasures Bound with Soma Flowers” (Zhongzhong bao jusumohua fo <foreign xml:lang="zh">種種寶拘蘇摩花佛</foreign>).
+                        This Buddha name occurs in the latter part of the passage that includes the
+                        “Buddha Upper King” in the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> version.<note>T#440,
+                            14: 126c7–8.</note> The fourth scroll of the Wofoyuan version begins with the “Buddha
+                        of Wise Action” (Zhizuo fo <foreign xml:lang="zh">智作佛</foreign>), who is placed in the middle of the
+                        third scroll of the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> version.<note>T#440, 14: 130a21.</note> This scroll ends with a group of names of Buddhas that also
+                        differs from that in the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> version.<note>T#440, 14: 132a26.</note> In the Dunhuang manuscripts, the first half of the second
+                        scroll is not preserved. The fragmentary manuscript, S. 577, starts from the
+                        middle part of the second scroll and ends in the third scroll of the sutra. However, no scroll division is made
+                        between them. In the Wofoyuan version, numbers mark how many Buddha names have been
+                        engraved. They usually appear between every one hundred Buddha names. Similar
+                        notes can also be found in the Dunhuang manuscripts S. 4806 and S. 577;
+                        however, the numbers of Buddha names in the Wofoyuan version and in S. 577
+                        do not match. </p>
+                    <p>Inokuchi Taijun has noted the confusion over the exact number of scrolls
+                            of the <hi rend="italic">Sutra on the Names of the Buddhas</hi> in twelve scrolls
+                        recorded in three catalogs of the Tang dynasty.<note>
+                            <ref type="biblio" target="Inokuchi1959">212–213</ref>; <ref type="biblio" target="Inokuchi1964">405</ref>.
+                            For the entries in the first two of these catalogs see the <title>
+                                <hi rend="italic">Catalog of Scriptures, Authorized by the Great Zhou</hi>
+                            </title>
+                            (<hi rend="italic">Da Zhou kanding zhongjing mulu </hi>
+                            <foreign xml:lang="zh">大周刊定眾經目錄</foreign>) by
+                            Mingquan <foreign xml:lang="zh">明佺</foreign> (d. after 712), T#2153, 55: 377b, 
+                            and the <title>
+                                <hi rend="italic">Kaiyuan Era Catalog of <foreign xml:lang="sa">Śākyamuni’s</foreign> Teachings</hi>
+                            </title>
+                            (<hi rend="italic">Kaiyuan shijiao lu </hi>
+                            <foreign xml:lang="zh">開元釋教錄</foreign>) by
+                            Zhisheng <foreign xml:lang="zh">智昇</foreign> (ca. 669–740), T#2153, 55: 541a. </note> In the
+                        latest, the eighth-century <hi rend="italic">Newly Edited Catalog of <foreign xml:lang="sa">Śākya­muni’s</foreign> Teachings Compiled during the Zhen­yuan Era</hi>, it is said
+                            that editions in 13 or 14 scrolls of the <hi rend="italic">Sutra on the Names of the Buddhas</hi> were also known at that
+                            time.<note>T#2157, 55: 837a16 and 839b2. </note> 
+                        In the versions of 16 and 30 scrolls of the sutra, repentance texts are always added after
+                        the recitation of complete groups of Buddha names. This incorporation, as
+                        Magara Kazuto <foreign xml:lang="zh">真柄和人</foreign>points out, indicates that the text has become “a complete
+                        repentance sutra used exclusively for ritual.”<note>
+                            <ref type="biblio" target="Magara1995">1275</ref>.</note> By contrast,
+                        the less well-organized three versions in twelve scrolls lack these elements
+                        and qualities.</p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

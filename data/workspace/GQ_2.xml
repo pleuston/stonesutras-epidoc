@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="GQ_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">龔丘縣碑2號：題記三段</title>
+                <title xml:lang="en">GQ 2: Colophon in Three Parts, Dated 950</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">GQ_2</idno>
+                        <idno type="EDEp">GQ_2</idno>
+                        <idno type="jinshi">sutra-000055</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>GQ 2: Colophon in Three Parts, Dated 950</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="2" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14568b</citedRange></bibl>
+                        <bibl><ref target="#Jinshixubian"/><citedRange unit="page">3259b</citedRange></bibl>
+                        <bibl><ref target="#Tokushi1928"/><citedRange unit="page">117</citedRange></bibl>
+                        <bibl><ref target="#Ogawa_Kanichi1965"/><citedRange unit="page">55</citedRange></bibl>
+                        <bibl><ref target="#Mashichang2002"/><citedRange unit="page">530</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Ningyangxianzhi1672"/><citedRange unit="page">juan1: 90-91</citedRange></bibl>
+                        <bibl><ref target="#Ningyangxianzhi1702"/><citedRange unit="page">30: juan1: 583, 589</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">1, 9: 14568</citedRange></bibl>
+                        <bibl><ref target="#Jinshixubian"/><citedRange unit="page">1, 5: 3259</citedRange></bibl>
+                        <bibl><ref target="#Guangxu_Ningyang_xianzhi"/><citedRange unit="page">69: juan15: 289; juan20: 401, 421</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">1, 26: 19635</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilujiaokanji"/><citedRange unit="page">1, 27: 20156</citedRange></bibl>
+                        <bibl><ref target="#Omura1915"/><citedRange unit="page">1: 660</citedRange></bibl>
+                        <bibl><ref target="#Hori1917"/><citedRange unit="page">432</citedRange></bibl>
+                        <bibl><ref target="#Tokushi1928"/><citedRange unit="page">117</citedRange></bibl>
+                        <bibl><ref target="#Ogawa_Kanichi1965"/><citedRange unit="page">55</citedRange></bibl>
+                        <bibl><ref target="#Mashichang2002"/><citedRange unit="page">530 and 579–581</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">7</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="GQ 2-1.jpg">GQ 2.1</ref></bibl>
+                        <bibl><ref target="GQ 2-2_2-3_2-4.jpg">GQ 2.2–2.4</ref></bibl>
+                        <bibl><ref target="GQ_2_Uebersicht_Milchglas.jpg">Location of GQ 2.1–2.4</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:GQ_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>大漢國兗州龔丘縣萬歲鄉剛城村孤子孟知進先行願□□□三代先亡及父母造名石所，及妻李氏同意發願。
+<lb n="02"/>乾祐三
+<lb n="03"/>年建
+<lb n="04"/>立，We follow the reading of 14568b and 3259b.
+<lb n="05"/>孤子
+<lb n="06"/>孟進
+<lb n="07"/>□孫記。
+<lb n="08"/>乾祐三
+<lb n="09"/>年
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Orphan Meng Zhijin, from Gangcheng Village, Wansui Settlement, Gongqiu County, Yan Prefecture, of the Great Han State, first made a vow [. ­. ­.] [. ­. ­.] [. ­. ­.] for his deceased ancestors of three generations and for his parents to construct a place with one renowned stone. So too his wife from the Li clan made a vow with the same intention. . ­. ­.</p>
+                <p>Erected in the third year of the qianyou era [950].</p>
+                <p>Sutra (?) with sparse record by orphan Meng Jin.</p>
+                <p>Third year of the qianyou era [950].</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="FHS_7">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">開封府題記</title>
+                <title xml:lang="en">Colophon Referring to Kaifeng Prefecture</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>FHS（摩崖原石）</repository>
+                        <idno type="inventory">FHS_7</idno>
+                        <idno type="EDEp">FHS_7</idno>
+                        <idno type="jinshi">sutra-000044</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Colophon Referring to Kaifeng Prefecture</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="108"/>
+                                        <height quantity="84"/>
+                                    </dimensions>
+                                </support>
+                                <condition>可 / fair</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="6" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>“U”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="6" max="15"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0921" n="龍德元年嵗次辛巳" when-custom="武義:2" period="sino:dynasty:wudai" cert="high" datingMethod="#gregorian-converted">龍德元年嵗次辛巳</origDate>
+                            <origPlace corresp="place-fenghuang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A：鳳凰山7號拓本。寧陽縣博物館藏品。2015年拍攝。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Yuanmingying2007"/><citedRange unit="page">7: 2247</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#YuYong2002"/><citedRange unit="page">34–36</citedRange></bibl>
+                        <bibl><ref target="#Yuanmingying2007"/><citedRange unit="page">7: 2247</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="FHS_7-IMG_1084.jpg">Rubbing A of FHS 7; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="FHS_r_7_IMG_1209.jpg">Mount Fenghuang, rock carving FHS 7; photograph taken in 2015</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:FHS_7"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>開封府<supplied reason="lost">節</supplied>
+<lb n="02"/>度副使□
+<lb n="03"/>令公劉□
+<lb n="04"/><g>㽵</g>不權□
+<lb n="05"/>典□□□
+<lb n="06"/><g>村</g>人韓□
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The [...] of Kaifeng Prefecture, the Vice Military Commissioner, and the Honorable Lord Liu [Xun] ... disempowered ... The villager Han [...]</p>
+            </div>
+        </body>
+    </text>
+</TEI>

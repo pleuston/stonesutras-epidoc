@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tie_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">鐵山1 號：《大集經•穿菩提品》節文</title>
+                <title xml:lang="en">Tie 1: Passage from the “Piercing the Bodhi Chapter” of the Great Collection Sutra</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tie（摩崖原石）</repository>
+                        <idno type="inventory">Tie_1</idno>
+                        <idno type="EDEp">Tie_1</idno>
+                        <idno type="jinshi">sutra-000352</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Tie 1: Passage from the “Piercing the Bodhi Chapter” of the Great Collection Sutra</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="1380"/>
+                                        <height quantity="3470"/>
+                                    </dimensions>
+                                </support>
+                                <condition>刻字75%保存良好，15%殘損，10%磨滅 / 75% well preserved, 15% damaged, 10% lost</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="17" writtenLines="62" style="writing-mode: vertical-rl">
+                                    <ab>“U”形刻法、“凵”形刻法、雙鈎刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="8" max="76"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0579" n="皇周大像元年" when-custom="宣政:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted">皇周大像元年</origDate>
+                            <origPlace corresp="place-tie"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">2</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991b"/><citedRange unit="page">423–435</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">44</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">289</citedRange></bibl>
+                        <bibl><ref target="#Aikawa2003"/><citedRange unit="page">138–140</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">104</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Xuzhai_Mingshu_Lu"/><citedRange unit="page">4: 2073–2074</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14844a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14485b–14486a</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19873b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">469a</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14195</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 39</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21153a</citedRange></bibl>
+                        <bibl><ref target="#Shieryanzhaijinshiguoyanlu"/><citedRange unit="page">7856a</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19552b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">136a</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9254a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">9089a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuonanbeichaoshikecunmu"/><citedRange unit="page">14887b</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilujiaokanji"/><citedRange unit="page">20117b</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">296</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">13–19</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1989"/><citedRange unit="page">41</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">1–2</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">17–42</citedRange></bibl>
+                        <bibl><ref target="#LiYi1991"/><citedRange unit="page">43–53</citedRange></bibl>
+                        <bibl><ref target="#PanLiangzhen1991"/><citedRange unit="page">74–81</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">248–249, 262–263</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">196–199</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991b"/><citedRange unit="page">423–435</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">2</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">43–44</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">288–296</citedRange></bibl>
+                        <bibl><ref target="#YangHao2002"/><citedRange unit="page">51–52</citedRange></bibl>
+                        <bibl><ref target="#Aikawa2003"/><citedRange unit="page">135–157</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">84–85</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">120–121</citedRange></bibl>
+                        <bibl><ref target="#Kitajima2006b"/><citedRange unit="page">251–253, 275</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">102–112</citedRange></bibl>
+                        <bibl><ref target="#Harrist2008"/><citedRange unit="page">157–163</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Tie_1_with_drawings_a.jpg">945 rubbings (sets A and B) of inscription Tie 1, overlaid on a 3D model of the rock with drawings of the stele’s foot and head</ref></bibl>
+                        <bibl><ref target="Tie_r_arial_part_0114_sect.jpg">Mount Tie, carved rock surface with inscription Tie 1 showing columns 4–8 with characters 13–20; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="Tie_1_Col_11-13_Ch_2-8.jpg">Mount Tie, carved rock surface showing columns 11-13 with characters 2-8; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="Tie_1_Col_14-16_Ch_2-8.jpg">Mount Tie, carved rock surface showing columns 14-16 with characters 2-8; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="tieshan_1_alleZeichen_01.jpg">Rubbings of Tie 1, Section 1-A; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="tieshan_1_alleZeichen_02.jpg">Rubbings of Tie 1, Section 1-B; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="tieshan_1_alleZeichen_03.jpg">Rubbings of Tie 1, Section 1-C; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="tieshan_1_alleZeichen_04.jpg">Rubbings of Tie 1, Section 1-D; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="tieshan_1_alleZeichen_05.jpg">Rubbings of Tie 1, Section 2-A; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="tieshan_1_alleZeichen_06.jpg">Rubbings of Tie 1, Section 2-B; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="tieshan_1_alleZeichen_07.jpg">Rubbings of Tie 1, Section 2-C; photograph taken in 2005</ref></bibl>
+                        <bibl><ref target="tieshan_1_alleZeichen_08.jpg">Rubbings of Tie 1, Section 2-D</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tie_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<unclear>大雧 經</unclear>
+<lb n="1"/><persName>佛</persName><unclear>言</unclear>：
+<lb n="T13n0397_0050a16"/>“<g rend="variant">善</g><g rend="variant">男</g><g rend="variant">子</g>！云何<g rend="variant">名</g><g rend="variant">爲</g>穿菩提心？菩<g rend="variant">薩</g>既<g rend="variant">發</g>菩提
+<lb n="T13n0397_0050a17"/>心<g>巳</g>，<supplied reason="lost">終</supplied>不復起相<g rend="variant">似</g><g rend="variant">我</g><g rend="variant">慢</g>，不著菩提<supplied reason="lost">心，不</supplied>貪
+<lb n="T13n0397_0050a18"/>菩提心，<g>不</g><g rend="variant">愛</g>菩提心，<g>不</g>觀菩提心，如是則
+<lb n="T13n0397_0050a19"/><g rend="variant">能</g>令心<g rend="variant">寂</g>靜，觀深 
+<lb n="2"/><supplied reason="lost">深</supplied>根據刻經第七行、第九行和第十四行推測，此處重複刊刻第一行結尾處“深”字。見下文註，註，註。 法 <g rend="variant">界</g>，觀諸佛法。 深法<g rend="variant">界</g>者，
+<lb n="T13n0397_0050a20"/><g rend="variant">謂</g>十二因<g>縁</g><g rend="variant">遠</g>離<supplied reason="lost">二</supplied><g rend="variant">邊</g>。一<g rend="variant">切</g>諸法， <g rend="variant">性</g>自<g rend="variant">无</g><g rend="variant">我</g>。
+<lb n="T13n0397_0050a21"/>觀<g>扵</g>我性，<supplied reason="lost">一</supplied><g rend="variant">切</g>法<supplied reason="lost">性</supplied>，空<g>无</g>有主。 信空三昧，
+<lb n="T13n0397_0050a22"/><g>无</g>相、<g>无</g><g rend="variant">願</g>。知諸行法，<g>无</g>有<g>造</g><g>作</g>。觀<g rend="variant">色</g>
+<lb n="3"/>如沫，受
+<lb n="T13n0397_0050a23"/>如水泡， 想如 <unclear>熱</unclear><unclear>既</unclear><unclear>□</unclear><g>炎</g>“<g>炎</g>”，通“焰”。《大正藏》本作“焰”(T#397(5), 13: 50a23)。見《康熙字典》第667頁，“炎”。，行如芭 焦，<g>識</g><unclear>則</unclear>如<g rend="variant">幻</g>。觀 色
+<lb n="T13n0397_0050a24"/><g>无</g><unclear>作</unclear>，<g>无</g>有動搖； <unclear>入</unclear>如<g>龍</g>盲，心<g rend="variant">无</g>暫住；<unclear>憍慢 之結，都</unclear>无生<g rend="standard">處</g>；諸法<g>无</g>二，<g>无</g>有<unclear>分</unclear>別。一<supplied reason="lost">味</supplied>、一
+<lb n="T13n0397_0050a26"/><g>乗</g>、一<g>道</g>、一<g rend="variant">原</g>。“<g>原</g>”，通“源”。《大正藏》本作“源” (T#397(5), 13:50a26)。見《康熙字典》第162頁，“原”，和第639頁，“源”。
+<lb n="4"/>觀一<g rend="variant">切</g><g rend="variant">聲</g><g>无</g>有<g rend="variant">聲</g>相，<unclear>一</unclear><g rend="variant">切</g>音
+<lb n="T13n0397_0050a27"/><g rend="variant">聲</g><g rend="variant">次</g><g>苐</g>不合，一<g rend="variant">切</g>諸法不可宣說。<g rend="variant">了</g><g rend="variant">知</g><unclear>苦</unclear>
+<lb n="T13n0397_0050a28"/><unclear>者</unclear><unclear>□</unclear><unclear>相，</unclear><unclear>想</unclear><unclear>□</unclear><g>雧</g><unclear>无</unclear><unclear>相</unclear><unclear>□</unclear>我<g rend="variant">无</g>， <g>扵</g>滅不<g rend="variant">增</g>，<g rend="variant">知</g>道<supplied reason="lost">畢</supplied>竟。<g>无</g>
+<lb n="T13n0397_0050a29"/><g>鄣</g>“<g>鄣</g>”為“障”字異體。<g rend="variant">礙</g>故，觀身<g rend="variant">念</g>處，知<supplied reason="lost">去</supplied>来受，<g rend="variant">念</g>心出滅，知<g>扵</g>
+<lb n="5"/>
+<lb n="T13n0397_0050b01"/>法<g rend="variant">界</g>。觀<g rend="variant">界</g>非<g rend="variant">界</g>， <unclear>故</unclear><g rend="variant">脩</g><unclear>正</unclear><unclear>勤。</unclear><unclear>衆</unclear><unclear>□</unclear>欲得<unclear>自</unclear>在，故<g rend="variant">脩</g>如
+<lb n="T13n0397_0050b02"/>意 <g rend="standard">足</g>。 離諸<unclear>煩惱</unclear>，<g rend="variant">名</g><g rend="variant">爲</g>信<unclear>根</unclear>；<g rend="variant">樂</g><g>扵</g><g rend="variant">寂</g>靜，<g rend="variant">名</g>精<g>進</g>根；
+<lb n="T13n0397_0050b03"/><unclear>非</unclear>有<g rend="variant">念</g>故，<g rend="variant">名</g>爲<g rend="variant">念</g>根；非思惟故， <unclear>名</unclear><g rend="variant">爲</g><g rend="variant">定</g>根；<unclear>遠</unclear>
+<lb n="T13n0397_0050b04"/>離一<g rend="variant">切</g>，<g rend="variant">名</g><g rend="variant">爲</g>慧根。
+<lb n="6"/>根不<g>随</g><g>阤</g>故，<g rend="variant">名</g><g rend="variant">爲</g>信力；<g rend="variant">无</g><g rend="variant">鄣</g>
+<lb n="T13n0397_0050b05"/><g>礙</g>故，<g rend="variant">名</g>精進力； <supplied reason="lost">不</supplied>退<g>轉</g>故，<g rend="variant">名</g><g rend="variant">爲</g><g rend="variant">念</g>力；<unclear>心得</unclear>自
+<lb n="T13n0397_0050b06"/>在，名<g rend="variant">爲</g><g rend="variant">定</g>力；不觀<g rend="variant">善</g>惡，<g rend="variant">名</g><g rend="variant">爲</g><g>惠</g><unclear>力</unclear>。不放<g rend="variant">逸</g>故，
+<lb n="T13n0397_0050b07"/><g rend="variant">名</g><g rend="variant">念</g><unclear>覺</unclear><g rend="variant">分</g>；<unclear>入</unclear><supplied reason="lost">諸</supplied><unclear>法</unclear>故，<g rend="variant">名</g>擇法覺<g rend="variant">分</g>；如法行故，
+<lb n="7"/>如法行故，“如法行故”四字已刻於第六行結尾處，此處重複刊刻。類似狀況亦見於刻經第九行和第十四行，見註，註。
+<lb n="T13n0397_0050b08"/><g rend="variant">名</g>精進覺<g rend="variant">分</g>；<g rend="variant">遠</g>離<unclear>惡</unclear>故，<g rend="variant">名</g><g>憙</g>覺<g rend="variant">分</g>；身心<g rend="variant">寂</g>靜，<g rend="variant">名</g>
+<lb n="T13n0397_0050b09"/><unclear>余</unclear>覺<unclear>分</unclear>；<g rend="variant">知</g><unclear>實</unclear>三昧，<g rend="variant">名</g><g rend="variant">定</g>覺<unclear>分</unclear>；不觀<g>扵</g>二，<g rend="variant">名</g>捨
+<lb n="T13n0397_0050b10"/>覺<g rend="variant">分</g>。<unclear>遠離</unclear>諸見，<g rend="variant">名</g><g rend="variant">爲</g><g rend="variant">正</g>見；離諸覺觀，<g rend="variant">名</g><g rend="variant">正</g>思
+<lb n="T13n0397_0050b11"/><g rend="variant">惟</g>；知諸<g rend="variant">聲</g>
+<lb n="8"/>諸聲<g rend="variant">性</g>，<g rend="variant">名</g><g rend="variant">爲</g><g rend="variant">正</g><g rend="variant">語</g>；<g>扵</g>身口意，<g rend="variant">不</g>生貪著，
+<lb n="T13n0397_0050b12"/><g rend="variant">名</g><supplied reason="lost">爲正</supplied><g rend="variant">業</g>；離<g>疾</g>妬心，<g rend="variant">名</g><g rend="variant">爲</g><g rend="variant">正</g><supplied reason="lost">命</supplied>；<g rend="variant">不</g><g rend="variant">增</g>不減，名
+<lb n="T13n0397_0050b13"/>正<unclear>精</unclear>進；<g>扵</g><g rend="variant">善</g><supplied reason="lost">不</supplied><g rend="variant">善</g>，不生<unclear>貪著</unclear>，<unclear>是</unclear><unclear>思</unclear><unclear>□</unclear><g rend="variant">名</g><g rend="variant">正</g><g rend="variant">念</g>；觀<unclear>諸</unclear>
+<lb n="T13n0397_0050b14"/>心<g rend="variant">界</g>，是<g rend="variant">名</g><g rend="variant">正</g><g rend="variant">定</g>。實相<g rend="variant">之</g>性
+<lb n="9"/><g rend="variant">性</g>“性”字已刻於第八行結尾處，此處重複刊刻。類似狀況亦見於刻經第七行和第十四行，見註，註。其<g rend="variant">性</g><g rend="standard">寂</g>靜。<g rend="variant">畢</g><unclear>竟義</unclear>
+<lb n="T13n0397_0050b15"/>者，<g rend="variant">名</g><g>无</g>常、<g rend="variant">苦</g>、<g rend="variant">无</g><g rend="variant">我</g>。<g rend="variant">假</g><g rend="variant">名</g><g>凊</g>淨，<g rend="variant">名</g><g rend="variant">爲</g>大浄。 <g rend="variant">能</g>調心
+<lb n="T13n0397_0050b16"/>者，<g rend="variant">名</g><g rend="variant">之</g><g rend="variant">爲</g>施；身心<g>凊</g><g rend="variant">涼</g>， <g rend="variant">名</g><g rend="variant">之</g><g rend="variant">爲</g><g rend="variant">戒</g>；諸法<g>无</g>常，
+<lb n="T13n0397_0050b17"/><g rend="variant">名</g><g rend="variant">之</g><g rend="variant">爲</g><g>忍</g>；<g rend="variant">勤</g><g rend="variant">脩</g>是<g rend="variant">知</g>，名<g rend="variant">爲</g>精<g>進</g>；<g rend="variant">內</g><g rend="variant">外</g><g>凊</g>浄，<g rend="variant">名</g>
+<lb n="10"/>
+<lb n="T13n0397_0050b18"/><g rend="variant">爲</g>三昧；觀真實故，<g rend="variant">名</g><g rend="variant">爲</g><g rend="variant">智</g><g>慧</g>。知諸<g rend="variant">衆</g>生，心<g rend="variant">性</g>
+<lb n="T13n0397_0050b19"/><unclear>本</unclear><unclear>不</unclear><unclear>大</unclear><unclear>□</unclear>淨，是<g rend="variant">名</g><g rend="variant">爲</g><unclear>慈</unclear>；觀<unclear>扵</unclear>一<g rend="variant">切</g>，<g rend="standard">等</g>如<g rend="variant">虛</g> 空，是<g rend="variant">名</g><g rend="variant">爲</g>
+<lb n="T13n0397_0050b20"/>悲；<supplied reason="lost">断</supplied>一<g rend="variant">切</g><g>喜</g>，<g rend="variant">名</g><g rend="variant">爲</g><unclear>喜</unclear>心；<g rend="variant">遠</g>一<g rend="variant">切</g>行，<g rend="variant">名</g><g rend="variant">爲</g>捨心。
+<lb n="T13n0397_0050b21"/>一<g rend="variant">切</g>諸法，未來<g rend="variant">世</g>
+<lb n="11"/>淨，<g rend="variant">過</g>去種種，現在<g>无</g><g rend="variant">我</g>。<g rend="variant">善</g>
+<lb n="T13n0397_0050b22"/><g rend="variant">男</g><g rend="variant">子</g>！若<g rend="variant">能</g>真實觀<g rend="variant">察</g>，<g rend="variant">了</g><g rend="variant">知</g>如是<g rend="standard">等</g>法，是<g rend="variant">名</g><g rend="variant">爲</g>
+<lb n="T13n0397_0050b23"/>穿菩提<supplied reason="lost">心</supplied><g rend="variant">寶</g>。菩<g rend="variant">薩</g>觀<g rend="variant">察</g><unclear>如</unclear>是法已，<g rend="variant">次</g><g>苐</g>得一
+<lb n="T13n0397_0050b24"/><g rend="variant">切</g>法自在<g>陁</g><g rend="variant">羅</g><g rend="standard">尼</g>。 <g rend="variant">善</g><g rend="variant">男</g><g rend="variant">子</g>！<g rend="variant">譬</g>如日月，
+<lb n="12"/>不<unclear>作</unclear><g>住</g>
+<lb n="T13n0397_0050b25"/>來照<g>朙</g><g rend="variant">之</g>心，已諸<g rend="variant">衆</g>生福<g rend="variant">徳</g>力故，自行<g>住</g>“<g>住</g>”，通“往”，見註。<g>反</g>
+<lb n="T13n0397_0050b26"/><g rend="variant">壞</g>諸闇<g>冥</g>。 <g rend="variant">善</g><g rend="variant">男</g><g rend="variant">子</g>！菩<g rend="variant">薩</g>摩訶<g rend="variant">薩</g>若<g rend="variant">能</g>觀<g rend="variant">了</g>如
+<lb n="T13n0397_0050b27"/><unclear>是</unclear><g rend="standard">等</g>法，<g rend="variant">亦</g>復如是，<supplied reason="lost">不</supplied><g>作</g><unclear>是</unclear><g rend="variant">念</g>：‘<g rend="variant">我</g>當利益<g rend="variant">无</g><g rend="standard">量</g>
+<lb n="T13n0397_0050b28"/><g rend="variant">衆</g>生’，而<g rend="variant">令</g>
+<lb n="13"/><g rend="variant">衆</g>生得大利益。 <g rend="variant">善</g><g rend="variant">男</g><g rend="variant">子</g>！<unclear>若</unclear>菩<g rend="variant">薩</g>摩
+<lb n="T13n0397_0050b29"/>訶<g rend="variant">薩</g><g rend="variant">能</g><g>作</g>是觀，是<g rend="variant">名</g><g rend="variant">禪</g><g rend="variant">波</g><g rend="variant">羅</g><g rend="variant">蜜</g>、 <g rend="variant">般</g>若<g rend="variant">波</g><g rend="variant">羅</g><g rend="variant">蜜</g>。
+<lb n="T13n0397_0050c01"/>何以<unclear>故</unclear>？<unclear>入定</unclear><supplied reason="lost">乃能作如是</supplied>觀，<g rend="variant">亂</g>心不<g rend="variant">能</g>。 <g rend="variant">定</g>者，
+<lb n="T13n0397_0050c02"/>即是<g rend="variant">禪</g><g rend="variant">波</g><g rend="variant">羅</g><g rend="variant">蜜</g>；觀<unclear>者</unclear>，即是<g rend="variant">般</g>若
+<lb n="14"/>若“若”字已刻於第十三行結尾處，此處重複刊刻。類似狀況亦見於刻經第七行和第九行，見註，註。<g rend="variant">波</g><g rend="variant">羅</g><g rend="variant">蜜</g>。如是
+<lb n="T13n0397_0050c03"/>乃<g rend="variant">能</g>觀<g>扵</g>真<unclear>實</unclear>，<g rend="variant">了</g><g rend="variant">了</g>見<g>扵</g>一<g rend="variant">切</g>法相。云何<g rend="variant">名</g>
+<lb n="T13n0397_0050c04"/><supplied reason="lost">見</supplied>一<g rend="variant">切</g>法相？一<g rend="variant">切</g>法相，名<g rend="variant">无</g>相<unclear>相</unclear> 。言<g rend="variant">无</g>相者，
+<lb n="T13n0397_0050c05"/>即是<g rend="variant">无</g><g>作</g>。即<unclear>此</unclear><g rend="variant">无</g>作，<g rend="variant">名</g><g rend="variant">之</g><g>无</g>相。<unclear>若</unclear><unclear>名</unclear><unclear>□</unclear><g rend="variant">能</g>永<g>断</g>如
+<lb n="T13n0397_0050c06"/>是
+<lb n="15"/><g>无</g>相，即<g>无</g>相相。 又<g rend="variant">无</g>相者，<g rend="variant">名</g><g rend="variant">无</g>生相。 <g rend="variant">无</g>相
+<lb n="T13n0397_0050c07"/>相者，<g rend="variant">名</g><g rend="variant">无</g>滅相。<g rend="variant">无</g>生<g rend="variant">无</g>滅，<g rend="variant">名</g><g rend="variant">无</g>相相。若
+<lb n="T13n0397_0050c08"/>見<g rend="variant">无</g>生、<g rend="variant">无</g>滅、<g rend="variant">无</g>住、<g rend="variant">无</g>一、<g rend="variant">无</g>二、<g rend="variant">无</g>瞋、<g rend="variant">无</g>諍、<g rend="variant">无</g>有，
+<lb n="T13n0397_0050c09"/>如尒<g rend="variant">不</g>動、<g rend="variant">不</g><unclear>轉</unclear>，知<g>扵</g>法性，是
+<lb n="16"/><g rend="variant">名</g>真性， 是<g rend="variant">名</g>法
+<lb n="T13n0397_0050c10"/><g rend="variant">性</g>，是<g rend="variantr">名</g>實<g rend="variant">性</g>。 善<g rend="variant">男</g><g rend="variant">子</g>！菩<g rend="variant">薩</g>摩<supplied reason="lost">訶</supplied><g rend="variant">薩</g><unclear>若</unclear>真實知
+<lb n="T13n0397_0050c11"/>如是<g rend="standard">等</g>法，<g rend="variant">名</g>非住住。”<g>兌</g>是法時，十二<g rend="variant">那</g>由他
+<lb n="T13n0397_0050c12"/><g rend="variant">衆</g>生<g rend="variant">發</g>阿<g rend="standard">耨</g>多<g rend="variant">羅</g>三<g rend="standard">藐</g>三菩提心，<g>万</g>六千天
+<lb n="17"/><unclear>子</unclear>
+<lb n="T13n0397_0050c13"/>得<g rend="variant">无</g>生法<g>忍</g>。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The Great Collection Sutra The Buddha said, “Good man, what is named piercing the bodhi [enlightenment] mind? When a bodhisattva has already put forth the bodhi mind, he never again gives rise to the semblance of a ‘Self’. If a bodhisattva is not attached to the bodhi mind; if a bodhisattva does not crave the bodhi mind; if a bodhi­sat­tva does not yearn for the bodhi mind; if a bodhi­sat­tva does not contemplate the bodhi mind, then, in such a way, a bodhisattva is able to make the mind quiescent and tranquil, to contemplate the deep [deep] Dharma Realm and to contemplate the Teaching of the Buddhas [Buddha-Dharma]. The ‘deep Dharma Realm’ means that the Twelve [Fold Chain of] Dependent Origination far transcends the two extremes [of either existing or non-existing]. All dharmas are, without exception, intrinsically by nature without self. Contemplating the nature of the self, the nature of all dharmas is that they are empty and without a controlling principle. Believing in the Absorption [samadhis] of Emptiness, of being devoid of attributes, and of being devoid of aspiration, a bodhisattva knows that, among all conditioned dharmas, there is none which is created. He contemplates Form as like foam, Feeling as like water bubbles, Perception as like mirage, Volition as like the [coreless trunk of the] banana tree, and Consciousness as like an illusion. He contemplates that form is not created, and that there is nothing which is moved; that the [Six] Sense Organs are as if deaf and blind, and that the mind does not rest even for a moment; that the bonds of pride and arrogance have no place at all where they can arise; that all dharmas are non-dual and without differentiation. They are of one flavor, one vehicle, one way, one origin. The bodhisattva contemplates that all sounds are without the attributes of sound; that all tones and sounds, appearing in sequence, do not cohere; that all dharmas, without exception, cannot be expressed in speech. He fully knows the attributes of Suffering, that Accumulation has nothing pertaining to the self, the remainderless Extinction [of suffering], and he completely knows the Path. Because he is unimpeded and unobstructed, he contemplates the Station of the Mindfulness of the Body, knows that Feelings come and go, is mindful of the Mind’s emergence and extinction, and knows the Dharma Realm. Contemplating the [Dharma] Realm as no Realm is cultivating Correct Effort. In order to attain mastery, one cultivates the Bases of Supernatural [Power]. Transcending defilements is named the Root of Faith; delighting in quiescence is named the Root of Vigorous Effort; because it lacks [conceptual] mindfulness, it is named the Root of Mindfulness; because it is not thinking, it is named the Root of Concentration; [because] it far transcends everything, it is named the Root of Wisdom. [root.] Not following others is named the Power of Faith; being unimpeded and unobstructed is named the Power of Vigorous Effort; not regressing is named the Power of Mindfulness; the mind attaining mastery is named the Power of Concentration; not contemplating good and evil is named the Power of Wisdom. Not indulging oneself is named the Mindfulness Limb of Awakening; entering into dharmas is named the Discrimination of the Dharmas Limb of Awakening; practicing in accordance with the Dharma [practicing in accordance with the Dharma] is named the Vigorous Effort Limb of Awakening; far transcending evil is named the Joy Limb of Awakening; body and mind being tranquil is named the Detachment Limb of Awakening; knowing real absorption is named the Concentration Limb of Awakening; not contemplating in terms of duality is named the Relinquishment Limb of Awakening. Far transcending all views is named Correct View; transcending suppositions and analyses is named Correct Thought; knowing the nature of sounds [sounds] is named Correct Speech; with regard to body, speech and mind, not giving rise to craving or attachment is named Correct Action; transcending the envious mind is named Correct Livelihood; neither increasing nor reducing is named Correct Vigorous Effort; with regard to the good or the not good, not giving rise to craving and attachment is named Correct Mindfulness; contemplating mental realms is named Correct Concentration. As for the nature of the real attribute, its nature [nature] is quiescent and tranquil. From the point of view of ultimate meaning we name it Impermanence, Suffering, and No-self. Conventionally, we name it as clarity and purity, as Great Purity. Being able to harmonize the mind is named Generosity; clarity and coolness of body and mind is named Discipline; the impermanence of dharmas is named Patience; diligently cultivating this knowledge is named Vigorous Effort; internal and external clarity and purity are named Absorption; because of contemplating true reality, it is named Wisdom. Knowing that the nature of the minds of all beings is fundamentally pure; this is named Loving Kindness; contemplating that everything is the same as empty space; this is named Compassion; cutting off all joy; this is named the Joyful Mind; keeping distant from all conditioned things; this is named the Relinquishing Mind. All dharmas, without exception, are pure with regard to the future time, are manifold with regard to the past, and are without self with regard to the present. Good man, if you can truly and really investigate and fully know such dharmas, this is named the jewel of piercing the bodhi mind. When the bodhisattva has investigated such dharmas, he will progressively attain the dhāraṇī of mastery with respect to all dharmas. Good man, it is just like the sun and moon; they do not intentionally come and go [each day] and shine, but because of the power of the virtue and merit of all beings, of themselves they depart and return, destroying the darknesses. Good man, the bodhisattva-mahāsattva , who is able to contemplate and comprehend such dharmas, is also like this. He does not think: ‘I shall benefit countless beings’, and yet he causes beings to attain great benefit. Good man, if a bodhisattva-mahāsattva can engage in this contemplation, this is named dhyānapāramitā [Perfection of Meditation] and prajñāpāramitā [Perfection of Wisdom]. Why is this? Only by entering into concentration, can he engage in this form of contemplation; the scattered mind cannot. Dhyānapāramitā is simply Concentration; prajñā[jñā]pāramitā is simply Contemplation. In such a way, then, he can contemplate True Reality and see with perfect clarity the Attribute of all Dharmas. What is it that is named Seeing the Attribute of all Dharmas? The Attribute of all Dharmas is named the Attribute Devoid of Attributes. The words Devoid of Attributes precisely mean Unconditioned. Precisely this Unconditioned is named Devoid of Attributes. As the bodhisattva can forever cut off such a Devoidness of Attributes, this precisely is the Attribute Devoid of Attributes. Furthermore, Devoid of Attributes is named the Attribute Devoid of Birth. The Attribute Devoid of Attributes is named the Attribute Devoid of Extinction. Devoidness of Birth and Devoidness of Extinction are named the Attribute Devoid of Attributes. As the bodhisattva sees [that dharmas are] without birth, without extinction, without abiding, without unity, without duality, without hatred, without contention, without existence, just as they are, unmoving and unchanging, the bodhisattva knows the nature of the Dharma. This is named True Nature; this is named Nature of the Dharma; this is named Real Nature. Good man, when the bodhisattva-mahāsattva truly and really knows such dharmas, this is named Abiding that is Non-Abiding.” When the Buddha preached this Dharma, twelve nayuta of beings set their minds on Unsurpassed Correct Perfect Enlightenment [ anuttarā samyak-saṃbodhi ], and sixteen thousand gods attained the Acceptance that all Dharmas are Without Birth.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

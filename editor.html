@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Propose an edit · Stone Sutras</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js"></script>
+  <script src="github.js"></script>
+  <style>
+    .ed-shell { display: grid; grid-template-columns: 1fr 22rem; gap: var(--bss-space-5); align-items: start; }
+    @media (max-width: 860px) { .ed-shell { grid-template-columns: 1fr; } }
+    .ed-xml {
+      width: 100%; min-height: 60vh; box-sizing: border-box;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: .82rem; line-height: 1.5; tab-size: 2;
+      border: 1px solid var(--bss-line); border-radius: var(--bss-radius);
+      padding: .8rem; background: var(--bss-paper); color: var(--bss-ink);
+      white-space: pre; overflow: auto;
+    }
+    .ed-side > * { margin-bottom: var(--bss-space-4); }
+    .ed-panel { border: 1px solid var(--bss-line); border-radius: var(--bss-radius); padding: .8rem; background: var(--bss-paper-2, #fff); }
+    .ed-panel h3 { margin: 0 0 .5rem; font-size: .95rem; }
+    .ed-check { display: flex; gap: .45rem; align-items: baseline; font-size: .85rem; margin: .25rem 0; }
+    .ed-check .dot { font-weight: 700; }
+    .ok { color: #2e7d32; } .bad { color: var(--bss-maroon, #6b1a2a); } .warn { color: #8a6d00; } .muted { color: var(--bss-ink-2); }
+    .ed-issues { margin: .4rem 0 0; padding-left: 1.1rem; font-size: .8rem; }
+    .ed-issues li { margin: .15rem 0; }
+    .ed-issues code { font-size: .78rem; }
+    .ed-bar { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin-bottom: var(--bss-space-4); }
+    .ed-bar input[type=text], .ed-bar input[type=password] { padding: .4rem .5rem; border: 1px solid var(--bss-line); border-radius: 6px; font: inherit; }
+    .ed-gh-form { display: grid; gap: .5rem; }
+    .ed-gh-form label { display: grid; gap: .2rem; font-size: .8rem; }
+    .result-pr { padding: .7rem; border-radius: var(--bss-radius); background: #eef6ee; border: 1px solid #bcd9bc; font-size: .88rem; }
+    .result-err { padding: .7rem; border-radius: var(--bss-radius); background: #f7ecee; border: 1px solid #e0bcc4; font-size: .88rem; color: var(--bss-maroon, #6b1a2a); }
+    .pill { font-size: .72rem; padding: .1rem .45rem; border-radius: 999px; background: var(--bss-gold-bg, #f3eecf); color: var(--bss-gold-text, #6b5e10); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="breadcrumb" id="crumb"></div>
+    <h1 id="page-h"></h1>
+    <p class="lede" id="lede"></p>
+
+    <!-- GitHub connection bar -->
+    <div class="ed-bar" id="gh-bar"></div>
+
+    <!-- edition loader -->
+    <div class="ed-bar">
+      <label class="muted" for="ed-id" id="lbl-id"></label>
+      <input type="text" id="ed-id" placeholder="CLS_1" size="16">
+      <button class="btn" id="btn-load"></button>
+      <span class="muted" id="load-status"></span>
+    </div>
+
+    <div class="ed-shell">
+      <div>
+        <textarea class="ed-xml" id="ed-xml" spellcheck="false" wrap="off" placeholder="Load an edition to begin…"></textarea>
+      </div>
+      <aside class="ed-side">
+        <div class="ed-panel" id="checks"></div>
+        <div class="ed-panel">
+          <h3 id="submit-h"></h3>
+          <label class="muted" style="display:block;font-size:.8rem;margin-bottom:.4rem">
+            <span id="lbl-summary"></span>
+            <input type="text" id="ed-summary" style="width:100%;margin-top:.25rem;padding:.4rem;border:1px solid var(--bss-line);border-radius:6px;font:inherit" placeholder="">
+          </label>
+          <button class="btn primary" id="btn-propose" disabled></button>
+          <div id="result" style="margin-top:.6rem"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script type="module">
+  import { checkCrossrefs, placeIdsFromRegister, biblioKeysFromIndex } from './scripts/crossref-core.mjs';
+
+  SS.ready(async () => {
+    const { el, T, esc, fetchText, fetchJSON, param, debounce, DATA, onLang } = SS;
+    const GH = window.SSGitHub;
+
+    let original = '', currentId = '';
+    let placeIds = new Set(), biblioKeys = new Set(), allowDangling = new Set();
+
+    // ---- load the validation registers once (same data CI uses) ----
+    try {
+      const [placesXml, biblio, allow] = await Promise.all([
+        fetchText(DATA + '/registers/places.xml'),
+        fetchJSON(DATA + '/biblio/index.json'),
+        fetchJSON(DATA + '/registers/known-dangling-refs.json').catch(() => ({ keys: [] }))
+      ]);
+      placeIds = placeIdsFromRegister(placesXml);
+      biblioKeys = biblioKeysFromIndex(biblio);
+      allowDangling = new Set(allow.keys || []);
+    } catch (e) { console.error('editor: register load failed', e); }
+
+    const xmlEl = document.getElementById('ed-xml');
+    const idEl = document.getElementById('ed-id');
+
+    // ---- well-formedness via DOMParser (XML mode) ----
+    function wellFormed(xml) {
+      if (!xml.trim()) return { ok: false, msg: T('empty', '空') };
+      const doc = new DOMParser().parseFromString(xml, 'application/xml');
+      const errNode = doc.getElementsByTagName('parsererror')[0];
+      if (errNode) return { ok: false, msg: (errNode.textContent || 'parse error').replace(/\s+/g, ' ').trim().slice(0, 160) };
+      return { ok: true };
+    }
+
+    // ---- the live check panel (mirrors pr-validate.yml exactly) ----
+    function renderChecks() {
+      const xml = xmlEl.value;
+      const box = document.getElementById('checks');
+      box.innerHTML = '';
+      box.append(el('h3', { text: T('Checks', '檢查') }));
+
+      const changed = xml !== original && !!original;
+      const wf = wellFormed(xml);
+      const cr = wf.ok ? checkCrossrefs(xml, { placeIds, biblioKeys, allowDangling }) : { errors: [], warnings: [] };
+
+      const line = (state, label, extra) => {
+        const cls = state === 'ok' ? 'ok' : state === 'bad' ? 'bad' : state === 'warn' ? 'warn' : 'muted';
+        const dot = state === 'ok' ? '✓' : state === 'bad' ? '✗' : state === 'warn' ? '!' : '·';
+        return el('div', { class: 'ed-check' }, el('span', { class: 'dot ' + cls, text: dot }), el('span', null, label, extra || null));
+      };
+
+      box.append(line(wf.ok ? 'ok' : 'bad',
+        T('Well-formed XML', 'XML 格式正確'),
+        wf.ok ? null : el('div', { class: 'small bad', text: wf.msg })));
+
+      if (cr.errors.length) {
+        box.append(line('bad', T(`Cross-references (${cr.errors.length} unresolved)`, `交叉引用（${cr.errors.length} 項未解析）`)));
+        const ul = el('ul', { class: 'ed-issues' });
+        for (const e of cr.errors.slice(0, 30)) ul.append(el('li', null,
+          el('span', { class: 'pill', text: e.type }), ' ', el('code', { text: e.value }), ' — ', el('span', { class: 'muted', text: e.detail })));
+        box.append(ul);
+      } else {
+        box.append(line(wf.ok ? 'ok' : 'idle', T('Cross-references resolve', '交叉引用可解析'),
+          cr.warnings.length ? el('span', { class: 'small warn', text: ' (' + cr.warnings.length + ' ' + T('known dangling, allowed', '已知懸空，允許') + ')' }) : null));
+      }
+
+      box.append(line(changed ? 'ok' : 'idle', changed ? T('Edited', '已修改') : T('No changes yet', '尚未修改')));
+
+      // gate the propose button
+      const ready = changed && wf.ok && cr.errors.length === 0;
+      const btn = document.getElementById('btn-propose');
+      const connected = GH.getUser() && GH.configured();
+      btn.disabled = !(ready && connected);
+      btn.title = !connected ? T('Connect GitHub first (⚙ above)', '請先連接 GitHub（上方 ⚙）')
+        : !changed ? T('Make an edit first', '請先進行修改')
+        : !wf.ok ? T('Fix the XML first', '請先修正 XML')
+        : cr.errors.length ? T('Resolve the cross-reference errors first', '請先解決交叉引用錯誤') : '';
+    }
+    const liveCheck = debounce(renderChecks, 250);
+    xmlEl.addEventListener('input', liveCheck);
+
+    // ---- load an edition ----
+    async function load(id) {
+      id = (id || '').trim().replace(/\.xml$/i, '');
+      if (!id) return;
+      const status = document.getElementById('load-status');
+      status.textContent = T('Loading…', '載入中…');
+      const xml = await fetchText(`${DATA}/workspace/${id}.xml`).catch(() => null);
+      if (xml == null) { status.innerHTML = `<span class="bad">${T('Not found:', '未找到：')} ${esc(id)}</span>`; return; }
+      currentId = id; original = xml; xmlEl.value = xml;
+      idEl.value = id;
+      status.innerHTML = `<span class="ok">${T('Loaded', '已載入')} ${esc(id)}</span> · <a href="inscription.html?id=${encodeURIComponent(id)}">${T('view reading page →', '檢視閲讀頁 →')}</a>`;
+      document.getElementById('result').innerHTML = '';
+      renderChecks();
+    }
+    document.getElementById('btn-load').addEventListener('click', () => load(idEl.value));
+    idEl.addEventListener('keydown', e => { if (e.key === 'Enter') load(idEl.value); });
+
+    // ---- propose edit → branch + PR ----
+    document.getElementById('btn-propose').addEventListener('click', async () => {
+      const btn = document.getElementById('btn-propose');
+      const result = document.getElementById('result');
+      btn.disabled = true; btn.textContent = T('Opening pull request…', '正在開啟拉取請求…');
+      try {
+        const { prUrl, prNumber, branch } = await GH.proposeEdit({
+          path: `data/workspace/${currentId}.xml`,
+          content: xmlEl.value,
+          id: currentId,
+          summary: document.getElementById('ed-summary').value.trim()
+        });
+        original = xmlEl.value; // edit is now submitted
+        result.innerHTML = '';
+        result.append(el('div', { class: 'result-pr' },
+          el('div', null, '✓ ', el('strong', { text: T('Pull request #' + prNumber + ' opened', '已開啟拉取請求 #' + prNumber) })),
+          el('div', { class: 'small', text: T('branch ', '分支 ') + branch }),
+          el('a', { class: 'btn', href: prUrl, target: '_blank', rel: 'noopener', text: T('Review on GitHub →', '於 GitHub 檢視 →') })));
+      } catch (e) {
+        result.innerHTML = '';
+        result.append(el('div', { class: 'result-err' }, '✗ ', e.message || String(e)));
+      } finally {
+        renderBar(); renderChecks();
+        btn.textContent = T('Propose edit (open pull request)', '提交修改（開啟拉取請求）');
+      }
+    });
+
+    // ---- GitHub connection bar ----
+    function renderBar() {
+      const bar = document.getElementById('gh-bar');
+      bar.innerHTML = '';
+      const c = GH.getConfig();
+      const user = GH.getUser();
+      if (user && GH.configured()) {
+        bar.append(
+          el('span', null, '✓ ', el('strong', { text: '@' + user }), el('span', { class: 'muted', text: ` → ${c.owner}/${c.repo} (${c.base})` })),
+          (() => { const b = el('button', { class: 'btn', text: T('⚙ settings', '⚙ 設定') }); b.onclick = openSettings; return b; })(),
+          (() => { const b = el('button', { class: 'btn', text: T('sign out', '登出') }); b.onclick = () => { GH.signOut(); renderBar(); renderChecks(); }; return b; })());
+      } else {
+        bar.append(el('span', { class: 'muted', text: T('Not connected to GitHub.', '未連接 GitHub。') }),
+          (() => { const b = el('button', { class: 'btn primary', text: T('Connect GitHub', '連接 GitHub') }); b.onclick = openSettings; return b; })());
+      }
+    }
+
+    function openSettings() {
+      const c = GH.getConfig();
+      const result = document.getElementById('result');
+      const bar = document.getElementById('gh-bar');
+      bar.innerHTML = '';
+      const f = el('div', { class: 'ed-gh-form ed-panel', style: 'width:100%;max-width:30rem' },
+        el('h3', { text: T('Connect to GitHub', '連接 GitHub') }),
+        el('p', { class: 'small muted', html: T(
+          'Create a <b>fine-grained personal access token</b> scoped to this one repository with <b>Contents: Read &amp; write</b> + <b>Pull requests: Read &amp; write</b>. It is stored only in this browser and sent only to api.github.com.',
+          '請建立一個僅限本倉庫、具有 <b>Contents 讀寫</b> 與 <b>Pull requests 讀寫</b> 權限的<b>細粒度個人存取權杖</b>。僅儲存於此瀏覽器，且只傳送至 api.github.com。') }));
+      const fields = {};
+      [['owner', T('Owner / org', '擁有者／組織'), 'text', c.owner],
+       ['repo', T('Repository', '倉庫'), 'text', c.repo],
+       ['base', T('Base branch', '基礎分支'), 'text', c.base],
+       ['token', T('Token', '權杖'), 'password', '']].forEach(([k, label, type, val]) => {
+        const inp = el('input', { type, value: val, placeholder: k === 'token' ? 'github_pat_…' : '' });
+        fields[k] = inp;
+        f.append(el('label', null, label, inp));
+      });
+      const msg = el('div', { class: 'small' });
+      const connect = el('button', { class: 'btn primary', text: T('Connect', '連接') });
+      connect.onclick = async () => {
+        GH.setConfig({ owner: fields.owner.value, repo: fields.repo.value, base: fields.base.value });
+        connect.disabled = true; msg.textContent = T('Verifying…', '驗證中…'); msg.className = 'small muted';
+        try {
+          const login = await GH.verifyToken(fields.token.value);
+          msg.textContent = '✓ @' + login; msg.className = 'small ok';
+          renderBar(); renderChecks();
+        } catch (e) {
+          msg.textContent = '✗ ' + (e.message || e); msg.className = 'small bad'; connect.disabled = false;
+        }
+      };
+      const cancel = el('button', { class: 'btn', text: T('Cancel', '取消') });
+      cancel.onclick = () => { renderBar(); };
+      f.append(el('div', { style: 'display:flex;gap:.5rem;align-items:center' }, connect, cancel, msg));
+      bar.append(f);
+    }
+
+    // ---- static chrome (re-render on language toggle) ----
+    function chrome() {
+      document.getElementById('crumb').innerHTML =
+        `<a href="index.html">${T('Home', '首頁')}</a> › <a href="browse.html">${T('Catalogue', '目録')}</a> › ${T('Propose an edit', '提交修改')}`;
+      document.getElementById('page-h').textContent = T('Propose an edit', '提交修改');
+      document.getElementById('lede').textContent = T(
+        'Edit an EpiDoc-CN edition and open a pull request. Your change goes to a new branch and is reviewed before it reaches the corpus — nothing is published directly.',
+        '編輯 EpiDoc-CN 版本並開啟拉取請求。修改將提交至新分支並經審核後方併入語料庫——不會直接發佈。');
+      document.getElementById('lbl-id').textContent = T('Edition id', '版本編號');
+      document.getElementById('btn-load').textContent = T('Load', '載入');
+      document.getElementById('submit-h').textContent = T('Submit', '提交');
+      document.getElementById('lbl-summary').textContent = T('Describe your change (optional)', '描述您的修改（可選）');
+      document.getElementById('btn-propose').textContent = T('Propose edit (open pull request)', '提交修改（開啟拉取請求）');
+      renderBar();
+      renderChecks();
+    }
+    onLang(chrome);
+
+    // auto-load ?id=
+    const pid = param('id');
+    if (pid) load(pid);
+  });
+  </script>
+</body>
+</html>

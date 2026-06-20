@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="GQ_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">龔丘縣碑1號：《佛說父母恩重經》</title>
+                <title xml:lang="en">GQ 1: Sutra on the Profound Kindness of Parents Spoken by the Buddha</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">GQ_1</idno>
+                        <idno type="EDEp">GQ_1</idno>
+                        <idno type="jinshi">sutra-000054</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>GQ 1: Sutra on the Profound Kindness of Parents Spoken by the Buddha</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="2" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="GQ_1_Segmenteinteilung.jpg">Locations of sections of GQ 1</ref></bibl>
+                        <bibl><ref target="GQ_1_1A_r.jpg">Section 1A</ref></bibl>
+                        <bibl><ref target="GQ_1_1B_r.jpg">Section 1B</ref></bibl>
+                        <bibl><ref target="GQ_1_2A_r.jpg">Section 2A</ref></bibl>
+                        <bibl><ref target="GQ_1_2B_r.jpg">Section 2B</ref></bibl>
+                        <bibl><ref target="GQ_1_3A_r.jpg">Section 3A</ref></bibl>
+                        <bibl><ref target="GQ_1_3B_r.jpg">Section 3B</ref></bibl>
+                        <bibl><ref target="GQ_1_4A_r.jpg">Section 4A</ref></bibl>
+                        <bibl><ref target="GQ_1_4B_r.jpg">Section 4B</ref></bibl>
+                        <bibl><ref target="GQ_1_5A_r.jpg">Section 5A</ref></bibl>
+                        <bibl><ref target="GQ_1_5B_r.jpg">Section 5B</ref></bibl>
+                        <bibl><ref target="GQ_1_6A_r.jpg">Section 6A</ref></bibl>
+                        <bibl><ref target="GQ_1_6B_r.jpg">Section 6B</ref></bibl>
+                        <bibl><ref target="GQ_1_7A_r.jpg">Section 7A</ref></bibl>
+                        <bibl><ref target="GQ_1_7B_r.jpg">Section 7B</ref></bibl>
+                        <bibl><ref target="GQ_1_Uebersicht_Milchglas.jpg">Location of GQ 1</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:GQ_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>《<supplied reason="lost">報父</supplied>母恩重經》Revise：此處雖稱刻《父母恩重經》一卷，其內容不同於現所知的其他版本《報父母恩重經》。該經開頭與《大正藏》所收錄的《佛說報父母恩重經》（第85冊，1403b21-1404a23）開頭類似，其中摻雜出自《佛說父母恩重難報經》（姚秦三藏法師鳩摩羅什奉詔譯）的語句。經文主體則出自《佛說父母恩重難報經》，但存在大量的刪減。
+<lb n="2"/><supplied reason="lost">如</supplied>是我聞：一<g>時佛</g>在王<g>舎城耆</g>闍<g>堀</g>山中。<g>與</g>大比丘<g>衆</g>三<g>万</g>八千人 <g>俱</g>及诸<g>菩薩</g>。 <g>无邊无量</g>、八部、四衆<g>圍</g><g>繞</g>世<g>尊</g>。<g>時有聖</g>者，<g>名</g>曰<g>阿難</g>，問<g>扵</g>如<g>来</g>父母<g>恩德</g>，<g>彼諸菩薩咸</g>共<g>讚</g>言：“<g>善哉</g>！<g>善</g>哉！”Revise：“世尊時有聖者名為阿難問扵如来父母恩德彼諸菩薩□□□言善哉善哉”，此句不見於任何版本。比較《佛說父母恩重難報經》此處省略大量文字，其內容為佛講說此經的原因。原文如下：爾時，世尊引領大眾，直往南行，忽見路邊聚骨一堆。爾時，如來向彼枯骨，五體投地，恭敬禮拜。阿難合掌白言：『世尊！如來是三界大師，四生慈父，眾人歸敬，以何因緣，禮拜枯骨？』佛告阿難：『汝等雖是吾上首弟子，出家日久，知事未廣。此一堆枯骨，或是我前世祖先，多生父母。以是因緣，我今禮拜。』佛告阿難：『汝今將此一堆枯骨分做二分，若是男骨，色白且重；若是女骨，色黑且輕。』阿難白言：『世尊，男人在世，衫帶鞋帽，裝束嚴好，一望知為男子之身。女人在世，多塗脂粉，或薰蘭麝，如是裝飾，即得知是女流之身。而今死後，白骨一般，教弟子等，如何認得。』佛告阿難：『若是男子，在世之時，入於伽藍，聽講經律，禮拜三寶，念佛名號；所以其骨，色白且重。世間女人，短於智力，易溺於情，生男育女，認為天職；每生一孩，賴乳養命，乳由血變，每孩飲母八斛四斗甚多白乳，所以憔悴，骨現黑色，其量亦輕。』阿難聞語，痛割於心，垂淚悲泣，白言：『世尊！母之恩德，云何報答？』<g>尒時</g>如<supplied reason="lost">來</supplied>
+<lb n="3"/>告阿難曰:“<g>諦聽</g>！<g>諦聽</g>！父<g>母恩</g><g>德</g>。有期十<g>種</g>何<g>等</g>其<g>為</g>十<g>種</g>？一<g>者</g><g>懷</g>胎守護<g>恩</g>；二<g>者</g>，<g>臨產</g>受<g>苦恩</g>；三者，生子<g>亡優</g><g>恩</g>；<g>四者</g>，<g>咽苦吐甘</g><g>恩</g>；五<g>者</g>，<g>迴乾就濕恩</g> ；六<g>者</g>，乳<g>哺養</g>育<g>恩</g>；七者洗濯<supplied reason="lost">不淨</supplied>
+<lb n="4"/><g>恩</g>；八<g>者</g>，<g>遠</g>行憶<g>念恩</g>；九者，<g>為</g>造<g>惡</g>業<g>恩</g>；十<g>者</g>，究竟憐愍<g>恩</g>。<g>弟</g>一，<g>懷胎</g>守護<g>恩</g>。累<g>刼</g>因<g>緣</g>重，今<g>来</g>託<g>母胎</g>，月<g>餘</g>生五<g>藏</g>，七七六情<g>開</g>。<g>躰</g>重如山岳，<g>動</g>止怯風災，<supplied reason="lost">羅</supplied><g>依</g>都不<supplied reason="lost">掛</supplied>，
+<lb n="5"/><g>粧鏡被</g>塵埃。<g>弟</g>二，臨產<g>受苦恩</g>。<g>懷經</g>十箇<supplied reason="lost">月</supplied>，產<g>難欲将臨</g>，<g>朝</g>朝如重病，日日自<g>惛</g>沉。<g>惶</g>怖<g>難成</g>計，<g>愁淚滿</g>青<g>襟</g>，<g>含啼告</g>親<g>族</g>，唯恐死<g>來侵</g>。<g>弟</g>三，生子忘<g>優恩</g>。慈<g>母</g><supplied reason="lost">生兒</supplied>
+<lb n="6"/>日，五<g>藏悉分離</g>，<g>身</g>心俱悶<g>絕</g>，流<supplied reason="lost">血</supplied><g>似屠</g>羊。生已<g>聞
+                            児健</g>，<g>歡喜</g>倍加<g>常</g>，喜<g>定</g>悲<g>還至</g>，<g>痛苦徹</g>心<g>傷</g>。<g>弟四</g>，<g>咽苦吐</g>甘<g>恩</g>。父<g>母情深重</g>，矜怜<g>无</g><g>断
+                            時</g>，<supplied reason="lost">吐甘</supplied>
+<lb n="7"/><g>无時</g>息，<g>咽苦</g>不<g>頻</g>眉。<g>愛</g>重<g>情難忍</g>，<g>恩深</g>倍復悲，<g>但</g>令<g>孩</g>子<g>飽</g>，<g>慈母</g>不<g>辝飢</g>。<g>弟</g>五，<g>迴乾就</g>濕<g>恩</g>。<g>母</g>自<g>居</g>其濕，<g>将児</g><supplied reason="lost">以</supplied>
+<lb n="8"/><g>就乾</g>，<g>兩</g>乳充<g>飢渴</g>，<g>羅袖掩</g>風<g>寒</g>。<g>恩衿恒廢寢</g>，<g>寵</g>弄<g>鎮能歡</g>，<g>但</g>令<g>孩</g>子<g>穏</g>，慈<g>母</g>不<g>求安</g>。<g>弟</g>六，<g>乳哺養</g>育<g>恩</g>。父<g>母恩</g>
+<lb n="9"/><g>重</g>，<g>耶娘</g>意<g>亦然</g>。不<g>憎无</g>眼目，不<g>嫌</g>手<g>足攣</g>，<g>但</g>親腹生子，終不惜<g>換児</g>怜。<g>弟</g>七，<g>洗濯</g>不<g>淨恩</g>。<g>恩深</g>摧<g>玉皃</g>，<g>愛</g>重<g>損盤龍</g>。男女<g>覔</g><supplied reason="lost">華好</supplied>，
+<lb n="10"/>父母<g>減</g>衣供，只<g>為怜男</g>女，<g>慈母毀</g>形容。<g>弟</g>八，<g>遠</g>行憶<g>念恩</g>。<g>死别成難忍</g>，<g>生離</g>實<g>亦</g>傷，子出<g>関</g>山<g>外</g>，<g>母憶</g>在<g>他鄉</g>，如猿<supplied reason="lost">泣</supplied><g>愛</g>子，寸<supplied reason="lost">寸</supplied>
+<lb n="11"/><g>断</g>肝腸。<g>弟</g>九，<g>為</g>造<g>悪業恩</g>。父<g>母</g>江山重，<g>恩深報實難</g>，子<g>苦親代</g>受，<g>児勞母</g>不<g>安</g>。<g>聞</g>道差行<g>逺</g>，<g>時憂夜卧寒</g>，男女<g>若</g>辛<supplied reason="lost">苦</supplied>，
+<lb n="12"/>常<g>使母</g>心<g>酸</g>。<g>弟</g>十，<g>究竟</g>怜愍<g>恩</g>。父<g>母情深重</g>，<g>矜怜</g>无失<g>時</g>，<g>起坐</g>心<g>恒逐</g>，<g>遠</g>近<g>意相隨</g>。<g>母年</g>一百<g>歳</g>，<g>常</g>憂 八十<supplied reason="lost">兒</supplied>，
+<lb n="13"/><g>欲知恩愛断</g>，命盡傷<g>分離</g>。”Revise：此處省略對十種恩德的頌。原文如下：第一，懷胎守護恩。頌曰：累劫因緣重，今來托母胎，月逾生五臟，七七六精開。體重如山岳，動止劫風災，羅衣都不掛，妝鏡惹塵埃。第二，臨產受苦恩。頌曰：懷經十個月，難產將欲臨，朝朝如重病，日日似昏沈。難將惶怖述，愁淚滿胸襟，含悲告親族，惟懼死來侵。第三，生子忘憂恩。頌曰：慈母生兒日，五臟總張開，身心俱悶絕，血流似屠羊。生已聞兒健，歡喜倍加常，喜定悲還至，痛苦徹心腸。第四，咽苦吐甘恩。頌曰：父母恩深重，顧憐沒失時，吐甘無稍息，咽苦不顰眉。愛重情難忍，恩深復倍悲，但令孩兒飽，慈母不辭饑。第五，迴乾就濕恩。頌曰：母願身投濕，將兒移就乾，兩乳充饑渴，羅袖掩風寒。恩憐恆廢枕，寵弄纔能歡，但令孩兒穩，慈母不求安。第六，哺乳養育恩。頌曰：慈母像大地，嚴父配於天，覆載恩同等，父娘恩亦然。不憎無怒目，不嫌手足攣，誕腹親生子，終日惜兼憐。第七，洗滌不淨恩。頌曰：本是芙蓉質，精神健且豐，眉分新柳碧，臉色奪蓮紅。恩深摧玉貌，洗濯損盤龍，只為憐男女，慈母改顏容。第八，遠行憶念恩。頌曰：死別誠難忍，生離實亦傷，子出關山外，母憶在他鄉。日夜心相隨，流淚數千行，如猿泣愛子，寸寸斷肝腸。第九，深加體恤恩。頌曰：父母恩情重，恩深報實難，子苦願代受，兒勞母不安。聞道遠行去，憐兒夜臥寒，男女暫辛苦，長使母心酸。第十，究竟憐愍恩。頌曰：父母恩深重，恩憐無歇時，起坐心相逐，近遙意與隨。母年一百歲，常憂八十兒，欲知恩愛斷，命盡始分離。』佛告<g>阿難</g>:“<g>我觀</g>衆生，雖沾人<g>品</g>，心行<g>愚昧</g>，不思<g>耶嬢</g><g>恩徳</g>，不生<g>恭</g><g>敬</g>，弃<g>恩背</g><g>恩</g>，<g>无</g>有人<g>慈</g>，不孝不<supplied reason="lost">義</supplied>。 
+<lb n="14"/>阿<g>嬢懷</g>子，十月之中，<g>起坐</g>不<g>安</g>，如擎重<g>擔</g>，<g>飲</g>食不下，如<g>長病</g>人。<g>月滿</g><g>生時</g>，受<g>諸痛苦</g>。<g>須</g><supplied reason="lost">臾</supplied>好<g>惡</g>，<g>恐</g>畏<g>无常</g>，如<g>殺豬</g>羊，血流<supplied reason="lost">遍</supplied>
+<lb n="15"/>地。受<g>如是</g><g>苦</g>。生<g>得此</g>身，咽苦<g>吐</g>甘，抱持養<g>育</g>，洗濯不<g>淨</g>， ？？？？，<g>忍熱忍</g>寒，不<g>辝</g><g>辛苦</g>；<g>乾處児卧</g>，<g>濕處母眠</g>；三<g>年</g>之中，<g>飲母</g><supplied reason="lost">白</supplied>
+<lb n="16"/>血。計當十<g>石</g>六？，<g>乃</g>至<g>成年</g>，<g>将教</g><g>禮儀</g>，<g>婚嫁</g><g>宦學</g>，，<g>被</g><g>求資</g>業。<g>携荷艱辛</g>，<g>勤苦</g><g>至</g>終，不言<g>恩</g><g>絕</g>， 如<g>斯</g><supplied reason="lost">養</supplied>
+<lb n="17"/><g>育</g>，<g>願</g>早<g>成</g>人。<g>及</g><g>至</g><g>長成</g>，<g>猶</g><g>為</g>不孝，<g>尊親</g>應對，言語<g>慃</g><g>𢞡</g>，<g>拗眼捩</g><g>睛</g>，<g>欺凌</g>伯<g>叔</g>，<g>打</g>罵兄<g>弟</g>，<g>毀</g>辱<g>親情</g>，<g>无</g>有<g>礼儀</g>，不遵<g>師長</g>，<supplied reason="lost">父</supplied>
+<lb n="18"/><g>母</g>教令，元不<g>依從</g>；兄<g>弟</g>共言，故相違 <g>逆</g>。出入來<supplied reason="lost">往</supplied>，不<g>啓</g><g>尊</g>人，言行<g>高踈</g>，<g>檀意</g><g>為事</g>。父<g>母訓</g>責，伯<g>叔論</g><g>非</g>，<g>養</g>育矜<g>憐</g>，<g>尊</g>人遮<supplied reason="lost">護</supplied>， 
+<lb n="19"/><g>漸漸成</g>長，恨<g>悷</g>不<g>調</g>，<g>不伏虧違</g>，<g>反</g>生<g>嗔恨</g>。<g>弃</g>諸<g>勝</g>友<supplied reason="lost">朋</supplied><g>附悪</g>人，<g>習</g><g>以</g>性<g>成</g>，<g>遂為狂</g>計。<g>被</g>人<g>誘</g>引，<g>逃竄</g>他<g>鄉</g>，<g>違背</g>耶<g>娘</g>，<g>離家</g><supplied reason="lost">別眷。</supplied>
+<lb n="20"/><g>或</g><g>緣</g><g>經</g>紀， <g>或為</g>征行，<g>荏苒因循$$</g>，便<g>為婚</g>娶，由<g>斯</g>留<g>碍</g>，<supplied reason="lost">久</supplied>不<g>還家</g>。<g>或</g>在他<g>鄉</g>，不<g>能謹慎</g>，<g>被</g>人謀<g>害</g>，橫事<g>鈎牽</g>，<g>枉被</g>刑科，<g>牢</g>獄枷禁。<supplied reason="lost">或遭</supplied>
+<lb n="21"/>病患，<g>厄難</g>絞<g>緾</g>，困<g>苦</g>飢<g>羸</g>，<g>无</g>人<g>看待</g>，<g>被</g>人<g>嫌賤</g>，委<g>弃</g>街<g>衢</g>，<g>因此</g>命終，<g>无</g>人救<g>療</g><g>膨</g>脹<g>爛</g><g>壞</g>，日<g>曝</g><supplied reason="lost">風</supplied>吹，白<g>骨飄</g>零。<g>糞</g>他鄉土，便<g>與</g><supplied reason="lost">親族，</supplied>
+<lb n="22"/><g>歡</g><g>愛</g><g>長乖</g>，父<g>母</g>心<g>隨</g>，<g>永懷</g><g>憂</g><g>念</g>。<g>或因啼</g>泣，眼<supplied reason="lost">暗</supplied>目<g>盲</g>；<g>或</g><g>為</g><g>悲哀</g>，氣<g>啼</g><g>成</g>病；<g>或</g><g>緣</g>憶子，<g>哀變</g>死亡，<g>作</g><g>鬼</g>抱<g>魂</g>，不<g>曾</g><g>割捨</g>。<g>或</g>復聞子，<supplied reason="lost">不</supplied>□□□□□ 
+<lb n="23"/>崇<g>學</g> ？<supplied reason="lost">朋逐</supplied><g>異端</g>，<g>无賴麄頑</g>，好 <g>習无益</g>，<g>闘</g>打<g>竊</g><g>盜</g>，<g>觸犯</g><g>閭</g>，<g>飲酒樗蒲</g>，姦非<supplied reason="lost">過失，</supplied>盡<supplied reason="lost">占</supplied>衣<g>食</g>，<g>嗜孰憎</g>生，<g>懶</g><g>悭遊</g>行，<g>倚街</g><g>傍</g>巷，<g>帶</g><g>類</g>兄<g>弟</g>，<supplied reason="lost">惱</supplied><g>乱</g><g>耶</g><g>孃</g>。<g>晨</g>去<g>暮</g>還，<g>尊</g>親<g>憂</g>念，<supplied reason="lost">不</supplied>
+<lb n="24"/><g>知</g>父<g>母</g>，<g>動</g>止<g>寒溫</g>；<g>朔晦時朝</g>，<g>永</g><supplied reason="lost">乖</supplied><g>扶侍</g>，<g>安</g><g>床枕薦</g>，<g>曾</g>不知聞，<g>參</g>問<g>起居</g>，從<g>兹断絕</g>。父<g>母</g><supplied reason="lost">年</supplied><g>邁</g>，<supplied reason="lost">形</supplied><g>皃</g><g>衰羸</g>，<g>羞恥</g>見人，<g>瞋呵欺抑</g>。<g>或復</g>父<g>孤母寡</g>，<g>獨守</g>空<g>堂</g>，由<g>若客</g>人，寄<g>住</g><g>他舍</g>，<g>賫持</g>饌<supplied reason="lost">物，</supplied>
+<lb n="25"/>供<g>養尊親</g>。<g>每</g>詐<g>羞</g>慚，<g>畏</g>人<g>怪</g><g>㗛</g>。<g>若</g>持<g>財</g>食，供給<g>妻</g><g>児</g>，<g>執令約束</g>，<g>每</g><g>事</g><g>從</g>，<g>尊</g>長<g>瞋</g>呵，全無<g>畏伏</g>。<g>或復</g>作（？）女，<g>適配</g>他人，未<g>婚之時</g>，<g>咸皆孝順</g>；<g>婚姻己</g>訖，不<g>孝</g><g>遂增</g>。父<g>母微</g>嗔，即生<supplied reason="lost">怨恨；</supplied>
+<lb n="26"/><supplied reason="lost">夫</supplied><g>聓</g>打<g>罵</g>，<g>忍</g>受甘<supplied reason="lost">心。異</supplied>姓他宗，情<g>深眷</g>重，自<g>家骨</g>血，<g>却以為踈</g>。<g>或随</g>夫<g>聓</g>“<g>聓</g>”，通“婿”。《佛說父母恩重難報經》作“婿”。，<g>外郡</g>他<supplied reason="lost">鄉</supplied>，<supplied reason="lost">離別</supplied><g>耶孃</g>，<g>无心戀募</g>，<g>断絕消息</g>，音信不<g>通</g>，令<g>使</g><g>耶</g><g>孃</g>，<g>懸</g>心<g>懷念</g>，父<g>母恩徳</g>，<g>无量无邊</g>；不孝<supplied reason="lost">之</supplied>
+<lb n="27"/><g>愆</g>，<g>卒陳難盡</g>。”<g>尒時</g>，大<g>衆聞</g><g>佛所</g>說父<g>母恩</g>，<g>舉</g>身<g>投</g>地，<g>魂槌</g>自撲，身諸毛孔，悉<g>皆流</g>血。悶<g>絕擗地</g>，良久乃<g>蘇</g>。髙聲唱言：“<g>苦哉</g>！苦<g>哉</g>！<g>痛</g>哉！<g>痛</g>哉！<g>我</g><g>等</g>今<g>者</g>，<g>深是罪</g>人，<g>從来不覺</g>，冥 
+<lb n="28"/><g>若夜遊</g>；今<g>寤</g>知非，心<g>膽俱砕</g>。<g>惟願</g>世<g>尊</g><g>哀</g><g>愍</g><g>救拔</g>，云何<g>報得</g>父<g>母深恩</g>？”<g>尒時</g>，如<g>来即</g>以八<g>種深</g><supplied reason="lost">重梵音，告</supplied>諸大<g>衆</g><supplied reason="lost">言</supplied>:“<g>汝等當知</g>，<g>假</g>使有人，左肩<g>擔</g>父，右肩<supplied reason="lost">擔</supplied><g>母</g>，<supplied reason="lost">研皮</supplied><g>至</g>骨， 
+<lb n="1"/><g>穿</g>徹<g>髄</g>，<supplied reason="lost">繞須弥</supplied>山，<g>經百</g>千<g>刼</g>，血流<g>沒踝</g>，<g>由</g>不<g>能報得父母</g>深<g>恩</g>。<g>假</g>使<supplied reason="lost">有人</supplied>，遭<g>飢餓刼</g>，<g>為扵</g><g>耶嬢</g>，<g>盡以</g>其身，<g>臠割砕壞</g>，經百千<g>刼</g>，由不<g>能</g>報<supplied reason="lost">得</supplied>
+<lb n="2"/>父<g>母</g>深<g>恩</g>。<g>假</g>使有人，<g>為扵耶嬢</g>，手<g>執</g>利刀，<g>剜其眼睛</g>，<g>經</g>百千<g>刼</g>，由不<g>能報得</g>父<g>母深恩</g>。<g>假</g>使有人，為<g>扵耶嬢</g>，亦<g>以</g>利<g>刀</g>，<g>剜</g>其心肝，<g>不辝痛苦</g>，經百<supplied reason="lost">千</supplied>
+<lb n="3"/><g>刼</g>，由不<g>能報得</g>父<g>母深恩</g>。假使有人，<g>為扵耶嬢</g>，打<g>骨出髓</g>，<g>百</g>千<g>矛戟</g>，一<g>時刾身</g>，<g>經</g>百千<g>刼</g>，由不<g>能報得</g>父<g>母深恩</g>。假<g>使</g>有人，<g>為扵耶嬢</g>，百<supplied reason="lost">千刀</supplied>
+<lb n="4"/>輪，於自<g>身</g>中，<g>左</g>右<g>出</g>，<g>經</g>百千<g>刼</g>，由不<g>能報得</g>父<g>母深恩</g>。<g>假</g>使有人，<g>為扵耶嬢</g>，<g>吞熱鐵丸</g>，<g>遍身燋</g>然，<g>經百千刼</g>，由不<g>能報得</g>父<g>母深恩</g>。<g>時諸</g>大<g>衆</g><supplied reason="lost">聞</supplied>
+<lb n="5"/>世<g>尊</g>語，<g>痛割扵</g>心，諦思無計。同<g>發聲</g>言：“<g>我等今者</g>云何<g>報得</g>父<g>母深恩</g>？”<g>佛</g>言：“佛子！欲<g>得報恩</g>，<g>為扵</g>父<g>母</g>，<g>書寫此經</g>；<g>為扵</g>父<g>母</g>，讀<g>誦</g><supplied reason="lost">此經；為</supplied>
+<lb n="6"/><g>扵</g>父<g>母</g>，受持<g>齋戒</g>；<g>為扵</g>父<g>母</g>，<g>懺悔</g>罪<g>愆</g>；<g>為扵</g>父<g>母</g>，供<g>養</g>三<g>寳</g>；<g>為</g><g>扵</g>父<g>母</g>，布<g>施修福</g>，<g>若能</g>如<g>此</g>，名曰孝子。不作<g>此</g>行，<g>是</g>地<g>獄</g>人。佛告阿<g>難</g>，<supplied reason="lost">不孝</supplied>
+<lb n="1"/><g>之</g>人，<g>身壞</g>命終，<g>墮</g>阿<g>鼻</g>地<g>獄</g>，<g>縱廣</g>八<g>万</g>由旬，四<g>面鐵城</g>，<g>周圍</g>羅<g>網</g>。其地<g>鎔鐵</g>，<g>熾</g>火<g>洞然</g>，<g>猛燃</g>炎<g>爐</g>，雷奔<g>電爍</g>，<g>鎔銅燒鐵</g>，<g>流灌罪</g>人，<g>銅狗鐵</g>
+<lb n="2"/><g>虵</g>，<g>恒吐</g><g>烟焝</g>，<g>燒煎煮</g>炙，<g>脂膏燋</g><supplied reason="lost">然</supplied>，<g>苦痛哀哉</g>，<g>實難堪忍</g>。<g>鈎戟鎗㮶</g>，<g>劍樹</g>刀<g>輪</g>，如<g>雲</g>如雨，<g>空</g>中<g>而？</g>下，<g>或斫或刾</g>，<g>苦痛</g>罪人，<g>悪刼</g>受<g>殃</g>，<g>无時</g>間
+<lb n="3"/><g>歇</g>，又<g>令更</g>入，<g>餘</g>地<g>獄</g>中，<g>頭戴</g>火<g>盆</g>，<g>鐵車分残</g>，<g>脾</g>肝<g>骨</g>肉，<g>遼乱縱橫</g>，一日之中，千生<g>万死</g>。”<g>尒時</g>，<g>阿難</g><g>及諸</g>大<g>衆</g>、天、<g>龍</g>、鬼、神、<g>夜叉</g>、<g>羅剎</g>、人、非人<g>等聞</g>佛<g>所</g>
+<lb n="4"/><g>說</g>，<g>身</g>毛<g>皆豎</g>，悲泣<g>哽咽</g>，不<g>能</g>自<g>裁</g>，同<g>聲願</g>言，<g>我等従</g>今，<g>盡</g>未<g>来際</g>，<g>寧砕此身</g>，由如<g>微塵</g>，<g>誓</g>不<g>違扵</g><g>如来</g>聖教，<g>寧</g>以百千<g>刼</g>，<g>拔出</g>其舌，長百由旬，
+<lb n="5"/><supplied reason="lost">鐵</supplied>犁<g>犁</g>之，流血成河，<g>終</g>不<g>違扵</g>如<g>来</g>聖教，<g>寧</g>以<g>剉</g>碓<g>砕</g>其身，百千<g>万段</g>，皮肉<g>筋骨</g>，<g>悉皆</g>零落，終不<g>違扵</g>如<g>来</g>聖教。”<g>阿難從座安</g>祥而<g>起</g>，白世<g>尊</g>言：“<g>此經</g>當 
+<lb n="6"/><supplied reason="lost">何名</supplied>之？云何奉持？”佛<supplied reason="lost">告</supplied>阿<g>難</g>：“<g>此經名</g>父<g>母恩</g><supplied reason="lost">重</supplied>。以是名字，汝當<g>奉</g>持！”<g>尒時</g>，大<g>衆</g>聞<g>佛所說</g>，<g>皆</g>大<g>歡喜</g>，信受奉<g>行</g>。父<g>母恩重經</g>一<g>卷</g>。 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Sutra on the Repaying the Profound Kindness of Parents</p>
+                <p>Thus I have heard. At one time the Buddha was staying at Mt. Gṛdhrakūṭa in the city of Rājagṛha, with a crowd of great bhikṣus numbering 38,000 people. In addition, bodhisattvas and incalculable and unlimited [numbers] of the eight sorts of beings, as well as of the four groups [of disciples],The “four groups” of disciples are bhikṣus , bhikṣuṇīs , upāsakas , and upāsikās . In the “Old Edition” of the sutra preserved in Dunhuang manuscripts, the four groups are enumerated in full. surrounded the World-Honored One.</p>
+                <p>Then there was a sage named Ānanda, who asked the Thus-Come One about the virtues of the kindness of parents. All those bodhisattvas together praised him, saying “Excellent! Excellent!” At that time the Thus-Come One told Ānanda, “Listen carefully! Listen carefully! The virtues of the kindness of parents have ten types. What are the ten types?</p>
+                <p>Then the Buddha told Ānanda, “When I observe sentient beings, even though they belong in the category of humans, their mind and conduct are dull and ignorant. They do not consider the virtue of their parents’ kindness. They do not show reverence, they they abandon kindness, and they turn their backs on kindness. They have no human compassion, and they are neither filial nor righteous.</p>
+                <p>“The mother carries the child, and during the ten months of pregnancy, when she gets up and sits down she is uncomfortable, as if lifting up a heavy burden. Her food and drink do not go down, as if she were a chronically ill person. When the [ten] months are completed and it is time for birth, she experiences pain and suffering. From moment to moment she feels pleasure and pain, and she is terrified of impermanence. Like when one slaughters pigs and sheep, and the blood flows all over the ground, she experiences this sort of suffering.</p>
+                <p>“When she gives birth to the child, she swallows the bitter and spits out the sweet. She embraces and holds them, nourishes and raises them, and cleans up their excrement. […] […] […] […] She endures heat and endures cold, and does not shy away from distress. In the dry spots the child lays down, and in the wet spots the mother sleeps.</p>
+                <p>“For three years [the child] drinks the mother’s white blood.“White blood” is a florid description of the mother’s milk. Counting as ten […] six […] […] […] […], and finally to adulthood, [the parents] instruct them in ritual etiquette. They arrange marriages to officials and scholars. Wealth is sought. Taking on and bearing these difficulties, they exert themselves to the utmost. We cannot speak of an end to their kindness. Such is their nourishing and raising, hoping that soon they will become adults.</p>
+                <p>“When they do grow up, they are only unfilial. They contend with their parents, and their speech is contrary and combative. They twist and distort their eyes, bully and mistreat their uncles, beat and abuse their brothers, and revile their relatives. They have no ritual etiquette. They do not obey teachers and elders. As for their parents’ instructions and commands, from the beginning they do not follow them. Talking with their brothers, from the start they contradict them. In exiting and entering, coming and going, they do not inform their respected [parents]. Their words and deeds are arrogant and aloof, and they manage their affairs with selfish intentions. Their parents chastise and reprimand them, their uncles argue with and denounce them. Taking pity on those who nourished and raised them, honorable people hide from [such children].</p>
+                <p>“Little by little [the child] grows up, and they become hatefully defiant and disagreeable. They do not conceal their failures and mistakes, and instead they become resentful. Rejecting their excellent friends, they befriend evil people. Their habits form their nature, and so they have a deranged sense of judgment. Tempted by [those] people,they sneak away to another village. They go against their parents, leaving home and separating from the family.</p>
+                <p>“Some, in order to handle business, will sometimes make trips. Little by little putting it off, they then get married, and because of these obstacles, for a long time they will not return home.</p>
+                <p>“Some stay in other villages, unable to take precautions. Other people intend to harm them, and they are caught up in bad situations. They are wrongly convicted, and chained up in prison.</p>
+                <p>“Some suffer from disease. Grievous hardship binds them. Starved and exhausted by difficulties, there are no people who treat them. Detested and scorned by people, they are abandoned in the streets. Because of this, at the end of their lives, there will be nobody to cure their diseases. They will swell up and rot. Bleached in the sun and blown in the wind, their white bones will be scattered on the breeze, becoming excrement for the soil of the other village. Then they bid final farewell to their family’s love.</p>
+                <p>“Their parents keep them in mind, and for a long time harbor anxiety. For some, because of their weeping and wailing their vision grows dim and their eyes go blind.</p>
+                <p>“Some grieve and mourn, and their pneuma is choked up and they become ill.</p>
+                <p>“Some, because they obsess over their child, fade away and die. They become ghosts clinging to the cloudsoul, never letting it go.</p>
+                <p>“Furthermore, we hear of children who do not […] […] […] […] […] pursuing heterodox teachings with their friends. Shameless and coarse, they love to practice what is unbeneficial. They fight and steal, violating villages. They drink alcohol and gamble, and their licentious misdeeds are excessively negligent. They exhaust and seize clothing and food, and their lust ripens and grows. They grow lazy and stingy as they wander about the streets and alleys.</p>
+                <p>“They get their brothers into trouble, upsetting their father and mother. At dawn they leave, and at dusk they return. Their honorable parents think of them with worry. They do not know whether their parents are moving or still, cold or hot. For a long time they will refuse to serve them with timely visits at dawn and dusk, to arrange their beds or select their pillows. They never associate with them, do not ask them about their daily life, and they are cut off from them.</p>
+                <p>“As their parents advance in years, their form and countenance become withered and feeble. Ashamed to see others, they angrily scold [their child’s] deceitful oppression.</p>
+                <p>“Furthermore, for some, their father is alone or their mother is a widow, living alone in an empty house, like a visitor lodging at someone else’s home. They bring out food as a devotional offering to their honorable parents, but always pretend to be ashamed, fearing that others will sneer at them.</p>
+                <p>“If they have property and food, they support their wives and children, who order them about, and they obey them in everything. [But] when their honorable elders scold them, they are entirely without fear or respect.</p>
+                <p>“Furthermore, if there is a daughter matched for marriage with another man, when they are not yet married, she is totally filial and obedient. When the marriage is completed, she becomes increasingly unfilial. When her parents slightly scold her, she becomes resentful. When her husband beats and abuses her, she suffers for his satisfaction. [Though her husband is in a] different clan, from another patriarchal lineage, her love for him is deep and her concern for him is profound. From her own family, her flesh and blood, she withdraws and becomes estranged.</p>
+                <p>“Some follow their husbands to foreign commanderies and other townships, separating from their parents. Without feeling any yearning [for home], they cut off correspondence. and news does not get to them. This causes the parents to feel anxiety to their core.</p>
+                <p>“The virtues of the kindness of parents are incalculable and unlimited. As for the transgression of being unfilial, it is difficult to exhaust a multifaceted discussion of it.”</p>
+                <p>At that time, the great assembly heard about the kindness of parents preached by the Buddha, and they threw their whole bodies to the ground, beating their chests and striking themselves. The pores of their bodies all gushed with blood. They fainted and fell to the ground, and after a long while they eventually regained consciousness. With loud voices they cried out, “What suffering! What suffering! What pain! What pain! We at present are very much criminals. Until now we were not aware. We were in the dark, like travelers in the night. Now we realize and understand our faults, and our heart and guts are both pulverized. We humbly request that the World-Honored One take pity on and rescue us. How can we repay the deep kindness of parents?”</p>
+                <p>At that time, the Thus-Come One used his eightfold deeply resonant Brahmā voice to tell the great assembly, “You all should know that if a person carried their father on the left shoulder and carried their mother on the right shoulder, grinding down the skin to the bone, penetrating to the marrow, circumambulating Mt. Sumeru for 100,000 æons, the blood gushing down to their ankles, they would not thereby be able to repay the deep kindness of their parents.</p>
+                <p>“If there were a person who suffered an æon of starvation and famine, and for the sake of their parents, used up their own body, slicing it up and smashing it to nothing for 100,000 æons, they would not thereby be able to repay the deep kindness of their parents.</p>
+                <p>“If there were a person who, for the sake of their parents, held a sharp knife in their hand and gouged out their eyeballs for 100,000 æons, they would not thereby be able to repay the deep kindness of their parents.</p>
+                <p>“If there were a person who, for the sake of their parents, used a sharp knife to gouge out their own heart and liver, not yielding to the pain and suffering, for 100,000 æons, they would not thereby be able to repay the deep kindness of their parents.</p>
+                <p>“If there were a person who, for the sake of their parents, smashed their bones until they oozed out marrow, or with 100,000 spears simultaneously stabbed their body for 100,000 æons, they would not thereby be able to repay the deep kindness of their parents.</p>
+                <p>“If there were a person who, for the sake of their parents, ran 100,000 sawblades into their own body, left and right and out, for 100,000 æons, they would not thereby be able to repay the deep kindness of their parents.</p>
+                <p>“If there were a person who, for the sake of their parents, swallowed hot iron pellets, pervading their body with scorching and burning for 100,000 æons, they would not thereby be able to repay the deep kindness of their parents.</p>
+                <p>Then the great assembly heard the Buddha’s words, and the pain sliced into their hearts. Truly contemplating without any guile, they together cried out, “How can we now repay the deep kindness of our parents?”</p>
+                <p>The Buddha said, “Sons of the Buddha, if you wish to repay their kindness, then for the sake of your parents you should write out this sutra. For the sake of your parents you should read and recite this sutra. For the sake of your parents you should receive and uphold the fasting-day precepts. For the sake of your parents you should confess and repent for your sins. For the sake of your parents you should make offerings to the Three Gems. For the sake of your parents you should cultivate the virtues of giving. If you are able to do these things, you will be called a filial child. If you do not perform these practices, you will become a hell-dweller.”</p>
+                <p>The Buddha told Ānanda, “Unfilial people, when their bodies come to ruin and their lives end, fall into Avīci Hell. In length and breadth it is 80,000 yojanas . On four sides it is encircled and hemmed in by iron walls. Its ground is molten iron. Blazing fires roar. Its braziers burn fiercely. Thunder rolls and lightning flashes. Molten copper and burning iron flows over the criminals. Copper dogs and iron serpents constantly spit smoke and flame, which burns, fries, cooks, and roasts them, scorching and charring their fat. How miserable are their suffering and pain! Truly it is difficult to bear. Hooks and hablerds, spears and lances, forests of swords and sawblades, like clouds and like rain fall from the sky, some cutting them, some stabbing them. The suffering criminals pass the æons receiving punishment, without time for even a temporary respite.</p>
+                <p>“Furthermore, they are forced to enter other hells, where their heads wear bowls of fire, iron wagons dismember them, and their spleen, liver, bones, and meat are splattered chaotically this way and that. In a single day they die and are reborn hundreds of thousands of times.”</p>
+                <p>At that time, Ānanda and the great assembly of gods, dragons, demons, yakṣas, rākṣasas, humans, nonhumans, and so on heard what the Buddha said, and their body hairs all stood on end. They wept in sorrow and were choked with sobbing, unable to stop themselves. Together they uttered a vow, saying “From now until the end of time, we would rather swear to pulverize our bodies into fine dust than to disobey the sagely teaching of the Thus-Come One.</p>
+                <p>“We would rather for 100,000 æons draw out our tongues to a length of 100 yojanas , and plough them with iron ploughs, blood gushing out in rivers, than to ever disobey the sagely teaching of the Thus-Come One.</p>
+                <p>“We would rather use blade and hammer to finely chop our bodies into one billion pieces, our skin, flesh, muscle, and bone all disintegrating, than to ever disobey the sagely teaching of the Thus Come One.”</p>
+                <p>Ānanda, calm and happy, rose from his seat and addressed the World-Honored One, saying “What shall we call this sutra? How should we reverently maintain it?”</p>
+                <p>The Buddha told Ānanda, “This sutra is called the Sutra on the Profundity of the Kindness of Parents. With this name you should reverently maintain it.”</p>
+                <p>At that time, the great assembly heard what the Buddha said, and they were all greatly delighted. They accepted it faithfully, and they reverently practiced it.</p>
+                <p>Sutra on the Profound Kindness of Parents, in one scroll.Translation by Ryan Richard Overbey.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

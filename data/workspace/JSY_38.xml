@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_38">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪38號：于可久《經石峪黄華洞》刻銘，明天啓五年，已佚</title>
+                <title xml:lang="en">JSY 38: Yu Kejiu, Sutra Stone Valley and Yellow Flower Grotto, 1625, lost</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_38</idno>
+                        <idno type="EDEp">JSY_38</idno>
+                        <idno type="jinshi">sutra-000180</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 38: Yu Kejiu, Sutra Stone Valley and Yellow Flower Grotto, 1625, lost</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1625" when-custom="天啟:5" period="sino:dynasty:ming" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_38"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<supplied reason="lost">山之勝，全在經石峪與黄華洞。曠遠清幽，各極其致。觀者多低回不能去。雖余五斗吏，俗冗作苦。無濟勝之具，</supplied>劉義慶（403－444）《世説新語·棲逸》：“許掾好游山水，而體便登陟。時人云：‘許非徒有勝情，實有濟勝之具。’”《世説新語校箋》第506頁。許掾的同時代人所用勝”字爲雙關語，也指勝景。<supplied reason="lost">而時從諸名人以</supplied>本録文從李東辰葉19a－b，并以《岱覽校點集注》第366頁和《泰山石刻記》葉17a作他校。此“以”字，《泰山石刻記》作“一”字。<supplied reason="lost">欣賞。當不令山靈笑否？</supplied><supplied reason="lost">天啟乙丑季春，州刺史</supplied>“州刺史”，《〔乾隆〕泰安縣志》卷11，葉48b作“州牧”。<supplied reason="lost">晉人 于 可久 題。</supplied>李東辰葉19a－b及《泰山石刻記》葉17a，未載紀年與署名。此據《岱覽校點集注》第366頁補充。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The mountain’s most wonderful scenery lies altogether within Sutra Stone Valley and Yellow Flower Grotto. Vast and distant, pure and secluded, both are as beautiful as can be. Most visitors linger and cannot leave. Though I am only a low-ranking official with five pecks [of rice], the trivial and tedious cause me pain. I lack the “equipment for traversing the superb,” yet at times I accompany prominent people here for enjoyment. Wouldn’t this make the mountain spirits laugh?</p>
+                <p>In the third month of spring in the yichou year of the Tianqi reign [1625], inscribed by the Department MagistrateInformal title for Subprefectural Magistrate 知州. juan 11: 48b calls him “Prefectural Shepherd 州牧.” Yu Kejiu from Jin.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

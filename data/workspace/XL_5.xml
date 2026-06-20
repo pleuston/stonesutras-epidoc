@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="XL_5">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">冥律</title>
+                <title xml:lang="en">Statutes of Hell</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">XL_5</idno>
+                        <idno type="EDEp">XL_5</idno>
+                        <idno type="jinshi">sutra-000405</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Statutes of Hell</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                                <condition>保存狀況良好，上方數排中幾字損壞 / good; in the upper rows some characters damaged</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Weijiasun_qj"/><citedRange unit="page">1: 195–196</citedRange></bibl>
+                        <bibl><ref target="#Jinshicuibianbuyi"/><citedRange unit="page">1527</citedRange></bibl>
+                        <bibl><ref target="#Guanzhongshikewenzixinbian"/><citedRange unit="page">16913–16914</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">311</citedRange></bibl>
+                        <bibl><ref target="#Matsumoto1919"/><citedRange unit="page">256–257</citedRange></bibl>
+                        <bibl><ref target="#NakamuraJihe1986"/><citedRange unit="page">526</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2000fID"/><citedRange unit="page">6–7</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Weijiasun_qj"/><citedRange unit="page">1: 195–196</citedRange></bibl>
+                        <bibl><ref target="#Jinshicuibianbuyi"/><citedRange unit="page">1526–1527</citedRange></bibl>
+                        <bibl><ref target="#Guanzhongjinshiwenzicunyikao"/><citedRange unit="page">10519–10520</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">311</citedRange></bibl>
+                        <bibl><ref target="#Matsumoto1919"/><citedRange unit="page">256–257</citedRange></bibl>
+                        <bibl><ref target="#Tanaka_Ichimatsu1926"/><citedRange unit="page">48a</citedRange></bibl>
+                        <bibl><ref target="#Fujiwara1982"/><citedRange unit="page">(text): 120</citedRange></bibl>
+                        <bibl><ref target="#NakamuraJihe1986"/><citedRange unit="page">526</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2000fID"/><citedRange unit="page">6–8</citedRange></bibl>
+                        <bibl><ref target="#YangYuming2012"/><citedRange unit="page">147–153</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Xianling_Yama_DSC_8722阎罗王线图拓_cut2.tif">Rubbing of the judgement scenes and the Statutes of Hell on the west side of the shrine’s base; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="Xianling_base_west_DSC2839_00205_cut.jpg">West side of the base of the Xianling Shrine with judgement scenes and Statutes of Hell; photograph taken in 2018</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:XL_5"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>王教遣左 
+<lb n="2"/>右童子，録 
+<lb n="3"/>破<g rend="specialfont">𢦶</g><g>虧</g>律 
+<lb n="4"/>道俗，送付 
+<lb n="5"/>長史，令子 
+<lb n="6"/>細勘。當得 
+<lb n="7"/>罪者，<g>将</g>過 
+<lb n="8"/>奉<g rend="specialfont">𨵁</g>羅王<g rend="specialfont">𠁅</g><g>分</g>。比丘大 
+<lb n="9"/>有雜人，知而故<g>犯</g>。違律 
+<lb n="10"/>破<g rend="specialfont">𢦶</g>，及禽獸<g>䒭</g>，造罪<g>極</g>
+<lb n="11"/>多。煞<g>害</g>無<g>數</g>，飲酒食<g>宍</g>， 
+<lb n="12"/><g>貪</g>婬嗜<g>慾</g>，<g rend="specialfont">𠟵</g><g>扵</g>凡人。<g>妄</g>
+<lb n="13"/><g>說</g>罪<g>福</g>，誑<g>惑</g>百<g>姓</g>。如<g>此</g>
+<lb n="14"/><g>軰流</g>，地<g>獄</g>内何因不見 
+<lb n="15"/><g>此䒭</g>之人。 
+<lb n="16"/><g rend="specialfont">𨵁</g>羅王教遣長史，子細括訪，五五
+<lb n="17"/><g>相</g>保，使<g>得</g>罪人，<g>如</g>有<g rend="specialfont">𨼆</g><g>蔵</g>，<g>亦</g>與同 
+<lb n="18"/>罪。<g rend="specialfont">𠇩</g>長史括<g>獲</g>，<g>並</g>枷送入十八地
+<lb n="19"/><g>獄</g>，受罪<g>訖</g>，然<g>後</g>更付阿<g rend="specialfont">𦤓</g>大地<g>獄</g>。 
+<lb n="20"/>王教語長史，但有尊崇三教，忠孝竭誠，及精進練行，
+<lb n="21"/>□□□□。□<g>庻苦</g>懃，祇承課<g>役</g>。如<g>此</g>之<g>徒</g>，不在括限。 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>King [Yama] despatches his two boy attendants on the right and left to record clergy and laypeople who break the precepts and violate the law. [The records] are handed over to executive officials for a thorough investigation. If a violation comes to hand, [the delinquent] has to go to King Yama for judgement. Among the bhikṣu s, there are sundry interlopers who wilfully infringer, though they know [better]. They have violate the law and break the precepts, committing numerous crimes, just like beasts. They kill and injure countless beings, they drink alcohol and eat meat, and their craving and carnal desires are more vicious than those of ordinary laypersons. They teach falsehoods about sin and merit, and delude the common people. This has gone on for generations, so why do we see no such people in hell?</p>
+                <p>King Yama despatches and instructs his executive officials, who closely question and investigate [the culprit]. [Thanks to the institution of the] system of “mutually liable groups of five,”This system is already known from the Treatise on Buddhism and Taoism (Shi Lao zhi 釋老志) in the History of the Wei Dynasty (Wei shu 魏書), scroll 85. In 472, the second year of the yanxing era 延興二年, Emperor Xiaowen (Xiaowen di 孝文帝; r. 471–499) of the Northern Wei 北魏 (386–534) issued an imperial edict, in which he regulated the mode for dealing with unregistered monks: “Monks not living in temple dwellings have been drifting through the villages and associating with mischievous persons for many years now. We hereby command the people to group themselves by fives for mutual protection, that they may not harbor unregistered monks.” Translation in 76. [the executive officials] are able to seize the sinner. If [any culprit] is hidden [by his group of five], [the others] will be guilty of the same crime [as the culprit]. The executive officials will arrest them, and will send them in fetters to the eighteen hells. After punishment there is completed, they will be transferred to Avīci hell.</p>
+                <p>King Yama instructs the executive officials that only those who respect the Three Teachings, who are loyal and filial, and sincere in the utmost, and pursue religious practice with diligence [. . .] . [Those who] [. . .] work hard, are only alloted to forced labour. Such followers are not subject to arrest.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

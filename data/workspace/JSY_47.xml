@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_47">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪47號：佚名《泰山進香》刻銘，明萬曆四十三年之前</title>
+                <title xml:lang="en">JSY 47: Anonymous, Offering Incense on Mount Tai, before 1615</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_47</idno>
+                        <idno type="EDEp">JSY_47</idno>
+                        <idno type="jinshi">sutra-000189</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 47: Anonymous, Offering Incense on Mount Tai, before 1615</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="52"/>
+                                        <height quantity="38"/>
+                                    </dimensions>
+                                </support>
+                                <condition>漫漶嚴重 / severely weathered</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>V形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="2" max="3"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1615" n="明萬曆四十三年之前" when-custom="萬曆:43" period="sino:dynasty:ming" cert="low" datingMethod="#gregorian-converted">明萬曆四十三年之前</origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai61_gesamt_JAC7006_DxO.jpg">Mount Tai, inscription JSY 47, field of script indicated by the white frame; photograph taken in 2016</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_47"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>□□□□□□□□□□□
+<lb n="2"/>□□□□□□□□□□□
+<lb n="3"/>泰山進香□□□□□□□
+<lb n="4"/>□大江□□十□午“午”字，此處或指“中午”或爲干支紀年用字。□□□
+<lb n="5"/>□□□□□□北耒□□□
+<lb n="6"/>□□□□□□□□□□□
+<lb n="7"/>□□□□□□□□□□□
+<lb n="8"/>□□□□□□□□□□□
+<lb n="9"/>□□□□□□□□□□□
+<lb n="10"/>□□□□□□□□□□□
+<lb n="11"/>大明□□□□□□□□□
+<lb n="12"/>□□□□□□□□□□□
+<lb n="13"/>□□□□□奉香□□□□。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Offering incense on Mount Tai . . . Great River . . . ten . . . wuThe character wu may mean here “noon” or may be part of a cyclical date. . . . came to the north . . . Great Ming . . . offered incense . . ..</p>
+            </div>
+        </body>
+    </text>
+</TEI>

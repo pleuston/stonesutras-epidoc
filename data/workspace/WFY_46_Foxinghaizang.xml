@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="WFY_46_Foxinghaizang">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">WFY_46_Foxinghaizang</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">WFY_46_Foxinghaizang</idno>
+                        <idno type="EDEp">WFY_46_Foxinghaizang</idno>
+                        <idno type="jinshi">sutra-000369</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>WFY_46_Foxinghaizang</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-groveoftherecliningbuddha"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="">rubbing</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:WFY_46_Foxinghaizang"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《佛性海藏智慧解脫破心相經》46號窟<foreign xml:lang="en">e</foreign> 壁 <foreign xml:lang="en">Cave 46, wall e</foreign>
+<lb n="1"/><supplied reason="lost">佛性海蔵 解脫破心相經</supplied>以下錄文根據石窟壁上刻經轉錄，並以《大正藏》本《佛性海藏智慧解脫破心相經》卷一（T#2885,85:1391a2－1397a25）對勘補充。文字存異之處，腳註出校。關於字形與補充文字的處理，詳見本卷卷首“凡例”。<supplied reason="lost">卷上 如是我聞：一時佛住拘尸那國□□□□□ 河邊娑羅雙樹間，二月</supplied> 十五日臨<g>般</g>涅<g>槃</g>時此處《大正藏》本缺兩字，作“臨□涅槃□”，但可根據石刻本補之，即“臨般涅槃時”。
+<lb n="T85n2885_1391a07"/><g>與</g><g>无</g>殃<g>數</g><g>衆</g>八十億諸天及人，<g>皆</g>各集在<g>佛</g>
+<lb n="T85n2885_1391a08"/><g>所</g>，悲<g>號</g>哽咽。大地<g>震</g>動，泉<g>源</g>沸<supplied reason="lost">湧</supplied>。亦如慈
+<lb n="T85n2885_1391a09"/>母初喪<g>所</g><g>愛</g>之子，泣涕盈目，不<g>能</g>自勝。五軆
+<lb n="T85n2885_1391a10"/><supplied reason="lost">投</supplied>地， 
+<lb n="2"/><supplied reason="lost">如太山崩。一一毛孔血流灑地，如波 羅奢華。痛哉！苦哉！世間空虛，無上慈父一旦捨棄我等入扵涅槃，我等孤窮將何所怙？</supplied><g>唯</g>
+<lb n="T85n2885_1391a13"/><g>願</g>世<g>尊</g>悲惻<g>留</g>念，且住<g>扵</g>世，莫<g>般</g><g>涅</g><g>槃</g>。為
+<lb n="T85n2885_1391a14"/>我<g>徒</g><g>衆</g>廣宣<g>流</g>布無上法藥，使後代<g>衆</g>生離
+<lb n="T85n2885_1391a15"/><g>苦</g>出世。我<g>等</g>得聞奉持<g>脩</g>行，<supplied reason="lost">在</supplied>在<g>處</g><supplied reason="lost">處</supplied>廣宣
+<lb n="T85n2885_1391a16"/><g>流</g><supplied reason="lost">布，常使不絕。尒時世尊</supplied>
+<lb n="3"/><supplied reason="lost">告諸大衆：“汝等且 止，莫說是語。吾今出世，所可度者，我已度訖；所可說者，今已說竟。扵中夜半入般涅槃。”尒時衆</supplied>中有一大士，名曰除疑法王子。<g>從</g><g>坐</g>而
+<lb n="T85n2885_1391a20"/><g>起</g>，<g>敕</g>衣<g>服</g>而白<g>佛</g>言：“世<g>尊</g>！我<g>觀</g>如<g>来</g>智<g>慧</g>
+<lb n="T85n2885_1391a21"/><g>辯</g>才，神通無礙，無量方便，猶如<g>虛</g>空。云何而
+<lb n="T85n2885_1391a22"/>言‘<g>所</g>可說者而說<supplied reason="lost">已’？竟作是語！”時</supplied>
+<lb n="4"/><supplied reason="lost">一切大衆發聲大哭，哀動天地，目中泣血。“我等徒衆 豈非子？例五軆投地猶如死屍！”尒時世尊愍諸大衆，告除</supplied><g>疑</g>言：“<g>善</g><g>哉</g>！汝是大
+<lb n="T85n2885_1391a26"/>士，<g>扵</g>無量阿<g>僧</g>祇<g>劫</g>，供養無量恒河沙諸佛，
+<lb n="T85n2885_1391a27"/>具足<g>解</g><g>脫</g>知見，慈愍一切<g>衆</g>生，乃<g>能</g>如是<g>發</g>
+<lb n="T85n2885_1391a28"/>問。汝<g>等</g>諦<g>聽</g>！諦<g>聽</g>！及諸大<g>衆</g>，善思<g>念</g>之。吾當 
+<lb n="T85n2885_1391a29"/>為汝<supplied reason="lost">分</supplied>
+<lb n="5"/><g>別</g><g>解</g><g>說</g>。”“<g>唯</g><g>然</g>！世<supplied reason="lost">尊！</supplied><g>願</g>樂欲<supplied reason="lost">聞。”“善男</supplied> 子！
+<lb n="T85n2885_1391b01"/>一切<supplied reason="lost">衆</supplied> 生，法輪<g>扵</g>相，<g>或</g><supplied reason="lost">離疑</supplied> 去<g>縛</g>，<g>皆</g>由悟宗。宗
+<lb n="T85n2885_1391b02"/>相俱<supplied reason="lost">喪，名為空宗。般若，空、有並存，名為二乘</supplied>
+<lb n="T85n2885_1391b03"/>人也。執相乖宗，是名<g>聲</g>聞。凡夫終身三<g>界</g>，
+<lb n="T85n2885_1391b04"/>無有出期，<g>備</g>受<g>衆</g>苦，未得<g>解</g><g>脫</g>。殖由三<g>䓯</g>箭
+<lb n="T85n2885_1391b05"/>之<g>所</g>射，四<g>蛇</g>之<g>所</g><g>嚙</g>，五<g>苟</g>之<g>所</g><g>盗</g>，六賊之<g>所</g>
+<lb n="T85n2885_1391b06"/>怖，七煞之<g>所</g>沒，八邪之<supplied reason="lost">所牽。万惡</supplied>石刻本此處約三字未刻，但《大正藏》本作“所牽万惡”四字，石上原刻字不可得知。為了上下文連貫，錄文仍據《大正藏》本補出四字。
+<lb n="6"/>之<g>所</g><g>簇</g>。
+<lb n="T85n2885_1391b07"/><supplied reason="lost">輪</supplied><g>迴</g>生死，<g>往</g><g>来</g>六<supplied reason="lost">趣</supplied>。波迸五道，墜落三塗
+<lb n="T85n2885_1391b08"/>八<supplied reason="lost">難</supplied>，無有樂時，名無間大地獄。煩<g>惱</g><supplied reason="lost">覆障，衆惡競生，遂成怨結。慧日奄暉，慈</supplied>光漸<g>沒</g>，迷
+<lb n="T85n2885_1391b10"/><g>扵</g><g>正</g>路，<g>甚</g>可哀<g>矣</g>！”<g>尒</g>時<g>除</g><g>疑</g>大士問<g>佛</g>言：“世
+<lb n="T85n2885_1391b11"/>尊！云何名為三毒箭？<g>形</g><g>狀</g>大小，為可見不？唯
+<lb n="T85n2885_1391b12"/><g>願</g><g>說</g>之。”<g>尒</g>時<g>佛</g>告<supplied reason="lost">除</supplied><g>疑</g>言：“<supplied reason="lost">三</supplied>毒箭者，非有相，
+<lb n="T85n2885_1391b13"/>非無相。”除疑復
+<lb n="7"/>白<g>佛</g>言：“世<g>尊</g>！云何<g>說</g>言非有
+<lb n="T85n2885_1391b14"/>相，非無相？<g>若</g>有相，不應是<supplied reason="lost">患</supplied>。 非是患者，云
+<lb n="T85n2885_1391b15"/>何如<g>能</g>名之為<supplied reason="lost">箭？若非無相，則應可見。以可見故，亦</supplied> 可<g>避</g>。云何如<g>能</g><g>傷</g><g>害</g><g>衆</g>生？<g>唯</g><g>願</g>世
+<lb n="T85n2885_1391b17"/><g>尊</g><g>說</g>其<g>囙</g><g>緣</g>，普使聞知。”
+<lb n="T85n2885_1391b18"/><g>尒</g>時<g>佛</g>告除<g>疑</g>大士：“汝<g>今</g>大慈無量，愍<g>念</g>罪
+<lb n="T85n2885_1391b19"/><g>苦</g>，欲令一切<g>衆</g>生得<g>解</g><g>脫</g><supplied reason="lost">知見</supplied>無<g>礙</g>智慧，乃
+<lb n="T85n2885_1391b20"/><g>能</g><g>扵</g>此大<g>衆</g>中顯 
+<lb n="8"/><g>發</g>如<g>来</g>智<g>慧</g>秘<g>蔵</g>，自得
+<lb n="T85n2885_1391b21"/>利<g>益</g>，<supplied reason="lost">復</supplied>利<g>衆</g>生。汝<g>等</g>大<g>衆</g><g>默</g><g>念</g><supplied reason="lost">諦聽</supplied>，吾當為
+<lb n="T85n2885_1391b22"/>汝宣<g>說</g>法要。善男子！<supplied reason="lost">三毒箭者，非有非無。五陰有故，名為非無。</supplied> 五<g>陰</g>空故，是名非有。癡、
+<lb n="T85n2885_1391b24"/><g>愛</g>、欲是也。世<g>閒</g>之物，既不可得，妄生取心，名
+<lb n="T85n2885_1391b25"/>之為癡。<g>本</g>是己物，<g>捨</g>離以去，妄生<g>追</g><g>念</g>，名之
+<lb n="T85n2885_1391b26"/>為<g>愛</g>。貪<g>著</g>女色，名之為欲。<supplied reason="lost">以</supplied>此三心<g>乱</g><g>起</g>，即
+<lb n="T85n2885_1391b27"/>名凡夫，地獄人也。癡心
+<lb n="9"/>是<g>麴</g>，<g>愛</g>心是米，米<g>麴</g>
+<lb n="T85n2885_1391b28"/>相和，<supplied reason="lost">遂</supplied><g>成</g>欲酒。飲<g>酒</g><supplied reason="lost">醉</supplied> 故，不識公母<supplied reason="lost">兄</supplied> 弟，共煞<g>害</g>，名之為肉。以無慈<supplied reason="lost">故，斷三寳種性。彼、我、取、捨、分別，名為五辛。</supplied>以其<g>臭</g>故，<g>汙</g>“<g>汙</g>”，通“污”。《大正藏》本作“污”字。<g>衆</g>生
+<lb n="T85n2885_1391c02"/>身田；<g>鄣</g>我慧水，久不得出。故言‘不共一<g>國</g>同
+<lb n="T85n2885_1391c03"/>住，不共一河飲水。汝之<g>所</g>作，不與我同’，即是
+<lb n="T85n2885_1391c04"/>彼心。自謂‘己作微妙<g>勝</g>他’，即是我心。法性非
+<lb n="T85n2885_1391c05"/>聞，妄生<g>聽</g>受，即是取心。法無動
+<lb n="10"/><g>搖</g>，妄生<g>轉</g>，
+<lb n="T85n2885_1391c06"/>即是<g>捨</g>心。法性空<g>寂</g>無<g>軆</g>，妄生異相，即是<g>分</g>
+<lb n="T85n2885_1391c07"/>別。以是之故，名為迷子。不得出世，<supplied reason="lost">名世間有為衆生。”說是語時，一切大衆</supplied><g>嘿</g>“<g>嘿</g>”，通“默”。《大正藏》本作“默”字。然信<g>受</g>。“<g>善</g><g>男</g>
+<lb n="T85n2885_1391c09"/>子！<g>癡</g>心是種，<g>愛</g>心是<g>圡</g>。種<g>来</g>入<g>圡</g>，降注欲
+<lb n="T85n2885_1391c10"/>雨，無明根<g>本</g>，<g>扵</g><g>茲</g>生矣。<g>脩</g>道不去<g>癡</g><g>愛</g>，<g>喻</g>如
+<lb n="T85n2885_1391c11"/>伐樹不去根，名為株兀。<g>枝</g><g>條</g><g>囙</g>株兀而生，
+<lb n="T85n2885_1391c12"/>長成大樹。世<g>閒</g>愚<g>癡</g>之人，亦復如是。一
+<lb n="11"/><g>切</g>
+<lb n="T85n2885_1391c13"/>煩<g>惱</g><g>囙</g><supplied reason="lost">癡</supplied><g>愛</g>如<g>起</g>，遂<g>成</g>我<g>慢</g><g>疑</g><g>或</g>。<g>黑</g><g>闇</g><g>託</g>斯<g>殆</g><g>矣</g>，遂<g>成</g>三<g>鄣</g>無<g>眀</g><g>窟</g>“<g>窟</g>”，通“堀”。《大正藏》本作“堀”字。宅，<g>此</g>是也。”
+<lb n="T85n2885_1391c15"/><g>尒</g>時<supplied reason="lost">除疑大士承佛威神，從坐而起，整理衣服，</supplied>告諸大<g>衆</g>：“我<g>從</g><g>往</g><g>昔</g>無量阿<g>僧</g><g>祇</g><g>劫</g>，<g>扵</g>
+<lb n="T85n2885_1391c17"/><g>定</g>光<g>佛</g><g>所</g>得聞<g>此</g>句，奉持<g>脩</g>行，未<g>曾</g>疲<g>懈</g>。<g>今</g>
+<lb n="T85n2885_1391c18"/>復得聞如上章句，心意快然，得未<g>曾</g>有。方乃
+<lb n="T85n2885_1391c19"/>始大聖如<g>来</g><g>惠</g>光三有，廣<g>起</g>法門以納諸
+<lb n="T85n2885_1391c20"/>子。乃使<g>耶</g>“<g>耶</g>”，通“邪”。《大正藏》本作“邪”字。魔 
+<lb n="12"/><g>歸</g>真，六<g>師</g>漸<g>沒</g>。方便造十二法
+<lb n="T85n2885_1391c21"/><g>船</g>，以<supplied reason="lost">濟</supplied> 危厄。令得<g>發</g>無上菩提之心，以<g>昇</g>八
+<lb n="T85n2885_1391c22"/><g>正</g><g>涅</g><g>槃</g>之<supplied reason="lost">路。但一切衆生愚癡迷惑、信邪背正，覩文取</supplied>真<g>與</g>性<g>義</g>乖<g>隔</g>，<g>徒</g>勞<supplied reason="lost">無用。</supplied> 如車
+<lb n="T85n2885_1391c24"/>隻輪，豈可<g>乘</g>之<g>哉</g>！<g>正</g>可<g>聲</g>同嚮，合未<g>會</g>真諦。
+<lb n="T85n2885_1391c25"/>如斯之徒，<g>甚</g>可哀<g>矣</g>！痛<g>哉</g>！<g>苦</g><g>哉</g>！<g>後</g>悔何及！”<g>佛</g>
+<lb n="T85n2885_1391c26"/>言：“<g>善</g><g>哉</g>！如汝<g>所</g><g>說</g>，真實不<g>虛</g>。”<g>尒</g>時除<g>疑</g>大士
+<lb n="T85n2885_1391c27"/><g>蒙</g><g>佛</g>印可，即<g>扵</g>
+<lb n="13"/><g>衆</g>中以<g>偈</g><g>讚</g>問：“
+<lb n="T85n2885_1391c28"/>我<supplied reason="lost">觀</supplied>如<g>来</g>真妙身，<g>清</g><g>淨</g>無垢如蓮華。
+<lb n="T85n2885_1391c29"/>智<g>慧</g>方便<g>虛</g>空<g>等</g>，<g>解</g><supplied reason="lost">脫無礙能開遮。 神通自在無邊際，等視一</supplied><g>切</g>無<g>徧</g>耶。
+<lb n="T85n2885_1392a02"/>我<supplied reason="lost">今稽首</supplied> 大<g>惠</g><g>眀</g>，<g>願</g>入無相義空<g>寂</g>。
+<lb n="T85n2885_1392a03"/><g>唯</g><g>願</g>為我方便<g>說</g>，令<g>除</g><g>疑</g><g>或</g>得惺悟。
+<lb n="T85n2885_1392a04"/>一實難知真法性，必為現<g>形</g>使知<g>處</g>。 
+<lb n="T85n2885_1392a05"/>哀愍我<g>等</g>諸迷子，普為大<g>衆</g>廣分別。
+<lb n="14"/>
+<lb n="T85n2885_1392a06"/><g>敷</g>演<g>甚</g>深真實<g>義</g>，<g>震</g>大法雷為我<g>說</g>。”
+<lb n="T85n2885_1392a07"/><g>尒</g>時世<supplied reason="lost">尊</supplied>即為大<g>衆</g>欲重宣<g>此</g><g>義</g>，而<supplied reason="lost">說偈言：“三界說衆生， 恒為五陰縛。展轉三</supplied>有中，
+<lb n="T85n2885_1392a09"/><g>不</g>得<supplied reason="lost">解脫樂。 億</supplied><g>劫</g><g>受</g><g>辛</g><g>苦</g>， 由有五陰身。
+<lb n="T85n2885_1392a10"/>不覩真如性，是名生死人。 常為三毒射，
+<lb n="T85n2885_1392a11"/>心熱如火<supplied reason="lost">然。</supplied><g>處</g><g>處</g><g>皆</g>不<g>安</g>，煩<g>惱</g>自相<g>經</g>。
+<lb n="T85n2885_1392a12"/><g>往</g><g>返</g>五道中，<g>憂</g>愁<g>寧</g>可陳。
+<lb n="15"/>三<g>塗</g>為<g>舍</g>宅，
+<lb n="T85n2885_1392a13"/>枷<g>鎖</g><g>禁</g>其身。由<g>此</g>三毒箭，<g>害</g>我智<g>慧</g>身。
+<lb n="T85n2885_1392a14"/>出入<g>不</g>自在，云何<g>能</g><supplied reason="lost">見真。癡心以為麴， 愛心是其米。癡愛</supplied>欲相 和，<g>貪</g>□□□□石刻本此句以“貪”字為始，其後四字未刻，但《大正藏》本作“飲者醉不解”五字。因為上下文不連貫，錄文此處以空格表示。。Judged from the space, there should be four morecharacters after 貪. But it seems that they were not carved at all.On the other hand, 貪 differs from the Taishoversion.
+<lb n="T85n2885_1392a16"/>曠<g>劫</g><g>不</g>惺悟，由<g>此</g>三毒酒。迷闇失<g>正</g>道，<g>沉</g>
+<lb n="T85n2885_1392a17"/>“<g>沉</g>”，通“沈”。《大正藏》本作“沈”字。<g>沒</g>著三有。恒自心<g>昏</g><g>乱</g>，濁酒未得<g>嘔</g>。
+<lb n="T85n2885_1392a18"/>不<g>值</g><g>善</g>知<g>識</g>，昌狂闇中<g>走</g>。見<g>佛</g>不<g>識</g>真，
+<lb n="T85n2885_1392a19"/>坐生我<g>慢</g>垢。
+<lb n="16"/><g>分</g>別心<g>不</g><g>淨</g>，由飲<g>无</g><g>眀</g>酒。
+<lb n="T85n2885_1392a20"/>癡心是<supplied reason="lost">闇</supplied>種，<g>愛</g>心為<g>或</g><g>圡</g>。闇<g>或</g>相<g>對</g>治，
+<lb n="T85n2885_1392a21"/>煩<g>惱</g>由<supplied reason="lost">此聚。無明根本生，皆由貪欲雨。 剎那</supplied>作<g>枝</g>葉，<supplied reason="lost">滅須智慧斧。</supplied><g>伐</g>樹<g>不</g>去根，
+<lb n="T85n2885_1392a23"/>樹性未盡<g>原</g>。<g>枝</g>條因根生，<g>華</g>“<g>華</g>”，通“花”。《大正藏》本作“花”字。<g>菓</g><g>轉</g>兹繁。
+<lb n="T85n2885_1392a24"/>諸見為子實，貢<g>髙</g>是<g>牆</g>垣。絞<g>假</g>相持<g>護</g>， 
+<lb n="T85n2885_1392a25"/>真身被愚吞。三毒為根<g>本</g>，  煩<g>惱</g>亦<g>復</g><g>然</g>。 
+<lb n="17"/>
+<lb n="T85n2885_1392a26"/><g>除</g>却株<g>兀</g>盡，名之為良田。
+<lb n="T85n2885_1392a28"/><g>癡</g><g>麴</g><g>不</g>施用，<g>愛</g>米<g>捨</g>置地。欲<g>酒</g>既不<g>成</g>，
+<lb n="T85n2885_1392a29"/>必<g>獲</g>大<supplied reason="lost">明慧。心空相亦盡，智慧思修来。 二帝</supplied>空無相，身<g>處</g><supplied reason="lost">光明臺。</supplied>焱赫如火聚，
+<lb n="T85n2885_1392b02"/>光<g>照</g>獄門<g>開</g>。無<g>礙</g><g>不</g>思<g>議</g>， 應身<g>成</g>如<g>来</g>。
+<lb n="T85n2885_1392b03"/>我<g>本</g>行如是，<g>今</g>得<g>離</g>三<g>災</g>。<g>安</g>住不動地，
+<lb n="T85n2885_1392b04"/>驗<g>成</g>人天<g>最</g>。汝當<g>懃</g>行<g>此</g>，<g>最</g><g>後</g>必相<g>值</g>。
+<lb n="18"/>
+<lb n="T85n2885_1392b05"/><g>来</g>世<g>成</g><g>正</g>覺，如我亦無異。”
+<lb n="T85n2885_1392b06"/><g>尒</g>時<g>除</g>疑大士<g>復</g>白<g>佛</g>言：“世<g>尊</g>！云何<g>衆</g>生在
+<lb n="T85n2885_1392b07"/><g>扵</g>世<g>閒</g>，四毒<supplied reason="lost">蛇所嚙？其狀如何？為可識不？唯願世尊為我解</supplied><g>說</g>， 令無目之<g>徒</g><supplied reason="lost">得勉此難。”佛</supplied>
+<lb n="T85n2885_1392b09"/>言：“<g>善</g><g>男</g>子！疽、恚、<supplied reason="lost">嫉、妬</supplied>是也。”“世<g>尊</g>！疽、恚、嫉、<g>妬</g>，何
+<lb n="T85n2885_1392b10"/>心是也？而名之為<g>蛇</g>？”<g>佛</g>言：“不用他好，名之
+<lb n="T85n2885_1392b11"/>為疽。瞋不出口，名之為恚。<g>恐</g>人<g>勝</g>己，名之為
+<lb n="T85n2885_1392b12"/>嫉。見他<g>善</g>不用<g>鄣</g>其<g>美</g>， 
+<lb n="19"/>名之為<g>妬</g>。<g>此</g><g>四</g>毒
+<lb n="T85n2885_1392b13"/><g>蛇</g>在<g>惠</g>井中，<g>嚙</g><g>斷</g>人<g>善</g>根悶<g>絕</g>而死，<g>堕</g>落三<g>塗</g>
+<lb n="T85n2885_1392b14"/><g>受</g>其大<g>苦</g>。”<g>尒</g>時如<g>来</g><supplied reason="lost">說是語</supplied>已即入三昧，<g>從</g>
+<lb n="T85n2885_1392b15"/>三<supplied reason="lost">昧起放大光明，普照</supplied>三大千世<g>界</g>。一<supplied reason="lost">切大衆皆見</supplied>光<g>眀</g>，<g>異</g>口同<supplied reason="lost">音問</supplied><g>除</g><g>疑</g>大士言：“世
+<lb n="T85n2885_1392b17"/><g>尊</g>放光，<g>異</g><g>扵</g>常<g>眀</g>。<g>昔</g>日放光，先<g>照</g>東方。<g>今</g>日
+<lb n="T85n2885_1392b18"/>放光，四面一時，普<g>照</g>十方。以何<g>囙</g><g>緣</g>如有<g>此</g>
+<lb n="T85n2885_1392b19"/>瑞？<g>唯</g><g>願</g>仁者，為<g>我</g><g>解</g><g>說</g>。”<g>尒</g>時<g>除</g><g>疑</g>
+<lb n="20"/>大士告諸
+<lb n="T85n2885_1392b20"/>大<g>衆</g>：“我聞如<g>来</g><g>慧</g>光<g>長</g><g>夜</g>應同三有，口出法
+<lb n="T85n2885_1392b21"/><g>藥</g><g>救</g>療<g>衆</g>病。乃使痛<g>苦</g><g>永</g>息，毒<supplied reason="lost">蛇隱穴，</supplied>迷語
+<lb n="T85n2885_1392b22"/>真<g>途</g>，生死<g>殄</g><supplied reason="lost">拔。三塗變成涅槃之</supplied><g>宮</g>，愚闇改
+<lb n="T85n2885_1392b23"/>為大<supplied reason="lost">明種智。改疽</supplied>為慈，愍恚為悲，<supplied reason="lost">修</supplied>嫉為<g>喜</g>，
+<lb n="T85n2885_1392b24"/><g>變</g><g>妬</g>為捨，即<g>成</g><g>四</g><g>无</g>量心。<g>名</g>為智<g>惠</g>門，亦<g>名</g>
+<lb n="T85n2885_1392b25"/>智<g>惠</g>井。<g>將</g>知<g>此</g>光<g>正</g>是如<g>来</g>大慈智光<g>照</g>，<g>開</g><g>獄</g>門欲令失道<g>衆</g>生尋光得樂。<g>曾</g>聞如<g>来</g>
+<lb n="21"/><g>初</g>
+<lb n="T85n2885_1392b27"/><g>說</g>九<supplied reason="lost">部經</supplied>有為<g>功</g><g>徳</g>，<supplied reason="lost">喻</supplied>如<g>呼</g><g>師</g><supplied reason="lost">瞻地</supplied>置井，未
+<lb n="T85n2885_1392b28"/><g>知</g>水之甘<g>苦</g>。一切<supplied reason="lost">衆</supplied>生，亦<g>復</g>而是。<g>若</g>見<g>佛</g><supplied reason="lost">性，名</supplied>為甘水。不<g>會</g>空宗，<supplied reason="lost">名為苦水。用功等力</supplied>，勞
+<lb n="T85n2885_1392c01"/>如無用。<g>聲</g>聞<supplied reason="lost">之</supplied>人<supplied reason="lost">亦復如</supplied>是。<g>脩</g>道之人，<g>喻</g>如堀井，漸漸却<g>圡</g>，土盡水自然現。<g>衆</g>生亦<g>尒</g>。
+<lb n="T85n2885_1392c03"/><g>除</g>去五<g>陰</g>，煩<g>惱</g>得盡，<g>佛</g>性自然而出。雖得甘
+<lb n="T85n2885_1392c04"/>水如無方便井、無<g>專</g><g>顯</g>，必為沙<g>圡</g><g>所</g>奔，<g>不</g>久
+<lb n="T85n2885_1392c05"/>水<g>及</g><g>竭</g>
+<lb n="22"/>盡，<g>名</g>為枯井。外道眷<supplied reason="lost">屬</supplied>，亦<g>復</g>如是。然
+<lb n="T85n2885_1392c06"/>一<supplied reason="lost">切聲聞、</supplied>初心<g>菩</g><supplied reason="lost">薩，雖</supplied><g>得</g><g>陰</g>空而不廣<g>習</g><supplied reason="lost">衆</supplied>
+<lb n="T85n2885_1392c07"/><g>經</g>而無方便，為<g>煩</g><g>惱</g><g>所</g>逼，<g>名</g>為<supplied reason="lost">空見。魔之眷屬，亦復如是。菩薩摩訶薩心</supplied><g>定</g>力<supplied reason="lost">故，</supplied>無<g>礙</g>方
+<lb n="T85n2885_1392c09"/>便為作井<g>顯</g>，水即澄清，名<g>薩</g>婆<g>若</g>水。用無<g>窮</g>
+<lb n="T85n2885_1392c10"/>盡，名智慧水。<g>能</g>洗心垢，<g>万</g><g>或</g>斯盡，<g>衆</g><g>惡</g><g>所</g>不
+<lb n="T85n2885_1392c11"/><g>能</g><g>害</g>，煩<g>惱</g>生死不<g>能</g><g>染</g><g>汙</g>“<g>汙</g>”，通“污”。《大正藏》本作“污”字。。以是<g>囙</g><g>緣</g>，<g>名</g><g>薩</g>婆
+<lb n="T85n2885_1392c12"/><g>若</g>海，亦名智<g>惠</g>。 
+<lb n="23"/>海中不<g>容</g>死<supplied reason="lost">屍</supplied>，<g>此</g>之是也。”
+<lb n="T85n2885_1392c13"/><g>尒</g>時<g>佛</g>告<g>除</g><g>疑</g>大士：“汝<g>善</g><g>解</g>我意。汝<g>扵</g>我<g>滅</g><g>後</g>，在<g>扵</g>大<g>衆</g>中，<g>能</g>施人眼，廣<g>濟</g><g>群</g>盲；<g>救</g>療<supplied reason="lost">衆病，續人慧命。當扵来世扵閻浮提成等正覺，號</supplied><g>眀</g>法王如<g>来</g>、應供、正遍知、<g>眀</g>行<g>足</g>、<g>善</g>逝、
+<lb n="T85n2885_1392c17"/>世<g>閒</g><g>解</g>、無上士、調<g>御</g>丈夫、天<g>師</g>、<g>佛</g>、世<g>尊</g>。當<g>扵</g>
+<lb n="T85n2885_1392c18"/><g>尒</g>時汝出<g>扵</g>世，地<g>皆</g>清<g>淨</g>，無諸<g>穢</g><g>惡</g>。衣食自然，
+<lb n="T85n2885_1392c19"/>亦無<g>苦</g><g>惱</g>。地獄休息，餓<g>鬼</g>
+<lb n="24"/>飽<g>滿</g>。<g>溫</g>和調<g>適</g>，
+<lb n="T85n2885_1392c20"/><g>四</g><g>時</g><g>順</g><g>序</g>。<supplied reason="lost">畜</supplied><g>生</g><g>改</g><g>形</g>，亦無<g>男</g>女。<g>髙</g>下<g>齊</g>平，兀
+<lb n="T85n2885_1392c21"/>無沙<g>圡</g>。<g>金</g>、<g>銀</g>、頗<supplied reason="lost">梨</supplied>、 <g>瑠</g><g>璃</g>、 <g>珊</g>瑚、珠<g>珎</g>妙<g>寳</g>以為
+<lb n="T85n2885_1392c22"/>家具，<g>純</g><supplied reason="lost">一無雜。遊行自在，猶如虛空，廣大無對。若見此經</supplied><g>受</g>持、讀誦、書<g>寫</g>、<g>流</g>通者，<g>皆</g>值汝
+<lb n="T85n2885_1392c24"/>出世得大<g>安</g>樂。是故汝當<g>受</g>持，<g>流</g>布世<g>界</g>，莫使
+<lb n="T85n2885_1392c25"/><g>断</g><g>絕</g>。何以故？一聞是乃至<g>成</g><g>佛</g>，不<g>堕</g>三<g>塗</g>。
+<lb n="T85n2885_1392c26"/>以是之故，<g>惡</g>道減少。<g>若</g>見聞如<g>說</g>修 
+<lb n="25"/><g>行</g>、精
+<lb n="T85n2885_1392c27"/>進、<g>忍</g><g>辱</g>、持戒<g>不</g><supplied reason="lost">懈續，</supplied><g>扵</g>汝<g>後</g>亦得作<g>佛</g>。汝當
+<lb n="T85n2885_1392c28"/>在在<g>處</g><g>處</g>廣宣<g>流</g>布。<g>此</g><g>經</g>威力不可思<g>議</g>，<g>所</g>
+<lb n="T85n2885_1392c29"/>至到<supplied reason="lost">處，惡病除愈。至心受持，所求之事，無不獲得。瘂語癖</supplied>行，<supplied reason="lost">盲</supplied>視<g>聾</g><g>聽</g>，<g>身</g>根具<g>足</g>，出入無
+<lb n="T85n2885_1393a02"/><g>礙</g>。<g>辯</g>才多<g>能</g>。七<g>珎</g>盈<g>滿</g>。光<g>眀</g>顯示。<g>超</g>世殊特。
+<lb n="T85n2885_1393a03"/>榮貴自然。樂無<g>憂</g><g>戚</g>。<g>此</g><g>經</g><g>最</g><g>勝</g><supplied reason="lost">無</supplied>上法味。求
+<lb n="T85n2885_1393a04"/><g>男</g>得<g>男</g>，求女得女。至心信<g>敬</g>，無不<g>從</g>意。若 
+<lb n="26"/><g>復</g>
+<lb n="T85n2885_1393a05"/>有人<g>輕</g><g>呰</g><g>不</g>信，<g>或</g><g>不</g><g>恭</g><g>敬</g>，以<g>不</g><g>淨</g>手<g>捉</g><g>弄</g>是
+<lb n="T85n2885_1393a06"/><g>經</g>，誹謗諍論，以無<g>義</g>語<g>調</g><g>戲</g><g>譬</g><g>喻</g>。如是之
+<lb n="T85n2885_1393a07"/>人，現世<supplied reason="lost">得盲病身根不具，或復□瘂耳聾鼻塞。</supplied>石刻本此處約十五字未刻，《大正藏》本於此處作“得得盲病身根不具，或復□瘂耳聾鼻塞”十六字。本錄文刪去一處“得”字。<g>父</g><supplied reason="lost">子分離波迸他</supplied><g>圡</g>，<g>役</g>力自活，為人<g>所</g>
+<lb n="T85n2885_1393a09"/>使，飢貧頓弊，<g>處</g><g>處</g><g>恐</g>懼。<g>受</g>苦命終，當<g>堕</g><g>黑</g>闇
+<lb n="T85n2885_1393a10"/>地獄八百<g>万</g><g>歲</g>，然<g>後</g>得出常生下<g>賤</g>，五百世
+<lb n="T85n2885_1393a11"/>中<g>不</g>聞三<g>寳</g><g>名</g>字。<g>此</g>人命終已<g>後</g>當<g>受</g>魚身，
+<lb n="T85n2885_1393a12"/><g>經</g>
+<lb n="27"/><supplied reason="lost">歷</supplied>十大<g>劫</g>。是<g>故</g>汝<g>等</g><g>善</g>作方便<g>引</g><g>喻</g>，莫令
+<lb n="T85n2885_1393a13"/>誹謗。現<g>受</g>大<g>苦</g>，<g>死</g>入<g>惡</g><g>趣</g>，汝失慈悲，<g>不</g>
+<lb n="T85n2885_1393a15"/>名大士。”<g>尒</g>時除<supplied reason="lost">疑大士為諸大衆及自己身，欲重決疑，以偈問</supplied><g>佛</g>：“
+<lb n="T85n2885_1393a17"/>我<supplied reason="lost">觀如</supplied><g>来</g>身，清<g>淨</g>如<g>虛</g>空。辯才智無<g>礙</g>，
+<lb n="T85n2885_1393a18"/>見者無不敬。方便智無量，<g>能</g><g>惠</g><g>衆</g>生命。
+<lb n="T85n2885_1393a19"/>我<g>衆</g><g>皆</g>疑<g>或</g>，<g>願</g>為<g>說</g>究竟。四毒已得聞，
+<lb n="T85n2885_1393a20"/>云何離<g>此</g>病。為我廣分別，
+<lb n="28"/><g>昏</g>迷乃可惺。
+<lb n="T85n2885_1393a21"/><g>四</g><g>蛇</g><g>正</g>是心，云何可得<g>除</g>。<g>若</g><g>不</g><g>除</g><g>此</g>心，
+<lb n="T85n2885_1393a22"/>世<g>尊</g>云道病。<g>本</g>心更無二，云何更<supplied reason="lost">作心。 前心次後心，心心云何除。一心復</supplied>二心，
+<lb n="T85n2885_1393a24"/>三心<supplied reason="lost">忽然至。</supplied>如是心境<g>界</g>，廣大如<g>虛</g>空。
+<lb n="T85n2885_1393a25"/>世<g>尊</g>遣我<g>除</g>，<g>不</g>知云何<g>除</g>。哀愍大<g>衆</g><g>等</g>，
+<lb n="T85n2885_1393a26"/>必當為我<g>說</g>。”
+<lb n="T85n2885_1393a27"/><g>尒</g>時佛告<g>除</g>疑大士言：“<g>善</g><g>男</g>子！汝是大士，愍
+<lb n="T85n2885_1393a28"/><g>念</g><g>後</g>代<g>衆</g>生，作
+<lb n="29"/>如是問。汝當諦<g>聽</g>，及諸大<g>衆</g>
+<lb n="T85n2885_1393a29"/>善思<g>念</g>之，吾當為汝分別<g>解</g><g>說</g>。善<g>男</g>子！<g>當</g>行
+<lb n="T85n2885_1393b01"/>十法，<g>遊</g><g>扵</g>三<g>界</g>，則<supplied reason="lost">無四毒。”問曰：“何者為十？”佛言： “一者、扵譽扵毀，</supplied>心無<supplied reason="lost">增減。 二者</supplied>、上中下<g>衆</g>
+<lb n="T85n2885_1393b03"/>生，意常平<g>等</g>。三者、<g>扵</g>諸愚智<g>，起</g>以大悲。四者、
+<lb n="T85n2885_1393b04"/><g>輕</g>毀供養，心無有二。五者、見善聞<g>惡</g>，心無分
+<lb n="T85n2885_1393b05"/>別。六者、見他屈失，莫見其過。七者、見種種<g>乘</g>，
+<lb n="T85n2885_1393b06"/><g>皆</g>是一
+<lb n="30"/><g>乘</g>。八者、聞三<g>惡</g>道，亦莫<g>驚</g>怖。九者、<g>觀</g>
+<lb n="T85n2885_1393b07"/>一切<g>衆</g>生，作如<g>来</g>相。十者、<g>佛</g>出<g>衆</g>生中，作<g>希</g>
+<lb n="T85n2885_1393b08"/>有相。 是故<supplied reason="lost">言心泆難禁制，喻如猨猴遊戲，六根遍緣諸處。以</supplied>是之<supplied reason="lost">故，心乱</supplied><g>不</g><g>静</g>波浪，三<g>界</g><g>備</g>受生死。<g>制</g>心<g>不</g>放<g>逸</g>，<g>喻</g>如<g>猴</g>著<g>鏁</g>，繫心在一
+<lb n="T85n2885_1393b11"/><g>處</g>，<g>能</g><g>開</g>智慧門。善<g>男</g>子！<g>四</g>毒心如水，身者
+<lb n="T85n2885_1393b12"/><g>喻</g>如<g>牆</g>，水漸<g>浸</g>之，<g>牆</g>則崩倒。<g>衆</g>生亦<g>尒</g>。<g>四</g>
+<lb n="31"/>
+<lb n="T85n2885_1393b13"/><g>毒</g>在心，漸漸漬之，身則<g>敗</g><g>壞</g>。諸<g>佛</g><g>菩</g><g>薩</g><g>能</g><g>捨</g>
+<lb n="T85n2885_1393b14"/>離故，得常住<g>身</g>。善<g>男</g>子！<g>四</g><g>毒</g><g>喻</g>如火，<g>身</g>
+<lb n="T85n2885_1393b15"/>者<g>喻</g>如<supplied reason="lost">草，修行者喻如刈草。持五戒不缺者得人身，</supplied><g>刈</g>草<g>不</g><supplied reason="lost">闕</supplied>者<supplied reason="lost">必</supplied>獲多草。<g>衆</g>生亦<g>尒</g>。<g>脩</g>
+<lb n="T85n2885_1393b17"/>善<g>不</g><g>懈</g>必得人身。大火一<g>起</g>， 焚<g>燒</g>草聚，<g>須</g><g>臾</g>
+<lb n="T85n2885_1393b18"/>之<g>閒</g>盡失無餘。一<g>切</g>行者，亦<g>復</g>如是。四毒<g>惡</g>
+<lb n="T85n2885_1393b19"/>火一<g>發</g>之時，<g>燒</g>我智<g>慧</g>身命，<g>悉</g><g>皆</g>磨
+<lb n="32"/><g>滅</g>。諸
+<lb n="T85n2885_1393b20"/><g>佛</g><g>菩</g><g>薩</g><g>能</g><g>遠</g>離故，智<g>慧</g>法身常住<g>不</g><g>滅</g>。<g>善</g><g>男</g>
+<lb n="T85n2885_1393b21"/>子！汝<supplied reason="lost">向所問</supplied><g>正</g>得其<g>義</g>，我<g>今</g><g>所</g><g>答</g><g>不</g>失其<supplied reason="lost">時。利益無量衆生，開闡道教。濟諸群盲，令</supplied>出
+<lb n="T85n2885_1393b23"/>三有到<g>扵</g>彼<supplied reason="lost">岸。”</supplied><g>尒</g>時世<g>尊</g>欲宣<g>此</g><g>義</g>，而<g>說</g>
+<lb n="T85n2885_1393b24"/><g>偈</g>言：“
+<lb n="T85n2885_1393b25"/>我<g>觀</g>三<g>界</g>有，<g>冥</g><g>寂</g>盡無<g>形</g>。<g>起</g><g>滅</g>如水泡，
+<lb n="T85n2885_1393b26"/>水泡<g>本</g>不二。水<g>若</g>不動時，泡<g>軆</g><g>本</g>不現。
+<lb n="T85n2885_1393b27"/>泡現<g>還</g><g>復</g><g>滅</g>，與水
+<lb n="33"/><g>本</g>無<g>異</g>。<g>佛</g>性如<g>虛</g>空，日空如生有。<g>囙</g>水而生泡，泡<supplied reason="lost">軆是</supplied>空有。
+<lb n="T85n2885_1393b29"/>空有無二<g>形</g>，水泡<g>不</g><supplied reason="lost">一二。現泡則二形， 泡沒還歸一。有心則</supplied>有<g>身</g>，空有不二一。
+<lb n="T85n2885_1393c02"/>無心則<g>不</g>二，全心則<g>不</g>一。身有生有心，
+<lb n="T85n2885_1393c03"/><g>歷</g><g>劫</g><g>不</g>同一。有心<g>万</g>像應，像應則放<g>逸</g>。
+<lb n="T85n2885_1393c04"/><g>婬</g>欲<g>從</g><g>此</g>生，四毒<g>囙</g>斯有。<g>弥</g>輪相或中，
+<lb n="T85n2885_1393c05"/>闇中波浪走。以是
+<lb n="34"/><g>囙</g><g>緣</g><supplied reason="lost">故，</supplied><g>不</g><g>能</g><g>離</g>諸有。
+<lb n="T85n2885_1393c06"/>我<g>今</g>為汝<g>說</g>，<supplied reason="lost">會當除陰垢。陰垢既</supplied>得<g>除</g>，
+<lb n="T85n2885_1393c07"/>諸<g>垢</g><g>不</g><g>名</g>有。是名諸<supplied reason="lost">有垢。 有垢無相空，空者軆是有。</supplied>有空有<supplied reason="lost">無一，</supplied>
+<lb n="T85n2885_1393c09"/>故<supplied reason="lost">能</supplied>無一二。<g>虛</g>空無<g>礙</g>故，應<g>作</g>無量<g>形</g>。
+<lb n="T85n2885_1393c10"/>無心<g>名</g><g>菩</g><g>薩</g>，有心名<g>衆</g>生。無心亦是心，
+<lb n="T85n2885_1393c11"/>有心亦是心。有心<g>不</g>見心，無心是<g>泥</g>洹。”
+<lb n="T85n2885_1393c18"/><g>尒</g>時<g>除</g><g>疑</g>大士<g>復</g>白佛言：“世<g>尊</g>！向 
+<lb n="35"/><g>来</g><g>蒙</g><g>佛</g>為
+<lb n="T85n2885_1393c19"/>我演<g>說</g>，<g>四</g>毒已<g>訖</g>，心生<supplied reason="lost">歡欣，無量信敬，身意快</supplied><g>然</g>，得未<g>曾</g>有。<g>復</g>欲請問，舉<supplied reason="lost">身毛竪，身心戰懼，不敢發問。我所</supplied>問者，不<supplied reason="lost">自為</supplied>己，<supplied reason="lost">普為</supplied>一<g>切</g>
+<lb n="T85n2885_1393c22"/>大<supplied reason="lost">衆</supplied>并及<g>後</g>代無量無<g>邊</g><g>衆</g>生。我聞是已，<g>當</g>
+<lb n="T85n2885_1393c23"/>自<g>受</g>持，天上、人中、<g>僧</g>房<g>衆</g>中、白衣居<g>處</g>，<g>皆</g>令
+<lb n="T85n2885_1393c24"/>聞知。<g>唯</g><g>願</g><g>聽</g>許，乃<g>敢</g>問。”<g>佛</g>言：“<g>善</g><g>哉</g>！善<g>哉</g>！
+<lb n="T85n2885_1393c25"/>汝<g>今</g><g>所</g>言，<g>正</g>是大士。我
+<lb n="36"/><g>本</g><g>往</g><g>昔</g>，每恒<g>發</g>如是
+<lb n="T85n2885_1393c26"/><g>願</g>，<g>作</g>如是問，<g>脩</g><supplied reason="lost">如是行。扵無量劫中</supplied>學行，<g>難</g>
+<lb n="T85n2885_1393c27"/>行、<g>苦</g>行無<g>所</g><g>不</g>作，<supplied reason="lost">無所不為，如是不可思議，皆為</supplied>一<supplied reason="lost">切衆</supplied>生。<g>今</g><supplied reason="lost">得</supplied>成<supplied reason="lost">佛</supplied>。汝<g>今</g><g>所</g><supplied reason="lost">願，亦</supplied>石刻本此處約四字未刻，作“□成□汝今所□□”八字。而《大正藏》本作“得作佛。汝所願者，亦”八字，稍有出入。根據語意，錄文據《大正藏》本補出“得成佛。汝今所願，亦”。復如
+<lb n="T85n2885_1393c29"/>是。<g>今</g>恣汝問，<g>當</g>為<g>說</g>之。”
+<lb n="T85n2885_1394a01"/><g>尒</g>時<g>除</g>疑大士<g>蒙</g>佛許可，<g>從</g><g>坐</g>而<g>起</g>，<g>整</g>理衣
+<lb n="T85n2885_1394a02"/><g>服</g>，頂<g>礼</g><g>恭</g><g>敬</g>，<g>扵</g>大<g>衆</g>中<g>恭</g><g>敬</g>而立，如<g>師</g>子
+<lb n="T85n2885_1394a03"/>王，合 十<g>指</g>抓掌，一<g>切</g>大<g>衆</g>
+<lb n="37"/><g>皆</g><g>悉</g>如是立，而白
+<lb n="T85n2885_1394a04"/><g>佛</g>言：“云何<g>名</g>為五<supplied reason="lost">狗之所盜？為可見不？</supplied><g>唯</g>
+<lb n="T85n2885_1394a05"/><g>願</g><g>說</g>之，<g>願</g>樂欲聞。”<g>佛</g>言：“<supplied reason="lost">慳貪癡惡狗是。”問曰：“為</supplied>我分別<supplied reason="lost">解說，令一切衆生皆悉聞</supplied><g>知</g>。”佛
+<lb n="T85n2885_1394a07"/>言：“<g>不</g><g>能</g><g>捨</g><g>扵</g>諸有，名之為慳。<g>所</g>欲無<g>厭</g>，<g>名</g>
+<lb n="T85n2885_1394a08"/>之為<g>貪</g>。妄生規度，名之為癡。不<g>識</g>實性諍
+<lb n="T85n2885_1394a09"/>論<g>取</g><g>勝</g>，<g>名</g>之為<g>惡</g>。未得無生妄拒三<g>塗</g>，名之
+<lb n="T85n2885_1394a10"/>為催。慳 <g>苟</g>入 
+<lb n="38"/><g>舍</g>，則失<g>珎</g><g>寳</g>。<g>貪</g><g>苟</g>入<g>舍</g>，則<g>被</g><supplied reason="lost">繫縛。癡狗入舍，則堕生死。惡</supplied><g>苟</g>入<g>舍</g>，則墜地<g>獄</g>。催<g>苟</g>入<supplied reason="lost">舍，則永失人身。善男子！譬如一</supplied>人家
+<lb n="T85n2885_1394a13"/><g>貧</g><supplied reason="lost">頓乏無有方計，遙聞他</supplied>方有一七<g>寳</g>山，其<g>此</g>山下有七<g>寳</g>池。<g>若</g>人至彼，多獲七<g>寳</g>。<g>若</g>入
+<lb n="T85n2885_1394a15"/>池者，身則<g>安</g><g>隱</g>，則無老病死<g>苦</g>。<g>若</g>飲<g>此</g>水，則無飢<g>渴</g>，<g>身</g>則無<g>礙</g>，<supplied reason="lost">飛騰虛空，從意</supplied>
+<lb n="39"/>自在。人聞
+<lb n="T85n2885_1394a17"/>是<g>以</g>，<g>事</g>其食種，欲<g>詣</g>彼<supplied reason="lost">山。假貸作辨，得米五升</supplied><g>蒸</g>炒。中半<g>不</g>加<g>謹</g>慎，為<g>苟</g><supplied reason="lost">破瓮，食米蕩盡。一切衆生亦復如是。</supplied>持<g>戒</g>不加<supplied reason="lost">忍辱，惡、貪、慳、癡</supplied>入其心<g>舍</g>，破<g>器</g>食米蕩盡無<g>餘</g>，更無<g>所</g>食，名法
+<lb n="T85n2885_1394a21"/>餓<g>衆</g>生。故言<g>癡</g><g>苟</g><g>夜</g>入人<g>舍</g>， 遣<g>婢</g>把杖<g>驅</g>之
+<lb n="T85n2885_1394a22"/>令出，<g>此</g>之是。聞<g>善</g>即信，<g>名</g>之為<supplied reason="lost">米。受持不妄，名</supplied>
+<lb n="40"/>之為<g>瓮</g>。下下心，名之為<supplied reason="lost">婢。</supplied><g>忍</g><supplied reason="lost">惡不報，名之為杖。不受善惡</supplied>之言，<g>名</g>之為<g>驅</g>出。無
+<lb n="T85n2885_1394a25"/><g>眀</g>故，<supplied reason="lost">名之為夜。五戒，名之為米五升。若一切衆</supplied>生不 <supplied reason="lost">持</supplied>五<supplied reason="lost">戒者，則不</supplied><g>能</g>到<g>扵</g>彼<g>岸</g>也。一人者，
+<lb n="T85n2885_1394a27"/><g>喻</g>一<g>切</g><g>衆</g>生。<supplied reason="lost">貧</supplied>窮，<g>喻</g>少法之財<g>寳</g>。<g>遙</g>聞者，<g>喻</g>
+<lb n="T85n2885_1394a28"/>讀<g>經</g>不<g>解</g>其<g>義</g>。山者，<g>喻</g>如<g>来</g>身。七<g>寳</g>者，<g>喻</g><g>扵</g>
+<lb n="T85n2885_1394a29"/>諸法。池<supplied reason="lost">者，喻扵智慧。糧</supplied>
+<lb n="41"/><g>食</g>者，<g>喻</g><g>扵</g><g>万</g><g>善</g>諸行。
+<lb n="T85n2885_1394b01"/>慳<g>苟</g>死盡，<supplied reason="lost">得見佛性。貪狗得死</supplied><g>身</g>則常住。<g>癡</g><g>苟</g>得死，有無<supplied reason="lost">平等。惡狗得死，和合同一，永無諍論。[仁-二+崖]</supplied><g>苟</g><supplied reason="lost">得</supplied>死，<supplied reason="lost">則一</supplied>生<supplied reason="lost">補處。”尒</supplied>時<g>除</g><g>疑</g>大士
+<lb n="T85n2885_1394b04"/><g>蒙</g><g>佛</g><g>所</g><g>說</g>，心<g>疑</g><g>不</g><g>疑</g><g>不</g>決，以<g>偈</g>問佛：“
+<lb n="T85n2885_1394b05"/>如<g>来</g>向<g>所</g><g>說</g>，<g>事</g><g>事</g>無不實。如是諸境<g>界</g>，
+<lb n="T85n2885_1394b06"/>我實未<g>能</g>了。心不了達故，<supplied reason="lost">處處皆有疑。</supplied>
+<lb n="42"/>
+<lb n="T85n2885_1394b07"/>我今雖<g>復</g><supplied reason="lost">問，</supplied>大<g>衆</g>亦如之。我<g>若</g><supplied reason="lost">不發問， 衆中皆不</supplied><g>解</g>。<g>唯</g><g>願</g>天中天，為我廣<supplied reason="lost">分別。 五心若起時，為從何所出？五心前</supplied>以出，
+<lb n="T85n2885_1394b10"/>何<supplied reason="lost">心如能滅？若</supplied>當更作心，即有六心出。
+<lb n="T85n2885_1394b11"/>前心<g>後</g><g>復</g>一，云何可得絕？絕心<g>還</g>是心，
+<lb n="T85n2885_1394b12"/><g>除</g>六<g>復</g>生一。三世現前<g>後</g>，何日得見<g>佛</g>？ 
+<lb n="T85n2885_1394b13"/>我<g>若</g><g>本</g>應是，不<supplied reason="lost">須除此心。</supplied>
+<lb n="43"/><g>此</g>心<g>已</g>是<supplied reason="lost">防，</supplied><supplied reason="lost">云</supplied>何更作心？
+<lb n="T85n2885_1394b15"/>云何<supplied reason="lost">須修治</supplied>？□□□□道，有心即是病。
+<lb n="T85n2885_1394b16"/>我<g>今</g>不<supplied reason="lost">須修。修者遮修心， 云心是大病。 我若允</supplied>不<g>脩</g>， 不<supplied reason="lost">名出世人。欲</supplied>求出世故，
+<lb n="T85n2885_1394b18"/><g>捉</g>心即是病。如是難知見，我實未<g>能</g>知。
+<lb n="T85n2885_1394b19"/><g>本</g><g>若</g>無心時， 不應遣我<g>脩</g>。不<g>脩</g>是波浪，
+<lb n="T85n2885_1394b20"/>云<g>脩</g><g>復</g><g>作</g>病。我<g>今</g>如盲<g>聾</g>，<supplied reason="lost">處處知有礙。</supplied>
+<lb n="44"/>
+<lb n="T85n2885_1394b21"/><g>避</g>火入深<g>坑</g>，亦無利益<g>處</g>。如<g>猴</g><supplied reason="lost">愛悕膠</supplied>。<supplied reason="lost">唯願佛世</supplied><g>尊</g>，為我<g>解</g><g>繩</g>索。
+<lb n="T85n2885_1394b23"/>廣<g>說</g>令<supplied reason="lost">惺悟，獲得解脫樂。”</supplied>
+<lb n="T85n2885_1394b24"/><g>尒</g><supplied reason="lost">時世尊告除疑大士：“汝</supplied>非不<supplied reason="lost">解，慈愍一切</supplied>
+<lb n="T85n2885_1394b25"/><g>衆</g>生，故<g>能</g>如是問。汝<g>當</g>諦<g>聽</g>，我當為汝<g>說</g>
+<lb n="T85n2885_1394b26"/><g>正</g>法要。善<g>男</g>子！一<g>切</g><g>衆</g>生妄<g>起</g><g>顛</g>倒。為<g>顛</g>倒
+<lb n="T85n2885_1394b27"/>故，計五<g>陰</g>有。<supplied reason="lost">五</supplied><g>陰</g><g>故</g>，則有<g>身</g>心。<g>身</g><supplied reason="lost">心有故，則是繫縛。</supplied>
+<lb n="45"/><g>繫</g><g>縛</g>故，<g>處</g><g>處</g><g>皆</g>病。今為汝<g>等</g><supplied reason="lost">廣說諸法，以除有病。</supplied>善<g>男</g>子！<g>譬</g>如幻<g>師</g><g>扵</g>大<supplied reason="lost">衆</supplied>中<supplied reason="lost">幻作白馬，使人乘之。愚癡之人謂乘白馬。幻師弟子從後視之，知兩</supplied><g>足</g>著地，<g>今</g>無白馬。如
+<lb n="T85n2885_1394c03"/><g>来</g>世<g>尊</g>亦<g>復</g>如是。以慈悲故，<g>影</g>現有<g>形</g>。凡夫
+<lb n="T85n2885_1394c04"/>之人謂五<g>陰</g>是實。<g>菩</g><g>薩</g>大士亦如幻<g>師</g>弟子，
+<lb n="T85n2885_1394c05"/><g>從</g><g>衆</g>生<g>後</g>覩<supplied reason="lost">如示之，知本無五</supplied>
+<lb n="46"/><g>陰</g>。以是之故，
+<lb n="T85n2885_1394c06"/>有者<g>皆</g>病。<g>善</g><g>男</g>子！<supplied reason="lost">譬如鏡中，有人面像，嬰</supplied><g>咳</g>
+<lb n="T85n2885_1394c07"/>小<g>兒</g>，謂為是而，以手摸之。<g>本</g>無面<g>軆</g>。 <g>聲</g>聞之
+<lb n="T85n2885_1394c08"/>人，<supplied reason="lost">亦復如是，以狹劣故，謂五陰實。菩薩大士</supplied>
+<lb n="T85n2885_1394c09"/>以智手摸之，知空無五<g>陰</g>。<g>善</g><g>男</g>子！<g>譬</g>如燭中
+<lb n="T85n2885_1394c10"/>如見人<g>影</g>， 愚<g>癡</g>小<g>兒</g>謂是活人，<g>將</g><g>身</g><g>避</g>之，<g>随</g>
+<lb n="T85n2885_1394c11"/>身如如。以慈悲<supplied reason="lost">故</supplied>， <g>影</g>現下方。無目之人，<supplied reason="lost">示不</supplied>分<supplied reason="lost">明。見影</supplied>
+<lb n="47"/>故，謂是真<g>身</g>，妄計為我。真身無<supplied reason="lost">礙，身</supplied>
+<lb n="T85n2885_1394c14"/>去<supplied reason="lost">影沒故，唱言噵</supplied>死。真身常住，猶如<g>虛</g>空。以
+<lb n="T85n2885_1394c15"/><g>虛</g>空故，則無<g>滅</g><g>沒</g>。無<supplied reason="lost">滅沒故，則無去来。無去来故，則無常住。無常住</supplied>故，則無動既無動<g>乱</g>。無動<g>乱</g>
+<lb n="T85n2885_1394c17"/>故，則無<g>寂</g><g>静</g>。無<g>寂</g><g>静</g>故，則無記心。無記心故，
+<lb n="T85n2885_1394c18"/>則無<g>所</g><g>定</g>。無<g>所</g><g>定</g>故，無<g>數</g>不<supplied reason="lost">定</supplied>，無<g>數</g>不說，無
+<lb n="T85n2885_1394c19"/><g>所</g>不<supplied reason="lost">作，無所不為。如是不</supplied>
+<lb n="48"/>可思<g>議</g>，名無<g>礙</g>智。”
+<lb n="T85n2885_1394c20"/><g>尒</g>時世<g>尊</g>欲<supplied reason="lost">重宣</supplied><g>此</g><supplied reason="lost">義，而說偈言：“ 我</supplied>法妙難思，方便<g>随</g><g>宜</g><g>說</g>。<g>幽</g>玄<g>極</g>空<g>寂</g>，
+<lb n="T85n2885_1394c22"/><g>冥</g>莫<supplied reason="lost">是難知。去来随心遊，澄静軆真凝。二乘所</supplied>不覩，何<g>况</g>凡夫人。如母教子語，
+<lb n="T85n2885_1394c24"/>先學其子言。諸佛亦如是， <g>随</g>順<g>衆</g>生根。 其根有<g>髙</g>下，<g>随</g>順與談論。深<g>淺</g>逐性<g>受</g>， 有業<supplied reason="lost">著囙緣。本自無二</supplied>
+<lb n="49"/><supplied reason="lost">境，</supplied>為<g>度</g>有出<g>世</g>。
+<lb n="T85n2885_1394c27"/><g>世</g><g>閒</g><g>興</g>出世， <supplied reason="lost">二世本無別。</supplied>世<supplied reason="lost">間</supplied>在<supplied reason="lost">世間，</supplied>
+<lb n="T85n2885_1394c28"/>不<g>識</g><g>扵</g>世<g>閒</g>。<g>唯</g>有出世者，乃<g>能</g>別<g>世</g><g>閒</g>。
+<lb n="T85n2885_1394c29"/>雖<supplied reason="lost">出扵世間，亦不離世間。俱在扵世間，不行世</supplied><g>閒</g>道。 <g>所</g>以居世<g>閒</g>，欲<g>度</g>世<g>閒</g>人。
+<lb n="T85n2885_1395a02"/><g>若</g>不入世<g>閒</g>，無以出世<g>閒</g>。<g>若</g>行<g>世</g>聞心，
+<lb n="T85n2885_1395a03"/>亦無世<g>閒</g>心。故<g>能</g>入世<g>閒</g>，同行世<g>閒</g>行。
+<lb n="T85n2885_1395a04"/><g>能</g>出<g>扵</g>世<supplied reason="lost">間，故能入世間。不</supplied>
+<lb n="50"/><supplied reason="lost">能入世間，</supplied>
+<lb n="T85n2885_1395a05"/><g>不</g><g>名</g>出<g>世</g>人。世<g>閒</g><supplied reason="lost">行世間，</supplied><g>不</g><g>能</g>次世<g>閒</g>。
+<lb n="T85n2885_1395a06"/>常行在世<g>閒</g>，故<g>名</g>世<g>閒</g>人。世<g>閒</g>行世<g>閒</g>， 
+<lb n="T85n2885_1395a07"/><g>不</g>如是世<supplied reason="lost">間。貪著世間行，故不出世間。菩薩行世間，了</supplied>知世<g>閒</g>相。世間<g>虛</g>空相，
+<lb n="T85n2885_1395a09"/><g>虛</g>空<g>亦</g>無相。是故居世<g>閒</g>，不壞世<g>閒</g>法。
+<lb n="T85n2885_1395a10"/>雖入行世<g>閒</g>，如華不著水。世<g>閒</g>出世<g>閒</g>，
+<lb n="T85n2885_1395a11"/>無<g>異</g><g>扵</g>世<g>閒</g>。 同行凡<supplied reason="lost">夫</supplied>行， <supplied reason="lost">亦當似世間，</supplied>
+<lb n="51"/><supplied reason="lost">同異亦異同，無</supplied>同無不同。<g>異</g><supplied reason="lost">同相盡</supplied>法，
+<lb n="T85n2885_1395a13"/>同<g>異</g>凡夫同。<g>衆</g><g>聖</g>則<g>異</g>同，<g>能</g>同凡夫。
+<lb n="T85n2885_1395a14"/>凡<g>異</g>不<g>能</g>同，凡同不<supplied reason="lost">能異。同凡之所異，本自未曾異。異聖</supplied>之<supplied reason="lost">所</supplied>同，無<g>異</g>何<g>所</g>同。
+<lb n="T85n2885_1395a16"/>無<g>異</g>無<g>不</g><g>異</g>，無同無不同。無相空<g>寂</g><g>軆</g>，
+<lb n="T85n2885_1395a17"/>無同亦無<g>異</g>。<g>譬</g>如鏡中面，同中亦有<g>異</g>。
+<lb n="T85n2885_1395a18"/>離鏡無面像，是名<g>異</g><g>所</g><supplied reason="lost">同。雖鏡有面像，面</supplied>
+<lb n="52"/><supplied reason="lost">亦不入鏡。是同所</supplied><g>不</g>同，同<g>軆</g><supplied reason="lost">未曾</supplied><g>同</g>。 同<g>軆</g>未<g>曾</g>同。
+<lb n="T85n2885_1395a20"/><g>譬</g>如地中水，<g>軆</g>同<g>能</g>為<g>異</g>。<g>或</g><g>作</g><g>酒</g><g>粆</g><g>漿</g>，
+<lb n="T85n2885_1395a21"/>味<g>異</g><g>軆</g><supplied reason="lost">不二。或入緋紫黃，青異色殊別。種種諸形</supplied>相，<g>色</g><g>異</g>未<g>曾</g>同。<g>軆</g>一相殊別，
+<lb n="T85n2885_1395a23"/><g>衆</g><g>形</g>盡<g>歸</g>如。<g>冥</g>心相累滅，應行同凡夫。
+<lb n="T85n2885_1395a24"/>如是難知法，非心<g>識</g><g>能</g>知。非心非相中，
+<lb n="T85n2885_1395a25"/>非<g>凡</g><g>能</g><g>所</g><g>闚</g>。為<supplied reason="lost">凡說有心，令使少</supplied>
+<lb n="53"/><supplied reason="lost">分知。若見心相者，即</supplied>應不住心。<g>若</g>在心中住，
+<lb n="T85n2885_1395a27"/>住心非真心。真心無心<g>所</g>，云何<g>久</g><g>處</g>心。
+<lb n="T85n2885_1395a28"/><g>若</g><g>不</g><g>處</g>心者，云何<supplied reason="lost">道無心。無心是波浪，著心即是病。非住非</supplied><g>不</g>住，非同非不同。
+<lb n="T85n2885_1395b01"/>非無非<g>不</g>無，非有非<g>不</g>有。非<g>異</g>非非<g>異</g>，
+<lb n="T85n2885_1395b02"/>非心非非心。無無無有<g>異</g>，無住無同心。
+<lb n="T85n2885_1395b03"/>非見非非見，非<g>說</g>非非<g>說</g>。非色<supplied reason="lost">非非色，非知非非</supplied>
+<lb n="54"/><supplied reason="lost">知。非非非非非，非是非非是。</supplied>
+<lb n="T85n2885_1395b05"/>非不非非不，非<g>脩</g>非非<g>脩</g>。非見非<g>說</g><g>說</g>，
+<lb n="T85n2885_1395b06"/>非<g>色</g>非<g>知</g><g>知</g>。非非非是是，非不非<g>脩</g><g>脩</g>。<supplied reason="lost">我</supplied>今如<supplied reason="lost">是說，汝當如是解。無說無解者，有心亦無</supplied>病。”
+<lb n="T85n2885_1395b09"/><g>尒</g>時<g>除</g><g>疑</g>大士<g>復</g>問<g>佛</g>言：“世<g>尊</g>！云何名六賊
+<lb n="T85n2885_1395b10"/>之<g>所</g>怖？其名云何？為可<g>識</g><g>不</g>？”<g>佛</g>言：“善<g>男</g>子！
+<lb n="T85n2885_1395b11"/>六賊者，眼、耳、<g>鼻</g>、<g>舌</g>、身、意是也。”
+<lb n="T85n2885_1395b12"/><g>尒</g>時<g>坐</g>中有一比丘<supplied reason="lost">名曰迦難羅，</supplied>
+<lb n="55"/><supplied reason="lost">具足戒、定、智慧，所</supplied>作已辨，<supplied reason="lost">無</supplied>求無欲，<g>扵</g>大<g>衆</g>中生慈<g>愍</g>
+<lb n="T85n2885_1395b14"/>心，<g>從</g><g>坐</g>而<g>起</g>白<g>佛</g>言：“世<g>尊</g>！<g>我</g><g>所</g>有<g>疑</g><g>亦</g>不可
+<lb n="T85n2885_1395b15"/><g>說</g>，<supplied reason="lost">若</supplied>不<g>發</g>問<supplied reason="lost">必起五逆罪，所以者何？如来自說，我是</supplied>一<supplied reason="lost">切</supplied><g>衆</g>生之父，一<g>切</g><g>衆</g>生即是我子，<g>不</g>
+<lb n="T85n2885_1395b17"/><g>審</g>世<g>尊</g>實<g>尒</g>以不？”佛言：“真實<g>不</g><g>虛</g>。”迦難羅比
+<lb n="T85n2885_1395b18"/>丘言：“我聞是語，倍更<g>增</g><g>疑</g>。我<g>若</g><g>不</g>問，<g>衆</g><g>亦</g>如
+<lb n="T85n2885_1395b19"/>是，<supplied reason="lost">必致疑網。譬如一</supplied>
+<lb n="56"/><supplied reason="lost">人多饒子息，居家</supplied>臣<g>富</g>
+<lb n="T85n2885_1395b20"/>多，諸<g>珎</g><supplied reason="lost">寶、</supplied>奴<g>婢</g>、<g>牛</g>、羊、<g>象</g>、 <g>馬</g>、 <g>驢</g>、 <g>騾</g>、金<g>盤</g>、銅<g>案</g>、 <g>瑠</g>
+<lb n="T85n2885_1395b21"/>璃、頗梨、珠<g>寳</g>、 <g>瓔</g>珞、<g>穀</g>、 <g>麥</g>、 <g>黍</g>豆<g>豐</g>盈<g>具</g><supplied reason="lost">足</supplied>。其父
+<lb n="T85n2885_1395b22"/>如<supplied reason="lost">是，子亦名富。云何世尊為大</supplied><g>富</g>長者，一
+<lb n="T85n2885_1395b23"/><g>切</g><g>衆</g>生如名窮子？以是之故心中<g>致</g><g>疑</g>，<g>唯</g><g>願</g>
+<lb n="T85n2885_1395b24"/>世<g>尊</g>為我<g>解</g><g>說</g>。”佛<supplied reason="lost">言：“</supplied><g>善</g><g>男</g>子！汝<g>今</g><g>所</g>問自得
+<lb n="T85n2885_1395b25"/><g>決</g><g>疑</g>，復利<g>衆</g>生。汝今諦<g>聽</g>， 吾當<supplied reason="lost">為汝分別說</supplied>
+<lb n="57"/><supplied reason="lost">之。善男子！譬如</supplied>有人一子，<g>愛</g>之<g>甚</g>重，
+<lb n="T85n2885_1395b27"/>不問<g>晝</g><g>夜</g><g>及</g>以坐<g>卧</g>心恒<g>憂</g><g>念</g>，<g>恐</g>人<g>損</g><g>傷</g>。子
+<lb n="T85n2885_1395b28"/>亦<g>不</g><g>知</g><g>父</g>心<g>愛</g>惜。我亦如是。<supplied reason="lost">憐</supplied>愍<g>衆</g>生，晝<supplied reason="lost">夜防護，不令近惡衆生、愚癡</supplied><g>與</g>賊人為友，行
+<lb n="T85n2885_1395c01"/>住坐<g>卧</g><g>不</g>相<g>捨</g>離。我<g>愛</g>子故，<g>恐</g>賊貪財<g>損</g>子
+<lb n="T85n2885_1395c02"/>身命，<g>所</g>有<g>珎</g><g>寳</g>盡<g>著</g>地中。汝不見故，之無<g>所</g>
+<lb n="T85n2885_1395c03"/>用。無財故，<g>名</g>為窮子。”
+<lb n="T85n2885_1395c04"/><g>尒</g>時<g>四</g><supplied reason="lost">依菩薩聞說</supplied>
+<lb n="58"/><supplied reason="lost">是語，同聲白佛言：“</supplied>如<g>来</g>
+<lb n="T85n2885_1395c05"/>向<g>說</g>眼、耳、<g>鼻</g>、<g>舌</g>、<g>身</g>、意為賊。云何如<g>能</g><g>滅</g>人<g>身</g>
+<lb n="T85n2885_1395c06"/>命？<g>唯</g><g>願</g>為我分別<g>說</g>之。”<g>佛</g>言：“<g>善</g><g>哉</g>！汝當<supplied reason="lost">諦</supplied>
+<lb n="T85n2885_1395c07"/><g>聽</g>，吾當為<supplied reason="lost">汝分別解說。</supplied><g>善</g><supplied reason="lost">男子！</supplied><supplied reason="lost">眼識觀好色，</supplied><g>滛</g>泆由<g>此</g><g>興</g>。蕩姿六欲海，<g>致</g>生瞋<g>怨</g>怒。諍訟<g>乱</g>真境，不生禪<g>定</g><g>解</g>。
+<lb n="T85n2885_1395c09"/>破汝無為家，是<g>名</g>一賊。耳<g>識</g>信<g>受</g>聲，妄聞有<g>善</g><g>惡</g>。<supplied reason="lost">攀</supplied><g>緣</g><g>乱</g><supplied reason="lost">諸境，喪失禪</supplied>
+<lb n="59"/><supplied reason="lost">定慧。破汝無為家，是</supplied><g>名</g>為二<g>賊</g>。
+<lb n="T85n2885_1395c12"/><g>鼻</g><g>識</g><g>嗅</g>香氣，觸<g>乱</g>長十<g>惡</g>。諸根由<g>此</g>動，不得
+<lb n="T85n2885_1395c13"/>禪<g>定</g>味。外<g>搆</g><g>惡</g>知<g>友</g>，破汝無為家，<supplied reason="lost">是</supplied><g>名</g>三
+<lb n="T85n2885_1395c14"/>賊。<g>舌</g><supplied reason="lost">識貪五味，妄說</supplied>是非<g>事</g>。<supplied reason="lost">諭謟鬪乱人，</supplied>
+<lb n="T85n2885_1395c15"/><g>致</g>生怒<g>怨</g><g>惡</g>。<g>念</g>相覓便，<g>煞</g>“<g>煞</g>”，通“殺”。《大正藏》本作“殺”字。<g>害</g>日<g>夜</g><g>增</g>，喪失
+<lb n="T85n2885_1395c16"/><g>定</g>慧命。破汝無為家，是<g>名</g><g>四</g>賊。身<g>識</g><g>染</g>細
+<lb n="T85n2885_1395c17"/>滑，樂著女<g>色</g>。<g>恩</g><g>愛</g>由<g>此</g><g>起</g>，<g>恐</g>畏他人觸。相
+<lb n="T85n2885_1395c18"/>要<supplied reason="lost">如膠染，□說無</supplied>
+<lb n="60"/><supplied reason="lost">真義。晝夜相憶念，</supplied>則妄禪
+<lb n="T85n2885_1395c19"/><g>定</g><g>慧</g>。破汝無為家，是名五賊。意<g>識</g>多攀<g>緣</g>，
+<lb n="T85n2885_1395c20"/>不住如<g>陽</g>炎。<g>姦</g><g>滑</g>相<g>規</g><g>度</g>，<g>曾</g>無一<g>念</g><g>善</g>。<g>憂</g><g>喜</g>
+<lb n="T85n2885_1395c21"/>無常<g>定</g>，<supplied reason="lost">往返逕</supplied><g>万</g><supplied reason="lost">處。</supplied><g>戒</g>、 <g>定</g>、<supplied reason="lost">智慧失，皆由</supplied>意<g>識</g>。
+<lb n="T85n2885_1395c22"/>破汝無為家，是名六賊。<g>亦</g><g>名</g>六<g>師</g>。亦<g>名</g>六
+<lb n="T85n2885_1395c23"/>國。”<g>尒</g>時迦難羅比丘聞<g>說</g>是已，心生踊<g>躍</g>，
+<lb n="T85n2885_1395c24"/><g>歡</g>欣而立如白<g>佛</g>言：“世<g>尊</g>！<g>我</g>今<g>衆</g><g>等</g>大遭
+<lb n="T85n2885_1395c25"/>遇向者<supplied reason="lost">唯問六賊心，</supplied>
+<lb n="61"/><supplied reason="lost">尚驚疑已蒙說訖。</supplied><g>今</g><g>復</g>
+<lb n="T85n2885_1395c26"/>世<supplied reason="lost">尊為我廣說</supplied>六<g>師</g>并及六<g>国</g>，<g>身</g>意<g>快</g><g>然</g>，得
+<lb n="T85n2885_1395c27"/>未<g>曾</g>有。<g>唯</g><g>願</g>世<g>尊</g><g>說</g>其法要。”迦<g>難</g>羅比丘<g>恐</g>
+<lb n="T85n2885_1395c28"/><g>佛</g><g>不</g><supplied reason="lost">說，以偈請問：“</supplied><g>世</g><supplied reason="lost">尊</supplied>大<supplied reason="lost">智炬，能照闇</supplied><g>冥</g><g>處</g>。我<g>本</g><g>所</g><g>不</g>見，
+<lb n="T85n2885_1396a01"/><g>令</g><g>說</g>使<g>開</g>悟。曠<g>劫</g>無無<g>来</g>，謂賊是為善。
+<lb n="T85n2885_1396a02"/><g>今</g>蒙世<g>尊</g><g>說</g>，如樹菓繁折。鐵<g>愛</g>垢消<g>形</g>，
+<lb n="T85n2885_1396a03"/>臣<supplied reason="lost">姦</supplied>國<g>將</g><g>滅</g>。 我愛賊如是，<supplied reason="lost">願與賊永</supplied>
+<lb n="62"/><supplied reason="lost">絕。 蒙佛說已訖，</supplied><g>歡</g><g>喜</g>心無量。<g>復</g>聞<g>名</g>六<g>師</g>，
+<lb n="T85n2885_1396a05"/><g>不</g><g>解</g>心悵怏。亦<g>名</g>為六<g>國</g>，心中倍<g>增</g><g>疑</g>。
+<lb n="T85n2885_1396a06"/>我<g>今</g>請世<g>尊</g>，必為我<g>說</g>之。”
+<lb n="T85n2885_1396a07"/><g>尒</g>時<supplied reason="lost">佛答迦難羅</supplied>比丘<supplied reason="lost">言：“善男</supplied>子！<supplied reason="lost">汝</supplied><g>今</g>問者，
+<lb n="T85n2885_1396a08"/>愍諸<g>衆</g>生<g>沉</g>“<g>沉</g>”，通“沈”。《大正藏》本作“沈”字。輪相，或迷<g>扵</g>五<g>陰</g>不得<g>解</g><g>脫</g>，作
+<lb n="T85n2885_1396a09"/>如是問。汝<g>今</g>諦<g>聽</g>，及諸大<g>衆</g>善 <g>惡</g><g>念</g>之，吾<g>今</g>
+<lb n="T85n2885_1396a10"/>為<supplied reason="lost">汝</supplied><g>開</g>廣分別。<g>善</g><g>男</g>子！何以故名之為<g>師</g>？施
+<lb n="T85n2885_1396a11"/>為 
+<lb n="63"/><supplied reason="lost">舉動則諸</supplied>方<g>随</g>之，迭<g>牙</g>相道<g>皆</g>成謨<g>軌</g>，以
+<lb n="T85n2885_1396a12"/>是之故，<g>名</g>之為<g>師</g>。”<g>佛</g>自<g>說</g><g>言</g>：“我<g>本</g><g>成</g>道，六<g>師</g>
+<lb n="T85n2885_1396a13"/><g>投</g>海。耳如禪<g>定</g>，不<g>聽</g>絲竹。目如<g>望</g><supplied reason="lost">舒，不盻美□。鼻</supplied>石刻本此處約六字未刻，前五字涉及眼睛，據《大正藏》本補出。第六字根據上下文補出“鼻”字。不<supplied reason="lost">□□□ 。舌不說</supplied>石刻本此處約六字未刻，根據上下文，此處涉及鼻與舌。《大正藏》本涉及鼻的部分作“□□嗅香”，語句與石刻本不符，因此未據《大正藏》本補出。後三字涉及舌，據《大正藏》本補出“舌不說”三字。是非，身不<g>貪</g>細<g>滑</g>，意<g>不</g>攀<g>緣</g><g>念</g><g>惡</g>。以是<g>囙</g><g>緣</g>名<g>投</g>海而死。何故<g>名</g>
+<lb n="T85n2885_1396a16"/>為六國？<g>若</g><g>處</g>境<g>界</g>各自<g>秉</g>執<g>不</g>相臣<g>属</g>，施為法
+<lb n="T85n2885_1396a17"/>用各有<g>所</g><g>據</g>，以是<g>囙</g><g>緣</g>名之為國。 
+<lb n="64"/><g>眀</g>法王
+<lb n="T85n2885_1396a18"/>出<g>世</g>之時，<g>降</g><g>此</g>六<g>國</g><g>乃</g>登<g>正</g><g>覺</g>。六<g>国</g>知<g>識</g>同
+<lb n="T85n2885_1396a19"/><g>歸</g>一<g>處</g>，故言六<g>國</g>善知<g>識</g>合同一家，<g>此</g>之是
+<lb n="T85n2885_1396a20"/>也。故言<g>惡</g>心難<g>禁</g><g>制</g>，如馬馳<supplied reason="lost">惡道，沒在煩惱軍。若</supplied>人<supplied reason="lost">馬不調，忍</supplied><g>辱</g>為䩛勒；此人馬調順，<g>能</g>
+<lb n="T85n2885_1396a22"/>破煩<g>惱</g>軍。”<g>尒</g>時大<g>衆</g>聞說是語，<g>皆</g><g>悉</g><g>低</g>頭<g>嘿</g>“<g>嘿</g>”，通“默”。《大正藏》本作“默”字。
+<lb n="T85n2885_1396a23"/><g>念</g>思惟，<g>皆</g>獲心<g>定</g>忍。<g>佛</g>言：“善<g>男</g>子！<g>若</g><supplied reason="lost">降</supplied>得
+<lb n="T85n2885_1396a24"/><g>此</g>六賊，則<g>四</g><g>惡</g>大賊亦<g>復</g><g>不</g><g>来</g>，即得 
+<lb n="65"/><g>不</g>生、不
+<lb n="T85n2885_1396a25"/>死、<g>不</g>老、<g>不</g>病、<g>不</g>飢、不<supplied reason="lost">渴，湛然常</supplied>住。地中伏<g>蔵</g>，
+<lb n="T85n2885_1396a26"/><g>從</g>地<g>湧</g>出七<g>珎</g><g>寳</g>物，<g>随</g>意任用，<g>窮</g><supplied reason="lost">濟乏，</supplied>得
+<lb n="T85n2885_1396a27"/>無<g>窮</g>盡，名如<g>来</g><g>蔵</g>，亦名<supplied reason="lost">無盡藏，亦名金剛藏。</supplied>三<supplied reason="lost">藏滿足胡言</supplied>阿羅漢，秦言<g>煞</g>賊。<g>今</g>人<g>礼</g>
+<lb n="T85n2885_1396a29"/>佛彈<g>指</g>，<g>此</g>之謂也。”
+<lb n="T85n2885_1396b01"/><g>尒</g>時世<g>尊</g>欲重宣<g>此</g>義，而<g>說</g><g>偈</g>言：“
+<lb n="T85n2885_1396b02"/>可<g>怜</g>三<g>界</g>人，昏癡無<supplied reason="lost">所</supplied>知。<g>不</g>別<g>善</g>以<g>惡</g>，
+<lb n="T85n2885_1396b03"/>與賊長相<g>随</g>。
+<lb n="66"/><g>劫</g><g>窮</g><g>善</g><g>財</g><g>寳</g>，飢貧無<g>所</g>依。
+<lb n="T85n2885_1396b04"/><g>役</g>力<g>執</g><g>勤</g>“<g>勤</g>”，通“懃”。《大正藏》本作“懃”字。<g>苦</g>，<g>得</g>物共分之。謂是<g>善</g>知<g>識</g>，
+<lb n="T85n2885_1396b05"/>畢竟<g>不</g>生<g>疑</g>。外<g>補</g>中<g>裏</g><g>惡</g>， <g>兼</g><supplied reason="lost">復</supplied><g>作</g><g>歷</g><g>疧</g>。
+<lb n="T85n2885_1396b06"/>財<supplied reason="lost">物蕩已盡，四遠</supplied><g>搆</g><supplied reason="lost">賊来。破汝涅槃</supplied><g>舍</g>， 
+<lb n="T85n2885_1396b07"/><g>毀</g><g>壞</g>光<g>眀</g><g>臺</g>。分張<g>身</g>良田，<g>喪</g>失<g>男</g>女<g>妻</g>。
+<lb n="T85n2885_1396b08"/>夫婦<g>不</g>相見，<g>離</g>鄉<g>作</g>他財。<g>假</g>他外境人，
+<lb n="T85n2885_1396b09"/>依<g>復</g><g>作</g>父<supplied reason="lost">母。</supplied>晝<g>夜</g>相<g>承</g><g>事</g>，飢餓<g>不</g>辭<supplied reason="lost">苦。</supplied>
+<lb n="67"/>
+<lb n="T85n2885_1396b10"/>如是破亡者，<g>蔟</g><g>蔟</g><g>皆</g>同<supplied reason="lost">聚。</supplied><g>男</g>女不同<g>處</g>，
+<lb n="T85n2885_1396b11"/><g>名</g><g>離</g><g>恩</g><g>愛</g><g>苦</g>。<g>經</g><g>年</g><g>復</g><g>歷</g><g>歲</g>，<g>皆</g>由<g>此</g>六<g>賊</g>。
+<lb n="T85n2885_1396b12"/><g>今</g>日為<g>說</g><supplied reason="lost">之，汝</supplied>信莫<g>疑</g><supplied reason="lost">或。我除成正覺，</supplied>
+<lb n="T85n2885_1396b13"/>汝<supplied reason="lost">除成弥勒。除</supplied>者<g>皆</g>獲利，<g>不</g><g>除</g>無<g>福</g><g>德</g>。
+<lb n="T85n2885_1396b14"/>憶<g>念</g><g>往</g><g>昔</g>日，伏心求<g>菩</g>提。<g>歷</g><g>劫</g><g>脩</g><g>苦</g>行，
+<lb n="T85n2885_1396b15"/>奉<g>事</g><g>此</g>六<g>師</g>。雖<g>復</g>名出家，實與聖理乖。
+<lb n="T85n2885_1396b16"/><g>形</g>如□心麁，<supplied reason="lost">貪求著</supplied>
+<lb n="68"/><g>色</g><g>財</g>。迷<g>扵</g><g>正</g>宗理，
+<lb n="T85n2885_1396b17"/>疾<g>惡</g>如狼犲。<g>毀</g><g>禁</g><g>壞</g>方<g>等</g>，六<g>師</g><g>驚</g>競<g>来</g> 。別我入<g>惡</g>道，<g>說</g>言無如<g>来</g>。 畢<supplied reason="lost">竟過去世， 自說天人最。</supplied>我<g>事</g><supplied reason="lost">随順奉，昏闇</supplied><g>轉</g><g>不</g><g>開</g>。
+<lb n="T85n2885_1396b20"/><g>冥</g><g>寂</g>失<g>正</g>路，久<g>受</g>生死<g>災</g>。悟<g>會</g><g>定</g>光佛，
+<lb n="T85n2885_1396b21"/>身<g>處</g>光明臺。<g>炎</g>赫如金山，空中<g>震</g>法雷。
+<lb n="T85n2885_1396b22"/>大音遍<g>虛</g>空，光<g>照</g>獄門<g>開</g>。天<supplied reason="lost">魔</supplied>自降<supplied reason="lost">伏，</supplied>
+<lb n="69"/>
+<lb n="T85n2885_1396b23"/><g>外</g>道<g>歸</g>化<g>来</g>。六<g>師</g>投海死，六<g>国</g>空無主。
+<lb n="T85n2885_1396b24"/><g>正</g>見<g>定</g>光<g>佛</g>，住在空中語。我始得見<g>佛</g>，
+<lb n="T85n2885_1396b25"/>永<g>断</g>生死<g>苦</g>。<supplied reason="lost">即與我受記，汝為衆生父。</supplied>
+<lb n="T85n2885_1396b26"/><g>号</g>名<supplied reason="lost">為釋迦</supplied>，得<g>作</g>天中<g>尊</g>。常住不<g>變</g>易，
+<lb n="T85n2885_1396b27"/>永除無<g>四</g><g>怨</g>。一<g>切</g><g>成</g>佛者，<g>皆</g>當由<g>此</g>門。
+<lb n="T85n2885_1396b28"/>汝<g>若</g>如是<g>除</g>，亦得天中<g>尊</g>。”
+<lb n="T85n2885_1396b29"/>說是<g>偈</g>已，有多<g>寳</g><g>佛</g><g>塔</g><g>從</g>地<g>湧</g>出，<g>髙</g>七十<supplied reason="lost">万由</supplied>
+<lb n="70"/>旬，<g>縱</g>廣<g>正</g><g>等</g>。去地七多羅樹，<g>扵</g><g>虛</g>空中<g>凝</g>
+<lb n="T85n2885_1396c02"/>然而住。百<g>寳</g><g>莊</g><g>嚴</g>，諸樹行列。<g>鼓</g><g>舞</g><g>絃</g>歌，種
+<lb n="T85n2885_1396c03"/>種<g>伎</g>樂。<g>微</g>風<g>搖</g><supplied reason="lost">動，吹諸林木，出微妙音聲。真珠羅</supplied><g>網</g>， <supplied reason="lost">弥覆寳塔。</supplied>下有<g>寳</g>池，與<g>寳</g><g>塔</g><g>正</g>
+<lb n="T85n2885_1396c05"/><g>等</g>。其池<g>四</g><g>岸</g>有種種名華，<g>所</g>謂優鉢羅華、拘
+<lb n="T85n2885_1396c06"/>物頭華、波頭摩華、分<g>陁</g>利華。<g>若</g>見<g>寳</g><g>塔</g>池水
+<lb n="T85n2885_1396c07"/>者，得法眼<g>淨</g>。得飲水者，得<g>无</g><supplied reason="lost">生</supplied>
+<lb n="71"/>法<g>忍</g>。何<g>况</g>
+<lb n="T85n2885_1396c08"/>入中而得洗浴！”
+<lb n="T85n2885_1396c09"/><g>尒</g>時阿難<g>從</g>坐而<g>起</g>，<g>整</g>理衣<g>服</g>，長跪白<g>佛</g>言：
+<lb n="T85n2885_1396c10"/>“世<g>尊</g>！如是<g>寳</g><g>塔</g><g>從</g>何方<g>来</g>？<supplied reason="lost">忽然至此，住扵虛空中，凝然如</supplied>住。以<supplied reason="lost">何囙緣而</supplied>有<supplied reason="lost">此</supplied>“此”字只刻一個筆劃。瑞？<g>塔</g>中佛
+<lb n="T85n2885_1396c12"/>者，<g>名</g>字云何？<g>唯</g><g>願</g>世<g>尊</g>為我<g>解</g><g>說</g>。我聞是已，
+<lb n="T85n2885_1396c13"/>亦為未<g>来</g>一<g>切</g><g>衆</g>生而為<g>說</g>之。”佛告<supplied reason="lost">阿</supplied>難：“汝
+<lb n="T85n2885_1396c14"/>當<supplied reason="lost">諦</supplied>聽，吾為汝<g>說</g>。<g>善</g><g>男</g>子！此<supplied reason="lost">塔從東方過去</supplied>
+<lb n="72"/>
+<lb n="T85n2885_1396c15"/>六十二億恒河沙世<g>界</g>，有<g>佛</g>世<g>尊</g>，<g>号</g>相一<g>切</g>知
+<lb n="T85n2885_1396c16"/>如<g>来</g>、應供、<g>正</g>遍知、<g>眀</g>行<g>足</g>、<g>善</g>逝、世<g>閒</g><g>解</g>、無上士、
+<lb n="T85n2885_1396c17"/>調<g>御</g>丈<supplied reason="lost">夫、天人師、佛、世尊。彼有弟子，號相空等觀，</supplied><g>本</g><supplied reason="lost">與</supplied>我同行<g>菩</g><g>薩</g>道時，<g>願</g><g>若</g>一人<g>成</g><g>等</g>
+<lb n="T85n2885_1396c19"/><g>正</g>覺，我當<g>乘</g>諸宮<g>殿</g><g>將</g>諸眷<g>属</g>往證之。相空
+<lb n="T85n2885_1396c20"/><g>等</g><g>觀</g><g>菩</g><g>薩</g><g>扵</g>無量阿<g>僧</g><g>祇</g><g>劫</g><g>成</g><g>等</g><g>正</g>覺，多
+<lb n="T85n2885_1396c21"/><g>寳</g>如<g>来</g>。我<g>扵</g><g>尒</g><supplied reason="lost">時</supplied>
+<lb n="73"/>在<g>閻</g>浮提為<g>等</g><supplied reason="lost">空</supplied>無<g>所</g>作
+<lb n="T85n2885_1396c22"/>如<g>来</g>，遍<g>作</g><g>弟</g>子，<g>号</g><g>正</g><g>直</g><g>菩</g><g>薩</g>。亦<g>乘</g><g>宮</g><g>殿</g><g>將</g>諸
+<lb n="T85n2885_1396c23"/>眷<g>属</g>往證之。以是<g>囙</g><g>緣</g>，故<g>来</g><supplied reason="lost">至此。”尒時大衆聞佛</supplied><g>所</g><supplied reason="lost">說，即從</supplied>石刻本此處約五字未刻，但《大正藏》本作“說即從”三字，石上原刻字不可得知。為了上下文連貫，錄文仍據《大正藏》本補出三字。坐<g>起</g>，恭敬圍<g>遶</g>百<g>帀</g>，以<g>偈</g><g>讚</g>
+<lb n="T85n2885_1396c25"/><g>佛</g>：“
+<lb n="T85n2885_1396c26"/><g>巍</g><g>巍</g>世<g>尊</g>，<g>甚</g>奇<g>甚</g><g>異</g>。<g>微</g>妙<g>寳</g><g>塔</g>， 
+<lb n="T85n2885_1396c27"/><g>今</g>忽然至。光光希有，<supplied reason="lost">殊</supplied>特無比。
+<lb n="T85n2885_1396c28"/>故我<g>恭</g><g>敬</g>，<g>歡</g>欣圍繞。<supplied reason="lost">寳塔</supplied><g>髙</g><supplied reason="lost">妙，</supplied>
+<lb n="74"/>
+<lb n="T85n2885_1396c29"/>炎炎<g>紫</g>光。諸樹行列，妙音難量。
+<lb n="T85n2885_1397a01"/>多<g>寳</g>如<g>来</g>，端坐中央。故我<g>恭</g><g>敬</g>，
+<lb n="T85n2885_1397a02"/><g>衆</g><g>等</g><g>圍</g><g>遶</g>。諸<g>佛</g>如<g>来</g>，<g>希</g><supplied reason="lost">有難量。 今成正覺，</supplied>乃<supplied reason="lost">憶昔時。</supplied>迭相證驗，
+<lb n="T85n2885_1397a04"/>不可思議。我<g>今</g><g>歡</g>欣，<g>恭</g><g>敬</g><g>圍</g><supplied reason="lost">繞。</supplied>
+<lb n="T85n2885_1397a05"/>我<supplied reason="lost">初</supplied>聞<g>說</g>，心心生<g>疑</g>。 未敢<g>發</g>問，
+<lb n="T85n2885_1397a06"/><g>結</g><g>成</g>記之。<supplied reason="lost">寳</supplied><g>塔</g><g>今</g><g>来</g>，除或<supplied reason="lost">去</supplied><g>疑</g>。
+<lb n="T85n2885_1397a07"/>心意豁然，恭敬圍<supplied reason="lost">繞。</supplied>”
+<lb n="75"/><supplied reason="lost">尒時</supplied><g>佛</g>告大<g>衆</g>：“善<g>男</g>子！我<g>從</g><g>无</g>量<g>阿</g><g>僧</g><g>祇</g><g>劫</g>
+<lb n="T85n2885_1397a09"/>以<g>来</g>常行<g>苦</g>行，難行<g>能</g>行，學行布施，<g>國</g><g>城</g><g>妻</g>
+<lb n="T85n2885_1397a10"/>子<supplied reason="lost">盡施與人，乃以七珍褭</supplied>馬<supplied reason="lost">頭目髓腦身</supplied>命
+<lb n="T85n2885_1397a11"/>皮<g>肉</g>，人<g>所</g><g>須</g>者，<g>皆</g><g>悉</g>給與。無<g>所</g>不<g>作</g>，無<g>所</g>
+<lb n="T85n2885_1397a12"/><g>不</g>為，<supplied reason="lost">如是</supplied>不可思議。往<g>返</g>六<g>趣</g>，現生五道，
+<lb n="T85n2885_1397a13"/>常為一切<g>衆</g>生<g>受</g>諸苦惱，<g>皆</g><supplied reason="lost">欲</supplied>利<g>安</g><g>无</g>邊<g>苦</g>
+<lb n="T85n2885_1397a14"/>惱<supplied reason="lost">衆</supplied>生故。善<g>男</g>子！豈 
+<lb n="76"/><supplied reason="lost">異人乎？尒時相空等觀者，</supplied>迦<supplied reason="lost">難羅</supplied>比丘是。<g>尒</g>時<g>正</g><g>直</g><g>菩</g><g>薩</g>者，<g>除</g><g>疑</g>
+<lb n="T85n2885_1397a16"/>大士是。<g>尒</g>時迦難羅比丘者，則我身<supplied reason="lost">是。尒時除疑大士者，汝身是。尒時迦難羅</supplied>比丘者，<g>今</g>
+<lb n="T85n2885_1397a18"/><g>弥</g><g>勒</g>是也。<g>尒</g>時<g>除</g><g>疑</g>大士者，<g>今</g><g>眀</g>法<supplied reason="lost">王</supplied>是。”<supplied reason="lost">說</supplied>
+<lb n="T85n2885_1397a19"/>是語時，<g>衆</g>中六千二<g>万</g><g>菩</g><g>薩</g>得無生法<g>忍</g>，三
+<lb n="T85n2885_1397a20"/>十二億聲聞<g>發</g>大<g>乘</g>心，十<supplied reason="lost">千比</supplied>丘得阿羅漢道，
+<lb n="T85n2885_1397a21"/>三 
+<lb n="77"/><supplied reason="lost">万六千比丘尼得阿那含</supplied>道，十<supplied reason="lost">億優</supplied>婆塞
+<lb n="T85n2885_1397a22"/>得斯<g>陁</g><g>含</g>道，八<g>万</g><g>優</g>婆<g>夷</g>得<g>須</g><g>陁</g>洹道，<g>无</g>量
+<lb n="T85n2885_1397a23"/>天人<g>遠</g>塵<supplied reason="lost">離垢得法眼淨，百千衆</supplied>生<supplied reason="lost">皆發阿耨多羅</supplied>三<g>藐</g>三<g>菩</g>提心。
+<lb n="T85n2885_1397a25"/><g>佛</g>性海<g>蔵</g>智<g>慧</g><g>解</g><g>脫</g>破心相經卷上經文校對：項目研究組；布局復原校記：蔡穗玲
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,1464 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Stele of Huigong at Famen Monastery, Fufeng County (689)</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shaanxi_volume3" xml:lang="en">Shaanxi Volume 3</title>
+                <title n="shaanxi_volume3" xml:lang="zh">陜西省第三卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="6"/>
+            </seriesStmt>
+
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>7.12.2020</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>File created</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Site_Famensi">
+        <front/>
+        <body>
+            <div xml:lang="zh">
+                <head>扶風縣法門寺《惠恭碑》<!--（689）--></head>
+                <head type="author">王平國<space n="1"/>温狄婭</head>
+                <p>
+                    <anchor xml:id="FMS_deathbed_start_zh"/>1987年開啓法門寺地宫時發現嵌於墻壁内的《惠恭禪師碑》是一個範例，有助於我們深入瞭解石刻材料可以提供一位原本不爲人知的僧人生平。碑文内容及惠恭刊刻佛經反映了他的個人傾向。惠恭（活躍于649－689）是一位秉承信行（540－594）這位“异端”隋僧的教義。碑文帶有諸多與信行及其信徒，即“三階教”相關的思想印記。 </p>
+                <div>
+                    <head>法門寺</head>
+                    <p>在整個中古時期，位於今西安市以西100公里左右的扶風縣法門寺，因其塔下供奉的佛指舍利而聞名天下。該舍利被認爲是釋迦牟尼佛的真身舍利。1987年，當地政府在清理倒塌的明代<!--（1368－1644）-->塔基時，發現了一座堆滿珍寶的石質地宫。除四枚佛指舍利外，<note>指骨舍利的来龍去脉見夏富<ref type="biblio" target="Sharf2011"/>。</note>地宫還藏有四百多件稀世珍寶和宗教用具，這些物品在874年地宫最後一次封閉後被完好地保存下來。</p>
+                    <p>佛指舍利在唐朝<!--（618－907）-->曾多次公開展示，唐高宗（649－683年在位）確立了“迎骨”至皇宫供奉的傳統。唐朝共有七次“迎骨”事件，每次將舍利送還法門寺重新瘞埋時，供養物品的數量都會增加。819年，“迎骨”慶典愈演愈烈，促使文人韓愈（768－824）上書皇帝，諫言對佛陀“枯朽之骨”的過度崇拜應被禁止。<note>韓愈《諫佛骨表》英譯文見熊存瑞<ref type="biblio" target="Xiong2005"/>，另有其他譯本。</note>873年，舍利最後一次從唐懿宗（859－873年在位）的皇宫送還法門寺。一年後，懿宗的繼任者唐僖宗（873－888年在位）下令封閉地宫。</p>
+                    <p>唐朝木塔一直保存至1569年。木塔倒塌後，1579年至1609年於原址重建石塔，將處於封閉狀態、保存完好的地宫壓於其下。1981年這座明代石塔因暴雨而部分倒塌。在1987年的考古發掘中，重新發現地宫，出土了金銀器、多重嵌套的舍利函、玻璃器、陶瓷器及紡織品等大量文物。<note>完整的出土物清單見《法門寺考古發掘報告》<ref type="biblio" target="Famensi_kaogufajue_baogao2007"/>。這些珍寶已出現於衆多出版物，并在世界各地的博物館巡迴展覽，例如可見鈡亞倫<ref type="biblio" target="Chong2014"/>。關於中德聯合文物保護工作，見科赫<ref type="biblio" target="Koch1996a"/>。</note>
+                    </p>
+                    <p>這些出土文物對隨後幾十年的學術研究産生了巨大影響。在隨之而來的唐研究熱潮中，有一類遺迹由於874年修葺地宫時用作建築材料而受到的關注相對較少，即在845年會昌<!--（841－847）-->毁佛中倖存的碑刻殘塊。<note>高繼習<ref type="biblio" target="GaoJixi2008">第214頁</ref>。</note>其中最完整的爲本文探討的689年《禪師惠恭大德之碑》。此碑砌於地宫墻壁中。<note>韓金科、王均顯<ref type="biblio" target="Han_Wang1991">第73頁</ref>；《法門寺考古發掘報告》<ref type="biblio" target="Famensi_kaogufajue_baogao2007">第43頁</ref>。</note>碑陽記述了7世紀一些不爲人知的法門寺歷史細節。其中有舍利供奉及唐高宗在656年爲首次“迎骨”慶典而建造新木塔，這段歷史幾乎湮滅，因此惠恭碑提供了法門寺早期歷史的寶貴資料。</p>
+                    <p>其地建寺的最早考古證據是一方北周<!--（557－581）-->墓志銘，1045年用於鎸刻其他碑銘。<note>氣賀澤保規<ref type="biblio" target="Kegasawa1997b"/>研究其中一個側面的殘缺不全的北周碑文，認爲刊刻於567至572年間，記録了拓跋育（卒於555年）孫輩的婚姻關係。</note>關於寺院早期歷史的更多資料出自778年《大唐聖朝無憂王寺大聖真身寶塔碑銘并序》（下文簡稱《真身寶塔碑銘》），<note>此碑現已佚失。据氣賀澤保規
+                                <ref type="biblio" target="Kegasawa1997b">第95頁注釋1</ref>，碑毁於“文革”期間。碑文著録於金石學著作，其中最早者爲王昶（1725-1806）編纂的《金石萃編》（<ref type="biblio" target="Jinshicuibian">第1668－1670頁</ref>）。此碑文新録文見《法門寺紀事》<ref type="biblio" target="LiangFuyi1990">第96－101頁</ref>。</note>碑文記載了大魏二年（555）<note>此斷代据氣賀澤保規<ref type="biblio" target="Kegasawa1997b">第43頁</ref>。</note>岐州牧拓跋育（卒於555年）修繕寺院建築之事。當時人們已經相信扶風是阿育王（約西元前273－232年在位）於世界各地建八萬四千塔供奉佛舍利的處所之一。由佛教首位護法名王建寺的説法，爲法門寺賦予了崇高地位。</p>
+                    <p>隋仁壽（601－604）末年，與後來的唐朝皇帝同屬隴西李氏家族的隋文帝外孫女婿李敏（576－614）監督當時名爲“成實道場”的寺院營建。隋滅亡後，寺院遭到毁壞。</p>
+                    <p>618年，唐王朝正式建立，寺院在這一年得到修繕，并成爲八十大德居所。這些僧人是由李世民（即唐太宗，629－649年在位）於扶風大敗薛舉（卒於618年）叛軍之前下令剃度的。當時寺院已更名爲“法門寺”。道宣（596－667）撰《集神州三寶感通録》記載法門寺歷史，可知寺院於不久後焚毁。<note>《集神州三寶感通録》T#2106，52：406b26－c5。</note>631年，張[德]亮（卒於646年）<note>道宣在其著作中提到此人爲張亮（T#2106，52：406c5－6），道世（卒於681年）亦有相同記載（《法苑珠林》T#2122，53：586a29－b2）。而《真身寶塔碑銘》載其名爲張德亮，見《法門寺紀事》
+                                <ref type="biblio" target="LiangFuyi1990">第98頁</ref>。</note>開始大規模修繕工程，并奏請皇帝在其發現的古塔基上重建新塔。<note>陳景富<ref type="biblio" target="ChenJingfu1990">第38－44頁</ref>詳盡分析道宣記載及《真身寶塔碑銘》，以探討法門寺早期歷史；精彩的英文概述，見沈丹森<ref type="biblio" target="Sen2003">第65－68頁</ref>，以及陳金華<ref type="biblio" target="ChenJinhua2002a">第37－48頁</ref>。</note>
+                    </p>
+                    <p>631年修繕的具體範圍尚不清楚，但從《真身寶塔碑銘》得知，這座古塔的部分材料用於656年唐高宗下令修建的木塔。<note>《法門寺與佛教》<ref type="biblio" target="Chen_Bai_Han1991">第62－64頁</ref>。</note>惠恭禪師參與新木塔營建的記載同時見於《真身寶塔碑銘》《惠恭碑》。前者提到：“有禪師惠恭、意方等，遵睿旨，購宏材……”，後者則載：“顯慶首年，施絹三千匹，修營塔廟，敕師結□，□訖冥因。”</p>
+                    <p>學術界普遍認爲，唐高宗在惠恭成功主持浩大的佛塔重修工程後敕封其爲“檢校佛塔大德”。地宫壁面頂部倖存另一塊殘碑，亦提及此稱號（<ptr target="FMS_caitya_DSC8088_1.jpg"/>）。殘碑高74、寬58、厚11厘米，形制爲圓首小碑，碑陽綫刻兩侍女立于關閉的門前，這是墓葬中常見的題材。門四周有祥雲裝飾帶，兩側各一身著鎧甲的武士<!--（天王？）-->。圓形碑首飾有二身飛天與雲紋。中央碑額題刻分爲6列，每列4字：“大唐岐州岐陽縣法門寺檢校佛塔大德禪師慧恭支提之塔”（以下簡稱“支提塔”）。<note>《法門寺考古發掘報告》<ref type="biblio" target="Famensi_kaogufajue_baogao2007">第46頁</ref>。此碑照片發表於張總<ref type="biblio" target="ZhangZong2013">圖11.1</ref>。碑陽拓片刊佈於《法門寺考古發掘報告》<ref type="biblio" target="Famensi_kaogufajue_baogao2007">第47頁，圖35</ref>。</note>
+                    </p>
+                    <p>這件殘碑本屬墓塔，學者們因此認爲支提塔立于惠恭去世之後。由於“檢校佛塔”這一稱號與惠恭參與法門寺佛塔建造的記載相符，支提塔銘成爲惠恭受封此稱號的證據。這些碑文内容可以相互參證，但是迄今爲止，還未有人注意到支提塔題刻中惠恭的名字使用了不同的字，即“慧”而非“惠”。</p>
+                    <p>“檢校佛塔”這一稱號可能亦出現於下文探討的《惠恭碑》碑額。該碑碑首右半部現已殘失，原應另有四字，即完整的碑額題刻可能由3列文字組成，每列4字，或可將其復原爲“檢校佛塔禪師惠恭大德之碑”。</p>
+                </div>
+                <div>
+                    <head>《惠恭碑》</head>
+                    <p>1987年，考古發現了砌于地宫石墻中的《惠恭碑》。當時碑已斷裂成數塊，現已拼接爲一塊高200、寬75、厚23厘米的碑。用鋼架固定拼接後的碑，陳列於博物館靠近墻壁的位置，碑陰刊刻的佛經面向觀衆，不過最近翻轉過來，以展示碑陽惠恭碑文。圓形碑首殘失一半，存有盤龍的頭部、腿部和部分身體，可知碑首正面原有雙龍盤繞，正中爲碑額銘文（<ptr target="FMS_front_head_DSC8029.jpg"/>）。碑首背面中央無題刻，飾有佛教圖像（<ptr target="FMS_rear_head_DSC_6267.TIF"/>）。三身菩薩居於蓮上，其下蓮莖可能出自一尊現已殘失的佛像蓮座。右側爲一身雙手合十的立姿菩薩，身形較大。下方爲一身中等大小的跪姿菩薩，上部另有一身更小的結跏趺坐菩薩。此場景表現的似乎是净土往生，往生者於其中經歷不同的階段。</p>
+                    <p>保存下來的碑側有綫刻圖（<ptr target="FMS_Huigong_Stele_linke-Seite_Zeichnung_klein.tif"/>），最下部表現層疊山巒，上方有一頭口叼自己尾巴的獅子（<ptr target="FMS_Huigong_Stele_linke-Seite_oben_DSC8050.tif"/>和<ptr target="FMS_Huigong_Stele_linke-Seite_unten_DSC8051.tif"/>）。中部刻一頭後有頭光、身側環繞祥雲與花朵的老年僧人，左手于胸前持一個蓋子開啓的小型容器。頭光周圍的卷雲繼續向高處升騰，最上有一佛，施禪定印，結跏趺坐於蓮座上。<note>此紋飾綫圖見《法門寺考古發掘報告》<ref type="biblio" target="Famensi_kaogufajue_baogao2007">第48頁，圖36</ref>。</note>
+                    </p>
+                    <figure xml:id="FMS_sutra.sinaimg.cnorignal001SADiLzy7bG9RFTTE3e.jpg" rend="center">
+                        <head>
+                            <hi rend="italic">Verso</hi> side of the <hi rend="italic">Stele of
+                                the Dhyāna Master Huigong, Bhadanta</hi>, with the <hi rend="italic">Deathbed Injunction Sutra</hi>, stored in the Famen Monastery
+                            Museum; photograph taken in 2017</head>
+                        <head xml:lang="zh">法門寺博物館藏《惠恭碑》碑陰刊刻《遺教經》。2017年拍攝</head>
+                        <graphic url="FMS_sutra.sinaimg.cnorignal001SADiLzy7bG9RFTTE3e.jpg"/>
+                    </figure>
+
+                    <figure xml:id="FMS_rear_head_DSC_6267.TIF" rend="center">
+                        <head>Rear side of the head of the <hi rend="italic">Stele of the Dhyāna
+                                Master Huigong, Bhadanta</hi>, with fragments of a Buddhist
+                            configuration; photograph taken <!--by Shaanxi Institute -->in
+                            2023</head>
+                        <head xml:lang="zh">《禪師惠恭大德之碑》碑首陰面，有佛教圖像殘刻。2023年拍攝</head>
+                        <graphic url="FMS_rear_head_DSC_6267.TIF"/>
+                    </figure>
+
+                    <figure xml:id="FMS_caitya_DSC8088_1.jpg" rend="center">
+                        <head>The <hi rend="italic">caitya</hi> pagoda for Dhyāna Master Huigong;
+                            photograph taken in 2023</head>
+                        <head xml:lang="zh">禪師慧恭支提之塔碑。2023年拍攝</head>
+                        <graphic url="FMS_caitya_DSC8088_1.jpg"/>
+                    </figure>
+                    <p>碑側另一面殘損無存。碑陰刊刻《遺教經》（見下文）有助於我們重建碑身的原始寬度：最末應另有一列文字，經文方纔完整。若其後有經名，則需再增一列。從碑陽刻文得知惠恭還希望鎸刻《心經》。玄奘（600/602－664）譯《心經》（T#251）不含標題共計240字，這意味著在《遺教經》結止處還有四列經文（依現存每列68字的行格推算）。不過尚不清楚《心經》是否緊接於《遺教經》後。根據碑的對稱特性推斷，原應有足够的空間容納此經，不過也有可能刻於現已殘失的碑側，或根本未曾刊刻。<note>發願文宣稱刻寫經文却未鎸刻，此種現象并不罕見。同樣的情况見於獻陵石佛殿刻經，見本卷<ptr type="infra" target="missing_sutra_start_zh missing_sutra_end_zh"/>。</note>
+                    </p>
+                    <p>通過復原碑身原始寬度，可以大致得出《惠恭碑》碑文起首缺失的字數。從碑陰來看，至少缺失一列，至多六列。本卷録文僅著録殘存刻字的行列（見<ptr type="infra" target="Huigong_transcription_start Huigong_transcription_end"/>）。</p>
+
+                    <p>碑文殘缺不全對理解其内容造成困難。首先需要明確的是碑原本的功能或立碑動機。殘損的碑額題刻和部分碑文内容都指向這是一篇爲已故僧人撰寫的紀念文字，屬於“行狀”文體，然而惠恭稱言自立碑的情况却令學者感到不解。倒數第二行的日期（對應689年10月18日或12月17日）後署：“……法門寺僧惠恭樹。”若識讀正確，則爲惠恭本人在生前立碑，其主要動機應并非紀念。</p>
+                    <p>關於碑文的撰者及爲何撰寫，學術界争議頗多。<note>見法門寺 1.1
+                        號“討論”。</note>沈海波認爲文末署名或許可以理解爲“法門寺僧惠敬立”，即可能由一位目前未見於記載的惠恭弟子在惠恭圓寂後所立碑。但這一假設并未解決所有問題。儘管碑文提供了紀年和地名，有助於我們瞭解惠恭在656年奉敕重修法門寺塔佛之前的經歷，却隻字未提其去世之事。</p>
+                    <p>同是否爲碑文作者一樣，惠恭行歷同樣存有争議。本卷碑文英譯本在以下三個新的前提下探討了這些問題。</p>
+                    <p>
+                        <anchor xml:id="MasterShen_start_zh"/>首先，碑文在描述惠恭的慈門寺學習經歷時使用的溢美之詞，所指并非惠恭，而是他敬重的師父<hi rend="dash">──</hi>審禪師。</p>
+                    <p>其次，惠恭密友、突然去世的勝光寺惠乘法師，此前誤作同寺之名僧慧乘《續高僧傳》（T#2060，50：633b03－634c10）有其傳，記其於630年圓寂，終年76歲。惠恭與這位著名僧人的年齡差距，以及後者早在630年即已去世的事實，爲復原惠恭生平經歷帶來了諸多問題。本卷譯者認爲惠恭於656年奉命建塔後，在募款過程中結識了勝光寺另一位僧人。</p>
+                    <p>第三，本卷英譯本注意到，惠恭曾依信行及其信徒即三階教之教義修習。楊維中最先深入探討此説法，<note>詳見楊維中<ref type="biblio" target="YangWeizhong1999"/>，另有張總<ref type="biblio" target="ZhangZong2013">第148－149頁與第224－227頁</ref>，亦持相同觀點。</note>認爲惠恭畢生奉持信行學説要義，最終立碑以“昭其未悟”。</p>
+                    <p>綜合以上三點，碑文大意及惠恭生平如下。</p>
+                    <p>碑文起首僅存“如來”一詞，可能包含一段對佛陀降世及佛法傳入中土的常規讚頌。隨後介紹法門寺的歷史，通過寺院原名“阿育王寺”將其與古印度聯繫起來，并簡要叙述了阿育王皈依佛法及其在世界各地分發佛舍利的故事。法門寺也獲得其中一份真身舍利。</p>
+                    <p>接下來的一段介紹住法門寺的惠恭禪師，提到他的俗名與家世，并在詳述其生平前首次概括性頌揚他的品格。隨後我們得知惠恭幼年出家，年少時已表現出極大熱忱。</p>
+                    <p>惠恭14歲時入京師慈門寺，依從審禪師爲師，該寺乃著名的三階教活動中心。其後概述特定教義，或即審禪師承襲信行思想在慈門寺所授教法之總結。這位禪師苦修十年，成爲“佛法之機衡，幽途之炬燭”，聲名遠播。</p>
+                    <p>惠恭拜審禪師爲師，得以“親承問道”。<anchor xml:id="MasterShen_end_zh"/>接下來，簡要記述了惠恭在慈門寺期間的學習内容。他修習了三年禪定，熟悉三階教義，并决心“將擊群蒙”。他自此開始教授“四聖諦”等基本教義。</p>
+                    <p>惠恭23歲時，移住法門寺。由於他嚴守戒律，弟子人數不斷增加。惠恭的教義兼具禪慧二者，他還於寺内建立獨立的禪院，即“别安禪院”。<note>較難判斷建立獨立禪院僅僅是出於對禪修場所的需求，還是已經意味着信行信徒與别宗僧人之間的制度性分離，此種做法遭到了批評，并最終在725年被皇室禁斷。見霍巴德<ref type="biblio" target="Hubbard2001">第214－215頁</ref>。</note>碑文還提到了他持續不斷禮拜佛塔的修持方式，并以此爲背景記述了貞觀末年的一次開塔瞻禮舍利活動，此事未見載籍。在此次活動中，惠恭燃指以供養舍利。</p>
+                    <p>碑文接下來頌揚了683年（此後六年立碑）去世的唐高宗的功績。高宗顯慶元年（656），高宗向法門寺施絹三千匹，詔令惠恭重修寺塔。由於佛塔被認爲係阿育王初立，高宗想像完工後的佛塔“若神功之再運”，并下令“感靈儀而示見，如輪王之重修”。</p>
+                    <p>《惠恭碑》與778年《真身寶塔碑銘》不同，并未詳細描述佛塔修繕過程中的建築細節，而是聚焦於完成此工程付出的宗教努力。碑文唯一提到的具體舉措是惠恭“集衆法寶，如海導師”，即可能需從僧團中籌集更多資金以完成修繕工程。</p>
+                    <p>
+                        <anchor xml:id="shanyou_zh"/>此時勝光寺惠乘登場，他“同德比義”，爲惠恭之“善友”。碑文用佛陀弟子舍利弗與迦葉、文殊與普賢菩薩之間的情誼來類比二人友誼。惠乘的突然離世令碑文撰者哀嘆不已，他此前一直以第三人稱叙述，此時應爲首次從個人視角説出“恨不兼明”。</p>
+                    <p>立碑是惠恭痛失摯友導致的直接結果，“故勒石題經，昭其未悟”。隨後碑文撰者提出了禪定和誡律（尸羅），未得道者需完全理解其深意方能覺悟。兼修二者能使修行者最終證悟空性，更爲重要的是理解佛經真義，達到“觀義忘言”。</p>
+                    <p>接下來一段以“故知”開頭，撰者宣揚佛教教義的不間斷傳承。爾後發願，希望禪定與德行（即尸羅的完成）因其勸誡而興盛。與此同時，因“弟子學謝文園，才非武庫”，他對其傳教是否有效倍感擔憂。</p>
+                    <p>
+                        <anchor xml:id="maxims_zh"/>上述祈願之後，撰者敢撰寫他的韻文體銘，銘分七節，從“其一”至“其七”。他按照特定的文體，通過詩句闡述覺悟本質，以利後世。此種文體的佳作是傳爲三祖僧璨（卒於606年）所作《信心銘》（T#2010）。《信心銘》作爲“深刻且實用的佛教精髓”，<note>吉田修<ref type="biblio" target="Yoshida1999">第116頁</ref>。</note>包含36節詩句，雖未編號，但可劃分爲七部分：核心論點圍繞五個主題展開，外加序言和結論。<note>吉田修<ref type="biblio" target="Yoshida1999">第116－121頁</ref>。</note>在結構和内容上，《惠恭碑》的七節銘與之相似，不過篇幅較短，僅以對句形式安排了14節詩句。</p>
+                    <p>第一節銘引入“般若”（智慧）和“尸羅”（誡律），作爲“誰救淪溺”者的出發點。</p>
+                    <p>第二節銘讚頌了“心”不可廢毁，從中生出萬物皆空的智慧，以致“實無衆生”。</p>
+                    <p>第三節銘以“心超[世]間塔”的隱喻來解釋覺悟。當戰勝斷常等極端見解時，便 “顯見靈塔”。惠恭在此接受了自己目睹和供養佛舍利時的幻覺體驗。</p>
+                    <p>第四節銘對外宣揚了信行的獨特教義<hi rend="dash">──</hi>四依，以在當今之末法暗世獲得救度。末法跟隨在正法和象法後，後二者已見碑，但第一句韻文後半部分提及末法的文字已缺失。第二句是關於“弘揚誡律，重振法鼓”的。 </p>
+                    <p>第五節爲補充第四節銘提出的誡律主題，描述了“心”在尋求救度中的作用，即“始明惠炬，終揚戒風”。</p>
+                    <p>第六節銘將碑比作“天工”，希望衆人牢記上述勸誡，鼓勵“迷津”者（泛指當世迷妄衆生）“歸依百部”，同時“定水”。</p>
+                    <p>第七節銘將當世狀况概括爲“塵界雖暗”，但也向觀此銘者保證“法眼恒□”，且“福盡有情”。</p>
+                    <p>碑文末尾爲立碑紀年，即永昌元年（689），并署名惠恭。其下另有一供養人名字，現已漫漶。</p>
+                    <p>通過上述解讀，惠恭生卒年可大致推斷如下：確認惠恭23歲入法門寺，舍利於貞觀（627－649）末年對外公開瞻禮，則可推測他在649年時至少24歲，所以其出生不晚於625年。<note>楊維中<ref type="biblio" target="YangWeizhong1999">第83頁</ref>認爲在這一重大事件發生前，惠恭在法門寺至少停留了十年。他還認爲惠恭入法門寺當不早於631年，而提出這一假設的基礎是他將惠乘誤判定爲630年圓寂之名僧。</note>
+                        <anchor xml:id="alive_zh"/>689年立碑時，他仍在世，但年事已高，可能已七八十歲。</p>
+                    <p>總之，惠恭表現爲一位承襲信行教義傳統的僧人，然其多以禪師自稱。他深知在遠離佛陀的時代研習佛經以尋求解脱之道的必要性。他在建議“歸依百部”的同時，告誡須“觀義忘言”。這種對待佛典的態度十分契合信行教義。信行的主要關注點爲正確使用佛經，他細檢大乘佛典，通過關鍵性的詞語和綫索來找尋能够饒益第三階迷津者的教義。<note>見白偉泉<ref type="biblio" target="Brandstadt2020"/>。</note>但惠恭與信行不同，自言“才非武庫”。“希爲善誘”，惠恭提供的是他作爲禪師的纔能與經驗。儘管志趣相投的密友惠乘的去世可能是立碑之動因，但碑文主旨并非惠恭“行狀”，而是他自己撰寫的闡述如何通過定慧找到救度方法的七節銘。如果惠恭稱文纔匱乏并非單純出於自謙，那麼他在碑文撰寫過程中或許得到了他人幫助。可以辨識出碑文有兩處引用了《莊子》。第一處出現在開始介紹惠恭生平時對其超然品格的簡短讚語中，這部分可能由他的弟子撰寫。此外，碑末作爲“一心供養”者署名的在家弟子“郭□□”，也可能主動提供了幫助。</p>
+                </div>
+                <div>
+                    <head>佛經</head>
+                    <p>《禪師惠恭大德之碑》述及所刻佛經之名稱爲《遺教經》與《般若心經》。目前僅在碑陰找到前者，尚不清楚後者是否因碑殘損而缺失，或根本未予刻寫。這些特定佛經的選擇與碑陽銘文提出的主題相呼應。<note>楊維中<ref type="biblio" target="YangWeizhong1999">第90頁</ref>已提出這一點。</note>《遺教經》代表誡律（尸羅），《般若心經》代表智慧（般若）。惠恭的第一節銘也提到了智慧與誡律。</p>
+                    <div>
+                        <head>《遺教經》</head>
+                        <p>由於碑殘缺不全，碑陰刊刻的佛經既無起首也無末尾經題，原文約五分之一無存，尤其是碑最上部的部分。<note>碑陰拓片刊佈於《法門寺考古發掘報告》<ref type="biblio" target="Famensi_kaogufajue_baogao2007">上册，第50頁</ref>和《法門寺文物圖飾》<ref type="biblio" target="Famensi_wwts">第25頁</ref>。本卷所收拓片（<ptr target="FM-1_2_rubbing_2020.jpg"/>）由法門寺博物館授權於2013年拓制，照片拍攝於2020年。本卷録文依據此拓片，此外參考了之前的簡體字録文，即韓金科、王均顯<ref type="biblio" target="Han_Wang1991">第77－78頁</ref>與《法門寺考古發掘報告》<ref type="biblio" target="Famensi_kaogufajue_baogao2007">上册，第51－54頁</ref>。</note>刻經對應於《大正藏》中的《佛垂般涅槃略説教誡經》（T#389，12：1110c12－1112b22），此經通常稱爲《遺教經》。《惠恭碑》即使用了這一常見簡稱《遺教經》。</p>
+                        <p>碑表面有嚴整的方形界格，劃定每列68字。大部分經文遵循這一格式，僅第5列和第34列有69字，因爲一些字擠入了預先劃定的界格。經復原，佛經文本有17處二字空格。這些空格將經文劃分爲段落，每段以“汝等比丘”開頭，這是佛陀每次開始講説另一條教誨時使用的稱謂語。</p>
+                        <p>有一類經典聲稱爲佛陀入涅槃前最後講説之法，《遺教經》即屬其類。<note>關於此經内容及版本源流之概述，見陳世崇<ref type="biblio" target="ChenShihChung2014b"/>。此經起源最爲詳盡之研究，見保坂玉泉<ref type="biblio" target="Hosaka1939"/>。</note>根據極具影響力的《遺教經論》（T#1529），即由天親（又名世親，約320－400）著、真諦（499－569）譯爲漢文的《遺教經》釋論，該經可依内容分爲七部分。<note>艾德曼<ref type="biblio" target="Eidmann2004"/>英譯亦將經文劃分爲相同的七部分，并爲每一部分添加了真諦所譯經論中的標題。</note>第一部分介紹了經典的宣説背景，即佛陀將入涅槃，告誡弟子要持守净戒（波羅提木叉）。第二部分包含七項與世俗修集功德相關的告誡。第三部分則爲八項與出家衆（即佛教僧伽）修集功德相關的教誡。第四部分闡述了“畢竟甚深功德”，主要即指堅持精進修行。餘下的經文分爲三個更爲簡短的部分，與其他同類經典的叙述頗爲相近：聽衆對四聖諦皆已了悟，佛陀説出最後的安撫之言。最重要的是，他向集會衆人保證：“自今以後，我諸弟子輾轉行之，則是如來法身常在而不滅也。”<note>《佛垂般涅槃略説教誡經》T#389，12：1112b10－12。</note>
+                        </p>
+                        <p>人們可能會想知道，惠恭是否受到《遺教經》七分這一傳統分法的啓發，從而撰寫了强調誡律持守的七節銘。</p>
+                        <p>《遺教經》在7世紀的中國廣泛流行。最晚在7世紀中葉左右，它已成爲受戒儀式的一部分。道宣在《關中創立戒壇圖經》中記述受戒前後各誦一遍《遺教經》。<note>《關中創立戒壇圖經》T#1892，45：810c20－22：“受戒之日，如上集僧，别施高座，先誦《遺教經》，諸比丘聞皆悉涕泣。及受戒訖，又誦《遺教》。”陳懷宇
+                                    <ref type="biblio" target="Chenhuaiyu2007">第109－116頁</ref>。提出可能是道宣將《遺教經》引入受戒程序。</note>此經的早期石刻本年代約在6世紀下半葉，保存於今涉縣中皇山<note>其中一部鎸刻在中皇山北洞内，另有一部刊刻於從原木井寺移至中皇山的石碑（573年）。見馬忠理<ref type="biblio" target="MaZhongli2006b">第31、43、55、60－61頁</ref>，以及王書俊<ref type="biblio" target="WangShujun2006">第33頁</ref>。</note>和原曲陽八會寺四面的石柱，<note>录文見赵洲<ref type="biblio" target="ZhaoZhou2010a">第55－57頁</ref>。</note>二地皆在河北。再晚一些的例子即本卷介紹的西安碑林博物館藏殘碑。<anchor xml:id="FMS_deathbed_end_zh"/>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">Stele of Huigong at Famen Monastery, Fufeng County<!--
+                    (689)--></head>
+                <head type="author">Manuel Sassmann<space n="1"/>Claudia Wenzel</head>
+                <p>The stele of <foreign xml:lang="sa">Dhyāna</foreign> Master Huigong <foreign xml:lang="zh">惠恭</foreign> (active 649–689) that was found bricked in a wall
+                    during the opening of the crypt of Famen Monastery in 1987 is a fine example for
+                    the stunning insights epigraphic materials can provide into the life of an
+                    otherwise unknown monk. The account of his stele inscription and the sutra(s) he
+                    had carved are based on personal preferences. Huigong was a <foreign xml:lang="sa">Dhyāna</foreign> Master educated in the teachings of the <hi rend="nh">idiosyncratic</hi> Sui monk Xinxing <foreign xml:lang="zh">信行</foreign> (540–594). The inscription bears the marks of many of the
+                    ideas associated with Xinxing and his followers, often called the “Three Levels
+                    Movement.”</p>
+                <div>
+                    <head>Famen Monastery</head>
+                    <p>Throughout medieval times, Famen Monastery (Famen Si <foreign xml:lang="zh">法門寺</foreign>) of Fufeng County (Fufeng Xian <foreign xml:lang="zh">扶風縣</foreign>), located about 100 km west of present Xi’an <foreign xml:lang="zh">西安</foreign>, was famous for a finger bone relic enshrined
+                        underneath its pagoda. The finger bone was believed to be a true body relic
+                        of Buddha <foreign xml:lang="sa">Śākyamuni</foreign>. When in 1987 local
+                        authorities excavated the foundations of the recently collapsed Ming dynasty
+                        (1368–1644) pagoda, they discovered a stone crypt full of treasures. Besides
+                        a total of four “finger bone” relics of the Buddha,<note>An investigation
+                            into the history of the finger bone relic(s) provides <ref type="biblio" target="Sharf2011"/>.</note> this underground palace (<hi rend="italic">digong </hi>
+                        <foreign xml:lang="zh">地宫</foreign>) contained
+                        more than four hundred precious objects and ritual paraphernalia that have
+                        been fully preserved since the crypt was sealed for the last time in
+                        874.</p>
+                    <p>During the Tang <foreign xml:lang="zh">唐</foreign> dynasty (618–907), the
+                        finger bone relic was several times displayed to the public. Moreover,
+                        Emperor Gaozong <foreign xml:lang="zh">高宗</foreign> (r. 649–683) established
+                        a tradition of “welcoming the relic” (<hi rend="italic">yinggu </hi>
+                        <foreign xml:lang="zh">迎骨</foreign>) to the imperial palace for veneration. A
+                        total of seven “welcoming the relic” events are known from the Tang, and
+                        each time the relic was sent back to Famen Monastery for re-interment, the
+                        quantity of precious donations grew. In 819 the “welcoming the relic”
+                        celebrations had become so popular that the literati Han Yu <foreign xml:lang="zh">韓愈</foreign> (768–824) felt prompted to memorialize to the
+                        emperor that the perverse veneration the Buddha’s “withered and decayed
+                        bones” (<hi rend="italic">kuxiu zhi gu </hi>
+                        <foreign xml:lang="zh">枯朽之骨</foreign>) should be forbidden.<note>The
+                            memorial by Han Yu was translated, among others, by <ref type="biblio" target="Xiong2005"/>.</note> In 873, the relic returned from the
+                        palace of Emperor Yizong <foreign xml:lang="zh">懿宗</foreign> (r. 859–873) to
+                        Famen Monastery for the last time. One year later, Yizong’s successor,
+                        Emperor Xizong <foreign xml:lang="zh">僖宗</foreign> (r. 873–888), had the
+                        underground palace sealed.</p>
+                    <p>The Tang dynasty wooden pagoda that housed the true body relic of the Buddha
+                        survived until 1569. After it collapsed, a stone pagoda was erected above
+                        the sealed and intact underground palace during 1579–1609. This Ming pagoda
+                        partly collapsed only in 1981 after heavy rainfall. During the
+                        archaeological excavation of 1987, the underground palace was discovered,
+                        filled with treasures made of silver and gold, sets of nestled reliquary
+                        containers, glass objects, ceramics, and textiles.<note>A full excavation
+                            report with a complete list of the unearthed items has been published in
+                                <ref type="biblio" target="Famensi_kaogufajue_baogao2007"/>. The
+                            treasures have been illustrated in numerous publications,
+                            <!--most comprehensively in <ref type="biblio"
+                                    target=""/>HAN SHENG 2009-->and have
+                            toured museums all over the world, see, for example, <ref type="biblio" target="Chong2014"/>. For the Chinese-German joint conservation
+                            efforts, see <ref type="biblio" target="Koch1996a"/>.</note>
+                    </p>
+                    <p>These finds had an immense impact on academic studies of the following
+                        decades. During the ensuing boom in Tang studies, one group of objects has
+                        been rather neglected: Fragments of steles that survived the destructions of
+                        the <hi rend="italic">huichang </hi>
+                        <foreign xml:lang="zh">會昌</foreign> era (841–847) Buddhist persecution in
+                        845, because their stone was re-used as building material in the restoration
+                        of the underground chamber for the return of the relics in 874.<note>
+                            <ref type="biblio" target="GaoJixi2008">214</ref>.</note> The most
+                        complete among these fragments is the <hi rend="italic">Stele of the
+                                <foreign xml:lang="sa">Dhyāna</foreign> Master Huigong,
+                            Bhadanta</hi> (<hi rend="italic">Chanshi Huigong dade zhi bei </hi>
+                        <foreign xml:lang="zh">禪師惠恭<supplied>大</supplied>德之碑</foreign>), dated to
+                        the year 689, which is discussed in the present article. It was found
+                        bricked in the wall of the underground chamber.<note>
+                            <ref type="biblio" target="Han_Wang1991">73</ref>; <ref type="biblio" target="Famensi_kaogufajue_baogao2007">43</ref>.</note> The text
+                        inscribed on its <hi rend="italic">recto</hi> side records some otherwise
+                        unknown details of the history of Famen Monastery in the seventh century.
+                        With the references it provides to relic veneration and to the building of a
+                        new wooden pagoda commissioned by Gaozong in 656 in preparation for the
+                        first “welcoming the relic” celebration, it is a valuable source for the
+                        earlier history of the monastery, about which not much is known. </p>
+                    <p>The earliest archaeological evidence for the existence of a Buddhist
+                        monastery at the site is an epitaph from the Northern Zhou <foreign xml:lang="zh">北周</foreign> dynasty (557–581), the stone of which was
+                        re-used in 1045 for another inscription.<note>The fragmentary Northern Zhou
+                            text on one of the narrow sides was studied by Kegasawa Yasunori
+                                <foreign xml:lang="zh">氣賀澤保規</foreign> in <ref type="biblio" target="Kegasawa1997b"/>, who holds that is was carved between 567
+                            and 572, and that it records marriage relations of grandsons of Tuoba Yu
+                                <foreign xml:lang="zh">拓跋育</foreign> (died 555).
+                            <!--(article translated into Chinese by Wang Weikun), <hi rend="italic">Famen Si de qiyuan yu Tuoba Yu: Cong Famen Si Bei Zhou beiwen lai fenxi</hi> <foreign xml:lang="zh">法門寺的起源與拓跋育從法門寺北周碑文來分析</foreign>. <hi rend="italic">Wenbo</hi> [DS1.C6 W456] 2 (1997)-->
+                        </note>
+                        More information on the early history of the site provides the <hi rend="italic">Stele Inscription with Preface of the Great Sage’s True
+                            Body Treasure Pagoda of the King <foreign xml:lang="sa">Aśoka</foreign>
+                            Monastery from the Sagely Reign of the Great
+                        Tang</hi><!--translation of the title after Sharf 2011, 55, note 6 --> (<hi rend="italic">Da Tang shengchao Wuyouwang Si dasheng zhenshen baota ming
+                            bing xu </hi>
+                        <foreign xml:lang="zh">大唐聖朝無憂王寺大聖真身寶塔碑銘并序</foreign>;
+                        hereafter: <hi rend="italic">True Body Treasure Pagoda Inscription</hi>),
+                        which is dated to 778.<note>This inscription is now lost. According to <ref type="biblio" target="Kegasawa1997b">95, note 1</ref>, it was
+                            destroyed during the Cultural Revolution. Epigraphical sources record
+                            the text of this stele. The earliest among them is <ref type="biblio" target="Jinshicuibian">1668–1672</ref>, by Wang Chang <foreign xml:lang="zh">王昶</foreign> (1725–1806). A modern transcription of
+                            this stele text has <ref type="biblio" target="LiangFuyi1990">96–101</ref>. </note> It reports that, in 555 (<foreign xml:lang="zh">大魏二年</foreign>),<note>Conversion of this date after <ref type="biblio" target="Kegasawa1997b">43</ref>.</note> the regional
+                        governor of Qi prefecture <foreign xml:lang="zh">岐州</foreign>, Tuoba Yu
+                            <foreign xml:lang="zh">拓跋育</foreign> (died 555), renovated religious
+                        monuments <!--(<foreign xml:lang="zh">廣以臺殿，高其閈閎</foreign>) -->at the site.
+                        Back then, people already believed that Fufeng County was one of the places
+                        in ancient China where the Mauryan King <foreign xml:lang="sa">Aśoka</foreign> (r. ca. 273–232 BCE) had Buddha relics deposited during
+                        his legendary erection of 84.000 stupas all over the world. The claim of
+                        being one of the monasteries founded by this first great patron of the
+                        Buddha-dharma conferred status on Famen Monastery. </p>
+                    <p>At the end of the <hi rend="italic">renshou </hi>
+                        <foreign xml:lang="zh">仁壽</foreign>era (601–604) of the Sui, Li Min <foreign xml:lang="zh">李敏</foreign> (576–614), a grandson-in-law of Emperor Wendi
+                        and descendant of the same Longxi <foreign xml:lang="zh">隴西</foreign> Li
+                        clan as the later Tang emperors, supervised more renovations at the site,
+                        which was at that time named Chengshi <hi rend="italic">
+                            <foreign xml:lang="sa">bodhi-maṇḍa</foreign>
+                        </hi> (Chengshi daochang <foreign xml:lang="zh">成實道場</foreign>). After the demise of the Sui, however, the
+                        monastery was devastated.</p>
+                    <p>In 618, the year the Tang dynasty was formally established, the monastery was
+                        renovated and became the home of eighty monks who had been ordained by the
+                        command of Li Shimin <foreign xml:lang="zh">李世民</foreign> (reigned as
+                        Taizong <foreign xml:lang="zh">太宗</foreign> 629–649), before the latter
+                        launched his victorious attack on the rebel forces of Xue Ju <foreign xml:lang="zh">薛舉</foreign> (died 618) at Fufeng Commandery. At that
+                        time, the monastery’s name was changed to Famen Monastery. The <hi rend="italic">Records of Miraculous Responses to the Three Jewels in
+                            China</hi> (<hi rend="italic">Ji Shenzhou sanbao gantong lu
+                            </hi>
+                        <foreign xml:lang="zh">集神州三寶感通録</foreign>) by Daoxuan <foreign xml:lang="zh">道宣</foreign> (596–667) provide an entry on the history of
+                        Famen Monastery from which we know that fire destroyed it not long
+                            after.<note>T#2106, 52: 406b26–c5.</note> In 631, Zhang [De]Liang
+                            <foreign xml:lang="zh">張[德]亮</foreign> (died 646),<note>Daoxuan refers
+                            to this man as Zhang Liang <foreign xml:lang="zh">張亮</foreign> (T#2106,
+                            52: 406c5–6<!--貞觀五年。岐州刺史張亮素有信向。來寺禮拜。但見古基曾無上覆奏-->), and so does Daoshi
+                                <foreign xml:lang="zh">道世</foreign> (d. 681) at T#2122, 53:
+                            586a29–b2). <!--至貞觀五年。岐州刺史張亮素有信向。來寺禮拜。但見故塔基曾無上覆。奏勅請望雲宫殿以蓋塔基--> The <hi rend="italic">True Body Treasure Pagoda Inscription</hi> gives his
+                            name as Zhang Deliang <foreign xml:lang="zh">張德亮</foreign>; see, for
+                            example, <ref type="biblio" target="LiangFuyi1990">98</ref>. </note>
+                        started an extensive renovation and asked for imperial <hi rend="nh">permission</hi> to erect a new pagoda above the foundations of an
+                        ancient stupa he had found.<note>
+                            <ref type="biblio" target="ChenJingfu1990">38–44</ref>, offers an extensive analysis of Daoxuan’s report and
+                            the <hi rend="italic">True Body Treasure Pagoda Inscription</hi> for the
+                            early history of Famen Monastery; recommendable summaries in English are
+                                <ref type="biblio" target="Sen2003">65–68</ref>, and <ref type="biblio" target="ChenJinhua2002a">37–48</ref>.</note>
+                    </p>
+                    <p>Although the scope of the 631 renovation is unclear, we know from the <hi rend="italic">True Body Treasure Pagoda Inscription</hi> that parts of
+                        this old pagoda were re-used in the construction of the wooden pagoda
+                        commissioned by Gaozong in 656.<note>
+                            <ref type="biblio" target="Chen_Bai_Han1991">62–64</ref>.</note> The involvement of
+                        monk Huigong in the construction of the new timber pagoda is attested in the
+                        same <hi rend="italic">True Body Treasure Pagoda Inscription</hi>, but also
+                        on the <hi rend="italic">Stele of the <foreign xml:lang="sa">Dhyāna</foreign> Master Huigong, Bhadanta</hi>. The first source
+                        relates: “There were <foreign xml:lang="sa">Dhyāna</foreign> Masters Huigong
+                        and Yifang, who, in accordance with a wise imperial decree, bought vast
+                        quantities of timber . . . <foreign xml:lang="zh">有禪師惠恭、意方等，遵睿旨，購宏材</foreign>,” and the second source declares: “In the
+                        first year of the <hi rend="italic">xianqing</hi> era (656), [Emperor
+                        Gaozong] donated three thousand rolls of silk to provide for the renovation
+                        of the stupa. He ordered the master [Huigong] to construct . . . and put an
+                        end to latent [i.e. not yet manifested] causes <foreign xml:lang="zh">顯慶首年，施絹三千匹，修營塔廟，敕師結□，□訖冥因</foreign>.”</p>
+
+                    <p>The academic community feels confident that Emperor Gaozong bestowed upon
+                        Huigong the title of “Inspector of the Buddhist Pagoda, Bhadanta” (<hi rend="italic">jianjiao ta dade </hi>
+                        <foreign xml:lang="zh">檢校佛塔大德</foreign>) after his successful completion of the impressive
+                        pagoda. Bricked in the ceiling of the underground chamber, another stele
+                        fragment has survived that mentions this title (fig. <ptr target="FMS_caitya_DSC8088_1.jpg"/>). The fragment measures 74 cm in
+                        height, 58 cm in width, and it is 11 cm thick. In the shape of a short stele
+                        with round head, its front side shows two female servants standing in front
+                        of a closed door, a common motif in funeral monuments. The door is framed by
+                        a band of auspicious clouds, and on both sides, a figure in armour is on
+                        guard. The round stele head is decorated with more clouds, and two flying
+                            <hi rend="italic">apsara</hi>s. The large field of script in the center
+                        has six text columns with four characters each. The inscription reads: “<hi rend="italic">Caitya</hi> Pagoda of the Inspector of the Buddhist
+                        Pagoda, <foreign xml:lang="sa">Dhyāna</foreign> Master Huigong, Bhadanta of
+                        Famen Monastery in Qiyang County in Qi Prefecture of the Great Tang” (<hi rend="italic">Da Tang Qi­zhou Qiyang Xian Famen Si jianjiao Fo ta dade
+                            chanshi Huigong zhiti zhi ta </hi>
+                        <foreign xml:lang="zh">大唐岐州岐陽縣法門寺檢校佛塔大德禪師慧恭支提之塔</foreign>; hereafter: <hi rend="italic">caitya</hi> pagoda).<note>
+                            <ref type="biblio" target="Famensi_kaogufajue_baogao2007">46</ref>. A photograph of the
+                            actual stone is published in <ref type="biblio" target="ZhangZong2013">fig. 11.1</ref>. A rubbing taken from the front side of the stone
+                            fragment is published in <ref type="biblio" target="Famensi_kaogufajue_baogao2007">47, fig. 35</ref>.
+                        </note>
+                    </p>
+                    <p>This fragment was once part of a tomb pagoda, and thus scholars have argued
+                        that the <hi rend="italic">caitya</hi> pagoda was erected after Huigong’s
+                        death. As the title “Inspector of the Buddhist Pagoda” matches the
+                        information given about Huigong’s involvement in the erection of the Famen
+                        pagoda, the <hi rend="italic">caitya</hi> pagoda inscription is taken as
+                        evidence that such a title was bestowed upon Huigong. Although the
+                        inscriptions complement each other neatly, nobody so far paid any attention
+                        to the fact that the <hi rend="italic">caitya</hi> pagoda inscription uses a
+                        different character in Huigong’s name, <hi rend="italic">hui </hi>
+                        <foreign xml:lang="zh">慧</foreign> instead of <hi rend="italic">hui
+                            </hi>
+                        <foreign xml:lang="zh">惠</foreign>.</p>
+                    <p>The title “Inspector of the Buddhist Pagoda,” however, may also have been
+                        carved on the stele head of the <hi rend="italic">Stele of the <foreign xml:lang="sa">Dhyāna</foreign> Master Huigong, Bhadanta</hi>, to
+                        which we now turn. Due to damage, the right-hand part of the stele title is
+                        missing today, yet it probably contained four more characters, so that the
+                        complete title was made up of three text columns with four characters per
+                        column. In this way, the original stele title may be reconstructed as <hi rend="italic">Stele of the Inspector of the Buddhist Pagoda, <foreign xml:lang="sa">Dhyāna</foreign> Master Huigong, Bhadanta</hi> (<hi rend="italic">Jianjiao Fo ta chanshi Huigong dade zhi bei </hi>
+                        <foreign xml:lang="zh">檢校佛塔禪師惠恭大德之碑</foreign>).</p>
+                    <figure xml:id="FMS_Huigong_Stele_DSC7962.JPG" rend="center">
+                        <head>Front side of the <hi rend="italic">Stele of the Dhyāna Master
+                                Huigong, Bhadanta</hi>; photograph taken in 2023</head>
+                        <head xml:lang="zh">《惠恭碑》碑陽。2023年拍攝</head>
+                        <graphic url="FMS_Huigong_Stele_DSC7962.JPG"/>
+                    </figure>
+
+                    <figure xml:id="FMS_front_head_DSC8029.jpg" rend="center">
+                        <head>Front side of the stele head with fragmented stele title and coiling
+                            dragons; photograph taken in 2023</head>
+                        <head xml:lang="zh">帶有碑額殘片與纏龍紋的《惠恭碑》碑首正面。2023年拍攝</head>
+                        <graphic url="FMS_front_head_DSC8029.jpg"/>
+                    </figure>
+                </div>
+
+
+                <div>
+                    <head>Huigong’s Stele</head>
+                    <p>When it was discovered during the archaeological exploration in 1987, the <hi rend="italic">Stele of the <foreign xml:lang="sa">Dhyāna</foreign>
+                            Master Huigong,
+                        Bhadanta</hi><!--(<hi rend="italic">Chanshi Huigong dade zhi bei </hi><foreign xml:lang="zh">禪師惠恭<supplied>大</supplied>德之碑</foreign>)-->
+                        was bricked into the stone wall of the underground palace. At that time, it
+                        had already been broken into several pieces. The pieces have now been
+                        assembled into a stele that measures 200 cm in height, 75 cm in width, and
+                        23 cm in depth. The assembled fragments are stabilized with steel brackets.
+                        The stele used to be displayed close to a wall in the museum with the sutra
+                        inscription facing the visitor, but recently it was turned around to
+                        showcase the inscription of Huigong. Half of the round stele head is lost,
+                        but the heads, legs, and parts of the bodies of coiling dragons have
+                        survived. Thus, a pair of dragons once framed a central tablet with the
+                        title of the stele at its front side (fig. <ptr target="FMS_front_head_DSC8029.jpg"/>). The central tablet at the rear
+                        side carries no inscription, but is decorated with Buddhist images instead
+                        (fig. <ptr target="FMS_rear_head_DSC_6267.TIF"/>). Three bodhisattva figures
+                        rest on lotus blossoms, the stalks of which rise from a common source,
+                        probably the lotus throne of a Buddha figure that is now lost. At the
+                        right-hand side, a full-grown bodhisattva stands on his lotus with hands
+                        folded in <hi rend="italic">
+                            <foreign xml:lang="sa">añjali
+                            mudrā</foreign>
+                        </hi>. Below is a mid-sized, kneeling bodhisattva, and a
+                        much smaller bodhisattva figure sits with legs folded on another lotus
+                        blossom above. The representation seems to imply rebirth in a pure land,
+                        where those reborn run through different stages.</p>
+                    <p>The surviving narrow side of the stele is decorated with a line drawing (fig.
+                            <ptr target="FMS_Huigong_Stele_linke-Seite_Zeichnung_klein.tif"/>) that
+                        shows from bottom to top some densely layered mountain peaks, above which a
+                        lion appears, biting its own tail (fig. <ptr target="FMS_Huigong_Stele_linke-Seite_oben_DSC8050.tif"/> and fig. <ptr target="FMS_Huigong_Stele_linke-Seite_unten_DSC8051.tif"/>). The middle
+                        part depicts an elderly monk with a halo, who is surrounded by auspicious
+                        clouds and flowers and holds a small container with open lid in front of his
+                        chest. Around his halo, curling clouds rise further above, where a Buddha
+                        sits in meditation posture on a lotus throne.<note>A drawing of this
+                            decoration is published in <ref type="biblio" target="Famensi_kaogufajue_baogao2007">48, fig. 36</ref>.</note>
+                    </p>
+                    <p>At the other side of the stele, the narrow edge has been lost by damage. The
+                        text of the <hi rend="italic">Deathbed Injunction Sutra</hi> that was carved
+                        on the <hi rend="italic">verso</hi> side of the stele (discussed below) can
+                        help with the reconstruction of the original width of the stele body: To
+                        finish the sutra text, one more text column needs to be added. In case the
+                        text had a rear title carved, another column is needed. We know from the
+                        inscription on the front side, that Huigong also wanted to carve the <hi rend="italic">Heart Sutra</hi>. In the translation attributed to
+                        Xuanzang <foreign xml:lang="zh">玄奘</foreign> (600/602–664; T#251), the <hi rend="italic">Heart Sutra</hi> counts 240 characters without title. That
+                        would make four more text columns (in the extant grid of 68 characters per
+                        column) to be added after the completed <hi rend="italic">Deathbed
+                            Injunction Sutra</hi>. It is not clear, however, if the <hi rend="italic">Heart Sutra</hi> really followed after the <hi rend="italic">Deathbed Injunction Sutra</hi>. Inferred from the symmetry
+                        of the stele, there was originally enough space for the text, but it may as
+                        well have been carved on the now missing narrow side of the stele, or not
+                        carved at all.<note>Not carving a sutra text that is announced in a votive
+                            inscription may not be as unusual as it appears. The same phenomena can
+                            be observed in the Xianling Shrine inscriptions, see pp. <ptr type="infra" target="missing_sutra_start missing_sutra_end"/> in the
+                            present volume.</note>
+                    </p>
+                    <p>Reconstruction of the original width of the stele body gives us an idea about
+                        how much text is missing at the beginning of the <hi rend="italic">Stele of
+                            the <foreign xml:lang="sa">Dhyāna</foreign> Master Huigong,
+                            Bhadanta</hi> inscription. According to the situation on the rear side
+                        of the stele, this should have been at least one text column, but no more
+                        than six columns. In our present transcription of the text, however, we only
+                        recorded text columns with surviving characters.<note>See pp. <ptr type="infra" target="Huigong_transcription_start Huigong_transcription_end"/> in the present volume.</note>
+                    </p>
+                    <p>Due to its fragmented state, the text of the
+                        <!--<hi rend="italic">Stele of the <foreign xml:lang="sa">Dhyāna</foreign> Master Huigong, Bhadanta</hi>-->inscription
+                        is hard to understand. The first question that needs to be clarified is that
+                        of the stele’s original function or purpose. While the fragmented title and
+                        some parts of the inscribed text lead to the assumption that the inscription
+                        is a memorial text for a deceased monk in the “account of conduct” (<hi rend="italic">xingzhuang </hi>
+                        <foreign xml:lang="zh">行狀</foreign>) genre, scholars have been puzzled by
+                        the fact that the monk in question, Huigong, claims to have erected the
+                        stele himself. A signature is added to the date (corresponding either to
+                        October 18, or December, 17, 689) in the second to last line, which reads:
+                            <quote>. . . erected by monk Huigong of Famen Monastery <foreign xml:lang="zh">法門寺僧惠恭樹</foreign>.</quote> If this reading is correct,
+                        Huigong had the stele himself erected during his lifetime, and the purpose
+                        of the stele can not have been memorial in the first
+                        place.<!-- Transcriptions of the stele text are provided by Chen Jingfu 陳竟富  ChenJingfu1990; Li Faliang 李发良：《法门寺志》，陕西人民教育出版社1994 年版。(?) Han Jinke 韩金科：《法门寺文化史》，五洲传播出版社1998 年版，第275-278 页。-->
+                    </p>
+
+                </div>
+                <!--<div rend="figure-block">
+                    <figure xml:id="FMS_Huigong_Stele_Vorderseite_Reko_NEU.tiff" rend="left">
+                        <head>Rekonstruction of the front side of the <hi rend="italic">Stele of the
+                                Dhyāna Master Huigong, Bhadanta</hi>; photograph taken in
+                            2023</head>
+                        <head xml:lang="zh">zh caption</head>
+                        <graphic url="FMS_Huigong_Stele_Vorderseite_Reko_NEU.tiff"/>
+                    </figure>
+
+                    <figure xml:id="FMS_Huigong_Stele_Rueckseite_Reko_NEU.tiff" rend="left">
+                        <head>Rekonstruction of the back side of the <hi rend="italic">Stele of the
+                                Dhyāna Master Huigong, Bhadanta</hi>; photograph taken in ????
+                            (Fremdfoto)</head>
+                        <head xml:lang="zh">zh caption</head>
+                        <graphic url="FMS_Huigong_Stele_Rueckseite_Reko_NEU.tiff"/>
+                    </figure>
+                </div>-->
+
+                <div>
+                    <p>The problem of by whom and why the stele text was written is much debated
+                        among scholars.<note>See the “Discussion” of FM 1.1.</note> Shen Haibo
+                            <foreign xml:lang="zh">沈海波</foreign> pointed at the possibility that the
+                        signature below the text might as well be understood as “. . . reverently
+                        erected by Senghui of Famen Monastery <foreign xml:lang="zh">法門寺僧惠恭樹</foreign>.” That leaves the possibility that a so-far unknown
+                        disciple of Huigong erected the stele for his deceased teacher. Yet this
+                        assumption does not solve all problems. While the inscription gives some
+                        dates and place names that help to form an idea of Huigong’s life before he
+                        received the imperial command to construct a new pagoda for the monastery in
+                        656, it does not say a single word about his death.</p>
+                    <p>The question of Huigong’s authorship and the chronology of his life are
+                        equally debated. The present English translation of the text considers these
+                        problems under three new premises:</p>
+                    <p>
+                        <anchor xml:id="MasterShen_start"/>First, the extreme laudatory vocabulary
+                        found in the text part that describes the events at Cimen Monastery, where
+                        Huigong received his education, does not at all refer to Huigong himself,
+                        but to his cherished teacher, <foreign xml:lang="sa">Dhyāna</foreign> Master
+                        Shen <foreign xml:lang="zh">審禅師</foreign>.</p>
+                    <p>Second, Huigong’s intimate friend Huicheng <foreign xml:lang="zh">惠乘</foreign> of Shengguang Monastery <foreign xml:lang="zh">勝光寺</foreign>, who is said to have died suddenly, has so far been
+                        misidentified as the eminent monk Huicheng <foreign xml:lang="zh">慧乘</foreign> of the same monastery. The latter has a biography in the
+                            <hi rend="italic">Sequel to the Biographies of Eminent Monks</hi> (<hi rend="italic">Xu gaoseng zhuan </hi>
+                        <foreign xml:lang="zh">續高僧傳</foreign>; T#2060, 50: 633b03–634c10), which reports that he died
+                        in 630 at the age of 76. The age difference between Huigong and this eminent
+                        monk, as well as the fact that he died already in 630, has caused many
+                        problems in the reconstruction of Huigong’s life. The present translators
+                        believe that Huigong met another monk from the same monastery while he was
+                        on a fund-raising mission after he had received the order to build a pagoda
+                        in 656.</p>
+                    <p>Third, the present translation pays tribute to the fact that Huigong was
+                        educated according to the teachings of Xinxing and his followers, often
+                        known as the Three Levels Teaching (<hi rend="italic">sanjie jiao </hi>
+                        <foreign xml:lang="zh">三階教</foreign>). This assumption was first explored in
+                        full by Yang Weizhong <foreign xml:lang="zh">楊維中</foreign>.<note>See, for
+                            particular, <ref type="biblio" target="YangWeizhong1999"/>, and <ref type="biblio" target="ZhangZong2013">148–149; 224–227</ref>, who
+                            follows suit.</note> Huigong, who endorsed elements of Xinxing’s
+                        teachings all his life, eventually pursued the erection of a stele “in order
+                        to enlighten those who are not yet awakened <foreign xml:lang="zh">昭其未悟</foreign>.” Taking the above three points into consideration, an
+                        outline of the stele text—and the life of Huigong—can be described as
+                        follows:</p>
+                    <p>The initial text part, of which only the word “Thus-Come One” has remained,
+                        probably contained a general praise of the coming into the world of the
+                        Buddha, and the spread of the Buddhist Dharma to China. Then the text gives
+                        a history of the place, present Famen Monastery. It reconnects to ancient
+                        India by explaining that the original name of the monastery was <foreign xml:lang="sa">Aśoka</foreign> Monastery <foreign xml:lang="zh">阿育王寺</foreign>. The story of the conversion of this king is briefly
+                        narrated, and also his subsequent distribution of Buddha relics all over the
+                        world. Famen Monastery also received one portion of these true body
+                        relics.</p>
+                    <p>The next passage of the inscription introduces <foreign xml:lang="sa">Dhyāna</foreign> Master Huigong, who settled there. His secular name
+                        and ancestry is mentioned, and his personality is first given a summary
+                        praise, before his life is described in more detail. We learn that Huigong
+                        joined the <hi rend="italic">
+                            <foreign xml:lang="sa">saṃgha</foreign>
+                        </hi> as
+                        a child, and that despite his youth, he already showed great enthusiasm. </p>
+                    <p>At the age of fourteen, he entered Cimen Monastery (Cimen Si <foreign xml:lang="zh">慈門寺</foreign>) at the capital, a well-known center for
+                        followers of Xinxing, where he became the disciple of <foreign xml:lang="sa">Dhyāna</foreign> Master Shen. Then follows an outline of particular
+                        teachings, probably a summary of what Master Shen taught in the tradition of
+                        Xinxing at Cimen Monastery. This master had himself practiced ten years of
+                        austerities, and he had become “the lodestar of the <hi rend="italic">buddha-dharma</hi> and a lamp for the dark destinies <foreign xml:lang="zh">佛法之機衡，幽途之炬燭</foreign>”; his fame spread near and far.</p>
+                    <p>Therefore, Huigong threw himself at the feet of Master Shen to become his
+                        disciple and to “be blessed with [the opportunity of] asking about the Way
+                        (path) in person <foreign xml:lang="zh">親承問道</foreign>.”<anchor xml:id="MasterShen_end"/> This is followed by a brief description of
+                        what Huigong learned during his time at Cimen Monastery. He practiced three
+                        years of meditation, got acquainted with Three Levels doctrine, and resolved
+                        to “set out to rouse the benighted multitudes <foreign xml:lang="zh">將擊羣蒙</foreign>.” Thus, he started to teach; first, the most basic
+                        teachings like the Four Noble Truths.</p>
+                    <p>When he turned twenty-three, Huigong resettled to Famen Monastery. Because
+                        his obeisance to the monastic discipline was flawless, the number of his
+                        disciples constantly grew.
+                        <!--The text implies a distinction among his disciples: some are called
+                        “superior” (<hi rend="italic">shangshi </hi>
+                        <foreign xml:lang="zh">上士)</foreign>, and some “ordinary” (<hi rend="italic">zhong­yong </hi><foreign xml:lang="zh">中庸</foreign>). Separation of community
+                        members according to capacity was common practice within the Three Levels
+                                movement.<note><ref type="biblio" target="Hubbard2001">145–146</ref>.</note>-->
+                        Huigong grounded his teachings on the two pillars of meditation (<hi rend="italic">
+                            <foreign xml:lang="sa">dhyāna</foreign>
+                        </hi>; <hi rend="italic">chan </hi>
+                        <foreign xml:lang="zh">禅</foreign>) and wisdom
+                            (<hi rend="italic">dinghui </hi>
+                        <foreign xml:lang="zh">定慧</foreign>). To
+                        this end, he established a separate <hi rend="italic">
+                            <foreign xml:lang="sa">dhyāna</foreign>
+                        </hi> cloister (<hi rend="italic">bie an chan­yuan
+                            </hi>
+                        <foreign xml:lang="zh">别安禅院</foreign>) in the monastery
+                            compound.<note>It is hard to decide if this separation was simply based
+                            on the need to have a place for meditation practices, or if the
+                            foundation of this <hi rend="italic">
+                                <foreign xml:lang="sa">dhyāna</foreign>
+                            </hi> cloister already meant an institutional
+                            separation of followers of Xinxing from other members of the Buddhist
+                            community, a practice that was criticized and finally forbidden by
+                            imperial decree in 725, see <ref type="biblio" target="Hubbard2001">214–215</ref>.</note> The text also mentions his practice of
+                        constant veneration of the stupa. In this context, it reports about a public
+                        display of relics at the end of the <hi rend="italic">zhenguan </hi>
+                        <foreign xml:lang="zh">貞觀</foreign> (627–649) era, an event that is not
+                        known from other sources. On this occasion, Huigong burned two of his
+                        fingers as an offering. </p>
+                    <p>Next, the inscription praises the accomplishments of Emperor Gaozong, who had
+                        died in 683, six years before the stele was erected. In 656 (<foreign xml:lang="zh">高宗顯慶元年</foreign>), Gaozong donated three thousand rolls of
+                        silk to the monastery and ordered Huigong to take care of the renovation of
+                        the pagoda. Because the pagoda was understood as a monument first built by
+                            <foreign xml:lang="sa">Aśoka</foreign>, the emperor imagined the
+                        appearance of the finished pagoda “as if it had been transported [from the
+                        homeland of the Buddha] a second time by supernatural powers <foreign xml:lang="zh">若神功之再運</foreign>,” and he commanded to build it “in
+                        response to the numinous archetype, as if it had been built anew by the
+                        Wheel-Turning King [<foreign xml:lang="sa">Aśoka</foreign>] <foreign xml:lang="zh">感靈儀而示見，如輪王之重修</foreign>.”</p>
+                    <p>By contrast to the <hi rend="italic">True Body Treasure Pagoda
+                            Inscription</hi> of 778, which abounds with architectural vocabulary
+                        when it describes how the renovation of the pagoda was realized, the Huigong
+                        stele inscription focuses on the religious efforts it took to complete the
+                        project. The only concrete measure mentioned in the text is that Huigong
+                        “collected a multitude of Dharma treasures from leading masters as numerous
+                        as the sea <foreign xml:lang="zh">集衆法寶，如海導師</foreign>.” It was probably
+                        necessary to raise more funds from the <hi rend="italic">
+                            <foreign xml:lang="sa">saṃgha</foreign>
+                        </hi> to complete the renovation
+                        project.</p>
+                    <figure xml:id="FMS_Huigong_Stele_linke-Seite_oben_DSC8050.tif" rend="left">
+                        <head>Detail of line drawing at the top of the left narrow side of the
+                            stele; photograph taken in 2023</head>
+                        <head xml:lang="zh">《惠恭碑》碑側上端綫刻圖局部。2023年拍攝</head>
+                        <graphic url="FMS_Huigong_Stele_linke-Seite_oben_DSC8050.tif"/>
+                    </figure>
+
+                    <!-- <figure xml:id="FMS_Huigong_Stele_linke-Seite.jpg" rend="left">
+                        <head>Left narrow side of the stele of Huigong; photograph taken in 2023</head>
+                        <head xml:lang="zh">慧恭之碑。2023年拍攝</head>
+                        <graphic url="FMS_Huigong_Stele_linke-Seite.jpg"/>
+                        </figure> -->
+                    <p>
+                        <anchor xml:id="shanyou"/>At that point in the text, Huicheng of Shengguang
+                        Monastery enters the scene, a man “equal in virtue and comparable in his
+                        understanding of the teaching <foreign xml:lang="zh">同德比義</foreign>,” who
+                        acted as good spiritual mentor (<hi rend="italic">
+                            <foreign xml:lang="sa">kalyāṇamitra</foreign>
+                        </hi>; <hi rend="italic">shanyou </hi>
+                        <foreign xml:lang="zh">善友</foreign>) for Huigong. Their
+                        friendship is compared to that between the Buddha’s great disciples <foreign xml:lang="sa">Śāriputra</foreign> and <foreign xml:lang="sa">Kāśyapa</foreign>, or to that between two of the greatest bodhisattva
+                        figures, <foreign xml:lang="sa">Mañjuśrī</foreign> and Samantabhadra. The
+                        sudden death of Huicheng is lamented by the author, who—although he has been
+                        writing so far in third person singular—seems to speak from a personal
+                        perspective for the first time when he “resents that [we will] no longer
+                        clarify [the teachings] together <foreign xml:lang="zh">恨不兼明</foreign>.”</p>
+                    <p>The carving of the stele was a direct result of this loss. “Therefore, the
+                        stone was carved and the sutras inscribed, in order to enlighten those who
+                        are not yet awakened <foreign xml:lang="zh">故勒石題經，昭其未悟</foreign>.” Then the
+                        author of the text raises two topics that need to be fully understood in
+                        order to bring about awakening to those not yet enlightened: meditation (<hi rend="italic">
+                            <foreign xml:lang="sa">dhyāna</foreign>
+                        </hi>; <hi rend="italic">chan </hi>
+                        <foreign xml:lang="zh">禪</foreign>) and
+                        discipline (<hi rend="italic">
+                            <foreign xml:lang="sa">śīla</foreign>
+                        </hi>;
+                            <hi rend="italic">shiluo </hi>
+                        <foreign xml:lang="zh">尸羅</foreign>).
+                        Practicing both enables practitioners to eventually realize emptiness, but
+                        also, and more importantly, to understand the true meaning of the Buddhist
+                        scriptures, to “recognize the meaning and be free from [mere] words <foreign xml:lang="zh">觀義忘言</foreign>.” </p>
+                    <p>The next paragraph contains an announcement by the author (“therefore, it
+                        shall be known <foreign xml:lang="zh">故知</foreign>”) about the unbroken
+                        availability of the Buddhist teachings, followed by his formulation of a vow
+                            (<hi rend="italic">yuan </hi>
+                        <foreign xml:lang="zh">願</foreign>), in
+                        which he gives expression to his hopes that meditation and virtue, i.e.,
+                        accomplishment of <hi rend="italic">
+                            <foreign xml:lang="sa">śīla</foreign>
+                        </hi>, will be thriving as a result of the admonishments
+                        he has to offer. At the same time, he is anxious about the outcome of his
+                        mission, because “[this] disciple has studied in gratitude the garden of
+                        scriptures, yet his talents are not those of a learned person <foreign xml:lang="zh">弟子學謝文園，才非武庫</foreign>.” </p>
+                    <figure xml:id="FMS_Huigong_Stele_linke-Seite_unten_DSC8051.tif" rend="float-top">
+                        <head>Detail of line drawing at the bottom of the left narrow side of the
+                            stele; photograph taken in 2023</head>
+                        <head xml:lang="zh">《惠恭碑》碑側下端綫刻圖局部。2023年拍攝</head>
+                        <graphic url="FMS_Huigong_Stele_linke-Seite_unten_DSC8051.tif"/>
+                    </figure>
+                    <p>
+                        <anchor xml:id="maxims"/>After such prayers, the author finally dares to
+                        compose his maxims (<hi rend="italic">ming </hi>
+                        <foreign xml:lang="zh">銘</foreign>) in verse, which he divides into seven
+                        sections, numbered one (<hi rend="italic">qi yi </hi>
+                        <foreign xml:lang="zh">其一</foreign>) to seven (<hi rend="italic">qi qi </hi>
+                        <foreign xml:lang="zh">其七</foreign>). He follows here a particular literary style
+                        that promotes verses to elaborate on the nature of awakening for the benefit
+                        of future generations. The most famous representative of this style is the
+                            <hi rend="italic">Faith-Mind Maxim</hi> (<hi rend="italic">Xin xin ming
+                            </hi>
+                        <foreign xml:lang="zh">信心銘</foreign>; T#2010) attributed to the
+                        third Chan patriarch Sengcan <foreign xml:lang="zh">僧璨</foreign> (d. 606).
+                        The <hi rend="italic">Faith-Mind Maxim</hi>, a “profound and practical
+                        essence of Buddhism,”<note>
+                            <ref type="biblio" target="Yoshida1999">116</ref>.</note> contains a total of 36 verses, which are not divided
+                        into sections by numbers, but which nevertheless constitute seven divisions:
+                        The core argument is structures around five topics, which are added by a
+                        preface and a conclusion.<note>See <ref type="biblio" target="Yoshida1999">116–121</ref>.</note> In structure and content, the seven numbered
+                        maxims of the present stele text are comparable, although they are shorter
+                        and arrange only 14 verses in pairs:</p>
+
+                    <p>The first maxim introduces <hi rend="italic">
+                            <foreign xml:lang="sa">prajñā</foreign>
+                        </hi> (wisdom) and <hi rend="italic">
+                            <foreign xml:lang="sa">śīla</foreign>
+                        </hi> (monastic discipline) as points of
+                        departure for those who “only ask to be saved from drowning <foreign xml:lang="zh">誰救淪溺</foreign>.”</p>
+                    <p>The second maxim praises the indestructible nature of the mind, from which
+                        the wisdom that all things are empty arises, so that, “in reality, there are
+                        no beings [to be saved] <foreign xml:lang="zh">實無衆生</foreign>.” </p>
+                    <p>The third maxim explains awakening as the metaphor of the mind transcending
+                        the worldly stupa (<hi rend="italic">shi</hi>[<hi rend="italic">jian</hi>]
+                            <hi rend="italic">ta</hi>
+                        <foreign xml:lang="zh">世［間］塔</foreign>). When extreme views like those of
+                        annihilation and permanence (<hi rend="italic">duanchang </hi>
+                        <foreign xml:lang="zh">斷常</foreign>) are overcome, “one clearly sees the numinous
+                        stupa <foreign xml:lang="zh">顯見靈塔</foreign>.” Huigong here comes to terms
+                        with his own visionary experience when seeing the Buddha relics and making
+                        offerings to them.</p>
+
+                    <p>The fourth maxim outwardly promotes the particular teachings of Xinxing—the
+                        four reliances (<hi rend="italic">si yi </hi>
+                        <foreign xml:lang="zh">四依</foreign>)—to attain salvation in the present dark age of the
+                        Decline of the Dharma (<hi rend="italic">mofa </hi>
+                        <foreign xml:lang="zh">末法</foreign>), which follows after the periods of Correct (<hi rend="italic">zhengfa </hi>
+                        <foreign xml:lang="zh">正法</foreign>) and
+                        Semblance Dharma (<hi rend="italic">xiangfa </hi>
+                        <foreign xml:lang="zh">象法</foreign>). While the latter two terms are named in the inscription,
+                        the characters that once indicated the notion of the Decline of the Dharma
+                        did not survive in the second part of the first verse. The second verse is
+                        about “popularizing precepts and monastic discipline, and beating the Dharma
+                        drum <foreign xml:lang="zh">弘揚誡律。重振法鼓</foreign>.”</p>
+                    <p>To complement the motif of discipline (<hi rend="italic">jie lü </hi>
+                        <foreign xml:lang="zh">誡律</foreign>) raised in the fourth maxim, the fifth
+                        describes the role of the mind in the quest for salvation, namely, “to set
+                        alight the torch of wisdom in the beginning, and to rise the wind of
+                        precepts in the end <foreign xml:lang="zh">始明惠炬，終揚戒風</foreign>.” </p>
+                    <p>The sixth maxim likens the stele to a “heavenly work <foreign xml:lang="zh">天工</foreign>,” which invites all beings to take note of the above
+                        admonishments. “Those who have lost the way <foreign xml:lang="zh">迷津</foreign>,” a general term for deluded beings of our present age,
+                        are encouraged to “take refuge in the hundred scriptures <foreign xml:lang="zh">歸依百部</foreign>,” but also to “quiet the waters [of the
+                        mind] <foreign xml:lang="zh">定水</foreign>.”</p>
+                    <p>The seventh maxim sums up the condition of the present world as the “realm
+                        [made of] dust that is shrouded in darkness <foreign xml:lang="zh">塵界雖暗</foreign>,” but it also assures its readers that “the Dharma eye
+                        perpetuates . . . <foreign xml:lang="zh">法眼恒□</foreign>,” and that “sentient
+                        beings are [nevertheless] exhaustively blessed <foreign xml:lang="zh">福盡有情</foreign>.”</p>
+                    <p>The inscription ends by giving the date of the erection of the stele, the
+                        first year of the <hi rend="italic">yongchang</hi>
+                        <foreign xml:lang="zh">永昌</foreign> era (689), and the signature of Huigong. Below, the
+                        damaged name of another person appears, who also made offerings.</p>
+
+                    <figure xml:id="FMS_Huigong_Stele_linke-Seite_Zeichnung_klein.tif" rend="left">
+                        <head>Left narrow side of the stele of Huigong; drawing after <ref type="biblio" target="Famensi_kaogufajue_baogao2007"/>
+                        </head>
+                        <head xml:lang="zh">慧恭之碑碑左側面綫圖。採自《法門寺考古發掘報告》<ref type="biblio" target="Famensi_kaogufajue_baogao2007"/>
+                        </head>
+                        <graphic height="250mm" url="FMS_Huigong_Stele_linke-Seite_Zeichnung_klein.tif"/>
+                    </figure>
+                    <p>The above reading of the stele text yields the following life dates for
+                        Huigong: Because we know that he entered Famen Monastery at the age of 23,
+                        and because the relics were washed at the end of the <hi rend="italic">zhenguan</hi> era (627–649), we may assume that he was at least 24
+                        years old in 649, which gives 625 as <hi rend="italic">ante quem</hi> date
+                        for his birth, but he may as well have been born many years before
+                                625.<note>
+                            <ref type="biblio" target="YangWeizhong1999">83</ref>,
+                            holds that Huigong stayed at Famen Monastery for at least ten years
+                            before this big event. He further thinks that Huigong entered Famen
+                            Monastery not earlier than 631, yet this assumption is based on his
+                            (mis)identification of Huicheng as the monk who died in the same
+                            year.</note>
+                        <anchor xml:id="alive"/>In 689, when the stele was erected, he was still
+                        alive, but already an old man, probably in his seventies or eighties.</p>
+                    <p>In sum, Huigong appears as a monk educated in the tradition of the teachings
+                        of Xinxing<!-- <foreign xml:lang="zh">信行</foreign> (540–594)-->, but
+                        nevertheless saw himself primarily as a <foreign xml:lang="sa">Dhyāna</foreign> Master. He is well aware that it is necessary to study
+                        the Buddhist scriptures in order to find a way to salvation in an age farer
+                        removed from the Buddha than ever before. While he recommends to “take
+                        refuge in the hundred scriptures,” he admonishes that it is necessary to
+                        “recognize their meaning and be free from [mere] words.” This attitude
+                        towards the transmitted words of the Buddha fits well with what Xin­xing
+                        taught. Xinxing, whose main preoccupation was the proper use of Buddhist
+                        scripture, combed through Mahayana scriptures in search of key words and
+                        clues to identify those teachings from which deluded beings of the third
+                        level could still profit.<note>See <ref type="biblio" target="Brandstadt2020"/>.</note> Yet by contrast with Xinxing,
+                        Huigong’s “talents are not those of a learned person.” For “guiding [beings]
+                        well <foreign xml:lang="zh">爲善誘</foreign>,” Huigong offers his abilities and
+                        experience as a <foreign xml:lang="sa">Dhyāna</foreign> Master. While the
+                        death of his close friend Huicheng, someone who shared his sentiments and
+                        views, may have been the impetus to erect a stele, the main message of this
+                        stele is not Huigong’s “account of conduct,” but his self-authored seven
+                        maxims on how to find a way to salvation by wisdom and the practice of
+                        meditation. If we further take Huigong’s alleged lack in literary talents to
+                        be more than just modesty, we may suggest that he had help with composing
+                        the text of his stele. Two allusions to <hi rend="italic">Zhuangzi</hi>
+                        could be identified in the inscription. The first is found in the brief
+                        laudation of Huigong’s spiritual achievements when his person is introduced
+                        for the first time. This part may well have been written by one of his
+                        disciples. Layman Guo [. . .] [. . .] <foreign xml:lang="zh">郭□□</foreign>,
+                        who signed at the very end of the stele as someone who “whole-heartedly made
+                        offerings <foreign xml:lang="zh">一心供養</foreign>,” comes forward as a
+                        candidate. </p>
+                </div>
+                <div>
+                    <head>Sutra Texts</head>
+                    <p>The inscription of the <hi rend="italic">Stele of the <foreign xml:lang="sa">Dhyāna</foreign> Master Huigong, Bhadanta</hi> names the titles of
+                        the sutras that were carved: the <hi rend="italic">Deathbed Injunction Sutra </hi>
+                        <foreign xml:lang="zh">遺教經</foreign> and the <hi rend="italic">Heart Sutra </hi>
+                        <foreign xml:lang="zh">般若心經</foreign>. Only the first can be located on the
+                        rear side of the stele. It is unclear whether the second was lost due to
+                        damage, or whether it was never carved at all. The selection of these
+                        particular sutra texts resonate with topics raised in the stele inscription
+                        on the front side:<note>This was already suggested in <ref type="biblio" target="YangWeizhong1999">90</ref>.</note> The <hi rend="italic">Deathbed Injunction Sutra</hi> represent monastic discipline, <hi rend="italic">
+                            <foreign xml:lang="sa">śīla</foreign>
+                        </hi>, and the <hi rend="italic">Heart Sutra</hi> represents wisdom, <hi rend="italic">
+                            <foreign xml:lang="sa">prajñā</foreign>
+                        </hi>. Both <hi rend="italic">
+                            <foreign xml:lang="sa">prajñā</foreign>
+                        </hi> and <hi rend="italic">
+                            <foreign xml:lang="sa">śīla</foreign>
+                        </hi> are also
+                        referred to in Huigong’s first maxim.</p>
+                    <div>
+                        <head>The <hi rend="italic">Deathbed Injunction Sutra</hi>
+                        </head>
+                        <p>
+                            <anchor xml:id="FMS_deathbed_start"/>Due to the partial loss of stone,
+                            the sutra text carved on the rear side of the stele has neither front
+                            nor end title, and about one fifth of the original text is missing, in
+                            particular in the topmost part of the stele.<note>A rubbing of this side
+                                of the stele was published in <ref type="biblio" target="Famensi_kaogufajue_baogao2007">1: 50</ref>, and <ref type="biblio" target="Famensi_wwts">25</ref>. The one
+                                illustrated in the present volume for the first time (fig. <ptr target="FM-1_2_rubbing_2020.jpg"/>) was taken from the stone in
+                                2013 by the authorities of the Famen Monastery Museum, where it was
+                                photographed in 2020. The present transcription is based on this
+                                rubbing. Additionally, previous transcriptions in simplified
+                                characters were consulted, namely, <ref type="biblio" target="Han_Wang1991">77–78</ref> and <ref type="biblio" target="Famensi_kaogufajue_baogao2007">1: 51–54</ref>. </note>
+                            The carved text corresponds to the <hi rend="italic">Sutra of Teachings
+                                and Injunctions Briefly Spoken by the Buddha on the Brink of Entry
+                                into <foreign xml:lang="sa">Parinirvāṇa</foreign>
+                            </hi> (<hi rend="italic">Fo chui banniepan lueshuo jiaojie jing </hi>
+                            <foreign xml:lang="zh">佛垂般涅槃略説教誡經</foreign>; T#389, 12: 1110c12–1112b22) in
+                            the <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi>
+                            edition of the Buddhist canon, a text usually referred to as the <hi rend="italic">Deathbed Injunction Sutra</hi>. As we have seen, the
+                                <hi rend="italic">Stele of the <foreign xml:lang="sa">Dhyāna</foreign> Master Huigong, Bhadanta</hi> inscription uses
+                            the common short title for this scripture, <hi rend="italic">Sutra of
+                                the Teaching Left Behind [by the Buddha]</hi> (<hi rend="italic">Yijiao jing </hi>
+                            <foreign xml:lang="zh">遺教經</foreign>).</p>
+                        <p>The stone surface is neatly divided by a grid pattern into vertical text
+                            columns with squares for 68 characters per column. Most of the text
+                            follows these confinements; only columns 5 and 34 contain a total of 69
+                            characters, because some characters were crowded into the prescribed
+                            spaces. The flow of the reconstructed text is interrupted in 17
+                            instances by two empty grid squares. These gaps divide the text into
+                            paragraphs, each of which starts with the words “you <hi rend="italic">
+                                <foreign xml:lang="sa">bhikṣu</foreign>
+                            </hi>s <foreign xml:lang="zh">汝等比丘</foreign>,” the form of address used by the
+                            Buddha each time he starts explaining another admonishment. </p>
+                        <p>The <hi rend="italic">Deathbed Injunction Sutra</hi> belongs to a larger
+                            group of scriptures that claim to be the last sermon delivered by the
+                            Buddha before entering <hi rend="italic">
+                                <foreign xml:lang="sa">parinirvāṇa</foreign>
+                            </hi>.<note>For a summary of the sutra’s
+                                content and its text history, see <ref type="biblio" target="ChenShihChung2014b"/>. The most detailed study on the
+                                origins of this scripture is <ref type="biblio" target="Hosaka1939"/>.</note> According to the very influential <hi rend="italic">Treatise on the Sutra of the Teaching Left Behind [by the
+                                Buddha]</hi> (<hi rend="italic">Yijiao jing lun </hi>
+                            <foreign xml:lang="zh">遺教經論</foreign>; T#1529), a commentary on the sutra
+                            attributed to Vasubandhu (Tianqin <foreign xml:lang="zh">天親</foreign> or
+                            Shiqin <foreign xml:lang="zh">世親</foreign>, ca. 320–400) and translated
+                            into Chinese by <foreign xml:lang="sa">Paramārtha</foreign> (Zhendi
+                                <foreign xml:lang="zh">真諦</foreign>, 499–569), the <hi rend="italic">Deathbed Injunction Sutra</hi> can be divided by contents into
+                            seven sections.<note>The English translation <ref type="biblio" target="Eidmann2004"/> also divides the text into these seven
+                                sections, and adds the respective section titles given in <foreign xml:lang="sa">Paramārtha</foreign>’s translation.</note> The
+                            first section introduces the setting of the sutra, with the Buddha about
+                            to enter <hi rend="italic">
+                                <foreign xml:lang="sa">parinirvāṇa</foreign>
+                            </hi> and admonishing his disciples to uphold
+                            the disciplinary rules of <hi rend="italic">
+                                <foreign xml:lang="sa">prātimokṣa</foreign>
+                            </hi> (<hi rend="italic">po­luo­ti­mu­cha</hi>
+                            <foreign xml:lang="zh">波羅提木叉</foreign>). The
+                            second section contains seven distinct injunctions on merits to be
+                            cultivated in the secular world; the third section eight distinct
+                            injunctions on merits to be cultivated by those who have left the
+                            secular world, i.e., the Buddhist clergy. The fourth section expounds
+                            upon the profound final merit, which basically means continuous striving
+                            after the Buddhist path. The remaining sutra text is divided into three
+                            more short sections, which follow closely the narration known from other
+                            scriptures of this class: The audience has no more questions or doubts
+                            about the Four Noble Truths, and the Buddha speaks final words of
+                            comfort. Most importantly, he assures the assembly: “From now on, all my
+                            disciples who will continuously practice [these instructions], they will
+                            be the ever-abiding and inextinguishable Dharma body of the Thus-Come
+                                One.”<note>T#389, 12: 1112b10–12: “<foreign xml:lang="zh">自今巳後，我諸弟子展轉行之，則是如来法身常在而不滅也。</foreign>” </note>
+                        </p>
+                        <p>One may wonder if Huigong was inspired by the traditional division of the
+                                <hi rend="italic">Deathbed Injunction Sutra</hi> into seven sections
+                            when he formulated his own seven maxims, in which adherence to the
+                            precepts of <hi rend="italic">
+                                <foreign xml:lang="sa">śīla</foreign>
+                            </hi>
+                            play an important role. </p>
+                        <p>The <hi rend="italic">Deathbed Injunction Sutra</hi> circulated widely in
+                            seventh-century China.
+                            <!--since Emperor Taizong explicitely promoted it--> Around the middle
+                            of this century at the latest, it became part of the rituals surrounding
+                            ordination. In his <hi rend="italic">Illustrated Sutra on the
+                                Construction of Ordination Platforms in the Region Within the
+                                Passes</hi> (<hi rend="italic">Guanzhong chuangli jietan tujing </hi>
+                            <foreign xml:lang="zh">關中創立戒壇圖經</foreign>), Daoxuan reports that this
+                            scripture was recited twice, before and after ordination.<note>T#1892,
+                                45: 810c20–22: “<foreign xml:lang="zh">受戒之日，如上集僧，别施高座，先誦《遺教經》，諸比丘聞皆悉涕泣。及受戒訖，又誦《遺教》。</foreign>” <ref type="biblio" target="Chenhuaiyu2007">109–116</ref>, suggests
+                                that Daoxuan may have been personally responsible for introducing
+                                the <hi rend="italic">Deathbed Injunction Sutra</hi> into ordination
+                                procedures.</note> Earlier stone versions of this sutra from the
+                            second half of the sixth century are preserved at Mount Zhonghuang
+                                <foreign xml:lang="zh">中皇山</foreign> in present She County <foreign xml:lang="zh">涉縣</foreign>,<note>One version was carved inside the
+                                northern cave on Mount Zhonghuang. Another is inscribed on a stele
+                                dated to 573<!--wuping 4 武平四年.--> that was moved to Mount Zhonghuang
+                                from former Mujin Monastery <foreign xml:lang="zh">木井寺</foreign>,
+                                see <ref type="biblio" target="MaZhongli2006b">31, 43, 55,
+                                    60–61</ref>, and <ref type="biblio" target="WangShujun2006">33</ref>.</note> and on the stone-shaft of former Bahui
+                            Monastery <foreign xml:lang="zh">八會寺</foreign> at Quyang <foreign xml:lang="zh">曲陽</foreign>,<note>Transcription in <ref type="biblio" target="ZhaoZhou2010a">55–57</ref>.</note> both in Hebei
+                            Province. A later example is the stele fragment preserved in the Forest
+                            of Steles Museum in Xi’an, which is documented in the present volume.
+                                <anchor xml:id="FMS_deathbed_end"/>
+                        </p>
+
+
+                    </div>
+                </div>
+            </div>
+            <!--<div xml:lang="en">
+                <head type="subtitle">Huigong and
+                    Xinxing<!-\-The Stele of Huigong and Its Connection to Xinxing and the Three Levels Movement-\-></head>
+                <head type="author">Maxwell Joseph Brandstadt</head>
+                <p>In a 1999 article, Yang Weizhong declares that, upon rereading the Stele of the Bhadanta
+                    <foreign xml:lang="sa">Dhyāna</foreign> Master Huigong (below, Huigong Stele), he has become convinced that “Huigong
+                    was a Three Levels monk” (<foreign xml:lang="zh">惠恭乃是一位三阶教僧人</foreign>).<note><ref type="biblio" target="YangWeizhong1999">81</ref>.</note> Yang substantiates this
+                    claim by pointing to several facts from Huigong’s life, particularly Huigong’s association
+                    with the Cimen Monastery <foreign xml:lang="zh">慈門寺</foreign> (long held to be a center of
+                    Three Levels activity) and his establishment of a ‘separate meditation cloister’ (monastic
+                    separatism being an outstanding feature of the Three Levels Movement). He also identifies
+                    several phrases and concepts in the stele text that he considers distinctive of Three
+                    Levels thought. Although some details of Yang’s analysis of the stele have been disputed
+                    by other scholars,<note>Cf. ShenHaibo 1998</note> his identification of Huigong as a
+                    “Three Levels monk” has remained unchallenged. As a result, in subsequent scholarship on
+                    the Three Levels Movement,<note>Cf. <ref type="biblio" target="ZhangZong2013">224–227</ref>; cf. Yang 2017, 70, 136</note> Huigong has been entered into the
+                    roster of ‘second- and third-generation followers’ of Xinxing <foreign xml:lang="zh">信行</foreign> (540–594), the putative founder of the movement. In tandem, the Huigong
+                    Stele has become an accepted source of historical information about the Three Levels
+                    Movement during the seventh century. Yang’s interpretation of Huigong as a member of the
+                    Three Levels has now itself become a guiding fact for interpreting the Huigong Stele,
+                    looping around in the hermeneutic circle to provide grounds for reconstructing missing and
+                    damaged characters in the inscription and resolving curious features of the
+                        text.<note>E.g., inferring the characters “<foreign xml:lang="zh">階佛法</foreign>”
+                        following “<foreign xml:lang="zh">三</foreign>” in line 7.</note> Is Yang’s
+                    identification correct? Given newly discovered sources on Xinxing and his followers, what
+                    can we say about “Three Levels” content in the Huigong Stele? </p>
+                <p>Below, I will offer my own explanation of the relationship between the Huigong Stele and
+                    the so-called Three Levels Movement. This would seem to be a straightforward project,
+                    particularly since I agree with much of Yang’s analysis. However, the task is complicated
+                    by the following development: sources on the “Three Levels Movement” have increased in
+                    number and quality over the past three decades; our understanding of these sources has
+                    also expanded, particularly since the discovery and publication of Xinxing’s texts at the
+                    Jinchuanwan <foreign xml:lang="zh">金川灣</foreign> shrine;<note>See <ref type="biblio" target="Brandstadt2020"/>.</note> a survey of these sources suggests that the
+                    historiography of the Three Levels requires modification—the network of people, texts, and
+                    institutions traditionally considered part of the “Three Levels Movement” was much less
+                    cohesive than previously thought. If there was a cohesive, sect-like group that fits the
+                    popular historiographical image of the “Three Levels Movement,” that group was a small
+                    subset of the loose group of Sui-Tang Buddhists who admired or engaged with the works of
+                    the putative Three Levels founder, Xinxing. (And to be clear: it is not obvious that such
+                    a group was prominent outside of the politically-motivated imaginings of the Tang court
+                    and Pure Land polemicists.) I believe that assimilating the loose network of followers and
+                    readers of Xinxing under the image of a monolithic “Three Levels Movement” has distorted
+                    our view of Sui-Tang Buddhism.<note>In the appendix, I explain the problems with the
+                        traditional historiography of the “Three Levels Movement” and explain an alternative
+                        method for analyzing “Three Levels” material that focuses on gauging their degree of
+                        affiliation with Xinxing’s teachings.</note>
+                </p>
+                <p>How does this recondite historiographical issue bear on our analysis of the Huigong Stele?
+                    There are two main consequences. </p>
+                <p>First, it requires that, as we read the inscription, we keep in mind that evidence of
+                    Xinxing’s influence on Huigong is not immediate evidence of Huigong’s status as a “Three
+                    Levels Monk.” The evidence that Huigong was familiar with Xinxing’s teachings and writings
+                    is indeed overwhelming. “Xinxing-ite” ideas pervade the inscription and even help explain
+                    Huigong’s role in renovating Famen Monastery <foreign xml:lang="zh">法門寺</foreign>, where
+                    the stele was found. Previous scholars, beginning with Yang, have already identified some
+                    of the most important pieces of evidence for Huigong’s connection to Xinxing’s teachings.
+                    However, again beginning with Yang, they take these points of connection as grounds for
+                    labelling Huigong a member of the Three Levels Movement. Our historiographical reframing
+                    leads us to be more cautious in applying this label. Indeed, as I show below, the case
+                    that Huigong was a self-conscious, sectarian adherent of Xinxing’s teachings (i.e., a
+                    proper “Three Levels monk”) is difficult to prove.</p>
+                <p>Second, the Xinxing-ite/Three Levels distinction requires us to attend closely to
+                    terminology and ideas in the stele that <hi rend="italic">cannot</hi> be traced to the
+                    teachings of Xinxing. As I show below, there is much in the stele that is absent in
+                    Xinxing’s teachings and even <hi rend="italic">prima facie</hi> contradicts them. The
+                    presence of non-Xinxing-ite ideas in an inscription otherwise suffused with them is
+                    important evidence for the <hi rend="italic">real</hi> position of Xinxing’s followers in
+                    the landscape of Tang Buddhism in the seventh century. Huigong was not a sectarian
+                    outcaste, nor was he a dogmatic exclusivist. When we set aside the blinders of the “Three
+                    Levels” concept, we can see that Huigong was a supple and flexible religious thinker who
+                    drew on several traditions as circumstance required. The fact that one of these traditions
+                    was Xinxing’s—and the fact that Huigong freely combines Xinxing-ite ideas with themes
+                    quite foreign to them—suggests that, at least for some people, some of the time, Xinxing’s
+                    teachings were part and parcel of mainstream Sui-Tang Buddhism.</p>
+                <p>Once we orient ourselves away from the question of whether Huigong was a “Three Levels
+                    monk” and <hi rend="italic">toward</hi> the issue of how the Huigong Stele modulates
+                    between Xinxing-ite and non-Xinxing-ite ideas, we can come to a clearer picture of how the
+                    Huigong Stele fit into the landscape of seventh-century Chinese Buddhism. It presents a
+                    portrait of a monk deeply steeped in Xinxing’s teachings. And with his training in those
+                    teachings as a foundation, the Huigong of the stele inscription charts a politically
+                    successful path through mainstream Buddhist circles, drawing rhetorically on many branches
+                    of Buddhist tradition simultaneously. From the point of view of traditional historiography
+                    on the Three Levels, such a portrait is deeply surprising. The Huigong Stele thus greatly
+                    enriches our understanding of the reception and legacy of Xinxing’s teachings in the
+                    seventh century. </p>
+                <div>
+                    <head>The Huigong Stele, Xinxing, and the “Three Levels Movement”</head>
+                    <p>In forthcoming work, I explain why the historiographical concept of a “Three Levels
+                        Movement” is misleading, and argue that many of the people, texts, and institutions
+                        that are traditionally subsumed under this label should be analyzed in a more
+                        flexible, nuanced way.<note>I apply this approach, without giving an exhaustive
+                            defense of it, in my dissertation. See Brandstadt 2022, “Chapter Four: Xinxing’s
+                            Followers and the Afterlife of Xinxing’s Project,” 102–141.</note> I give an
+                        explanation of this more nuanced approach in the Appendix below. In brief: we should
+                        step back from the traditional image of a cohesive sect known as the Three Levels
+                        Movement and focus instead on the writings and legacy of Xinxing, the putative “Three
+                        Levels” founder. It is often misleading to analyze people and texts as belonging to
+                        the “Three Levels Movement”—many “Three Levels” figures vehemently disagreed with one
+                        another, few such figures exhibit any awareness that they are participating in a
+                        “movement” distinct from Buddhism itself, and there is no other consistent conceptual
+                        or sociological marker that allows us to distinguish a member of the Three Levels
+                        Movement from non-Three Levels peers.<note>Nishimoto gives five criteria for
+                            identifying “disciples of the Three Levels Movement” <foreign xml:lang="zh">三階教徒</foreign>. These criteria are: 1) studying directly under Xinxing or one
+                            of his direct disciples; 2) studying the <hi rend="italic">Buddha-dharma of the
+                                Three Levels</hi>; 3) engaging in the practice of never-disparaging; 4) being
+                            a monk at the Three Levels Cloister at the Huadu Monastery <foreign xml:lang="zh">化度寺</foreign> or another Three Levels Cloister; 5) corpse exposure and burial
+                            at Xinxing’s necropolis at Mount Zhongnan (Zhongnan Shan <foreign xml:lang="zh">終南山</foreign>; <ref type="biblio" target="Nishimoto1998">78</ref>.) These
+                            criteria are astutely chosen, and help us identify many of Xinxing’s most devoted
+                            and influential disciples. (I’ve included all of these attributes, in one form or
+                            another, in my own rubric. Cf. Appendix.) However, it remains the case that the
+                            figures selected by Nishimoto’s rubric are, in many cases, at odds with one
+                            another. Some are well-integrated into non-“Three Levels” Buddhist circles, which
+                            undermines the utility of the “movement” concept. In addition, the rubric fails to
+                            capture the broader scope of Xinxing’s influence—many figures who do not fit these
+                            criteria were receptive to Xinxing’s ideas. The Huigong Stele is a case in
+                            point—none of these rules of recognition apply to Huigong, but Huigong is clearly
+                            deeply familiar with Xinxing’s teachings. </note> In contrast, it is both useful
+                        and possible to give a coherent, nuanced account of how Sui-Tang materials relate to
+                        the teachings of Xinxing. Xinxing’s ideas are very distinct from those of his peers
+                        across many dimensions; moreover, he expresses those ideas in uniquely structured
+                        texts and in unusual, jargonistic language. These distinctive markers allow us to give
+                        a granular analysis of the nature and degree of a text or figure’s affiliation with
+                        Xinxing—i.e., whether and to what extent they demonstrate evidence of Xinxing’s
+                        influence or endorse his ideas. Using this “Xinxing criterion,” we can take the
+                        material normally labelled as belonging to the “Three Levels Movement” and reanalyze
+                        it into a loose network of Sui-Tang sources that are affiliated in some way with
+                        Xinxing. </p>
+                    <p>This approach has several advantages. Most importantly for our purposes is the
+                        following: this method makes no presuppositions about the relationship between members
+                        of the network, only about their relationship to Xinxing. Consequently, it allows us
+                        to avoid the problematic assumption that the beliefs of one member of the network
+                        provide evidence for the beliefs of other members. Yang, for example, assumes that we
+                        can use the actions of Xinxing’s disciple Pei Xuanzheng <foreign xml:lang="zh">裴玄證</foreign> to make inferences about the erection of Huigong’s stele—both,
+                        after all, are adherents of the “Three Levels Movement.”<note><ref type="biblio" target="YangWeizhong1999">86</ref>.</note> In my view, the leap from Pei to
+                        Huigong is problematic. The two figures both endorsed Xinxing’s teachings, but they
+                        did so in different ways and to different degrees. Pei’s actions are not secure
+                        evidence for those of Huigong.</p>
+                    <p>In the Appendix, I give a list of characteristics that allow us to gauge a person,
+                        text, or institution’s affiliation with Xinxing. These characteristics range from
+                        direct, explicit connections to Xinxing’s person (e.g., a monk studied with Xinxing; a
+                        text was composed by Xinxing) to unique Xinxing-ite ideas (e.g., sutra fundamentalism;
+                        taxonomies of beings matched to practices matched to scriptural passages; veneration
+                        of the “four reliances” <foreign xml:lang="zh">四依</foreign>) to mainstream Buddhist
+                        themes that were particularly emphasized by Xinxing (e.g., the view that the <hi rend="italic">Nirvana Sutra</hi> is definitive; <hi rend="italic">mofa
+                            </hi><foreign xml:lang="zh">末法</foreign> ideology, broadly construed) to the mere
+                        inclusion of Xinxing’s ideas in doxography and compendia.<note>Cf. Fazang <foreign xml:lang="zh">法藏</foreign> on <hi rend="italic">panjiao </hi>
+                            <foreign xml:lang="zh">判教</foreign>, T.1866.45.481a10. Cf. also Zhisheng <foreign xml:lang="zh">智昇</foreign> on repentance rites, T.1982.47.465b10–c13.</note>
+                        Some characteristics are dispositive evidence of endorsement of Xinxing’s teachings,
+                        in whole or in part (e.g., the practice of never-disparaging). Some provide merely
+                        circumstantial evidence (e.g., an inordinate interest in the austerities). Some
+                        indicate no more than passive receptiveness to Xinxing’s influence. Finally, a small
+                        subset of attributes are evidence of a unique attitude: the belief that Xinxing was a
+                        buddha-like savior figure, the sole authority on Buddhist practice in our degraded
+                        age. This attitude is indicated, mainly, by a refusal to read Buddhist scriptures
+                        without Xinxing’s unusual interpretive apparatus or to associate with non-followers
+                        out of fear of the sin of maligning (<foreign xml:lang="zh">誹謗</foreign>). If any of
+                        Xinxing’s followers constituted a <hi rend="italic">bona fide</hi> Three Levels
+                        Movement, it would likely be those who subscribed to this extreme, exclusionary
+                        belief. </p>
+                    <p>Where then, does Huigong and the Huigong Stele fit into this network of influence,
+                        endorsement, and affiliation? Which parts of our rubric fit, and which don’t? We will
+                        begin by reexamining the evidence used by Yang to identify Huigong as a Three Levels
+                        monk—putting aside, of course, the monolithic image of a Three Levels Movement that
+                        forms the background of Yang’s interpretation. Yang points to two sets of evidence in
+                        the Huigong Stele to make his case. The first consists of Huigong’s institutional
+                        affiliations and the geographic areas where he was active. The second is comprised of
+                        specific terminology and concepts that Yang considers linked to the “core intellectual
+                        content” of the Three Levels.<note><ref type="biblio" target="YangWeizhong1999">84</ref>.</note></p>
+                    <p>The geographic evidence: as Yang notes, the Huigong Stele reports that Huigong studied
+                        at Cimen Monastery <foreign xml:lang="zh">慈門寺</foreign> in Chang’an under the tutelage
+                        of a Chan Master Shen <foreign xml:lang="zh">審禪師</foreign><note><ref type="biblio" target="YangWeizhong1999">84</ref>.</note> before moving eventually to Famen
+                        Monastery <foreign xml:lang="zh">法門寺</foreign> in Qizhou <foreign xml:lang="zh">岐州</foreign>. Yang notes that Cimen Monastery was one of five monasteries in
+                        Chang’an closely associated with Xinxing (<ref type="biblio" target="YangWeizhong1999">84</ref>), and was the home of known disciples of Xinxing. Likewise, Qizhou was
+                        home to one of Xinxing’s most prominent disciples, Sengyong <foreign xml:lang="zh">僧邕</foreign>. It is obviously correct that these locales were sites in which
+                        Xinxing’s followers were known to be active.<note>Cf. <ref type="biblio" target="Nishimoto1998">128–129</ref>.</note> However, by our rubric, neither
+                        observation is incontrovertible evidence that Huigong was familiar with Xinxing’s
+                        teachings, let alone a “Three Levels monk.” Cimen Monastery was apparently a noted
+                        site of activity for Xinxing’s followers, but there is no indication that it was <hi rend="italic ">exclusively</hi> associated with them (indeed, <hi rend="italic">no</hi> Buddhist monastery during the Sui and early Tang had exclusive sectarian
+                        affiliations; the lack of an institutional mechanism for enforcing a monastery-wide
+                        sectarian identity is precisely why Xinxing and some of his followers broached the
+                        possibility of setting up “separate cloisters” <foreign xml:lang="zh">别院</foreign>).<note>Note that Nishimoto considers residence in a monastery’s
+                            “Three Levels cloister” <foreign xml:lang="zh">三階院</foreign> to be evidence of
+                            Three Levels affiliation—but <hi rend="italic">not</hi> residence in a monastery
+                            writ large (<ref type="biblio" target="Nishimoto1998">78</ref>).</note> The
+                        inference from Huigong’s activity in Qizhou to his putative Three Levels identity is
+                        even more tenuous. At best, Huigong’s presence at Cimen and then in Qizhou is
+                        circumstantial evidence—information to be combined with other facts, and background
+                        that might help explain <hi rend="italic">how</hi> Huigong became familiar with
+                        Xinxing’s teachings.</p>
+                    <p>Yang’s next set of evidence consists of the terminology and conceptual content in
+                        certain passages in the stele inscription. He focuses on the “four phrases following
+                        ‘the mind distances itself from the Seven Detestations’”:<note xml:id="fn15"><ref type="biblio" target="YangWeizhong1999">84</ref>. N.B.: Yang’s transcription
+                            of the stele text reads <foreign xml:lang="zh">心远七憎</foreign> (<ref type="biblio" target="YangWeizhong1999">82</ref>). In the body of his article, however, he
+                            quotes this line as <foreign xml:lang="zh">心远七僧</foreign> (<ref type="biblio" target="YangWeizhong1999">84</ref>). It is unclear if this is an intentional
+                            emendation or a typo. <foreign xml:lang="zh">七憎</foreign> is likely a technical
+                            term among some of Xinxing’s followers (cf. Huaigan’s <foreign xml:lang="zh">懷感</foreign> description of Three Levels teachings, T.1960.47.44c7–14.);
+                            barring countervailing evidence, it should remain unemended.</note></p>
+                    <quote>
+                        <foreign xml:lang="zh">心遠七憎，以果收因，則含生𣅜佛；將時驗質，則以位獨凡；上根下根，洞悟其指；真學妄學，究竟其門。</foreign>
+                        <note>Huigong Stele, column 8.</note>
+                    </quote>
+                    <p>Yang is correct that this section, in both form and content, is extremely suggestive of
+                        Xinxing’s teachings. I would translate this passage as follows:</p>
+                    <quote>[Someone teaches that] …the mind distancing itself from the Seven
+                                Detestations;<note><foreign xml:lang="zh">七憎</foreign> is likely a technical
+                            term among Xinxing’s followers. See <ptr type="footnote" target="fn15"/>.</note>
+                        [that] we use the effect to subsume the cause, so all living beings are
+                            Buddhas;<note>The phrase <foreign xml:lang="zh">以果收因</foreign> is curious, but the
+                            logic of this sentence is clearly parallel to reasoning in texts by Xinxing and
+                            his followers about Universal Reverence and treating all beings as if they are
+                            Buddhas: because beings will be Buddhas, they are to be treated as such now (cf.
+                                <ref type="biblio" target="Hubbard2001">254–255</ref>). We find similar
+                            reasoning expressed in a slightly different locution in many of Xinxing’s texts:
+                                <foreign xml:lang="zh">以因驗果，以果驗因</foreign> (“We take the cause as evidence for
+                            the effect, and we take the effect as evidence for the cause.”) (cf. <foreign xml:lang="zh">卷</foreign> 3 of the of Japanese <foreign xml:lang="zh">三階佛法</foreign>, Yabuki 1927, betsuhen <foreign xml:lang="zh">别篇</foreign>,
+                            343). Indeed, a formulation parallel to Xinxing’s occurs in the following sentence
+                            in the Huigong Stele: <foreign xml:lang="zh">將時驗質</foreign> (column 8). I would
+                            suggest that the curious phrasing in this sentence (<foreign xml:lang="zh">以果收因</foreign>) represents an attempt to avoid infelicitous repetition of
+                                <foreign xml:lang="zh">驗</foreign>—the author has used <foreign xml:lang="zh">收</foreign> to avoid duplication. Xinxing’s writings are deliberately
+                            technical and unpoetic—a feature that leads to distortions and strange phrasing
+                            when someone attempts to express Xinxing’s teachings in a more literary register,
+                            as in this stele.</note> that we use the time period to prove the character [of
+                        the practitioner], so we take our rank to be solely [the rank of] the
+                            worldling.<note>The construction <foreign xml:lang="zh">將</foreign>/<foreign xml:lang="zh">以</foreign> X <foreign xml:lang="zh">驗</foreign> Y occasionally
+                            appears in Sui-Tang scholastic writing, but it is so common in the writings of
+                            Xinxing and his followers that it amounts to a calling card. Literally, “we take X
+                            to evidence Y.” More functionally: “X allows us to infer Y.” The locution is
+                            common in Xinxing’s writings because he is obsessed with grounding his doctrines
+                            in scripture and <hi rend="italic">buddhavacana</hi>. The “X allows us to infer Y”
+                            construction allows him to create chains of inference leading back to the text of
+                            scripture (see <ref type="biblio" target="Brandstadt2022">58</ref>). Xinxing’s
+                            teachings center on taxonomizing beings according to their faculties (in the
+                            present sentence, this would be the “character” or “substance” <foreign xml:lang="zh">質</foreign>). But, for Xinxing, a person’s character is not
+                            obvious—we require some clue in order to infer where we belong in the taxonomy.
+                            The stele suggests that the time period (<foreign xml:lang="zh">時</foreign>)
+                            allows us to infer our nature (<foreign xml:lang="zh">質</foreign>) or rank
+                                (<foreign xml:lang="zh">位</foreign>). To expand the logic of the sentence a
+                            bit: we are manifestly in an era of dharmic degradation; per descriptions of this
+                            age in the text of Buddhist scripture, most beings during this age are degraded
+                            worldlings <foreign xml:lang="zh">凡</foreign>. The worldling can only practice the
+                            simplest form of Buddhism, the Universal Dharma <foreign xml:lang="zh">普法</foreign> (so called because it can be practiced anywhere, by anyone). So
+                            the safest thing to do is assume our rank <foreign xml:lang="zh">位</foreign> is
+                            that of the worldling <foreign xml:lang="zh">凡</foreign>.</note> Whether of higher
+                        or lower faculties, [all] understood his point. Whether of true learning or false
+                        learning, [all successfully] completed his method.<note>These two sentences express
+                            the idea, pervasive in Xinxing’s teachings, that we cannot assume we are the kind
+                            of beings who are capable of making correct conceptual discriminations, either
+                            about ourselves or about Buddhist practice, and therefore the supreme kind of
+                            teaching for our era is one that does not depend on successfully diagnosing our
+                            capabilities and matching it to a specific teaching (<foreign xml:lang="zh">别法</foreign>) designed for those capabilities. Per the stele, the teachings
+                            of Chan Master Shen fit the bill: they work for both those of higher faculties and
+                            lower faculties. I am not familiar with the antinomy <foreign xml:lang="zh">真學妄學</foreign>, either from Xinxing’s texts or other Sui-Tang writings.
+                            However, the logic of the clause is clearly parallel to the previous phrase: it
+                            works for everyone. Implicitly, Shen is teaching the universal dharma <foreign xml:lang="zh">普法</foreign> rather than the specific/particular <foreign xml:lang="zh">别法</foreign>. For discussion of the universal dharma and
+                            Xinxing’s broader project, see <ref type="biblio" target="Brandstadt2022"/>,
+                            “Chapter Three: Xinxing’s Thought and Writings,” especially 87–96.</note>
+                    </quote>
+                    <p>Based on my reading of the intellectual history of Sui-Tang Buddhism, it would be
+                        unprecedented for the views expressed here <hi rend="italic">not</hi> to derive from
+                        Xinxing. Unlike the geographic evidence, which on my reading is purely circumstantial,
+                        this section of the stele is conclusive evidence for Huigong’s familiarity with the
+                        teachings of Xinxing and his followers. Admittedly, the condition of the inscription
+                        leaves us unclear as to how Huigong himself relates to this passage. It appears to
+                        describe the teaching of Huigong’s master, <hi rend="italic"><foreign xml:lang="sa">dhyāna</foreign></hi> Master Shen. Did Huigong himself endorse these
+                        teachings? Their prominence suggests that, at the very least, Huigong did not reject
+                        them. And other passages in the inscription leave little doubt that Huigong remained
+                        sympathetic to Xinxing-ite ideas. I discuss these passages below, in descending degree
+                        of affiliation with Xinxing and his teachings. (Note that some of these items are
+                        identified in <ref type="biblio" target="YangWeizhong1999"/>, but several are not.
+                        Note, too, that some of this evidence is ambiguous; I flag such ambiguity as
+                        needed.)</p>
+                    <list>
+                        <item>A) The passage quoted above (from <foreign xml:lang="zh">心遠七憎</foreign> to
+                                <foreign xml:lang="zh">究竟其門</foreign>)<note>Huigong Stele, column 8.</note>
+                            represents core Xinxing-ite content. The phrase <foreign xml:lang="zh">以果收因，則含生𣅜佛</foreign> is an oblique reference to the practice of
+                            never-disparaging (cf. #8 in the Appendix below). The phrase <foreign xml:lang="zh">將時驗質，則以位獨凡</foreign> is an oblique reference to a Xinxing-style
+                            taxonomy of practitioners, and implicitly justifies the taxonomy through a form of
+                            inference that is very characteristic of Xinxing and his followers (cf. #9 below).
+                            The phrase <foreign xml:lang="zh">上根下根，洞悟其指；真學妄學，究竟其門</foreign> relies, in its
+                            logic, on the idea of a teaching that can be practiced by anyone, regardless of
+                            their faculties—a parallel to Xinxing’s distinctive idea of a universal teaching
+                                (<foreign xml:lang="zh">普法</foreign>, cf. #3 in Appendix). See also discussion
+                            in footnotes 17–20, above.</item>
+                        <item>B) The appearance of the phrase <foreign xml:lang="zh">正象既遷，二階無實</foreign><note>Huigong Stele, column 25.</note> clearly seems to
+                            reference the Three Levels taxonomy found in Xinxing’s later writings. Xinxing
+                            himself seems not to have tied this taxonomy directly to the three stage scheme of
+                            Dharmic decline (i.e., <foreign xml:lang="zh">正法、象法、末法</foreign>) but later
+                            followers may have done so. (See # 9 in Appendix.)</item>
+                        <item>C) The two references to the “Four Reliances” (<foreign xml:lang="zh">四依</foreign>, see #5).<note>Huigong Stele, columns 11, 26.</note> The content
+                            of this term is not specified; given the literary register of the stele, it is of
+                            course imprudent to insist that the term is being used univocally here. Instead,
+                            the term is likely being used polyvalently: at once as a reference to the four
+                            reliances that serve as guides to scriptural interpretation and Buddhist practice,
+                            and which appear most prominently for Chinese Buddhists in the <hi rend="italic"><foreign xml:lang="sa">Mahāparanirvāṇa Sūtra</foreign></hi>; as an emblem
+                            of the ideal of hermeneutic clarity for beings in a degraded age (a usage that
+                            derives, again, from the <hi rend="italic">Nirvana Sutra</hi>); and as a specific
+                            reference to Xinxing, who for some followers became the embodiment of that
+                            hermeneutic clarity, the “bodhisattva of the four reliances” (<foreign xml:lang="zh">四依菩薩</foreign>). “Four Reliances” as a term is not unique to
+                            Xinxing and his followers. They were unique, however, in taking this term as a
+                            central slogan or emblem for what they were trying to do: achieve some sort of
+                            certainty (specifically exegetical certainty) in an age of Dharmic decline. The
+                            prominence of the term in the Huigong Stele is a mark of affiliation with Xinxing.
+                            Its use in the fourth maxim at the end of the stele is a particularly clear tell:
+                            the Four Reliances are placed in relation to the Correct and Semblance Dharmas and
+                            to the renewed illumination of the “Buddha-sun” (<foreign xml:lang="zh">再明佛日</foreign>).<note>Huigong Stele, column 26.</note> In the context the of
+                            stele inscription, the Four Reliances signal the reemergence of effective Buddhist
+                            thought and practice in an otherwise degraded age—a usage with very strong
+                            connections to Xinxing.</item>
+                        <item>D) The introduction of the concept of “maligning/slander” (<foreign xml:lang="zh">誹謗</foreign>)<note>Huigong Stele, column 3.</note> into the
+                            story of <foreign xml:lang="sa">Aśoka</foreign> that opens the inscription. While
+                            by no means conclusive, the use of this term is suggestive of sympathy with
+                            Xinxing’s teachings, which made “maligning” a foundational and omnipresent sin
+                            (cf. #11).<note>It would be useful to research other medieval Chinese accounts of
+                                the <foreign xml:lang="sa">Aśoka</foreign> cycle and see if the term <foreign xml:lang="zh">誹謗</foreign> figures prominently. If so, then the use of the
+                                term here remains circumstantial evidence of affiliation with the Xinxing
+                                movement. If the term does not appear, or appears only rarely, then the usage
+                                in this passage becomes a much stronger piece of evidence for such
+                                affiliation.</note></item>
+                        <item>E) The juxtaposition of demons (<foreign xml:lang="zh">魔</foreign>) and
+                            scripture (<foreign xml:lang="zh">百部</foreign>) in the sixth maxim (cf.
+                                #15).<note>Huigong Stele, column 27.</note> I would argue that the entire
+                            sixth maxim represents an intriguing reflection on the status of text and the
+                            written word, heavily inflected by Xinxing’s approach to these issues. Xinxing
+                            treats written scripture as if it is the sole means of access to the Buddha’s
+                            teaching, and hence to liberation. In his own writings, he seems not to have
+                            recognized that the authority of text depends on the fidelity of the transmission,
+                            and the transmission in China is, in many cases, dubious and tenuous. In contrast,
+                            Xinxing’s followers evince great sensitivity to this issue, no doubt because the
+                            coherence of their master’s teachings depends on it. They are at pains to clarify
+                            the status of textual transmission; sometimes, their responses to this problem
+                            become inventive and bizarre.<note>See discussion of the <hi rend="italic">Treatise on Investigating Falsehoods and Resolving Delusions</hi> in <ref type="biblio" target="Brandstadt2022">125–136</ref>.</note> The sixth
+                            maxim in the Huigong Stele is trying to chart a path through these dangerous
+                            waters. It expresses an acute awareness that the inscription itself is a written
+                            document (it has <foreign xml:lang="zh">字</foreign>). But the origin and function
+                            of this written text is numinous and mysterious. In what at first seems an awkward
+                            transition, it then urges the reader to conquer the <hi rend="italic"><foreign xml:lang="sa">māra</foreign></hi>s by taking refuge in scripture—I suggest
+                            that the link between these two sentences is a defensiveness on the part of the
+                            author about the authority of the written word. Written words, the author insists,
+                            have a numinous quality. And thank goodness they do, for a supernatural efficacy
+                            and origin are necessary in order for written scripture (<foreign xml:lang="zh">百部</foreign>) to accomplish what Xinxing’s teachings presuppose they are
+                            capable of: provide authoritative and effective defense against demonic confusion,
+                            and faithfully transmit the teachings of the Buddha.</item>
+                        <item>F) The stele contains the following phrase: <foreign xml:lang="zh">遂别安禅院，清淨住持</foreign>.<note>Huigong Stele, column 12.</note> In my view, the
+                            broader significance of this sentence is ambiguous and difficult to specify. Yang
+                            and others suggest that the phrase <foreign xml:lang="zh">别安禅院</foreign> relates
+                            to the notorious practice, endorsed by some of Xinxing’s followers and targeted in
+                            a Tang edict, of dwelling separately from those who do not follow Xinxing’s
+                            teachings (cf. #7). There are indeed ways of interpreting this sentence that make
+                            it consonant with this practice: “He thereupon established/settled (<foreign xml:lang="zh">安</foreign>) a separate (<foreign xml:lang="zh">别</foreign>) <hi rend="italic"><foreign xml:lang="sa">dhyāna</foreign></hi> cloister (<foreign xml:lang="zh">禪院</foreign>) and [thus] maintained purity.” The primary source,
+                            internal to Xinxing’s movement, that deals with “dwelling separately” is a code of
+                            monastic regulations (the <hi rend="italic">Institutions </hi><foreign xml:lang="zh">制法</foreign>); if Xinxing’s followers saw “dwelling separately”
+                            as primarily a matter of monastic regulation, then it would be natural to connect
+                            such segregation with the idea of ritual purity (<foreign xml:lang="zh">清淨</foreign>). At the same time, a sentence shortly preceding this statement
+                            refers to the “studies distinct to quiet and distraction” <foreign xml:lang="zh">淨亂殊學</foreign>.<note>Huigong Stele, column 11.</note> This likely refers to
+                            Sui-Tang debates about the proper context of meditation (i.e., should it be
+                            performed in the quiet of the wilderness or the hustle and bustle of settled
+                            towns?). This context, combined with the fact that Huigong specifically
+                            establishes a <hi rend="italic">meditation</hi> cloister, suggests that Huigong
+                            may simply have set up a dedicated meditation hall in a monastery where one had
+                            not existed before. On this view, we might read the sentence in question as
+                            follows, with <foreign xml:lang="zh">清淨住持</foreign> leading into the next episode:
+                            “He thereupon pacified a dedicated cloister for <hi rend="italic"><foreign xml:lang="sa">dhyāna</foreign></hi>. Maintaining purity, he…” There is a
+                            third possibility: it may be that the phraseology of the stele here is
+                            deliberately ambiguous. This ambiguity might be motivated by the desire of Huigong
+                            to modulate between Xinxing-inflected ideas and other teachings (perhaps teachings
+                            related to Chan ideology; more on this possibility below). A deliberately vague
+                            reading might be as follows: “He thereupon established a separate <hi rend="italic"><foreign xml:lang="sa">dhyāna</foreign></hi> cloister. He
+                            maintained purity.” I would prefer this reading, the inscription does not give us
+                            enough context to make a decisive determination.</item>
+                        <item>G) The fact that the inscription emphasizes Huicheng’s status as a <hi rend="italic"><foreign xml:lang="sa">kalyāṇamitra</foreign></hi> (<foreign xml:lang="zh">善友</foreign>)<note>Huigong Stele, column 18.</note> is consonant
+                            with Xinxing’s interests and jargon, although it is not phraseology unique to
+                            Xinxing (cf. #16).</item>
+                        <item>H) The inscription repeatedly emphasizes the precepts (<foreign xml:lang="zh">戒</foreign>)<note>E.g., <foreign xml:lang="zh">終揚戒風</foreign> (Huigong Stele,
+                                column 26).</note> and austerities (<foreign xml:lang="zh">苦行</foreign>).<note>E.g., <foreign xml:lang="zh">苦行精誠</foreign> (Huigong
+                                Stele, column 8).</note> Both should be seen as elements of mainstream
+                            Sui-Tang Buddhism to which Xinxing and his followers were particularly attracted,
+                            and hence as circumstantial evidence of Huigong’s affiliation with Xinxing’s
+                            movement. (Cf. #25 and #18).</item>
+                        <item>I) The entire text is shot through with the ideology of <hi rend="italic">mofa</hi>
+                            <foreign xml:lang="zh">末法</foreign>. Explicit references include the mention of
+                                <foreign xml:lang="zh">正法</foreign> and <foreign xml:lang="zh">像法</foreign> in
+                            the sixth maxim,<note>Huigong Stele, column 25.</note> as well as use of the term
+                            “Five Turbidities <foreign xml:lang="zh">五濁</foreign>.”<note>Huigong Stele, column
+                                11.</note> Despite the manifest deficiency of our age, the text is optimistic
+                            that we can restore access to effective Buddhist teachings (“The dharma eye
+                            perpetually [sees? illuminates?] <foreign xml:lang="zh">法眼恆□</foreign>”;<note>Huigong Stele, columns 27–28.</note> “The Buddha-sun
+                            shines once more” <foreign xml:lang="zh">再明佛日</foreign><note>Huigong Stele,
+                                columns 26.</note>). The mixture of total confidence in degradation with a
+                            sort of chiliastic optimism is typical of Xinxing and his followers (cf.
+                            #19).</item>
+                        <item>J) The fact that the stele includes an inscription of the abbreviated <hi rend="italic">Nirvana Sutra</hi> may reflect the preeminent place of the <hi rend="italic">Nirvana Sutra</hi> proper in Xinxing’s teachings (cf.
+                            #21).</item>
+                        <item>K) Finally, the very context of the stele’s erection suggests Xinxing-ite
+                            concerns. In the Jinchuanwan texts, Xinxing places great emphasis on the repair of
+                            old monasteries. He explains that renovating damaged monasteries (as opposed to
+                            building new ones) is task perfectly suited to the spiritual capacities of lesser
+                                beings.<note>See the <hi rend="italic">Brief Excerpts from the Moon-store
+                                    Section</hi>
+                                <foreign xml:lang="zh">大集月藏分經略抄出</foreign>, transcribed and translated in <ref type="biblio" target="Shaanxi_1">536–543, 619–632</ref>.</note> The fact
+                            that the Huigong Stele focuses on the renewal of Famen Monastery is consonant with
+                            this theme in Xinxing’s writings (cf. #17).</item>
+                    </list>
+                    <p>As we can see, there are many features of the Huigong Stele that affiliate the text and
+                        its subject with Xinxing and his teachings. These range from circumstantial (the fact
+                        the Huigong trained at Cimen Monastery; the interest in precepts and austerities) to
+                        suggestive (the polyvalent but central usage of “Four Reliances”) to very secure (the
+                        core passage, listed as [A] above, that was first identified in <ref type="biblio" target="YangWeizhong1999"/>; the apparent use of “two levels” <foreign xml:lang="zh">二階</foreign> in its technical Xinxing-ite meaning). In aggregate,
+                        these characteristics create an overwhelming impression that Huigong was trained in
+                        Xinxing’s teachings and endorsed some elements of these teachings throughout his
+                        career. Nevertheless, we must <hi rend="italic">still</hi> remain cautious in our
+                        assessment of Huigong as a “Three Levels monk.” There are elements of the inscription
+                        that complicate such an identification. I discuss them briefly below.</p>
+                </div>
+
+
+                <div>
+                    <head><!-\-Complications and Modulations: -\->Non-Xinxing Material in the Huigong
+                        Stele</head>
+                    <p>While the inscription is suffused with elements from Xinxing’s teachings, there are
+                        some ideas and phrases that are clearly drawn from somewhere else—elements that rarely
+                        or never appear in Xinxing’s writings. The presence of these elements suggests that,
+                        even if Huigong saw himself as a devotee of Xinxing’s teachings, he did <hi rend="italic">not</hi> belong to the most extreme subset of the Xinxing network,
+                        namely, those devoted exclusively to the authority of Xinxing. There is too much
+                        material in the Huigong Stele that simply could not have been reasonably justified by
+                        reference to Xinxing’s writings.</p>
+                    <p>The “non-Xinxing” material in the inscription can be sorted into two rough categories:
+                        rhetoric centering on emptiness, related to <hi rend="italic"><foreign xml:lang="sa">Prajñāparamitā</foreign></hi> (PP) literature; and jargon and patterns of
+                        thought related to the practice of <hi rend="italic"><foreign xml:lang="sa">dhyāna</foreign></hi> and ideological Chan/Zen.<note>I do not discuss
+                            allusions to non-Buddhist Chinese literature, although these allusions, too,
+                            represent modulations away from the narrow canon of literature to which Xinxing
+                            and his most fervent followers restricted themselves.</note> In extant works,
+                        Xinxing as a rule does not cite PP sutras, nor does he cite one of the most popular
+                        scholastic Buddhist texts in medieval China, the <hi rend="italic">Da zhidu lun
+                            </hi><foreign xml:lang="zh">大智度論</foreign>, an encyclopedic commentary on the <hi rend="italic"><foreign xml:lang="sa">Mahāprajñāparamitā</foreign></hi>. In tandem
+                        with this striking omission, Xinxing rarely discusses emptiness (<hi rend="italic">kong </hi><foreign xml:lang="zh">空</foreign>, <hi rend="italic"><foreign xml:lang="sa">śūnyatā</foreign></hi>).<note>There is no explanation of
+                            Xinxing’s aversion to these topics in his extant texts. We can infer that Xinxing
+                            felt emptiness to be too advanced a topic for his degraded contemporaries, but
+                            barring the discovery of new material, this inference must remain
+                            speculative.</note> In contrast, there are several remarks in the Huigong Stele
+                        that foreground emptiness.<note>For example: <foreign xml:lang="zh">惠空七覺，境智□□；□□度者，實無衆生</foreign> (columns 24–25). <foreign xml:lang="zh">般若實性，尸羅妙迹；化城屢遷，真空不□</foreign> (column 24). <foreign xml:lang="zh">心相不□，國土皆空</foreign> (column 26). <foreign xml:lang="zh">包含色聲。惠空無際，福盡有情</foreign> (column 29). </note> The tone of these
+                        remarks—indeed, the mere mention of emptiness—is deeply at odds with Xinxing’s
+                        writings. The inclusion of the <hi rend="italic">Heart Sutra</hi> alongside the stele
+                        inscription is, likewise, a departure from the narrow canon of scriptures used and
+                        cited by Xinxing.</p>
+                    <p>Alongside discussions of emptiness, the Huigong Stele includes several references to
+                        the practice of <hi rend="italic"><foreign xml:lang="sa">dhyāna</foreign></hi>, and
+                        consistently emphasizes the importance of <hi rend="italic"><foreign xml:lang="sa">dhyāna</foreign></hi> as an element of the Buddhist Path.<note>E.g., <foreign xml:lang="zh">我執斷滅，明性起於禅枝</foreign> (column 20).</note> This emphasis on <hi rend="italic"><foreign xml:lang="sa">dhyāna</foreign></hi> practice may explain
+                        the remark that Huigong “set up a separate <hi rend="italic"><foreign xml:lang="sa">dhyāna</foreign></hi> cloister” (<foreign xml:lang="zh">别安禅院</foreign>,
+                        column 12). It seems that there are also several allusions to themes and categories
+                        derived from ideological Chan (i.e., the Chan/Zen lineages that first began to appear
+                        in the seventh century). Such allusions include the phrase, “He always maintained the
+                        seal of the tenets of Sudden and Gradual” (<foreign xml:lang="zh">頓漸宗印，終始住持</foreign>,
+                        column 20); the reference to the deeply un-Xinxing-ite idea of “seeing the meaning
+                        while forgetting the words” (<foreign xml:lang="zh">則觀義忘言</foreign>, column 20); the
+                        reference to the “mirror of absorption” (<foreign xml:lang="zh">定鏡流輝</foreign>);<note>Huigong Stele, column 22</note> and the characterization of
+                        Huigong’s tutelage under Master Shen as “asking for personal instruction in the Path”
+                            (<foreign xml:lang="zh">稽首接足，親承問道</foreign>, column 9). Both the valorization of
+                            <hi rend="italic"><foreign xml:lang="sa">dhyāna</foreign></hi> practice and the
+                        Chan/Zen terminology are foreign to Xinxing’s corpus. Xinxing, obviously, predates the
+                        emergence of Chan/Zen literature; his writings include no reference to personal
+                        transmission, to the sudden/gradual doxography, or to a rejection of words. And
+                        despite the fact that Xinxing is usually categorized as a <hi rend="italic"><foreign xml:lang="sa">dhyāna</foreign></hi> master (<foreign xml:lang="zh">禪師</foreign>), his writings and accounts of his life evince very little interest
+                        in what we would normally consider Chan practice. Thus, these “Chan” elements in the
+                        Huigong Stele should be seen as departures from Xinxing’s ideology. Their presence in
+                        the inscription is further evidence that Huigong was willing to rely on authorities
+                        other than Xinxing.</p>
+                </div>
+                <div>
+                    <head>Conclusion</head>
+                    <p>Above, I have tried to flesh out the relationship between Huigong, the “Three Levels
+                        Movement,” and the teachings of Xinxing. Elsewhere, I have argued that the “Three
+                        Levels Movement” is a historiographical construct of dubious utility.<note>See
+                            Appendix for a sketch of this argument.</note> When applied to Huigong and the
+                        Huigong Stele, it prejudices us toward a simplistic reading of a complex text. It also
+                        invites us to overinterpret ambiguous lines (e.g., the issue of the “separate
+                        cloister”) and groundlessly fill in damaged parts of the inscription. I have argued,
+                        instead, for reading Huigong through the lens of a “Xinxing criterion”—for assessing
+                        his familiarity and affiliation with the teachings of Xinxing. Using this criterion,
+                        we can confirm that Huigong and the stele inscription evince deep familiarity with
+                        Xinxing’s teachings. Indeed, a large proportion of the text is drawn from Xinxing’s
+                        writings or alludes to Xinxing-ite themes. At the same time, we find this ideology
+                        intertwined with Chan and PP elements—ideas that are completely foreign to Xinxing’s
+                        own writings. What are we to make of this intertwining? There is one conclusion we
+                        should avoid, and two positive takeaways.</p>
+                    <p>One conclusion, which is tempting but in my view misleading, is that Huigong is a Three
+                        Levels syncretizer or moderator.<note>This is Yang’s conclusion. <ref type="biblio" target="YangWeizhong1999">90–91</ref>.</note> This is the natural judgment if
+                        we read the text from the perspective of the traditional historiography on the Three
+                        Levels Movement. That perspective would, first, label Huigong a Three Levels monk.
+                        Next, it would take the presence of Chan and PP themes in the text as evidence of
+                        contamination from sources outside of the Three Levels Movement. Consequently, we
+                        would have to judge that Huigong represents an attempt on the part of Xinxing’s second
+                        or third generation followers to move away from the purity the Movement as originally
+                        founded by Xinxing. The problem with this interpretation is that, as I have argued,
+                        there was no unitary Three Levels Movement to corrupt or fall away from. Xinxing’s
+                        teachings are indeed distinctive, but there is little evidence that Xinxing himself
+                        asserted unique authority or demanded complete deference from his followers.
+                        Eventually, a radical subset of his followers began to treat Xinxing’s teachings as
+                        uniquely authoritative—a development that occurred after his death. Treating Huigong
+                        as a Three Levels syncretizer presumes that he was a member of this radical group. But
+                        this presupposition is overhasty. It may be (indeed, it seems likely) that Huigong was
+                        part of a much broader audience for Xinxing’s teachings, one that would have happily
+                        drawn both from Xinxing’s teachings and from others.</p>
+                    <p>Rather than frame the Huigong Stele as evidence of Three Levels syncretization, I urge
+                        us to interpret the stele instead as evidence that, for at least some Tang monks,
+                        Xinxing’s teachings were seen as contiguous with mainstream Chinese Buddhism. On this
+                        view, the fact that Huigong mixes Xinxing-ite themes with Chan and PP material attests
+                        to Huigong’s <hi rend="italic">lack</hi> of Three Levels sectarian consciousness,
+                        rather than a degradation or contamination.<note>The intertwining of traditions in the
+                            stele provides grounds for reinterpreting the ambiguous line, <foreign xml:lang="zh">别安禅院</foreign>. Yang and others want to interpret this statement
+                            as an expression of Three Levels sectarian separatism. As we have discussed, there
+                            are grounds for such separatism in Xinxing’s writings, and there is evidence that
+                            some of his followers engaged in such separatism. But Xinxing-ite separatism is
+                            highly ideological—its goal is to separate followers of the “universal dharma”
+                            from those who insist on practicing more specialized teachings. Both ideological
+                            Chan and PP-style philosophical emptiness would clearly count as specialized
+                            teachings for Xinxing’s hardline followers. Huigong’s inclusion of Chan and PP
+                            themes in the Huigong Stele strongly contra-indicates his endorsement of
+                            Xinxing-ite separatism.</note> The fact that Huigong seems to have had success as
+                        a political operator and religious entrepreneur is further evidence that, in the
+                        mid-seventh century, Xinxing’s teachings were not <hi rend="italic">necessarily</hi>
+                        seen as radically divorced from mainstream Buddhism—it was possible for someone like
+                        Huigong to blend Xinxing’s ideas with other strands of Buddhism and still have a
+                        successful monastic career. Thus, the Huigong Stele allows us to make some important
+                        inferences about the legacy and reception of Xinxing’s teachings during the seventh
+                        century.</p>
+                    <p>Our final takeaway is less sociological and more individual: the blending of traditions
+                        in the Huigong Stele suggests that Huigong was, himself, an astute innovator and
+                        religious operator. Although damaged, the stele inscription clearly attests to
+                        Huigong’s skill at gesturing toward different forms of authority and modulating
+                        between different rhetorical registers in order to legitimize difficult and unusual
+                        projects. The renovation and expansion of Famen Monastery is the most obvious such
+                        project. Setting aside the backroom political maneuvering required to bring this
+                        project to fruition, the stele inscription skillfully marshals a wide array of sources
+                        of legitimation in order to explain and defend the renovation of Famen Monastery—the
+                        legend of Aśoka, Xinxing-ite <hi rend="italic">mofa</hi> ideology, Chan themes, and
+                        imperial history are all woven together to provide a rationale for Huigong’s
+                        activities. </p>
+                    <p>Putting aside the Famen Monastery renovation, the stele inscription itself emerges from
+                        a skillful blending of authoritative precedents. As most previous scholars have noted,
+                        the inscription fits uneasily within the conventions of the “Account of Conduct”
+                            <foreign xml:lang="zh">行狀</foreign> genre. As the Heidelberg team has noted,
+                        contra Shen Haibo,<note><ref type="biblio" target="ShenHaibo1998"/>.</note> the stele
+                            <hi rend="italic">does</hi> appear to have been erected when Huigong was alive.
+                        Throughout the inscription, we find implicit justifications for this innovation. Most
+                        obviously, Huigong pairs his own inscription with an inscription of the Deathbed
+                        Injunction Sutra. We might infer that the seven maxims at the end of the scripture
+                        represent Huigong’s reenactment of the final injunctions of the Buddha. As the
+                        Heidelberg team’s introduction notes, there is also a precedent for a sevenfold set of
+                        maxims in T#2060. Again, as the Heidelberg team has noted, we can also read the
+                        discussion of Huigong’s “good friend” (<foreign xml:lang="zh">善友</foreign>) Huicheng
+                        as an excuse for the unusual stele project. The discussion of Huicheng immediately
+                        precedes the stele’s discussion of its own erection; rhetorically, Huicheng’s untimely
+                        death is the incident that incites and justifies the stele project—Huigong cannot
+                        allow his own teachings to go unrecorded before his death, as Huicheng’s evidently
+                        have. Thus, the action of erecting the stele itself attests to Huigong’s skill as a
+                        weaver of tradition and precedent. </p>
+                    <p>In sum, the Huigong Stele bears witness to a monk steeped in the teachings of
+                        Xinxing—but one who, nevertheless, drew on many varied traditions to shepherd the
+                        revival of Famen Monastery and chart his own successful monastic career. On my
+                        reading, Huigong was not a man to be pigeonholed in one tradition, let alone one so
+                        narrow and dogmatic as the “Three Levels Movement” of modern scholarly imaginings.
+                    </p>
+                </div>
+
+                <figure xml:id="FM-1_2_rubbing_2020.jpg" rend="center">
+                    <head>Rubbing of the verso side of Huigong’s Stele with the <hi rend="italic">Deathbed
+                            Injunction Sutra</hi>, stored in the Famen Monastery Museum; photograph taken in
+                        2020</head>
+                    <head xml:lang="zh">法門寺博物館藏《遺教經》碑拓片; 2020年拍攝</head>
+                    <graphic url="FM-1_2_rubbing_2020.jpg"/>
+                </figure>
+
+                <figure xml:id="FMS_Huigong_Stele_Vorderseite_Rubbing.tif" rend="center">
+                    <head>Rubbing of the recto side of the <hi rend="italic">Stele of the Bhadanta <foreign xml:lang="sa">Dhyāna</foreign>
+                            Master Huigong</hi>; after <ref type="biblio" target="Famensi_kaogufajue_baogao2007"/></head>
+                    <head xml:lang="zh">《禪師惠恭大德之碑》碑陽拓本</head>
+                    <graphic url="FMS_Huigong_Stele_Vorderseite_Rubbing.tif"/>
+                </figure>
+
+
+            </div>-->
+        </body>
+    </text>
+</TEI>

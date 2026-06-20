@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LGj">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">涇陽縣劉光諫陁羅尼幢</title>
+                <title xml:lang="en">Dhāraṇī of the Great White Parasol Buddha-Corona by all Thus Come Ones</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">LGj</idno>
+                        <idno type="EDEp">LGj</idno>
+                        <idno type="jinshi">sutra-000209</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Dhāraṇī of the Great White Parasol Buddha-Corona by all Thus Come Ones</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Duwenyu2012"/><citedRange unit="page">118–119</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="TK_pillar_colophon_DSC3607_00060.jpg">Colophon of 860 on the eighth panel of the octagonal Dhāraṇī Pillar at Taikun Monastery, Jingyang County; photograph taken in 2018</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:LGj"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《一切如來白傘蓋大佛頂陀羅尼》第一面
+<lb n="1"/> ■■■■■《大<g>佛</g>頂如<g>来</g>廣放光<g>眀</g>聚現大白<g>傘</g><g>盖</g>遍<g>覆</g>三千界房山石經本F1048此處還有“摩訶”二字。<g>悉</g>怛<g>跢</g><g>鉢</g>怛囉 二合金<g>㓻</g><g>無礙</g>大道<g>塲最勝無</g>比大<g>威德</g>金輪帝<g>祖</g>囉施都<g>攝</g>一<g>㔹</g>大<g>眀</g>王<g>揔</g>集不可<g>説</g>百千旋<g>陁</g>羅尼十<g>方</g>如來清<g>浄</g><g>海</g>眼大方廣妙蓮
+<lb n="2"/> ■■■■■花□<g>佛母</g>房山石經本F1048無“大方廣妙蓮花□佛母”字。<g>微</g>妙<g>秘密</g>大<g>陁</g>羅尼》曰：■■■■特房山石經本F1048在“特”字前還有“唐開元三朝灌頂國師和尚”字。進試鴻<g>臚鄉</g>房山石經本F1048此處還有“開府儀同三司肅國公食邑三千食實封三伯戶贈司空諡大辯正大廣智”字。大<g>興善</g>寺三<g>蔵</g>沙門大<g>庴</g>智房山石經本F1048無“大廣智”字。不空奉■■<g>詔譯</g>
+<lb n="3"/><g>曩</g>莫<g>薩</g><g>嚩母馱冒</g>地<g>薩</g>怛吠毗藥一石刻本略去了房山石經本F1048咒語中的小字注音符，下文皆同，不另出校。<g>曩</g>謨颯<g>跢</g>南二三<g>藐</g>三<g>沒</g>馱房山石經本F1048此處有小字標注“三”字。句<supplied reason="lost">致</supplied>南三房山石經本F1048此處小字標注“四”字。房山本中下文標注數字均順推一位，不另出校。<g>薩</g>室邏嚩迦<g>僧</g>伽南四<g>曩</g>謨<g>路</g>計囉<g>紇</g>跢<g>擔</g>五<g>曩</g>謨素<g>嚕</g>跢半<g>曩</g>南六<g>曩</g>謨塞<g>訖</g>里娜誐<g>弭</g>南七<g>曩</g>謨阿<g>曩</g>誐<g>弭</g>南八<g>曩</g>謨路計三<g>藐薩</g>跢南九三<g>藐鉢</g>囉 
+<lb n="4"/><g>底</g>半<g>曩</g>南十<g>曩</g>謨祢嚩哩房山石經本F1048作“㗚”字。史南房山石經本F1048作“喃”字。十一<g>曩</g>麽<g>悉馱</g>尾你野房山石經本F1048作“也”字。<g>馱</g>囉哩房山石經本F1048作“㗚”字。史南房山石經本F1048作“喃”字。十二奢房山石經本F1048作“舎”字。<g>播</g>努房山石經本F1048作“弩”字。<g>薩</g>房山石經本F1048作“屹”字。囉賀娑沫囉房山石經本F1048作“㗚”字。他南十三<g>曩</g>謨<g>設</g>房山石經本F1048作“沒”字。囉賀房山石經本F1048作“憾”字。麽妳十四<g>曩</g>謨房山石經本F1048作“莫”字。<g>印</g>捺囉耶房山石經本F1048作“野”字。下文是石刻本“耶”，房山石經本均作“野”，不另出校。十五<g>曩</g>謨<g>薄</g>房山石經本F1048作“婆”字。誐嚩帝房山石經本F1048此處小字標注“十七”字。房山本中下文標注數字均順推兩位，不另出校。嚕捺囉耶十六<g>塢</g>麼<g>鉢</g>房山石經本F1048作“缽”字。<g>底</g>娑<g>呬</g>夜耶十七<g>曩</g>謨房山石經本F1048此處還有“婆誐嚩底”字。<g>曩</g>囉演<g>拏</g>耶十八
+<lb n="5"/> 半左摩賀<g>母</g>捺囉十九<g>曩</g>麽塞訖㗚房山石經本F1048作“哩”字。跢耶二十<g>曩</g>謨房山石經本F1048此處還有“婆誐嚩帝（二十三）”字。摩賀迦<g>攞</g>耶 廿一房山石經本F1048此處作“二十四”，下文以此順推，不另出校。怛房山石經本F1048作“底”字。<g>哩</g>補囉<g>曩</g>房山石經本F1048此處還有“誐囉”字。廿二誐囉房山石經本F1048無“誐囉”字。<g>尾</g>捺囉 廿三房山石經本F1048此處無標注數字，直接接“跛”字。跛拏<g>羯</g>邏房山石經本F1048作“迦囉”字。耶廿四阿<g>地穆徳</g>房山石經本F1048作“訖得”字。迦<g>審</g>房山石經本F1048作“濕”字。麼 廿五房山石經本F1048此處無標注數字，直接接“舍”字。<g>舎曩</g>嚩枲<g>寧</g>廿六麽怛房山石經本F1048作“底”字。哩誐拏房山石經本F1048此處小字標注“二十[八]”。<g>曩</g>謨房山石經本F1048作“莫”字。塞<g>訖</g>㗚跢耶 廿七<g>曩</g>謨<g>薄</g>房山石經本F1048作“婆”字。誐嚩<g>帝</g>房山石經本F1048此處小字標注“三十”。怛他<g>薩</g>房山石經本F1048作“櫱”字。多房山石經本F1048作“跢”字。
+<lb n="6"/> 矩攞耶廿八<g>曩</g>謨<g>薄</g>房山石經本F1048作“婆”字。誐<g>嚩</g>帝<g>鉢</g>納麽矩<g>攞</g>耶房山石經本F1048此處小字標注“三十三”。廿九<g>曩</g>謨<g>薄</g>房山石經本F1048作“婆”字。誐嚩帝房山石經本F1048此處小字標注“三十四”，其後還有“嚩囉矩攞野（三十五）曩謨婆誐嚩帝（三十六）”字。麼<g>抳</g>矩攞耶<g>卅</g><g>曩</g>謨<g>薄</g>房山石經本F1048作“婆”字。誐嚩<g>帝</g>房山石經本F1048此處小字標注“三十八”。<g>櫱</g><g>惹</g>矩攞耶<g>卅</g>一<g>曩</g>謨<g>薄</g>房山石經本F1048作“婆”字。誐<g>嚩帝</g>房山石經本F1048此處小字標注“四十”。你房山石經本F1048此處刻字不可辨。哩<g>茶戍</g>羅房山石經本F1048作“囉”字。細<g>曩鉢</g>囉賀囉拏邏房山石經本F1048作“囉”字。<g>惹</g>耶 <g>卅</g>二怛他<g>櫱</g>跢夜房山石經本F1048作“野”字。囉<g>喝</g>房山石經本F1048作“曷”字。帝三<g>藐</g>三<g>母</g>房山石經本F1048作“沒”字。<g>馱</g>耶<g>卅</g>三<g>曩</g>謨<g>薄</g>房山石經本F1048作“婆”字。
+<lb n="7"/> 誐嚩帝房山石經本F1048此處小字標注“四十四”。 阿<g>弭</g>跢婆耶<g>卅</g>四怛他<g>櫱</g>跢夜房山石經本F1048作“野”字。 囉<g>喝</g>房山石經本F1048作“曷”字。帝房山石經本F1048此處小字標注“四十六”。三<g>藐</g>三<g>母</g>房山石經本F1048作“沒”字。<g>馱</g>耶 <g>卅</g>五<g>曩</g>謨<g>薄</g>房山石經本F1048作“婆”字。誐<g>嚩</g>帝阿<g>乞數</g>房山石經本F1048作“惡屈茤”字。毗夜耶<g>卅</g>六怛他<g>櫱</g>跢夜囉<g>喝</g>房山石經本F1048作“曷”字。<g>帝</g>三<g>藐</g>三<g>母</g>房山石經本F1048作“沒”字。<g>馱</g>耶 <g>卅</g>七<g>曩</g>謨<g>薄</g>誐嚩<g>帝佩</g><g>煞</g>房山石經本F1048作“殺”字。<g>紫</g>房山石經本F1048作“尒”字。耶 <g>卅</g>八麌嚕吠拏房山石經本F1048作“女”字。哩耶 <g>卅</g>九房山石經本F1048此處無數字標示。<g>鉢</g>囉婆邏房山石經本F1048作“囉”字。<g>惹</g>耶<g>卌</g>怛他櫱跢  第二面
+<lb n="1"/><g>夜</g>囉<g>喝</g>房山石經本F1048作“曷”字。帝三<g>藐</g>三<g>母</g>房山石經本F1048作“沒”字。<g>馱</g>耶<g>卌</g>一<g>曩</g>謨<g>薄</g>房山石經本F1048作“婆”字。誐嚩帝三補澁<g>畢</g>多娑嚩房山石經本F1048作“隣”字。捺攞房山石經本F1048作“囉”字。邏房山石經本F1048作“囉”字。<g>惹</g>耶<g>卌</g>二怛他<g>櫱</g>跢夜囉<g>喝</g>房山石經本F1048作“曷”字。帝三<g>藐</g>三<g>母</g>房山石經本F1048作“沒”字。<g>馱</g>耶<g>卌</g>三房山石經本F1048此處小字標注“五十九”，其後還有“曩謨婆誐嚩帝（六十）舎枳野母曩曳（六十一）怛他櫱跢夜囉曷帝（六十二）三藐三沒䭾野（六十三）”字。<g>曩</g>謨<g>薄</g>房山石經本F1048作“婆”字。誐嚩帝囉房山石經本F1048作“喇”字。怛<g>曩</g>矩素麽計都房山石經本F1048作“覩”字。邏房山石經本F1048作“囉”字。<g>惹</g>耶<g>卌</g>四怛他<g>櫱</g>跢夜囉<g>喝</g>房山石經本F1048作“曷”字。帝三<g>藐</g>三<g>母</g>房山石經本F1048作“沒”字。<g>馱</g>耶<supplied reason="lost">卌五</supplied><g>曩</g>謨<g>薄</g>
+<lb n="2"/>誐<g>嚩帝舍</g>枳也<g>母曩</g>曵怛他<g>櫱跢</g>夜囉喝帝三<g>藐</g>三<g>母馱</g>耶 （<g>卌</g>六）房山石經本F1048無此句。<g>曀驃曩</g>麽塞訖<g>㗚</g>怛<g>嚩</g>（<g>卌</g>七）伊<g>[牟+含]</g><g>薄</g>誐嚩多薩怛他<g>櫱妬</g>瑟<g>抳</g>沙 （<g>卌</g>八）<g>悉跢</g>多<g>鉢</g>怛<g>囕曩</g>麼<g>跛囉</g>尒多<g>鉢</g>囉<g>底</g>孕<g>儗囕</g>（<g>卌</g>九）薩<g>嚩</g>部多仡囉賀 （五十）你仡<g>囉</g>賀 （五十一）
+<lb n="3"/>迦囉<g>抳淫</g>（五十二）<g>跛囉</g>尾你耶<g>砌</g>娜你<g>寅</g>（五十三）阿迦<g>攬蜜㗚底庾</g>跛哩怛囉能迦哩 （五十四）<g>櫱嚩滿</g>馱<g>曩慕</g>乞使<g>抳淫</g>薩<g>嚩</g>訥瑟吒<g>耨</g>娑嚩<g>跛曩</g>你<g>嚩囉抳</g>淫（五十五）左覩<g>囉試底</g>南<g>仡</g>囉賀 （五十六）娑賀娑囉<g>喃</g>（五十七）尾馱問娑<g>曩羯</g>哩<g>寅</g>（五十八）阿 
+<lb n="4"/>瑟吒尾孕<g>設底</g>南 （五十九）<g>諾乞剎</g>怛<g>囉喃</g>(六十)<g>缽</g>囉娑娜<g>曩羯</g>哩寅（六十一）阿瑟吒南摩賀<g>仡囉</g>賀<g>喃</g>（六十二）尾<g>馱</g>問娑<g>曩羯</g>哩寅 （六十三）<g>薩嚩設</g>咄<g>嚕</g>你<g>嚩囉抳淫</g>（六十四）<g>具囕耨</g>娑<g>嚩本曩難</g>左<g>曩設</g>你淫 （六十五）尾沙<g>設</g>薩怛囉阿<g>儗</g>你<g>塢跢囉抳</g>
+<lb n="5"/>淫（六十六）阿跛<g>囉</g>尒<g>擔具囕</g>（六十七）摩賀沫<g>攬贊</g>喃 （六十八）摩賀<g>捻擔</g>摩<g>賀帝惹</g>（六十九）摩賀<g>濕</g>吠<g>擔</g>（七十）摩賀沫攬半拏囉嚩<g>悉</g>你淫（七十一）阿哩耶跢囉勃哩矩砧 （七十二）載<g>嚩惹演</g>嚩<g>惹囉</g>麼礼<g>底</g>尾秫嚕<g>擔</g>（七十三）<g>鉢</g>納<g>[牟+含]</g>迦 （七十四）<g>嚩惹</g>囉<g>紫</g>恨<g>難</g>左（七十五）麼攞 
+<lb n="6"/>載<g>嚩跛囉</g>尒<g>跢</g>（七十六）<g>嚩惹囉</g>難<g>抳</g>尾<g>舍攞</g>左 （七十七）扇<g>跢</g>吠泥賀布尒<g>擔</g>（七十八）<g>掃弭</g>耶<g>嚕</g>波 （七十九）摩賀<g>始吠擔</g>（八十）阿哩耶<g>跢囉</g>摩賀沫<g>攬</g>（八十一）阿<g>跛囕</g>（八十二）<g>嚩惹囉餉</g>迦攞載<g>嚩</g>（八十三）<g>嚩惹</g>囉矩麽哩矩<g>嬾馱</g>哩嚩<g>惹囉喝娑跢</g>左 （八十四） 尾你夜建佐（八十五）
+<lb n="7"/><g>曩</g>麼理迦矩<g>遜</g>娑<g>囉</g>怛<g>曩</g>載<g>嚩</g>（八十六）吠路左<g>曩</g>矩剌囉<g>闥難</g>（八十七）<g>塢瑟抳</g>沙尾日<g>懍</g>（八十八）婆麼拏左 （八十九）娑<g>嚩惹囉迦曩迦鉢囉</g>婆路左難 （九十）<g>嚩惹囉</g>頓膩左（九十一）濕吠<supplied reason="lost">跢左 （九十二）迦麼</supplied>攞乞沙<g>設</g>試<g>鉢囉</g>婆伊<g>底</g>曵<g>帝</g>（九十三）<g>母</g>捺<g>囉</g>誐拏 （九十四）第三面
+<lb n="1"/><g>櫱</g>吠<g>嘞乞釤</g>矩囉問都麽 （九十五）薩嚩薩怛<g>嚩難</g>左 （九十六）<g>唵</g>（九十七）哩使誐拏 （九十八）<g>鉢囉設</g>娑<g>跢</g>耶 （九十九）薩嚩怛他<g>櫱姤瑟抳灑</g>耶<g>吽豽嚕唵</g>（一百）<g>染</g>婆<g>曩羯囉</g>吽<g>豽嚕唵</g>（一百一）娑擔婆<g>曩羯囉</g>吽豽嚕<g>唵</g>（一百二）冒訶<g>曩羯</g>囉吽<g>豽嚕唵</g>（一百三）
+<lb n="2"/>摩他<g>曩羯囉</g>吽<g>豽嚕唵</g>（一百四）<g>跛囉尾</g>你耶三<g>薄</g>乞<g>灑</g>拏<g>羯囉</g>吽<g>豽嚕唵</g>（一百五）<g>薩嚩訥</g>瑟吒南娑<g>擔</g>婆<g>曩羯囉</g>吽<g>豽嚕唵</g>（一百六）<g>薩嚩翼</g>乞义囉乞<g>剎</g>娑<g>仡</g>囉賀喃尾馱問娑<g>曩羯囉</g>吽<g>豽嚕唵</g>（一百七）左咄囉試<g>底</g>南<g>仡</g>囉賀娑賀娑 
+<lb n="3"/>囉喃<g>尾馱</g>問娑<g>曩羯囉</g>吽<g>豽嚕唵</g>（一百八）阿瑟吒尾孕<g>設底</g>南<g>諾乞剎</g>怛<g>囉喃</g>（一百九）<g>鉢囉</g>娑娜<g>曩羯囉</g>吽<g>豽嚕唵</g>（一百一十）<g>嘞</g>乞<g>灑嘞</g>乞<g>灑滿</g>（一百十一）薄誐嚩多娑怛他<g>櫱</g>姤瑟膩灑 （一百十二）鉢囉尾孕儗嗶 （一百十三）摩賀娑賀薩囉部<g>薺</g>（一百十四）娑賀薩囉 
+<lb n="4"/><g>施唎灑</g>（一百十五）句<g>致設</g>多娑薩<g>囉[寧+頁]</g>怛<g>[口+賴]</g>（一百一十六）阿陛耶 （一百一十七）入<g>嚩</g>理多怛吒迦 （一百一十八）摩賀<g>嚩曩</g>娜<g>囉</g>（一百一十九）<g>底</g>哩部吻<g>曩澷</g>拏<g>黎</g>（一百廿）唵娑<g>嚩</g>薩<g>底囉</g>婆<g>嚩</g>都麼麼（一百廿一）囉<g>惹</g>婆夜 （一百廿二）祖囉婆夜（一百廿三）鄔娜迦婆夜 （一百廿四）阿<g>儗</g>你婆夜（一百廿五）尾沙婆夜 
+<lb n="5"/>（一百廿六）<g>設</g>薩怛<g>囉</g>婆夜 （一百廿七）<g>跛</g>囉<g>斫羯囉</g>婆<g>夜</g>（一百廿八）<g>訥躃</g>乞沙婆夜 （一百廿九）阿<g>捨</g>你婆<g>夜</g>（一百<g>卅</g>）阿迦<g>攬蜜㗚底庾</g>婆夜（一百<g>卅</g>一）<g>馱囉</g>抳部<g>佴劒</g>波婆夜 （一百<g>卅</g>二）<g>鄔勒迦播</g>多婆夜 （一百卅三）<g>囉惹難</g>拏夜 （一百卅四）素鉢哩抳婆夜 （一百卅五）<g>曩</g>誐婆夜 （一百卅六）尾你<g>庾</g>
+<lb n="6"/>婆<g>夜</g>（一百卅七）埿嚩仡<g>囉</g>賀 （一百<g>卅</g>八）<g>曩</g>誐仡囉賀 （一百<g>卅</g>九）<g>藥</g>乞沙仡<g>囉</g>賀 （一百<g>卌</g>）<g>[口+邏]</g>乞<g>剝</g>娑仡賀（一百卌一）<g>畢</g>[口+肄]多仡<g>囉</g>賀 （一百<g>卌</g>二）<g>比舍</g>者仡囉賀 （一百<g>卌</g>三）<g>部仡囉</g>賀 （一百<g>卌</g>四）矩半拏仡<g>囉</g>賀 （一百<g>卌</g>五）布怛<g>曩</g>仡<g>囉</g>賀 （一百<g>卌</g>六）<g>羯</g>吒布怛<g>曩</g>仡囉賀 （一百<g>卌</g>七）<g>塞謇</g>娜仡 
+<lb n="7"/>囉賀（一百<g>卌</g>八）<g>罨</g>跛娑麼<g>囉</g>仡<g>囉</g>賀 （一百<g>卌</g>九）嗢麼那<g>仡囉</g>賀 （一百五十）車耶仡囉賀（一百五十一）<g>[口+肄]</g><g>[木+勿]</g><g>底仡囉</g>賀 （一百五十二）<g>惹弭</g>迦仡囉賀 （一百五十三）建姹迦<g>弭</g>你仡囉賀 （一百<supplied reason="lost">五十四</supplied>）□<g>鄔惹</g>賀哩娘 （一百五十五）<g>櫱</g>婆賀哩娘 （一百五十六）<g>惹跢賀</g>哩娘 （一百五十七）尒尾多賀哩娘 （一百五十八）嚕 第四面
+<lb n="1"/>地<g>[口+邏]</g><g>賀</g>哩娘（一百五十九）<g>嚩</g>娑賀哩娘（一百六十）莾婆賀哩娘（一百六十一）<g>謎</g>那賀哩娘 （一百六十二）麽<g>惹</g>賀哩娘 （一百六十三） 阿秫<g>止</g>耶賀哩娘 （一百六十四）<g>質柘</g>賀哩娘 （一百六十五）□儀□攝你迦賀哩娘 （一百六十六）？[艸+丰兀+卄]吒賀哩娘 （一百六十七）□媞怛哩賀哩娘 （一百六十八）□□□賀哩娘（一百六十九）<g>實</g>
+<lb n="2"/>礼<g>澁</g>摩賀哩娘（一百七十）<g>勝</g>伽拏迦賀哩娘（一百七十一）帝<g>釤薩</g>吠<g>釤</g>（一百七十二）薩<g>嚩</g>仡<g>囉</g>賀喃 （一百七十三）尾<g>捻</g>親那夜<g>弭</g>（一百七十四）枳羅夜<g>弭</g>（一百七十五）<g>跛</g>哩<g>沒</g><g>[口+邏]</g><g>弱迦</g>（一百七十六）訖哩<g>擔</g>（一百七十七）尾<g>捻</g>親那夜<g>弭</g>（一百七十八）枳<g>囉</g>夜<g>弭</g>（一百七十九）拏<g>迦</g>拏枳你<g>訖</g>哩<g>擔</g>（一百八十）尾<g>捻</g>親<g>那夜</g>
+<lb n="3"/><g>弭</g>（一百八十一）枳羅<g>夜弭</g>（一百八十二）摩賀<g>跛</g>輸<g>跛底嚕捺囉訖</g>哩<g>擔</g>（一百八十三）尾<g>捻</g>親那<g>夜弭</g>（一百八十四）枳<g>羅夜弭</g>（一百八十五）<g>曩</g>[口+邏]演拏半者摩賀<g>母捺</g>囉訖哩<g>擔</g>（一百八十六）尾<g>捻</g>親<g>那</g>夜<g>弭</g>（一百八十七）枳羅夜<g>弭</g>（一百八十八）怛<g>嚩</g>誐<g>嚕</g>拏娑□□耶 （一百八十九）訖怛<g>擔</g>尾<g>捻</g>親<g>那</g>
+<lb n="4"/>夜<g>弭</g>（一百九十）枳羅夜<g>弭</g>（一百九十一）摩怛哩誐拏婆<g>呬夜</g>耶 （一百九十二）<g>訖</g>哩<g>擔</g>尾<g>捻</g>親<g>那夜弭</g>（一百九十三）枳羅夜<g>弭</g>（一百九十四）<g>拶</g>咄<g>囉薄儗</g>你<g>勃</g>邏怛哩半<g>遮</g>麽 （一百九十五）婆<g>呬</g>耶哩<g>擔</g>（一百九十六）尾<g>捻</g>親<g>那</g>夜<g>弭</g>（一百九十七）枳羅夜<g>弭</g>（一百九十八）迦<g>播</g>理迦<g>訖</g>哩擔 （一百九十九）尾<g>捻</g>親 
+<lb n="5"/><g>那</g>夜<g>弭</g>（二百）枳羅<g>夜弭</g>（二百一）<g>惹</g>野<g>羯囉</g>麽<g>度羯</g><g>囉</g>薩<g>嚩</g>喇他娑<g>馱</g>迦訖哩<g>擔</g>尾<g>念</g>親<g>那</g>夜<g>弭</g>（二百二）枳<g>囉夜弭</g>（二百三）<g>勃</g><g>[口+陵]</g><g>擬</g>哩<g>置</g>迦<g>難</g>□經 （二百四）計<g>濕拂囉</g>誐拏<g>跛底</g>（二百五）娑<g>呬</g>耶<g>訖</g>哩<g>擔</g>（二百六）尾[氵+念]親<g>那</g>夜<g>弭</g>（二百七）枳羅夜弭 （二百八）諾<g>巘曩</g>室
+<lb n="6"/><g>囉</g>麼拏訖哩<g>擔</g>（二百九）尾[氵+念]親<g>那夜弭</g>（二百一十）枳羅夜<g>弭</g>（二百一十一）阿<g>囉漢</g>多訖哩<g>擔</g>（二百一十二）尾<g>[氵+念]</g>親<g>那夜弭</g>（二百一十三）枳羅夜<g>弭</g>（二百一十四）味多<g>囉</g>誐<g>訖</g>哩<g>擔</g>（二百一十五）尾<g>[氵+念]親那</g>夜<g>弭</g>（二百一十六）枳羅夜<g>弭</g>（二百一十七）<g>嚩惹囉播抳</g>（二百一十八）王<g>呬</g>耶迦地<g>跛底</g>（二百一十九）訖哩<g>擔</g>
+<lb n="7"/>（二百廿）尾<g>[氵+念]</g>親<g>那</g>夜<g>弭</g>（二百廿一）枳<g>羅夜弭</g>（二百<g>廿</g>二）<g>嘞</g>乞叉<g>嘞</g>乞叉<g>[牟+含]</g>（二百廿三）<g>薄</g>誐<g>嚩</g>多 （二百廿四）薩怛他誐<g>妬</g>瑟<g>抳</g>薩 （二百廿五）<g>悉跢</g>多<g>鉢</g>怛<g>[口+隣]</g>（二百廿六）<g>曩</g>謨<g>窣覩</g>帝 （二百廿七）阿<g>悉跢曩</g>囉 （二百<supplied reason="lost">廿八</supplied>）勃迦<g>鉢</g>囉<supplied reason="lost">婆娑</supplied>普吒（二百廿九）尾迦<g>悉</g>跢多<g>鉢</g>怛<g>[口+肆]</g><g>惹</g><g>嚩</g>囉（二百卅）第五面
+<lb n="1"/><g>惹</g>嚩囉捺攞捺<g>攞</g>（二百<g>卅</g>一）尾<g>捺攞</g>尾捺<g>攞</g>（二百<g>卅</g>二）吽 （二百<g>卅</g>三）吽 （二百<g>卅</g>四）<g>癹</g>吒娑嚩賀 （二百<g>卅</g>五）<g>係係癹</g>吒 （二百<g>卅</g>六）阿謨伽<g>癹</g>吒 （二百<g>卅</g>七）阿<g>鉢囉底喝</g>多<g>癹</g>吒 （二百<g>卅</g>八）<g>嚩囉鉢囉那癹</g>吒 （二百<g>卅</g>九）阿素囉尾捺攞跛迦癹吒（二百卌）薩嚩祢吠毗藥癹吒 （二百<g>卌</g>一）薩<g>嚩曩霓</g>
+<lb n="2"/>毗<g>藥癹</g>吒 （二百<g>卌</g>二）薩<g>嚩藥乞曬毗藥癹吒</g>（二百<g>卌</g>三）薩嚩<g>邏乞曬</g>細毗<g>藥癹</g>吒 （二百<g>卌</g>四）薩嚩誐？妳毗藥<g>癹</g>吒 （二百卌五）薩<g>嚩巘達吠毗藥癹</g>吒 （二百<g>卌</g>六）薩<g>嚩阿素</g><g>[口+肄]</g><g>毗</g>藥癹吒 （二百卌七）薩嚩緊<g>曩</g>肄<g>毗藥</g>癹吒（二百卌八）薩嚩摩<g>護囉囈毗藥</g>癹吒 （二百<g>卌</g>九）
+<lb n="3"/>薩嚩部帝毗<g>藥癹</g>吒（二百五十）薩嚩<g>畢舍</g>制<g>毗藥癹</g>吒 （二百五十一）薩嚩矩畔妳<g>毗藥</g>癹吒 （二百五十二）薩嚩布多<g>[寧+頁]</g><g>毗</g>藥癹吒 （二百五十三）薩嚩<g>羯</g>吒布多<g>[寧+頁]</g><g>毗</g>藥癹吒 （二百五十四）薩<g>嚩</g>訥<g>稜岐</g>帝毗<g>藥</g>癹吒（二百五十五）薩嚩弩澁<g>鉢</g><g>[口+肄]</g>乞吏帝毗<g>藥</g>癹吒（二百五十六）
+<lb n="4"/>薩嚩入嚩<g>[口+肄]</g><g>毗藥</g>癹吒（二百五十七）薩嚩尾<g>野</g>地<g>毗藥癹</g>吒 （二百五十八）薩嚩阿<g>跛</g>娑麼肄<g>毗藥癹</g>吒 （二百五十九）薩嚩室囉麼妳<g>毗藥</g>癹吒（二百六十）薩嚩<g>底</g>體計<g>毗</g>藥癹吒 （二百六十一）薩<g>嚩嗢祢</g>麼毗<g>藥癹</g>吒 （二百六十二）<supplied reason="lost">薩嚩</supplied>尾你也赭哩曳毗<g>藥</g>癹吒 （二百六十三）
+<lb n="5"/><g>惹野迦囉</g>（二百六十四）麽<g>度迦囉</g>（二百六十五）薩嚩喇他娑<g>馱</g>計毗 尾你耶赭哩曵毗<g>藥癹</g>吒 （二百六十六）拶咄薄儗你<g>毗藥癹</g>吒 （二百六十七）娑喇他嚩何半者迷<g>毗藥癹</g>吒 （二百六十八）<g>嚩囉矯</g>麼哩曳 （二百六十九）摩賀尾你夜<g>[口+邏]</g><g>惹鉢</g><g>囉</g><g>底</g>孕<g>擬</g><g>[口+黎]</g>毗藥<g>癹</g>
+<lb n="6"/>吒（二百七十）<g>嚩惹囉餉</g>迦<g>邏</g>耶 （二百七十一）<g>鉢囉底</g>孕<g>儗囉</g>（二百七十二）邏<g>惹</g>耶<g>癹</g>吒 （二百七十三）摩賀迦<g>攞</g>耶 （二百七十四）摩賀麼怛哩誐拏 （二百七十五）<g>曩</g>摩塞吃<g>㗚</g><g>跢</g>耶癹吒 （二百七十六）吠瑟弩尾曵<g>癹吒</g>（二百七十七）<g>沒</g>囉賀弭曵<g>癹</g>吒 （二百七十八）阿<g>儗</g><g>[寧+頁]</g>曵<g>癹</g>吒 （二百七十九）摩賀 
+<lb n="7"/>迦理曵<g>癹</g>吒（二百八十）迦攞難膩曵<g>癹</g>吒 （二百八十一）印捺哩曵<g>癹</g>吒 （二百八十二）<g>嘮</g>捺<g>哩</g>曵<g>癹</g>吒 （二百八十三）赭悶膩曵癹吒 （二百八十四）迦<g>囉囉</g>怛哩曵<g>癹</g>吒 （二百八十五）迦<g>播</g>理曵<g>癹</g>吒 （二百八十六）阿地<g>穆</g>得迦審<supplied reason="lost">麼舍</supplied><supplied reason="lost">（二百八十七）曩</supplied>嚩枲<g>祢</g>曵<g>癹</g>吒 （二百八十八）曵計質多 （二百八十九）<g>蹉</g>怛 第六面
+<lb n="1"/>嚩訥瑟吒<g>質</g>多（二百九十）<g>播波質</g>多 （二百九十一）<g>嘮</g>捺摞<g>質</g>多 （二百九十二）阿<g>每</g>怛<g>囉質</g>多 （二百九十三）鄔惹賀囉 （二百九十四）<g>櫱</g>婆賀囉 （二百九十五）嚕地囉賀囉 （二百九十六）嚩娑賀囉 （二百九十七）麽惹賀囉 （二百九十八）惹多賀囉 （二百九十九）<g>紫</g>尾多賀囉（三百）末里耶賀囉 （三百一）<g>巘馱</g>賀囉 
+<lb n="2"/>（三百二）<g>補澁</g>補賀<g>囉</g>（三百三）<g>叵邏</g>賀<g>囉</g>（三百四）薩<g>瀉</g>賀<g>囉</g>（三百五）<g>播波質</g>多 （三百六）訥瑟<g>質</g>多 （三百七）<g>嘮</g>捺攞質多 （三百八）藥乞叉<g>仡囉</g>賀 （三百九）邏乞刹娑 仡囉賀（三百十）畢黎多仡囉賀 （三百十一）比<g>舍</g>遮仡哩賀 （三百十二）部多仡囉賀 （三百十三）矩畔伴拏仡<g>囉</g>賀 <supplied reason="lost">（三百十四）</supplied>
+<lb n="3"/>塞謇<g>那仡囉</g>賀 （三百十五）<g>嗢</g>摩<g>那</g>仡<g>囉</g>賀 （三百十六）車耶仡<g>囉</g>賀 （三百十七）奄波娑麼<g>囉</g>仡囉賀<supplied reason="lost">（三百十八）</supplied>拏迦拏枳祢仡囉賀 <supplied reason="lost">（三百十九）</supplied>肄嚩底仡 囉賀（三百廿）惹<g>弭</g>你迦仡囉賀 （三百廿一）爍矩你仡囉賀 （三百廿二）滿洦怛須囉<g>難</g>你迦仡囉賀 （三百<g>廿</g>三）<g>攬覓</g>迦仡<g>囉</g>賀 <supplied reason="lost">（三百廿四）</supplied>
+<lb n="4"/>弩建姹<g>播抳</g>仡<g>囉</g>賀 （三百<g>廿</g>五）入<g>嚩囉曀</g>迦 （三百廿六）呬迦<g>袮</g>吠<g>底野</g>迦 （三百廿七）者咄囉他迦（<supplied reason="lost">三百</supplied>廿八）你底耶入嚩囉 （三百廿九）尾刹摩入嚩囉（三百卅）嚩底迦背？<g>底</g>迦 （三百卅一）<supplied reason="lost">始肄澁</supplied>弭迦 <supplied reason="lost">（三百卅二）</supplied>散你<g>播底</g>迦 （三百卅三）薩嚩入嚩囉始<g>嚕嚕遏底遏馱嚩陛那</g>迦阿嚧[口+路]斫迦<supplied reason="lost">惡乞</supplied>
+<lb n="5"/>史嚕<g>儼曩</g>娑<g>嚕</g>嚴<g>穆</g>佉嚕嚴訖<g>哩</g>訥<g>嚕</g>嚴薩攞仡<g>囉</g>藐羯囉拏戍藍（<supplied reason="lost">三百卅</supplied>四）難那戍藍 （三百卅五）紇哩乃野戍藍 （三百<supplied reason="lost">卅</supplied>六）末囉勝戍藍 （三百卅七）播喇濕<supplied reason="lost">嚩</supplied>戍藍 （三百卅八）<supplied reason="lost">鉢哩瑟姹</supplied>戍藍 <supplied reason="lost">（三百卅九）</supplied>鄔娜囉攞戍藍（三百卌）<g>羯</g>置戍藍 （三百卌一）嚩娑<g>底</g>戍<g>藍</g>（三百卌二）<supplied reason="lost">塢嚕</supplied>
+<lb n="6"/>戍藍 （三百卌三）穰襄伽戍藍 （三百卌四）<g>喝</g>娑多戍藍 （三百卌五）<g>播那戍</g>藍 （三百卌六）薩<g>盖</g>誐<g>鉢</g>囉<g>底</g>孕 誐戍藍 <supplied reason="lost">（三百卌七）部</supplied>多吠多 （三百卌八）拏拏迦拏 （三百卌九）枳你入嚩囉 <supplied reason="lost">（三百五十）</supplied>捺訥嚕建拏 <supplied reason="lost">（三百五十一）</supplied>枳置婆嚕多吠薩跛嚕賀陵誐戍沙 （三百五十二）怛囉娑薩<g>囉</g>尾沙<g>喻</g>誐<supplied reason="lost">阿</supplied>
+<lb n="7"/>儗你 （三百五十三）<g>鄔</g>娜迦麽囉拏吠<g>囉</g>建多囉阿迦攬蜜㗚底喻怛[口束頁]？睦迦怛[口束頁][口+隸]攞吒迦<g>沒</g>哩室？止？迦薩波曩矩羅僧伽尾夜竭囉 力乞叉多囉乞<supplied reason="lost">芻者麽</supplied>羅跛囉<g>紫</g>尾第產薩吠產<g>悉</g>跢多<g>鉢</g><g>怛</g><g>嚂</g>[口+藍]摩賀嚩日<g>嚧</g>瑟膩產 第七面
+<lb n="1"/><supplied reason="lost">摩賀</supplied><g>鉢</g>囉<g>底</g>孕<g>儗㘕</g>夜<g>嚩</g>娜嚩<g>娜舍喻惹曩</g>便<g>怛</g>[口+隸]拏枲麼<g>滿</g>鄧<g>羯</g><g>嚕弭</g>你<g>舍滿</g>鄧迦<g>嚕</g><g>弭</g>尾你耶<g>滿</g>鄧迦嚕耶帝祖滿羯嚕<g>弭</g>跛？尾？伯耶<g>滿鄧羯嚕弭</g>怛你也拏他唵阿<g>曩</g>黎阿曩 黎尾<g>捨埿</g>尾<g>捨埿</g> 吠囉嚩
+<lb n="2"/>日囉<g>馱</g>囉 <g>滿馱</g><g>袮</g> 嚩日<g>囉播抳癹</g>吒吽豽<g>嚕</g>唵<g>癹</g>吒娑<g>嚩</g>賀 《佛頂尊勝陁羅尼》曩慕婆誐嚩<supplied reason="lost">帝</supplied><supplied reason="lost">（一）</supplied>怛[口束頁] ？路枳也 <supplied reason="lost">（二）</supplied>鉢囉底尾始瑟吒野 （三）<supplied reason="lost">勃</supplied>馱野 （四）婆誐嚩帝 （五）怛你也他 （六）唵尾戍<g>馱野</g>（七）婆麼 
+<lb n="3"/>三滿多嚩婆娑 （八）娑<g>頗</g>囉捺誐<g>底</g>誐賀<g>曩</g>（九）娑<g>嚩</g>婆嚩秫<g>第</g>（十）阿鼻詵 左[牟+含]（十一）素誐多嚩囉嚩左<g>曩</g><supplied reason="lost">（十二）</supplied>蜜<g>㗚</g>多<supplied reason="lost">鼻曬罽</supplied><supplied reason="lost">（十三）</supplied>阿賀囉阿賀<supplied reason="lost">囉</supplied><supplied reason="lost">（十四）</supplied> 阿欲散<g>馱</g>囉抳 （十五）戌<g>馱野</g>戍<g>馱野</g>（十六）誐誐<g>曩</g>尾秫<g>苐</g>（十七）<g>鄔</g>瑟<g>抳</g>囇尾 
+<lb n="4"/><supplied reason="lost">惹</supplied><g>野</g>尾秫<g>苐</g>（十八）娑賀娑賀囉囉<g>濕落</g>（十九）散祖<g>你</g>[彳+尔]帝（廿）薩嚩怛他誐多地瑟侘曩地瑟恥多 （廿一）<g>母捺</g>肄 <supplied reason="lost">（廿二）</supplied>嚩日母囉迦野 <supplied reason="lost">（廿二）</supplied>僧賀多怛<supplied reason="lost">那秫</supplied>第 <supplied reason="lost">（廿三）</supplied>薩嚩嚩囉<supplied reason="lost">拏</supplied> 尾秫第 <supplied reason="lost">（廿四）</supplied>鉢囉底[寧+頁]襪多野阿<g>欲</g>秫<g>第</g>（廿五）三麼野地瑟恥帝 （廿六）麼<g>抳</g>
+<lb n="5"/>麼抳 （廿七）怛闥多部多句皮 （廿九）<g>跛</g>哩<g>秫苐</g>（卅）尾娑普吒癹地秫<g>苐</g>（卅一）<g>惹野惹</g>？ 野尾惹野尾惹野 （卅二）娑麼囉娑麼囉 （卅三）薩嚩波馱地瑟恥多秫第 （卅四）嚩日隸嚩？日？囉孽鞞（卅五）嚩日囕婆嚩覩麼麼 （卅六）薩嚩薩怛嚩難左（卅七）迦<g>野</g>尾 
+<lb n="6"/>秫<g>第</g>（卅八）薩嚩誐<g>底</g>跛哩秫<g>第</g>（<supplied reason="lost">卅</supplied>九）薩<g>嚩</g>怛他誐多三<g>麽</g>濕嚩娑地瑟恥 （卌）波地野波地野 （卌一）冒馱野冒馱<supplied reason="lost">野（卌二）三</supplied>滿多跛哩秫<g>第</g><supplied reason="lost">（卌三）</supplied>薩嚩怛他誐多地 瑟姹曩地瑟恥多 （卌四）摩賀畝馱捺<g>[口+隸]</g>（<g>卌</g>五）娑嚩賀 （<g>卌</g>六）
+<lb n="7"/>不空<g>眀</g>？？毗盧遮<g>那</g>佛大灌頂光<g>真</g>言：唵阿謨伽尾嚧左<g>曩</g>摩賀<g>母</g>捺囉麼<g>抳鉢</g>納 麼入嚩攞<g>鉢</g>囉<g>韈</g>哆野吽毗盧遮那真言？[牟+含]覽？次？五？文殊 <g>菩薩</g>真言阿囉跛者曩 第八面
+<lb n="1"/>■■■■<g>将</g>仕郎、試右<g>驍</g><g>衛</g>兵<g>曹參</g>軍、上柱<g>國</g>□□城劉光<g>諫</g>奉為■■■■<g>孝</g>妣建<g>陁</g>羅尼幢記本録文根據碑面刻文抄録，并以房山石經本《一切如來白傘蓋大佛頂陀羅尼》（F#1048）對勘出校。碑刻經題後空格，本録文以墨釘（■）標示。
+<lb n="2"/>■■■■■■■■■■■■■■■■■■■■■■■■京兆府<g>擧</g>進士慕容<g>湯篹</g>。■■<g>安國</g>寺沙門<g>誼</g>感<g>書</g>。
+<lb n="3"/><g>湯</g><g>跡</g>丘教者，聞乎忠孝<g>慈義</g>之士，大而<g>尊</g>之，小而<g>敬</g>之，<g>聆</g>而企<g>之</g>，<g>将以</g>導<g>蒙激頑</g>，<g>發扵儒</g>化，<g>况乎接黨閲</g>君全<g>行</g>？<g>備扵</g>昔時<g>得</g>不識之，起<g>扵當世者</g>也。
+<lb n="4"/>君<g>實盛漢末裔</g>，<g>至</g>孝仁人。<g>褏</g>于<g>達</g>巷，動合大<g>端</g>，<g>出</g>于<g>前</g>古。<g>懿</g>夫！■■■<g>厥孝能父</g>，垂休于代，公<g>能</g>順<g>養</g>，<g>卒有</g>孝<g>聞</g>。<g>喪及餘哀</g>，<g>幾扵傷性</g>。<g>賴</g>
+<lb n="5"/><g>慈</g>訓<g>抑存</g>，<g>羸</g>持即禮。<g>終</g>身之戚，<g>猶惑冥徵</g>。<g>兾</g>□神功，<g>諴</g>于<g>釋</g>聖，<g>故</g>使<g>琢</g>石<g>篆真</g>，<g>庶</g>乎陰<g>祉。滋</g>■■■我幽<g>靈</g>，福于行者，公聞<g>釋説</g>，<g>經幢</g>之<g>塵</g>，
+<lb n="6"/>一<g>染有</g>生，<g>蠲殃永世</g>。<g>是以</g>建彼琱幢，迩于■■塋□，<g>負</g>彼大<g>逵</g>，<g>兾以</g>利人之利，利于■■■我先。<g>至哉</g>之孝誠！<g>足以</g>貽<g>湯</g>，<g>雖</g>末<g>學</g><g>未嘗返經</g>。 
+<lb n="7"/>波<g>扵</g>怩<g>説</g>，以崇祥<g>行</g>，得<g>以榆揚</g>。<g>鎸</g>石<g>紀</g>時，<g>庶</g>乎不泯。<g>寳</g>曆二<g>年</g>，<g>歲</g>在景午，四<g>月</g>戊戌二十九日景<g>寅［826年6月8日］記</g>。 
+<lb n="1"/>為<g>國</g>建造。佛堂頭王<g>國</g>進，
+<lb n="2"/>同勾當人<g>賈</g>士忠。
+<lb n="1b"/>大中十四<g>年</g>十月十九日楊□村西社奉為□□□此段録文在上段題記之下，上下以雙框與上文隔開。刻字略小於上文，記録唐大中十四年（860）復立此幢之事，故以<foreign xml:lang="en">b</foreign>標示。
+<lb n="2b"/>皇帝<g>再</g>立《大<g>佛頂</g>》石幢。當村老人<g>䒭</g>：
+<lb n="3b"/>尊<g>勝</g>社官元<g>叔亮</g>■■<g>録事</g>楊<g>義</g>全■■王文<g>義</g>
+<lb n="4b"/>■賈士莒■<g>劉從真</g>■賈士倫■陳有良■王元楚
+<lb n="5b"/> ■<g>馬</g>公<g>素</g>■史懷貞■■■■■
+<lb n="6b"/> 院主和尚玄名■都判壠西李惟恭■郎顯于存“郎顯于存”四字刻於“李惟恭”左下側，位於兩行之間。
+<lb n="7b"/>■■亡績紀<g>扵</g>此 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>将仕郎、試右驍衛兵曹參軍、上柱國□□城劉光諫奉為■■■■孝妣建陁羅尼幢記 Record on the Erection of a Dhāraṇī Pillar by the Court Gentleman for Ceremonial Service, Probationary Adjutant to the Right of the Courageous Guard, Supreme Pillar of State, Liu Guangjian from […] City, for his Deceased Father and his Deceased Mother. 京兆府擧進士慕容湯篹■■安國寺沙門誼感書 [Text] compiled by the Regular Recruitment Presented Scholar of the Metropolitan Prefecture, Murong Tang. Written by śramaṇa Yigan of Anguo Monastery. 湯跡丘教者，聞乎忠孝慈義之士，大而尊之，小而敬之，聆而企之， Whenever [I, Murong] Tang, a follower of the teachings of Confucius,Literally, “the teaching of Qiu 丘教.” Qiu was the personal name of Kong Qiu 孔丘, i.e., Confucius. hear of someone endowed with loyalty, filial piety, compassion, and righteousness, I rever him if he is older, respect him if he is younger, and admire him if he is brighter. 将以導蒙激頑，發扵儒化，况乎接黨閲君全行？備扵昔時得不識之，起扵當世者也。 [I do so] to guide the stupid and rouse the stubborn to become responsive to education, and even more so when I perceive the wholesome conduct of a superior man among my peers! [Thus,] I prepared to elevate him whom I was unaware of in the past [to high status] in my generation. 君實盛漢末裔，至孝仁人。褏于達巷，動合大端，出于前古。懿夫！The noble [Liu Guangjian] becomes complete with his distant ancestors of the prosperous Han [dynasty]The donor of the dhāraṇī pillar, Liu Guangjian, shares the same family name with the founder of the Han dynasty, Liu Bang 劉邦 (reigned as Emperor Gaozu 高祖 202–195 BCE). as a man of utmost filial piety and humaneness. Reputation of his talents reaches everywhere, as his conduct [not only] accords with the ethical principles and standards [of Confucianism, but] even stands out from [that of men of] past ages. How excellent! 厥考能父，垂休于代，公能順養，卒有孝聞。 [Due to Liu’s fulfillment of filial duties,] his deceased father was able to father [his son],An allusion to a quotation taken from the chapter Kang gao 康誥 of the Confucian classic Book of Documents (Shang shu 尚書). In the translation by 42, this quotation reads: “When a son does not respectfully manage his service to his father, he greatly hurts his father’s heart. The one in a position of father cannot cherish his son but hates his son 子弗祗服厥父事，大傷厥考心；於父不能字厥子，乃疾厥子.” which provided blessings for their generation; the elder is enabled to nourish and care, and the servant gains a reputation for filial piety. 喪及餘哀，幾扵傷性。賴慈訓抑存，羸持即禮。 When [the father of Liu] died, Liu mourned him excessively, almost to the point of traumatization. Thanks to the admonishments of his mother, he managed to restrain himself and survived. Barely hanging on, he conducted the funeral rites. 終身之戚，猶惑冥徵。兾[于]神功，諴于釋聖，故使琢石篆真，庶乎陰祉。Grieving for a lifetime, he was worried about the threats of hell. Hoping for [the intervention of] supernatural powers, he devoted himself to the sage Śākya[muni]. Thus, he had the stone polished and the True [Words] carved, in the hope of blessing all beings transmigrating the circles of life and death. 滋我幽靈，福于行者，公聞釋説，經幢之塵，一染有生，蠲殃永世。 Nourishing the spirits of my deceased [ancestors], and bestowing bliss to bypassers, Mr. Liu heard [Buddha] Śākya[muni]’s teaching about the dust of the sutra pillar which removes, for eternity, all calamities from beings by just one touch. 是以建彼琱幢，迩于塋□，負彼大逵，兾以利人之利，利于■■■我先。 For this reason, this pillar was built and carved. It stands close to a cemetery and puts its trust in this major road, hoping that it will bring benefits to the people and benefit to my own ancestors. 至哉之孝誠！足以貽湯，雖末學未嘗返經。 [How exceptional] to encounter such genuine filial piety! It would be worth being presented as a gift to [the first emperor of the Shang dynasty,] Tang,It might be no coincidence that the author, Murong Tang, chose the founding emperor of the Shang 商 dynasty (sixteenth to eleventh century BCE), Tang, from among all the ancient emperors, as he was named after this heroic figure. although [this is impossible, as] later scholars never brought back a sutra [to a past emperor]. 波扵怩説，以崇祥行，得以榆揚。 Saying this puts me to waves of blush/ While I say that, waves of blush suffuse my cheeks, [but] in order to aptly venerate [Liu’s] felicitous conduct, it needs to be extolled in praise. 鎸石紀時，庶乎不泯。 When this stone record was carved, [it was carved] in the hope that it may last forever. 寳曆二年，歲在景午，四月戊戌二十九日［826年6月8日］景寅記。 Recorded by Jing Yin (???) on the twenty-ninth day of the fourth month, which began with a wuxu day, of the second year, a bingwu The cyclical characters of the second year of the baoli era are bingwu 丙午. The character jing 景 is used here for the character bing 丙 in order to avoid the taboo characterbing 昞. This was the personal name of Li Bing 李昞, the father of Emperor Gaozu 高祖 (566–635), who founded the Tang dynasty. See also . year, of the baoli era [June 8, 826]. 為國建造 。佛堂頭王國進 。同勾當人賈士忠。 Erected for the state. The head of the Buddha hall, Wang Guojin. The general manager, Jia Shizhong. Untitled Colophon of 860 大中十四年十月十九日楊□村西社奉為□□□ 皇帝再立《大佛頂》石幢。 On the nineteenth day of the tenth month of the fourteenth year of the dazhong era [May 11, 860], the West [Buddhist] Association of Yang[. . .] Village re-erected the Great Buddha-Corona stone pillar for [. . .] and the emperor. 當村老人等：尊勝社官元叔亮 The elders of the respective village: The official of the Jubilant [Corona Buddhist] Association, Yuan Shuliang; ■■録事楊義全■■ 王文義 ■賈士莒■劉從真■賈士倫■陳有良 ■王元楚 ■馬公素■史懷貞 the Recorder Yang Yiquan; Wang Wenyi; Jia Shiju; Liu Congzhen; Jia Shilun; Chen Youliang; Wang Yuanchu; Ma Gongsu; Shi Huaizhen. 院主和尚玄名■ 都判壠西李惟恭 The Abbot, monk Xuanming. The Chief Assistant Li Weigong of Longxi. Later Graffiti □毛氏郎顯于存 May the husband of [Ms.] [. . .]mao may become famous among the living.The characters 郎顯于存 at the end of column 6b and 亡績紀扵此 at the beginning of column 7b are both carved in smaller characters. Therefore, they do not seem to be part of the colophon of 860. The characters 郎顯于存 seem to continue the characters □毛氏 in the column to the right. ■■亡績紀扵此 Merit account for the dead here.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

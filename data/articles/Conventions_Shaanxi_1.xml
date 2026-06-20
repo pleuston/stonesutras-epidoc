@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Conventions to Shaanxi 1</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>20 April 2018</date>
+                <respStmt>
+                    <name>SGZ</name>
+                </respStmt>
+                <item>file created </item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Conventions_shaanxi_1">
+        <body rend="end-on-even">
+            <div rend="onecolumn">
+                <div xml:lang="zh">
+                    <head>凡  例</head>
+                    <list>
+                        <item>本叢書以中、英文雙語出版。英文部分的中文名稱均采用漢語拼音拼寫。</item>
+                        <item>英文通用的梵文詞當英文詞對待，所持標準爲《牛津英語辭典》，克萊倫登出版社1989年第二版，1992、1997年修訂版（網絡版：<foreign xml:lang="en">www.oed.com</foreign>）。其他梵文詞以斜體標示，并加變音符號。</item>
+                        <item>前加星號（<foreign xml:lang="en">*</foreign>）的梵文術語或人名，表示其原文不詳，乃復原而成。</item>
+                        <item>凡歷史紀年皆轉化成公曆紀年，包含年、月、日。</item>
+                        <item>金川灣刻經文字以隸定録文、拍照、拓片和掃描等方式作記録。
+                            2016年至2018年在現場校對刻經録文。2017年使用特製脚手架拍攝刻經，相機以垂直、水平正交定位。采用拓片現存陝西省文物保護研究院，拓印於2000年，拍攝於2016年。</item>
+                        <item>本卷圖版包含石窟外景和内壁刻經區的全景照片。刻經壁從下至上分十一層。圖版首先展示東壁全景照片（<ptr target="JCWe_images_overview" type="infra"/>），再標出層與節的示意圖（<ptr target="JCWe_images_segments" type="infra"/>）。爲了盡可能清晰地展示壁面刻經録文，每一層從右至左分若干節。每節的每行頂端標行數。
+                            在全景代碼示意圖中，爲一目了然，銘刻文字尚存的區域以藍底色標識。黑色標碼區内的銘刻文字見圖版。第三層的兩個區節以及第十一層標以白色標碼，表示其内的銘刻文字已不可辨。</item>
+                        <item>第1至3層特别高，水平分作上（<foreign xml:lang="en">a</foreign>）、下（<foreign xml:lang="en">b</foreign>）兩段。上段展示在書左開，下段展示在書右開。讀者不必翻頁即可覽整行刻文。第4至10層高較短，没有分段，每頁展示一個分節。石壁的照片與相應的拓片并列展出，讀者可以對照閲讀同行文字。若分節没有拓片，代以相應的掃描圖。</item>
+                        <item>隸定録文包含刻經的復原内容。刻經的位置與布局，包含壁面、層數、行數，以<hi rend="color-headings">金色</hi>標出。佛經的品名以<hi rend="color-chapters">緑松色</hi>，卷名以<hi rend="color-scrolls">深緑色</hi>標出。所存文字以黑色或<hi rend="color-g">棗紅色</hi>（見下條凡例）標出。已佚或風化的文字根據《大正藏》本或其他版本補之，以<hi rend="color-supplied">灰色</hi>標出。刻經録文若與《大正藏》不同，則出校説明。</item>
+                        <item>書寫筆畫不同於現行規範者，徑加楷正，以<hi rend="color-g">棗紅色</hi>標出，異寫字、異構字、通假字及行書亦以<hi rend="color-g">棗紅色</hi>標出。保存狀况良好的異體字按漢語拼音順序另附圖例，列於《中國佛教石經<hi rend="smaller">•</hi>陝西卷》第二卷録文之後。</item>
+                    </list>
+                </div>
+            </div>
+            <div rend="onecolumn">
+                <div xml:lang="en">
+                    <head>Conventions</head>
+                    <list>
+                        <item>The text is bilingual in Chinese and English. Throughout, Chinese names in the English text are rendered in Pinyin<!-- according to the standard current in the People’s Republic of China-->.</item>
+                        <item>Sanskrit words current in English, as in the second edition of the <title>
+                                <hi rend="italic">Oxford
+                            English Dictionary</hi>
+                            </title>, Clarendon Press 1989, with additions from 1992 and 1997 (online edition available at www.oed.com), are treated as English words.
+                            All other Sanskrit words are rendered in italics with diacritics.</item>
+                        <item>An asterisk (*) preceding a Sanskrit term or name indicates that it has been reconstructed, because the Sanskrit original does not survive.</item>
+                        <item>All historical dates have been converted to the Common Era, including year, month, and day.</item>
+                        <item>The texts in the Grove of Jinchuanwan are documented by transcriptions, photographs, rubbings, and scans.
+                            The transcriptions were made on the site from 2016 to 2018. The photographs were taken in 2017 with a purpose-built
+                            scaffold that allowed orthogonal positioning of the camera vertically and horizontally. The rubbings taken in 2000,
+                            which are now held in the Shaanxi Provincial Institute of Cultural Relics Protection (<!--Shaanxi Sheng wenwu baohu yanjiuyuan-->
+                            <foreign xml:lang="zh">陝西省文物保護研究院</foreign>), were photographed in 2016.</item>
+                        <item>The present volume contains photographs of the cave as seen from the outside and a survey of the text on the inside east wall. The text on this wall consists of 11 registers that are arranged from bottom to top. The volume contains a full-page illustration of the entire wall (p. <ptr target="JCWe_images_overview" type="infra"/>), followed by a photograph of the wall on which the registers are indicated (p. <ptr target="JCWe_images_segments" type="infra"/>). For the purpose of this volume, each register is divided into several numbered segments, arranged from right to left. The column numbers appear above each column. In the overview, areas with recognizable characters are, for clarity, here shaded in blue. Segments numbered in black are illustrated in the visual documentation that follows. Two segments in register 3 and the topmost register 11 are numbered in white to indicate that characters are no longer visible.</item>
+                        <item>Registers 1 to 3, because of their height, are divided horizontally into half segments, a and b, with the upper half of the segment illustrated on the left-hand page, and the lower half on the right-hand page. It is thus possible to read each column in its entirety, without turning the page. Because registers 4 to 10 are shorter in height, they have not been divided, and each segment is illustrated on a single page. In every case, a photograph of the stone is juxtaposed with its rubbing, permitting the reader to compare two images of the engraved characters. For a few portions no rubbings exist. In such cases, we illustrate a scan instead of a rubbing.</item>
+                        <item>The engraved text is transcribed and has been reconstructed where necessary. The divisions of the text are marked in <hi rend="color-headings">gold</hi>,
+                            indicating wall, register, and column. The engraved titles of chapters are marked in <hi rend="color-chapters">turquoise</hi>, those of scroll numbers in <hi rend="color-scrolls">dark green</hi>.
+                            Extant characters are printed in black or (in the case of variant characters) in <hi rend="color-g">red</hi>. Lost and weathered characters are supplied according to the
+                            <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō shinshū daizōkyō</foreign>
+                            </hi> or other editions and are printed in <hi rend="color-supplied">grey</hi>. Differences between the sutra text
+                            carved on the stone and the printed text in the <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō shinshū daizōkyō</foreign>
+                            </hi> are listed in the footnotes.</item>
+                        <item>In the transcription, all characters have been rendered in traditional standard script. Variants are marked in  <hi rend="color-g">red</hi>.
+                            These  include characters with variant strokes or structures. Also marked in <hi rend="color-g">red</hi> are homophone substitutes and characters written in cursive script.
+                            The clearest examples of variant characters in the cave will be illustrated in alphabetical order in volume Shaanxi 2.</item>
+                    </list>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

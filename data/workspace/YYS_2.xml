@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="YYS_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《佛説觀藥王藥上二菩薩經》節文</title>
+                <title xml:lang="en">Passage Taken from the Sutra Spoken by the Buddha on the Contemplation on the Two Bodhisattvas King of Medicine and Superior Physician</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">YYS_2</idno>
+                        <idno type="EDEp">YYS_2</idno>
+                        <idno type="jinshi">sutra-000414</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Passage Taken from the Sutra Spoken by the Buddha on the Contemplation on the Two Bodhisattvas King of Medicine and Superior Physician</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-yangyuemonastery"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Guangyuan_huangzesi_bwg2001"/><citedRange unit="page">512</citedRange></bibl>
+                        <bibl><ref target="#Guangyuan_huangzesi_bwg2004b"/><citedRange unit="page">47–48</citedRange></bibl>
+                        <bibl><ref target="#Roesch2008"/><citedRange unit="page">128</citedRange></bibl>
+                        <bibl><ref target="#Lei_Fan2016"/><citedRange unit="page">400</citedRange></bibl>
+                        <bibl><ref target="#Sichuan_wenwu_kaogu_yjy2018"/><citedRange unit="page">125</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Guangyuan_huangzesi_bwg2001"/><citedRange unit="page">512</citedRange></bibl>
+                        <bibl><ref target="#Guangyuan_huangzesi_bwg2004b"/><citedRange unit="page">46–48</citedRange></bibl>
+                        <bibl><ref target="#Roesch2008"/><citedRange unit="page">126–131</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2013"/><citedRange unit="page">520–521</citedRange></bibl>
+                        <bibl><ref target="#Lei_Fan2016"/><citedRange unit="page">399–401</citedRange></bibl>
+                        <bibl><ref target="#Sichuan_wenwu_kaogu_yjy2018"/><citedRange unit="page">125</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="YYS_3_Segmenteinteilung.tiff">Location of segments of the passage taken from the Sutra Spoken by the Buddha on the Visualization of the Two Bodhisattvas, the King of Medicine and the Superior Physician (YYS 2) below niche 3 of the Yangyue cliff carvings in Cangxi County; photograph taken in 2022</ref></bibl>
+                        <bibl><ref target="YYS_3_1_s.tiff">Section 1 of YYS 2; photograph taken in 2022</ref></bibl>
+                        <bibl><ref target="YYS_3_2_s.tiff">Section 2 of YYS 2; photograph taken in 2022</ref></bibl>
+                        <bibl><ref target="YYS_3_3_s.tiff">Section 3 of YYS 2; photograph taken in 2022</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:YYS_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>此五十三佛名者，乃是過去久遠
+<lb n="02"/>舊住娑婆世界，成就衆生，而般涅
+<lb n="03"/>槃。若有善男子、善女人，及餘一切衆生
+<lb n="04"/>得聞是五十三佛名者，是人於无量百
+<lb n="05"/>千万億阿僧祇劫不入惡道。
+<lb n="06"/>若復有人，能稱是五十三佛名者，生生之
+<lb n="07"/>處，常得值遇十方诸佛。
+<lb n="08"/>若復有人，能一心敬礼五十三佛名者，滅
+<lb n="09"/>除四重、五逆，及謗方等經，皆悉清淨。以
+<lb n="10"/>是諸佛本誓愿故，於念々中，即得除滅
+<lb n="11"/>如上諸罪。”
+<lb n="12"/>尔时釋迦牟尼告大衆言：“我曾往昔，无
+<lb n="13"/>數劫時，於妙光佛末法之中，出家學道，
+<lb n="14"/>得聞是五十三佛名。聞已，一心歡喜，復教他人，
+<lb n="15"/>令得受持。他人聞已，展轉相教，乃至
+<lb n="16"/>三千人。此三千人，異口同音，稱諸佛名，
+<lb n="17"/>一心敬礼。以是，敬礼諸佛因緣功德力
+<lb n="18"/>故，即得超越无數億劫生死之罪。
+<lb n="19"/>其千人者，花如來為首，下至毗舍如 
+<lb n="20"/>來，於莊嚴劫中，得成爲佛，過去千佛是
+<lb n="21"/>也。
+<lb n="22"/>次中千佛者，枸<g>那</g>提如來為首，下至樓
+<lb n="23"/>至如來，於賢劫中，次第成佛。
+<lb n="24"/>後千人者，日光如來為首，下至須
+<lb n="25"/>彌相如來，於星宿劫中，當得成
+<lb n="26"/>佛。見在十方諸佛善德如來亦
+<lb n="27"/>得聞是五十三佛名故，於十方
+<lb n="28"/>世界中，各皆成佛。是故應
+<lb n="29"/>當皈依、敬礼。
+<lb n="30"/>天寶十五載 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The names of these Fifty-three Buddhas [are those of the Buddhas who], in the far-distant past, once dwelt in our Sahā World, perfecting all beings and [realizing] parinirvāṇa . If there are any good sons or daughters, indeed, if there are any beings at all who hear the names of the Fifty-three Buddhas, these beings will not fall onto a woesome path of existence for ten trillion asaṃkhyeya s of eons. If furthermore, there is a person who is able to invoke the names of these Fifty-three Buddhas, in whatever place they are reborn, they will constantly meet with the Buddhas of the Ten Directions. Further, if there is a person who is able to wholeheartedly pay homage to the names of the Fifty-three Buddhas, they will be able to eliminate the four grave offenses, the five heinous crimes, as well as [acts of] maligning the vaipulya [Mahayana] scriptures;The Sutra on the Visualization of the Two Bodhisattvas, the King of Medicine and the Superior Physician, T#1161, omits the character for “scriptures” (jing 經), reading ji bang fangdeng 及謗方等. This phrase was (mis)translated by Birnbaum as “slander, disobedience, and so on” (132–133). However, such a misinterpretation is understandable, as the parallel passage in the Sutra on the Visualization of Ākāśagarbha Bodhisattva (Guan Xukongzang pusa jing 觀虚空藏菩薩經) at T#409, 13: 679a6, as well as similar terms found in the Sutra Spoken by the Buddha on the Names of the Buddhas (Fo shuo Fo ming jing 佛説佛名經) at T#441, 4: 244b27 and 300c18 (“或犯五逆及謗方等”), also omit the word “scriptures.” By contrast, the reading of the Yangyue stone text is supported by the Compilation of Repentance Rituals from the Sutras (Ji zhu jing li chan yi 集諸經禮懺儀), a work compiled in 730 by Zhi­sheng 智昇 (fl. ca. 700–740), which at T#1982, 47: 463b11–17 quotes the same passage as our stone inscription. The same is true for the earlier Jade Forest in the Dharma Garden (Fayuan zhulin 法苑珠林) by Daoxuan 道宣 (596–667), at T#2122, 53: 430b23–29. all [these sins] will become completely purified. Due to the original vows made by the Buddhas [when they first stepped out upon the Bodhisattva path], they will, in recalling the Buddhas, obtain elimination of the sins described above. At that time, Śākyamuni Buddha told the great assembly: “Once, when I lived in an eon in the unfathomable past, in the period of the Decline of the Dharma of the Buddha Sublime Light, I left my home to study the Way, and [thus] I heard the names of these Fifty-three Buddhas. After hearing them, I wholeheartedly rejoiced, and I taught [the names] to other persons, enabling them to receive and uphold them. When the other persons heard [the names], they continued teaching [the names] to one another, amounting in the end to 3,000 persons. These 3,000 persons, speaking in one voice from separate mouths, invoked the names of the Buddhas and whole-heartedly revered them. By this [invocation], because of the power of the merits gained through revering the Buddhas, they obtained release from the sins of countless millions of eons dwelling in samsāra . The initial 1,000 persons began with the Thus-Come One Flower [Ray?] as head, down to the the Thus-Come One Viśvabhu, who achieved Buddhahood during the Glorious Eon; these are the Thousand Buddhas of the Past. Next, the middle 1,000 Buddhas, who began with the Thus-Come One KrakucchandaRendering the Chinese name of “Krakucchanda” as “Junati” 拘那提 (instead of “Juliusun” 拘留孫) is attested in T#441, 14: 295a23; T#447a, 14: 376a21 and 22; and T#1982, 47: 456c2. See also the relevant note at T#2154, 55: 504b20. as head, down to the Thus-Come One Rucika, will achieve Buddhahood one after another in the [present] Good Eon [bhadrakalpa]. The final 1,000 persons, who will begin with the Thus-Come One Solar Ray, down to the Thus-Come One Merudhvaja, will achieve Buddhahood one after another in the [future] Constellation Eon. All the present Buddhas in the Ten Directions, [starting with] the Thus-Come One Excellent Virtue, each have also achieved Buddhahood in all the worlds of the Ten Directions because they heard these name of the Fifty-three Buddhas.The present translation follows that by 132–133, in many instances. For this reason, you should take refuge in and venerate [these Fifty-three Buddhas].” Fifteenth year of the tianbao era [756].</p>
+            </div>
+        </body>
+    </text>
+</TEI>

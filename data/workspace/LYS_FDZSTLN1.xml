@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LYS_FDZSTLN1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">LYS_FDZSTLN1</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">LYS_FDZSTLN1</idno>
+                        <idno type="EDEp">LYS_FDZSTLN1</idno>
+                        <idno type="jinshi">sutra-000229</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>LYS_FDZSTLN1</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-siteoflingyanmonastery"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:LYS_FDZSTLN1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+第一面
+<lb n="01"/><supplied reason="lost">《佛頂尊勝陀羅尼經》</supplied>本録文根據濟南靈岩寺陀羅尼經幢石刻排印，以《大正藏》本《佛頂尊勝陀羅尼經》（T#0967， 349b4－352a25）對勘補充。石刻本多有刪減及調整文字前後順序，不另出校。關於字形與補充文字的處理，詳見本卷“凡例”。佛頂尊勝陀羅尼經序。
+<lb n="02"/>佛頂尊勝陀羅尼經者，婆羅門僧<supplied reason="lost">波利儀鳳元年從西國來至此漢土，到五臺山次，遂五 (CBETA 2024.R1, T19, no. 967, p. 349b4-6)</supplied>體投地向山頂<g>礼</g>曰：如來滅後。衆聖潛靈，唯有大士文殊師利於此山中汲引蒼生，教諸菩薩。波利<supplied reason="lost">所恨生逢八難，不覩(CBETA 2024.R1, T19, no. 967, p. 349b8)</supplied>
+<lb n="03"/>聖容，遠涉流沙，故來敬謁。伏乞大慈大<supplied reason="lost">悲，普覆令見尊儀。言已悲泣雨淚，向山頂禮。禮已舉首，忽(CBETA 2024.R1, T19, no. 967, p. 349b9-11)</supplied>見一老人從山中出來，遂作婆羅門語謂曰：法師情存慕道，追訪聖蹤，不憚劬勞遠尋遺跡。然漢地眾生多造<supplied reason="lost">罪業，出家之輩(CBETA 2024.R1, T19, no. 967, p.349b13)</supplied>
+<lb n="04"/>亦多犯戒律，唯有《佛頂尊勝陀羅尼經》能滅眾生一切惡業。未知法<supplied reason="lost">師頗將此經來不？僧報言曰：貧道直來禮謁，不將經來。老人言：既不將經來，空來何益？縱見文殊，亦(CBETA 2024.R1, T19, no. 967, p. 349b16-17)</supplied>何得識？師可却向西國取此經將來流傳漢土，即是遍奉眾聖，<supplied reason="lost">廣利群生，拯濟幽冥。(CBETA 2024.R1, T19, no. 967, p. 349b19)</supplied>
+<lb n="05"/>報諸佛恩也。師取經來至此，弟子當示師文殊師利菩薩所在。<supplied reason="lost">僧聞此語不勝喜躍，遂裁(CBETA 2024.R1, T19, no. 967, p. 349b21)</supplied>下文刻經皆渙漫不可見，亦無法判斷是否和原經本一致從而補充文本。 LMY
+<lb n="06"/>□□□□入内，請<supplied reason="lost">日照三藏法師，及勅司賓寺典客令杜行顗(CBETA 2024.R1, T19, no. 967, p. 349b25-26)</supplied>等共譯下文刻經皆渙漫不可見，亦無法判斷是否和原經本一致從而補充文本。 LMY第二面
+<lb n="07"/>□□□□□□□□□□同益。帝遂留<supplied reason="lost">翻得之經，還(CBETA 2024.R1, T19, no. 967, p. 349c1-2)</supplied>僧梵本。其僧得梵本，將向西明寺，訪得下文及該面刻經皆渙漫不可見，亦無法判斷是否和原經本一致從而補充文本。 LMY
+<lb n="08"/>
+<lb n="09"/>
+<lb n="10"/>
+<lb n="11"/>
+<lb n="12"/>第三面
+<lb n="13"/>
+<lb n="14"/>
+<lb n="15"/>
+<lb n="16"/>
+<lb n="17"/>
+<lb n="18"/>第四面
+<lb n="19"/>
+<lb n="20"/>
+<lb n="21"/>
+<lb n="22"/>
+<lb n="23"/>
+<lb n="24"/>能除一切罪業等障，能破一切穢惡道<g>苦</g>。天帝！第五面
+<lb n="25"/>死海中眾生得解脫故，短命、薄福、無救
+<lb n="26"/>帝：我說此陀羅尼付囑於汝，汝當授與善住□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□說此陀羅尼印，付囑於汝。天
+<lb n="27"/>已來積造惡業重<g>鄣</g>，應受種種流轉生死，地□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□摩羅、蚊虻、龜、狗、蟒蛇、一切
+<lb n="28"/>身，更不重受。即得轉生，諸佛如來、一生補<g>處□</g>菩薩<supplied reason="lost">同會(CBETA 2024.R1, T19, no. 967, p. 351a23)</supplied><g>處</g>，或得大姓婆羅門家生，或得大<supplied reason="lost">剎利種家生，或得豪貴最勝 (CBETA 2024.R1, T19, no. 967, p. 351a24)</supplied>家生。天帝！此人得如上□無法輸入的異體字，亦看不清具體結構。 LMY貴生者，皆由聞此<g>陁</g>羅尼故。
+<lb n="29"/>帝！乃至得到菩提道場最勝之<g>處</g>皆由讚美此<g>陁</g>羅尼功德。如是，天帝！此陀羅尼名為吉祥能淨一切惡道。此佛頂尊勝<g>陁</g>羅尼，猶如日藏摩尼之寶，淨無瑕穢，淨等虛空，光焰照徹
+<lb n="30"/>生持此<g>陁</g>羅尼，亦復如是，亦如閻浮檀金明<g>淨</g>柔軟，令人喜見，不為穢惡之所染著。天帝！若有眾生持此<g>陁</g>羅尼，亦復<supplied reason="lost">如是(CBETA 2024.R1, T19, no. 967, p. 351b4)</supplied>，乘斯善<g>淨</g>，得生善道。天帝！此陀羅尼所在之<g>處</g>，若能第六面
+<lb n="31"/>流通、受持、讀誦、聽聞、供養，能如是者，一切惡道皆得清<g>淨</g>，一切地獄<g>苦</g>惱悉皆消滅。佛告天帝：若人能書寫此<g>陁</g>羅尼，安高幢上，或安高山，或安樓上，乃至安置窣堵波中，天帝！若有苾芻、苾芻尼、
+<lb n="32"/>優婆夷、族姓男、族姓女，於幢等上或見，或與相近，其影映身，或風吹<g>陁</g>羅尼上、幢等上，塵落在身上，天帝！彼諸眾生所有罪業，應墮<supplied reason="lost">惡道(CBETA 2024.R1, T19, no. 967, p. 351b14)</supplied>、地獄、畜生、閻羅王界、餓鬼界、阿修羅身惡道之<g>苦</g>，皆悉不
+<lb n="33"/><g>為</g>罪垢染<g>汙</g>。天帝！此等眾生，為一切諸佛之所授記，皆得不退轉於阿耨多羅三藐三菩提。大帝！何況更以多諸供具：華鬘、塗香、<supplied reason="lost">末香、(CBETA 2024.R1, T19, no. 967, p. 351b19)</supplied>幢幡蓋等，衣服、瓔珞，作諸莊嚴，於四衢道造窣堵波，安置<g>陁</g>
+<lb n="34"/>合掌恭敬，旋繞行道，歸依禮拜。天帝！彼人能如是供養者，名摩訶薩埵，真是佛子，持法棟梁，又是如來全身舍利窣堵波塔。爾時，閻摩羅法王於時夜分<g>來</g>詣佛
+<lb n="35"/>已以種種天衣、妙華、塗香莊嚴，供□□□□□□□□□□□而作是言：我聞如來演說讚持大力<g>陁</g>羅尼，
+<lb n="36"/>天大王繞佛三匝，白□□□□□□□□□□□持<g>陁</g>羅尼法。<g>尒</g>時，佛告四天王：汝今諦聽！我當第七面
+<lb n="37"/>日時，持齋誦此<g>陁</g>羅□□□□□□□□□□□生還得增壽、永離病苦，一切業<g>鄣</g>
+<lb n="38"/>一經於耳，盡此一身更□□□□□□□□□□□病，聞此<g>陁</g>羅尼，即得永離。一切諸病
+<lb n="39"/>身已後，更不受胞胎之身。□□□□□□□□□□□生<g>處</g>憶持不忘，常識宿命。 佛言：若人
+<lb n="40"/>畜生、閻羅王界，或墮餓□□□□□□□□□□□生水中，或生禽獸異類之身。取其亡者隨身
+<lb n="41"/>若人能日日誦此<g>陁</g>羅尼□□□□□□□□□□□供養，捨身往生極樂世界。若常誦念，得大
+<lb n="42"/>諸佛剎土，常與諸佛□□□□□□□□□□□微妙之義，一切世尊即受其記，身光照曜第八面
+<lb n="43"/>隨其大小，方四角作。以種種草華散□□□□□□□□□□念佛，作慕<g>陁</g>羅尼印。屈其頭指，以大母指押，合掌
+<lb n="44"/>胝殑伽沙那庾多百千諸佛。彼佛世尊□□□□□□□□□□無<g>鄣</g>礙智三昧，得大菩提心莊嚴三昧。持此<g>陁</g>羅尼法應如是。
+<lb n="45"/>復令持者增益壽命。天帝！汝去將我此<g>陁</g>羅尼授與善住天子，滿其七日，汝與善住俱來見我。<g>尒</g>時，天帝於世尊所受此<g>陁</g>羅尼法，奉持還<g>扵</g>本天，授與善住天子。<g>尒</g>時，善住天子，受此<g>陁</g>羅尼已，滿
+<lb n="46"/>願滿。應受一切惡道等<g>苦</g>即得解脫，住菩提道，增壽無量，甚大歡喜，高聲歎言：希有如來！希有妙法！希有明驗！甚<g>為</g>難得，令我解脫！<g>尒</g>時，帝釋至第七日，與善住天子將諸天眾，嚴持
+<lb n="47"/>幡蓋、天衣、瓔珞，微妙莊嚴，往詣佛所，設大供養，以妙天衣及諸瓔珞供養世尊，繞百千匝，於佛前立，踊躍歡喜，坐而聽法。 <g>尒</g>時，世尊舒金色臂，摩善住天子頂，而為說法，授菩提
+<lb n="48"/>一切惡道佛頂尊勝陀羅尼，汝當受持。<g>尒</g>時，大眾聞法歡喜，信受奉行。天寶十二載四月八日建。
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

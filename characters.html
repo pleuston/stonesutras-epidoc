@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Character forms · Stone Sutras</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js"></script>
+  <style>
+    /* page-specific: two-column glyph index + detail, not covered by a shared class */
+    .char-layout { display: grid; grid-template-columns: minmax(240px, 360px) 1fr; gap: var(--bss-space-5); align-items: start; }
+    @media (max-width: 720px) { .char-layout { grid-template-columns: 1fr; } }
+    .glyph.is-active { border-color: var(--bss-gold); background: var(--bss-tint); box-shadow: inset 0 0 0 1px var(--bss-gold); }
+    .glyph .cnt { position: static; font-family: inherit; font-size: .7rem; color: var(--bss-muted); }
+    .glyph-cell { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
+    .char-detail .big { font-size: 4rem; line-height: 1.1; color: var(--bss-maroon); }
+    .occ .cap { display: block; font-size: .75rem; margin-top: .3rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1 id="page-h"></h1>
+    <p class="small" id="coverage-note"></p>
+    <div class="char-layout">
+      <div>
+        <div class="toolbar">
+          <input type="search" id="filter" placeholder="">
+          <span class="result-count" id="count"></span>
+        </div>
+        <div class="glyph-grid" id="grid"><div class="spinner">…</div></div>
+      </div>
+      <div class="char-detail" id="detail"></div>
+    </div>
+  </main>
+
+  <script>
+  SS.ready(async () => {
+    const { el, T, fetchJSON, onLang, param, DATA } = SS;
+
+    let charFwd = {};
+    try {
+      charFwd = await fetchJSON(DATA + '/character-forward.json');
+    } catch (e) {
+      console.error(e);
+      document.getElementById('grid').innerHTML =
+        '<p class="notice">' + SS.esc(T('Could not load the character index.', '無法載入字形索引。')) + '</p>';
+      return;
+    }
+
+    // characters sorted by descending occurrence count, stable tie-break by codepoint
+    const chars = Object.keys(charFwd).sort((a, b) =>
+      (charFwd[b].length - charFwd[a].length) || a.localeCompare(b));
+
+    let filter = '';
+    let selected = param('c') && charFwd[param('c')] ? param('c') : (chars[0] || '');
+
+    function renderDetail() {
+      const box = document.getElementById('detail');
+      box.innerHTML = '';
+      if (!selected || !charFwd[selected]) {
+        box.append(el('p', { class: 'muted', text: T('Select a character.', '請選擇一個字。') }));
+        return;
+      }
+      const occ = charFwd[selected];
+      box.append(el('div', { class: 'group-h cjk', style: 'font-size:1.4rem' }, selected));
+      box.append(el('div', { class: 'big cjk', text: selected }));
+      box.append(el('p', { class: 'small', text: T(`${occ.length} occurrence${occ.length !== 1 ? 's' : ''}`, `${occ.length} 處`) }));
+
+      const grid = el('div', { class: 'occ-grid' });
+      for (const o of occ) {
+        const card = el('div', { class: 'occ' });
+        const img = el('img', { loading: 'lazy', alt: selected, src: SS.imageURL('characters/' + o.image) });
+        img.onerror = () => { img.replaceWith(el('div', { class: 'imgfallback cjk', text: selected })); };
+        card.append(img);
+        card.append(el('a', { class: 'cap', href: 'inscription.html?id=' + encodeURIComponent(o.insc), text: `${o.insc} ${o.col}.${o.row}` }));
+        grid.append(card);
+      }
+      box.append(grid);
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('grid');
+      grid.innerHTML = '';
+      const f = filter.trim();
+      const shown = f ? chars.filter(c => c.includes(f)) : chars;
+      document.getElementById('count').textContent =
+        T(`${shown.length} of ${chars.length} characters`, `${shown.length} / ${chars.length} 字`);
+      if (!shown.length) {
+        grid.append(el('p', { class: 'muted', text: T('No characters match.', '無相符字形。') }));
+        return;
+      }
+      for (const c of shown) {
+        const pick = () => { selected = c; renderGrid(); renderDetail(); };
+        const cell = el('div', {
+          class: 'glyph glyph-cell cjk' + (c === selected ? ' is-active' : ''),
+          title: c,
+          role: 'button',
+          tabindex: '0',
+          'aria-pressed': c === selected ? 'true' : 'false',
+          onclick: pick,
+          onkeydown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } }
+        }, el('span', { text: c }), el('span', { class: 'cnt', text: String(charFwd[c].length) }));
+        grid.append(cell);
+      }
+    }
+
+    function render() {
+      document.getElementById('page-h').textContent = T('Character forms', '字形索引');
+      document.getElementById('coverage-note').textContent =
+        T('Coverage is currently the fully-indexed Culaishan (CLS) slice.', '字形索引現以已完成標註的徂徠山（CLS）部分為範圍。');
+      const fi = document.getElementById('filter');
+      fi.placeholder = T('Filter by character…', '輸入字形篩選…');
+      fi.value = filter;
+      fi.oninput = SS.debounce(() => { filter = fi.value; renderGrid(); }, 120);
+      renderGrid();
+      renderDetail();
+    }
+
+    onLang(render);
+  });
+  </script>
+</body>
+</html>

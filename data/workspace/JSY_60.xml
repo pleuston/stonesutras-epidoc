@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_60">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪60號：郭沫若《訪泰山經石峪》（1961）刻銘，1978年</title>
+                <title xml:lang="en">JSY 60: Guo Moruo, Visiting Mount Tai’s Sutra Stone Valley (1961), 1978</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_60</idno>
+                        <idno type="EDEp">JSY_60</idno>
+                        <idno type="jinshi">sutra-000200</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 60: Guo Moruo, Visiting Mount Tai’s Sutra Stone Valley (1961), 1978</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="179"/>
+                                        <height quantity="266"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="5" writtenLines="15" style="writing-mode: vertical-rl">
+                                    <ab>U形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="12" max="30"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1978" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D41_r_C28_G7SB3259.jpg">Mount Tai, inscription JSY 60; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="GuoMoruo.jpg">Earlier ink-written version of Guo Moruo’s poem; Tai’an Municipal Museum; photograph taken in 2016</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_60"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>經字大於斗，北齊人所書。千
+<lb n="2"/>年風韵在，一畝石坪鋪。閲
+<lb n="3"/>歷久愈久，摧殘無代無。祗
+<lb n="4"/>今逢解放，應不再模糊。
+<lb n="5"/>訪泰山經石峪。一九六一年夏，<persName>“郭沫若”</persName>。郭沫若[印文]。 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Sutra characters each larger than a peck, Written by a man of the Northern Qi. For a thousand years they have retained their appeal, Spread out over a rock face one mu in extent. Passing through age upon age, And suffering damage time after time. Now they have lived to see Liberation, And happily will not be eroded further.</p>
+                <p>Visiting Mount Tai’s Sutra Stone Valley. Summer of 1961, Guo Moruo.We thank Paul Harrison for his advice on the translation of this poem.</p>
+                <p>[seal] Guo Moruo</p>
+            </div>
+        </body>
+    </text>
+</TEI>

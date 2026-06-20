@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="WFY_46_Coronadharani">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">WFY_46_Coronadharani</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>WFY_46（摩崖原石）</repository>
+                        <idno type="inventory">WFY_46_Coronadharani</idno>
+                        <idno type="EDEp">WFY_46_Coronadharani</idno>
+                        <idno type="jinshi">sutra-000371</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>WFY_46_Coronadharani</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-groveoftherecliningbuddha"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="">rubbing</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:WFY_46_Coronadharani"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《佛頂尊勝陀羅尼經》46號窟<foreign xml:lang="en">f</foreign> 壁 <foreign xml:lang="en">Cave 46, wall f</foreign>
+<lb n="51"/>
+<lb n="T19n0967_0349c23"/>佛<g>頂</g><g>尊</g><g>勝</g><g>陁</g>羅尼<g>經</g>以下錄文根據石窟壁上刻經轉錄，並以《大正藏》本佛陀波利譯《佛頂尊勝陀羅尼經》（T#967, 19: 349a2－352b26）對勘補充。但咒語部分，《大正藏》本與石刻本差異較大，故以最相近的敦煌寫本<foreign xml:lang="en">S</foreign>583和<foreign xml:lang="en">S</foreign>2728號校勘。《敦煌寶藏》第4冊：第634頁和第22冊：第571頁。文字存異之處，腳註出校。關於字形與補充文字的處理，詳見本卷卷首“凡例”。
+<lb n="T19n0967_0349c25"/><g>罽</g><g>賓</g><g>國</g><g>沙</g>門<g>佛</g><g>陁</g>波利奉<g>詔</g><g>譯</g>。
+<lb n="T19n0967_0349c26"/>如是<g>我</g>聞：一時<g>薄</g>伽梵在室羅筏，住<g>誓</g>多林
+<lb n="T19n0967_0349c27"/>給<g>孤</g>獨<g>園</g>，<g>與</g>大苾<g>蒭</g>“<g>蒭</g>”，通“芻”。《大正藏》本作“芻”。<g>衆</g>千二百五十人俱，又
+<lb n="T19n0967_0349c28"/>與諸大<g>菩</g><g>薩</g><g>僧</g><g>万</g>二千人俱。<g>尒</g>時，三十三
+<lb n="52"/>天
+<lb n="T19n0967_0349c29"/><g>扵</g>善法<g>堂</g><g>會</g>。有一天子<g>名</g>曰<g>善</g>住，<g>與</g>諸大天
+<lb n="T19n0967_0350a01"/><g>遊</g><g>扵</g><g>園</g><g>觀</g>，又<g>與</g>大天<g>受</g><g>勝</g><g>尊</g>貴，<g>與</g>諸天女前
+<lb n="T19n0967_0350a02"/><g>後</g><g>圍</g><g>繞</g>，<g>歡</g><g>喜</g><g>遊</g><g>戲</g>，種種音樂，共相娛樂，<g>受</g>諸
+<lb n="T19n0967_0350a03"/><g>快</g>樂。
+<lb n="T19n0967_0350a04"/><g>尒</g>時<g>善</g>住天子即<g>扵</g><g>夜</g><g>分</g>聞有<g>聲</g>言：“<g>善</g>住天
+<lb n="T19n0967_0350a05"/>子却<g>後</g>七日命<g>將</g>欲盡。命終之<g>後</g>生<g>贍</g>部洲，
+<lb n="T19n0967_0350a06"/>受七<g>返</g>畜生<g>身</g>，即<g>受</g>地<g>獄</g>苦。<g>從</g>地<g>獄</g>出，<supplied reason="lost">希</supplied>得
+<lb n="T19n0967_0350a07"/>人身，生<g>扵</g><g>貧</g><g>賤</g>，<g>處</g><g>扵</g>母胎<g>即</g>無<g>兩</g>目。”
+<lb n="T19n0967_0350a08"/><g>尒</g>時<g>善</g>住天子聞<g>此</g><g>聲</g><g>已</g>
+<lb n="53"/>即大<g>驚</g><g>怖</g>，<g>身</g>毛<g>皆</g>
+<lb n="T19n0967_0350a09"/>竪，愁<g>憂</g><g>不</g>樂，速疾<g>往</g><g>詣</g>天帝<g>釋</g><g>所</g>，悲<g>啼</g><g>號</g><g>哭</g>，
+<lb n="T19n0967_0350a10"/>惶<g>怖</g>無計。頂<g>礼</g>帝<g>釋</g>二<g>足</g><g>尊</g><g>已</g>，白帝<g>釋</g>言：“<g>聽</g>
+<lb n="T19n0967_0350a11"/><g>我</g><g>所</g><g>說</g>。我<g>與</g>諸天女共相<g>圍</g><g>遶</g>，<g>受</g>諸<g>快</g>樂。聞
+<lb n="T19n0967_0350a12"/>有<g>聲</g>言：‘<g>善</g>住天子却<g>後</g>七日命<g>將</g>欲盡。命終
+<lb n="T19n0967_0350a13"/>之<g>後</g>生<g>贍</g>部洲，七<g>返</g>受畜生<g>身</g>。受七<g>身</g>已，即生諸地<g>獄</g>。<g>從</g>地<g>獄</g>出，<g>希</g><g>得</g>人身，生<g>貧</g><g>賤</g>家而
+<lb n="T19n0967_0350a15"/><supplied reason="lost">無兩</supplied>目。’天帝！云何令我得免斯<g>害</g>？”
+<lb n="T19n0967_0350a16"/><g>尒</g>時帝<g>釋</g>聞<g>善</g>住天子語<g>已</g>，<g>甚</g>大<g>驚</g>愕，即自
+<lb n="T19n0967_0350a17"/>
+<lb n="54"/>思惟：<g>此</g><g>善</g>住天子受何七<g>返</g><g>惡</g><g>道</g>之身？<g>尒</g>時
+<lb n="T19n0967_0350a18"/>帝<g>釋</g><g>須</g><g>臾</g><g>静</g>住入<g>定</g>諦<g>觀</g>，即見<g>善</g>住當<g>受</g>七
+<lb n="T19n0967_0350a19"/>返<g>惡</g><g>道</g>之<g>身</g>，<g>所</g>謂猪、<g>狗</g>、<g>野</g>犴、<g>猕</g><g>猴</g>、<g>蟒</g><g>蛇</g>、<g>烏</g>、<g>鷲</g>
+<lb n="T19n0967_0350a20"/><g>等</g>身，食諸穢<g>惡</g>不<g>淨</g>之物。<g>尒</g>時帝<g>釋</g><g>觀</g>見<g>善</g>
+<lb n="T19n0967_0350a21"/>住天子當<g>堕</g>七返<g>惡</g><g>道</g>之身，<g>極</g><g>助</g><g>苦</g><g>惱</g>，痛<g>割</g>
+<lb n="T19n0967_0350a22"/><g>扵</g>心，諦思無計，何<g>所</g><g>歸</g>依？<g>唯</g>有如<g>来</g>、應、<g>正</g><g>等</g>
+<lb n="T19n0967_0350a23"/><g>覺</g>，令其<g>善</g>住得免斯<g>苦</g>。
+<lb n="T19n0967_0350a24"/><g>尒</g>時帝<g>釋</g>即<g>扵</g><g>此</g>日<g>初</g><g>夜</g><g>分</g>時，以種種花<g>鬘</g>
+<lb n="T19n0967_0350a25"/><g>塗</g>香末，以<g>妙</g>天衣<g>莊</g><g>嚴</g>執持，<g>往</g><g>詣</g><g>誓</g>多林 
+<lb n="T19n0967_0350a26"/><g>園</g><g>扵</g>世<g>尊</g><g>所</g>。到
+<lb n="55"/>已，頂<g>礼</g><g>佛</g><g>足</g>，右<g>繞</g>七<g>匝</g>，即<g>扵</g>
+<lb n="T19n0967_0350a27"/>佛前廣大供養。<g>佛</g>前<g>胡</g>石刻本作“<g>足胡</g>”字。<g>跪</g>而白佛言：“世<g>尊</g>！<g>善</g>
+<lb n="T19n0967_0350a28"/>住天子云何當<g>受</g>七<g>返</g>畜生<g>惡</g><g>道</g>之<g>身</g>？”具如
+<lb n="T19n0967_0350a29"/>上<g>說</g>。
+<lb n="T19n0967_0350b01"/><g>尒</g>時如<g>来</g>頂上放種種光，遍<g>滿</g>十方一<g>切</g>世
+<lb n="T19n0967_0350b02"/><g>界</g><g>已</g>。其光<g>還</g><g>来</g><g>繞</g><g>佛</g>三<g>匝</g>，<g>從</g><g>佛</g>口入，<g>佛</g>便<g>微</g>
+<lb n="T19n0967_0350b03"/><g>笑</g>告帝<g>釋</g>言：“天帝！有<g>陁</g>羅尼名為‘如<g>来</g>佛頂
+<lb n="T19n0967_0350b04"/><g>尊</g><g>勝</g>’，<g>能</g><g>淨</g>一<g>切</g><g>惡</g><g>道</g>，<g>能</g><g>淨</g>除一<g>切</g>生死<g>苦</g><g>惱</g>，
+<lb n="T19n0967_0350b05"/>又<g>能</g><g>淨</g>除諸地<g>獄</g>、<g>閻</g>羅王<g>界</g>、畜生之<g>苦</g>，又破
+<lb n="T19n0967_0350b06"/>一<g>切</g>地<g>獄</g>，<g>迴</g><g>向</g><g>善</g><g>道</g>。
+<lb n="T19n0967_0350b07"/>天帝！<g>此</g>《<g>佛</g>頂<g>尊</g><g>勝</g><g>陁</g>羅尼》，<g>若</g>有人聞一<g>經</g><g>扵</g>
+<lb n="T19n0967_0350b08"/>耳，先世<g>所</g>
+<lb n="56"/>造一<g>切</g>地<g>獄</g><g>惡</g>業<g>皆</g><g>悉</g>消<g>滅</g>，當得
+<lb n="T19n0967_0350b09"/>清<g>淨</g>之<g>身</g>，<g>随</g><g>所</g>生<g>處</g>憶持<g>不</g>忘，<g>從</g>一佛<g>剎</g>至
+<lb n="T19n0967_0350b10"/>一<g>佛</g><g>剎</g>，<g>從</g>一天<g>界</g>至一天<g>界</g>，遍<g>歷</g>三十三天，
+<lb n="T19n0967_0350b11"/><g>所</g>生之<g>處</g>憶時不忘。
+<lb n="T19n0967_0350b12"/>天帝！<g>若</g>人命欲<g>將</g>終，<g>須</g><g>臾</g>憶<g>念</g><g>此</g><g>陁</g>羅尼，<g>還</g>
+<lb n="T19n0967_0350b13"/>得<g>增</g><g>壽</g>，得<g>身</g>口意<g>淨</g>。<g>身</g>無<g>苦</g><g>痛</g>，<g>随</g>其<g>福</g>利，<g>随</g>
+<lb n="T19n0967_0350b14"/><g>處</g><g>安</g><g>隱</g>。一<g>切</g>如<g>来</g>之<g>所</g><g>觀</g>視，一<g>切</g>天神恒常
+<lb n="T19n0967_0350b15"/>侍衛。為人<g>所</g><g>敬</g>，<g>惡</g><g>鄣</g>消<g>滅</g>。一<g>切</g><g>菩</g><g>薩</g>同<supplied reason="lost">心</supplied><g>覆</g>
+<lb n="T19n0967_0350b16"/><g>護</g>。
+<lb n="T19n0967_0350b17"/>天帝！<g>若</g>人<g>能</g><g>須</g><g>臾</g>讀<g>誦</g><g>此</g><g>陁</g>羅尼者，<g>此</g>人<g>所</g>
+<lb n="T19n0967_0350b18"/>有一<g>切</g>地<g>獄</g>、畜生、<g>閻</g>羅王<g>界</g>、<g>餓</g>
+<lb n="57"/><g>鬼</g>之<g>苦</g>，破<g>壞</g>
+<lb n="T19n0967_0350b19"/>消<g>滅</g>，無有<g>遺</g><g>餘</g>。諸<g>佛</g><g>剎</g>土及諸天<g>宮</g>，一<g>切</g><g>菩</g>
+<lb n="T19n0967_0350b20"/><g>薩</g><g>所</g>住之門，無有<g>鄣</g><g>礙</g>，<g>随</g>意<g>遊</g>入。”
+<lb n="T19n0967_0350b21"/><g>尒</g>時帝<g>釋</g>白<g>佛</g>言：“世<g>尊</g>！<g>唯</g><g>願</g>如<g>来</g>為<g>衆</g>生<g>說</g>
+<lb n="T19n0967_0350b22"/><g>增</g>益<g>壽</g>命之法。”
+<lb n="T19n0967_0350b23"/><g>尒</g>時世<g>尊</g>知帝<g>釋</g>意心之<g>所</g><g>念</g>，樂聞<g>說</g>是
+<lb n="T19n0967_0350b24"/><g>陁</g>羅法，即<g>說</g><g>呪</g>曰：石刻本中以下咒語分三十五句，《大正藏》本依《高麗藏》，分八十五句（T#967, 19: 350b25－350c29），兩本截然不同。《大正藏》本在經文後附該咒語的另外兩個版本（T#967, 19: 352a28－352c24），與石刻本亦有區別。在敦煌寫本中，<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號在分句和音註上與石刻本最相近。因此，以下咒語錄文根據此二寫本校勘。“<g>那</g>謨<g>薄</g>伽<g>跋</g>帝（一）。啼（入<g>聲</g>）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號夾註中無“<g>聲</g>”字。<g>隷</g>路伽敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號作“迦（稽那反）”字。<g>鉢</g><g>囉</g><g>底</g><g>毗</g>（上）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（上）”字。失瑟<g>咤</g>（引。折佉反。下同）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無“折佉反。下同”字。敦煌寫本<foreign xml:lang="en">S</foreign>2272號音註作“折法反”。邪石刻本作“邪”，敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號全篇皆作“耶”。以下不再贅註。（二。余何反。下同）。敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號夾註作“（余何反。下同。二）”。<g>勃</g><g>阤</g>（引）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（引）”字。邪（三）。敦煌寫本<foreign xml:lang="en">S</foreign>583號的夾註“（三）”在“<g>阤</g>”字後。<g>薄</g>伽<g>跋</g>帝（四）。怚石刻本作“怚”，敦煌寫本<foreign xml:lang="en">S</foreign>2728號全篇皆作“怛”。以下不再贅註。姪他（五）。<supplied reason="lost">唵</supplied>敦煌寫本“唵”字右上方加草字頭，統一碼（<foreign xml:lang="en">Unicode</foreign>）數字字庫無法呈現此寫法。（引。六）。<g>毗</g>輸（上）馱邪（七）。<g>娑</g>摩三<g>漫</g>（平聲）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（平聲）”二字。多<g>縛</g>石刻本作“<g>縛</g>”，敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號全篇皆作“口*縛”。以下不再贅註。（□何反）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號夾註作“（父合反。下同）”等字。婆娑（八）。敦煌寫本<foreign xml:lang="en">S</foreign>583號無夾註“（八）”字。敦煌寫本<foreign xml:lang="en">S</foreign>2728號無“娑（八）”字。娑<g>撥</g>（普□反）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（普□反）”等字。<g>囉</g>挐石刻本作“挐”，敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號全篇皆作“拏”。以下不再贅註。<g>揭</g><g>底</g>伽訶（上）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（上）”一字。
+<lb n="58"/>那娑婆（<g>引</g>）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（引）”一字。<g>縛</g>（同上）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（同上）”二字。秫（輔敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號作“輸”字。侓<g>反</g>。下同）地（九）。阿<g>鼻</g>詵敦煌寫本<foreign xml:lang="en">S</foreign>583號無“詵”字，但有夾註“（去）”一字。敦煌寫本<foreign xml:lang="en">S</foreign>2728號作“詵（去）”。者<g>蘇</g>（上）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（上）”一字。<g>揭</g>多伐折（<g>旨</g><g>刻</g><g>反</g>。下同）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（<g>旨</g><g>刻</g><g>反</g>。下同）”等字。<g>那</g>阿<g>口*蜜</g><g>口*栗</g>多<g>毗</g><g>曬</g>（<g>所</g><g>界</g><g>反</g>）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（<g>所</g><g>界</g><g>反</g>）”等字。<g>罽</g>（平<g>聲</g>。十）。敦煌寫本<foreign xml:lang="en">S</foreign>583號夾註作“（十一）”。敦煌寫本<foreign xml:lang="en">S</foreign>2728號夾註作“（平。十）”。阿（<g>引</g>。下同）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（<g>引</g>。下同）”等字。訶（上）<g>囉</g>阿敦煌寫本<foreign xml:lang="en">S</foreign>2728號作“阿（引）”。訶（上）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（上）”一字。<g>囉</g>（十一）。阿瑜<supplied reason="lost">散</supplied>（□聲）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（□聲）”二字。<g>阤</g>敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號作“阤（引）”。<g>囉</g>尼（十二）。輸（上）馱邪輸（上）馱邪（十三）。伽伽<g>那</g><g>毗</g>秫提（十四）。<g>烏</g>瑟尼沙<g>毗</g>逝邪秫提（十五）。娑訶（上）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（上）”一字。娑<g>囉</g><g>喝</g><g>囉</g>濕<g>弭</g><g>珊</g>珠地帝（十六）。<g>薩</g>婆怚他<g>揭</g>多地瑟<g>咤</g>（<g>引</g>）那<g>頞</g>（<g>烏</g><g>割</g><g>反</g>）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無“<g>頞</g>（<g>烏</g><g>割</g><g>反</g>）”字，只作“遏”一字。地<supplied reason="lost">瑟</supplied>耻帝<g>慕</g><g>口*姪</g>敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號作“姪”字。<g>口*隷</g>敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號作“<g>隷</g>”字。（十七）。<g>跋</g>敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號作“拔”字。折<g>囉</g>迦（去<g>聲</g>。<g>反</g>）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號夾註中只有“（引）”字。邪<g>僧</g>訶（上）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（上）”字。多<g>那</g>秫提（十八）。<g>薩</g>婆伐<g>囉</g>挐<g>毗</g>秫
+<lb n="59"/>提（十九）。<g>鉢</g><g>囉</g><g>底</g>你石刻本作“你”，敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號全篇皆作“祢”。以下不再贅註。伐怚敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號多“囉”一字。邪阿瑜秫提（二十）。敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號作“十十”字。<g>薩</g>末邪<g>遏</g>地瑟耻帝（二十一）。末你末你（二十二）。怚<g>闥</g>多部多俱<g>胝</g><g>鉢</g><g>唎</g>秫提（二十三）。<g>毗</g><g>薩</g>普<g>吒</g><g>勃</g>地（<g>徒</g>賣<g>反</g>）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無夾註“（<g>徒</g>賣<g>反</g>）”字。秫提<supplied reason="lost">（二十四）。</supplied><g>社</g>邪<g>社</g>邪（余何<g>反</g>。二十五）。<g>毗</g><g>社</g>邪<g>毗</g><g>社</g>邪（二十六）。<g>薩</g>末<g>囉</g><g>薩</g>末<g>囉</g><g>勃</g><g>阤</g><g>遏</g>地瑟耻多秫提（二十七）。此夾註旁有塗刻“二十”二字。<g>跋</g>折<g>口*犁</g>敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號作“犁”字。<g>跋</g>折<g>囉</g><g>揭</g><g>鞞</g>（二十八）。<g>跋</g>折<g>藍</g>婆伐都（二十九）。摩摩其<g>受</g>持者<g>扵</g><g>此</g>自<g>稱</g>名敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號夾註作“（某甲）”字。<g>薩</g>婆<g>薩</g><g>埵</g><g>寫</g>敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號作“口*寫”字。迦（去聲。<g>引</g>）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號夾註中無“去聲”二字。邪<g>毗</g>秫提（三十）。<g>薩</g>婆<g>揭</g><g>底</g><g>鉢</g>利敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號作“唎”字。秫提（三十一）。<g>薩</g>婆怚他<g>揭</g>多三摩<g>濕</g>婆
+<lb n="60"/>娑<g>遏</g>地瑟耻帝（三十二）。<g>勃</g><g>阤</g>（地邪反）敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號夾註作“（地邪反。下同）”。<g>勃</g><g>阤</g>（同上。敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號無“同上”字。三十三）。蒲<g>阤</g>敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號作“馱”字。邪蒲馱邪三<g>漫</g>多<g>鉢</g><g>唎</g>敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號“唎”字下有“秫”字。提（三十四）。<g>薩</g>婆怚他<g>揭</g>多地瑟<g>咤</g>（<g>引</g>）<g>那</g><g>遏</g>地瑟耻帝娑婆敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號“婆”字下有夾註“（引）”字。訶（三十五）。敦煌寫本<foreign xml:lang="en">S</foreign>583號和<foreign xml:lang="en">S</foreign>2728號夾註“（三十五）”置於“娑婆訶”之前。”
+<lb n="T19n0967_0351a01"/><g>佛</g>告帝<g>釋</g>言：“此<g>呪</g><g>名</g>‘<g>淨</g><g>除</g>一<g>切</g><g>惡</g><g>道</g><g>佛</g>頂<g>尊</g>
+<lb n="T19n0967_0351a02"/><g>勝</g><g>陁</g>羅尼’，<g>能</g>除一<g>切</g>罪業<g>等</g><g>鄣</g>，<g>能</g>破一<g>切</g><g>穢</g>
+<lb n="T19n0967_0351a03"/><g>惡</g><g>道</g><g>苦</g>。天帝！<g>此</g><g>陁</g>羅尼，八十八殑伽沙俱
+<lb n="T19n0967_0351a04"/><g>胝</g>百千諸<g>佛</g>同共宣<g>說</g>，<g>随</g><g>喜</g><g>受</g>持，大如<g>来</g>
+<lb n="T19n0967_0351a05"/>智印印之。為破一<g>切</g><g>衆</g>生<g>穢</g><g>惡</g><g>道</g><g>義</g>故，為一
+<lb n="T19n0967_0351a06"/><g>切</g>地<g>獄</g>、畜生、<g>閻</g>羅王<g>界</g><g>衆</g>生得<g>解</g><g>脫</g>故，臨急
+<lb n="T19n0967_0351a07"/>苦難<g>堕</g>生死海中<g>衆</g>生得<g>解</g>
+<lb n="61"/><g>脫</g><g>故</g>，短命<g>薄</g><g>福</g>
+<lb n="T19n0967_0351a08"/>無<g>救</g><g>護</g><g>衆</g>生，樂造<g>雜</g><g>染</g><g>惡</g>業<g>衆</g>生故<g>說</g>。
+<lb n="T19n0967_0351a09"/>又<g>此</g><g>陁</g>羅尼<g>扵</g><g>贍</g>部洲住持力<g>故</g>，<g>能</g>令地<g>獄</g>
+<lb n="T19n0967_0351a10"/><g>惡</g>道<g>衆</g>生、種種<g>流</g><g>轉</g>生死、<g>薄</g><g>福</g><g>衆</g>生、不信
+<lb n="T19n0967_0351a11"/><g>善</g><g>惡</g>業失<g>正</g><g>道</g><g>衆</g>生<g>等</g>，得<g>解</g><g>脫</g>義<g>故</g>。”
+<lb n="T19n0967_0351a12"/><g>佛</g>告天帝：“我<g>說</g><g>此</g><g>陁</g>羅尼，付<g>嘱</g><g>扵</g>汝，汝當<g>授</g>
+<lb n="T19n0967_0351a13"/><g>與</g><g>善</g>住天子。<g>復</g>當<g>受</g>持讀誦，思惟<g>愛</g>樂，憶<g>念</g>
+<lb n="T19n0967_0351a14"/>供養，<g>扵</g><g>贍</g>部洲<g>與</g>一<g>切</g><g>衆</g>生廣為宣<g>說</g><g>此</g><g>陁</g>
+<lb n="T19n0967_0351a15"/>羅尼印，
+<lb n="T19n0967_0351a16"/>付<g>嘱</g><g>扵</g>汝。天帝！汝當善持守護，勿令忘失。天
+<lb n="T19n0967_0351a17"/>帝！<g>若</g>人<g>須</g><g>臾</g>得聞<g>此</g><g>陁</g>羅尼，千<g>劫</g>已<g>来</g>積造
+<lb n="T19n0967_0351a18"/><g>惡</g>業 
+<lb n="62"/>重<g>鄣</g>，應<g>受</g>種種<g>流</g><g>轉</g>生<g>死</g>，地<g>獄</g>、<g>餓</g><g>鬼</g>、畜
+<lb n="T19n0967_0351a19"/>生、<g>閻</g>羅王<g>界</g>、阿<g>脩</g>羅<g>身</g>、<g>夜</g>叉羅<g>剎</g><g>身</g>、<g>夜</g>叉、羅<g>剎</g>、<g>鬼</g>神、布單
+<lb n="T19n0967_0351a20"/><g>那</g>、<g>羯</g><g>吒</g>布單<g>那</g>、阿婆娑摩<g>囉</g>、蚊<g>虻</g>、<g>龜</g>、<g>狗</g>、<g>蟒</g><g>蛇</g>、
+<lb n="T19n0967_0351a21"/>一切諸<g>鳥</g>及諸<g>猛</g><g>獸</g>、一<g>切</g>蠢動<g>含</g><g>靈</g>，乃至<g>蟻</g>
+<lb n="T19n0967_0351a22"/>子之<g>身</g>，更不重受。即得生諸如<g>来</g>、一生
+<lb n="T19n0967_0351a23"/>補<g>處</g><g>菩</g><g>薩</g>，同<g>會</g><g>處</g>生。<g>或</g>得大姓婆羅門家生，
+<lb n="T19n0967_0351a24"/><g>或</g>得<g>剎</g>利種家生，<g>或</g>得<g>豪</g>貴<g>最</g><g>勝</g>家生。天
+<lb n="T19n0967_0351a25"/>帝！<g>此</g>人得如上貴<g>處</g>生者，<g>皆</g>由聞<g>此</g><g>陁</g>羅尼
+<lb n="T19n0967_0351a26"/><supplied reason="lost">故，</supplied><g>轉</g><g>所</g>生<g>處</g><g>皆</g>得清<g>淨</g>。天帝！乃至得到<g>菩</g>提
+<lb n="T19n0967_0351a27"/>道 
+<lb n="63"/><g>場</g><g>最</g><g>勝</g>之<g>處</g>，<g>皆</g>由<g>讚</g><g>美</g>此<g>陁</g>羅尼<g>功</g><g>徳</g>如
+<lb n="T19n0967_0351a28"/>是。天帝！<g>此</g><g>陁</g>羅尼<g>名</g>‘<g>吉</g>祥<g>能</g><g>淨</g>一<g>切</g><g>惡</g><g>道</g>’。
+<lb n="T19n0967_0351a29"/><g>此</g>《佛頂<g>尊</g><g>勝</g><g>陁</g>羅尼》，<g>猶</g>如日<g>蔵</g>摩尼之<g>寳</g>，<g>淨</g>
+<lb n="T19n0967_0351b01"/>無<g>瑕</g><g>穢</g>，<g>淨</g><g>等</g><g>虛</g><g>空</g>，光<g>焰</g><g>照</g><g>徹</g>無不遍。<g>若</g>諸
+<lb n="T19n0967_0351b02"/><g>衆</g>生持<g>此</g><g>陁</g>羅尼<g>亦</g><g>復</g>如是，亦如<g>閻</g>浮<g>檀</g>金為<g>淨</g>柔軟，令人<g>喜</g>見，<g>不</g>為<g>穢</g><g>惡</g>之<g>所</g><g>染</g><g>著</g>。天
+<lb n="T19n0967_0351b04"/>帝！<g>若</g>有<g>衆</g>生持<g>此</g><g>陁</g>羅尼亦<g>復</g>如是，<g>乘</g>斯善<g></g>，得生<g>善</g><g>道</g>。天帝！<g>此</g><g>陁</g>羅尼<g>所</g>在之<g>處</g>，<g>若</g><g>能</g>
+<lb n="T19n0967_0351b06"/>書<g>寫</g><g>流</g>通，受持讀誦，<g>聽</g>聞供<g>養</g>，<g>能</g>如是者，一
+<lb n="T19n0967_0351b07"/><g>切</g><g>惡</g><g>道</g><g>皆</g>
+<lb n="64"/>得清<g>淨</g>，一<g>切</g>地<g>獄</g>諸<g>苦</g><g>悉</g><g>皆</g>消
+<lb n="T19n0967_0351b08"/><g>滅</g>。”
+<lb n="T19n0967_0351b09"/><g>佛</g>告天帝：“<g>若</g>人<g>能</g><g>寫</g><g>此</g><g>陁</g>羅尼，<g>安</g><g>髙</g><g>憧</g>上，
+<lb n="T19n0967_0351b10"/><g>或</g><g>安</g><g>髙</g>山，<g>或</g><g>安</g><g>樓</g>上，乃至<g>安</g><g>置</g><g>窣</g>堵波中。天
+<lb n="T19n0967_0351b11"/>帝！<g>若</g>有苾<g>蒭</g>、“<g>蒭</g>”，通“芻”。《大正藏》本作“芻”字。苾<g>蒭</g>“<g>蒭</g>”，通“芻”。《大正藏》本作“芻”字。尼、<g>優</g>婆塞、<g>優</g>婆<g>夷</g>、<g>族</g><g>姓</g><g>男</g>、<g>族</g>
+<lb n="T19n0967_0351b12"/><g>姓</g>女，<g>扵</g><g>憧</g><g>等</g>上<g>或</g>見<g>憧</g><g>或</g><g>與</g><g>憧</g>相近，其<g>影</g><g>映</g>身。
+<lb n="T19n0967_0351b13"/><g>或</g>有風吹<g>陁</g>羅尼上、<g>憧</g><g>等</g>上<g>塵</g>落在身上。天帝！
+<lb n="T19n0967_0351b14"/>彼諸<g>衆</g>生<g>所</g>有罪業，應<g>堕</g><g>惡</g><g>道</g>、地<g>獄</g>、畜生、<g>閻</g>
+<lb n="T19n0967_0351b15"/>羅王<g>界</g>、餓<g>鬼</g>、阿<g>脩</g>羅身，<g>惡</g><g>道</g>諸<g>苦</g>，<g>皆</g><g>悉</g>
+<lb n="T19n0967_0351b16"/><g>不</g>受，亦<g>不</g>為罪垢之<g>所</g><g>染</g><g>汙</g>。“<g>汙</g>”，通“污”。《大正藏》本作“污”字。天帝！<g>此</g><g>等</g><g>衆</g>生為一
+<lb n="T19n0967_0351b17"/><g>切</g>諸<g>佛</g>之<g>所</g><g>授</g>
+<lb n="65"/><g>記</g>，<g>皆</g>得不<g>退</g><g>轉</g><g>扵</g>阿<g>耨</g>多羅
+<lb n="T19n0967_0351b18"/>三<g>藐</g>三<g>菩</g>提。天帝！何<g>况</g>更以多諸供具，<g>花</g>“<g>花</g>”，通“華”。《大正藏》本作“華”字。<g>鬘</g>、<g>塗</g>香、末香，<g>憧</g>、
+<lb n="T19n0967_0351b20"/><g>幡</g>、<g>盖</g><g>等</g>，衣<g>服</g>、<g>瓔</g>珞作諸<g>莊</g><g>嚴</g>。<g>扵</g>四<g>衢</g><g>道</g>造<g>窣</g>
+<lb n="T19n0967_0351b21"/>堵波<g>安</g>置<g>陁</g>羅尼，合掌<g>恭</g><g>敬</g>，<g>旋</g><g>繞</g>行<g>道</g>，<g>歸</g>依
+<lb n="T19n0967_0351b22"/><g>礼</g><g>拜</g>。天帝！彼人<g>能</g>如是供<g>養</g>者，名摩訶<g>薩</g><g>埵</g>，
+<lb n="T19n0967_0351b23"/>真是<g>佛</g>子持法棟<g>梁</g>，又是如<g>来</g><g>全</g>身<g>舍</g>利<g>窣</g>
+<lb n="T19n0967_0351b24"/>堵波<g>塔</g>。”
+<lb n="T19n0967_0351b25"/><g>尒</g>時<g>閻</g>摩羅法王<g>扵</g>時<g>夜</g><g>分</g><g>来</g><g>詣</g>佛<g>所</g>。到<g>已</g>，
+<lb n="T19n0967_0351b26"/>以種種天衣妙、香<g>莊</g><g>嚴</g>供<g>養</g><g>佛</g><g>已</g>，<g>繞</g><g>佛</g>
+<lb n="T19n0967_0351b27"/>七<g>匝</g>，頂<g>礼</g><g>佛</g><g>足</g>而作是言：“我聞如<g>来</g><g>演</g><g>說</g><g>讚</g>
+<lb n="T19n0967_0351b28"/>持大力<g>陁</g>羅尼
+<lb n="66"/>者，我<g>随</g>逐守<g>護</g>，<g>不</g>令持者<g>堕</g><g>扵</g>地
+<lb n="T19n0967_0351c01"/><g>獄</g>，以彼<g>随</g>順如<g>来</g>言教而<g>護</g><g>念</g>之。”
+<lb n="T19n0967_0351c02"/><g>尒</g>時世四天王，<g>繞</g><g>佛</g>三<g>匝</g>白<g>佛</g>言：“世<g>尊</g>！
+<lb n="T19n0967_0351c03"/><g>唯</g><g>願</g>如<g>来</g>為<g>我</g>廣<g>說</g>持<g>陁</g>羅尼法。”<g>尒</g>時<g>佛</g>告
+<lb n="T19n0967_0351c04"/>四天王：“汝今諦<g>聽</g>，我當為汝宣<g>說</g><g>受</g>持<g>此</g><g>陁</g>
+<lb n="T19n0967_0351c05"/>羅尼法，亦為短命諸<g>衆</g>生<g>說</g>。當先洗浴，<g>著</g>新
+<lb n="T19n0967_0351c06"/><g>淨</g>衣，白月<g>圓</g><g>滿</g>十五日時，持<g>齋</g>誦<g>此</g><g>陁</g>羅尼，
+<lb n="T19n0967_0351c07"/><g>滿</g>其千遍，令短命<g>衆</g>生<g>還</g>得<g>增</g><g>壽</g>，<g>永</g><g>離</g>病<g>苦</g>，
+<lb n="T19n0967_0351c08"/>一<g>切</g>業<g>鄣</g><g>悉</g><g>皆</g>消<g>滅</g>，一<g>切</g>地<g>獄</g>諸<g>苦</g>亦得<g>解</g>
+<lb n="T19n0967_0351c09"/><g>脫</g>。諸飛<g>鳥</g>、畜生、<g>含</g><g>靈</g>之<g>類</g>，聞<g>此</g><g>陁</g>羅尼一<g>經</g>
+<lb n="T19n0967_0351c10"/><g>扵</g>耳，盡<g>此</g>一
+<lb n="67"/><g>身</g>更不<g>復</g><g>受</g>。”
+<lb n="T19n0967_0351c11"/>佛言：“<g>若</g>遇大<g>惡</g>病，聞<g>陁</g>羅尼，即得<g>永</g><g>離</g>。
+<lb n="T19n0967_0351c12"/>一<g>切</g>諸病，亦得消<g>滅</g>。應<g>堕</g><g>惡</g><g>道</g>，亦得<g>除</g><g>断</g>。即
+<lb n="T19n0967_0351c13"/>得<g>往</g>生<g>寂</g><g>静</g>世<g>界</g>，<g>從</g><g>此</g><g>身</g><g>已</g><g>後</g>更<g>不</g><g>受</g>胞胎
+<lb n="T19n0967_0351c14"/>之<g>身</g>，<g>所</g>生之<g>處</g>蓮<g>花</g>“<g>花</g>”，通“華”。《大正藏》本作“華”字。化生。一<g>切</g>生<g>處</g>憶持不
+<lb n="T19n0967_0351c15"/>忘，常<g>識</g>宿命。”
+<lb n="T19n0967_0351c16"/><g>佛</g>告：“<g>若</g>人先造一<g>切</g><g>極</g>重罪業，遂即命終，<g>乘</g>
+<lb n="T19n0967_0351c17"/>斯<g>惡</g>業，應<g>堕</g>地<g>獄</g>，<g>或</g><g>堕</g>畜生、<g>閻</g>羅王<g>界</g>，<g>或</g><g>堕</g>
+<lb n="T19n0967_0351c18"/><g>餓</g><g>鬼</g>乃至<g>堕</g>大阿<g>鼻</g>地<g>獄</g>，<g>或</g>生水中<g>或</g>生禽
+<lb n="T19n0967_0351c19"/><supplied reason="lost">獸</supplied><g>異</g><g>類</g>之<g>身</g>。取其亡者<g>随</g>身<g>分</g><g>骨</g>，以<g>圡</g><supplied reason="lost">一</supplied>把
+<lb n="T19n0967_0351c20"/><g>誦</g><g>此</g><g>陁</g>羅尼二十一遍，<g>散</g>亡者<g>骨</g>上，即得生
+<lb n="T19n0967_0351c21"/>天。”
+<lb n="T19n0967_0351c22"/><g>佛</g>
+<lb n="68"/>言：“<g>若</g>人<g>能</g>日日<g>誦</g><g>此</g><g>陁</g>羅尼二十一遍，應消
+<lb n="T19n0967_0351c23"/>一<g>切</g>世<g>閒</g>廣大供<g>養</g>，捨<g>身</g><g>往</g>生極“極”字為墨書，只刻了一個筆劃。樂世<g>界</g>。<g>若</g>
+<lb n="T19n0967_0351c24"/>常<g>誦</g><g>念</g>，得大<g>涅</g><g>槃</g>，<g>復</g><g>增</g><g>壽</g>命，<g>授</g><g>勝</g><g>快</g>樂。<g>捨</g><g>此</g>
+<lb n="T19n0967_0351c25"/><g>身</g>已，即<g>得</g><g>往</g>生種種<g>微</g>妙諸<g>佛</g><g>剎</g><g>圡</g>，常<g>與</g>諸
+<lb n="T19n0967_0351c26"/><g>佛</g>俱<g>會</g>一<g>處</g>，一<g>切</g>如<g>来</g>恒為<g>演</g><g>說</g><g>微</g><g>妙</g>之<g>義</g>，
+<lb n="T19n0967_0351c27"/>一<g>切</g>世<g>尊</g>即<g>受</g>其記，<g>身</g>光<g>照</g><g>曜</g>一<g>切</g><g>佛</g><g>刹</g>。”<g>佛</g>
+<lb n="T19n0967_0351c28"/>言：“<g>若</g><g>誦</g><g>此</g><g>陁</g>羅尼法，<g>扵</g>其<supplied reason="lost">佛</supplied>前，先<g>取</g><g>淨</g><g>圡</g>作
+<lb n="T19n0967_0351c29"/><g>壇</g>，<g>随</g>其大小，方四角作。以種種草<g>花</g>“<g>花</g>”，通“華”。《大正藏》本作“華”字。<g>散</g><g>扵</g><g>壇</g>
+<lb n="T19n0967_0352a01"/>上，<g>燒</g><g>衆</g><g>名</g>香。右<g>膝</g><g>著</g>地<g>胡</g>石刻本作“<g>足胡</g>”字。跪，心常<g>念</g><g>佛</g>，作
+<lb n="T19n0967_0352a02"/><g>慕</g><g>陁</g>羅尼印，屈其頭<g>指</g>以大母<g>指</g>押
+<lb n="69"/>合掌，
+<lb n="T19n0967_0352a03"/>當其心上，<g>誦</g><g>此</g><g>陁</g>羅尼一百八徧訖。<g>扵</g>其<g>壇</g>“其壇”二字為墨書。
+<lb n="T19n0967_0352a04"/>中如雲王“雲王”二字為墨書。雨華，<g>能</g>徧供<g>養</g>八十八俱<g>胝</g>石刻本作“<g>月互</g>”字。殑伽
+<lb n="T19n0967_0352a05"/><g>沙</g><g>那</g><g>庾</g>多百千諸佛。彼佛世<g>尊</g>咸共<g>讚</g>言：‘善
+<lb n="T19n0967_0352a06"/><g>哉</g>！<g>希</g>有！真是<g>佛</g>子！’即得<g>无</g><g>鄣</g><g>礙</g>智三昧，得大
+<lb n="T19n0967_0352a07"/><g>菩</g>提心<g>莊</g><g>嚴</g>三昧。持<g>此</g><g>陁</g>羅尼法應如是。”佛言：“天帝！我以<g>此</g>方便，一<g>切</g><g>衆</g>生應堕地<g>獄</g>道
+<lb n="T19n0967_0352a09"/>令得<g>解</g><g>脫</g>，一<g>切</g><g>惡</g>道亦得清<g>淨</g>。<g>復</g>令持者<g>增</g><g>盖</g><g>壽</g>命。天帝！汝去<g>將</g>我<g>陁</g>羅尼<g>授</g><g>與</g><g>善</g>住
+<lb n="T19n0967_0352a11"/>天子，
+<lb n="70"/><g>滿</g>其七日，汝<g>與</g><g>善</g>住俱<g>来</g>見<g>我</g>。”
+<lb n="T19n0967_0352a12"/><g>尒</g>時天帝<g>扵</g>世<g>尊</g><g>所</g><g>受</g><g>陁</g>羅尼法，奉持<g>還</g><g>扵</g>
+<lb n="T19n0967_0352a13"/><g>本</g>天，<g>授</g><g>與</g><g>善</g>住天子。<g>尒</g>時<g>善</g>住天子<g>授</g><g>此</g><g>陁</g>
+<lb n="T19n0967_0352a14"/>羅尼<g>已</g>，<g>滿</g>六日六<g>夜</g>，依法<g>受</g>持一<g>切</g><g>願</g><g>滿</g>。應
+<lb n="T19n0967_0352a15"/><g>受</g>一<g>切</g><g>惡</g>道<g>等</g><g>苦</g>即得<g>解</g><g>脫</g>，住<g>菩</g>提道，<g>增</g><g>壽</g><g>无</g>
+<lb n="T19n0967_0352a16"/>量，<g>甚</g>大<g>歡</g><g>喜</g>。<g>髙</g><g>聲</g><g>歎</g>言：“<g>希</g>有如<g>来</g>！<g>希</g>有<g>妙</g>法！
+<lb n="T19n0967_0352a17"/><g>希</g>有<g>眀</g>驗！<g>甚</g>為<g>難</g>得！令<g>我</g><g>解</g><g>脫</g>！”<g>尒</g>時帝<g>釋</g>至
+<lb n="T19n0967_0352a18"/><g>第</g>七日，<g>與</g>善住天子<g>將</g>諸天<g>衆</g>，<g>嚴</g>持華<g>鬘</g>、<g>塗</g>
+<lb n="T19n0967_0352a19"/>香、末香、<g>寳</g><g>憧</g>、<g>幡</g><g>盖</g>、天衣、<g>瓔</g>珞<g>微</g><g>妙</g><g>莊</g><g>嚴</g>，<g>往</g><g>詣</g><g>佛</g>
+<lb n="T19n0967_0352a20"/><g>所</g>，
+<lb n="71"/><g>設</g>大供<g>養</g>。以<g>妙</g>天衣及諸<g>瓔</g>珞供<g>養</g>世<g>尊</g>。
+<lb n="T19n0967_0352a21"/><g>繞</g>百千<g>匝</g>，<g>扵</g><g>佛</g>前立，踊<g>躍</g><g>歡</g><g>喜</g>，<g>坐</g>而<g>聽</g>法。
+<lb n="T19n0967_0352a22"/><g>尒</g>時世<g>尊</g><g>舒</g>金色<g>臂</g>摩<g>善</g>住天子頂，而為<g>說</g>
+<lb n="T19n0967_0352a23"/>法<g>授</g><g>菩</g>提<g>記</g>。佛言：“<g>此</g><g>經</g>名‘<g>淨</g>一<g>切</g><g>惡</g><g>道</g>
+<lb n="T19n0967_0352a24"/><g>佛</g>頂<g>尊</g><g>勝</g><g>陁</g>羅尼’。汝當<g>受</g>持！”<g>尒</g>時大<g>衆</g>聞法
+<lb n="T19n0967_0352a25"/><g>歡</g><g>喜</g>，信<g>受</g>奉行。
+<lb n="T19n0967_0352a26"/>佛頂<g>尊</g><g>勝</g><g>陁</g>羅尼<g>經</g>經名後僅空三格即刊刻《佛說脩多羅般若波羅蜜經》。
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

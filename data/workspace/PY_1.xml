@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="PY_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">平陰縣《思益梵天所問經》六波羅蜜節文殘碑</title>
+                <title xml:lang="en">Damaged Stele with Passage on the Six Perfections from the Sutra of the Questions of Viśeṣacintibrahma from Pingyin County</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>PY（摩崖原石）</repository>
+                        <idno type="inventory">PY_1</idno>
+                        <idno type="EDEp">PY_1</idno>
+                        <idno type="jinshi">sutra-000248</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Damaged Stele with Passage on the Six Perfections from the Sutra of the Questions of Viśeṣacintibrahma from Pingyin County</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="18"/>
+                                        <height quantity="30"/>
+                                    </dimensions>
+                                </support>
+                                <condition>碑身下半部斷裂 / lower half of stele broken off</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-pingyincountystele"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>原為柳文金收藏。刊於柳文金無頁碼，和張總27。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2005"/><citedRange unit="page">27</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">169</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#ZhangZong2000a"/><citedRange unit="page">61</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4, 10, 36</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2005"/><citedRange unit="page">27-28</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">169</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="PY_rub_6paramitas_980036.jpg">Rubbing of lost stele</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:PY_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><persName>佛</persName>言：
+<lb n="T15n0586_0046a26"/>“若菩<g rend="variant">薩</g><supplied reason="lost">能捨諸相，名爲</supplied><supplied reason="lost">檀 相 波</supplied>
+<lb n="2"/>羅蜜；能滅諸<supplied reason="lost">所 受持，名爲</supplied><supplied reason="lost">尸 羅 波羅</supplied>
+<lb n="3"/>蜜；不爲六塵<supplied reason="lost">所傷，名爲</supplied><supplied reason="lost">羼提波羅</supplied>
+<lb n="4"/>蜜；離諸<g rend="variant">所</g>行<supplied reason="lost">，名爲毗梨耶波羅蜜</supplied>；
+<lb n="5"/>不憶<g rend="variant">念</g>一<g rend="variant">切</g><supplied reason="lost">法</supplied>，<supplied reason="lost">名爲禪波羅蜜；能</supplied>
+<lb n="6"/>忍諸
+<lb n="T15n0586_0046b01"/>法无生<supplied reason="lost">性，名爲般若波羅蜜</supplied>。”
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The Buddha said: “If a bodhisattva can give up all attributes, it is called Perfection of Generosity ( dānapāramitā ). [If he] can extinguish all he has received and held on to, it is called Perfection of Discipline ( śīlapāramitā ). [If he] is not hurt by the six kinds of dust, it is called Perfection of Patience ( kṣāntipāramitā ). [If he] leaves behind all taking action, it is called Perfection of Vigorous Effort ( vīryapāramitā ). [If he] does not cherish all entities, it is called Perfection of Meditation ( dhyānapāramitā ). [If he] knows all entities have no inborn nature, it is called Perfection of Wisdom ( prajñāpāramitā ).”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

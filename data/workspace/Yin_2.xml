@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Yin_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">大齊天統四年造像題記</title>
+                <title xml:lang="en">Votive Inscription Dated to 568</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:shu">書丹</resp>
+                    <persName xml:id="prod-shu" cert="low">County Magistrate of Gaotang</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Yin（摩崖原石）</repository>
+                        <idno type="inventory">Yin_2</idno>
+                        <idno type="EDEp">Yin_2</idno>
+                        <idno type="jinshi">sutra-000426</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Votive Inscription Dated to 568</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="75"/>
+                                        <height quantity="36"/>
+                                    </dimensions>
+                                </support>
+                                <condition>差 / poor</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="9" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="0" max="1"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0568" when-custom="天和:3" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-yin"/>
+                            <certainty target="#prod-shu" locus="value" degree="0.5" resp="#stonesutras">
+                                <desc>書丹 attribution is a scholarly conjecture (stonesutras.org), not signed on the stone; contested.</desc>
+                            </certainty>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>Rubbing of Yin 2 made in 2012. Shandong Stone Carving Art Museum in Jinan; photograph taken in 2012.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#WuXugang2003"/><citedRange unit="page">351</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#WuXugang2003"/><citedRange unit="page">350-351</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Yin_2_stitched.jpg">Rubbing of Yin 2</ref></bibl>
+                        <bibl><ref target="Yin_2_IMG_2932-2.JPG">Mount Yin, rock carving Yin 2; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Yin_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>大齊天統四年二月□□朔□□
+<lb n="2"/>□□□□□齊州高唐縣令□□
+<lb n="3"/>□□造石<supplied reason="lost">釋</supplied>迦像□區□□□□
+<lb n="4"/>□□□□□□□□□□□□□
+<lb n="5"/>□□□佛□□□□□□□□□
+<lb n="6"/>名□□□□□□□□□□□□
+<lb n="7"/>□是市負□孫□□□□□□□
+<lb n="8"/>□□□中者□□□□□□仕進
+<lb n="9"/>□□□□□□□□□□□鳳□
+<lb n="10"/>亡女阿□□□□□□□二□□
+<lb n="11"/>□□□□□□□□□□□□□
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>In the second month of the fourth year of the tiantong era of the Great Qi dynasty (568) ... the Magistrate of Gaotang County in Qi Prefecture ... made [...] stone statue of Buddha Śākyamuni ...Buddha ... is named ... this city defeat ... Sun ... in ... [rank of] jinshi ... phoenix ... deceased daughter A[...] ... two ...</p>
+            </div>
+        </body>
+    </text>
+</TEI>

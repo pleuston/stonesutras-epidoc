@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="YC_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">大空王佛</title>
+                <title xml:lang="en">Buddha King of Great Emptiness</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:shu">書丹</resp>
+                    <persName xml:id="prod-shu" cert="low">monk Sengling, monk Dao[...], monk Sengtai, monk Zhi[...], monk Baoling</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>YC（摩崖原石）</repository>
+                        <idno type="inventory">YC_1</idno>
+                        <idno type="EDEp">YC_1</idno>
+                        <idno type="jinshi">sutra-000408</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:foming">
+                        <summary>Buddha King of Great Emptiness</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <material ref="sino:material:shihuiyan"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="46"/>
+                                        <height quantity="130"/>
+                                    </dimensions>
+                                </support>
+                                <condition>尚佳，最後一字部分風化嚴重，第二字被其側碑框打破 / good, the last character partly eroded, and the right part of the second character damaged by the contour line in the shape of a stele</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>“凵”形刻法和“飛白刻法”</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="19" max="67"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0564" n="約564年" when-custom="保定:4" period="sino:dynasty:beizhou" cert="low" datingMethod="#gregorian-converted">約564年</origDate>
+                            <origPlace corresp="place-yuncui"/>
+                            <certainty target="#prod-shu" locus="value" degree="0.5" resp="#stonesutras">
+                                <desc>書丹 attribution is a scholarly conjecture (stonesutras.org), not signed on the stone; contested.</desc>
+                            </certainty>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>雲翠山1號拓本，山東省石刻藝術博物館典藏，2006年照片。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">51</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">120</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">180</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">104</citedRange></bibl>
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">174</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">15-16</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">51, 74</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">180</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">104, 120</citedRange></bibl>
+                        <bibl><ref target="#MaZhongli2003"/><citedRange unit="page">262</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">104</citedRange></bibl>
+                        <bibl><ref target="#Lu_You2006b"/><citedRange unit="page">194</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">15-16</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="YC_1.jpg">Rubbing of YC 1</ref></bibl>
+                        <bibl><ref target="YC_r_1_total_4154.JPG">Mount Yuncui, rock carving YC 1; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:YC_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<persName>大空王佛</persName>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Buddha King of Great Emptiness</p>
+            </div>
+        </body>
+    </text>
+</TEI>

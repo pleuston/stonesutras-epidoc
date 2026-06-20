@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Subject keywords (recommended-fill, not an Epiwen category) — doc/sino-model.md §9 -->
+<taxonomy xmlns="http://www.tei-c.org/ns/1.0" xml:id="religion">
+    <category xml:id="fojiao" corresp="sino:religion:fojiao">
+        <catDesc xml:lang="zh">佛教</catDesc>
+        <catDesc xml:lang="en">Buddhism</catDesc>
+        <catDesc xml:lang="de">Buddhismus</catDesc>
+    </category>
+    <category xml:id="daojiao" corresp="sino:religion:daojiao">
+        <catDesc xml:lang="zh">道教</catDesc>
+        <catDesc xml:lang="en">Daoism</catDesc>
+        <catDesc xml:lang="de">Daoismus</catDesc>
+    </category>
+    <category xml:id="rujiao" corresp="sino:religion:rujiao">
+        <catDesc xml:lang="zh">儒教</catDesc>
+        <catDesc xml:lang="en">Confucianism</catDesc>
+        <catDesc xml:lang="de">Konfuzianismus</catDesc>
+    </category>
+    <category xml:id="minjian" corresp="sino:religion:minjian">
+        <catDesc xml:lang="zh">民間信仰</catDesc>
+        <catDesc xml:lang="en">popular religion</catDesc>
+        <catDesc xml:lang="de">Volksreligion</catDesc>
+    </category>
+</taxonomy>

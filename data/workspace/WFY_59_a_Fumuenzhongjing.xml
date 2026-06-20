@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="WFY_59_a_Fumuenzhongjing">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">WFY_59_a_Fumuenzhongjing</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>WFY_59（摩崖原石）</repository>
+                        <idno type="inventory">WFY_59_a_Fumuenzhongjing</idno>
+                        <idno type="EDEp">WFY_59_a_Fumuenzhongjing</idno>
+                        <idno type="jinshi">sutra-000379</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>WFY_59_a_Fumuenzhongjing</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-groveoftherecliningbuddha"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="">rubbing</ref></bibl>
+                        <bibl><ref target="WFY_59_a_Fumuenzhongjing">translation</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:WFY_59_a_Fumuenzhongjing"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+隸定録文Transcriptions《佛説報父母恩重經》TheSutra Spoken by the Buddha on Repaying the Profound Kindness of Parents59號窟<foreign xml:lang="en">a</foreign> 壁 <foreign xml:lang="en">Cave 59, wall a</foreign>
+<lb n="1"/>《佛說報父母恩重經》石刻本經題作“佛說報父母恩重經”，《大正藏》本作“佛說父母恩重經”。本録文根據窟壁上石經轉録，以本窟<foreign xml:lang="en">f</foreign> 壁同經石刻本以及《大正藏》本《佛說父母恩重經》（T#2887, 85: 1403b20－1404a23）對勘出校。關於字形與補充文字的處理，詳見本卷卷首“凡例”。本録文亦參考了新井慧誉的復原本，但不依此出校。佛光大學佛教學系研究所碩士班研究生陳惠琪爲本録文的句讀提供了寶貴的意見，謹此致謝。
+<lb n="T85n2887_1403b23"/>  如是我聞：一時有關“如是我聞一時”梵文語法的斷句問題，見船山徹。佛在<supplied reason="lost">王</supplied>舍城耆闍<g>崛</g>山中，與 
+<lb n="T85n2887_1403b24"/>大菩<g>薩</g>摩訶薩，亦與<supplied reason="lost">比丘、比丘</supplied> 
+<lb n="T85n2887_1403b25"/>尼、<supplied reason="lost">優婆</supplied>塞、優婆夷，一切諸天、人民及天龍鬼
+<lb n="2"/> 
+<lb n="T85n2887_1403b26"/>神，皆<g>来</g>集會。一心<g>聽</g>佛<g>說</g>法，<g>瞻</g>仰尊顏，目不 
+<lb n="T85n2887_1403b27"/>暫<g>捨</g>。 佛言：“人生在世，父母為親。非父不生，
+<lb n="T85n2887_1403b28"/><supplied reason="lost">非母不</supplied>養。<supplied reason="lost">是以</supplied>寄託母胎，<g>懷</g>身十月。 歲<supplied reason="lost">滿</supplied> 
+<lb n="T85n2887_1403b29"/>月充，母子俱
+<lb n="3"/>顯，生<g>堕</g>草上。父母養育，卧則<g>蘭</g> 
+<lb n="T85n2887_1403c01"/>車。父母<g>懷</g>抱，含<g>笑</g>未語，和和<g>咔</g>聲。飢時須
+<lb n="T85n2887_1403c02"/>食，非母不哺；渴時<supplied reason="lost">須</supplied>飲，<supplied reason="lost">非母不</supplied>乳。母中飢
+<lb n="T85n2887_1403c03"/>時，吞<g>苦</g>吐<supplied reason="lost">甘</supplied>，推乾就濕。非
+<lb n="4"/>母不養，非母不親。
+<lb n="T85n2887_1403c04"/>慈母養兒，去離蘭車。十<g>指</g>甲中，食子不<g>净</g>。子飲母乳，八斛四升。計論母<supplied reason="lost">恩，</supplied>昊天罔極。嗚呼慈
+<lb n="T85n2887_1403c06"/>母，云何可<g>報</g>？”阿難白佛言：“世尊！
+<lb n="5"/>父母之<g>恩</g>，云何可<g>報</g>？唯<g>願</g><g>說</g>之。”
+<lb n="T85n2887_1403c08"/>佛告阿<g>難</g>：“汝好諦聽，<g>善</g>思念之！吾當為汝分别
+<lb n="T85n2887_1403c09"/>解<g>說</g>。父母<supplied reason="lost">之</supplied><g>恩</g>，昊天<supplied reason="lost">罔極</supplied>。<g>若</g>有慈孝之子，<g>能</g>為父母七月十四
+<lb n="6"/>
+<lb n="T85n2887_1403c11"/>日，<g>能</g>造盂蘭盆，<g>獻</g>佛及僧，得果<g>无</g>量，<g>能</g>父母<g>恩</g>。若有人書<g>寫</g><g>此</g><g>經</g>，
+<lb n="T85n2887_1403c13"/>受持讀誦，<supplied reason="lost">當</supplied>知是人石刻本此處有一字無法辨識，《大正藏》本此處無字。報父母<g>恩</g>。父母云何可
+<lb n="T85n2887_1403c14"/><g>報</g>？但父母<supplied reason="lost">至</supplied><g>扵</g>行<g>来</g>，東西
+<lb n="7"/>隣里，井<g>竈</g>碓磨。時不<g>還</g>家，母即心驚。兩乳汁出，即知我兒憶我，即<g>来</g><g>還</g>家。其兒 
+<lb n="T85n2887_1403c16"/><supplied reason="lost">遥</supplied>見母<g>来</g>，<supplied reason="lost">或</supplied>在蘭車，搖頭<g>弄</g><g>腦</g>；或復曳腹
+<lb n="T85n2887_1403c17"/><g>随</g>行，嗚呼向母。母為
+<lb n="8"/>其子，曲身下就，長<g>舒</g>
+<lb n="T85n2887_1403c18"/>兩手，拂<g>拭</g><g>塵</g><g>圡</g>；嗚和其口，開<g>懷</g>出乳，以乳乳
+<lb n="T85n2887_1403c19"/>之。母見兒歡，兒見母喜。<supplied reason="lost">二</supplied>情<g>恩</g>悲，<supplied reason="lost">親</supplied>愛自
+<lb n="T85n2887_1403c20"/>重，莫本窟<foreign xml:lang="en">f</foreign> 壁此處有“不”字。《大正藏》本與此處同，無“不”字。復過是石刻本作“莫復過是”字，本窟<foreign xml:lang="en">f</foreign>壁作“莫不復過是”字。《大正藏》原本大英博物館藏本<foreign xml:lang="en">S. 2084</foreign>作“莫復”字，《大正藏》校勘大英博物館藏本<foreign xml:lang="en">S. 1907</foreign>作“莫復過此”字，《大正藏》校勘中村不折藏本作“莫復過”字。。二<g>歲</g>、<supplied reason="lost">三</supplied><g>歲</g>，<g>弄</g>意始行。
+<lb n="9"/><g>扵</g>其食時，非母
+<lb n="T85n2887_1403c21"/>不知。父母行<g>来</g>，值他座<g>席</g>。或得<g>餅</g>肉，不噉啜
+<lb n="T85n2887_1403c22"/>味，<g>懷</g><g>協</g>而歸。歸向□子，<supplied reason="lost">十來九得</supplied>，恒常歡
+<lb n="T85n2887_1403c23"/>喜。一過不得，<g>嬌</g>聲<g>楊</g>（揚）<g>哭</g>。<g>嬌</g>子不孝，必有
+<lb n="10"/>五
+<lb n="T85n2887_1403c24"/><g>㰅</g>。孝子不<g>嬌</g>，必有慈順。遂至長大，朋<g>友</g>相
+<lb n="T85n2887_1403c25"/><g>随</g>。<g>梳</g>頭摩<g>髮</g>，欲得好衣，覆蓋身體。<supplied reason="lost">弊</supplied>衣<supplied reason="lost">破 故，父母自著；新</supplied>好綿帛，先與其子。至<g>扵</g>行
+<lb n="T85n2887_1403c27"/><g>来</g>，官<g>私</g>急疾。
+<lb n="11"/>傾心南北，逐子東西。子亦長大，為子索<g>妻</g>。得他子女，父母轉<g>踈</g>。<g>私</g>房室内，
+<lb n="T85n2887_1403c29"/>共相<supplied reason="lost">娛</supplied>此處據本窟<foreign xml:lang="en">f</foreign>壁補充，《大正藏》本作“語”字。樂。父母<supplied reason="lost">年高</supplied>，氣力<supplied reason="lost">衰老。終</supplied>朝至暮，不
+<lb n="T85n2887_1404a01"/><g>来</g>借問。或復，父孤母寡，
+<lb n="12"/>獨守空房，猶如客
+<lb n="T85n2887_1404a02"/>人，<g>寄</g><g>止</g>他<g>舍</g>，常<g>无</g><g>恩</g>愛。復<g>无</g>襦被，寒<g>冷</g><g>苦</g>辛，厄
+<lb n="T85n2887_1404a03"/>難遭之。甚也！<supplied reason="lost">年老</supplied>色<supplied reason="lost">衰，多饒</supplied>蟣虱，<supplied reason="lost">夙</supplied>夜<supplied reason="lost">不</supplied>卧，
+<lb n="T85n2887_1404a04"/>長令<g>嘆</g>息：‘何罪<supplied reason="lost">宿</supplied><g>愆</g>，生<g>此</g><supplied reason="lost">不孝</supplied>
+<lb n="13"/>之子？’或時<g>唤</g>
+<lb n="T85n2887_1404a05"/>呼，<g>嗔</g>目驚怒。盡不<g>從</g>順，罵詈瞋恚：‘何不
+<lb n="T85n2887_1404a08"/>早死，強在地上？’父母聞之，<supplied reason="lost">悲哭懊惱，流淚雙</supplied>
+<lb n="T85n2887_1404a09"/>下，<supplied reason="lost">啼哭</supplied>目<supplied reason="lost">腫</supplied>：‘汝初小時，<supplied reason="lost">非吾不</supplied>長，但<supplied reason="lost">吾生汝</supplied>，
+<lb n="14"/>不如本<g>无</g>。’”佛告阿難：“若有<g>善</g>男子、<g>善</g>女人，
+<lb n="T85n2887_1404a11"/><g>能</g>為父母受持、讀誦、書寫《父母<g>恩</g>重<supplied reason="lost">大乘摩訶般若波羅蜜經》，一句一偈，一逕耳目者，所有五逆重</supplied>
+<lb n="15"/>罪，皆得<g>消滅</g>解脫。”阿難<g>從</g>座而<g>起</g>，偏<g>袒</g>右肩，長跪
+<lb n="T85n2887_1404a15"/>合掌，前白佛言：“世尊！<g>此</g><g>經</g>當何名之，云何奉
+<lb n="T85n2887_1404a16"/>持？” 
+<lb n="T85n2887_1404a17"/>佛告阿難：“此經<supplied reason="lost">名《報父母恩重經》。</supplied>《大正藏》本作“《父母恩重經》”，此處根據石刻本篇首與末尾經名補充作“《報父母恩重經》”。<supplied reason="lost">若有一切眾 生，能為父母作福，造經燒香，請佛禮拜，供養三寶，或飲食眾僧，當知是人能報</supplied>
+<lb n="16"/><supplied reason="lost">父</supplied>母<g>恩</g>。
+<lb n="T85n2887_1404a20"/>”帝釋、梵王，諸天、人民，一切<g>衆</g>生，聞<g>經</g><g>歡</g>喜，<g>發</g>
+<lb n="T85n2887_1404a21"/>菩提心。<g>號</g><g>哭</g><g>動</g>地，<g>淚</g>下如雨，信受
+<lb n="T85n2887_1404a22"/>頂<g>礼</g><supplied reason="lost">佛足，歡喜</supplied>奉行。《報父母<supplied reason="lost">恩重經</supplied>》
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Sutra Spoken by the Buddha on Repaying the Profound Kindness of Parents: Translation Sutra Spoken by the Buddha on Repaying the Profound Kindness of Parents Thus have I heard. At one time the Buddha was staying at Vulture Peak in Rājagṛha, surrounded by great bodhisattvas and mahāsattva sFollowing the text of T#2887, Arai translates here “...surrounded by a large gathering of bodhisattvas and śrāvaka s”; however, the carved text probably did not contain the characters “及聲眷屬俱”. by monks, nuns, laymen, and laywomen as well as by gods, dragons, and all kinds of deities, who had all come together. 135 does not translate “皆來集會.” In one mind they listened to the Buddha preach the Dharma, gazing at the Buddha’s face without blinking. The Buddha said, “Everyone born into this world has a father and a mother for his parents. Without a father one cannot be born, without a mother one cannot grow up. First everyone grows in his mother’s womb for ten month. When the time of birth arrives, he comes into the world, dropping onto the grass. Then father and mother bring him up, laying him in a crib and holding him in their arms. He smiles, saying nothing, when the parents [croon at the child,] saying ‘Hai, hai’.According to the sequence of words in the carved text, the word order in this sentence as in 135 has been reversed. As soon as he becomes hungry he needs to eat, and without his mother he is not fed. As soon as he becomes thirsty he needs to drink, and without his mother he cannot suckle. Even if the mother herself is hungry, she will nurse him, giving him all the sweet things while she herself eats untasty food. At bedtime, she places him in a dry spot while she herself lies in a wet place. Without his mother he is not fostered, without his mother he is not loved. With great affection, the mother fosters him 135 translates T#2887, “非義不親，非母不養，慈母養兒，去離蘭車 ”, as: “Really, I assure you that [the child] is treated with love and brought up receiving manifold favors and care from his parents. Especially the mother fosters him with great affection...” and she takes him out of his crib stained by his own filth and cleans him without paying attention to the dirt under her fingernails which comes from his filth. I say firmly that the amount of milk a baby sucks from his mother comes to as much as eight koku (hu) and four to (tou) (i.e., approximately one thousand five hundred and twelve liters). This uncomparable affection of the mother can be likened to the endlessness of the sky. Alas! How can we repay our mothers for bringing us up?” Thereupon his disciple Ānanda asked the Buddha, “World-honored One! I sincerely ask you to preach how one can repay one’s parent’s affection.” The Buddha said to Ānanda, “Listen attentively to my words and think them over carefully. I will explain it to you in great detail. As the parents’ favors are like the vastness of the sky, how can we repay them? If a child full of affection and filial piety toward his parents 136 adds here: “...accumulates pious acts, copies Buddhist sutras”, as T#2887 has “作福造經” produces on behalf of his parents 136 does not translate “能為父母” on the fifteenth day of the seventh month an ullambana trayThe wording of Arai’s translation was here changed to better reflect the Chinese syntax. and offers it full of food and drink to the Buddha and his disciples, then he can attain numerous merits and repay his parents’ kindness. If someone makes copies of this holy sutra, 136 has: “Moreover, if someone makes copies of this holy sutra...”, because T#2887 adds the character “復” in front of this sentence. He continues with “disseminates it among the people...”, because T#2887 has here “流布世人”. at the same time keeps it for himself and recites it, then he is a person who can repay his parents for their favors.As T#2887 reads “報父母恩”, and not “可報父母恩”, 136 translates here “who repays his parents for their favors”. You must know how to requite the favors of your parents. Every day, the parents go out to work. Usually the mother draws water from the well, cooks for and serves another family, works a mortar for hulling and operates a stone mill. At times, when she does not return home, she is at once worried, and milk spills from her breasts; then she knows: ‘My son is longing for me’, and she returns home.T#2887 reads differently, and has: “不時還家，我兒家中，啼哭憶我，即來還家。” Therefore, 136 translates here: “While doing all this, she constantly worries that perhaps her baby is crying or mewling back home, looking for her. When she returns home...” The baby catches sight of his mother, in his crib, waggles his head in joyThe wording of Arai’s translation was here changed to better reflect the Chinese syntax. or crawls on his belly while crying for his mother. Bending toward the baby she kneels down, stretches out her hands, and wipes the dust off the child. Then she kisses him and gives him the breast to his heart’s content to feed him with her milk. In translating T#2887, “開懷出乳，以乳與之”, 136 simply says: “...and gives him the breast [to suckle].” Seeing her child, the mother is full of delight; seeing his mother, the baby is full of joy. Their mutual affection is merciful and compassionate, and nothing could be more precious than this affection.Note that 136 translates here T#2877, reading: “二情恩悲，親愛慈重”. In due course, the child grows to be two or three yeears old. Now he is able to walk, going here and there according to his own will. He does not know when it is time to eat without his mother’s attention. Occasionally the father and mother may be invited to dinner and entertained with [a meal] of biscuits and meat. The parents don’t eat the food but bring it home and give it to their child.T#2887 reads “不噉輟味，懷挾來歸”. Nine times out of ten, the child is very pleased with the food his parents bring home to him. But it may sometimes happen that the parents return home without anything for the child, and then he cries and fussesT#2887 reads “憍啼佯哭”. because he has received no present. Such a troublesome baby is very unfilial and deserves the punishment for rebelliousness (i.e., having his body torn to pieces). On the other hand, a filial child does not cry and fuss upon not receiving a present. He is always obedient to his parents and of a gentle nature. When later on the child grows and up and begins to keep company with his own friends, his parents comb his hair and arrange it nicely. If he desires to wear good clothes, to cover his body with, the worn and torn clothes will be worn by the parents themselves, and the new silken garments they will give to their son first. 137 has: “...the parents will wear inferior clothes in order to furnish him with new and good items.” When he finally begins to go out on his own, whether on private or public business, the parents think of him north and south, inclining their heads to one side [in concern for him everywhere he goes and whatever he does] and follow with their hearts east to west.The wording of Arai’s translation was here changed to better reflect the Chinese syntax. .</p>
+            </div>
+        </body>
+    </text>
+</TEI>

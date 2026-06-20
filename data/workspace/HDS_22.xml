@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="HDS_22">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">南麓《文殊師利所說般若波羅蜜經》九十八字節文</title>
+                <title xml:lang="en">Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī on the Southern Slope</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>HDS（摩崖原石）</repository>
+                        <idno type="inventory">HDS_22</idno>
+                        <idno type="EDEp">HDS_22</idno>
+                        <idno type="jinshi">sutra-000094</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Passage of 98 Characters from the Sutra on the Great Perfection of Wisdom Spoken by Mañjuśrī on the Southern Slope</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <material ref="sino:material:shihuiyan"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="250"/>
+                                        <height quantity="389"/>
+                                    </dimensions>
+                                </support>
+                                <condition>尚佳 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="7" writtenLines="14" style="writing-mode: vertical-rl">
+                                    <ab>“V”形和“凵”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="18" max="28"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notBefore="0550" notAfter="0564" n="天保元年至河清三年" period="sino:dynasty:beiqi" cert="low" datingMethod="#gregorian-converted">天保元年至河清三年</origDate>
+                            <origPlace corresp="place-hongdingshan"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of HDS 22. Shandong Stone Carving Art Museum in Jinan; photograph taken in 2008.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#ZhangZong1997"/><citedRange unit="page">113</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">263-264</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">68</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">110-111</citedRange></bibl>
+                        <bibl><ref target="#SDSKYS_HAW2006"/><citedRange unit="page">83-84</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">36</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">130</citedRange></bibl>
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="HDS_22.tif">Rubbing A of HDS 22</ref></bibl>
+                        <bibl><ref target="HDS_rub_22_total_scan11.jpg">Rubbing B of HDS 22</ref></bibl>
+                        <bibl><ref target="HDS_r_22_total_DSCF0095.JPG">Mount Hongding, rock carving HDS 22; photograph taken in 2004</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:HDS_22"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>
+<lb n="T08n0232_0731a15"/><persName>文殊 師利 文殊師利 文殊</persName>白<persName>佛</persName>言：“<persName>世 尊</persName>！何故名<g rend="variant">般</g>
+<lb n="T08n0232_0731a16"/>若
+<lb n="02"/><g rend="variant">波</g><g rend="variant">羅</g><g rend="variant">蜜</g>？”<persName>佛</persName>言：“<g rend="variant">般</g>若<g rend="variant">波</g><g rend="variant">羅</g><g rend="variant">蜜</g>，<g rend="variant">無</g><g rend="variant">邊</g>、<g rend="variant">無</g>際，
+<lb n="03"/><g rend="variant">無</g>名、
+<lb n="T08n0232_0731a17"/><g rend="variant">無</g>相，非思<g rend="standard">量</g>、无<g rend="variant">歸</g>依、<g rend="variant">無</g>洲渚，<g rend="variant">無</g>
+<lb n="04"/>犯、<g rend="variant">無</g><g rend="standard">福</g>，<g rend="variant">無</g>晦、
+<lb n="T08n0232_0731a18"/><g rend="variant">無</g>朙，如法<g>界</g><g rend="variant">無</g>有<g>分</g>亝，
+<lb n="05"/>亦<g rend="variant">無</g>限<g rend="variant">數</g>，是名<g rend="variant">般</g>
+<lb n="T08n0232_0731a19"/>若<g rend="variant">波</g><g rend="variant">羅</g><g rend="variant">蜜</g>，亦名菩
+<lb n="06"/><g rend="variant">薩</g>摩訶<g rend="variant">薩</g>行<g rend="variant">處</g>。非行、非不
+<lb n="T08n0232_0731a20"/>行<g rend="variant">處</g>，<g rend="standard">悉</g>入
+<lb n="07"/>一<g rend="variant">乗</g>，名非行<g rend="variant">處</g>。何<g rend="variant">以</g>故？<g rend="variant">無</g><g rend="variant">念</g><g rend="variant">無</g>作
+<lb n="T08n0232_0731a21"/>故。”
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="R-Default T_233_1 T_232_2"/><rdg wit="T_232_1">以</rdg></app>
+<app><lem wit="LF Ki T_233_3 T_232_4">如</lem><rdg wit="T_232_3">猶如</rdg></app>
+<app><lem wit="LF Ki T_232_6 T_233_2">行</lem><rdg wit="T_232_5">處</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>Mañjuśrī addressed the Buddha, saying, “ World-Honored One , why is it named prajñāpāramitā ?” The Buddha said: “ Prajñāpāramitā is without boundary, without bourn; without name, without attributes; inconceivable, without refuge, without sandbank; without sin, without merit; without obscurity, without illumination. Like the Realm of the Law it is without demarcation and also limitless in number. This is named prajñāpāramitā . It is also named the Site of Bodhisattva-Mahāsattva Practice. Since it is neither a site of practice nor of non-practice — all [Sites of Bodhisattva-Mahāsattva Practice] belonging to the One Vehicle — it is named the Site of Non-Practice. Why is this? Because it is unthought and unconditioned.”</p>
+            </div>
+        </body>
+    </text>
+</TEI>

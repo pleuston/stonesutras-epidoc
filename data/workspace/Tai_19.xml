@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tai_19">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">崔應麒《題晒經石水簾》刻銘，1591年</title>
+                <title xml:lang="en">Cui Yingqi, Commenting on Sutra-Drying Rock and Water Curtain, 1591</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tai（摩崖原石）</repository>
+                        <idno type="inventory">Tai_19</idno>
+                        <idno type="EDEp">Tai_19</idno>
+                        <idno type="jinshi">sutra-000303</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Cui Yingqi, Commenting on Sutra-Drying Rock and Water Curtain, 1591</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="112"/>
+                                        <height quantity="207"/>
+                                    </dimensions>
+                                </support>
+                                <condition>基本完好 / fairly good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="4" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="12" max="17"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D19_r_C20_B18_G7SB5536.jpg">Mount Tai, rock carving Tai 19; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D19_r_C20_22__940.jpg">General view showing the position of the rock with inscription Tai 19; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tai_19"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>崔應麒《題晒經石水簾》刻銘，1591年
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Commenting on Sutra-Sunning Rock and Water Curtain</p>
+                <p>Above Sutra-Sunning Rock, a Water Curtain spring;Who pulled the Milky Way down through half the heaven?The new moon curves its hook—in the morning, a pendant jade.A steady wind blow the waves—in the evening, condensed mist.XX trabslation“疑”，通“凝”。 See 768.The Brahmanic tones spray foam, now dry, now wet.Winding brook and streaming clouds, now apart, now together.Finding a lovely spot and setting out wine cups, indulging in quiet pleasures,I inscribed this poem, ashamed that I lack a brush like a rafter.</p>
+                <p>In the xinmao year of the Wanli era [1591], inscribed by Cui Yingqi [?–1617, Metropolitan Graduate 1571] of the Auspicious Studio in Luquan.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

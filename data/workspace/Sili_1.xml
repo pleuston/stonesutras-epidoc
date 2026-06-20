@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Sili_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">無滅滅”殘經</title>
+                <title xml:lang="en">Three-character Fragment of Sutra Text</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Sili（摩崖原石）</repository>
+                        <idno type="inventory">Sili_1</idno>
+                        <idno type="EDEp">Sili_1</idno>
+                        <idno type="jinshi">sutra-000271</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Three-character Fragment of Sutra Text</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="51"/>
+                                        <height quantity="12"/>
+                                    </dimensions>
+                                </support>
+                                <condition>僅一個字情況尚佳 / only one character in good condition</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="3" writtenLines="1" style="writing-mode: vertical-rl">
+                                    <ab>“凵”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="8" max="9"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0561" n="大齊皇建二年" when-custom="皇建:2" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">大齊皇建二年</origDate>
+                            <origPlace corresp="place-sili"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>司里山1號拓片。山東省石刻藝術博物館，2006年照片。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">104</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">12</citedRange></bibl>
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">173</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">8</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">103-104</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">116-117</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">12</citedRange></bibl>
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">172-173</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">8-9</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Sili_1.jpg">Rubbing of Sili 1</ref></bibl>
+                        <bibl><ref target="SL_r_sutra_remains_detail_3195.JPG">Mount Sili, remains of rock carving Sili 1; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Sili_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>［……］無［……］
+<lb n="2"/>［……］滅［……］
+<lb n="3"/>［……］滅［……］
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>... without ... ... extinction ... ... extinction ...</p>
+            </div>
+        </body>
+    </text>
+</TEI>

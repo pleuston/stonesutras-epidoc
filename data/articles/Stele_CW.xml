@@ -1,0 +1,100 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Introduction to the Fragment of a Stele Carved by Chen Sui[. . .]
+                    (ChS)</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>30.07.2013</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>file established</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Stele_CW">
+        <body>
+            <div xml:lang="zh">
+                <head><!--元和六年 -->陳睢□鎸經<!--《佛說父母恩重經》-->碑（811）</head>
+                <div rend="onecolumn">
+                    <head>概述</head>
+                    <p>根據報道，刻有《佛說父母恩重經》最早的刻經殘塊被發現於白浮圖鄉的喬莊。此刻經殘塊現今藏於成武縣博物館（<ptr target="CW_museum_stitch_bearb.jpg"/>）。其高90厘米、寬87厘米、厚13.2厘米。原石刻形制可能是長方形立碑（<ptr target="CW_Inschriftenverteilung_Farbe.tif"/>），碑首帶有像龕。經文凡24行，不同尋常的是，書寫方向由左往右。第25行，即右數最後一行，含有鎸者陳睢□的名字和紀年（元和六年）。 鎸者陳睢□<hi rend="dash">──</hi> 其名字的第二個字涣漫不清<hi rend="dash">（<ptr target="CW_2_IMG_6054_DxO_CUT_Anfang_SW.jpg"/>）──</hi>具體爲何人不詳。其名之前應有經主之名。</p>
+                    <p> 經文是古本《佛說父母恩重經》。背面無文字（<ptr target="CW_Ruckseite_L1200422.jpg"/>）。 </p>
+                    <ab>
+                        <abbr>雷德侯</abbr>
+                    </ab>
+                </div>
+                <!--<figure rend="center" xml:id="CW_court_DSC2667.jpg">
+                    <head xml:lang="zh">陳睢□鎸經<!-\-《佛說父母恩重經》-\->碑1號$$$TODO ZH caption</head>
+                    <head>The fragmented stele <hi rend="bold">ChS</hi> of 811 in the Great People’s Court of
+                        Chengwu County; photograph taken in 2007</head>
+                    <graphic url="CW_court_DSC2667.jpg"/>
+                </figure>-->
+
+                <div rend="twocolumn">
+                    <figure rend="left" xml:id="CW_museum_stitch_bearb.jpg">
+                        <head>The fragmented stele <hi rend="bold">ChS</hi> of 811; photograph taken
+                            in 2023</head>
+                        <head xml:lang="zh">陳睢□鎸經<!--《佛說父母恩重經》-->碑。2023年拍攝</head>
+                        <graphic url="CW_museum_stitch_bearb.jpg"/>
+                    </figure>
+                    <figure rend="left" xml:id="CW_Inschriftenverteilung_Farbe.tif">
+                        <head>Location and reconstructed size of <hi rend="bold">ChS 1</hi> and <hi rend="bold">ChS 2</hi>; photograph taken in 2007, line drawing by
+                            BG</head>
+                        <head xml:lang="zh">陳睢□鎸經<!--《佛說父母恩重經》-->碑1號和2號刻銘的位置與大小還原示意圖。2007年拍攝，葛碧奇繪製</head>
+                        <graphic url="CW_Inschriftenverteilung_Farbe.tif"/>
+                    </figure>
+                </div>
+            </div>
+
+            <div xml:lang="en">
+                <head>Fragment of a Stele Carved by Chen Sui[. . .] (811)</head>
+                <div rend="onecolumn">
+                    <head>Overview</head>
+                    <p>This fragment of the earliest stele with the text of the <hi rend="italic">Sutra on the Profound Kindness of Parents Spoken by the Buddha</hi>
+                        <foreign xml:lang="zh">《佛說父母恩重經》</foreign> is reported to have been
+                        discovered in Qiao Zhuang <foreign xml:lang="zh">喬莊</foreign> of Baifutu
+                        Neighborhood <foreign xml:lang="zh">白浮圖鄉</foreign>, and is now held in the
+                        Chengwu County Museum <foreign xml:lang="zh">成武縣博物館</foreign>. (fig. <ptr target="CW_museum_stitch_bearb.jpg"/>) The fragment is 90 cm high, 87 cm
+                        wide and 13.2 cm deep. The original stele was probably of the rectangular
+                        upright type (fig. <ptr target="CW_Inschriftenverteilung_Farbe.tif"/>), and
+                        in its upper part was a niche with
+                        figures<!--; a small section of its lower rim is still visible above the sutra text[SL checked. No sign.] -->.
+                        The text was carved in 24 columns, unusually, from left to right. Column 25,
+                        the last column on the right, contains the name of the carver Chen
+                        Sui[. . .], and the date (811). Chen Sui[. . .]—of whom the second character
+                        in his personal name is missing (fig. <ptr target="CW_2_IMG_6054_DxO_CUT_Anfang_SW.jpg"/>)—could not be identified.
+                        Most likely, the name of the donor preceded the name of the carver.</p>
+                    <p>The sutra text is the old edition. The rear side has no text. (fig. <ptr target="CW_Ruckseite_L1200422.jpg"/>)</p>
+                    <ab>
+                        <abbr>LL</abbr>
+                    </ab>
+                </div>
+
+                <div rend="twocolumn">
+                    <figure rend="left" xml:id="CW_Ruckseite_L1200422.jpg">
+                        <head xml:lang="zh">陳睢□鎸經<!--《佛說父母恩重經》-->碑，背面。2015年拍攝</head>
+                        <head>The fragmented stele <hi rend="bold">ChS</hi> of 811，rear side;
+                            photograph taken in 2015</head>
+                        <graphic url="CW_Ruckseite_L1200422.jpg"/>
+                    </figure>
+                    <figure rend="left" xml:id="CW_2_IMG_6054_DxO_CUT_Anfang_SW.jpg">
+                        <head xml:lang="zh">陳睢□鎸經<!--《佛說父母恩重經》-->碑2號局部。2007年拍攝</head>
+                        <head>Detail of <hi rend="bold">ChS 2</hi>; photograph taken in 2007</head>
+                        <graphic url="CW_2_IMG_6054_DxO_CUT_Anfang_SW.jpg"/>
+                    </figure>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

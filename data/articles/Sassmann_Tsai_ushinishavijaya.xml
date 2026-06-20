@@ -1,0 +1,1226 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="sichuan_volume3" xml:lang="en">Sichuan Volume 3</title>
+                <title n="sichuan_volume3" xml:lang="zh">四川省第三卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="5"/>
+            </seriesStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date/>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>file created</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Tsai_Jubilant_Corona">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">《佛頂尊勝陀羅尼經》</head>
+                <head type="author">王平國  蔡穗玲</head>
+                <p>在臥佛院<hi rend="bold">46</hi>號窟，一部陀羅尼咒語被刊刻了兩次。同一窟內同一佛經重覆出現，這樣的例子在臥佛院僅見於兩處。<note>另一例見於<hi rend="bold">59</hi>號窟，該窟《佛說報父母恩重經》亦刊刻兩次。</note>《佛頂尊勝陀羅尼咒》（<hi rend="italic">
+                        <foreign xml:lang="sa">Uṣṇīṣavijayā-dhāraṇī</foreign>
+                    </hi>；<note>多數學者採納此梵文咒題。<anchor xml:id="sanskrittitle_zh"/>畝部俊也<ref type="biblio" target="Unebe2015">第98、102、116、122、144和146頁</ref>，將美秀美術館藏寫本（見下文“經本流佈”）經名全稱轉寫為<hi rend="italic">
+                            <foreign xml:lang="sa">Sarvagatipariśodhana-Uṣṇīṣavijayā nāma Dhāraṇī</foreign>
+                        </hi>，並以漢字形式給出其日譯名“一切趣清净佛顶尊胜陀罗尼”（參考文獻同上，第98、117、123和145頁）。此經題與漢譯本中的“清除一切惡道佛頂尊勝陀羅尼”（T#967，19：351a2）相等。《法寶義林》<ref type="biblio" target="Hobogirin1930">第148a頁</ref>稱佛頂的梵文為“<hi rend="italic">
+                            <foreign xml:lang="sa">Buddhoṣṇīṣa</foreign>
+                        </hi>”與“<hi rend="italic">
+                            <foreign xml:lang="sa">Uṣṇīṣarāja</foreign>
+                        </hi>”， 意為“頭頂肉髻（<foreign xml:lang="en">la protubérance-crânienne du
+                            Buddha</foreign>）”，是“佛陀主要表徵之一（<foreign xml:lang="en">un des caractères du Grand
+                            Mâle</foreign>）”。因此，梵文咒題亦可復原為 <hi rend="italic">
+                            <foreign xml:lang="sa">Buddhoṣṇīṣavijayā-dhāraṇī</foreign>
+                        </hi>，參見郭麗英<ref type="biblio" target="Kuoliying2014"/>全文。特此向法國遠東學院郭麗英女士對本文詳盡中肯的更正深表謝意。</note>以下略稱《佛頂咒》），<note> “<hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>”一詞在漢譯本咒題中同時以音譯（陀羅尼）和意譯（咒）形式出現。郭麗英<ref type="biblio" target="Kuoliying2014">第373頁，註2</ref>，指出，增譯“咒”字是為明確突顯出陀羅尼的本質。漢文文獻中該咒被略稱為《佛頂咒》或《尊勝咒》。志磐《佛祖統記》（成書於1269年）略稱此經為《尊勝咒經》（T#2035，49：417c26）。志磐另外提及，代宗（762－779在位）挑選27位僧人長誦一部《佛頂咒》（T#2035，49：378a13－14以和456a16）。此咒極有可能便是本文所討論的《佛頂咒》，因代宗於776年頒布一道詔令，命僧人每日至少誦讀此咒21遍（詳見下文）。</note>
+                        刻於<hi rend="bold">46</hi>號窟窟口h壁（見平面圖；<ptr target="cave46_map_ZH.svg"/><!--，圖版<ptr type="plate" target="c46_h_1_A_s_no"/>－<ptr type="plate" target="c46_h_3_B_r_no"/>-->）。而在窟內<foreign xml:lang="en">f</foreign>壁，同一陀羅尼咒語再次出現，但卻採用了完全不同的漢字音譯與音節分段，並有長文敘述佛陀緣何以及如何講說此咒的背景故事。這一篇幅較長的刻文為完整的《佛頂尊勝陀羅尼經》（<hi rend="italic">
+                        <foreign xml:lang="sa">Uṣṇīṣavijayā-dhāraṇī-sūtra</foreign>
+                    </hi>；以下略稱《佛頂經》）。 <note>《佛頂尊勝陀羅尼經》T#967，19：349a2－352c22。柏剛<ref type="biblio" target="Copp2005">第41－44頁</ref>，討論了如何將經名譯為英文。梵文詞“<hi rend="italic">
+                            <foreign xml:lang="sa">uṣṇīṣavijayā</foreign>
+                        </hi>”（來自佛頂的勝利）中，<hi rend="italic">
+                            <foreign xml:lang="sa">vijayā</foreign>
+                        </hi>（勝利）是<hi rend="italic">
+                            <foreign xml:lang="sa">uṣṇīṣa</foreign>
+                        </hi>（佛陀頂髻，佛陀三十二相之一）的補語。漢文本譯者將<hi rend="italic">
+                            <foreign xml:lang="sa">Uṣṇīṣavijayā-dhāraṇī</foreign>
+                        </hi>整體譯作“佛頂尊勝陀羅尼”。柏剛則把“尊勝（至高或最好的）” 歸至形容“陀羅尼”，進而將經名譯為<hi rend="italic">
+                            <foreign xml:lang="en">Sutra of the Superlative </foreign>
+                            <foreign xml:lang="sa">Dhāraṇī </foreign>
+                            <foreign xml:lang="en">of the Buddha’s Crown</foreign>
+                        </hi>。林偉正<ref type="biblio" target="Linweicheng2014">第118－119頁和第139－142頁</ref>，採用柏剛<ref type="biblio" target="Copp2005"/>的譯名。但柏剛<ref type="biblio" target="Copp2014"/>全文又用回與梵文接近的譯名，將《佛頂尊勝陀羅尼》譯作<foreign xml:lang="en">
+                            <hi rend="italic">Incantation of the Glorious Buddha’s Crown</hi>
+                        </foreign>。南條文雄<ref type="biblio" target="Nanjio1883">第88頁</ref>，將經名譯作<hi rend="italic">
+                            <foreign xml:lang="en">Sutra of the Honorable and Excelling </foreign>
+                            <foreign xml:lang="sa">Dhāraṇī </foreign>
+                            <foreign xml:lang="en">of Buddha’s Head</foreign>
+                        </hi>，這表明“尊勝”作為一個詞，其含義為“榮耀的”或是“至高的”，也並不是毫無爭議的。在本文中，我們將“尊勝”視作修飾“佛頂”的一個詞，並將經、咒名稱分別譯作<hi rend="italic">
+                            <foreign xml:lang="en">Sutra of the Glorious Buddha Crown </foreign>
+                            <foreign xml:lang="sa">Dhāraṇī</foreign>
+                        </hi>和<hi rend="italic">
+                            <foreign xml:lang="en">Spell of the Glorious Buddha Crown </foreign>
+                            <foreign xml:lang="sa">Dhāraṇī</foreign>
+                        </hi>。</note>《大正藏》收錄的陀羅尼與臥佛院刊刻的版本有所不同。<note>臥佛院的兩個版本不僅不同於《大正藏》中完全承襲《高麗藏》再雕本的版本，亦不同於增補於經文之後所謂的“宋本”和“明本”《佛頂咒》。《佛頂尊勝陀羅尼經》T#967，19：350b25－350c28；352a28－352c22。</note>
+                </p>
+                <p>不同於臥佛院的其他刻經，這裡的兩部陀羅尼均在經咒名後給出譯者名，這是其另一特殊之處。<note>僅<hi rend="bold">46</hi>號窟<foreign xml:lang="en">d</foreign>壁刊刻的《眾經目錄》出現編纂者靜泰的名字。</note>經咒皆言“罽賓國沙門佛陀波利奉詔譯”，署佛陀波利（<foreign xml:lang="sa">Buddha­pālita</foreign>，活動於676－683年）之名，或許是為了使其更加權威可信，並藉皇帝敕令之名賦予波利譯本以正統性。</p>
+                <p>在<foreign xml:lang="en">h</foreign>壁的《佛頂咒》之後，供養題記署名釋如一，紀年733年。此經咒刻於窟口，此位置表明，窟內經文至此時業已刊刻。釋如一傳達出明確信息<hi rend="dash">──</hi>他所信奉的《佛頂咒》版本較刊刻於窟內者更為可信。對這兩個版本進行比較，將有助於我們深入了解陀羅尼的性質，以及經咒音譯的複雜性。</p>
+                <p/>
+                <div>
+                    <head>經咒的內容與效力</head>
+                    <p>所有的咒語皆有驅邪禳災之功效，同時可帶來種種現世與後世的福祉，這是其之所以刊刻於臥佛院的根本原因。這一點從經中佛陀給出的完整咒名<hi rend="dash">──</hi>《淨除一切惡道佛頂尊勝陀羅尼》<hi rend="dash">──</hi>便可知曉。<note>《佛頂尊勝陀羅尼經》T#967，19：351a2。關於可能的梵文經咒題，參見上文註<ptr type="infrafootnote_zh" target="sanskrittitle_zh"/>。</note>為《佛頂咒》構建背景框架的敘事部分，闡述佛陀講授此咒的原委，列舉了它的福報效力，並教授了正確的念誦儀軌。</p>
+                    <p>依照慣例，記敘部分以佛陀釋迦牟尼（薄伽梵）依止祗陀林（<foreign xml:lang="en">Jetavana</foreign>）開篇。爾時，善住天子（<foreign xml:lang="en">Devaputra </foreign>
+                        <foreign xml:lang="sa">Supratiṣṭhita</foreign>）與三十三天（<foreign xml:lang="sa">Trāyas­triṃśa</foreign>）諸天在善法堂中集会。日間歌舞歡娛過後，善住天子忽於夜晚聞有聲音傳來，告知其將於七日之內壽盡命終，並且轉世後亦會經歷種種苦難。善住聽後大為驚怖，遂向三十三天天主帝釋（<foreign xml:lang="sa">Śakra</foreign>）詢問解救之法。</p>
+                    <p>帝釋於禪定中觀見善住即將遭受的種種苦難，便至佛前廣為供養以尋求幫助。在聽其述說之後，佛陀告知帝釋，《佛頂咒》具有淨除一切生死苦惱之神力，並為他詳細講說該咒增加善業福報的種種方式。帝釋聞已，即請佛陀講授此陀羅尼咒語，佛陀應其所請為眾說法。</p>
+                    <p>出於保全陀羅尼梵文原音的考慮，漢地譯者會盡力遴選適當的漢字以代替梵音。由此，漢譯陀羅尼全然丟失其原有意涵。
+                        不過佛陀所說之音即使僅保留發音，亦具同等效力（見下文“梵音的效力”）。正如我們在臥佛院所見，陀羅尼作為經中最重要的部分，給漢地譯者的譯經工作帶來了極大的困擾，很多版本在梵音音譯和斷句結構上均存在相當大的差異。</p>
+                    <p>經文的敘事部分在陀羅尼咒語之後繼續展開，佛陀再次向帝釋天強調該陀羅尼的神威效力，甚至佛陀自己亦以此為方便之法，救脫一切眾生遠離地獄道，淨除一切惡道，增益奉持者壽命。<note>《佛頂尊勝陀羅尼經》T#967，19：352a8－a10。</note>佛陀囑咐帝釋將此陀羅尼授與善住天子，後者依法受持，終得菩提道。經文最後，帝釋攜善住及諸天眾往詣佛所，設大供養，佛陀為善住摩頂授記。佛陀再次宣出經名，大眾聞法歡喜，信受奉行。</p>
+                    <p>整個敘事部分不斷強調，陀羅尼是用來實踐的文本。正如佛陀說法時所言，當信眾聽聞、憶念或讀誦之時，哪怕只有須臾剎那，陀羅尼咒語都會為其打開菩薩所住之門。<note>《佛頂尊勝陀羅尼經》T#967，19：350b8－b20。</note>之後佛陀在經文末尾依照慣例列舉以下幾項活動：無論何時何地書寫、流通、受持、讀誦、聽聞或供養陀羅尼，皆有無上福報。<note>《佛頂尊勝陀羅尼經》T#967，19：351b6－
+                            b8。</note>具體就《佛頂咒》而言，佛陀還進一步講授其有別於其他經咒的供養方法：<quote>若人能書寫此陀羅尼安高幢上，或安高山或安樓上，乃至安置窣堵波中，［……］於幢等上或見、或與相近，其影映身，或風吹陀羅尼上幢等上塵落在身上，［……］惡道之苦皆悉不受，［……］此等眾生為一切諸佛之所授記，皆得不退轉於阿耨多羅三藐三菩提。<note>《佛頂尊勝陀羅尼經》T#967，19：351b9－b18。</note>
+                        </quote>
+                    </p>
+                    <p>臥佛院刊刻較晚的陀羅尼位於洞窟門道側壁，這一位置顯然更為突出，因為出入洞窟都不可避免地會看到它。 此外，相鄰的<hi rend="bold">51</hi>號窟f壁有一座陀羅尼幢浮雕（卷首扉頁），雕鑿年代為961年。該浮雕表現的是一座立體的八角形石幢，通常也被稱為“經幢”或“影幢”等，即上引經文提到的幢。此座幢上雖未刻陀羅尼，供養人在題記中明確稱“敬造尊勝幢一座”。自唐代起，鐫刻陀羅尼的石幢極為流行，目前有跡可尋的實物約有三百座。<note>郭麗英<ref type="biblio" target="Kuoliying2014">第351和 373頁，註 3</ref>。佐々木大樹 <ref type="biblio" target="Sasaki_Daiju2008">第44－51頁</ref>，列出214座經幢，其中絕大多數都有紀年和測量尺寸。</note>
+                    </p>
+                </div>
+                <div>
+                    <head>經本流佈</head>
+                    <p>除經文簡短之外，與《佛頂經》翻譯有關，富有感染力的故事無疑是促使其流行的重要原因之一。該經被譯為多種語言，從于闐文到日文，再從高棉文到蒙古文，由此可見其在南亞與東亞地區的廣泛流佈。<note>相關概述見郭麗英<ref type="biblio" target="Kuoliying2007">第4頁</ref>。有關當今此咒語的推廣活動，見蔡文端和鄭水吉<ref type="biblio" target="Chua_Zheng2012"/>開篇圖片。</note>現存最古老的兩個梵文寫本均藏於日本。一例為僅含《佛頂咒》的梵文貝葉，史料聲稱，自7世紀初此寫本便藏於法隆寺。<note>日文與漢文音譯、英漢對譯及校記見<ref type="biblio" target="Mueller_Nanjio1884">第9－11、22－26和35－46頁</ref>。這些寫本據說可能是由名叫小野妹子（<foreign xml:lang="en">Ono no
+                                Imoko</foreign>）的使節於607年和608年帶領官方使團出使隋朝時，從中國帶到日本的，見中村瑞隆、石村喜英和三友健容<ref type="biblio" target="Nakamura_Ishimura_Mitomo1977">第38－39頁</ref>； <ref type="biblio" target="Chaudhuri2011">第95頁</ref>。然而，此本的年代遭到了質疑，見干瀉竜祥<ref type="biblio" target="Higata1939">第45－59頁</ref>。</note>另一例可能出自吉爾吉特（<foreign xml:lang="en">Gilgit</foreign>），內容涵蓋全經，書於樺樹皮上，年代極有可能亦可追溯至7世紀，現存於美秀美術館。<note>郭麗英<ref type="biblio" target="Kuoliying2014">第374頁， 註14</ref>。畝部俊也<ref type="biblio" target="Unebe2015">第2頁，註4</ref>，及其參考文獻，第7－8頁。</note>
+                    </p>
+                    <p>《佛頂咒》有多種官方漢譯本。極富盛名的佛教音義編撰者慧琳（737－820）在其著作《一切經音義》中列出八例。<note>《一切經音義》T#2128，54：544a9－24。</note>最早一例據稱在北周564年由闍那耶舍（<foreign xml:lang="sa">Jñāna­yaśas</foreign>；6世紀）譯於長安。<note>《一切經音義》T#2128，54：544a11－12，慧琳參考了費長房編撰於597年的《歷代三寶紀》T#2034，
+                            49：47a8和100b17。</note>儘管此譯本已佚失，從慧琳描述其為“尊勝佛頂陀羅尼並念誦功能法”來看，似為一部儀軌修習手冊。慧琳所記載的餘下七例均傳世並收錄於《大正藏》中，譯者分別為：杜行顗（676－679；T#968）、佛陀波利（T#967）、地婆訶羅（<foreign xml:lang="sa">Divā­kara</foreign>；即日照；613－687；凡二譯，T#969和T#970）、義淨（635－713；T#971）、善無畏（<foreign xml:lang="sa">Śubha­kara­siṃha</foreign>； <note>陳金華 <ref type="biblio" target="ChenJinhua2002b">第105頁</ref>，據一條日文文獻將<foreign xml:lang="sa">Śubha­kara­siṃha</foreign>稱作喜無畏，而非善無畏。</note>637－735； T#973）和不空（<foreign xml:lang="en">Amogha­vajra</foreign>；705－774；T#972）。<note>合譯者見陳金華<ref type="biblio" target="ChenJinhua2002b">第104－105頁</ref>。作者討論了在武則天（624－705，
+                            690－705年在位）與高宗贊助下進行的佛經翻譯活動中，武則天所扮演的角色。</note>最後兩例是以咒語為中心的儀軌修習手冊。<note>相關問題參見郭麗英<ref type="biblio" target="Kuoliying2014">第358頁和第376頁，註38</ref>。</note>
+                    </p>
+                    <p>此後有更多的《佛頂咒》漢譯本問世。 <note>佐々木大樹<ref type="biblio" target="Sasaki_Daiju2007">將這些版本全部納入其類型劃分中。他將《大正藏》和藏文大藏經中的相關經本進行比較，將其分為兩大類型，兩大類型又各自包含兩亞型。此外，他還將第一大類另分三個組。類型劃分涉及的經文列表，見同文第130－131頁</ref>；分類圖表，見同文第150頁。</note>
+                            法天（<foreign xml:lang="en">Dharmadeva</foreign>？；活動於973－1001年）於994年完成了一部經名相似的譯作，即《佛說一切如來烏瑟膩沙最勝總持經》，<note>《佛說一切如來烏瑟膩沙最勝總持經》T#978，19：407b13－409c29。</note>但其咒語、敘事情節以及儀軌皆與本文所討論的《佛頂經》不同。此經主要圍繞無量壽如來與觀自在菩薩展開。法天譯就的另一部佛經名為《最勝佛頂陀羅尼經》，<note>《最勝佛頂陀羅尼經》T#974A，19：383c03－384b14。</note>但實際上他的譯文只涵蓋咒語，且與《佛頂咒》相異。1363年，另一個版本的《佛頂咒》由指空（？－1363）譯就，咒名音譯為《于瑟抳沙毘左野陀囉尼》。<note>《于瑟抳沙毘左野陀囉尼》T#979，19：410a2－b17。</note>
+                                另外兩個版本的《佛頂咒》譯本僅保存於石刻中。一例由法護（963－1058）於1004年譯成，<note>張明悟<ref type="biblio" target="Zhangmingwu2013">第78頁</ref>。</note>另一例為遼代慈賢（11世紀左右）所譯。<note>《房山石經》<ref type="biblio" target="FS_SJ2000">第27冊： 第499頁</ref>。</note>
+                    </p>
+                    <p>正如在臥佛院和現存寫本中所見，《佛頂經》以683年之後譯出的佛陀波利譯本最為流行。<note>《佛頂尊勝陀羅尼經》T#967，19：349c7。</note>定覺寺（位於今河北省）住持志靜（卒於689年之後）於689年為此經撰序。<note>有關志靜提及的年代，見陳金華
+                                <ref type="biblio" target="ChenJinhua2002b">第106－109頁</ref>。</note>陳金華指出，佛陀波利不大可能是《佛頂咒》的真正譯者，他只是用來宣傳此咒神威效力的“方便”人物。<note>陳金華<ref type="biblio" target="ChenJinhua2002b">第109頁</ref>。</note>有版本眾多的佛陀波利譯本保存下來，僅敦煌就有超過200部寫本，其中大多為殘卷。<note>其中多數刊布於《敦煌寶藏》<ref type="biblio" target="Dunhuangbaozang1981_1986"/>。《敦煌遺書總目索引新編》<ref type="biblio" target="DH_yishuzongmu2000">第55頁</ref>列出113部寫本。《大正藏·敦煌出土仏典対照目錄》<ref type="biblio" target="Taisho_Dunhuang_Concordance2015">第192－194頁</ref>，收錄了更多中國與俄國藏品，共203份。</note>藤枝晃1957年針對大英圖書館斯坦因收藏中的36部《佛頂經》寫本進行研究，所題譯者全部為佛陀波利。他將經中《佛頂咒》分為八種類型，<note>藤枝晃<ref type="biblio" target="Fujieda1957"/>。</note>並進一步將之歸入兩大傳統，可追溯至另兩位譯者（詳見下文<ptr type="infra" target="fujieda_Typen_zh"/>）。</p>
+                    <p>志靜序文（未刊刻於窟內）講述了佛陀波利得以翻譯此經的神異事跡。<note>記載佛陀波利事跡的志靜序英譯見柏剛<ref type="biblio" target="Copp2005">第45－47頁</ref>。</note> 為能親自禮謁智慧第一的文殊師利（<foreign xml:lang="sa">Mañjuśrī</foreign>），佛陀波利遠自印度來到據信是文殊道場的五台山追訪聖蹤。
+                        山中他遇到一位老者，老者以婆羅門語力勸其返回印度取得《佛頂經》，並言唯有此經能滅除漢地眾生之惡業。波利依其指示賚此經梵本來華，呈於朝堂，後者卻欲將經本留置宮中。
+                                波利回絕豐厚的賞賜，堅持請還梵本，並請旨翻譯該經。經文譯出之後，他攜梵本遁入五台山，隱而不出。雖志靜並未言明，但波利遇到的老者即是文殊師利的化身。這一傳奇故事促進了《佛頂咒》的迅速流佈，同時推動了五台山信仰的廣泛流行以及女皇武則天（624－705；690－705年在位）對其在政治上的利用。<note>陳金華<ref type="biblio" target="ChenJinhua2002b"/>。林韻柔<ref type="biblio" target="LinYunjo2008"/>。林偉正<ref type="biblio" target="Linweicheng2014">第115－120頁</ref>。 佛陀波利的事跡繪於敦煌55、103和217號等窟內。王惠民<ref type="biblio" target="WangHuimin1991"/>和下野玲子<ref type="biblio" target="Shimono2004"/>，對其進行了圖像學方面的研究。綜合討論見郭麗英 <ref type="biblio" target="Kuoliying2014">第366－367頁，註89</ref>。</note>
+                    </p>
+                    <p>代宗（762－779年在位）於776年頒布了一道詔令，命天下所有僧尼皆須精熟念誦《佛頂咒》，以日誦至少二十一遍為宜。 <note>敕令詳見劉淑芬<ref type="biblio" target="LiuShufen2008b">第33－37頁</ref>。此敕令的英譯林偉正<ref type="biblio" target="Linweicheng2014">第140頁</ref>。</note>
+                                《佛頂咒》因而更為盛行，不僅耗費大量財力、時間及技藝將其刊刻於石幢、石碑和窟壁之上，還以寫本、印本、拓本等更為便攜的形式廣為流佈。一座813年的石幢題記表明，一些石刻是專門用來供人製作拓本的。<note>郭麗英<ref type="biblio" target="Kuoliying2014">第361頁</ref>，提供更多關於石幢的位置以及供養人的信息。</note>
+                    </p>
+                </div>
+                <div>
+                    <head>梵音的效力</head>
+                    <p>正如柏剛（<foreign xml:lang="en">Paul Copp</foreign>）所說，“陀羅尼的法力不在於靜觀冥想，而在於字音本身。”<note>柏剛<ref type="biblio" target="Copp2011">第179頁</ref>。</note>
+                            正因如此，漢地僧人付出不懈努力，希翼能夠用漢字準確地傳達經咒梵音。這一點在佛陀波利的譯經工作中清楚可見。志靜在經序中記述了他從日照三藏法師那裡獲知的音譯的複雜過程。漢僧順貞“善解梵語”，參與譯經的僧人都得到了他的指導。<note>《佛頂尊勝陀羅尼經》T#967，19：349c3－c4。</note>漢地僧人對梵語的掌握程度較低，他們通常都只能高聲朗讀悉曇字母。<note>
+                                高羅佩<ref type="biblio" target="vanGulik1956">第22頁</ref>。</note>“志靜遂就三藏法師諮受神呪，法師於是口宣梵音，經二七日句句委授，具足梵音一無差失。仍更取舊翻梵本勘挍，所有脫錯悉皆改定。其呪初注云：‘最後別翻者是也。’”<note>《佛頂尊勝陀羅尼經》T#967，19：349c9－c13。</note>
+                    </p>
+                    <p>很多故事都表明陀羅尼唯有通過正確讀誦方能展現神力。武則天的一位親戚， <note>陳金華<ref type="biblio" target="ChenJinhua2002b">第110頁，註199</ref>，解釋武徹與女皇武則天的親戚關係。陳金華同註和郭麗英<ref type="biblio" target="Kuoliying2014">第376頁，註40</ref>，指出以往著述錯誤地將文獻提及的最晚紀年，即823年，視作武徹的卒年下限。</note>朝議大夫兼侍御史武徹（8世紀中葉）在《加句靈驗佛頂尊勝陀羅尼記》
+                            <note>《加句靈驗佛頂尊勝陀羅尼記》T#974C，19：386a2－388b3。</note>中記事一則：開元中，有一王姓居士至東京遇王少府。後者於夢中見一梵僧，言其誦持之佛陀波利本《佛頂咒》文句脫落，故而功薄而效應不彰。
+                            <note>《加句靈驗佛頂尊勝陀羅尼記》T#974C，19：386b6－b9。</note>《靈驗記》末附《佛頂尊勝陀羅尼感應事》（作者不詳），<note>《加句靈驗佛頂尊勝陀羅尼記》T#974C，19：386c28－387a17。對於“感應”的解釋見夏富<ref type="biblio" target="Sharf2002">第77－133頁</ref>。</note>記述若干類似故事，皆意在宣揚讀誦具足、正確譯本帶來的奇效。例如，張繹（8世紀中葉）以孝心故，誦《佛頂咒》為亡父母求功德，望能見其往生阿彌陀安樂淨土。勤誦六年，仍未得見，始疑咒之效力，遂生退心。忽現一老者語之曰：“非是咒無靈驗，亦非君不盡心。斯乃去聖時遙，翻譯多誤，咒詞脫落，遂失其徵。”<note>《加句靈驗佛頂尊勝陀羅尼記》T#974C，19：387a6－a8。</note>隨後老者口授廣本文句，令其抄錄。張繹遂接連六日持誦此本，亡父母即現於其前，告知其讀誦已救父母脫離大地獄，往生天界。</p>
+                    <p>正因漢地僧人致力於追求確切精準之譯本，在數量龐大的《佛頂咒》寫本和石刻中，其斷句與音譯存在諸多差異。就此問題目前已有大量論著，故而不在此展開討論，轉而回到臥佛院<hi rend="bold">46</hi>號窟的兩處陀羅尼刻文上。一座洞窟內重覆出現同一部咒語實屬罕見，這為我們闡明版本間可能存在的差異提供了絕佳機會。</p>
+                </div>
+                <div>
+                    <head>
+                        <hi rend="bold">46</hi>號窟的兩個《佛頂咒》版本</head>
+                    <p>在窟口<foreign xml:lang="en">h</foreign>壁的《佛頂咒》末尾，釋如一留下一則署有其名字和年代的簡短題記。當時的情形似乎是這樣的：
+                            釋如一在臥佛院<hi rend="bold">46</hi>號窟內看到了與其所知版本相異的《佛頂咒》，隨即便計劃刊刻他所認為的正確版本。儘管在漆黑的窟內，壁面仍有空間，釋如一還是為他的刻經選擇了光線較好的窟口處壁面。
+                        仔細地規劃好縱橫界格線，字徑定為窟內《佛頂咒》的兩倍大小，所有的這些似乎均著意於凸顯新咒語在版本上的優越性。</p>
+                    <p>遺憾的是，釋如一並未對此項工程的完工情況予以監督。僅有不到四分之一的咒語得以刊刻，後來壁面上又增加了許多雜亂無章的遊人寫刻。另有一大塊壁面崩毀，故而整體給人以殘損的印象。
+                            更重要的是，釋如一的題記中出現了一個不可能存在的紀年<hi rend="dash">──</hi>開元三十一年，即743年，而開元紀年結束於741年。鑒於以上種種原因，整個咒語刻銘至今未引起學者重視。</p>
+                    <p>不過，經仔細查看發現，題記年代原為“開元二十一”，即733年。<note>見本卷雷德侯“安岳縣臥佛院C區概覽”一文，“題記”部分。</note>此外，通過與三部敦煌寫本進行比對，可重建全部刻銘及其行文布局。這三本寫卷分別是北7368、北7353和<foreign xml:lang="en">S
+                            </foreign>1204。雖然後兩卷的前半部分業已無存，但仍可確知h壁的現存咒字與此三卷相符，且其斷句皆為52句。因而可據此復原界格中缺失的文字，進而重建全部刻銘。復原結果見<ptr target="Dharani_Tablegrey.svg"/>。</p>
+                    <p>相較於<foreign xml:lang="en">h</foreign>壁《佛頂咒》不佳的保存狀況，窟內<foreign xml:lang="en">f</foreign>壁《佛頂經》中的此咒堪稱完好。雖然此兩版本在不少方面存在差異，它們卻有兩點相同之處：一、均稱佛陀波利為譯者；二、均不見於《大正藏》。</p>
+                    <p>兩版本間的諸多差異中，有兩點尤為突出，即其斷句與梵音音譯。兩版本譯自同一梵本， <note>此咒雖有眾多梵文復原本（部分為近期所作，如佐々木大樹<ref type="biblio" target="Sasaki_Daiju2009">第226頁</ref>和畝部俊也<ref type="biblio" target="Unebe2015">第120頁</ref>），但無一與<hi rend="bold">46</hi>號窟兩版本相近。其中藤枝晃<ref type="biblio" target="Fujieda1957">第406－407頁</ref>，所作的梵本復原是 與<hi rend="bold">46</hi>號窟版本最為接近者，故將其用作本文《佛頂咒》斷句比較之底本（<ptr target="Ushinisha_dharani_Sk.svg"/>）。</note><!--<note>此咒有眾多梵文復原本，部分為近期所作，如佐々木大樹<ref type="biblio" target="Sasaki_Daiju2009">第226頁</ref>和畝部俊也<ref type="biblio" target="Unebe2015">第120頁</ref>。不過，藤枝晃<ref type="biblio" target="Fujieda1957">第406－407頁</ref>，與<hi rend="bold">46</hi>號窟兩版本最為相近，故本文以此本標示分句復原的依據（<ptr target="Ushinisha_dharani_Sk.svg"/>）。
+                        在對《佛頂咒》梵文本的不同復原重建中，藤枝晃<ref type="biblio" target="Fujieda1957">第406－407頁</ref>，引用了與<hi rend="bold">46</hi>號窟最為相近的版本，故該版本也被用作<ptr target="Ushinisha_dharani_Sk.svg"/>的原本。佐々木大樹<ref type="biblio" target="Sasaki_Daiju2009">第226頁</ref>和畝部俊也<ref type="biblio" target="Unebe2015">第120頁</ref>，則以《大正藏》中所謂的“宋本”為其復原依據。宋本在某些方面異於第46窟的兩個版本。 </note>-->
+                            但音節卻有着不同的停頓方式，<foreign xml:lang="en">f</foreign>壁和h壁的《佛頂咒》分別斷為35句和52句。<ptr target="Ushinisha_dharani_Sk.svg"/>中以紅色數字標出<foreign xml:lang="en">f</foreign>壁的斷句，以藍色數字標出<foreign xml:lang="en">h</foreign>壁的。不同的斷句造成了讀誦節奏上的差異，這對於誦持陀羅尼無疑是非常重要的。</p>
+                    <p>兩版本選用的表達梵音的漢字亦有根本差異，標示發音的側註亦是也如此。釋如一（或<foreign xml:lang="en">h</foreign>壁《佛頂咒》的譯者）顯然相信此本的漢字和注音能夠實現梵本的正確讀誦。 兩版本不同音譯差異的具體實例見下文<ptr type="infra" target="usnisa_comparisontable_zh"/>列表。</p>
+                    <p>
+                        <anchor xml:id="fujieda_Typen_zh"/>如前所述，藤枝晃將斯坦因藏敦煌《佛頂經》寫本的咒語音譯部分劃分為八種類型，並進一步將其歸為兩大傳統，可分別追朔至地婆訶羅和杜行顗譯本。 <note>藤枝晃<ref type="biblio" target="Fujieda1957">第417－419頁</ref>，
+                            給出兩大傳統以及八種類型之間的關係圖表。 </note>
+                        <hi rend="bold">46</hi>號窟的兩個版本分別對應藤枝晃所分類型中的B型（f壁）與F型（h壁），它們和A、C、D、E、H型同屬第一傳統，第二傳統則僅有G型。
+                                <note>B型以<foreign xml:lang="en">S </foreign>583和<foreign xml:lang="en">S
+                                </foreign>2728為例，見藤枝晃<ref type="biblio" target="Fujieda1957">第408頁</ref>。F型以<foreign xml:lang="en">S </foreign>1204為例，見藤枝晃<ref type="biblio" target="Fujieda1957">第410頁</ref>。但<foreign xml:lang="en">S
+                                </foreign>1204寫卷的前半部已不存。因此，本文以北京國家圖書館藏完整的北7368寫本為主要依據復原臥佛院h壁《佛頂咒》。另外，同館收藏的北7353寫本亦缺前半部分，但仍為復原提供了重要信息。G型以<foreign xml:lang="en">S </foreign>2845、4616、3465和5344為例，見藤枝晃<ref type="biblio" target="Fujieda1957">第410－412頁</ref>。</note>恰有一屬於G型的版本，於692年刊刻於洛陽龍門石窟蓮花洞窟外的北側壁面之上，所題譯者亦為佛陀波利。
+                                <note>《龍門石窟碑刻題記匯錄》<ref type="biblio" target="Longmen_beike_tiji1998">第274－275頁</ref>。根據王振國<ref type="biblio" target="WangZhenguo2006">第87頁</ref>，龍門石窟共刊刻《佛頂經》四次。其中，僅蓮花洞窟外北側壁面的刻本基本完整，且有紀年題記。詳見王振國<ref type="biblio" target="WangZhenguo2006a">第95－96頁</ref>。</note>
+                        上述三個石刻本分屬不同類型，其差異再次反映出所據經本來源上的不同。</p>
+                    <p>這也將我們引向李琛妍提出的一個更大的問題<hi rend="dash">──</hi>龍門與安岳刻經工程之間的關係。此類比較勢必會涉及與洛陽連繫密切的靜泰、
+                                <note>然而似乎並無足夠證據表明臥佛院刻經是依照“當時標準版本”或“京城寺院確立的最高標準”刊刻的。李琛妍<ref type="biblio" target="LeeSonyaS2009">第52－53頁</ref>。</note> 兩地對於刻經的選擇<note>李琛妍<ref type="biblio" target="LeeSonyaS2009">第61－62頁</ref>，
+                                指出龍門擂鼓台中洞完整刊刻的五部佛經同樣發現於臥佛院。這五部經典是《金剛經》（<hi rend="bold">33</hi>、<hi rend="bold">46</hi>、<hi rend="bold">71</hi>號窟）、《佛說六門陀羅尼經》（<hi rend="bold">33</hi>號窟）、《心經》（<hi rend="bold">33</hi>、<hi rend="bold">71</hi>號窟）、《佛說阿彌陀經》（<hi rend="bold">46</hi>號窟）和《佛頂經》（<hi rend="bold">46</hi>號窟）。但必須指出的是，兩地所刻有時為不同譯本。</note>
+                        以及三連式洞窟的相似性。然而，兩地仍然存在着顯著差異：臥佛院不似龍門享有皇家資助，因此並不著意於彰顯皇權。
+                                蓮花洞《佛頂經》題記言為女皇武則天“聖化無窮”與敬造者史延福一家祈福而造此經。<note>《龍門石窟碑刻題記匯錄》<ref type="biblio" target="Longmen_beike_tiji1998">第276頁</ref>。</note> 而<hi rend="bold">46</hi>號窟內的經文則無此類題記。這或許表明f壁的《佛頂經》是由該處寺院內的僧人選擇並安排刊刻的，旨在永保經本。</p>
+                    <figure rend="page" n="figure" xml:id="Dharani_Tablegrey.svg">
+                        <head xml:lang="zh">
+                            <hi rend="bold">46</hi>號窟<foreign xml:lang="en">h</foreign>壁《佛頂尊勝陀羅尼咒》和《阿彌陀佛說咒》復原示意</head>
+                        <head xml:lang="en">Reconstruction of the <hi rend="italic">Spell of the Glorious
+                                    <foreign xml:id="sa">Dhāraṇī</foreign>
+                            </hi> and the <hi rend="italic">Spell Spoken by Buddha <foreign xml:lang="sa">Amitābha</foreign>
+                            </hi> on wall h of cave <hi rend="bold">46</hi>
+                        </head>
+                        <graphic url="Dharani_Tablegrey.svg"/>
+                    </figure>
+                </div>
+                <div>
+                    <table rend="boxspanall">
+                        <row>
+                            <cell>
+                                <table rend="innerboxSecondFixed">
+                                    <head>
+                                        <hi rend="bold">46</hi>號窟兩部《佛頂咒》比較</head>
+                                    <row>
+                                        <cell n="1">文本</cell>
+                                        <cell n="1">為經文一部分</cell>
+                                        <cell n="1">為獨立咒語</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="1">位置</cell>
+                                        <cell n="1">窟內<foreign xml:lang="en">f</foreign>壁第57－60行 </cell>
+                                        <cell n="1">窟口<foreign xml:lang="en">h</foreign>壁第1－12行 </cell>
+                                    </row>
+                                    <row>
+                                        <cell n="2">譯者</cell>
+                                        <cell n="2">佛陀波利</cell>
+                                        <cell>佛陀波利</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="3">布局</cell>
+                                        <cell n="3">刻文分四縱行，無橫排</cell>
+                                        <cell>界格明晰：12（縱行）x 37（橫排）</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="4">正文字徑</cell>
+                                        <cell n="4">約1.5 x 1.4 釐米</cell>
+                                        <cell n="4">約3.0 x 2.8 釐米</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="5">字數</cell>
+                                        <cell n="5">正文：305；音註：161</cell>
+                                        <cell n="5">正文：約304；音註：約323 </cell>
+                                    </row>
+                                    <row>
+                                        <cell n="6">保存狀況</cell>
+                                        <cell n="6">基本完整；僅正文三字與音註四小字殘損</cell>
+                                        <cell n="6">殘損不全；除一字外，經題與譯人名基本完整。正文69字與音註29小字被予以刊刻並且保存下來。總計444個方格，近四分之三（310格）未刻字或刻字殘損</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="7">句數</cell>
+                                        <cell n="7">35</cell>
+                                        <cell n="7">52</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="8">供養人</cell>
+                                        <cell n="8">不明</cell>
+                                        <cell n="8">釋如一</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="8">年代</cell>
+                                        <cell n="8">733年之前</cell>
+                                        <cell n="8">733年</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="8">《大正藏》</cell>
+                                        <cell n="8">未收錄</cell>
+                                        <cell n="8">未收錄</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="8">最相近之敦煌寫本</cell>
+                                        <cell n="8">S 583和S 2728</cell>
+                                        <cell n="8">北 7368、北353、S 1204</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="9">藤枝晃<ref type="biblio" target="Fujieda1957"/>分類 </cell>
+                                        <cell n="9">B本</cell>
+                                        <cell n="9">F本</cell>
+                                    </row>
+                                </table>
+                                <table rend="innerboxSecondFixed">
+                                    <head>音譯差異示例<hi rend="smaller">*</hi>
+                                    </head>
+                                    <row>
+                                        <cell n="1">
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">viśiṣṭhāya</foreign>
+                                            </hi>的 <hi rend="italic">
+                                                <foreign xml:lang="sa">śi</foreign>
+                                            </hi>
+                                        </cell>
+                                        <cell n="1">失（<hi rend="italic">
+                                                <foreign xml:lang="sa">shī</foreign>
+                                            </hi>）</cell>
+                                        <cell n="1">室（<hi rend="italic">
+                                                <foreign xml:lang="sa">shì</foreign>
+                                            </hi>）</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="2">
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">samanta</foreign>
+                                            </hi>
+                                        </cell>
+                                        <cell n="2">三漫多（<hi rend="italic">
+                                                <foreign xml:lang="sa">sān</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">màn</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">duō</foreign>
+                                            </hi>）。 “漫”聲註：平聲。</cell>
+                                        <cell n="2">塞漫多（<hi rend="italic">
+                                                <foreign xml:lang="sa">sè</foreign>
+                                            </hi> 或 <hi rend="italic">
+                                                <foreign xml:lang="sa">sài</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">màn</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">duō</foreign>
+                                            </hi>）。 “多”發音方式註解：長引，呼。</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="3">
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">śuddhe</foreign>
+                                            </hi>
+                                        </cell>
+                                        <cell n="3">秫提（<hi rend="italic">
+                                                <foreign xml:lang="sa">shú</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">tí</foreign>
+                                            </hi>）</cell>
+                                        <cell n="3">戍提（<hi rend="italic">
+                                                <foreign xml:lang="sa">shù</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">tí</foreign>
+                                            </hi>）</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="4">
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">gahana</foreign>
+                                                <anchor xml:id="usnisa_comparisontable_zh"/>
+                                            </hi>
+                                        </cell>
+                                        <cell n="4">伽訶（上）那（<hi rend="italic">
+                                                <foreign xml:lang="sa">gā</foreign>
+                                            </hi>或<hi rend="italic">
+                                                <foreign xml:lang="sa">jiā</foreign>
+                                            </hi>或<hi rend="italic">
+                                                <foreign xml:lang="sa">qié</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">hē</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">nà</foreign>
+                                            </hi>）。“訶”聲註：上。</cell>
+                                        <cell n="4">揭呵那（<hi rend="italic">
+                                                <foreign xml:lang="sa">jiē</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">hē</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">nà</foreign>
+                                            </hi>）</cell>
+                                    </row>
+                                </table>
+                                <table rend="boxspanall">
+                                    <row>
+                                        <cell>
+                                            <hi rend="smaller">* 此處標出現代漢語拼音僅用於說明梵文音譯的問題， 並不反映當時活動於臥佛院僧衆的實際語音。
+                                                    林家妃<ref type="biblio" target="LinJiafei2014"/>
+                                                以僧人慈賢所譯的陀羅尼為例，運用陀羅尼音註進行古漢語發音的研究 。
+                                                慈賢為上文所提《佛頂咒》的譯者之一。有關此方面更多的研究，見同文，第23至27頁。 </hi>
+                                        </cell>
+                                    </row>
+                                </table>
+                            </cell>
+                        </row>
+                    </table>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The <hi rend="italic">Sutra of the Glorious Buddha Crown <foreign xml:lang="sa">Dhāraṇī</foreign>
+                    </hi>
+                </head>
+                <head type="author">Manuel Sassmann and Tsai Suey-Ling</head>
+                <p>In cave <hi rend="bold">46</hi> of the Grove of the Reclining Buddha (Wofoyuan <foreign xml:lang="zh">臥佛院</foreign>; hereafter: the Grove), a <hi rend="italic">
+                        <foreign xml:lang="sa">dhāraṇī</foreign>
+                    </hi> text is engraved twice; this is one of only two instances at the Grove, where such a
+                    textual repetition is seen in a single cave.<note>The second case occurs in cave <hi rend="bold">59</hi> where the <hi rend="italic">Sutra Spoken by the Buddha on
+                            Repaying the Profound Kindness of Parents</hi> (<hi rend="italic">Fo shuo bao fumu
+                            enzhong jing </hi>
+                        <foreign xml:lang="zh">佛說報父母恩重經</foreign>) is carved twice.</note> One version is the
+                        <hi rend="italic">Spell of the Glorious Buddha Crown <foreign xml:lang="sa">Dhāraṇī</foreign>
+                    </hi> (<hi rend="italic">
+                        <foreign xml:lang="sa">Uṣṇīṣavijayā-dhāraṇī</foreign>
+                    </hi>;<note>Most scholars accept this Sanskrit title. <anchor xml:id="sanskrittitle"/>
+                        <ref type="biblio" target="Unebe2015">98, 102, 116, 122, 144, and 146</ref>
+                        transcribes the full title of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> preserved in the Miho manuscript (see below, Popularity of the Sutra) as “<hi rend="italic">
+                            <foreign xml:lang="sa">Sarvagatipariśodhana-Uṣṇīṣavijayā nāma Dhāraṇī</foreign>
+                        </hi>” and gives its Japanese translation in Chinese characters as <foreign xml:lang="zh">一切趣清净佛顶尊胜陀罗尼 </foreign> (ibid., 98, 117, 123, and 145). This full
+                        title corresponds to the Chinese translation in T#967, 19: 351a2: <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign> of the Glorious Buddha Crown Cleansing
+                            all Evil Paths </hi> (<hi rend="italic">Jingchu yiqie edao foding zunsheng
+                            tuoluoni</hi>
+                        <foreign xml:lang="zh">淨除一切惡道佛頂尊勝陀羅尼</foreign>). In <ref type="biblio" target="Hobogirin1930">148a</ref>, the Sanskrit terms for the Buddha crown are
+                            “<hi rend="italic">
+                            <foreign xml:lang="sa">Buddhoṣṇīṣa</foreign>
+                        </hi>” and “<hi rend="italic">
+                            <foreign xml:lang="sa">Uṣṇīṣarāja</foreign>
+                        </hi>” (<hi rend="italic">foding, <foreign xml:lang="ja">bucchō</foreign>
+                        </hi>
+                        <foreign xml:lang="zh">佛頂</foreign>) and are explained as “la protubérance-crânienne
+                        du Buddha” and “un des caractères du Grand Mâle”. Thus, the Sanskrit title of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> can also be reconstructed as <hi rend="italic">
+                            <foreign xml:lang="sa">Buddhoṣṇīṣavijayā-dhāraṇī</foreign>
+                        </hi>. See for instance <ref type="biblio" target="Kuoliying2014">
+                            <hi rend="italic">passim</hi>
+                        </ref>. We are grateful to Kuo Liying <foreign xml:lang="zh">郭麗英</foreign>, Ecole
+                        française d'Extrême-Orient, for her detailed and insightful comments on the present
+                        article.</note>
+                    <hi rend="italic">Foding zunsheng tuoluoni zhou </hi>
+                    <foreign xml:lang="zh">佛頂尊勝陀羅尼咒</foreign>; hereafter: <hi rend="italic">Spell of the
+                        Buddha Crown</hi>),<note>The term <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> has been rendered in the title of the Chinese version both by a transliteration,
+                            <hi rend="italic">tuoluoni </hi>
+                        <foreign xml:lang="zh">陀羅尼</foreign>, and by a translation, <hi rend="italic">zhou </hi>
+                        <foreign xml:lang="zh">咒</foreign>, spell. As <ref type="biblio" target="Kuoliying2014">373, note 2</ref> points out, the addition of the character
+                            <hi rend="italic">zhou</hi> is intended to point to the character of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>. In Chinese sources, the title of the spell is either abbreviated as <hi rend="italic">Spell of the Buddha Crown</hi> (<hi rend="italic">Foding zhou</hi>
+                        <foreign xml:lang="zh">佛頂咒</foreign>), or <hi rend="italic">Glorious Spell</hi> (<hi rend="italic">Zunsheng zhou</hi>
+                        <foreign xml:lang="zh">尊勝咒</foreign>). In the <hi rend="italic">General Chronicle of
+                            the Buddha and the Patriarchs</hi> (<hi rend="italic">Fozu tongji </hi>
+                        <foreign xml:lang="zh">佛祖統紀</foreign>; completed in 1269), Zhipan <foreign xml:lang="zh">志磐</foreign> abbreviates the title as <title>
+                            <hi rend="italic">Sutra of the Glorious Spell</hi>
+                        </title> (<hi rend="italic">Zunsheng zhou jing</hi>
+                        <foreign xml:lang="zh">尊勝咒經</foreign>), T#2035, 49: 417c26. Elsewhere, he mentions a
+                            <hi rend="italic">Spell of the Buddha Crown</hi> that was recited on behalf of
+                        Emperor Dai (Daizong <foreign xml:lang="zh">代宗</foreign>; r. 762–779) by twenty-seven
+                        selected monks for an extended time, T#2035, 49: 378a13–14 and 456a16. This refers
+                        most likely to the present <hi rend="italic">Spell of the Buddha Crown</hi>, since, as
+                        will be shown below, the Emperor issued an edict in 776 ordering the clergy to recite
+                        the spell at least twenty-one times a day (see below, p. <ptr type="infra" target="imperialorder"/>).</note> engraved on wall h (ground plan, fig. <ptr target="cave46_map.svg"/>) within the entrance to the cave. Inside the cave, on wall
+                    f, the same <hi rend="italic">
+                        <foreign xml:lang="sa">dhāraṇī</foreign>
+                    </hi> text is found again, this time, however, in a totally different transliteration and
+                    structure, framed by the story, of how and why it was preached by the Buddha. This longer
+                    text is the complete <hi rend="italic">Sutra of the Glorious Buddha Crown <foreign xml:lang="sa">Dhāraṇī</foreign>
+                    </hi> (<hi rend="italic">
+                        <foreign xml:lang="sa">Uṣṇīṣavijayā-dhāraṇī-sūtra</foreign>
+                    </hi>, <hi rend="italic">Foding zunsheng tuoluoni jing </hi>
+                    <foreign xml:lang="zh">佛頂尊勝陀羅尼經</foreign>; hereafter: <hi rend="italic">Sutra of the
+                        Buddha Crown</hi>).<note>T#967, 19: 349a2–352c22. <ref type="biblio" target="Copp2005">41–44</ref>, discusses how to render the title into English. In the Sanskrit word
+                            <hi rend="italic">
+                            <foreign xml:lang="sa">uṣṇīṣavijayā</foreign>
+                        </hi> (victory from the crown of the head), <hi rend="italic">
+                            <foreign xml:lang="sa">vijayā</foreign>
+                        </hi> (victory) specifies <hi rend="italic">
+                            <foreign xml:lang="sa">uṣṇīṣa</foreign>
+                        </hi> (Buddha’s crown, lit. topknot; one of the thirty-two main physical attributes of
+                        the Buddha). However, the Chinese translated the entire phrase <hi rend="italic">
+                            <foreign xml:lang="sa">Uṣṇīṣavijayā-dhāraṇī</foreign>
+                        </hi> as <hi rend="italic">foding zunsheng tuoluoni </hi>
+                        <foreign xml:lang="zh">佛頂尊勝陀羅尼</foreign>. Here, Copp attributes <hi rend="italic">zunsheng</hi> (superlative) to <hi rend="italic">tuoluoni</hi> (incantation, <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>). Copp’s translation thus reads <hi rend="italic">Sutra of the Superlative
+                                <foreign xml:lang="sa">Dhāraṇī</foreign> of the Buddha’s Crown</hi>. <ref type="biblio" target="Linweicheng2014">118–119 and 139–142</ref> adopts this
+                        translation literally from <ref type="biblio" target="Copp2005"/>. But <ref type="biblio" target="Copp2014"/>, <hi rend="italic">passim</hi>, returns to a
+                        translation close to the Sanskrit, when he writes about the <hi rend="italic">Foding
+                            zunsheng tuoluoni</hi>: <hi rend="italic">Incantation of the Glorious Buddha’s
+                            Crown</hi>. As the translation <hi rend="italic">Sutra of the Honorable and
+                            Excelling <foreign xml:lang="sa">Dhāraṇī</foreign> of Buddha’s Head</hi> in <ref type="biblio" target="Nanjio1883">88</ref> shows, also the reading of <hi rend="italic">zunsheng</hi> as one word, meaning “glorious” or “superlative,” is
+                        not undisputed. We take <hi rend="italic">zunsheng </hi>
+                        <foreign xml:lang="zh">尊勝</foreign> as one word and as specifying <hi rend="italic">foding </hi>
+                        <foreign xml:lang="zh">佛頂</foreign>, and thus translate: <hi rend="italic">Sutra of
+                            the Glorious Buddha Crown <foreign xml:lang="sa">Dhāraṇī</foreign>
+                        </hi> and <hi rend="italic">Spell of the Glorious Buddha Crown <foreign xml:lang="sa">Dhāraṇī</foreign>
+                        </hi>.</note> In later versions of the sutra, as in the <hi rend="italic">
+                        <foreign xml:lang="ja">Taishō</foreign>
+                    </hi>, the text of the <hi rend="italic">
+                        <foreign xml:lang="sa">dhāraṇī</foreign>
+                    </hi> differs.<note>The two versions carved at the Grove not only differ from the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> within the enframing narrative of the <hi rend="italic">Sutra of the Buddha
+                            Crown</hi> in the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> canon, which follows exactly the Second Goryeo Canon<foreign xml:lang="zh">《高麗藏》再雕本</foreign>, but also from the so-called Song recension <foreign xml:lang="zh">宋本</foreign> and the Ming recension <foreign xml:lang="zh">明本</foreign> of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>, which are appended to the sutra in the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> canon. T#967, 19: 350b25–350c28 and 352a28–352c22.</note>
+                </p>
+                <p>Another unique feature at the Grove is that, unlike other sutras, both versions of the text
+                    name the translator, <foreign xml:lang="sa">Buddha­pālita</foreign> (Fotuopoli <foreign xml:lang="zh">佛陀波利</foreign>; fl. 676–683), after the title.<note>Only once does the
+                        name of a compiler appear at the Grove, Jingtai <foreign xml:lang="zh">靜泰</foreign>,
+                        with his <hi rend="italic">Catalog of All Canonical Scriptures</hi>, on wall d in cave
+                            <hi rend="bold">46</hi>.</note> The attributions to <foreign xml:lang="sa">Buddha­pālita</foreign> were probably intended to give both <hi rend="italic">
+                        <foreign xml:lang="sa">dhāraṇīs</foreign>
+                    </hi> an authoritative aura. In addition, also in a form not seen elsewhere in the Grove,
+                    the texts endorse the orthodoxy of the <foreign xml:lang="sa">Buddha­pālita</foreign>
+                    translation, by referring, with a standard formula, to an imperial order: “Translated on
+                    behalf of the emperor by the Renunciant <foreign xml:lang="sa">Buddha­pālita</foreign>
+                    from the Kingdom of Jibin <foreign xml:lang="zh">罽賓國沙門佛陀波利奉詔譯</foreign>.”</p>
+                <p>Following the <hi rend="italic">Spell of the Buddha Crown</hi> on wall h, the patron, the
+                    Monk Ruyi <foreign xml:lang="zh">釋如一</foreign>, engraved his name and the date of 733. The
+                    position of the engraving at the entrance of the cave suggests that the texts inside were
+                    already in place by then. Monk Ruyi made it clear that his version of the <hi rend="italic">
+                        <foreign xml:lang="sa">dhāraṇī</foreign>
+                    </hi> was more authentic than the version on wall f. A comparison of the two versions will
+                    provide insight into the nature of <hi rend="italic">
+                        <foreign xml:lang="sa">dhāraṇīs</foreign>
+                    </hi> and the intricacies of transliterations.</p>
+                <div>
+                    <head>Content and Use of the Sutra</head>
+                    <p>All <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇīs</foreign>
+                        </hi> have an apotropaic function and <hi rend="nh">myriad</hi> beneficial effects in
+                        this and later lives. This is the fundamental reason why they were carved at the
+                        Grove. This purpose is emphasized in the extended title of the spell given by the
+                        Buddha <hi rend="nh">himself</hi>: <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign> of the Glorious Buddha Crown Cleansing
+                            all Evil Paths.</hi>
+                        <note>T#967, 19: 351a2. For the possible Sanskrit title, see above <ptr type="infrafootnote" target="sanskrittitle"/>.</note> The narrative that
+                        frames the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> in the sutra describes how it was received from the Buddha, enumerates its <hi rend="nh">karmic</hi> effects, and instructs its proper use in <hi rend="nh">rituals</hi>.</p>
+                    <p>As convention has it, the narrative begins with the Buddha <foreign xml:lang="sa">Śākyamuni</foreign> (Bhagavan) dwelling in the Jeta Grove (Jetavana <foreign xml:lang="zh">祗陀林</foreign>). At that time, the Devaputra <foreign xml:lang="sa">Supratiṣṭhita</foreign> (Shanzhu Tianzi <foreign xml:lang="zh">善住天子</foreign>)
+                        was attending an assembly of the devas of the Heaven of the Thirty-three Celestials
+                            (<foreign xml:lang="sa">Trāyas­triṃśa</foreign>, Sanshisan Tian <foreign xml:lang="zh">三十三天</foreign>) in the Hall of Fine Dharma (Shanfa Tang<foreign xml:lang="zh"> 善法堂</foreign>). At night, having enjoyed a day of singing and
+                        dancing, a voice was heard, telling <foreign xml:lang="sa">Supratiṣṭhita</foreign> of
+                        his imminent death within seven days and about the hardships that would follow his
+                        rebirth. Shaken, <foreign xml:lang="sa">Supratiṣṭhita</foreign> went to the sovereign
+                        of this heaven, <foreign xml:lang="sa">Śakra</foreign> (Dishi Tian <foreign xml:lang="zh">帝釋天</foreign>), to inquire how he might escape his fate.</p>
+                    <p>In meditation, <foreign xml:lang="sa">Śakra</foreign> visualized <foreign xml:lang="sa">Supratiṣṭhita</foreign>’s future suffering. With his mind in the state of
+                        samadhi, he approached the Buddha in worship. As he told the Buddha of <foreign xml:lang="sa">Supratiṣṭhita</foreign>’s fate, the Buddha introduced the <hi rend="italic"> Spell of the Buddha Crown</hi> and its extraordinary power to
+                        extinguish all kinds of sufferings. The Buddha then elaborated on the ways in which
+                        the formula increases karmic benefits. Upon hearing this, <foreign xml:lang="sa">Śakra</foreign> appealed to the Buddha to expound on this <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>. Then, acting as requested, the Buddha preached.</p>
+                    <p>A <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> is always thought to preserve the Sanskrit sounds properly by choosing
+                        appropriate Chinese characters, which render the Sanskrit original phonetically. In
+                        such a Chinese transliteration, the meaning is completely lost, but the words of the
+                        Buddha are thought to be efficacious by their sounds alone (see below, Efficacy of the
+                        Pronunciation). Yet, as we see at the Grove, this crucial part of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> proper troubled the Chinese translators greatly; there are considerable
+                        differences in the transliteration and structure of the numerous transcriptions.</p>
+                    <p>After the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>, the framing of the sutra continues with descriptions of beneficial acts and,
+                        again, the Buddha addresses <foreign xml:lang="sa">Śakra</foreign> directly. He says
+                        that even he himself uses this <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> as an expedient means (<hi rend="italic">fangbian </hi>
+                        <foreign xml:lang="zh">方便</foreign>) to rescue all beings from hell, to cleanse all
+                        evil paths and to lengthen the lives of those who uphold it.<note>T#967, 19:
+                            352a8–a10.</note> He then asks <foreign xml:lang="sa">Śakra</foreign> to transmit
+                        the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> to <foreign xml:lang="sa">Supratiṣṭhita</foreign>, who then follows the Buddha’s
+                        instructions and returns to the path of enlightenment. Finally, when <foreign xml:lang="sa">Śakra</foreign> leads <foreign xml:lang="sa">Supratiṣṭhita</foreign>
+                        and the other devas before the <hi rend="nh">Buddha</hi> to worship him, the Buddha
+                        prophesizes <foreign xml:lang="sa">Supratiṣṭhita</foreign>’s future enlightenment.
+                        When the Buddha pronounces the title of the sutra again, the whole assembly, filled
+                        with joy, faithfully acts as instructed.</p>
+                    <p>The framing story constantly reminds the reader that the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> is a text intended for use. When heard (<hi rend="italic">wen </hi>
+                        <foreign xml:lang="zh">聞</foreign>), recalled (<hi rend="italic">yinian </hi>
+                        <foreign xml:lang="zh">憶念</foreign>) or recited (<hi rend="italic">dusong </hi>
+                        <foreign xml:lang="zh">讀誦</foreign>) by a believer, even for an instant, the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> opens for him the Bodhisattva path, as the Buddha has mentioned in his
+                            sermon.<note>T#967, 19: 350b8–20.</note> Thereafter, he enumerates those
+                        activities, which are conventionally listed at the end of a sutra: Wherever and
+                        whenever the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> is written down (<hi rend="italic">shuxie </hi>
+                        <foreign xml:lang="zh">書寫</foreign>), distributed (<hi rend="italic">tongliu </hi>
+                        <foreign xml:lang="zh">流通</foreign>), upheld [in the mind] (<hi rend="italic">shouchi </hi>
+                        <foreign xml:lang="zh">受持</foreign>), recited (<hi rend="italic">dusong </hi>
+                        <foreign xml:lang="zh">讀誦</foreign>), heard (<hi rend="italic">tingwen </hi>
+                        <foreign xml:lang="zh">聽聞</foreign>), or worshipped (<hi rend="italic">gongyang </hi>
+                        <foreign xml:lang="zh">供養</foreign>), it will have a multitude of beneficial
+                            effects.<note>T#967, 19: 351b6–8.</note> But with respect to the <hi rend="italic">Spell of the Buddha Crown</hi>, the Buddha further instructs on its special
+                        merits:</p>
+                    <p>“If someone can write down this <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> and place it on a high banner, or on a high mountain, or on a building, or even
+                        inside a stupa, […] then, when the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> is seen, when it is approached, when its shadow is cast on bodies, or wind blows
+                        on the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> on high banners etc., and dust falls down on peoples’ bodies; [… then those
+                        involved] will all be entirely spared from the sufferings of the evil paths. […] all
+                        those beings will be given the prediction by all <hi rend="nh">Buddhas</hi> that they
+                        will all achieve non-regression toward Unsurpassed Correct Perfect
+                            Awakening.”<note>T#967, 19: 351b9–b18: “<foreign xml:lang="zh">若人能書寫此陀羅尼安高幢上，或安高山或安樓上， 乃至安置窣堵波中， ［…］ 於幢等上或見、或與相近，其影映身，或風吹陀羅尼上幢等上塵落在身上， ［…］
+                                惡道之苦皆悉不受，［…］ 此等眾生為一切諸佛之所授記，皆得不退轉於阿耨多羅三藐三菩提。</foreign>” </note>
+                    </p>
+                    <p>The second carving of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> at the Grove is at a more prominent location, on one of the walls at the
+                        entrance, likely to be seen when passing into the cave. Furthermore, an image of a <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> pillar in relief (frontispiece) was carved in 961 on wall f of the adjacent cave
+                            <hi rend="bold">51</hi>. This relief represents a three-dimensional, octagonal
+                        stone pillar (<hi rend="italic">shi chuang </hi>
+                        <foreign xml:lang="zh">石幢</foreign>), often also called sutra pillar (<hi rend="italic">jing chuang </hi>
+                        <foreign xml:lang="zh">經幢</foreign>) or shadow pillar (<hi rend="italic">ying chuang </hi>
+                        <foreign xml:lang="zh">影幢</foreign>), signifying a banner like that mentioned in the
+                        passage above. Although no <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> text is engraved, in its colophon the donor says that he “respectfully had one
+                        glorious [Buddha Crown<!--hi rend="italic">
+                            <foreign xml:lang="sa"> Dhāraṇī</foreign>
+                        </hi-->] pillar made <foreign xml:lang="zh">敬造尊勝幢壹座</foreign>.” From the Tang dynasty onward, such pillars were extremely popular
+                        for engraving <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> formulas. About three hundred dated pillars can be traced today.<note>
+                            <ref type="biblio" target="Kuoliying2014">351 and 373, note 3</ref>. For a list of
+                            214 pillars, mostly with dates and sizes, see <ref type="biblio" target="Sasaki_Daiju2008">44–51</ref>.</note>
+                    </p>
+                </div>
+                <div>
+                    <head>Popularity of the Sutra</head>
+                    <p>The moving story of how the <hi rend="italic">Sutra of the Buddha Crown</hi> came into
+                        being was certainly—in addition to its brevity—one of the major reasons for its
+                        popularity. Its wide distribution in South and East Asia is reflected in the many
+                        languages into which it was translated, ranging from Khotanese to Japanese, and from
+                        Cambodian to Mongolian.<note>For an overview, see <ref type="biblio" target="Kuoliying2007">4</ref>. For today’s distribution of the sutra see the
+                            opening pages in <ref type="biblio" target="Chua_Zheng2012"/>.</note> The two
+                        oldest Sanskrit manuscripts extant today are preserved in Japan. One, on palm-leaves
+                        and with only the spell, is in the <foreign xml:lang="ja">Hōryūji </foreign>
+                        <foreign xml:lang="zh">法隆寺</foreign>. Based on historical records, it is believed to
+                        have been kept there since the beginning of the seventh century.<note> Critical
+                            edition with Japanese and Chinese transliterations, as well as English and Chinese
+                            translations in parallel in <ref type="biblio" target="Mueller_Nanjio1884">9–11,
+                                22–26, 35–46</ref>. The palm-leaves are said to have been brought from China
+                            to Japan, probably by the official diplomatic mission that attended the Sui court
+                            in 607 and 608, led by the envoy, Ono no Imoko <foreign xml:lang="zh">小野妹子</foreign>; see <ref type="biblio" target="Nakamura_Ishimura_Mitomo1977">38–39</ref>; <ref type="biblio" target="Chaudhuri2011">95</ref>. However, the
+                            early date of this version has been questioned by <ref type="biblio" target="Higata1939">45–59</ref>.</note> The other, on birch-bark, probably
+                        from Gilgit and now in the Miho Museum <foreign xml:lang="zh">美秀美術館</foreign>, has the
+                        entire sutra and most likely also dates from the seventh century.<note>See <ref type="biblio" target="Kuoliying2014">374, note 14</ref>, and <ref type="biblio" target="Unebe2015">2</ref>, note 4, and his bibliography,
+                            7–8.</note>
+                    </p>
+                    <p>Various official translations into Chinese of the <hi rend="italic">Spell of the Buddha
+                            Crown</hi> were made. The prominent Buddhist lexicographer, Huilin <foreign xml:lang="zh">慧琳</foreign> (737–820), lists eight works in his extensive <hi rend="italic">Sounds and Meanings in the Canon</hi> (<hi rend="italic">Yiqiejing
+                            yinyi </hi>
+                        <foreign xml:lang="zh">一切經音義</foreign>).<note>T#2128, 54: 544a9–24.</note> The
+                        earliest is said to have been translated in 564 by <foreign xml:lang="sa">Jñāna­yaśas</foreign> (Shenayeshe <foreign xml:lang="zh">闍那耶舍</foreign>; sixth
+                        century) in Chang’an, during the Northern Zhou.<note>T#2128, 54: 544a11–12. Huilin
+                            refers to the <hi rend="italic">Record of the Three Jewels throughout Successive
+                                Dynasties</hi> (<hi rend="italic">Lidai sanbao ji </hi>
+                            <foreign xml:lang="zh">歷代三寶紀</foreign> by Fei Zhangfang <foreign xml:lang="zh">費長房</foreign>, completed 597), T#2034, 49: 47a8 and 100b17.</note> Though
+                        lost now, it is described as “the Spell of the Buddha Crown with the instructions on
+                        the effectiveness of the recitation <foreign xml:lang="zh">尊勝佛頂陀羅尼并念誦功能法</foreign>”.
+                        Thus it seems to have been a ritual manual. The other seven works mentioned by Huilin
+                        have survived and are included in the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> canon. Their translators were: Du Xingyi <foreign xml:lang="zh">杜行顗</foreign>
+                        (676–679; T#968), <foreign xml:lang="sa">Buddha­pālita</foreign> (T#967), <foreign xml:lang="sa">Divā­kara</foreign> (Dipoheluo <foreign xml:lang="zh">地婆訶羅</foreign>, also known as Rizhao <foreign xml:lang="zh">日照</foreign>; 613–687;
+                        two translations, T#969 and T#970), Yijing <foreign xml:lang="zh">義淨</foreign>
+                        (635–713; T#971), <foreign xml:lang="sa">Śubha­kara­siṃha</foreign> (Shanwuwei
+                            <foreign xml:lang="zh">善無畏</foreign>; 637–735;<note>
+                            <ref type="biblio" target="ChenJinhua2002b">105</ref>, cites a Japanese source and
+                            calls <foreign xml:lang="sa">Śubha­kara­siṃha</foreign> Xiwuwei <foreign xml:lang="zh">喜無畏</foreign>, instead of Shanwuwei.</note> T#973), and
+                        Amogha­vajra (Bukong <foreign xml:lang="zh">不空</foreign>; 705–774; T#972).<note>For
+                            the collaborators of the translators see <ref type="biblio" target="ChenJinhua2002b">104–105</ref>. The author discusses the role of
+                            Empress Wu Zetian <!-- <foreign xml:lang="zh">武則天</foreign>
+                            (624–705; r. 690–705) --> with respect to the
+                            translations made under her and her husband’s patronage.</note> The last two works
+                        are ritual manuals centered on the spell.<note>For related issues see <ref type="biblio" target="Kuoliying2014">358 and 376, note 38</ref>.</note>
+                    </p>
+                    <p>More translations of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> followed. Fatian <foreign xml:lang="zh">法天</foreign> (Dharmadeva?; fl. 973–1001)
+                        presented in 994 the translation of a sutra with a similar title (<hi rend="italic">Sutra Spoken by the Buddha on the Total Retention of all Thus Come Ones’ Utmost
+                            Superior Buddha Crowns</hi>; <hi rend="italic">Fo shuo yiqie rulai wusenisha
+                            zui­sheng zongchi jing</hi>
+                        <foreign xml:lang="zh">佛說一切如來烏瑟膩沙最勝總持經</foreign>; T#978, 19: 407b13－409c29),<note>
+                            <hi rend="italic">zongchi</hi>
+                            <foreign xml:lang="zh">總持</foreign>, completely retaining the Buddhist teachings,
+                            is a Chinese translation of the term <foreign xml:lang="sa">dhāraṇī</foreign>.</note> but with a different <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>, narrative and rites. Here, the protagonists are the Thus Come One of
+                        Immeasurable Life (<foreign xml:lang="sa">Amitāyus</foreign>; Wuliangshou rulai
+                            <foreign xml:lang="zh">無量壽如來</foreign>) and the Bodhisattva Perceiver of
+                        Sovereignty (<foreign xml:lang="sa">Avalokite­śvara</foreign>; Guanzizai pusa <foreign xml:lang="zh">觀自在菩薩</foreign>). Another work translated by Fatian, bearing the
+                        title <hi rend="italic">Sutra of Utmost Superior Buddha Crown <foreign xml:lang="sa">Dhāraṇī</foreign>
+                        </hi> (<hi rend="italic">Zuisheng foding tuoluoni jing</hi>
+                        <foreign xml:lang="zh">最勝佛頂陀羅尼經</foreign>; T#974A，19: 383c03－384b14), is a <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>, which is in turn different from the one included in the former sutra. In 1363,
+                            <foreign xml:lang="sa">Dhyānabhadra</foreign> (Zhikong <foreign xml:lang="zh">指空</foreign>; ?–1363) provided another version of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>, using a transliterated title of <hi rend="italic">
+                            <foreign xml:lang="sa">Uṣṇīṣavijayā-dhāraṇī</foreign>
+                        </hi> (<hi rend="italic">Yusenisha pizuoye tuoluoni </hi>
+                        <foreign xml:lang="zh">于瑟抳沙毘左野陀囉尼</foreign>; T#979, 19: 410a2–b17).<note>
+                            <ref type="biblio" target="Sasaki_Daiju2007"/> includes all these in his typology.
+                            He compares such texts in the <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi> and in the Tibetan canon, and classifies them into two types. He divides
+                            each type into two subtypes, and, in addition, also splits the first type into
+                            three subgroups. For a list of texts used for his typology, ibid. 130–131. For a
+                            table of the typology, ibid. 150.</note> Two other transliterations of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> survive only in stone carving. One was made by <foreign xml:lang="sa">Dharmapāla</foreign> (Fahu <foreign xml:lang="zh">法護</foreign>; 963–1058) around 1004.<note>
+                            <ref type="biblio" target="Zhangmingwu2013">78</ref>
+                        </note> The other was made by Ci­xian <foreign xml:lang="zh">慈賢</foreign> (eleventh
+                        century) in the Liao dynasty.<note>
+                            <ref type="biblio" target="FS_SJ2000">27: 499</ref>. </note>
+                    </p>
+                    <p>As seen at the Grove and in surviving manuscripts, the most popular translation was
+                        produced by <foreign xml:lang="sa">Buddha­pālita</foreign> some time after 683. The
+                        Monk Zhijing <foreign xml:lang="zh">志靜</foreign> (d. after 689),<note>T#967, 19:
+                            349c7.</note> abbot of Dingjue Monastery <foreign xml:lang="zh">定覺寺</foreign> in
+                        Hebei Province, added a preface in 689.<note>For the dates mentioned by Zhijing, see
+                                <ref type="biblio" target="ChenJinhua2002b">106–109</ref>.</note> As Chen
+                        Jinhua <foreign xml:lang="zh">陳金華</foreign> points out, it is unlikely that <foreign xml:lang="sa">Buddha­pālita</foreign> was actually the translator or transmitter
+                        of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>, but rather was “only used as a convenient figure to promote the efficacies of
+                        the <hi rend="italic">
+                            <foreign xml:lang="sa">uṣṇīṣavijayādhāraṇī</foreign>
+                        </hi>.”<note>
+                            <ref type="biblio" target="ChenJinhua2002b">109</ref>.</note> Numerous versions of
+                        the <foreign xml:lang="sa">Buddha­pālita</foreign> translation survive; more than 200
+                        manuscripts, most of them fragments, are known from Dunhuang alone.<note>Many of them
+                            published in <ref type="biblio" target="Dunhuangbaozang1981_1986"/>. <ref type="biblio" target="DH_yishuzongmu2000">55</ref>, lists 113 manuscripts.
+                            However, including the holdings of further Chinese and Russian collections, the
+                                <ref type="biblio" target="Taisho_Dunhuang_Concordance2015">192–194</ref>,
+                            lists 203. </note>
+                        <anchor xml:id="fujiedatype2"/> In 1957, Fujieda Akira <foreign xml:lang="zh">藤枝晃</foreign> examined the 36 recensions of the <hi rend="italic">Spell of the
+                            Buddha Crown</hi> in the Stein collection at the British Library, all claiming
+                            <foreign xml:lang="sa">Buddha­pālita</foreign> as their translator. He classified
+                        the transliterations of the spell into eight types.<note>
+                            <ref type="biblio" target="Fujieda1957"/>.</note> These can be divided in turn
+                        into two traditions derived from two other translators, as discussed below, p. <ptr type="infra" target="fujiedatype"/>.</p>
+                    <p>The preface by Zhijing, not carved at the Grove, reports miracles that led <foreign xml:lang="sa">Buddha­pālita</foreign> to make his translation.<note>For an English
+                            translation of the preface recording <foreign xml:lang="sa">Buddha­pālita</foreign>’s story see <ref type="biblio" target="Copp2005">45–47</ref>.</note> Fervently seeking an audience with <foreign xml:lang="sa">Mañjuśrī</foreign>, the Bodhisattva of Wisdom, <foreign xml:lang="sa">Buddha­pālita</foreign>, went on pilgrimage from India to Mount Wutai <foreign xml:lang="zh">五台山</foreign>, where the Bodhisattva was said to reside. There,
+                            <foreign xml:lang="sa">Buddha­pālita</foreign> met an old man, who urged him in
+                        “brahmin language (<hi rend="italic">puoluomen yu</hi>
+                        <foreign xml:lang="zh">婆羅門語</foreign>)” to return to India and bring back from there
+                        the <hi rend="italic">Sutra of the Buddha Crown</hi>, the only salvation for the
+                        sinful people of China. <foreign xml:lang="sa">Buddha­pālita</foreign> did as he was
+                        told and, on returning to China, presented the sutra to members of the court, who
+                        wanted to keep it for themselves. <foreign xml:lang="sa">Buddha­pālita</foreign>,
+                        however, refused all the luxurious gifts he was offered. He insisted on taking back
+                        possession of the manuscript and asked for <hi rend="nh">permission</hi> to translate
+                        it. Having completed the translation, he left with the Sanskrit manuscript for Mount
+                        Wutai and was never seen again. Without Zhijing explicitly saying so, the old man was
+                        believed to be a manifestation of <foreign xml:lang="sa">Mañjuśrī</foreign>. This
+                        legend contributed to the rapid dissemination of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> and to the spread of the cult of Mount Wutai and its political use by Empress Wu
+                        Zetian <foreign xml:lang="zh">武則天</foreign> (624–705; r. 690–705).<note>
+                            <ref type="biblio" target="ChenJinhua2002b"/>. <ref type="biblio" target="LinYunjo2008"/>. <ref type="biblio" target="Linweicheng2014">115–120</ref>. The story of <foreign xml:lang="sa">Buddha­pālita</foreign> is
+                            illustrated in caves 55, 103 and 217 in Dunhuang. The iconography has been studied
+                            by <ref type="biblio" target="WangHuimin1991"/> and <ref type="biblio" target="Shimono2004"/>. For a summary of the discussion, see <ref type="biblio" target="Kuoliying2014">366–367</ref>, note 89.</note>
+                    </p>
+                    <p>In 776, Emperor Dai <foreign xml:lang="zh">代宗</foreign> (r. 762–779) issued an edict
+                        that all monks and nuns in the empire were to be proficient (<hi rend="italic">jingshu </hi>
+                        <foreign xml:lang="zh">精熟</foreign>) in reciting the <hi rend="italic">Spell of the
+                            Buddha Crown</hi>, preferably at least twenty-one times a day.<anchor xml:id="imperialorder"/>
+                        <note>For details of the edict in Chinese see <ref type="biblio" target="LiuShufen2008b">33–37</ref>; <ref type="biblio" target="Linweicheng2014">140</ref>, including an English translation.</note>
+                        Thus the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> became ever more popular; it was not only carved on stone pillars, tablets, and
+                        cave walls, requiring considerable funds, time, and skill, but was also widely
+                        disseminated in portable media, such as manuscripts, printed texts and rubbings. Some
+                        stone engravings had the specific purpose of making rubbings, as the colophon of a
+                        pillar dated 813 testifies.<note>
+                            <ref type="biblio" target="Kuoliying2014">361</ref>, gives further details on the
+                            location of the stele and its donor.</note>
+                    </p>
+                </div>
+                <div>
+                    <head>Efficacy of the Correct Pronunciation</head>
+                    <p>As Paul Copp notes, the “potency lies not in the contemplation of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> but rather is said to inhere in the syllables themselves.”<note>
+                            <ref type="biblio" target="Copp2011">179</ref>.</note> Enormous and ever renewed
+                        efforts were, therefore, made by Chinese monks to establish the correct
+                        transliteration of the Sanskrit formulas. This attention is already evident in the
+                        work of <foreign xml:lang="sa">Buddha­pālita</foreign>. In the preface to his
+                        translation, Abbot Zhijing reports the information given to him by the Tripitaka
+                        Master Rizhao on the complicated process of transliteration. The numerous monks
+                        involved received advice from the Chinese Monk Shunzhen <foreign xml:lang="zh">順貞</foreign>, who “is versed in Sanskrit <foreign xml:lang="zh">善解梵語</foreign>.”<note>T#967, 19: 349c3–4.</note> The proficiency of Chinese monks
+                        in Sanskrit was very low, and often they were only able to read the Siddham script aloud.<note>
+                            <ref type="biblio" target="vanGulik1956">22</ref>.</note> “Zhijing consequently
+                        asked the Tripitaka Master [Rizhao] about the spell. On this [occasion, the latter]
+                        orally transmitted the Sanskrit sounds.” It took Zhijing and Rizhao about two weeks to
+                        complete the entire text “without a single Sanskrit sound being wrong or missing.”
+                        Further efforts were made to use the “ancient Sanskrit manuscript for reference to
+                        eliminate and correct all mistakes,” to establish the “latest alternative
+                            translation.”<note>T#967, 19: 349c9–c13: “<foreign xml:lang="zh">志靜遂就三藏法師諮受神呪，法師於是口宣梵音。經二七日句句委授，具足梵音一無差失。
+                                仍更取舊翻梵本勘挍，所有脫錯悉皆改定。其呪初注云：‘最後別翻者是也。</foreign>’”</note>
+                    </p>
+                    <p>Many stories testify that the efficacy of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> depended on its correct pronunciation. The <hi rend="italic">Record of the
+                            Miracles Related to the Extended <foreign xml:lang="sa">Usnisavijaya-dhāraṇī</foreign>
+                        </hi> (<hi rend="italic">Jiaju lingyan foding zunsheng tuoluoni ji </hi>
+                        <foreign xml:lang="zh">加句靈驗佛頂尊勝陀羅尼記</foreign>)<note>T#974C, 19: 386a02–388b03.</note>
+                        by Wu Che <foreign xml:lang="zh">武徹</foreign> (mid-eighth century), Grand Master for
+                        Court Discussion (chaoyi daifu <foreign xml:lang="zh">朝議大夫</foreign>) as well as
+                        Attendant Censor (shiyu shi <foreign xml:lang="zh">侍御史</foreign>) and a kinsman of
+                        Empress Wu Zetian,<note>
+                            <ref type="biblio" target="ChenJinhua2002b">110, note 199</ref> explains Wu Che’s
+                            kinship to the empress. Chen Jinhua, ibid., and <ref type="biblio" target="Kuoliying2014">376, note 40</ref>, point out that previous writings
+                            erroneously took the latest date mentioned in the text, 823, as a <hi rend="italic">terminus ante quem</hi> for Wu Che’s death.</note> reports,
+                        among other stories, that, in the mid-eighth century, a certain lay Buddhist, Wang
+                            <foreign xml:lang="zh">王居士</foreign>, went to the Eastern Capital. There he met
+                        Wang Shaofu <foreign xml:lang="zh">王少府</foreign>. In a dream, the latter, who also
+                        possessed the <foreign xml:lang="sa">Buddha­pālita</foreign> version, encountered an
+                        Indian monk who told him that his version of the text, lamentably, was corrupted and
+                        thus its efficacy poor.<note>T#974C, 19: 386b6–9.</note> The <hi rend="italic">Affairs
+                            of Sympathetic Resonance of the Glorious Buddha Crown <hi rend="italic">
+                                <foreign xml:lang="sa">Dhāraṇī</foreign>
+                            </hi>
+                        </hi> (<hi rend="italic">Foding zunsheng tuoluoni ganying shi </hi>
+                        <foreign xml:lang="zh">佛頂尊勝陀羅尼感應事</foreign>),<note>T#974C, 19: 386c28–387a17. For the
+                            concept of sympathetic resonance, <hi rend="italic">ganying </hi>
+                            <foreign xml:lang="zh">感應</foreign>, see <ref type="biblio" target="Sharf2002">77–133</ref>.</note> by an unknown author, appended to Wu Che’s <hi rend="italic">Record</hi>, gives similar stories, in which the effects of the
+                        recitation of the corrected version are described. For example, Zhang Yi <foreign xml:lang="zh">張繹</foreign> (mid-eighth century), out of filial piety, recited the
+                            <hi rend="italic">Spell of the Buddha Crown</hi> to enhance the karmic fate of his
+                        deceased parents: indeed, he hoped to see them entering the realm of peace and
+                        happiness in <foreign xml:lang="sa">Amitābha</foreign>’s Pure Land. When, after six
+                        years of continuous recitation, he still had not encountered his parents, he began to
+                        doubt the efficacy of the formula and was about to cease reciting. Suddenly an old man
+                        appeared to him: “It is not that the formula has no spiritual efficacy, and it is also
+                        not the case that you do not [recite it] sincerely. It is rather that the sage [the
+                        Buddha] lived in a distant time. [Thus] the translation has many mistakes and words of
+                        the spell were left out. Therefore it lost its validity.”<note>T#974C, 19: 387a6–a8:
+                                “<foreign xml:lang="zh">非是咒無靈驗，亦非君不盡心。斯乃去聖時遙，翻譯多誤，咒詞脫略，
+                            遂失其徵。</foreign>”</note> The old man then enunciated the correct version and
+                        instructed him to write it down. When Zhang Yi later recited this version for six
+                        consecutive days, his parents appeared in front of him. They told him that his
+                        recitation had rescued them from the great hell and that they had just been reborn in
+                        heaven.</p>
+                    <p>As a result of repeated efforts by Chinese monks to establish a definite and correct
+                        version, countless variations in segmentation and phonetic rendering of the
+                        transliterations of the <hi rend="italic">Spell of the Buddha Crown</hi> survive in
+                        numerous manuscripts and stone engravings. The vast scholarly literature on the
+                        subject will not be discussed here further. Instead, we will return to the two
+                        engravings in cave <hi rend="bold">46</hi>. The rare occurrence of the same text in
+                        one site offers a welcome opportunity to illustrate possible differences between
+                        divergent versions.</p>
+                </div>
+                <div>
+                    <head>The Two <hi rend="italic">
+                            <foreign xml:lang="sa">Dhāraṇī</foreign>
+                        </hi> Versions in Cave <hi rend="bold">46</hi>
+                    </head>
+                    <p>At the end of the <hi rend="italic">Spell of the Buddha Crown</hi> carved on the
+                        entrance wall h, the Monk Ruyi left a short colophon with his name and a date. It
+                        seems that Ruyi came to the Grove, where he saw the <hi rend="italic">Sutra of the
+                            Buddha Crown</hi> inside cave <hi rend="bold">46</hi>, with a version of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> different from the one he knew. Thereupon, he arranged to have his version
+                        carved, which he deemed to be the correct one. Although there would have been space on
+                        the walls in the dark cave, Monk Ruyi selected a bright entrance wall for his text.
+                        Grid lines were laid out carefully, and characters of double size were chosen, all
+                        seemingly with the intention to demonstrate the superiority of the new engraving over
+                        the older one. </p>
+                    <p>Regrettably Monk Ruyi did not oversee the completion of the work. Not even a quarter of
+                        the text was finished, and later many graffiti were randomly added. A large chunk of
+                        the surface has broken off, contributing to the impression of overall dilapidation.
+                        Moreover, in Ruyi’s colophon appears the impossible date, <hi rend="italic">kaiyuan</hi> 31 <foreign xml:lang="zh">開元三十一</foreign>, which would be equivalent
+                        to 743, but the <hi rend="italic">kaiyuan</hi> era ended in 741. The entire
+                        inscription has so far not been taken seriously.</p>
+                    <p>Close inspection has revealed, however, that the date originally read <hi rend="italic">kaiyuan</hi> 21 <foreign xml:lang="zh">開元二十一</foreign>, which is equivalent to
+                            733.<note>See the article “The Central Section C at the Grove of the Reclining
+                            Buddha” by Lothar Ledderose in the present volume,
+                            Colophons<!--, pp. <ptr type="infra" target="colophons_start colophons_end"/>-->.</note>
+                        Furthermore, a full reconstruction of the carved text and its layout has been made
+                        possible by a comparison with three recensions from Dunhuang. These are <foreign xml:lang="zh">北</foreign> 7368, <foreign xml:lang="zh">北</foreign> 7353, and S.
+                        1204. Although the first half of the latter two is missing, it can be ascertained that
+                        the extant characters on wall h match those of these three recensions, and that they
+                        all share the division into 52 segments. The characters missing from the grid were
+                        thus reconstructed and the full text was established. The result is shown in figure
+                            <ptr target="Dharani_Tablegrey.svg"/>.</p>
+                    <p>By contrast with the poor state of preservation of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> on wall h, the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi> embedded in the <hi rend="italic">Sutra of the Buddha Crown</hi> on wall f is
+                        well preserved. The two versions differ in almost all respects, but they share two
+                        features. Both claim to be translations by <foreign xml:lang="sa">Buddha­pālita</foreign>, and neither is included in the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi>. <!-- Although the <hi rend="italic">
+                            <foreign xml:lang="ja">Taishō</foreign>
+                        </hi> contains twenty
+                        recensions of the <hi rend="italic">Spell of the Buddha Crown</hi>,<note>For a list of the recensions
+                            included in the <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi>, see
+                            <ref type="biblio" target="Sasaki_Daiju2007">130–131</ref>. By counting the bilingual
+                            (Sanskrit and Chinese) versions as each being two recensions,
+                            he arrives at a total of 24 items. We regard these four bilingual versions
+                            (T#973, appendix to T#973, T#974B, and T#1320) as four, instead of eight
+                            recensions.</note> none of them is identical with, or even close to the
+                        two versions in cave <hi rend="bold">46</hi>. -->
+                    </p>
+                    <p>Among the many differences between the two versions, two stand out: the division into
+                        segments, and the transliterations of the Sanskrit sounds. Both versions were
+                        transliterated from the same source,<note>Although there are many reconstructions of
+                            the Sanskrit text, some recent, such as <ref type="biblio" target="Sasaki_Daiju2009">226</ref>, and <ref type="biblio" target="Unebe2015">120</ref><!-- , who use the so-called Song recension in the <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi> as the
+                            source of their source -->, none of these are
+                            close to the versions in cave <hi rend="bold">46</hi>. Yet Fujieda’s
+                            reconstruction of the Sanskrit text (<ref type="biblio" target="Fujieda1957">406–407</ref>) still comes closest to the versions in cave <hi rend="bold">46</hi>. Thus it has been used for the reconstruction in fig. <ptr target="Ushinisha_dharani_Sk.svg"/>.
+                        </note><!--note>Among different reconstructions of the Sanskrit
+                            text of the <hi rend="italic">Spell of the Buddha Crown</hi>, <ref type="biblio" target="Fujieda1957">406–407</ref>,
+                            quotes the one closest to the versions in cave <hi rend="bold">46</hi>, which has
+                            therefore been used as the  source text for  fig. <ptr target="Ushinisha_dharani_Sk.svg"/>. <ref type="biblio" target="Sasaki_Daiju2009">226</ref>,
+                            and <ref type="biblio" target="Unebe2015">120</ref>, use the so-called Song recension
+                            included in the <hi rend="italic">
+                                <foreign xml:lang="ja">Taishō</foreign>
+                            </hi> as the
+                            source of their reconstructions. The Song version deviate in some respects from the
+                            versions in cave <hi rend="bold">46</hi>.</note--> but it
+                        was divided in different strings of Chinese characters, counting 35 on wall f, and in
+                        52 on wall h. In figure <ptr target="Ushinisha_dharani_Sk.svg"/>, numbers in red mark
+                        the divisions on wall f, those in blue refer to wall h. These different divisions
+                        engender changes in the rhythm of the recitation, obviously important to the chanting
+                        of the <hi rend="italic">
+                            <foreign xml:lang="sa">dhāraṇī</foreign>
+                        </hi>.</p>
+                    <p>The Chinese characters chosen to represent the Sanskrit sounds in the two versions also
+                        differ fundamentally, and so do the notes indicating the pronunciation. Obviously Ruyi
+                        (or the editor of the version on wall h) believed that the characters and additional
+                        notes would allow a proper pronunciation closer to the Sanskrit text. For examples see
+                        the table on p. <ptr type="infra" target="usnisa_comparisontable"/> below.</p>
+                    <p>
+                        <anchor xml:id="fujiedatype"/>As mentioned above, Fujieda Akira classified the
+                        transliterations of the <hi rend="italic">Spell of the Buddha Crown</hi> recensions in
+                        the Stein collection from Dunhuang into eight types. He further grouped them into two
+                        traditions, which he traced back to the Rizhao (<foreign xml:lang="sa">Divā­kara</foreign>) and Du Xingyi translations, respectively.<note>
+                            <ref type="biblio" target="Fujieda1957">417–419</ref>, with a chart depicting the
+                            two traditions and the relation between the eight types.</note> The two versions
+                        in cave <hi rend="bold">46</hi> correspond to Fujieda’s types B (wall f) and F (wall
+                        h), which, together with types A, C, D, E, and H, belong to the first tradition, while
+                        the second tradition is only represented by type G.<note>For type B, including S. 583
+                            and S. 2728, see <ref type="biblio" target="Fujieda1957">408</ref>. For type F,
+                            including S. 1204, see <ref type="biblio" target="Fujieda1957">410</ref>. S. 1204,
+                            however, lacks the first half of the text. Thus, the complete <foreign xml:lang="zh">北</foreign> 7368 from the National Library in Beijing was used
+                            for the reconstruction of the version at the Grove. <foreign xml:lang="zh">北</foreign> 7353 also lacks the first half of the text, too, but also
+                            provides important information. For type G, including S 2845, 4616, 3465, and
+                            5344, see <ref type="biblio" target="Fujieda1957">410–412</ref>.</note> A version
+                        that corresponds exactly to Fujieda’s type G, also bearing the name of <foreign xml:lang="sa">Buddha­pālita</foreign> as the translator, was engraved in 692 on
+                        the northern outer wall of the Lotus Cave <foreign xml:lang="zh">蓮花洞</foreign><!--Central Cave of Leigutai <foreign xml:lang="zh">擂鼓臺中洞</foreign>-->
+                        at the Longmen Grottoes <foreign xml:lang="zh">龍門石窟</foreign> in Luoyang <foreign xml:lang="zh">洛陽</foreign> in Henan province.<note>
+                            <ref type="biblio" target="Longmen_beike_tiji1998">274–275</ref>. According to
+                                <ref type="biblio" target="WangZhenguo2006">87</ref>, the <hi rend="italic">Sutra of the Buddha Crown</hi> has been carved four times at Longmen. Only
+                            the version mentioned is almost complete. It has a dated colophon recording that
+                            the donation was intended to ensure “sacred converting without limit”. See <ref type="biblio" target="WangZhenguo2006a">95–96</ref>.</note> The three copies
+                        in stone are thus totally different from one another. These differences indicate again
+                        the varied sources of the master copies.</p>
+                    <p>Here we come to the larger question brought up by Sonja Lee, of the relations between
+                        the carving projects at Longmen and at Anyue. Such a comparison would also have to
+                        involve the person of Jingtai, who was closely connected with Luoyang,<note>There
+                            seems, however, not enough evidence to support the view that the engraved texts at
+                            the Grove conformed to “the standard edition of the time” and to “the highest
+                            standards as set by monastic establishments in the capital” as claimed by <ref type="biblio" target="LeeSonyaS2009">52–53</ref>.</note> the choice of
+                        engraved sutras in both places,<note>
+                            <ref type="biblio" target="LeeSonyaS2009">61–62</ref>, has drawn attention to the
+                            fact that the five sutras carved in their entirety in the Central Cave of Leigutai
+                                <foreign xml:lang="zh">擂鼓臺中洞</foreign> at Longmen can also be found at the
+                            Grove. They are the <hi rend="italic">Diamond Sutra</hi> (caves <hi rend="bold">33</hi>, <hi rend="bold">46</hi>, <hi rend="bold">71</hi>), the <hi rend="italic">
+                                <foreign xml:lang="sa">Dhāraṇī</foreign> Sutra of the Six Gates Spoken by the
+                                Buddha</hi> (cave <hi rend="bold">33</hi>), the <hi rend="italic">Heart
+                                Sutra</hi> (caves <hi rend="bold">33</hi>, <hi rend="bold">71</hi>), the <hi rend="italic">
+                                <foreign xml:lang="sa">Amitābha</foreign> Sutra Spoken by the Buddha</hi>
+                            (cave <hi rend="bold">46</hi>), and the <hi rend="italic">Sutra of the Buddha
+                                Crown</hi> (cave <hi rend="bold">46</hi>). Nevertheless, it must be noted that
+                            in some cases different translations were carved.</note> and the similarity in the
+                        tripartite architecture. Yet major differences remain: The Grove did not enjoy
+                        imperial sponsorship as Longmen did, and thus there was no attempt to display imperial
+                        power. At the Lotus Cave the colophon, following the <hi rend="italic">Sutra of the
+                                <hi rend="nh">Buddha</hi> Crown</hi>, records that the donation was intended
+                        to ensure “sacred converting without limit <foreign xml:lang="zh">聖化無窮</foreign>” by
+                        Empress Wu Zetian and karmic benefits for the family of the donor, Shi Yanfu <foreign xml:lang="zh">史延福</foreign>.<note>
+                            <ref type="biblio" target="Longmen_beike_tiji1998">276</ref>.</note> By contrast,
+                        no colophon was added to the sutra within cave <hi rend="bold">46</hi>. This absence
+                        may suggest that the version on wall f was chosen and arranged by and for the monks in
+                        the Monastery. Their aim must have been the preservation of the text in a sacred
+                        store.</p>
+                    <figure rend="center" n="figure" xml:id="Ushinisha_dharani_Sk.svg">
+                        <head xml:lang="zh">
+                            <hi rend="bold">46</hi>號窟兩個版本《佛頂咒》的斷句比較；紅色代表 <foreign xml:lang="en">f</foreign>壁版，藍色代表 <foreign xml:lang="en">h</foreign>壁版；以梵文復原本示意</head>
+                        <head>Division of phrases in the <hi rend="italic">Spell of the Buddha Crown </hi> in
+                            cave <hi rend="bold">46</hi>; red for wall f, blue for wall h; projected back on a
+                            Sanskrit reconstruction</head>
+                        <graphic url="Ushinisha_dharani_Sk.svg"/>
+                    </figure>
+                </div>
+                <div>
+                    <table rend="boxspanall">
+                        <row>
+                            <cell>
+                                <table rend="innerboxSecondFixed">
+                                    <head>Comparison of the two versions of the <hi rend="italic">Spell of the
+                                            Buddha Crown</hi> at the Grove </head>
+                                    <row>
+                                        <cell n="1">Text</cell>
+                                        <cell n="1">part of the sutra</cell>
+                                        <cell n="1">independent</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="1">Location</cell>
+                                        <cell n="1">Inner wall f, columns 57–60</cell>
+                                        <cell n="1">Entrance wall h, columns 1–12</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="2">Translator</cell>
+                                        <cell n="2">
+                                            <foreign xml:lang="sa">Buddha­pālita</foreign>
+                                        </cell>
+                                        <cell>
+                                            <foreign xml:lang="sa">Buddha­pālita</foreign>
+                                        </cell>
+                                    </row>
+                                    <row>
+                                        <cell n="3">Layout</cell>
+                                        <cell n="3">Running text in four columns, no horizontal rows</cell>
+                                        <cell>Grid of twelve columns and 37 horizontal rows</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="4">Size of main characters</cell>
+                                        <cell n="4">ca. 1.5 x 1.4 cm</cell>
+                                        <cell n="4">ca. 3.0 x 2.8 cm</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="5">Total number of characters</cell>
+                                        <cell n="5">Main text: 305; phonetic notes: 161</cell>
+                                        <cell n="5">Main text: ca. 304; phonetic notes: ca. 323</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="6">Condition</cell>
+                                        <cell n="6">Almost complete. Only three characters in the main text
+                                            and four small ones in the notes are damaged.</cell>
+                                        <cell n="6">Fragmentary. The title and the proclamation of the
+                                            translator are almost complete, apart from one character. 69
+                                            characters in the main text and 29 small ones in the notes have
+                                            been carved and preserved. Almost ¾ (310 squares) of a total of
+                                            444 in the grid are either damaged or not filled.</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="7">Number of segments</cell>
+                                        <cell n="7">35</cell>
+                                        <cell n="7">52</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="8">Donor</cell>
+                                        <cell n="8">unknown</cell>
+                                        <cell n="8">Ruyi</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="8">Date</cell>
+                                        <cell n="8">before 733</cell>
+                                        <cell n="8">733</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="8">
+                                            <hi rend="italic">
+                                                <foreign xml:lang="ja">Taishō</foreign>
+                                            </hi>
+                                        </cell>
+                                        <cell n="8">not included</cell>
+                                        <cell n="8">not included</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="8">Most closely related Dunhuang manuscripts</cell>
+                                        <cell n="8">S. 583; S. 2728</cell>
+                                        <cell n="8">
+                                            <foreign xml:lang="zh">北</foreign> 7368; <foreign xml:lang="zh">北</foreign> 7353; S. 1204</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="9">Corresponding type in <ref type="biblio" target="Fujieda1957"/>
+                                        </cell>
+                                        <cell n="9">B</cell>
+                                        <cell n="9">F</cell>
+                                    </row>
+                                </table>
+                                <table rend="innerboxSecondFixed">
+                                    <head>Examples of different transliterations<hi rend="smaller">*</hi>
+                                    </head>
+                                    <row>
+                                        <cell n="1">
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">śi</foreign>
+                                            </hi> in <hi rend="italic">
+                                                <foreign xml:lang="sa">viśiṣṭhāya</foreign>
+                                            </hi>
+                                        </cell>
+                                        <cell n="1">
+                                            <foreign xml:lang="zh">失</foreign> (<hi rend="italic">
+                                                <foreign xml:lang="zh">shī</foreign>
+                                            </hi>)</cell>
+                                        <cell n="1">
+                                            <foreign xml:lang="zh">室</foreign> (<hi rend="italic">
+                                                <foreign xml:lang="zh">shì</foreign>
+                                            </hi>)</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="2">
+                                            <hi rend="italic">samanta</hi>
+                                        </cell>
+                                        <cell n="2">
+                                            <foreign xml:lang="zh">三漫多</foreign>(<hi rend="italic">
+                                                <foreign xml:lang="zh">sān</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="zh">màn</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="zh">duō</foreign>
+                                            </hi>). Note for the tone of <foreign xml:lang="zh">漫</foreign>:
+                                            level <foreign xml:lang="zh">平聲</foreign>.</cell>
+                                        <cell n="2">
+                                            <foreign xml:lang="zh">塞漫多</foreign>(<hi rend="italic">
+                                                <foreign xml:lang="zh">sè</foreign>
+                                            </hi> or <hi rend="italic">
+                                                <foreign xml:lang="zh">sài</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="zh">màn</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="zh">duō</foreign>
+                                            </hi>). Note for the articulation of <foreign xml:lang="zh">多</foreign>: draw longer <foreign xml:lang="zh">長引</foreign>,
+                                            exhale <foreign xml:lang="zh">呼</foreign>.</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="3">
+                                            <hi rend="italic">
+                                                <foreign xml:lang="sa">śuddhe</foreign>
+                                            </hi>
+                                        </cell>
+                                        <cell n="3">
+                                            <foreign xml:lang="zh">秫提</foreign> (<hi rend="italic">
+                                                <foreign xml:lang="zh">shú</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="zh">tí</foreign>
+                                            </hi>)</cell>
+                                        <cell n="3">
+                                            <foreign xml:lang="zh">戍提</foreign> (<hi rend="italic">
+                                                <foreign xml:lang="zh">shù</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="zh">tí</foreign>
+                                            </hi>)</cell>
+                                    </row>
+                                    <row>
+                                        <cell n="4">
+                                            <hi rend="italic">gahana<anchor xml:id="usnisa_comparisontable"/>
+                                            </hi>
+                                        </cell>
+                                        <cell n="4">
+                                            <foreign xml:lang="zh">伽訶（上）那</foreign> (<hi rend="italic">
+                                                <foreign xml:lang="zh">gā</foreign>
+                                            </hi> or <hi rend="italic">
+                                                <foreign xml:lang="zh">jiā</foreign>
+                                            </hi> or <hi rend="italic">
+                                                <foreign xml:lang="zh">qié</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="zh">hē</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="zh">nà</foreign>
+                                            </hi>). Note for the tone of <foreign xml:lang="zh">訶</foreign>:
+                                            third, falling-rising <foreign xml:lang="zh">上</foreign>. </cell>
+                                        <cell n="4">
+                                            <foreign xml:lang="zh">揭呵那</foreign> (<hi rend="italic">
+                                                <foreign xml:lang="zh">jiē</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="zh">hē</foreign>
+                                            </hi>
+                                            <hi rend="italic">
+                                                <foreign xml:lang="zh">nà</foreign>
+                                            </hi>)</cell>
+                                    </row>
+                                </table>
+                                <table rend="boxspanall">
+                                    <row>
+                                        <cell>
+                                            <hi rend="smaller">* The phonetic transcriptions of the Chinese
+                                                characters in modern <hi rend="italic">pinyin </hi>
+                                                <foreign xml:lang="zh">拼音</foreign> are here used to
+                                                illustrate the problem of transliteration. They do not reflect
+                                                the actual pronunciation of the period. The use of <hi rend="italic">
+                                                    <foreign xml:lang="sa">dhāraṇīs</foreign>
+                                                </hi> for the study of historical pronunciation is explored by
+                                                    <ref type="biblio" target="LinJiafei2014"/>, who focuses
+                                                on the several <hi rend="italic">
+                                                    <foreign xml:lang="sa">dhāraṇīs</foreign>
+                                                </hi> introduced by Monk Cixian, one of the translators of the
+                                                    <hi rend="italic">Spell of the Buddha Crown</hi> mentioned
+                                                above. For further references, see <ref type="biblio" target="LinJiafei2014">23-27</ref>.</hi>
+                                        </cell>
+                                    </row>
+                                </table>
+                            </cell>
+                        </row>
+                        <!--row><cell><hi rend="small">* This transliteration in modern Chinese pinyin does not reflect the original pronounciation very closely.</hi></cell></row-->
+                    </table>
+                    <note type="ref"> The phonetic transcriptions of the Chinese characters in modern pinyin
+                            <foreign xml:lang="zh">拼音</foreign> are only used here only to illustrate the
+                        problem of transliteration. They do not reflect the actual real pronunciation by of
+                        the historical persons people active at the Grove. BRANNER 1999 discusses the
+                        intricate problems of Tang dynasty historical phonology and the different systems for
+                        transcribing Middle???? Chinese 中古漢語, generally mainly based on the system of phonemic
+                        contrasts as preserved in the Qieyun 切韻 (publ. 601) and in later rime rhyme tables
+                        (yuntu 韻圖). , sSome of these m supplyingphonetic values through spoken (when?) Chinese
+                        dialects and Sinoxenic readings. However, using those systems would obscure the
+                        potential value of the glosses at the Grove for Sanskrit-Chinese historical phonetics.
+                        , as For example, the characters 失 and 室 of this exsample in our list are both
+                        represented identically as ? in the systems proposed by PULLEYBLANK 1991, BAXTER 1992,
+                        and BRANNER 1999. The use of dharanis for the study of historical pronunciations is
+                        exemplifiedexplored by LIN JIAFEI 2014, who focuses , focussing on the new versions of
+                        several dharanis written introduced by the foreign Monk Cixian, mentioned above.
+                        Middle Chinese 中古漢語 : is a technical term used in historical linguistics as Old
+                        Chinese, Early Middle Chinese, Late Middle Chinese, Modern Standard Chinese phonemic:
+                        only describes phonetic differences that are relevant to distinguish phonemes, i.e.
+                        the units of sound that distinguish one word from another in a particular language
+                        (when?) Chinese dialects and Sinoxenic readings: Bernhard Karlgren started in the
+                        early 20th century to use contemporary Chinese dialects, and Sinoxenic = Japanese,
+                        Korean, Vietnamese readings of Chinese characters for historical reconstructions.
+                        identically as ? : 失 and 室 are WITHIN the respective systems of Pulleyblank Baxter and
+                        Branner. For example 失 and 室 are both written xyz and xyz in Pulleyblank. X#y'Z1 and
+                        X#y'Z1 in Baxter and xqâP°and xqâP°. Letters and diacritics are both the same, which
+                        means there is no significant difference in pronunciation in contrast to Modern
+                        Standard Chinese where the tones are different.</note>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

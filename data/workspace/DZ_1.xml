@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="DZ_1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">阿弥阤佛</title>
+                <title xml:lang="en">Buddha Amitābha</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>DZ（摩崖原石）</repository>
+                        <idno type="inventory">DZ_1</idno>
+                        <idno type="EDEp">DZ_1</idno>
+                        <idno type="jinshi">sutra-000033</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:foming">
+                        <summary>Buddha Amitābha</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <material ref="sino:material:shihuiyan"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="26"/>
+                                        <height quantity="102"/>
+                                    </dimensions>
+                                </support>
+                                <condition>尚佳 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>“凵”形刻法和“雙鈎”刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="16" max="38"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate n="北齊" cert="low" datingMethod="#gregorian-converted">北齊</origDate>
+                            <origPlace corresp="place-dazhai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>Rubbing of DZ 1. Shandong Stone Carving Art Museum in Jinan; photograph taken in 2006.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">51, 76</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">180</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">120</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">105</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">16</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">51, 74-76</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">180</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003c"/><citedRange unit="page">104 and 120</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">105</citedRange></bibl>
+                        <bibl><ref target="#Lu_You2006b"/><citedRange unit="page">194</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">16</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="DZ_1.jpg">Rubbing of DZ 1</ref></bibl>
+                        <bibl><ref target="DZ_r_total_IMG_3906-2.JPG">Mount Dazhai, rock carving DZ 1, photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:DZ_1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<persName>阿弥 阤佛</persName>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Buddha Amitābha</p>
+            </div>
+        </body>
+    </text>
+</TEI>

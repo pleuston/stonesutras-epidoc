@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="QH_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">清河郡碑2號：題記六則</title>
+                <title xml:lang="en">QH 2: Colophon in Six Parts</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">QH_2</idno>
+                        <idno type="EDEp">QH_2</idno>
+                        <idno type="jinshi">sutra-000250</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>QH 2: Colophon in Six Parts</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#"/><citedRange unit="page">Where $$$?</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#SDSKYS_bwg1996"/><citedRange unit="page">25–26</citedRange></bibl>
+                        <bibl><ref target="#SunXiushen1997"/><citedRange unit="page">128</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">6</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="QH_2-1_bis_2-4.tif">QH 2.1–2.4; photographs taken in 2015 and 2023</ref></bibl>
+                        <bibl><ref target="QH_2-5.tif">QH 2.5; photographs taken in 2015 and 2023</ref></bibl>
+                        <bibl><ref target="QH_2-6.tif">QH 2.6; photographs taken in 2015 and 2023</ref></bibl>
+                        <bibl><ref target="QH_2-1_bis_2-6_Milchglas_spaltenbreit.tif">Location of QH 2.1–2.6 on the stele; photographs taken in 2015 and 2023</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:QH_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+[QH 2.1a:]
+<lb n="1"/>清河郡□□□□□□□分墳前立碣鐫父母恩重經[QH2.1b:]太平興国九年歲次甲申十一月丁未朔三日己酉。[QH 2.2a:]
+<lb n="1"/> 亡<g>妻</g>史<g>氏</g>
+<lb n="2"/>[QH 2.2b:]功徳張器、妻閻氏，弟文□見充使院都兵□、妻戴氏，弟潛、妻徐氏，弟守能、妻戴氏，弟守則、妻戴氏，亡弟守勻、妻尹氏，妹要姑，男居易、 
+<lb n="3"/>妻戴氏，男□兒、男越陰□、姪大青、男越惜、姪蔡哥、姪小青、男更惜、姪沒事、姪蔡女，姪十哥、□□花，姪十一哥、女暎花，姪十二哥， 
+<lb n="4"/>房鄰叔張仁澤、弟張皓、弟仁□，<supplied reason="lost">房</supplied><g>隣</g>叔張余溫、妻戴氏，房叔張□□、妻□氏，房叔張□太、妻謝氏，男鄭哥、男小都、
+<lb n="4"/>□□□妻徐氏，男房□□□□□□□妻□姑，姑夫□□希、妻六姑，□□生趙氏□房弟□宗。 [QH 2.3:]
+<lb n="1"/>符翁三翁婆薄氏，六翁□□婆□婆□□□譚逵□□ 
+<lb n="2"/>李氏，二翁□達，與前□單州別駕見婆氏，二翁達魚魯 
+<lb n="3"/>□□□□□□客銀青光祿大夫婆□□□□□現婆江氏 
+<lb n="4"/>□□□□見存。 
+<lb n="1"/>[QH 2.4:]曾祖□妣王氏□□王氏□妣班氏 
+<lb n="2"/>□□□□妻□□□□□□妻戴□□ [QH 2.5:]
+<lb n="1"/>若夫喜合之身盡□陰陽之氣□□三□皆因父母□□未分清濁之形□□□ 
+<lb n="2"/>門戶之□□□□□□□親□矩□祖□□□□□滿□□□愁□□□□□□□ 
+<lb n="3"/>良□立□年不□之□□□□□□存□□□□□□□□□之……
+<lb n="4"/>□□□惠智而不調彈□男□幾紀□□□□□□□□□□□□德。[QH2.6:]
+<lb n="1"/>妻吳氏□。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>QH 2.1a: Qinghe Commandery [. ­. ­.] [. ­. ­.] [. ­. ­.] [. ­. ­.] [. ­. ­.] [. ­. ­.] [. ­. ­.] section in front of the tomb erected a stele and engraved the Sutra on the Profound Kindness of Parents.</p>
+                <p>QH 2.1b: The third day (a jiyou day) of the eleventh month (whose first day was a dingwei day) of the ninth year (a jiashen year) of the taiping xingguo era [November 28, 984].There was no ninth year of the taiping xingguo era. On this date the calendar had moved into the first year of the new yongxi 雍熙reign era. In any case, the date is easily calculated to 28 November 984. Perhaps news of the change of era might not yet have reached this village in Qinghe Commandery at the time the stele was carved.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

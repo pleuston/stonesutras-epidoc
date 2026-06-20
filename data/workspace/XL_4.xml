@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="XL_4">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">太武皇帝穆皇后供養石像之碑</title>
+                <title xml:lang="en">Stele of Emperor Taiwu and Empress Mu Making Offerings to the Stone Images</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">XL_4</idno>
+                        <idno type="EDEp">XL_4</idno>
+                        <idno type="jinshi">sutra-000404</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Stele of Emperor Taiwu and Empress Mu Making Offerings to the Stone Images</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                                <condition>保存狀況良好，上方數排中幾字損壞 / good; in the upper rows some characters damaged</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Weijiasun_qj"/><citedRange unit="page">1: 191–194</citedRange></bibl>
+                        <bibl><ref target="#Tangwenshiyi"/><citedRange unit="page">10498–10499</citedRange></bibl>
+                        <bibl><ref target="#Jinshicuibianbuyi"/><citedRange unit="page">1526–1527</citedRange></bibl>
+                        <bibl><ref target="#Guanzhongshikewenzixinbian"/><citedRange unit="page">16911–16913</citedRange></bibl>
+                        <bibl><ref target="#Tanaka_Ichimatsu1926"/><citedRange unit="page">47a, 48a</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2000fID"/><citedRange unit="page">5–6</citedRange></bibl>
+                        <bibl><ref target="#Hirata2018"/><citedRange unit="page">60</citedRange></bibl>
+                        <bibl><ref target="#Weijiasun_qj"/><citedRange unit="page">1: 191–194</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Weijiasun_qj"/><citedRange unit="page">1: 189–194</citedRange></bibl>
+                        <bibl><ref target="#Tangwenshiyi"/><citedRange unit="page">10498–10499</citedRange></bibl>
+                        <bibl><ref target="#Jinshicuibianbuyi"/><citedRange unit="page">1526–1527</citedRange></bibl>
+                        <bibl><ref target="#Guanzhongjinshiwenzicunyikao"/><citedRange unit="page">10519–10520</citedRange></bibl>
+                        <bibl><ref target="#Tanaka_Ichimatsu1926"/><citedRange unit="page">47a–49b</citedRange></bibl>
+                        <bibl><ref target="#Fujiwara1982"/><citedRange unit="page">(text): 120</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2000fID"/><citedRange unit="page">5–6</citedRange></bibl>
+                        <bibl><ref target="#Hirata2018"/><citedRange unit="page">59–66</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="Xianling-4_rubbings-combined.jpg">Rubbing of the Stele of Emperor Taiwu and Empress Mu Making Offerings to the Stone Images taken from the south and west sides of the shrine’s stone base; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="Xianling_base_west_Xianling4_continued_DSC2849_00214_cut.jpg">Second part of the Stele of Emperor Taiwu and Empress Mu Making Offerings to the Stone Images carved on the west side of the shrine’s stone base; photograph taken in 2018</ref></bibl>
+                        <bibl><ref target="Xianling_shrine_xianling4_1_DSC2835_00202_cut.jpg">First part of the Stele of Emperor Taiwu and Empress Mu Making Offerings to the Stone Images carved on the south side of the shrine’s stone base; photograph taken in 2018</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:XL_4"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>太武皇帝<g rend="specialfont">𥠇</g>皇<g>后</g>供養石像之碑 
+<lb n="2"/><g rend="specialfont">𠰥</g>夫<g>妙</g>覺<g>誕</g>因，<g>厯㡬</g>綿<g>刧</g>。<g>塵</g>磨大 地，籌斬<g>灌</g> <g>藂</g>。<g>草</g>木<g>與</g>□<g>璧</g>
+<lb n="3"/>同<g>華</g>，日月<g>與</g>丘<g rend="specialfont">𨹧</g><g>䒭觀</g>。<g rend="specialfont">𣅜</g>有生<g>㓕</g>之 <g>趣</g> ，無分帝王之果。太武 
+<lb n="4"/>皇帝，早感<g>樞</g>星，晚<g>逄</g>電<g>影</g>。開基 <g>殽</g>右，則天<g>唘聖</g>。<g>升霞</g>而去閶
+<lb n="5"/><g rend="specialfont">𨶩</g>，<g>槗</g>山而<g>塟</g>衣<g rend="specialfont">𠖌</g>。<g rend="specialfont">𥠇</g>皇后<g>徳並</g><g>乹</g><g rend="specialfont">𡿦</g>，<g>明</g>同日月。不終十善，早
+<lb n="6"/><g>棄</g>六宫。同<g>寢</g><g rend="specialfont">𤣉</g><g rend="specialfont">𨹧</g>，永<g>辞</g>長樂。<g>髙</g><g rend="specialfont">𨹧</g><g>與</g>靈岳<g>䒭</g>峻，<g>夜臺</g>共渭水 
+<lb n="7"/> 俱<g>深</g>。<g rend="specialfont">𨹧</g>廟近松<g>楊</g>悲，笳管息人禽思。上 柱<g>國</g>、<g>延</g><g rend="specialfont">𨹧</g>縣開<g>國</g>子 
+<lb n="8"/><g>齊</g>士<g>貟</g>，宿殖<g>善</g>根，家傳妙<g>勝</g>。早悟<g>正</g>覺， 共 <g>敬</g>育王。義旗同盟，
+<lb n="9"/>即沾<g>佐</g>命。心如白水，節<g>䒭</g>秋霜。悟大品而識大<g>乗</g>，<g>辯</g>大悲而 
+<lb n="10"/><g rend="specialfont">𨺔</g>大智。<g rend="specialfont">𦕦</g><g>沙爲塔</g>，累 <g>璧</g> 成<g>臺</g>。<g>妻</g><g>捨</g> 生資，夫施<g rend="specialfont">𤉢</g>馬。求<g>妙</g>絕之 
+<lb n="11"/>工，開秘<g>密</g>之<g>蔵</g>。<g rend="specialfont">𥘉</g>雕玉石，開<g rend="specialfont">𤼲</g>金光。<g>爲</g><g>弥</g><g>陁</g>像一區、二衛<g>菩</g> 
+<lb n="12"/><g>薩</g>。太武皇帝、<g rend="specialfont">𥠇</g>皇<g>后</g>二<g>聖</g>供<g>養</g>， <g>万</g><g>刧</g>崇<g>善</g>，梵<g>響</g>長聞，香<g>煙</g>不 
+<lb n="13"/><g>絶</g>。金山<g>寳</g><g rend="specialfont">𡼿</g>，<g>狐菟</g>不栖。<g>淳</g><g>潭深海</g>，<g>蛙蝿</g>不宿。無二之性，即是 
+<lb n="14"/> 法性。心無生<g>㓕</g>，即是<g>涅</g><g>般</g> 。<g>塵滿</g>由旬，衣拂大石。<g>塵</g>消石盡，福 
+<lb n="15"/><g>報</g>斯<g rend="specialfont">𨺚</g>。<g>祇</g>闍之山，重<g>逄湧</g>出。無<g>量夀國</g>，<g>宛</g>在目前。其銘曰：■ 
+<lb n="16"/>帝<g>應紫震</g>，<g>后</g><g rend="specialfont">𨺔</g>真<g>浄</g>。 <g>祚</g> <g>與</g>天連，<g>業</g>同<g>主聖</g>。臣悟三<g>空</g>，<g>爲</g><g rend="specialfont">𢔜</g>八
+<lb n="17"/><g>正</g>。 <g>万</g><g>善脩</g><g rend="specialfont">𦂝</g>，十力雕瑩。無去無<g>来</g>，<g>湛然</g>常<g>㝎</g>。<g rend="specialfont">𣱵</g>安天<g rend="specialfont">𨶔</g>，長<g rend="specialfont">𨺔</g>
+<lb n="18"/>法性。■右<g>監</g>門中郎<g>將</g>、右勲<g>衛</g>郎<g>將</g>、撿<g>挍</g>左右領府郎<g>將</g>、長 
+<lb n="19"/>樂宫大<g>監</g>、<g>㝎</g>州<g>刾</g>史、上柱<g>國</g>、<g>延</g><g rend="specialfont">𨹧</g>縣開<g>國</g>子<g>齊</g>士<g>貟</g>，<g>曽</g>祖常， 
+<lb n="20"/>□平南<g>將</g>軍、<g>豫</g>州汝南<g>郡</g>太守；祖<g>㤙</g>，<g>齊</g>尚 食典<g>御</g>；父羡，<g>隨</g>□
+<lb n="21"/>州<g>記</g>室<g rend="specialfont">𠫭</g>軍；<g>兄</g><g rend="specialfont">𢕟</g>，<g>隨廬</g>州司兵<g rend="specialfont">𠫭</g>軍；<g>妻呂氏</g>，<g>延</g><g rend="specialfont">𨹧</g><g>郡君</g>，世子 
+<lb n="22"/>小<g>師</g>，右翊衛；息世<g>武</g>，■文<g>徳</g>皇<g>后</g>挽郎；息<g>世</g>文、世<g>才</g>、世貴；孫 
+<lb n="23"/>神感、神法、神<g>雨</g>。世文 巳下<g>並㓜</g>，未登仕。長女<g>潘</g>水府 
+<lb n="24"/>果<g>䝘</g>和 <g>冝</g><g>妻</g>女娘<g rend="specialfont">𧠇</g>。<g>然</g>士<g>貟</g>早<g rend="specialfont">𠄘</g><g>華</g>緒，先人餘<g>福</g>。開
+<lb n="25"/>皇之<g>嵗</g>，宿<g>衛</g>宫闈。尋<g>配</g>兵<g>曺</g>，以<g>爲</g>品子。久<g>滞武</g>庫，未 
+<lb n="26"/><g rend="specialfont">𩢆</g>文房。大<g>業</g><g>末年</g>， <g>乹</g><g>網</g><g>落</g>紐。幸<g>逄</g><g rend="specialfont">𨳩</g><g>闢</g>，運<g>属</g>周<g>旋</g>。立 
+<lb n="27"/>佐命之<g>元</g>勲，成<g>割</g>地之<g>鴻業</g>。義旗之始，即<g>授正</g>議大 
+<lb n="28"/>夫、左一軍 頭 。<g>惟</g>幄之中，<g>决勝</g>千里。陣<g>塲</g>之上，身<g>敵</g><g>万</g>
+<lb n="29"/>人。爵賞<g>既</g><g rend="specialfont">𨺚</g>，領<g rend="specialfont">𣓏</g>天<g rend="specialfont">𨶔</g>。<g>毎</g><g rend="specialfont">𠄘</g><g>機</g>要，三十<g>餘年</g>。■太<g>武</g> 
+<lb n="30"/>皇帝<g>夀</g>極<g>升霞</g>，即奉■<g rend="specialfont">𠡠</g><g>扵</g>■<g>獻</g><g rend="specialfont">𨹧</g>供奉， 生死 不離。 
+<lb n="31"/> 仍<g>扵</g>■<g rend="specialfont">𨹧</g><g>後</g>千<g rend="specialfont">𡵯</g>，<g>賜</g>以塋<g>域</g>。<g>既</g>盡君<g>臣</g>之禮，<g rend="specialfont">兾</g>申<g>忠</g>
+<lb n="32"/>孝之誠。<g>䢖㓛業扵</g>前，存<g>正</g><g rend="specialfont">𢗁</g><g>扵後</g>。 立頌<g>報徳</g>，<g>勒</g>石紀
+<lb n="33"/>恩。<g>庻</g>使萬古千秋，<g>湛然</g>不朽。 
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="rub Mao ZhangZong2000fID">大</lem><rdg wit="Wei Lu">大</rdg></app>
+<app><lem wit="Wei Lu">藂</lem><rdg wit="ZhangZong2000fID">聚</rdg></app>
+<app><lem wit="rub ZhangZong2000fID">丘</lem><rdg wit="Wei Lu Mao">邱</rdg></app>
+<app><lem wit="rub ZhangZong2000fID">趣</lem><rdg wit="Wei Lu">起</rdg></app>
+<app><lem wit="rub Wei Lu">殽</lem><rdg wit="ZhangZong2000fID">睿</rdg></app>
+<app><lem wit="rub Lu Mao">皇后</lem><rdg wit="ZhangZong2000fID">聖後</rdg></app>
+<app><lem wit="rub Wei Mao">乹 𡿦</lem><rdg wit="ZhangZong2000fID Lu">乾珅</rdg></app>
+<app><lem wit="rub Wei ZhangZong2000fID">共</lem><rdg wit="Lu">其</rdg><rdg wit="Mao">與</rdg></app>
+<app><lem wit="Wei Mao ZhangZong2000fID">柱</lem><rdg wit="Lu"/></app>
+<app><lem wit="rub Wei Mao ZhangZong2000fID">共</lem><rdg wit="Lu">其</rdg></app>
+<app><lem wit="Wei Lu Mao">璧</lem><rdg wit="ZhangZong2000fID">璧</rdg></app>
+<app><lem wit="rub Wei Lu Mao">捨</lem><rdg wit="ZhangZong2000fID">舍</rdg></app>
+<app><lem wit="rub Wei Mao ZhangZong2000fID">弥</lem><rdg wit="Lu">彌</rdg></app>
+<app><lem wit="rub Wei ZhangZong2000fID">万</lem><rdg wit="Lu Mao">萬</rdg></app>
+<app><lem wit="rub ZhangZong2000fID">淳</lem><rdg wit="Wei Lu Mao">湻</rdg></app>
+<app><lem wit="rub Wei Lu Mao">般</lem><rdg wit="ZhangZong2000fID">槃</rdg></app>
+<app><lem wit="Wei Lu ZhangZong2000fID">祚</lem><rdg wit="Mao">福</rdg></app>
+<app><lem wit="rub Wei Mao">万</lem><rdg wit="Lu ZhangZong2000fID">萬</rdg></app>
+<app><lem wit="Wei Lu Hirata ZhangZong2000fID">食</lem><rdg wit="Mao">令</rdg></app>
+<app><lem>□</lem><rdg wit="ZhangZong2000fID Hirata">荆</rdg><rdg wit="Mao">刑</rdg></app>
+<app><lem wit="rub Lu Hirata ZhangZong2000fID">巳</lem><rdg wit="Wei">巳</rdg><rdg wit="Mao">以</rdg></app>
+<app><lem wit="rub Lu Hirata ZhangZong2000fID">冝</lem><rdg wit="Mao">直</rdg></app>
+<app><lem wit="rub Wei Lu Hirata ZhangZong2000fID">乹</lem><rdg wit="Mao">乾</rdg></app>
+<app><lem wit="rub Hirata Mao ZhangZong2000fID">頭</lem><rdg wit="Lu">領</rdg></app>
+<app><lem wit="rub Wei Hirata">塲</lem><rdg wit="Lu ZhangZong2000fID">埸</rdg></app>
+<app><lem wit="rub Wei Hirata">万</lem><rdg wit="Lu">萬</rdg></app>
+<app><lem wit="rub Wei">生死</lem><rdg wit="Lu">死生</rdg></app>
+<app><lem wit="rub Wei Lu Hirata ZhangZong2000fID">紀</lem><rdg wit="Mao">記</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>The cause that engenders marvelous awakening [requires] the passing of an unbroken string of kalpas,which grinds to dust Heaven and Earth, and splinters the trees of the forests like twigs. Grasses and trees flourish in glory like [...] jades, and the sun and the moon present a spectacle on par with the lofty mountains. Yet all wend their way from inception to destruction, no different from the achievements of emperors and kings. Emperor Taiwu responded to the Heavenly PivotThe Heavenly Pivot (shuxing 樞星) might refer to the brightest star in the asterism of the Great Dipper (beidou 北斗), which marks the pivot of the sky around which all stars revolve, and which was venerated in Daoism from early on. in his early years, but in his later years, he accepted the lightning and the shadow.In various Buddhist scriptures, lightning and shadow (dian ying 電影) are allegories for the impermanence of all phenomena. Here, lightning and shadow may be an allusion to the Diamond Sutra, the first parts of which were carved on the shrine’s west side. The Diamond Sutra ends with the following lines (T#235, 8: 752b28–29): “All conditioned dharmas are like dreams, illusions, bubbles, and shadows; like dew, and lightning—so should you regard them 一切有爲法，如夢、幻、泡、影，如露亦如電，應作如是觀!” He founded [the dynasty] and gave place of honor to the region of Xiao;Reading xiao 殽 as a variant for yao 崤, one of the ancient Nine Passes [of Earth] (jiu sai 九塞) mentioned in the Annals of Lü Buwei (Lüshi chunqiu 吕氏春秋; see 280 and 808). The region of Xiao opens up to the central plain region around the capital of Luoyang and further to Chang’an. he conformed to the nomos of Heaven and instituted sageliness. [Then,] mounting the clouds, he departed for Gate of Heaven; bestriding the mountains, he interred his capand gown. Empress Mu’s virtue flowed forth like a constant stream; the brilliance [of emperor and empress] equalled that of the sun and the moon. They never ended [their practice of] the ten kinds of wholesome behaviour, Shi shan 十善 or shi shanye 十善業 (ten kuśalakarmapatha s) refers to the ideal behaviour of lay practitioners in Buddhism, which is rewarded with favorable rebirths. and from early on they abandoned [the pleasures of] the Six Palaces.The Six Palaces (liu gong 六宫) may refer to the living quarters of the empress, or, more generally, to the living quarters of the emperor’s consorts in general. Here they stand in for all worldly pleasures that might be enjoyed in a palace. Now they rest together in the Xian Mausoleum, having bade their eternal fare-well [and departed] for ever-lasting bliss. Their tall mound rises to tower on par with the sacred mountains,The “sacred mountains” (ling yue 靈岳) might be an allusion to China’s Five Sacred Mountains (wu yue 五岳). and the tomb [within it] is as deep as the River Wei. Next to the mausoleum’s ancestral shrine, pine trees and willows mourn; the reed pipe lays to rest the thoughts of man and beast.</p>
+                <p>The Supreme Pillar of State, the Dynasty-Founding Viscount of Yanling County, Qi Shiyuan, cultivated good roots in former lives, and in his family, the sublime [teaching of the Buddha] was handed down. Early in live, he realized Perfect Awakening, and venerated Aśoka. He allied himself with the banner of righteousness, and thus was immersed in serving the Heavenly Mandate.His heart resembled clear water, and his integrity matched the autumn frost. He awakened to the Great Perfection of Wisdom Sutra and recognized the Great Vehicle; he discerned great compassion and took his refuge in supreme wisdom. He heaped sand to build a pagoda, and he piled up earthen ramparts to construct a terrace. His wife donated her living allowance, and he gave his elephants and horses to strive after peerless works, and opened up the hidden treasury [of the Buddha’s teaching]. They first bored the jaden stone to open the way for the golden light, making it into one statue of Amitābha, and two flanking bodhisattva attendants. The two sages, Emperor Taiwu and Empress Mu, make offerings, and reverence the good for ten thousand kalpas, forever hearing [the Buddha’s] Brahmā voice [expounding the Dharma], the smoke of their incense ever unquenched. In [such] mountains of gold and bejeweled caverns, [evil spirits of] foxes and rabbits do not dwell; frogs and flies do not infest limpid lakes and deep oceans. The essence in which there is no duality—this is what constitutes Dharma nature. That the mind is devoid of arising and ceasing is what constitutes nirvana. [It is like] dust filling an area of one yojana, or [a deva’s] garment that [once in one hundred years] brushes against a huge stone—[for so long as it takes to] for the dust to disappear, or the stone to be worn away, [so long will] the merit recompense the raising [of this shrine].This allegory for a near endless time span is taken from the Treatise on the Great Perfection of Wisdom (Da zhidu lun 大智度論), see T#1509, 25: 339b23–24: 又如方百由旬石，有人百歲持迦尸輕軟疊衣一來拂之；石盡，劫猶不澌。 Mount Gṛdhrakūṭa Mount Gṛdhrakūṭa was one of the Buddha’s favorite places for preaching the Dharma. springs forth once more [from the ground]; The use of the expression “gushing forth” (yong chu 涌出) here is noteworthy. As explained on , this term stems from the Lotus Sutra, which describes the miraculous appearance of innumerable bodhisattvas “gushing forth from the ground” (cong di yong chu 從地涌出) to protect the sutra after the Buddha’s extinction. Therefore, the use of “gushing forth” implies the efficacious qualities of the dedicated shrine as a religious monument. and the Pure Land of [the Buddha of] Immeasurable LifeThe Buddha of Immeasurable Life (Wuliangshou Fo 無量壽佛) refers to Buddha Amitāyus, a figure which has over time been identified with Amitābha, the name of which means “Immeasurable Light.” The present inscription testifies to this pro­cess, when the depicted Buddha image is named “Amitābha” 彌陀, and his pure land “Pure Land of Immeasurable Life” 無量壽國. is ever before our very eyes.Again, the inscription stresses that the work that was created is not different from the true pure land of the Buddha. The inscription [in verse] reads:</p>
+                <p>The Commandant to the Right of Gate Surveillance,See in the present volume. the Vice Commandant to the Right of the Merit Guard, Acting as Vice Commandant of the Metropolitan Guards to the Left and Right, Director of the Palace of Lasting Pleasure,The Palace of Lasting Pleasure (Changle Gong 長樂宫) was once part of the south-eastern quarter of Han Chang’an. It became part of the Sui and Tang palace city and was renovated, see 62, note 20. The Directorate of the Park of Lasting Pleasure (Changle jian 長樂監) was one of four directorates in charge of maintaining the imperial parks in the four quadrants of Tang Ch’ang-an. The former Han Palace of Lasting Pleasure was located in the southern quadrant, see 115. the Regional Chief of Dingzhou, the Supreme Pillar of State, the Dynasty Founding Viscount of Yanling County, Qi Shiyuan; his great grandfather was [Qi] Chang, General Who Calms the South of the [Wei] dynasty,The illegible character in front of General Who Calms the South (ping nan jiangjun 平南將軍) must be the name of a dynasty, parallel to the titles of the grandfather [Qi] En and the father [Qi] Xian below. 62, note 23, identifies the General Who Calms the South as a title of the Northern Wei 北魏 dynasty (385–535). and Governor of Ru’nan Commandery in Yuzhou;Yuzhou is located in the south of present Henan Province. his grandfather was [Qi] En, Chief Stuart of Provisions of the Qi dynasty; his father was [Qi] Xian, Sectarial Aide at [Xing]zhou 62, note 25, adopts the reading Xing 荆 for the unclear character in front of zhou 州, and thus identifies Xing­zhou 刑州 with the present city of Xingtai 邢臺 in Hebei Province. under the Sui dynasty; his elder brother is [Qi] Ao, [who served as] Military Administrator of Luzhou 62, note 26, identifies Luzhou 盧州 with present Luzhou 盧州 in Anhui Province. under the Sui dynasty; his wife, née Lü, is Mistress of Yanling Commandery,“Mistress” (junjun 郡君) is a Tang nobility title granted to females. Lesser Preceptor to the Prince and Standby Guard to the Right; his son is [Qi] Shiwu, Tomb Attendant of Empress Wende [601–636]; 136–138, relates an incident reported in juan 97: 5–5b and juan 194: 6123, which reveals the modest size of the Xian Mausoleum compared to Emperor Taizong’s 唐太宗 (r. 626–649) Zhao Mausoleum 昭陵, where his beloved Empress Wende was interred. [moreover, there are] his sons [Qi] Shiwen, [Qi] Shicai, [Qi] Shigui, and his grandsons [Qi] Shen’gan, [Qi] Shenfa, and [Qi] Shenyu. Those [family members] that come after [Qi] Shiwen are yet too young to serve. [Qi Shiyuan’s] eldest daughter is the wife of He Yi, Adjutant of Panshui Garrison; they have a baby daughter.</p>
+                <p>[Thus, Qi] Shiyuan from early on continued [the family’s] illustrious heritage, adding to the good fortune of his ancestors. When serving as Palace Guard in the ladies’ quarters of the palace during the kaihuang 開皇 era (581–600), he asked to be allocated to the Bureau of Military Appointments in order to gain a position of rank and title. He long languished in service in the armory, and was not able to indulge his literary inclinations. At the end of the daye 大業 era (605–618), when the Heavenly Principle cast off the moorings [of the world],Like the “thunderous quaking of the royal court” above (see note above), this is a metaphor for the transfer of the Heavenly Mandate from the Sui to the Tang. The “moorings” (niu 紐) are those which are thought to anchor the corners of the flat, square earth in the dome of Heaven; when these moorings are cast off, the world is doomed. The decline of a dynasty was believed to threaten the cosmic balance, which can only be restored by Heaven granting anew its mandate to another, more qualified ruler. [Qi Shiyuan] had the good fortune to meet with the founder [of the new dynasty] and was blessed to join in its formation. He achieved the principal merit of assisting in the [gaining of] the Mandate of Heaven; he accomplished the vast deed of apportioning the land [among those who followed Gaozu]. When he first [allied himself with] the banner of righteousness, he was bestowed with [the office of] Grand Master for Proper Consultation, and Military Commander of the First Unit to the Left. From within the royal tent, he decided victories a thousand miles away; on the battlefield, he was an adversary to ten thousand men. When his rewards and praises had piled high, he received [the order to] maintain the Gates of the Heavenly Palace; [in this way,] he always received crucial commissions, for more than thirty years.</p>
+                <p>When Emperor Taiwu’s life came to an end and he mounted the clouds, [Qi Shiyuan] received the imperial command to contribute his service [to the emperor] at the Xian Mausoleum, and never to leave, in life nor in death. Thereupon, he was granted a tomb a thousand steps behind the mausoleum. Since proper etiquette [in the relation] of ruler and subject has thus been fulfilled, I hope to extend the sincerity of [the ruler’s] loyalty and [the subject’s] filial piety. In front, [a monument to] the great achievements [of the emperor] was erected; in the rear, [a monument was erected to] preserve correct mindfulness.“Front” and “rear” may refer to the spatial relation between the emperor’s tomb tumulus and the Buddhist shrine in the northeastern corner of the enclosing wall. A eulogy was composed in recompense for [the emperor’s] virtues, and the stone was cut to record his grace. Thus, [a work was accomplished] which will, for ten thousand years and on to eternity, [remain] tranquil and never perish.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

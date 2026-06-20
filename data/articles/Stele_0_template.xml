@@ -1,0 +1,48 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Stele ... from ... date</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>30.07.2013</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>file established</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="Stele_xx">
+        <body>
+            <div xml:lang="zh">
+                <head/>
+                <div rend="onecolumn">
+                    <head>概述</head>
+                    <p/>
+                    <ab>
+                        <abbr/>
+                    </ab>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head/>
+                <div rend="onecolumn">
+                    <head>Overview</head>
+                    <p/>
+                    <ab>
+                        <abbr/>
+                    </ab>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

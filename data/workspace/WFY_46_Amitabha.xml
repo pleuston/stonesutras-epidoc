@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="WFY_46_Amitabha">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">WFY_46_Amitabha</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>WFY_46（摩崖原石）</repository>
+                        <idno type="inventory">WFY_46_Amitabha</idno>
+                        <idno type="EDEp">WFY_46_Amitabha</idno>
+                        <idno type="jinshi">sutra-000373</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>WFY_46_Amitabha</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-groveoftherecliningbuddha"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="">rubbing</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:WFY_46_Amitabha"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《佛說阿彌陀經》46號窟<foreign xml:lang="en">f</foreign> 壁 <foreign xml:lang="en">Cave 46, wall f</foreign>
+<lb n="84"/>
+<lb n="T12n0366_0346b25"/><g>佛</g><g>說</g>阿<g>弥</g><g>陁</g><g>經</g>以下錄文根據石窟壁上刻經轉錄，並以《大正藏》本《佛說阿彌陀經》（T#366, 12:346b24－348b18）對勘補充。文字存異之處，腳註出校。關於字形與補充文字的處理，詳見本卷卷首“凡例”。
+<lb n="T12n0366_0346b28"/>如是我聞：一時<g>佛</g>在<g>舍</g><g>衛</g><g>國</g><g>祇</g>樹給<g>孤</g>
+<lb n="T12n0366_0346b29"/>獨<g>園</g>，<g>與</g>大比丘<g>衆</g>千二百五十人俱，
+<lb n="85"/><g>皆</g>是
+<lb n="T12n0366_0346c01"/>大<g>阿</g>羅<g>漢</g>，<g>衆</g><g>所</g>知<g>識</g>── 長<g>老</g><g>舍</g>利<g>弗</g>、摩訶目
+<lb n="T12n0366_0346c02"/><g>揵</g>連、摩訶迦葉、摩訶迦<g>旃</g><g>延</g>、摩訶<g>俱</g><g>絺</g>
+<lb n="T12n0366_0346c03"/>羅、<g>離</g><g>婆</g>多、周利槃房山石經0074本作 “般” 字。<g>陁</g>迦、<g>難</g><g>陁</g>、阿難<g>陁</g>、羅<g>睺</g>
+<lb n="T12n0366_0346c04"/>羅、<g>憍</g>梵<g>波</g>提、<g>賓</g>頭<g>盧</g><g>頗</g>羅<g>堕</g>、迦<g>留</g><g>陁</g><g>夷</g>、摩訶
+<lb n="T12n0366_0346c05"/><g>劫</g><g>賓</g><g>那</g>、<g>薄</g>拘房山石經0074本、《流佈本》作 “拘” 字。羅、<g>阿</g><g>㝹</g><g>樓</g>馱，如是<g>等</g>諸大<g>弟</g>
+<lb n="T12n0366_0346c06"/>子并諸<g>菩</g><g>薩</g>摩訶<g>薩</g>──文<g>殊</g><g>師</g>利法王子、阿 
+<lb n="T12n0366_0346c07"/><g>逸</g>多<g>菩</g><g>薩</g>、<g>乾</g><g>陁</g>訶提<g>菩</g><g>薩</g>、常精進<g>菩</g><g>薩</g>， <g>與</g>
+<lb n="T12n0366_0346c08"/>如是<g>等</g>諸大<g>菩</g><g>薩</g>
+<lb n="86"/>及<g>釋</g>提桓<g>囙</g><g>等</g><g>无</g>量諸天
+<lb n="T12n0366_0346c09"/>大<g>衆</g>。 
+<lb n="T12n0366_0346c10"/><g>尒</g>時，<g>佛</g>告長老<g>舍</g>利<g>弗</g>：“<g>從</g>是西方<g>過</g>十<g>万</g>億
+<lb n="T12n0366_0346c11"/><g>佛</g><g>圡</g>，有世<g>界</g><g>名</g>曰‘<g>極</g>樂’，其<g>圡</g>有<g>佛</g>，<g>号</g><g>阿</g>
+<lb n="T12n0366_0346c12"/><g>弥</g><g>陁</g>，<g>今</g>現在<g>說</g>法。<g>舍</g>利<g>弗</g>！<g>彼</g><g>圡</g>何故<g>名</g>為‘<g>極</g>
+<lb n="T12n0366_0346c13"/>樂’？其<g>國</g><g>衆</g>生，<g>无</g>有<g>衆</g><g>苦</g>，但<g>受</g>諸樂，<g>故</g><g>名</g> ‘<g>極</g>
+<lb n="T12n0366_0346c14"/>樂’。又<g>舍</g>利<g>弗</g>！<g>極</g>樂<g>國</g><g>圡</g>，七重蘭楯、七重羅 
+<lb n="T12n0366_0346c15"/><g>網</g>、七重行樹，<g>皆</g>是<g>四</g><g>寳</g>， 周<g>匝</g><g>圍</g>繞，房山石經0074本作 “遶” 字。是<g>故</g><g>彼</g><g>國</g>
+<lb n="T12n0366_0346c16"/><g>名</g>曰‘<g>極</g>樂’。又舍利<g>弗</g>！<g>極</g>樂<g>國</g><g>圡</g>，有七<g>寳</g>池，
+<lb n="T12n0366_0347a01"/>八<g>功</g><g>徳</g>水，<g>充</g><g>滿</g>其 
+<lb n="87"/>中，池<g>底</g><g>純</g>以金<g>沙</g>布地。 
+<lb n="T12n0366_0347a02"/><g>四</g><g>邊</g><g>階</g><g>道</g>，金、銀、<g>琉</g><g>璃</g>、<g>頗</g>梨《流佈本》作 “玻瓈” 字。合<g>成</g>。上有<g>樓</g><g>閣</g>， 
+<lb n="T12n0366_0347a03"/><g>亦</g><g>以</g>金、銀、<g>琉</g><g>璃</g>、<g>頗</g><g>梨</g>、車<g>璖</g>、《流佈本》作 “硨磲” 字。赤珠、馬<g>瑙</g>《流佈本》作 “碼碯” 字。而
+<lb n="T12n0366_0347a04"/><g>嚴</g><g>飾</g>之。池中蓮<g>華</g>，“<g>華</g>”，通“花”。《大正藏》本作“花”。大如車輪，青<g>色</g>青光，<g>黃</g>
+<lb n="T12n0366_0347a05"/><g>色</g><g>黃</g>光，赤<g>色</g>赤光，白<g>色</g>白光，<g>微</g><g>妙</g>香<g>潔</g>。舍利
+<lb n="T12n0366_0347a06"/><g>弗</g>！<g>極</g>樂<g>國</g><g>圡</g>， <g>成</g><g>就</g>如是<g>功</g><g>徳</g><g>莊</g><g>嚴</g>。 
+<lb n="T12n0366_0347a07"/>又<g>舍</g>利<g>弗</g>！彼<g>佛</g><g>國</g><g>圡</g>，常作天樂，<g>黃</g>金為地，
+<lb n="T12n0366_0347a08"/>晝<g>夜</g>六時而雨<g>曼</g><g>陁</g>羅華。其<g>國</g><g>衆</g>生，常
+<lb n="T12n0366_0347a09"/>以清<g>旦</g>，<g>各</g>以衣<g>裓</g><g>盛</g><g>衆</g><g>妙</g>華，供養他方十
+<lb n="T12n0366_0347a10"/><g>万</g>億
+<lb n="88"/><g>佛</g>；即以食時，<g>還</g>到<g>本</g><g>國</g>，<g>飯</g>食<g>經</g>行。<g>舍</g>
+<lb n="T12n0366_0347a11"/>利<g>弗</g>！<g>極</g>樂<g>國</g><g>圡</g>， <g>成</g><g>就</g>如是<g>功</g><g>徳</g><g>莊</g><g>嚴</g>。
+<lb n="T12n0366_0347a12"/><g>復</g><g>次</g>， <g>舍</g>利<g>弗</g>！<g>彼</g><g>國</g>常有種種<g>奇</g><g>妙</g><g>雜</g><g>色</g>之<g>鳥</g>，
+<lb n="T12n0366_0347a13"/>白<g>鸖</g>、孔<g>雀</g>、<g>鸚</g><g>鵡</g>、<g>舍</g>利、迦<g>陵</g><g>頻</g>伽、共命之<g>鳥</g>。 
+<lb n="T12n0366_0347a14"/>是諸<g>衆</g><g>鳥</g>，晝<g>夜</g>六時出和雅音，其音<g>演</g><g>暢</g>
+<lb n="T12n0366_0347a15"/>五根、五力、七<g>菩</g>提<g>分</g>、八聖<g>道</g><g>分</g>如是<g>等</g>法。其 
+<lb n="T12n0366_0347a16"/><g>圡</g><g>衆</g>生聞是音<g>已</g>，<g>皆</g><g>悉</g><g>念</g><g>佛</g>、<g>念</g>法、<g>念</g><g>僧</g>。<g>舍</g>
+<lb n="T12n0366_0347a17"/>利<g>弗</g>！汝勿謂‘<g>此</g><g>鳥</g>實是罪<g>報</g><g>所</g>生’。<g>所</g>以者
+<lb n="T12n0366_0347a18"/>何？<g>彼</g><g>佛</g><g>國</g><g>圡</g><g>无</g>
+<lb n="89"/>三<g>惡</g><g>趣</g>。<g>舍</g>利<g>弗</g>！其<g>佛</g><g>國</g>
+<lb n="T12n0366_0347a19"/><g>圡</g>，尚<g>无</g>三<g>惡</g><g>道</g>之<g>名</g>，何<g>况</g>有實？是諸<g>衆</g><g>鳥</g>， 
+<lb n="T12n0366_0347a20"/><g>皆</g>是阿<g>弥</g><g>陁</g><g>佛</g>欲令法音宣<g>流</g><g>變</g>化<g>所</g>作。
+<lb n="T12n0366_0347a21"/><g>舍</g>利<g>弗</g>！<g>彼</g><g>佛</g><g>國</g><g>圡</g>， <g>微</g>風吹動，諸<g>寳</g>行樹及<g>寳</g>
+<lb n="T12n0366_0347a22"/>羅<g>網</g>出<g>微</g><g>妙</g>音，<g>譬</g>如百千種樂同時俱作。 
+<lb n="T12n0366_0347a23"/>聞是音者<g>，皆</g>自然生<g>念</g><g>佛</g>、<g>念</g>法、<g>念</g><g>僧</g>之心。 
+<lb n="T12n0366_0347a24"/><g>舍</g>利<g>佛</g>！其<g>佛</g><g>國</g><g>圡</g>， <g>成</g><g>就</g>如是<g>功</g><g>徳</g><g>莊</g><g>嚴</g>。 
+<lb n="T12n0366_0347a25"/><g>舍</g>利<g>弗</g>！<g>扵</g>汝意云何？<supplied reason="lost">彼佛何故</supplied><g>号</g>阿<g>弥</g><g>陁</g>？ 
+<lb n="T12n0366_0347a26"/><g>舍</g>利<g>弗</g>！<g>彼</g><g>佛</g>光<g>眀</g><g>无</g>
+<lb n="90"/>量，<g>照</g>十方<g>國</g><g>无</g><g>所</g><g>鄣</g>
+<lb n="T12n0366_0347a27"/><g>礙</g>，是<g>故</g><g>号</g>為阿<g>弥</g><g>陁</g>。又<g>舍</g>利<g>弗</g>！<g>彼</g><g>佛</g><g>壽</g>命
+<lb n="T12n0366_0347a28"/>及其人<g>民</g>，<g>无</g>量<g>无</g><g>邊</g><g>阿</g><g>僧</g><g>祇</g>劫，<g>故</g><g>名</g>阿<g>弥</g>
+<lb n="T12n0366_0347a29"/><g>陁</g>。<g>舍</g>利<g>弗</g>！阿<g>弥</g><g>陁</g><g>佛</g><g>成</g><g>佛</g><g>已</g><g>来</g>， <g>扵</g><g>今</g>十<g>劫</g>。又
+<lb n="T12n0366_0347b01"/><g>舍</g>利<g>弗</g>！<g>彼</g><g>國</g>有<g>无</g>量<g>无</g><g>邊</g><g>聲</g>聞<g>弟</g>子，皆是<g>阿</g>羅
+<lb n="T12n0366_0347b02"/><g>漢</g>，非是<g>算</g><g>數</g>之<g>所</g>能知。諸<g>菩</g><g>薩</g>《流佈本》作 “菩薩眾” 字。<g>亦</g>如是。
+<lb n="T12n0366_0347b03"/><g>舍</g>利<g>佛</g>！<g>彼</g><g>佛</g>國<g>圡</g>， <g>成</g><g>就</g>如是<g>功</g><g>徳</g><g>莊</g><g>嚴</g>。 
+<lb n="T12n0366_0347b04"/>又<g>舍</g>利<g>弗</g>！<g>極</g>樂<g>國</g><supplied reason="lost">圡衆生生者，</supplied><g>皆</g>是阿<g>鞞</g><g>跋</g>
+<lb n="T12n0366_0347b05"/><g>致</g>，其中多有一生<g>補</g>
+<lb n="91"/><g>處</g>， 其<g>數</g><g>甚</g>多，非是
+<lb n="T12n0366_0347b06"/><g>算</g><g>數</g><g>所</g>能知之，但可以<g>无</g>量<g>无</g><g>邊</g>阿<g>僧</g><g>祇</g>
+<lb n="T12n0366_0347b07"/><g>劫</g><g>說</g>。<g>舍</g>利<g>弗</g>！<g>衆</g>生聞者，應當<g>發</g><g>願</g>，<g>願</g>生
+<lb n="T12n0366_0347b08"/><g>彼</g><g>國</g>。<g>所</g>以者何？<g>得</g><g>與</g>如是諸上<g>善</g>人俱<g>會</g>
+<lb n="T12n0366_0347b09"/>一<g>處</g>。 <g>舍</g>利<g>弗</g>！不可以<g>少</g><g>善</g>根<g>福</g><g>徳</g><g>囙</g><g>緣</g>，<g>得</g>
+<lb n="T12n0366_0347b10"/>生<g>彼</g><g>國</g>。<g>舍</g>利<g>弗</g>！<g>若</g>有<g>善</g><g>男</g>子、<g>善</g>女人聞<g>說</g>
+<lb n="T12n0366_0347b11"/>阿<g>弥</g><g>陁</g><g>佛</g>，執持名<g>号</g>，<g>若</g>一日、<g>若</g>二日、<g>若</g>三
+<lb n="T12n0366_0347b12"/>日、<g>若</g><g>四</g>日、<g>若</g>五日、<g>若</g>六日、<g>若</g>七日，一心
+<lb n="T12n0366_0347b13"/><g>不</g><g>乱</g>， 諸罪消<g>滅</g>，即<supplied reason="lost">是多功德、</supplied>此處以元照《佛說阿彌陀經義疏》（ T#1761, 37:356b13－363c06）補出。多<g>善</g>根、多<g>福</g><g>徳</g><g>囙</g><g>緣</g>。 石刻本作“諸罪消滅即□□□□多善根多福徳囙緣”字，《大正藏》本、房山石經0074本此處無此十七字。 其人<g>臨</g>命終
+<lb n="92"/>時，阿<g>弥</g><g>陁</g><g>佛</g><g>與</g>諸聖<g>衆</g>
+<lb n="T12n0366_0347b14"/>現在其前。是人終時，心不顛倒，即<g>得</g><g>往</g>生
+<lb n="T12n0366_0347b15"/><g>阿</g><g>弥</g><g>陁</g><g>佛</g><g>極</g>樂<g>國</g><g>圡</g>。<g>舍</g>利<g>弗</g>！<g>我</g>見是利，<g>故</g>
+<lb n="T12n0366_0347b16"/><g>說</g><g>此</g>言：‘<g>若</g>有<g>衆</g>生聞是<g>說</g>者，應當<g>發</g><g>願</g>
+<lb n="T12n0366_0347b17"/>生<g>彼</g><g>國</g><g>圡</g>。’ 
+<lb n="T12n0366_0347b18"/><g>舍</g>利<g>弗</g>！如<g>我</g><g>今</g>者，<g>讚</g><g>歎</g><g>阿</g><g>弥</g><g>陁</g><g>佛</g><g>不</g>可思<g>議</g>
+<lb n="T12n0366_0347b19"/><g>功</g><g>徳</g>，東方<g>亦</g>有<g>阿</g><g>閦</g><g>鞞</g><g>佛</g>、<g>須</g><g>弥</g>相<g>佛</g>、大<g>須</g>
+<lb n="T12n0366_0347b20"/><g>弥</g><g>佛</g>、<g>須</g><g>弥</g>光<g>佛</g>、<g>妙</g>音佛如是<g>等</g>恒河<g>沙</g><g>數</g>諸
+<lb n="T12n0366_0347b21"/><g>佛</g>，<g>各</g><g>扵</g>其<g>國</g>出<g>廣</g>長<g>舌</g>相，<supplied reason="lost">遍覆三千大</supplied>千 
+<lb n="T12n0366_0347b22"/>世<g>界</g>，<g>說</g><g>誠</g>實言：‘汝<g>等</g><g>衆</g>生！當
+<lb n="93"/>信是<g>稱</g><g>讚</g>
+<lb n="T12n0366_0347b23"/><g>不</g>可思議<g>功</g><g>徳</g>一<g>切</g>諸<g>所</g><g>護</g><g>念</g><g>經</g>。’ 
+<lb n="T12n0366_0347b24"/><g>舍</g>利<g>弗</g>！南方世<g>界</g>有日月燈<g>佛</g>、<g>名</g>聞光<g>佛</g>、 
+<lb n="T12n0366_0347b25"/>大<g>焰</g>肩<g>佛</g>、<g>須</g><g>弥</g>燈<g>佛</g>、<g>无</g>量精進<g>佛</g>如是<g>等</g>恒
+<lb n="T12n0366_0347b26"/>河<g>沙</g><g>數</g>諸<g>佛</g>，<g>各</g><g>扵</g>其<g>國</g>出<g>廣</g>長<g>舌</g>相，遍<g>覆</g>
+<lb n="T12n0366_0347b27"/>三千大千世<g>界</g>，<g>說</g><g>誠</g>實言：‘汝<g>等</g><g>衆</g>生！當信 
+<lb n="T12n0366_0347b28"/>是<g>稱</g><g>讚</g><g>不</g>可思<g>議</g><g>功</g><g>徳</g>一<g>切</g>諸<g>佛</g><g>所</g><g>護</g><g>念</g><g>經</g>。’ 
+<lb n="T12n0366_0347b29"/><g>舍</g>利<g>佛</g>！<g>西</g>方世<g>界</g>有<g>无</g>量<g>壽</g><g>佛</g>、<g>无</g>量相<g>佛</g>、
+<lb n="T12n0366_0347c01"/><g>无</g>量<g>憧</g><g>佛</g>、大光<supplied reason="lost">佛、大明佛、</supplied><g>寳</g>相<g>佛</g>、<g>淨</g>光<g>佛</g>
+<lb n="T12n0366_0347c02"/>如是<g>等</g>恒河<g>沙</g>
+<lb n="94"/><g>數</g>諸<g>佛</g>，<g>各</g><g>扵</g>其<g>國</g>出<g>廣</g>長 
+<lb n="T12n0366_0347c03"/><g>舌</g>相，遍<g>覆</g>三千大千世<g>界</g>，<g>說</g><g>誠</g>實言：‘汝<g>等</g>
+<lb n="T12n0366_0347c04"/><g>衆</g>生！當信是<g>稱</g><g>讚</g><g>不</g>可思<g>議</g><g>功</g><g>徳</g>一<g>切</g>諸<g>佛</g>
+<lb n="T12n0366_0347c05"/><g>所</g><g>護</g><g>念</g><g>經</g>。’ 
+<lb n="T12n0366_0347c06"/><g>舍</g>利<g>弗</g>！北方世<g>界</g>有<g>焰</g>肩<g>佛</g>、<g>最</g><g>勝</g>音<g>佛</g>、<g>難</g><g>阻</g><g>佛</g>、日生<g>佛</g>、<g>網</g><g>眀</g><g>佛</g>如是<g>等</g>恒河<g>沙</g><g>數</g>諸
+<lb n="T12n0366_0347c08"/><g>佛</g>，<g>各</g><g>扵</g>其<g>國</g>出<g>廣</g>長<g>舌</g>相，遍<g>覆</g>三千大千
+<lb n="T12n0366_0347c09"/>世<g>界</g>，<g>說</g><g>誠</g>實言：‘汝<g>等</g><g>衆</g>生！當信是<g>稱</g><g>讚</g><g>不</g>
+<lb n="T12n0366_0347c10"/>可思議<g>功</g><g>徳</g>一<g>切</g>諸<g>佛</g><g>所</g><g>護</g><supplied reason="lost">念經。’舍利</supplied><g>弗</g>！下方世<g>界</g>有<g>師</g>子<g>佛</g>、<g>名</g>聞<g>佛</g>、<g>名</g>光
+<lb n="95"/>
+<lb n="T12n0366_0347c12"/><g>佛</g>、<g>達</g>摩<g>佛</g>、法<g>憧</g><g>佛</g>、持法<g>佛</g>如是<g>等</g>恒河
+<lb n="T12n0366_0347c13"/><g>沙</g><g>數</g>諸<g>佛</g>，<g>各</g><g>扵</g>其<g>國</g>出<g>廣</g>長<g>舌</g>相，遍<g>覆</g>三
+<lb n="T12n0366_0347c14"/>千大千世<g>界</g>，<g>說</g><g>誠</g>實言：‘汝<g>等</g><g>衆</g>生！當信是 
+<lb n="T12n0366_0347c15"/><g>稱</g><g>讚</g>不可思<g>議</g><g>功</g><g>徳</g>一<g>切</g>諸<g>佛</g><g>所</g><g>護</g><g>念</g><g>經</g>。’ 
+<lb n="T12n0366_0347c16"/><g>舍</g>利<g>弗</g>！上方世<g>界</g>有<supplied reason="lost">梵音</supplied><g>佛</g>、宿王<g>佛</g>、香上 
+<lb n="T12n0366_0348a01"/><g>佛</g>、香光佛、大焰肩<g>佛</g>、<g>雜</g><g>色</g><g>寳</g>華<g>嚴</g>身<g>佛</g>、<g>娑</g>羅
+<lb n="T12n0366_0348a02"/>樹王<g>佛</g>、<g>寳</g>華<g>徳</g><g>佛</g>、見一<g>切</g>義<g>佛</g>、如<g>須</g><g>弥</g>山<g>佛</g>
+<lb n="T12n0366_0348a03"/>如是<supplied reason="lost">等恒河沙</supplied><g>數</g>諸<g>佛</g>，<g>各</g><g>扵</g><supplied reason="lost">其國</supplied>出<g>廣</g>長
+<lb n="T12n0366_0348a04"/>舌相，遍
+<lb n="96"/><g>覆</g>三千大千世界“界”字下半部分未刻。，<g>說</g><g>誠</g>實言：‘汝<g>等</g>
+<lb n="T12n0366_0348a05"/><g>衆</g>生！當信是<g>稱</g><g>讚</g><g>不</g>可思議<g>功</g><g>徳</g>一<g>切</g>諸<g>佛</g>
+<lb n="T12n0366_0348a06"/><g>所</g><g>護</g><g>念</g><g>經</g>。’
+<lb n="T12n0366_0348a07"/><g>舍</g>利<g>弗</g>！<g>扵</g>汝意云何？何<supplied reason="lost">故</supplied>名‘一<g>切</g>諸<g>佛</g>
+<lb n="T12n0366_0348a08"/><g>所</g><g>護</g><g>念</g><g>經</g>’？<g>舍</g>利<g>弗</g>！<g>若</g>有<g>善</g><g>男</g>子、<g>善</g>女人聞
+<lb n="T12n0366_0348a09"/>是諸佛所說 <supplied reason="lost">名及經名</supplied>者， <supplied reason="lost">是諸善男子、善女人皆為一切諸佛共所護念，皆得不退</supplied>轉<supplied reason="lost">扵阿耨多</supplied>羅<supplied reason="lost">三藐三菩提。是故舍利弗！ 汝等皆當信受我語及諸佛所說。 舍利弗！若有人已發</supplied>
+<lb n="97"/><g>願</g>、今<g>發</g><g>願</g>、當<g>發</g><g>願</g>，欲
+<lb n="T12n0366_0348a14"/>生阿<g>弥</g><g>陁</g><g>佛</g><g>國</g>者，是諸人<g>等</g>， <g>皆</g><g>得</g><g>不</g><g>退</g><g>轉</g>
+<lb n="T12n0366_0348a15"/><g>扵</g>阿<g>耨</g>多羅三<g>藐</g>三<g>菩</g>提，<g>扵</g>彼<g>國</g><g>圡</g><g>若</g><g>已</g>生、 
+<lb n="T12n0366_0348a16"/><g>若</g><g>今</g>生、<g>若</g>當生。是<g>故</g><g>舍</g>利<g>弗</g>！諸<g>善</g><g>男</g>子、<g>善</g>女
+<lb n="T12n0366_0348a17"/>人<g>若</g>有信者，應當<g>發</g><g>願</g>生<supplied reason="lost">彼國圡。 舍利弗！如</supplied>我今<supplied reason="lost">者，稱讚諸佛不可思議功徳，彼諸佛等，亦稱說我不可思議功徳，而作是言：‘釋迦牟尼佛能為甚難希有之事，能扵娑婆國圡，五濁</supplied>
+<lb n="98"/><g>惡</g>世， <g>劫</g>濁、見濁、煩<g>惱</g>
+<lb n="T12n0366_0348a22"/>濁、<g>衆</g>生濁、命濁中，<g>得</g>阿<g>耨</g>多羅三<g>藐</g>三<g>菩</g>提， 
+<lb n="T12n0366_0348a23"/>為諸<g>衆</g>生<g>說</g>是一<g>切</g>世<g>閒</g><g>難</g>信之法。’<g>舍</g>利<g>弗</g>！
+<lb n="T12n0366_0348a24"/>當知<g>我</g><g>扵</g>五濁<g>惡</g>世行<g>此</g><g>難</g><g>事</g>，<g>得</g>阿<g>耨</g>多
+<lb n="T12n0366_0348a25"/>羅三<g>藐</g>三<g>菩</g>提，為一<g>切</g><g>閒</g>世<g>說</g><g>此</g><g>難</g>信<supplied reason="lost">之法，是為甚難。”</supplied><g>佛</g><g>說</g><supplied reason="lost">此經已，舍利弗及諸比丘，一切世間天、人、阿修羅等，聞佛所說，歡喜信受。 作禮而去</supplied>經文校對：項目研究組
+</ab>
+            </div>
+            <div type="apparatus"/>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JS_16.1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">支鍋石《諸行無常偈》</title>
+                <title xml:lang="en">The Verse of Impermanence of All Conditioned Phenomena on Pot Stand Rocks</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JS（摩崖原石）</repository>
+                        <idno type="inventory">JS_16.1</idno>
+                        <idno type="EDEp">JS_16.1</idno>
+                        <idno type="jinshi">sutra-000139</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>The Verse of Impermanence of All Conditioned Phenomena on Pot Stand Rocks</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="170"/>
+                                        <height quantity="122"/>
+                                    </dimensions>
+                                </support>
+                                <condition>佚失 / stone lost</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="4" writtenLines="4" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法和“U”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="17" max="27"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0575" n="武平六年紀年" when-custom="武平:6" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">武平六年紀年</origDate>
+                            <origPlace corresp="place-jian"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of the first column of JS 16.1 with one character of JS 16.3 at the foot. Shandong Museum in Jinan; photograph taken in 2005. Published in 90.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">1, 19: 14483</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">469</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">136</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9247</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">33</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">254–255</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">14–15</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">288</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">91</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 55</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14483a</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">469a</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14194a</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 35</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21152b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">136a</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9247</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">295</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">33</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">4－5</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">254－255</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">205－206</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">14－15</citedRange></bibl>
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">53</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">93</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2015a"/><citedRange unit="page">55</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="JS_16.1_reconstruction.jpg">Reconstruction of JS 16.1 with rubbing A of JS 16.1 on the right (one character of JS 16.3 at the foot of the column), and the right part of rubbing B on the left. Missing rubbings supplemented by unicode characters</ref></bibl>
+                        <bibl><ref target="JS_16.1_A_B.jpg">Rubbing A of JS 16.1(with JS 16.3) to the right, and rubbing B with part of JS 16.1 and part of JS 16.2 to the left</ref></bibl>
+                        <bibl><ref target="JS_16.2_Sun.tif">Transcription of JS 16.1, JS 16.3 and JS 16.2 in three sections by Sun Baotian. The characters in black can be matched to surviving rubbings, while those in grey cannot.</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JS_16.1"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>諸行<g>无</g>常，
+<lb n="02"/><supplied reason="lost">是生滅法。</supplied>
+<lb n="03"/>生滅<supplied reason="lost">滅已，</supplied>
+<lb n="04"/><g>寂</g>滅<supplied reason="lost">爲樂。</supplied>
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>All conditioned phenomena are impermanent; this is the Law of birth and extinction. After birth and extinction have been extinguished, tranquil extinction is bliss.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

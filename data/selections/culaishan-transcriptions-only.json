@@ -1,0 +1,10 @@
+{
+  "toc": "culaishan",
+  "name": "transcriptions-only",
+  "description": "A reading edition — headings + transcription + translation only. No images, apparatus, properties, references or bibliography.",
+  "sections": { "frontMatter": true, "toc": true, "catalogue": true, "bibliography": false, "plates": false },
+  "defaults": { "components": ["header", "transcription", "translation"] },
+  "overrides": [
+    { "match": { "scope": "all", "component": "apparatus" }, "include": false }
+  ]
+}

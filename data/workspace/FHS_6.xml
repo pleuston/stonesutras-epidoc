@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="FHS_6">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">後梁龍德元年刻銘</title>
+                <title xml:lang="en">Inscription of 921 from the Latter Liang Dynasty</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>FHS（摩崖原石）</repository>
+                        <idno type="inventory">FHS_6</idno>
+                        <idno type="EDEp">FHS_6</idno>
+                        <idno type="jinshi">sutra-000435</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Inscription of 921 from the Latter Liang Dynasty</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="140"/>
+                                        <height quantity="170"/>
+                                    </dimensions>
+                                </support>
+                                <condition>可 / fair</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="15" writtenLines="15" style="writing-mode: vertical-rl">
+                                    <ab>“U”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="0" max="18"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0921" when-custom="武義:2" period="sino:dynasty:wudai" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-fenghuang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of FHS 6. Ningyang County Museum; photograph taken in 2015.</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Qihuanli1999"/><citedRange unit="page">50</citedRange></bibl>
+                        <bibl><ref target="#Yuanmingying2007"/><citedRange unit="page">7: 2247</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Ningyang_xianzhi"/><citedRange unit="page">811</citedRange></bibl>
+                        <bibl><ref target="#YuYong1998"/><citedRange unit="page">1</citedRange></bibl>
+                        <bibl><ref target="#Qihuanli1999"/><citedRange unit="page">50–51</citedRange></bibl>
+                        <bibl><ref target="#lishinianjian1999"/><citedRange unit="page">1</citedRange></bibl>
+                        <bibl><ref target="#YuYong2002"/><citedRange unit="page">34–36</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#Zhouying2003"/><citedRange unit="page">113–114</citedRange></bibl>
+                        <bibl><ref target="#Chenshangjun2005"/><citedRange unit="page">586, note 2</citedRange></bibl>
+                        <bibl><ref target="#ZhouYing2007"/><citedRange unit="page">472–473</citedRange></bibl>
+                        <bibl><ref target="#Yuanmingying2007"/><citedRange unit="page">7: 2246</citedRange></bibl>
+                        <bibl><ref target="#YuYong2008"/><citedRange unit="page">264–265, 268</citedRange></bibl>
+                        <bibl><ref target="#Zhouying2010A"/><citedRange unit="page">46–47</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="FHS_6_Ningyang_IMG_1065.jpg">Rubbing A of FHS 6; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="FHS_6_1_Ningyang_IMG_1075.jpg">Rubbing Aa of FHS 6a; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="FHS_6_1_G7SB7334.jpg">Mount Fenghuang, rock carving FHS 6a; photograph taken in 2007</ref></bibl>
+                        <bibl><ref target="FHS_6_total_G7SB7281.JPG">Mount Fenghuang, rock carving FHS 6; photograph taken in 2007</ref></bibl>
+                        <bibl><ref target="FHS_sc_6_7_IMG_1271.jpg">General view of the boulder with FHS 6 and FHS 6a, with FHS 7 in the background; photograph taken in 2015</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:FHS_6"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="FHS 6a"/>十<g>將</g>馬幸。
+<lb n="01"/>都廂軍頭□□、
+<lb n="02"/>右廂田球、右廂<g>十</g>將程安、
+<lb n="03"/>副都滿全、都虞侯<g>寍</g><g>鐸</g>。
+<lb n="04"/>梁貞明五<g>年</g>，守兗州<g>節</g>度
+<lb n="05"/>張太尉不順，勑□眾黨畚軍。
+<lb n="06"/>正月内，有龍<g>来</g>村百姓吴貴<unclear>礼</unclear><unclear>乱</unclear><unclear>籠</unclear>，
+<lb n="07"/>集人戶置立山寨。至二月九日，有
+<lb n="08"/>天軍使<g>劉</g>太尉<g>統</g><g>領</g>兵事，<g>权</g>伐
+<lb n="09"/><g>塧</g>池<g>蒙</g>。太尉申奏，<unclear>准</unclear><unclear>佳</unclear>。宣受
+<lb n="10"/>太“太 ”，通“泰”字。<g>寧</g>軍<g>節</g>度押衙、<supplied reason="lost">銀</supplied><g>精</g>光禄大夫、
+<lb n="11"/><g>撿</g><g>校</g><g>囯</g>子祭酒、上柱<g>囯</g><g>兼</g>察御史
+<lb n="12"/>大夫。紀年乾化五年（915）的“後梁佑國軍節度押衙銀青光禄大夫檢校國子祭酒兼御史大夫徐州下邳邵國礹墓誌銘”爲此頭銜的釋讀提供了重要的佐證。見中央研究院數位文化中心數位典藏與數位學習國家型科技計畫 。查詢於2016年1月26日。充<g>甑</g>山光緒五年（1879）版《寧陽縣誌》第39a頁，提及一座鳳凰嶺位於九頂山西，原稱甑山。刻銘此處是否指此甑山，抑或刻經址即是甑山，均不詳。寨，<g>將</g>吴貴<unclear>傅</unclear><unclear>得</unclear>，合
+<lb n="13"/>寨老幼小女太。“太 ”，通“泰”字。至龍<g>德</g>元<g>年</g>
+<lb n="14"/><g>嵗</g>次辛<g>巳</g>，九月癸未，九日辛卯，<g>与</g>諸節□
+<lb n="15"/>合<unclear>村</unclear><unclear>針</unclear>人<g>等</g>奏賽<g>圡</g>地。
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem>□□</lem><rdg wit="Qihuanli">領□□</rdg></app>
+<app><lem>安</lem><rdg wit="Qihuanli">雷</rdg></app>
+<app><lem>寍</lem><rdg wit="Qihuanli">□</rdg></app>
+<app><lem>眾</lem><rdg wit="Qihuanli">□</rdg></app>
+<app><lem>事</lem><rdg wit="Qihuanli">軍</rdg></app>
+<app><lem>权伐</lem><rdg wit="Qihuanli">馭使</rdg></app>
+<app><lem>塧</lem><rdg wit="Qihuanli">結</rdg></app>
+<app><lem>太尉</lem><rdg wit="Qihuanli">□□太尉</rdg></app>
+<app><lem>申</lem><rdg wit="Qihuanli">中</rdg></app>
+<app><lem>受</lem><rdg wit="Qihuanli">文</rdg></app>
+<app><lem>押</lem><rdg wit="Qihuanli">見</rdg></app>
+<app><lem>衙</lem><rdg wit="Qihuanli">押</rdg></app>
+<app><lem>銀</lem><rdg wit="Qihuanli">向</rdg></app>
+<app><lem>兼</lem><rdg wit="Qihuanli">都</rdg></app>
+<app><lem>史</lem><rdg wit="Qihuanli">使</rdg></app>
+<app><lem>甑</lem><rdg wit="Qihuanli"/></app>
+<app><lem>幼</lem><rdg wit="Qihuanli">公</rdg></app>
+<app><lem>小</lem><rdg wit="Qihuanli">安</rdg></app>
+<app><lem>女</lem><rdg wit="Qihuanli">□</rdg></app>
+<app><lem>巳</lem><rdg wit="Qihuanli">己</rdg></app>
+<app><lem>節□</lem><rdg wit="Qihuanli">都部</rdg></app>
+<app><lem>合</lem><rdg wit="Qihuanli">給</rdg></app>
+<app><lem>地</lem><rdg wit="Qihuanli">土地文</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>Chief of the Regional Army […], Tian Qiu of the Right Section, File LeaderShijiang 十將 for 什將, the commander of a military squad of 10 soldiers. of the Right Section, Cheng An, Vice Commander-in-chief, Man Quan, Inspector-in-chief, Ning Duo, [and, in addition], File Leader Ma Xing,FHS 6a may have been added to the list of people as an afterthought. [record]: In the fifth year [February 4, 919 – January 23, 920] of the zhenming era of the Latter Liang dynasty [907–923], the Military Commissioner who guarded Yan Prefecture, Grand Commander Zhang did not obey orders, […] recruited a band and prepared military action. During the first month [February 4, – March 4, 919], one of the people from Longlai Village, named Wu Gui, rebelled, brought together householders, and set up a mountain holdout. On the ninth day of the second month [March 13, 919], the Representative of the Imperial Army, Grand Commander Liu, exercising overall control of military affairs, took possession of strategic passes, moats and watercourses. The Grand Commander submitted a report [to the emperor], and was lauded. By decree, he was declared Military Commissioner of the Tai­ning army, Grand Master of Imperial Entertainments with Silver Seal and Blue Ribbon, Honorary Chancellor of the National University, Supreme Pillar of State, concurrently Grand Master of the Investigating Censorate. [We] cleared out the mountain holdout thoroughlyThis interpretation of chong zeng 充甑 is tentative. According to 39a, a certain Phoenix Ridge (Feng­huang Ling 鳳凰嶺), which was originally called Mount Steaming Boiler (Zeng Shan 甑山), is located west of Mount Nine Peaks (Jiuding Shan 九頂山). A mountain with this name is located southeast of the Mount Phoenix range. The inscription FHS 6 might refer to Mount Steaming Boiler; bot it is not clear, whether the site was so named. and captured Wu Gui. All, the old and young, children and women from the mountain holdout were brought to safety. In the first, a xingsi, year of the longde era, on the ninth, a xingmao day, of the ninth month [October 12, 921], which began on a guiwei day, we [mentioned above], together with [the soldiers] and the villagers, submitted a report bidding for the land.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tai_36">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">帥眾《枕流漱石》刻銘，1625年</title>
+                <title xml:lang="en">Shuai Zhong, Pillowing on the Stream and Rinsing on the Rock, 1625</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tai（摩崖原石）</repository>
+                        <idno type="inventory">Tai_36</idno>
+                        <idno type="EDEp">Tai_36</idno>
+                        <idno type="jinshi">sutra-000320</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Shuai Zhong, Pillowing on the Stream and Rinsing on the Rock, 1625</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="276"/>
+                                        <height quantity="71"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="6" writtenLines="1" style="writing-mode: vertical-rl">
+                                    <ab>“U”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="11" max="64"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D36_r_C15_part_IMG_5967.jpg">Mount Tai, rock carving Tai 36; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D36_DSC_0611_cut.jpg">Rubbing of Tai 36, preserved in the Tai’an Museum; photograph taken in 2015</ref></bibl>
+                        <bibl><ref target="Tai_D36_r_C15_part_IMG_5966.jpg">Signature of Tai 36 by Shuai Zhong; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D36_rub_C15_1297.jpg">Date of Tai 36; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="Tai_D36_r_916.jpg">Location of Tai 36 in the row of inscriptions below the waterfall north of the sutra field; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tai_36"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><supplied reason="lost">天啓</supplied>五年仲秋吉。
+<lb n="2"/><g>枕</g>
+<lb n="3"/><g>流</g>
+<lb n="4"/>漱
+<lb n="5"/><g>石</g>。
+<lb n="6"/>南州帥《泰山石刻記》第17b頁，作“天啓五年仲秋吉南州率眾題”。<g>眾</g>題。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>An auspicious day of autumn, fifth year [of the Tianqi era (1625)].</p>
+                <p>Pillowing on the Stream and Rinsing on the Rock.</p>
+                <p>Inscribed by Shuai Zhong of/from the Southern Continent.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="WFY_59_TenWheels">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《佛說禪法略出》</title>
+                <title xml:lang="en">Excerpts from the Meditation Methods Spoken by the Buddha</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>WFY_59（摩崖原石）</repository>
+                        <idno type="inventory">WFY_59_TenWheels</idno>
+                        <idno type="EDEp">WFY_59_TenWheels</idno>
+                        <idno type="jinshi">sutra-000382</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Excerpts from the Meditation Methods Spoken by the Buddha</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-groveoftherecliningbuddha"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="">rubbing</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:WFY_59_TenWheels"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《佛説禪法略出》Excerpts from the Meditation Methods Spoken by the Buddha59號窟<foreign xml:lang="en">f</foreign> 壁 <foreign xml:lang="en">Cave 59, wall f</foreign>
+<lb n="74"/>《大<g>乗</g>大集地<g>蔵</g>十輪<g>經</g>》 卷<g>苐</g>三本録文根據窟壁上石經轉録，第一部分以《大正藏》本《大乘大集地藏十輪經》第三卷“無依行品”第三之一節文（T#411，13：735b13－736a11）對勘出校。關於字形與補充文字的處理，詳見本卷卷首“凡例”。佛光大學佛教學系研究所碩士班研究生陳惠琪爲本録文的句讀提供了寶貴的意見，謹此致謝。《<g>佛說禪</g>法略出》
+<lb n="T13n0411_0735b13"/><g>佛</g>言：“大梵！有十種無依行法。<g>若脩㝎</g>者，<g>随</g>
+<lb n="T13n0411_0735b14"/>有一行，尚不<g>能</g>成欲<g>界</g><g>善</g>根。<g>設</g>使先成，尋
+<lb n="T13n0411_0735b15"/><g>還</g><g>退</g>失。<g>况</g>當<g>能</g>成無色無<g>㝎</g>，乃至三<g>乗随</g>
+<lb n="T13n0411_0735b16"/>成一<g>乗</g>？何<g>䓁</g>為十？ 一者、世有一<g>類</g>，雖欲
+<lb n="T13n0411_0735b17"/><g>脩㝎</g>，而<g>乏</g>資<g>縁</g>，<g>經</g>求<g>擾亂</g>。二者、<g>復</g>有一<g>類</g>，
+<lb n="T13n0411_0735b18"/>雖欲<g>脩㝎</g>，而 
+<lb n="75"/>犯尸羅，行諸<g>悪</g>行。 三者、<g>復</g>有
+<lb n="T13n0411_0735b19"/>一<g>類</g>，雖欲<g>脩㝎</g>，而顛倒見，妄執<g>吉凶</g>，身心
+<lb n="T13n0411_0735b20"/><g>剛强</g>。四者、<g>復</g>有一類，雖欲<g>脩㝎</g>，而心掉動，
+<lb n="T13n0411_0735b21"/>不順賢聖，諸根<g>輕躁</g>。五者、復有一類，雖欲
+<lb n="T13n0411_0735b22"/><g>脩㝎</g>，而離<g>閒</g>語，破<g>亂</g>彼<g>此</g>。 六者、<g>復</g>有一類，
+<lb n="T13n0411_0735b23"/>雖欲<g>脩㝎</g>，而<g>麁悪</g>語，<g>毀</g>罵賢聖。七者、<g>復</g>有
+<lb n="T13n0411_0735b24"/>一類，雖欲<g>脩㝎</g>，而<g>雜穢</g>語，及<g>虛</g>誑語。八者、
+<lb n="T13n0411_0735b25"/><g>復</g>有一類， 
+<lb n="76"/>雖欲<g>脩㝎</g>，而<g>懐貪</g>嫉，<g>扵</g>他<g>所</g>得
+<lb n="T13n0411_0735b26"/>利養<g>恭敬</g>，心不<g>歡悅</g>。九者、<g>復</g>有一類，雖欲
+<lb n="T13n0411_0735b27"/><g>脩㝎</g>，而<g>懐</g>瞋<g>忿</g>，<g>扵</g>諸有情，心常憤<g>恚</g>。十者、
+<lb n="T13n0411_0735b28"/><g>復</g>有一類，雖欲<g>脩㝎</g>，而<g>懐耶</g>見，<g>撥</g>無<g>囙</g>
+<lb n="T13n0411_0735b29"/>果。 大梵！當知是名十種無依行法。<g>若脩㝎</g>
+<lb n="T13n0411_0735c01"/>者，<g>随</g>有一行，尚不<g>能</g>成欲<g>界善</g>根。<g>設</g>使先
+<lb n="T13n0411_0735c02"/>成，尋<g>還</g><g>退</g>失。<g>况</g>當<g>能</g>成色、無色<g>㝎</g>，乃至三
+<lb n="T13n0411_0735c03"/><g>乗</g><g>随</g>成一<g>乗</g>？
+<lb n="T13n0411_0735c04"/><g>復</g>次 
+<lb n="77"/>大梵！又有十種無依行法。<g>若脩㝎</g>者，<g>随</g>
+<lb n="T13n0411_0735c05"/>有一行，終不<g>能</g>成諸三摩地。<g>設</g>使先成，<g>尋</g>失。 何<g>䓁</g>為十？一者：樂<g>著</g>事業。二者：樂
+<lb n="T13n0411_0735c07"/><g>著</g>談論。三者：樂<g>著睡眠</g>。四者：樂<g>著</g>營求。五
+<lb n="T13n0411_0735c08"/>者：樂<g>著</g>艶色。六者：樂<g>著</g>妙<g>聲</g>。七者：樂<g>著芬</g>
+<lb n="T13n0411_0735c09"/>香。八者：樂<g>著羙</g>味。九者：樂<g>著</g>細觸。十者：樂
+<lb n="T13n0411_0735c10"/><g>著</g>尋伺。大梵！當知是名十種無依行 
+<lb n="78"/>法。<g>若</g>者，<g>随</g>有一行，終不<g>能</g>成諸三摩地。<g>設</g>
+<lb n="T13n0411_0735c12"/>使先成，尋<g>還退</g>失。<g>若</g>不<g>能</g>成諸三摩地，雖
+<lb n="T13n0411_0735c13"/>集<g>所餘</g>諸善法聚，而有是事，<g>追</g>求受用信
+<lb n="T13n0411_0735c14"/>施<g>囙緣</g>，<g>發起悪</g>心、心<g>所</g>有法。於諸<g>國</g>王、大
+<lb n="T13n0411_0735c15"/>臣<g>等所</g>，<g>犯</g>諸過罪，<g>或</g>被呵罵，<g>或</g>被<g>捶</g>打，<g>或</g>
+<lb n="T13n0411_0735c16"/>被<g>断</g>截<g>支</g>、<g>節</g>、手、<g>足</g>。由是<g>囙緣</g>，<g>或</g>成重病，
+<lb n="T13n0411_0735c17"/>長時受<g>苦</g>，<g>或</g>疾命終，於三<g>悪趣随</g>
+<lb n="79"/>生一<g>所</g>，
+<lb n="T13n0411_0735c18"/>乃至或生無<g>閒</g>地<g>獄</g>。如<g>嗢</g>達洛迦、<g>阿</g>邏荼、
+<lb n="T13n0411_0735c19"/><g>底</g>沙、瞿波理迦、提婆<g>達</g>多，如是<g>䓁</g>類，<g>退</g>失
+<lb n="T13n0411_0735c20"/><g>静慮</g>，乃至<g>堕扵无閒</g>地<g>獄</g>，受<g>无</g>量種<g>難</g>忍
+<lb n="T13n0411_0735c21"/>大<g>苦</g>。”■刻經者在分段或每段摘録的經文後加一空格，本録文以■標示此特點。<g>尒</g>時世<g>尊</g>告阿<g>若</g>多<g>憍</g>陳<g>那</g>言：“吾<g>聽</g>
+<lb n="T13n0411_0735c22"/>汝<g>䓁</g>給阿<g>練</g><g>若脩㝎</g>苾<g>蒭</g>，<g>㝡</g>上房<g></g>舍、<g>㝡</g>上卧
+<lb n="T13n0411_0735c23"/>具、<g>㝡</g>上飲食。一<g>切僧</g>事，<g>皆</g>應放免。<g>所</g>以者何？
+<lb n="T13n0411_0735c24"/>諸<g>脩㝎</g>者， 
+<lb n="80"/><g>若乏</g>資<g>縁</g>，即便<g>發起</g>一<g>切悪</g>心、心
+<lb n="T13n0411_0735c25"/><g>所</g>有法，不<g>能</g>成<g>就</g>諸三摩地，乃至<g>堕扵无</g>地<g>獄</g>，受無量種<g>難</g>忍大<g>苦</g>。<g>脩㝎</g>行者，<g>若</g>
+<lb n="T13n0411_0735c27"/>具資<g>縁</g>，諸三摩地未成<g>能</g>成。<g>若</g>先<g>巳</g>成，<g>终</g>不
+<lb n="T13n0411_0735c28"/><g>退</g>失。由<g>此</g>不<g>起</g>一<g>切悪</g>法，<g>廣說</g>乃至不善尋
+<lb n="T13n0411_0735c29"/>伺，往生天上，證得<g>涅槃</g>。<g>脩㝎</g>行者，<g>若</g>未成
+<lb n="T13n0411_0736a01"/><g>就</g>諸三摩地，初<g>夜</g><g>後夜</g>當<g>捨睡眠</g>，精進<g>脩</g>
+<lb n="81"/>
+<lb n="T13n0411_0736a02"/><g>學</g>。<g>逺</g>離憒<g>閙</g>，少欲知<g>足</g>，無<g>所頋戀</g>。一<g>切貪</g>
+<lb n="T13n0411_0736a03"/>瞋，<g>忿覆悩害</g>，<g>憍慢</g>貢髙，慳<g>恡</g>嫉<g>姤</g>，離<g>閒麁悪</g>，<g>虛</g>
+<lb n="T13n0411_0736a04"/>誑<g>雜穢</g>。一<g>切</g>人<g>閒</g>，<g>嬉戯</g>放<g>逸</g>，<g>皆悉</g><g>逺</g>離。如是
+<lb n="T13n0411_0736a05"/>行者，應受<g>釋</g>、梵、<g>護</g>世四王、<g>轉</g>輪王<g>等讃</g><g>嘆</g>拜，<g>恭敬承</g>事，奉施百千<g>那</g>庾多供。<g>况剎</g>帝
+<lb n="T13n0411_0736a07"/>利、婆羅門、茷<g>舍</g>、<g>戍</g>達羅<g>䓁</g>？未<g>得㝎</g> 者，尚
+<lb n="T13n0411_0736a08"/>應受<g>此讃歎礼</g>拜，<g>恭敬</g>
+<lb n="82"/><g>承</g>事，奉施供養。何<g>况</g>三摩地者？”<g>尒</g>時世<g>尊</g>而<g>說</g>頌曰：
+<lb n="T13n0411_0736a10"/>“<g>脩㝎能断惑</g>， 餘業<g>所</g>不<g>能</g>。 
+<lb n="T13n0411_0736a11"/>故<g>脩㝎</g>為<g>尊</g>， 智者應供養。”《<g>禪秘</g>要<g>經</g>》一部三卷以下録文以《大正藏》本《禪祕要法經》（T#613，15：252a24－269c22）對勘。<g>巳</g>上出《十輪<g>經</g>》<g>苐</g>三卷<g>苐</g>二卷略出初<g>學</g><g>坐禪</g>法，<g>流</g>通未代，<g>得</g>者頂<g>戴</g>受持。
+<lb n="T15n0613_0252a24"/><g>佛</g>告阿<g>難</g>：“汝好受持<g>此</g>身<g>念處</g><g>灌</g>頂章句，慎
+<lb n="T15n0613_0252a25"/>勿忘失。<g>開</g>甘<g>露</g>法門，為未<g>来</g>世一<g>切</g><g>衆</g>生，當 
+<lb n="83"/>演<g>廣</g><g>說</g>。”<g>尒</g>時阿<g>難</g>聞<g>佛所說</g>，<g>歡喜</g>奉行。至此爲《禪祕要法經》卷二第一段節文，對應《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>252a24－26。其下省略<foreign xml:lang="en">T#613, 15:</foreign>252a27－253b19。 ■<g>佛</g>告阿<g>難</g>：“<g>善男</g>子！
+<lb n="T15n0613_0253b19"/><g>復</g>當諦<g>觀</g>！<g>今</g>我<g>此</g>身，前時不<g>浄</g>，九
+<lb n="T15n0613_0253b20"/>孔<g>膿流</g>，<g>觔緾</g><g>血</g><g>塗</g>，生<g>蔵</g><g>熟蔵</g>，大小便利，八
+<lb n="T15n0613_0253b21"/><g>万</g><g>戶虫</g>，一一<g>虫復</g>有八十億小<g>虫</g>以為眷属。
+<lb n="T15n0613_0253b22"/>如<g>此</g>之身，當有何<g>浄</g>？作是思惟時，自見<g>己</g>身，
+<lb n="T15n0613_p0253b23"/><g>猶</g>如皮<g>嚢</g>。至此爲《禪祕要法經》卷二第二段節文，對應《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>253b19－23。其下省略<foreign xml:lang="en">T#613, 15:</foreign>253b23－253c2。 ■  又：
+<lb n="T15n0613_0253c02"/>‘<g>今</g>我身内，自有四
+<lb n="T15n0613_0253c03"/>大毒<g>龍</g>，<g>无數</g>毒<g>虵</g>，一一<g>虵</g>有九十九頭。 
+<lb n="84"/>羅<g>剎</g>，及鳩<g>槃</g>荼，諸<g>悪鬼</g><g>等</g>，集在我心。如<g>此</g>身
+<lb n="T15n0613_0253c05"/>心，<g>極</g>為不<g>浄</g>。是弊<g>悪</g>聚，三<g>界</g>種子，萌<g>牙</g>不
+<lb n="T15n0613_0253c06"/><g>断</g>。云何我<g>今，扵</g>不<g>浄</g>中，而生<g>浄</g>想，<g>扵虚</g>妄物，
+<lb n="T15n0613_0253c07"/>作金<g>剛</g>想？’至此爲《禪祕要法經》卷二第三段節文，對應《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>253c2－7。其下省略<foreign xml:lang="en">T#613, 15:</foreign>253c7－254c2。 ■  <unclear>佛告</unclear>阿<g>難</g>：
+<lb n="T15n0613_0254c03"/>“<g>此</g>不<g>浄</g><g></g>觀，是大甘露。<g>滅貪媱</g>欲，<g>能</g>除<g>衆</g>生
+<lb n="T15n0613_0254c04"/>結使心病。汝好受持，慎勿忘失。<g>若佛滅度</g>，比丘、比丘尼、<g>優</g>婆<unclear>塞</unclear>、<g>優</g><unclear>婆</unclear><g>夷</g>，聞<g>此</g>
+<lb n="85"/>甘<g>露</g>灌
+<lb n="T15n0613_0254c06"/>頂聖法，<g>能攝</g>諸根，至心<g>繫念</g>，諦<g>觀</g>身<g>分</g>，心不
+<lb n="T15n0613_0254c07"/><g>分散</g>，<g>斂</g>心使住。<g>經須臾</g><g>閒</g> ，<g>此</g>人命終，得生天
+<lb n="T15n0613_0254c08"/>上。 ■<g>若復</g>有人，<g>随</g>順<g>佛</g>教，<g>繫念</g>諦<g>觀</g>，一爪一<g>指</g>，
+<lb n="T15n0613_0254c09"/>令心安住，當知<g>此</g>人，終不<g>堕</g>落三<g>悪</g>道中。”至此爲《禪祕要法經》卷二第四段節文，對應《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>254c2－9。其下省略<foreign xml:lang="en">T#613, 15:</foreign>254c9－256b15。 ■  
+<lb n="T15n0613_0256b15"/><g>佛說</g>法者，<g>說</g>四
+<lb n="T15n0613_0256b16"/><g>念處</g>，<g>說</g>四<g>正勤</g>、四如意<g>足</g>、五根、五力，<g>說</g>
+<lb n="T15n0613_0256b17"/>七<g>覺</g>分，<g>說</g>八聖道。<g>此</g>三十七法，<unclear>一一分别，為行者說。</unclear>
+<lb n="86"/><g>說此</g>法<g>巳</g>，<g>復</g>教<g>觀</g>身<g></g>，<g>苦</g> 、<g>空</g>、無常、無我。教<g>此</g>
+<lb n="T15n0613_0256b19"/>法<g>巳</g>，以見<g>佛</g>故，得聞妙法，心意<g>開觧</g>，如水順
+<lb n="T15n0613_0256b20"/><g>流</g>，不久亦成阿羅<g>漢</g>道。至此爲《禪祕要法經》卷二第五段節文，對應《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>256b15－20。其下省略<foreign xml:lang="en">T#613, 15:</foreign>256b20－256c11。
+<lb n="T15n0613_0256c11"/>千
+<lb n="T15n0613_0256c12"/>二百五十比丘，<g>皆</g>作是言：“如<g>来</g>世<g>尊</g>，<g>今</g>日
+<lb n="T15n0613_0256c13"/>為諸<g>衆</g>生<g>亂</g>心多者，<g>說</g>除罪法。<g>唯願</g>世<g>尊</g>，
+<lb n="T15n0613_0256c14"/>更<g>開</g>甘露，令諸<g>衆</g>生，<g>扵佛滅後</g>，得<g>涅槃</g>道。”至此爲《禪祕要法經》卷二第六段節文，對應《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>256c11－14。其下省略<foreign xml:lang="en">T#613, 15:</foreign>256c14－21。 ■ 
+<lb n="T15n0613_0256c22"/>佛告阿<g>難</g>：“<g>貪淫</g>多者，《禪祕要法經》卷二第七段節文起始於《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>256c22，但省略其中一小段，即<foreign xml:lang="en">T#613, 15:</foreign>256c22－25。<unclear>復當繫念住意在</unclear>
+<lb n="87"/><g>齊</g>中，<g>或</g>在腰中，<g>随</g>息
+<lb n="T15n0613_0256c26"/>出入。一<g>數</g>二<g>随</g>，<g>或</g>二<g>數</g>三<g>随</g> ，<g>或</g>三<g>數</g>四<g>随</g> ，<g>或</g>
+<lb n="T15n0613_0256c27"/>四<g>數</g>五<g>随</g>，<g>或</g>五<g>數</g>六<g>随</g> ，<g>或</g>六<g>數</g>七<g>随</g>，<g>或</g>七<g>數</g>
+<lb n="T15n0613_0256c28"/>八<g>随</g>，或八<g>數</g>九<g>随</g> ，或九<g>數</g>十<g>随</g> ，終而<g>復</g>始，<g>随</g>
+<lb n="T15n0613_0256c29"/>息往<g>反</g>至十。至此爲《禪祕要法經》卷二第七段節文，對應《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>256c22－29。其下省略<foreign xml:lang="en">T#613, 15:</foreign>256c29－257a12。
+<lb n="T15n0613_0257a12"/><g>或</g>單<g>或</g>複，<g>脩</g>長<g>短随</g>意。如
+<lb n="T15n0613_0257a13"/>是<g>繫念</g>，在<g>扵密處</g>，使心不<g>散</g>。<g>復</g>當<g>繫念</g>，如
+<lb n="T15n0613_0257a14"/>前更<g>觀</g>，腰中大<g>節</g>。<g>觀</g>大<g>節</g><unclear>時，㝎心不動。</unclear>”至此爲《禪祕要法經》卷二第八段節文，對應《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>257a12－14。其下省略<foreign xml:lang="en">T#613, 15:</foreign>257a14－29。 ■  
+<lb n="88"/>
+<lb n="T15n0613_0257a29"/><g>佛</g>告阿<g>難</g>：“<g>此</g>不<g>浄觀灌</g>頂法門，
+<lb n="T15n0613_0257b01"/>諸賢聖種，<g>勑</g>諸比丘、比丘尼、<g>優</g>婆塞、<g>優</g>婆<g>夷</g>。
+<lb n="T15n0613_0257b02"/><g>若</g>有欲<g>脩</g>聖諦法者，諦<g>觀</g>諸法，<g>苦</g>、<g>空</g>、<g>无</g>常、<g>无</g>
+<lb n="T15n0613_0257b03"/>我，<g>囙縁</g>合成。如<g>學數</g>息，使心不<g>亂</g>，當<g>勤</g>持<g>戒</g>，一心
+<lb n="T15n0613_0257b04"/><g>攝</g>持。<g>扵</g><unclear>小</unclear>罪中，應<g>慇</g>重慚<g>愧</g><g>懺</g>悔，乃至小
+<lb n="T15n0613_0257b05"/>罪，慎<unclear>勿</unclear><g>覆蔵</g>。<g>若覆蔵</g>罪，見諸光<g>眀</g>，如朽敗<unclear>木。見此事時，即知</unclear>
+<lb n="89"/>犯<g>戒</g>。<g>復</g>慚<g>愧</g> 、<g>懺</g>悔、自
+<lb n="T15n0613_0257b07"/>責，掃兜婆、<g>塗</g>地、作諸<g>苦役</g>。復當供養<g>恭敬師</g>
+<lb n="T15n0613_0257b08"/>長、父母。<g>扵師</g>、父母，視如<g>佛</g>想，<g>極</g>生<g>恭敬</g>。復<g>従</g>
+<lb n="T15n0613_0257b09"/><g>師</g>、父母，求<g>弘誓願</g>，而作是言：‘我<g>今</g>供養<g>師</g>長、
+<lb n="T15n0613_0257b10"/>父母，以<g>此功德</g>，<g>願</g>我世世，恒得<g>觧脫</g>。’如是慚
+<lb n="T15n0613_0257b11"/><g>愧</g>，<g>脩功德巳</g>，如前<g>數</g>息，<g>還</g>見<g>此</g>光，<g>眀</g>顯可<g>愛</g>，
+<lb n="T15n0613_0257b12"/>如前無<g>異</g>。”至此爲《禪祕要法經》卷二第九段節文，對應《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>257a29－b12。其下省略<foreign xml:lang="en">T#613, 15:</foreign>257b12－258a7。 ■  <g>佛</g>石刻本作“佛”字，《大正藏》本此處無此字。有關主持刻經者於此處加入“佛”字的可能原因，見本卷葛利尹（<foreign xml:lang="en">Eric M. Greene</foreign>）《〈禪秘要經〉──開元時期的禪法權威》一文，。
+<lb n="T15n0613_0258a07"/>告言：“法子！<unclear>汝今應當諦觀，色、</unclear>
+<lb n="90"/><g>聲</g>、香、味、觸，<g>皆悉无</g>常，不可久<g>停</g>，怳忽如電，
+<lb n="T15n0613_0258a09"/>即時<g>變滅</g>。亦<g>復</g>如幻，<g>猶</g>如野馬，<g>熱</g>時炎如
+<lb n="T15n0613_0258a10"/><g>乹闥</g>婆城。如夢<g>所</g>見，<g>覺</g>不知<g>處</g>。如<g>鑿</g>石見光，如鳥飛<g>空</g>，<g>跡</g>不可尋。如呼<g>聲</g><g>嚮</g>，
+<lb n="T15n0613_0258a12"/><g>无</g>有應者。汝<g>今</g>亦當，作如是見 ：<g>觀</g>三<g>界</g>如幻，亦
+<lb n="T15n0613_0258a13"/>如<g>變</g>化。<g>扵此</g>即見，一<g>切</g>身内，及<g>與</g>身外，<g>空</g>無
+<lb n="T15n0613_0258a14"/><g>所</g>有，如<unclear>鳥飛空，無所依止。</unclear>
+<lb n="91"/>心<g>超</g>三<g>界</g>，<g>觀</g>諸
+<lb n="T15n0613_0258a15"/>世<g>閒</g> 、<g>須弥</g>巨海，<g>皆</g>不久<g>停</g>，亦如幻化。自見<g>巳</g>（己）
+<lb n="T15n0613_0258a16"/>身，不見身相，便作是<g>念</g>：世<g>界无</g>常，三<g>界</g>不
+<lb n="T15n0613_0258a17"/>安，一<g>切</g>都<g>空</g>，何<g>處</g>有身，及眼<g>所對</g>？<g>此</g>諸色
+<lb n="T15n0613_0258a18"/>欲，及諸女人，<g>従</g>顛倒<g>起</g>，横見可<g>愛</g>，實是速
+<lb n="T15n0613_0258a19"/>朽、<g>毀</g>壞之法。 夫女色者，<unclear>猶如枷鎻， 勞</unclear>人識神。
+<lb n="T15n0613_0258a20"/>愚夫<g>戀</g>著，不知<g>厭足</g>，不<g>能</g><supplied reason="lost">自</supplied><g>拔</g>，<unclear>不免杻械</unclear>，不
+<lb n="T15n0613_0258a21"/><g>絶</g>枷<g>鏁</g> 。 
+<lb n="92"/>行者<g>既</g>識法相，知法<g>空寂</g>，<g>此</g>諸色
+<lb n="T15n0613_0258a22"/>欲，<g>猶</g>如怨賊，何可<g>戀</g>惜？ <g>復</g>似<g>牢獄</g>，堅<g>密難</g>。我<g>今觀空</g>，<g>厭</g>離三<g>界</g>。<g>觀</g>見世<g>閒</g> ，如水上
+<lb n="T15n0613_0258a24"/>泡，斯<g>須</g>摩<g>滅</g>，心無<g>衆</g>想。” 至此爲《禪祕要法經》卷二第十段節文，對應《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>258a7－24。其下省略<foreign xml:lang="en">T#613, 15:</foreign>258a24－b17。 ■  
+<lb n="T15n0613_0258b18"/><g>佛</g>告阿<g>難</g>：“若有比丘、比丘尼、<g>優</g>婆塞、<g>優</g>婆<g>夷</g>
+<lb n="T15n0613_0258b19"/><g>貪</g>淫<unclear>多者，先教觀佛，令</unclear>離諸罪。然<g>後</g>方當更
+<lb n="T15n0613_0258b20"/>教<g>繫念</g>，令心不<g>散</g>。 心不<unclear>散者</unclear>，<g>所</g>謂<g>數</g>
+<lb n="93"/>息。<g>此數</g>
+<lb n="T15n0613_0258b21"/>息法，是<g>貪滛</g>藥，<g>无</g>上法王之<g>所</g>行<g>處</g>。汝好受
+<lb n="T15n0613_0258b22"/>持，慎勿忘失。<g>此</g>想成者，名<g>苐</g><unclear>二十數</unclear>息<g>觀</g>竟。”
+<lb n="T15n0613_0258b23"/><g>尒</g>時<g>尊</g>者阿<g>難</g>，及<g>禪難</g>提，并諸比丘，聞<g>佛所</g>，<g>歡喜</g>奉行。至此爲《禪祕要法經》卷二第十一段節文，對應《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>258b18－24。值得注意的是，雖然接下來的經文仍屬第二卷，主持刻經者特别於此處加入經題與卷數，以標識第二部經文第十一段節文的結束和第三部經文的起始。詳見本卷葛利尹（<foreign xml:lang="en">Eric M. Greene</foreign>）《〈禪秘要經〉──開元時期的禪法權威》一文，特别是。 ■  《<g>禪</g>法祕要》<g>苐</g>二卷 ■ 
+<lb n="T15n0613_0258b25"/>如是我聞：<unclear>一時有關“如是我聞一時”梵文語法的斷句問題，見船山徹。 佛在舍衛國，遊行</unclear>教化，至多
+<lb n="T15n0613_0258b26"/>羅聚落。至聚落<g>巳</g>，<g>與</g>千二百五<supplied reason="lost">十比丘入村乞食。乞</supplied>
+<lb n="94"/>食<g>巳</g><g>還</g>，止<g>扵</g>樹下，洗<g>足</g>訖，收衣<g>鉢</g>，<g>敷</g>
+<lb n="T15n0613_0258b28"/>尼<g>師檀</g>，結跏<g>趺坐</g>。 ■  <g>尒</g>時，<g>衆</g>中有一比丘，名<unclear>迦栴延。有一弟</unclear>子，名<g>槃</g><unclear>直迦，出家多時，經八百日，讀誦一偈，不能通利。晝夜六時，恒誦此言：“止惡行善，脩不放逸。”但誦此語，終不能得。尒時尊者迦栴延盡其道力，教授弟子，不能令得。 即至佛所，為</unclear>
+<lb n="95"/><g>佛</g>作<g>礼</g>，<g>繞佛</g>三匝，而
+<lb n="T15n0613_0258c05"/>白<g>佛</g>言：“如<g>来</g>出世，多<g>所</g>利益， 利<g>安</g>天人，普
+<lb n="T15n0613_0258c06"/><g>度</g>一<g>切</g>。<g>唯</g>我弟子，<unclear>獨未蒙潤。唯願</unclear>天<g>尊</g>，為
+<lb n="T15n0613_0258c07"/>我<g>開</g>悟，令得<g>觧脫</g>。”<unclear>佛告迦栴延：“諦聽，諦聽！善思念之！如来今者，當為汝說往昔因緣。”</unclear><unclear>迦栴延白言：“世尊！願樂欲聞。”</unclear><unclear>佛告迦栴延：“乃往過去九十一劫，有佛世尊，名毘婆尸如来、應</unclear>
+<lb n="96"/>供、<g>正</g>遍知、<g>眀</g>行<g>足</g>、<g>善</g>逝、世<g>閒觧</g>、<g>无</g>上士、調<g>御</g>
+<lb n="T15n0613_0258c12"/>丈夫、天人<g>師</g>、<g>佛</g>、世<g>尊</g>。彼<g>佛</g>出世，教化<g>衆</g><unclear>生。度人周訖，</unclear><g>扵般涅槃</g>，而取<g>滅</g>度。<g>佛滅</g>度<unclear>後，有一比丘，聰明多智，讀誦三藏，自恃憍慢，散亂放逸。有從學者，不肯教授。專愚貢高，不脩正念。命終之後，堕黑闇地獄，經九十劫，恒在闇處，愚蒙</unclear>
+<lb n="97"/><g>无</g>智。由前出家<g>功德</g>力故，<g>従</g>
+<lb n="T15n0613_0258c18"/>地<g>獄</g>出，得生天上。雖生天上，天宫光明，及諸
+<lb n="T15n0613_0258c19"/>供具，一<g>切</g>黑<unclear>闇，卑扵諸天。 誦</unclear>三<g>蔵</g>故，天上<unclear>命終，</unclear><unclear>生閻浮提，得值佛世。因前貢高，雖遇於佛，不解法相。我今當為說諸方便，教繫念法。”</unclear><unclear>尒時迦栴延白佛言：“世尊！唯願如来，為此愚癡槃直迦比丘，及未来世一切愚癡、</unclear>
+<lb n="98"/><g>乱</g>想<g>衆</g>
+<lb n="T15n0613_0258c24"/>生，<g>說</g>止<g>觀</g>法。” ■<g>佛</g>告<g>槃直</g>迦：“汝<g>従</g><g>今</g>日，常在<g>静</g>，一心端坐，叉手<g>閇</g>目，<g>攝</g>身口<unclear>意，慎勿</unclear>放
+<lb n="T15n0613_0258c26"/>逸。 汝<g>囙</g>放逸，多<g>劫</g>之中，久受<unclear>勤</unclear><g>苦</g>。 <unclear>汝</unclear><g>随</g>我
+<lb n="T15n0613_0258c27"/>語，諦<g>觀</g>諸法。”時<g>槃直</g>迦，<g>随</g>順<g>佛</g>語，端坐繫
+<lb n="T15n0613_0258c28"/>心。 ■  <g>佛</g>告<g>槃直</g>迦：“汝今當應  諦 <unclear>觀脚大指節，令心不移，使指節上，漸漸疱起，復令膖脹。復當以意，令</unclear>
+<lb n="99"/><g>此膖</g>脹，漸大如豆。<g>復</g>“<g>復</g>”，《大正藏》本作“彼”字，未出校記。據《高麗藏》本亦作“復”字（第38册，第498c16頁）判斷，《大正藏》本此處應爲手民之誤。當以意，使<g>膖</g>
+<lb n="T15n0613_0259a02"/>脹<g>爛壊</g>，皮肉兩披，<g>黄膿流</g>出，<g>扵黄膿閒</g>，血<g>流</g>
+<lb n="T15n0613_0259a03"/>滂滂。一<g>節</g>之上，皮肉<g>爛</g>盡，<g>唯</g>見右脚指
+<lb n="T15n0613_0259a04"/><g>節</g>，白如珂雪。見一<g>節巳</g>，<g>従</g>右脚漸漸廣大，
+<lb n="T15n0613_0259a05"/><supplied reason="lost">乃至半</supplied>身，<g>膖</g>脹<g>爛壊</g>，<g>黄膿流</g>出<g>血</g>。<supplied reason="lost">令半身肌皮，皆兩向披，唯半身骨，皎然大白。見半身已，復見全身，一切</supplied>
+<lb n="100"/><g>膖</g>脹，都<g>巳爛</g><g>壊</g>，<g>膿血</g>可
+<lb n="T15n0613_0259a08"/><g>悪</g>。見諸雜<g>䖝</g>，<g>逰戲</g>其中。如是種種，亦如上<g>說</g>。”至此爲《禪祕要法經》卷二第十二段（卷二最後一段）節文，對應《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>268a25－259b9。■《<g>禪經</g>》卷<g>苐</g>三《大正藏》本《禪祕要法經》第三卷始於<foreign xml:lang="en">T#613, 15:</foreign>261a2。石刻本對應《大正藏》本《禪祕要法經》<foreign xml:lang="en">T#613, 15:</foreign>268a19－268c22部分。  ■  
+<lb n="T15n0613_0268a19"/><g>佛</g>告阿<g>難</g>：“<g>若</g>有比丘、比丘尼、<g>優</g>婆塞、<g>優</g>婆<g>夷</g>，
+<lb n="T15n0613_0268a20"/><g>扵</g><g>我</g> 法中，為利<supplied reason="lost">養故</supplied>，貪求無<g>厭</g>，為好名聞，而
+<lb n="T15n0613_0268a21"/>假偽<supplied reason="lost">作惡，實不坐禪，身口放逸，行放逸行，貪利養故，自言坐禪，如此比丘，犯偷蘭遮。</supplied>
+<lb n="101"/>過時
+<lb n="T15n0613_0268a23"/>不<g>說</g>，不自<g>改</g>悔，<g>經須臾</g><g>閒</g> ，即犯十三<g>僧殘</g>。<g>若</g>一日，至<g>扵</g>二日，當知<g>此</g>比丘，是天人中賊，
+<lb n="T15n0613_0268a25"/>羅<g>剎魁</g><g>膾</g>，必<g>堕悪</g>道，犯大重罪。<g>若</g>比丘尼妖
+<lb n="T15n0613_0268a26"/><g>治耶</g>媚，欲求利養，<supplied reason="lost">如猫伺鼠，貪求</supplied>無厭，實不
+<lb n="T15n0613_0268a27"/>坐禪，自言<supplied reason="lost">坐禪，身口放逸，行放逸行，貪利養故，自言坐禪。如此比丘尼犯偷蘭遮。 過時不說，不</supplied>
+<lb n="102"/>自<g>改</g>悔，<g>經須臾閒</g>，即犯十三<g>僧殘</g>。<g>若經</g>
+<lb n="T15n0613_0268b01"/>一日，至二日，當知<g>此</g>比丘尼天人中賊，
+<lb n="T15n0613_0268b02"/>羅<g>剎魁膾</g>，必<g>堕悪</g>道，犯大重罪。 ■ 若比丘、比丘
+<lb n="T15n0613_0268b03"/>尼，實不見白<g>骨</g>，自言我見白<g>骨</g>，乃至阿那般 <g>那</g>，
+<lb n="T15n0613_0268b04"/>是比丘、比丘尼，誑惑<supplied reason="lost">諸天、龍、鬼神等，欺世間人。此惡人輩，是波旬種。為妄語故，自說言我得不净觀，乃至</supplied>
+<lb n="103"/> 頂法。<g>此</g>妄語人，命<g>終</g>之<g>後</g>，疾
+<lb n="T15n0613_0268b07"/><g>扵</g>電光，必<g>㝎</g>當<g>堕</g>阿<g>鼻</g>地<g>獄</g>。夀命一<g>刧</g>，<g>従</g>地
+<lb n="T15n0613_0268b08"/><g>獄</g>出，<g>堕</g>餓<g>鬼</g>中，百千<g>歲</g>中，<g>噉熱鐵</g>丸。<g>従</g>餓<g>鬼</g>
+<lb n="T15n0613_0268b09"/>出，<g>堕</g>畜生中，生恒負重，死復剥皮。<supplied reason="lost">經五百身，還生</supplied>人中，<g>聾</g>、盲、瘖、瘂、<supplied reason="lost">癃殘百病，以為衣服。如 是經苦，不可具說。”</supplied><supplied reason="lost">■ 佛告阿難：“若比丘、比丘尼、優婆塞、優婆夷，</supplied>
+<lb n="104"/><supplied reason="lost">繫</supplied>
+<lb n="T15n0613_0268c15"/><g>念</g>住意，心不<g>散亂</g>，端<g>坐正</g>受，住意一<g>處</g>，<g>閇</g>塞
+<lb n="T15n0613_0268c16"/>諸根，<g>此</g>人<g>安</g>心，<g>念㝎</g>力故。雖無境<g>界</g>，<g>捨</g>身他
+<lb n="T15n0613_0268c17"/>世，生兜率天，<g>值</g>遇<g>弥</g>勒。俱下生閻
+<lb n="T15n0613_0268c18"/>浮提，龍華初會，<g>㝡</g>先聞法，悟<g>觧</g>脫道。”■
+<lb n="T15n0613_0268c19"/>“若有比丘、比<supplied reason="lost">丘尼、優 婆塞、優婆夷，實脩梵行，行十二頭陀莊嚴身， 心行念㝎，脩白骨觀。觀扵不净，入深境界，心 眼明利，通達禪法。”</supplied>
+<lb n="105"/>《<supplied reason="lost">佛</supplied><g>說禪</g>祕要<g>經</g>》 <g>開</g>元<g>卄</g>三<g>年</g>二月十五日長江縣李<g>涉敬</g>造<g>供</g>養。經文校對：項目研究組；復原校記：雷德侯蔡穗玲
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Great Vehicle Great Collection Sutra on Dizang and the Ten Wheels [* Daśacakrakṣitigarbhasūtra ], Scroll 3, and Brief Excerpts from the [Secret Essentials of] the Methods of Meditation Spoken by the Buddha</p>
+                <p>The Buddha said, “Great Brahmā, there is a doctrine (dharma) of ten kinds of baseless action. A person who cultivates concentration and then performs one of these actions will not even be able to achieve good roots in the desire realm. In case he has previously achieved them, he will immediately backslide and lose them again. How could he possibly be able to achieve the formless and concentrationless, let alone among the Three Vehicles then achieve even one vehicle? What are the ten [baseless actions]? 1. There is one type [of person] in the world who, even though he wants to cultivate concentration, nevertheless lacks proper material conditions, and going out looking for them becomes disturbed and confused. 2. There is another type who, even though he wants to cultivate concentration, nevertheless breaks the śīla [precepts] and commits evil deeds. 3. There is another type who, even though he wants to cultivate concentration, nevertheless with perverted views delusionally clings to fortune and misfortune, his body and mind becoming inflexible. 4. There is another type who, even though he wants to cultivate concentration, nevertheless with his mind swaying inconstantly, he does not follow the worthies and saints, and his sense-faculties are fickle and impetuous. 5. There is another type who, even though he wants to cultivate concentration, nevertheless with divisive words sows discord between one person and another. 6. There is another type who, even though he wants to cultivate concentration, nevertheless with abrasive words maligns the worthies and saints. 7. There is another type who, even though he wants to cultivate concentration, nevertheless uses base words, even deceptive words. 8. There is another type who, even though he wants to cultivate concentration, nevertheless harbors greed and envy, and in the wealth and respect earned by others his mind takes no pleasure. 9. There is another type who, even though he wants to cultivate concentration, nevertheless harbors anger, and towards sentient beings his mind is always hateful. 10. There is another type who, even though he wants to cultivate concentration, nevertheless harbors wrong views and denies cause and effect. Great Brahmā, you should know that this is called the doctrine (dharma) of ten kinds of baseless action. A person who cultivates concentration and then performs one of these actions will not even be able to achieve good roots in the desire realm. In case he has previously achieved them, he will immediately backslide and lose them again. How could he possibly be able to achieve concentration on the form and formless [realms], let alone among the Three Vehicles then achieve even one vehicle? Next, Great Brahmā, there is another doctrine of ten kinds of baseless action. A person who cultivates concentration and then performs even one of these actions will never be able to achieve the samādhis [absorption]. In case he has previously achieved them, he will immediately backslide and lose them again. What are the ten [baseless actions]? 1. Addiction to labor. 2. Addiction to discourse. 3. Addiction to sleep. 4. Addiction to striving. 5. Addiction to sensuous shapes. 6. Addiction to wonderful sounds. 7. Addiction to fragrant smells. 8. Addiction to pleasing tastes. 9. Addiction to delicate touches. 10. Addiction to reflection and investigation. Great Brahmā, you should know that this is called the doctrine of the ten kinds of baseless action. A person who cultivates concentration and then performs even one of these actions will never be able to achieve the samādhis. In case he has previously achieved them, he will immediately backslide and lose them again. If he cannot achieve the samādhis, even though he accumulates all other heaps of good dharmas, nevertheless he performs these [baseless] actions, and pursuing causes and conditions for the enjoyment of faithful charity, gives rise to an evil mind and its mental factors. In the presence of kings, great ministers and so on, he—having committed crimes—either suffers scolding, or suffers caning, or suffers amputation of the limbs, joints, hands, and feet. Because of these causes and conditions, he either becomes very sick and for a long time experiences suffering, or his life ends suddenly. He is then reborn in one of the three evil destinies, or he is even reborn in the Endless Hell [Avīci], just like Udraka [Rāmaputra], Ārāḍa [Kālāma], Tiṣya, Gopālika, Devadatta, and others of their type, who backslid from their pure concentration, ultimately falling into the Endless Hell, experiencing incalculable kinds of hardship and great suffering.”</p>
+                <p>At that time the World Honored One told Ājñāta Kauṇḍinya: “I allow all of you to supply the bhikṣus [monks] who cultivate concentration in the araṇya [wilderness] with the best lodgings, the best bedding, the best food and drink, and from all monastic duties they shall be exempt. What is the reason for this? Those who cultivate concentration, when they lack proper material conditions, will immediately give rise to all sorts of evil mind and its mental factors, and being unable to achieve the samādhis, they will ultimately fall into the Endless Hell, experiencing incalculable kinds of hardship and great suffering. Those who practice cultivating concentration, when they possess proper material conditions, will be able to achieve the samādhis they have not yet achieved. If they have previously achieved them, they will never backslide and lose them. For this reason they do not give rise to all the evil dharmas, which, without going into details, end with bad reflection and investigation. They are reborn in the heavens above, and they realize nirvāṇa. Those who practice cultivating concentration, if they have not yet achieved the samādhis, should in the early night and late night give up their sleep, and with vigorous effort cultivate their learning. They should distance themselves from hustle and bustle, minimize their desires and know contentment, without anything to look back at and long for. They should completely distance themselves from all greed and anger, wrath and disparagement, maleficence, pride and arrogance, avarice and envy, divisiveness and abrasiveness, deceptiveness and baseness, and all frivolity and dissipation in this world. Those who practice in this way should receive praise and worship, respect and honor, reverential offerings and hundreds and thousands of nayutas [zillions] of devotional services from Indra, Brahmā, the four world-protecting kings, wheel-turning kings, and so on. How much the more so from kṣatriyas, brāhmaṇas, vaiśyas, śūdras and so on? Those who have not yet attained concentration still should receive this praise and worship, respect and honor, reverential offerings, and devotional services. How much the more so those who have already attained samādhi?”</p>
+                <p>At that time the World Honored One sang this hymn:</p>
+            </div>
+        </body>
+    </text>
+</TEI>

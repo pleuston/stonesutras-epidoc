@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_5">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪5號：聶静《登嶽》刻銘，疑明嘉靖二十三年之前，已佚</title>
+                <title xml:lang="en">JSY 5: Nie Jing, Ascending the Sacred Peak, before 1544 (?), lost</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_5</idno>
+                        <idno type="EDEp">JSY_5</idno>
+                        <idno type="jinshi">sutra-000147</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 5: Nie Jing, Ascending the Sacred Peak, before 1544 (?), lost</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1544" n="明嘉靖二十三年之前?" when-custom="嘉靖:23" period="sino:dynasty:ming" cert="low" datingMethod="#gregorian-converted">明嘉靖二十三年之前?</origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_5"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<supplied reason="lost">《登岳》</supplied><supplied reason="lost">絶嶽孤城外，山行聽曉鐘。</supplied><supplied reason="lost">空崖留漢碣，古道列秦松。</supplied><supplied reason="lost">石磴銀河轉，瑶臺瑞靄重。</supplied><supplied reason="lost">未須愁落日，猶上最高峰。</supplied>《岱史校注》第236頁。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Ascending the Sacred Peak The unsurpassed sacred peak, alone beyond the city! Walking on the mountain, I hear the morning bell. On the empty cliff there remains a stele from the Han; On the ancient path, set in a row, are pines from the Qin. Stone steps wind up to the Milky Way; Above the Jasper Terrace auspicious clouds pile up. No need yet to worry about the setting sun— I still ascend to the highest peak.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

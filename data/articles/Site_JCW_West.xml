@@ -1,0 +1,1159 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 http://data.stonesutras.org:8080/exist/rest/db/schema/stone.xsd">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title/>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>N.N.</publisher>
+      </publicationStmt>
+      <seriesStmt>
+        <!-- Titel und Kürzel des Bandes in @n -->
+        <title n="shaanxi_volume2" xml:lang="en">Shaanxi Volume 2</title>
+        <title n="shaanxi_volume2" xml:lang="zh">陜西省第二卷</title>
+        <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+        <biblScope unit="chapter" n="5"/>
+      </seriesStmt>
+      
+      <sourceDesc>
+        <p/>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc>
+      <change>
+        <date/>
+        <respStmt>
+          <name/>
+        </respStmt>
+        <item/>
+      </change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="Site_JCW_West">
+    <body>
+      <div type="cave" xml:lang="zh">
+        <head type="subtitle">金川灣石窟西壁</head>
+        <head type="author">張<!--<space n="1"/>-->少<!--<space n="1"/>-->華</head>
+        <div xml:id="Site_JCW_Westwall-zh">
+          <head>西壁</head>
+          <div>
+            <head>布局</head>
+            <p>壁面高698厘米，殘寬536厘米。圍繞刻字面的打磨區始於地面以上76.7厘米處，殘高520厘米，殘寬523厘米。打磨區的右緣及北端約1.5米的壁面，因石窟入口坍塌已損毁不存。刻文區南緣至打磨區南緣的距離22－74.5厘米不等。</p>
+            <p> 刻字面劃分爲8層，每層略呈梯形。第一層呈北低（高83厘米）南高（高90厘米）的梯形。第一層從右至左刊刻三部佛經：</p>
+            <list type="ordered">
+              <item>信行撰《七階佛名經》一卷，僅餘末10行，殘寬22厘米。</item>
+              <item>《金剛般若波羅蜜經》（T#235）一卷，緊接《七階佛名經》，寬257厘米。四面有邊框。</item>
+              <item>《如來示教勝軍王經》（T#515）一卷，寬189厘米，經文第一行與《金剛般若波羅蜜經》相距1.8厘米。</item>
+            </list>
+            <p>第2至8層刊刻《妙法蓮華經》（T#262）七卷。每層從右至左，滿層刻出，恰好每層一卷。每層的刻經行數從277行（第1層）至299行（第7層）不等。而行數的差异不足以抵消每卷經文長度的區别，因此，刊刻者改變了每層的高度，亦即改變了每行的字數。最長的兩行見第1層和第6層，分别達83.2厘米和80厘米，這兩層每行的字數也最多，分别爲40和39字。最短的兩行在第4層和第2層，分别爲56.5厘米和67.5厘米。</p>
+            <p>
+              刻字面除第1層中段的《金剛般若波羅蜜經》外，均没有邊框，亦無界格。每層之間的距離爲2－3厘米不等。第8層風化嚴重，不存一字。這層刻文的行格和每行字數根據《大正藏》本《妙法蓮華經》推測而得。</p>
+            <p>
+              每層刻經的各行雖然有細微差别，但大致保持同一高度。各行都始於每層的上緣，但有些行没有完全到底。因此，各層的下緣參差不齊。刻經題（或品名）行則不會刻滿。</p>
+            <p>
+              每行寬度也大致相同，第2層10行刻文均值最窄，爲19.3厘米；第1層最寬的10行刻文達21厘米，但刻文的行距取决於刻字的形狀和大小。一些略誇張的刻字長横或者撇捺筆畫往往延伸至鄰行，在這種情况下，我們把行距記作0。 </p>
+            <figure rend="center" n="figure" xml:id="Jinchuanwan_map_2018.tif">
+              <head xml:lang="zh">金川灣石窟平面圖。馬本漢2018年繪製</head>
+              <head xml:lang="en">Ground plan of Jinchuanwan Cave; drawn by Martin
+                Bemmann in 2018</head>
+              <graphic url="Jinchuanwan_map_2018.tif"/>
+            </figure>
+            <!--
+                                                        <p>
+                                刻經的設計者小心謹慎地規劃安置每一層、每一行的刻文，幾乎細緻到每個刻字的位置甚至大小都作了安排。這是他們追求的主要目標。信行撰經中“上人語，下經文”這一術語，即使作爲一種插入語而字形縮小，但仍占據了六個整字的位置。唯一的例外是第2層第154行開端的“人語，下經文”小字僅占了四字位置。</p>-->
+          </div>
+
+          <div>
+            <head>題記</head>
+            <p>西壁第一層《金剛經》經題下刊刻“左戎衛兵曹參軍……施手書”，《如來示教勝軍王經》經名下方刊刻“……施手書”兩則題記。刻字大小和字體與刻經一致，應是佛經書丹人的題名，與經文同時刊鑿上壁。<note>這兩則題記的背景，見張總<ref type="biblio" target="ZhangZong2020">第27－28頁。</ref><!--<ref type="biblio" target="Shaanxi_1">第4頁和第18－19頁</ref>-->
+                            </note>
+            </p>
+            <p>西壁第2、3層刻經的中央，距地面224厘米，距南壁278厘米處刊有一則宋政和年間的游人題記，打破了刻經（<ptr target="Inschrift_Westwand.jpg"/>）。題記下部因石壁脱落而殘泐。殘存部分高30.5厘米，寬27.5厘米，4行22字。録文如下：<quote>
+              <hi rend="color-headings">/1/</hi>郡丞呂致□<hi rend="color-headings">/2/</hi>邑簿劉澤□<hi rend="color-headings">/3/</hi>政和甲午十月<hi rend="color-headings">/4/</hi>二十七日同遊。<note>宋徽宗政和四年十月二十七日，即公元1114年11月25日。</note>
+              </quote>
+            </p>
+          </div>
+          <figure rend="center" n="figure" xml:id="Inschrift_Westwand.jpg">
+            <head xml:lang="zh">宋徽宗政和四年題記。2017年拍攝</head>
+            <head xml:lang="en">Inscription of 1114; photograph taken in 2017</head>
+            <graphic url="Inschrift_Westwand.jpg"/>
+          </figure>
+          <div>
+            <head>保存狀况</head>
+            <p>西壁壁面相對平整。距地面4米左右的刻字面，刻字保存較好。其上有一層約220厘米左右高的區域，表面空鼓，起翹嚴重；往上有一層200厘米左右的礫岩層；再往上直至窟頂爲薄層砂岩。礫岩和薄層砂岩層風化嚴重，僅存零星刻字。</p>
+            <p>3條水平方向的條帶狀夾層貫穿全壁。第1條距地面112厘米（南端）至94厘米（北端）。該夾層的南段，即從與南壁相交處起向北至208厘米的區域，岩壁脱落嚴重，最深處達23厘米。第2條距地面312厘米。第3條距地面362厘米，寬38厘米。</p>
+            <p>西壁有10條縱向裂隙。除第1條外，其餘9條都位於南壁臺面與西壁交接以北。第1條裂隙位於南壁臺面上方，南壁臺面與西壁交縫以南42厘米處。第2條從距南壁臺面115厘米、距地面640厘米處開始，向下、向南延伸到南壁臺面，距地面360厘米處。第3條距南壁125厘米，由地面上354厘米處開始，向下延伸至地面。第4條距南壁臺面164厘米，從壁頂端向下延伸至距地面586厘米處。第5條距南壁臺面220厘米，從壁頂端曲折向下延伸至第3水平夾層（距地面368厘米）處。第6條從距南壁臺面232厘米，距地面520厘米處開始向下延伸到地面。第7條裂隙距南壁臺面397厘米，從距地面360厘米處向下延伸到地面。第8條距南壁臺面515厘米，始於地面以上308厘米，止於地面之上185厘米。第9條裂隙距南壁臺面432厘米，始於地面上327厘米處，止於地面上102厘米處。第10條距南壁429厘米，始於地面上102厘米處，終於地面上7厘米處。</p>
+            <p>第3條縱向裂隙周圍的石壁上有多處大片脱落。最大一處距南壁91厘米、地面102厘米。脱落部分高51厘米，寬44厘米。兩處脱落呈倒三角形，一處距南壁241厘米、地面22厘米，脱落部分底邊寬18厘米，長35厘米。另一處距南壁264厘米、地面176厘米。底邊寬49厘米，長49厘米。此外，有三處較小的石壁剥落區，其一距南壁362厘米、地面137厘米，剥落區高17厘米，寬15.5厘米。其二距南壁372厘米、地面96厘米，剥落部分高4.5厘米，寬17厘米。其三距南壁393厘米、地面93厘米，剥落部分高9.5厘米，寬16厘米。<!--
+                            此外，西壁上還有一條宋代（1114年）題記打破了刻經。題記下部因壁面脱落而殘損。殘存部分高30.5厘米，寬27.5厘米，距南壁278厘米、地面224厘米。題記分四行，由左向右刻寫，第一行“郡丞吕致…”，第二行“邑簿劉澤…”，第三行“政和甲午十月…”，第四行“二十七日同逰…”。字徑約5厘米。例如第一行第一字“郡”，寬7厘米、高8厘米；第四行第一個字“二”，寬6厘米、高3厘米。--></p>
+            <p>第5層和第6層經文結尾至南壁壁面的空白處，存一通綫刻碑（<ptr target="JCW_west_ganz_stele_JAC0358_cut.jpg"/>）。碑右半邊的綫條清晰，可分辨出圓拱形碑額、碑身和碑座。碑全高122.4厘米，其中碑額高23.8厘米，碑身高83.4厘米，碑座高15.2厘米。碑左半邊的刻綫被縱向裂隙幾乎完全破壞，僅碑座部分依稀可見一段高9.5厘米的綫條。碑額可辨的最寬處寬52.7厘米，碑座寬約73.78厘米。根據右半邊碑座比碑身寬7.82厘米，推測碑身寬58.14厘米。碑座下沿距地面420厘米，距南壁110厘米左右。碑座北緣直抵第5層刻經的最後一行，碑身北緣距第6層刻經最後一行10.8厘米；碑頂緊接第7層刻經底沿。碑面打磨平滑，但不着一字。
+            </p>
+          </div>
+          <div>
+            <head>經文標識</head>
+            <table rend="textmarker">
+              <row>
+                <cell>第1層<lb/>第60行</cell>
+                <cell>行：標識《七階佛名經》現存首字。</cell>
+              </row>
+              <row>
+                <cell>第1層<lb/>第70行</cell>
+                <cell>《七階佛名經》一卷：標識《七階佛名經》的結束。</cell>
+              </row>
+              <row>
+                <cell>第1層<lb/>第71行</cell>
+                <cell>《佛説金剛般若波羅蜜經》一卷：標識《金剛般若波羅蜜經》的開始。 </cell>
+              </row>
+              <row>
+                <cell>第1層<lb/>第71行</cell>
+                <cell>左戎衛兵曹叅軍□□□□施手書：標識《金剛般若波羅蜜經》的書寫者。</cell>
+              </row>
+              <row>
+                <cell>第1層<lb/>第199行</cell>
+                <cell>《佛説金剛般若波羅蜜經》一卷：標識《金剛般若波羅蜜經》的結束。</cell>
+              </row>
+              <row>
+                <cell>第1層<lb/>第200行</cell>
+                <cell>《如來示教勝軍王經》一卷：標識《如來示教勝軍王經》的開始。</cell>
+              </row>
+              <row>
+                <cell>第1層<lb/>第200行</cell>
+                <cell>……施手書：標識《如來示教勝軍王經》的書寫者。</cell>
+              </row>
+              <row>
+                <cell>第1層<lb/>第277行</cell>
+                <cell>《如來示教勝軍王經》一卷：標識《如來示教勝軍王經》的結束。</cell>
+              </row>
+              <row>
+                <cell>第2層<lb/>第41行</cell>
+                <cell>如金色從阿鼻獄上……：標識《妙法蓮華經》第一卷現存首字。</cell>
+              </row>
+              <row>
+                <cell>第2層<lb/>第280行</cell>
+                <cell>《妙法蓮華經》卷第一：標識《妙法蓮華經》第一卷的結束。</cell>
+              </row>
+              <row>
+                <cell>第3層<lb/>第37行</cell>
+                <cell>……住世……：標識《妙法蓮華經》第二現存首字。</cell>
+              </row>
+              <row>
+                <cell>第3層<lb/>第278行</cell>
+                <cell>《妙法蓮華經》卷第二：標識《妙法蓮華經》第二卷的結束。</cell>
+              </row>
+              <row>
+                <cell>第4層<lb/>第52行</cell>
+                <cell>……覲三：標識《妙法蓮華經》第三卷現存首字。</cell>
+              </row>
+              <row>
+                <cell>第4層<lb/>第281行</cell>
+                <cell>……<!--知是息已-->引入於佛慧。《妙法蓮華經》卷第三：標識《妙法蓮華經》第三卷的結束。</cell>
+              </row>
+              <row>
+                <cell>第5層<lb/>第77行</cell>
+                <cell>……尊當供：標識《妙法蓮華經》第四卷現存首字。</cell>
+              </row>
+              <row>
+                <cell>第5層<lb/>第281行</cell>
+                <cell>《妙法蓮華經》卷第四：標識《妙法蓮華經》第四卷的結束。</cell>
+              </row>
+              <row>
+                <cell>第6層<lb/>第87行</cell>
+                <cell>……諸菩：標識《妙法蓮華經》第五卷現存首字。</cell>
+              </row>
+              <row>
+                <cell>第6層<lb/>第280行</cell>
+                <cell>《妙法蓮華經》卷第五：標識《妙法蓮華經》第五卷的結束。</cell>
+              </row>
+              <row>
+                <cell>第7層<lb/>第245行</cell>
+                <cell>……我涅槃：標識《妙法蓮華經》第六卷現存首字。</cell>
+              </row>
+              <row>
+                <cell>第7層<lb/>第297行</cell>
+                <cell>……宿王……；標識《妙法蓮華經》第六卷壁面上可辨的最末二字。</cell>
+              </row>
+            </table>
+          </div>
+        </div>
+        <div>
+          <head>金川灣石窟南壁題記</head>
+          <p>窟内南壁大佛龕的西龕沿下端，刊刻一則宋大觀年間（1107－1110）的游人題刻。這則題記2行26字，字徑2厘米左右（<ptr target="Inschrift_Suedwand.jpg"/>）。由左至右，録文如下：</p>
+          <quote>
+            <hi rend="color-headings">/1/</hi>濟南王致堯、河南劉伯雨、大梁趙<hi rend="color-headings">/2/</hi>□道同游。大觀戊子三月廿七日。<note>即宋徽宗大觀二年三月廿七日（1108年5月9日）。</note>
+          </quote>
+          <figure rend="center" n="figure" xml:id="Inschrift_Suedwand.jpg">
+            <head xml:lang="zh">南壁宋大觀二年題記及其位置。2017年拍攝</head>
+            <head xml:lang="en">Inscription of 1108 and its location on the south wall; photograph taken in 2017</head>
+            <graphic url="Inschrift_Suedwand.jpg"/>
+          </figure>
+        </div>
+        <div>
+          <table rend="boxspanall">
+            <row n="1">
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">層</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">1</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">2</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">3</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">4</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <!--<cell n="1">
+                                    <hi rend="larger">
+                                        <hi rend="bold">
+                                            <hi rend="color-headings">5</hi>
+                                        </hi>
+                                    </hi>
+                                </cell>-->
+            </row>
+            <row n="1">
+              <cell n="1">
+                <hi rend="bold">
+                  <hi rend="color-g">刻字面</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="2">
+              <cell n="2">高</cell>
+              <cell n="2">83.2 厘米</cell>
+              <cell n="2">67.5 厘米</cell>
+              <cell n="2">73.0 厘米</cell>
+              <cell n="2">56.5 厘米</cell>
+            </row>
+            <row n="3">
+              <cell n="3">殘寬</cell>
+              <cell n="3">467.0 厘米</cell>
+              <cell n="3">473.5 厘米</cell>
+              <cell n="3">489.0 厘米</cell>
+              <cell n="3">493.5 厘米</cell>
+            </row>
+            <row n="4">
+              <cell n="4">至上層間距</cell>
+              <cell n="4">2.3－2.6 厘米</cell>
+              <cell n="4">2.0 厘米</cell>
+              <cell n="4">3.0 厘米</cell>
+              <cell n="4">－</cell>
+            </row>
+            <row n="5">
+              <cell n="5">
+                <hi rend="bold">
+                  <hi rend="color-g">行</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="6">
+              <cell n="6">總行數</cell>
+              <cell n="6">277</cell>
+              <cell n="6">280</cell>
+              <cell n="6">278</cell>
+              <cell n="6">281</cell>
+            </row>
+            <row n="7">
+              <cell n="7">現存第一行</cell>
+              <cell n="7">61</cell>
+              <cell n="7">41</cell>
+              <cell n="7">37</cell>
+              <cell n="7">52</cell>
+            </row>
+            <row n="11">
+              <cell n="11">每行字數</cell>
+              <cell n="11">40</cell>
+              <cell n="11">33</cell>
+              <cell n="11">36</cell>
+              <cell n="11">34</cell>
+            </row>
+            <row n="14">
+              <cell n="14">
+                <hi rend="bold">
+                  <hi rend="color-g">舉例一</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="15">
+              <cell n="15">刻字</cell>
+              <cell n="15"> 死<foreign xml:lang="en">si</foreign>
+              </cell>
+              <cell n="15"> 殊<foreign xml:lang="en">shu</foreign>
+              </cell>
+              <cell n="15"> 乘<foreign xml:lang="en">sheng</foreign>
+              </cell>
+              <cell n="15"> 風<foreign xml:lang="en">feng</foreign>
+              </cell>
+            </row>
+            <row n="16">
+              <cell n="16">行/字</cell>
+              <cell n="16">64/2</cell>
+              <cell n="16">63/31</cell>
+              <cell n="16">242/10</cell>
+              <cell n="16">253/33</cell>
+            </row>
+            <row n="17">
+              <cell n="17">高 × 寬 （厘米）</cell>
+              <cell n="17">1.2 × 1.9</cell>
+              <cell n="17">1.6 × 1.8</cell>
+              <cell n="17">1.8 × 1.4</cell>
+              <cell n="17">1.5 × 1.8</cell>
+            </row>
+            <row n="18">
+              <cell n="18">
+                <hi rend="bold">
+                  <hi rend="color-g">舉例二</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="19">
+              <cell n="19">刻字</cell>
+              <cell n="19"> 虚<foreign xml:lang="en">xu</foreign>
+              </cell>
+              <cell n="19"> 過<foreign xml:lang="en">guo</foreign>
+              </cell>
+              <cell n="19"> 成<foreign xml:lang="en">cheng</foreign>
+              </cell>
+              <cell n="19"> 息<foreign xml:lang="en">xi</foreign>
+              </cell>
+            </row>
+            <row n="20">
+              <cell n="20">行/字</cell>
+              <cell n="20">82/8</cell>
+              <cell n="20">274/1</cell>
+              <cell n="20">277/9</cell>
+              <cell n="20">281/12</cell>
+            </row>
+            <row n="21">
+              <cell n="21">高 × 寬（厘米）</cell>
+              <cell n="21">1.6 × 1.6</cell>
+              <cell n="21">1.4 × 1.7</cell>
+              <cell n="21">1.7 × 1.8</cell>
+              <cell n="21">1.8 × 1.8</cell>
+            </row>
+          </table>
+          <table rend="boxspanall">
+            <row n="1">
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">層</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">5</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">6</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">7</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">8</hi>
+                  </hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="1">
+              <cell n="1">
+                <hi rend="bold">
+                  <hi rend="color-g">刻字面</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="2">
+              <cell n="2">高</cell>
+              <cell n="2">
+                                <foreign xml:lang="sa">*</foreign>85 厘米</cell>
+              <cell n="2">80 厘米</cell>
+              <cell n="2">
+                                <foreign xml:lang="sa">*</foreign>70 厘米</cell>
+              <cell n="2">
+                                <foreign xml:lang="sa">*</foreign>65 厘米</cell>
+            </row>
+            <row n="3">
+              <cell n="3">殘寬</cell>
+              <cell n="3">485.5 厘米</cell>
+              <cell n="3">430.5 厘米</cell>
+              <cell n="3">360.5 厘米</cell>
+              <cell n="3">－</cell>
+            </row>
+            <row n="4">
+              <cell n="4">至上層間距</cell>
+              <cell n="4">1.7－3.2 厘米</cell>
+              <cell n="4">3 厘米</cell>
+              <cell n="4">－</cell>
+              <cell n="4">－</cell>
+            </row>
+            <row n="5">
+              <cell n="5">
+                <hi rend="bold">
+                  <hi rend="color-g">行</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="6">
+              <cell n="6">總行數</cell>
+              <cell n="6">281</cell>
+              <cell n="6">280</cell>
+              <cell n="6">299</cell>
+              <cell n="6">
+                                <foreign xml:lang="sa">*</foreign>293</cell>
+            </row>
+            <row n="7">
+              <cell n="7">現存第一行</cell>
+              <cell n="7">77</cell>
+              <cell n="7">87</cell>
+              <cell n="7">245</cell>
+              <cell n="7">－</cell>
+            </row>
+            <row n="11">
+              <cell n="11">每行字數</cell>
+              <cell n="11">41</cell>
+              <cell n="11">39</cell>
+              <cell n="11">35</cell>
+              <cell n="11">
+                                <foreign xml:lang="sa">*</foreign>31</cell>
+            </row>
+            <row n="14">
+              <cell n="14">
+                <hi rend="bold">
+                  <hi rend="color-g">舉例一</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="15">
+              <cell n="15">刻字</cell>
+              <cell n="15"> 殊<foreign xml:lang="en">shu</foreign>
+              </cell>
+              <cell n="15"> 燒<foreign xml:lang="en">shao</foreign>
+              </cell>
+              <cell n="15"> 便<foreign xml:lang="en">bian</foreign>
+              </cell>
+              <!--<cell n="15">
+                                    <foreign xml:lang="en">－</foreign>
+                                </cell>
+                                -->
+            </row>
+            <row n="16">
+              <cell n="16">行/字</cell>
+              <cell n="16">230/12</cell>
+              <cell n="16">222/38</cell>
+              <cell n="16">252/35</cell>
+              <!-- <cell n="16">－</cell>-->
+            </row>
+            <row n="17">
+              <cell n="17">高 × 寬 （厘米）</cell>
+              <cell n="17">2.0 × 1.9</cell>
+              <cell n="17">1.7 × 1.8</cell>
+              <cell n="17">1.7 × 2.0</cell>
+            </row>
+            <row n="18">
+              <cell n="18">
+                <hi rend="bold">
+                  <hi rend="color-g">舉例二</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="19">
+              <cell n="19">刻字</cell>
+              <cell n="19"> 即<foreign xml:lang="en">ji</foreign>
+              </cell>
+              <cell n="19"> 此<foreign xml:lang="en">ci</foreign>
+              </cell>
+              <cell n="19"> 幡<foreign xml:lang="en">fan</foreign>
+              </cell>
+              <!-- <cell n="19">
+                                    <foreign xml:lang="en"></foreign>
+                                </cell>-->
+            </row>
+            <row n="20">
+              <cell n="20">行/字</cell>
+              <cell n="20">270/3</cell>
+              <cell n="20">278/38</cell>
+              <cell n="20">278/34</cell>
+            </row>
+            <row n="21">
+              <cell n="21">高 × 寬（厘米）</cell>
+              <cell n="21">1.8 × 1.3</cell>
+              <cell n="21">1.4 × 1.8</cell>
+              <cell n="21">1.8 × 2.0</cell>
+              <!-- <cell n="21"> x </cell>-->
+            </row>
+            <row n="22">
+              <cell>
+                                <byline>星號（<foreign xml:lang="sa">*</foreign>）表示復原推測值。 </byline>
+                            </cell>
+            </row>
+          </table>
+        </div>
+      </div>
+      <div type="cave" xml:lang="en">
+        <head type="subtitle">West Wall of Jinchuanwan Cave</head>
+        <head type="author">Shaohua Grasmück-Zhang</head>
+        <div xml:id="Site_JCW_Westwall-en">
+          <head>West Wall</head>
+          <div>
+            <head>Layout</head>
+            <p>The west wall has a height of 698 cm, and a width, in portions surviving destruction
+              over time, of 536 cm. This wall’s field of script is surrounded by a polished area
+              that begins 76.7 cm above the floor; the remainder has a height of 520 cm, and a width
+              of 523 cm. There is a polished border to the left of the registers that varies between
+              22 and 74.5 cm in width. The right-hand border of this polished area, which
+              disappeared when the entrance to the cave collapsed, most likely had a width of
+              approximately 1.5 m. </p>
+            <p>The field of script is divided into eight registers, which are shaped like
+              trapezoids. The trapezoid of the first register is 83 cm high at its northern end, and
+              90 cm at its southern. The first register contains three different sutra texts. Listed
+              from right to left, these texts are:</p>
+            <list type="ordered">
+              <item>The <hi rend="italic">Sutra on the Seven Rosters of Buddha Names</hi> (<hi rend="italic">Qijie foming jing </hi>
+                <foreign xml:lang="zh">七階佛名經</foreign>), composed by Xinxing <foreign xml:lang="zh">信行</foreign>, in one scroll. Only the final ten columns of text have survived,
+                with a width of 22 cm.</item>
+              <item>The <hi rend="italic">Diamond Perfection of Wisdom Sutra </hi> (<hi rend="italic">Jingang banre boluomi jing </hi>
+                <foreign xml:lang="zh">金剛般若波羅蜜經</foreign>; T#235; hereafter: <hi rend="italic">Diamond Sutra</hi>) in one
+                scroll<!--, which follows after the <hi rend="italic">Sutra on the Seven Rosters of Buddha Names</hi>-->.
+                It measures 257 cm in width, and is framed on all four sides.</item>
+                <item>The <hi rend="italic">Sutra in Which the Thus Come One Ex­pos­es a Teaching for
+                  King Prasenajit</hi> (<hi rend="italic">Rulai shijiao Shengjun wang jing </hi>
+                <foreign xml:lang="zh">如來示教勝軍王經</foreign>; T#515) in one scroll. The first column of
+                text begins <!--at a distance of -->1.8 cm after the frame of the <hi rend="italic">Diamond <!--Perfection of Wisdom -->Sutra</hi>. The entire text measures 189 cm
+                in width. </item>
+            </list>
+            <p>Registers 2–8 contain the <hi rend="italic">Sutra of the Lotus of the Wonderful
+                Law</hi> (<hi rend="italic">
+                <foreign xml:lang="sa">Saddharmapuṇḍarīka-sūtra</foreign>
+              </hi>; <hi rend="italic">Miaofa lianhua jing </hi>
+              <foreign xml:lang="zh">妙法蓮華經</foreign>; T#262; hereafter: <hi rend="italic">Lotus
+                Sutra</hi>) in seven scrolls. Each register contains exactly one scroll of text,
+              carved from right to left. The number of columns in each register varies between 277
+              (register 1) and 299 (register 7). The difference of column numbers, however, is not
+              enough to make up for the different lengths of each scroll. Therefore, the carvers
+              also altered the height of each register<!--, and thus the number of columns-->. The
+              longest text columns are found in register 1 and register 6, with a height of 83.2 cm
+              and 80 cm, respectively. These two registers also contain the highest number of
+              characters per column, 40 and 39. The shortest text columns are found in registers 4
+              and 2, with a height of 56.5 cm and 67.5 cm, respectively.</p>
+            <p>Aside from the <hi rend="italic">Diamond <!--Perfection of Wisdom -->Sutra </hi> in
+              the center part of register 1, the texts have neither frame nor grid. The distance
+              between each register varies between 2 and 3 cm. Register 8 is so severely eroded that
+              not a single character is legible. The approximate number of columns and number of
+              characters per column that originally filled this register are inferred by
+              <!--estimated through -->reference to the <hi rend="italic">
+                <foreign xml:lang="ja">
+                  <hi rend="italic">Taishō</hi>
+                </foreign>
+              </hi> edition<!--, and the lengths of the texts carved in the registers below-->.</p>          
+            <p><!--Although there are slight variations, the height of each register’s text columns are more or less the same. -->Each
+              column begins at the upper border of the register, but some columns do not reach all
+              the way down to its lower border. The lower borders of each register are thus not
+              completely level. Moreover, some columns which contain sutra or chapter titles have
+              not been filled completely.</p>
+            <p>All columns are approximately of the same width. The smallest average width of ten
+              columns is found in register 2, measuring 19.3 cm. Register 1 contains the largest
+              average width of ten columns, measuring 21 cm. Yet the distance between columns
+              depends on the form and size of individual characters. The exaggerated horizontal or
+              slanted strokes of some characters regularly extend to the neighboring column. When
+              this is the case, the distance between columns is here indicated as 0. </p>
+          </div>
+          <div>
+            <head>Historical Inscriptions</head>
+            <p>In the first register on the west wall, the title of the <hi rend="italic">Diamond
+                Sutra</hi> is followed by a colophon which reads: “The Administrator of the Military
+                Service Section of the Left Martial Guard . . . donated calligraphy in his own hand
+                <foreign xml:lang="zh">左戎衛兵曹參軍……施手書</foreign>.” Another colophon follows after the
+              title of the next sutra carved in the same register, the <hi rend="italic">Sutra in
+                  which the Thus Come One Ex­pos­es a Teaching for King Prasenajit</hi>. The characters
+                that are still legible read: “. . . donated calligraphy in his own hand <foreign xml:lang="zh">施手書</foreign>.” The characters of the colophons are similar in size
+              and style to those of the sutra texts. Therefore, the colophons that refer to the
+              calligraphers of the sutras must have been carved at the same time as the sutra
+                texts.<note>On the background of these colophons, see <ref type="biblio" target="ZhangZong2020">27–28</ref>.</note>
+            </p>
+            <p>A colophon dated to the <hi rend="italic">zhenghe </hi>
+              <foreign xml:lang="zh">政和</foreign> (1111–1117) era has damaged the sutra texts. It
+              was carved in the center of registers 2 and 3, at a height of 224 cm above the floor,
+              and at a distance of 278 cm from the south wall (fig. <ptr target="Inschrift_Westwand.jpg"/>). The lower part of the colophon is damaged due to
+              erosion of the wall surface. The remaining part measures 30.5 cm in height and 27.5 cm
+              in width. It has a total of 22 characters arranged in four columns. It reads: </p>
+            <quote>
+                            <foreign xml:lang="zh">
+                                <hi rend="color-headings">/1/</hi>郡丞呂致□<hi rend="color-headings">/2/</hi>邑簿劉澤□<hi rend="color-headings">/3/</hi>政和甲午十月<hi rend="color-headings">/4/</hi>二十七日同遊。</foreign> Vice
+              Prefect Lü Zhi[. . .] and District Recorder Liu Ze[. . .] together visited [this place] on the
+              twenty-seventh day of the tenth month of the <hi rend="italic">jiawu</hi> year in the
+                <hi rend="italic">zhenghe</hi> era [November 25, 1114]. </quote>
+            <p/>
+          </div>
+          <div>
+            <head>State of Preservation</head>
+            <p>The wall surface is relatively smooth. In an area about 4 m above the floor, the
+              characters are fairly well preserved. Above this section is a severely eroded area,
+              measuring about 220 cm in height, in which the surface of the wall has lifted up and
+              bulged outward. Further above is a conglomerate layer, about 200 cm high. Between this
+              layer and the ceiling is a thin layer of sandstone. Both the conglomerate and the thin
+              sandstone layer are severely eroded, and only some characters have survived. </p>
+            <p>Three horizontal bands of erosion traverse the wall’s surface. The first is located
+              112 cm above the floor at the left-hand (southern) end of the west wall, and 94 cm
+              above the floor at the right-hand (northern) end of the wall. At the wall’s southern
+              end, in an area that extends from the south wall northwards for 208 cm, the surface
+              has heavily flaked off, leaving holes with a depth of up to 23 cm. The second band is
+              located 312 cm above the floor. The third band is located 362 cm above the floor, and
+              is 38 cm wide.</p>
+            <p>The west wall has ten vertical cracks. Aside from the first crack, all nine cracks
+              are located north of the intersection of the west wall and the south wall’s western
+              protrusion. The first vertical crack is located in the upper part of the south wall’s
+              western protrusion, 42 cm south of the point where the step of the southern wall
+              merges into the west wall. The second crack is located at a distance of 115 cm from
+              the south wall’s western protrusion. It begins at a height of 640 cm above the floor
+              and runs downwards, extending south towards the south wall’s western protrusion, where
+              it stops 360 cm above the floor. The third crack is located at a distance of 125 cm
+              from the south wall. It begins at a height of 354 cm above the floor and runs all the
+              way down to the bottom of the wall. The fourth crack is located at a distance of 164
+              cm from the south wall’s western protrusion, and extends from the ceiling downwards,
+              where it stops at a height of 586 cm above the floor. The fifth crack is located at a
+              distance of 220 cm from the south wall’s western protrusion. It winds down from the
+              ceiling to the height of the third horizontal band of erosion, 368 cm above the floor.</p>
+              <p>The sixth crack is located at a distance of 232 cm from the south wall’s western
+              protrusion. It starts at a height of 520 cm above the floor and runs downwards to the
+              bottom of the wall. The seventh crack is located at a distance of 397 cm from the
+              south wall’s western protrusion and runs from a height of 360 cm above the floor
+              directly to the bottom. The eighth crack is located at a distance of 515 cm from the
+              south wall’s western protrusion. It runs from a height of 308 cm from the floor and
+              stops 185 cm above the floor. The ninth crack is located at a distance of 432 cm from
+              the south wall’s western protrusion. It begins at a height of 327 cm above the floor
+              and ends at a height of 102 cm above the floor. The tenth crack is located at a
+              distance of 429 cm from the south wall. It begins at a height of 102 cm above the
+              floor and ends at a height of 7 cm above the floor.</p>
+           
+            <p>In the vicinity of the third vertical crack, the wall has several large flaking
+              areas. The largest is situated 91 cm from the south wall and 102 cm above the floor.
+              The area measures 51 cm in height and 44 cm in width. Two areas are shaped like
+              inverted triangles. One of them is situated 241 cm from the left-hand south wall and
+              22 cm above the floor; this triangle measures 35 cm in height, and its base is 18 cm
+              wide. The other is situated 264 cm from the left-hand south wall and sits 176 cm above
+              the floor; the triangle measures 49 cm in height, and its base is 49 cm wide. In
+              addition, there are three smaller flaking areas. The first is situated 362 cm from the
+              left-hand south wall and 137 cm above the floor; it measures 17 cm in height, and 15.5
+              cm in width. The second is situated 372 cm from the left-hand south wall and 96 cm
+              above the floor; it measures 4.5 cm in height, and 17 cm in width. The third is
+              situated 393 cm from the left-hand south wall and 93 cm above the floor; it measures
+              9.5 cm in height, and 16 cm in width. </p>
+            <p>The outline of a stele was carved in one single line on the blank surface that
+              extends between the south wall and the southern rim of the carved texts, at the height
+              of the fifth and sixth registers (fig. <ptr target="JCW_west_ganz_stele_JAC0358_cut.jpg"/>). The right-hand half of the stele is clearly
+              discernable: One can recognize the base of the stele, the body, and the round stele
+              head. The stele measures 122.4 cm in total height. Its base is 15.2 cm high, its body
+              83.4 cm, and its head 23.8 cm high. Due to a vertical crack in the wall, the outline
+              of the left-hand half of the stele is almost invisible. Only a short vertical portion
+              of the line representing the stele’s base is discernible, measuring 9.5 cm in height.
+              The stele base is 73.78 cm wide, and the maximum width of the round stele head is 52.7
+              cm<!--, and the stele base measures 73.78 cm wide. That the right-hand side of the base is 7.82 cm wider than the body suggests that the body originally measured 58.14 cm in width-->.
+              The lower edge of the stele is located at a distance of 420 cm from the floor, and ca.
+              110 cm from the south wall. The northern edge of the stele base is on the same level
+              as the final column of the sutra text in register 5; the northern edge of the stele
+              body is at a distance of 10.8 cm from the final column of the sutra text in register
+              6. The stele head is close to the bottom of the sutra text in register 7. The surface
+              of the stele has been polished, but not a single character has been carved.</p>
+          </div>
+          <div>
+            <head>Text Markers</head>
+            <table rend="textmarker">
+              <row>
+                <cell>Register 1,<lb/>Column 60</cell>
+                <cell>
+                  <foreign xml:lang="zh">行</foreign>: <!--refers to -->the first surviving character
+                  of the <hi rend="italic">Sutra on the Seven Rosters of Buddha Names</hi>.</cell>
+              </row>
+              <row>
+                <cell>Register 1,<lb/>Column 70</cell>
+                <cell>
+                  <foreign xml:lang="zh">《七階佛名經》一卷</foreign>: <!--refers to -->the end of the <hi rend="italic">Sutra on the Seven Rosters of Buddha Names</hi>. </cell>
+              </row>
+              <row>
+                <cell>Register 1,<lb/>Column 71</cell>
+                <cell>
+                  <foreign xml:lang="zh">《佛説金剛般若波羅蜜經》一卷</foreign>: <!--refers to -->the beginning of
+                  the <hi rend="italic">Diamond <!--Perfection of Wisdom--> Sutra</hi>. </cell>
+              </row>
+              <row>
+                <cell>Register 1,<lb/>Column 71</cell>
+                <cell>
+                  <foreign xml:lang="zh">左戎衛兵曹叅軍□□□□施手書</foreign>: refers to the calligrapher of the
+                    <hi rend="italic">Diamond <!--Perfection of Wisdom -->Sutra</hi>. </cell>
+              </row>
+              <row>
+                <cell>Register 1,<lb/>Column 199</cell>
+                <cell>
+                  <foreign xml:lang="zh">《佛説金剛般若波羅蜜經》一卷</foreign>: <!--refers to -->the end of the
+                    <hi rend="italic">Diamond <!--Perfection of Wisdom -->Sutra</hi>. </cell>
+              </row>
+              <row>
+                <cell>Register 1,<lb/>Column 200</cell>
+                <cell>
+                  <foreign xml:lang="zh">《如來示教勝軍王經》一卷</foreign>: <!--refers to -->the beginning of
+                    the <hi rend="italic">Sutra in Which the Thus Come One Ex­pos­es a Teaching for King
+                    Prasenajit</hi>. </cell>
+              </row>
+              <row>
+                <cell>Register 1,<lb/>Column 200</cell>
+                <cell>
+                    <foreign xml:lang="zh">……施手書</foreign>: refers to the calligrapher of the <hi rend="italic">Sutra in Which the Thus Come One Ex­pos­es a Teaching for King
+                    Prasenajit</hi>. </cell>
+              </row>
+              <row>
+                <cell>Register 1,<lb/>Column 277</cell>
+                <cell>
+                    <foreign xml:lang="zh">《如來示教勝軍王經》一卷</foreign>: <!--refers to -->the end of the <hi rend="italic">Sutra in Which the Thus Come One Ex­pos­es a Teaching for King
+                    Prasenajit</hi>. </cell>
+              </row>
+              <row>
+                <cell>Register 2,<lb/>Column 41</cell>
+                <cell>
+                  <foreign xml:lang="zh">如金色從阿鼻獄上……</foreign>: <!--refers to -->the first surviving
+                  characters of scroll 1 of the <hi rend="italic">Lotus Sutra</hi>.</cell>
+              </row>
+              <row>
+                <cell>Register 2,<lb/>Column 280</cell>
+                <cell>
+                  <foreign xml:lang="zh">《妙法蓮華經》卷第一</foreign>: <!--refers to -->the end of scroll 1
+                  of the <hi rend="italic">Lotus Sutra</hi>.</cell>
+              </row>
+              <row>
+                <cell>Register 3,<lb/>Column 37</cell>
+                <cell>
+                  <foreign xml:lang="zh">……住世……</foreign>: <!--refers to -->the first surviving
+                  characters of scroll 2 of the <hi rend="italic">Lotus Sutra</hi>.</cell>
+              </row>
+              <row>
+                <cell>Register 3,<lb/>Column 278</cell>
+                <cell>
+                  <foreign xml:lang="zh">《妙法蓮華經》卷第二</foreign>: <!--refers to -->the end of scroll 2
+                  of the <hi rend="italic">Lotus Sutra</hi>.</cell>
+              </row>
+              <row>
+                <cell>Register 4,<lb/>Column 52</cell>
+                <cell>
+                  <foreign xml:lang="zh">……覲三</foreign>: <!--refers to -->the first surviving
+                  characters of scroll 3 of the <hi rend="italic">Lotus Sutra</hi>.</cell>
+              </row>
+              <row>
+                <cell>Register 4,<lb/>Column 281</cell>
+                <cell>
+                  <foreign xml:lang="zh">……<!--知是息已-->引入於佛慧。《妙法蓮華經》卷第三</foreign>: <!--refers to -->the
+                  end of scroll 3 of the <hi rend="italic">Lotus Sutra</hi>.</cell>
+              </row>
+              <row>
+                <cell>Register 5,<lb/>Column 77</cell>
+                <cell>
+                  <foreign xml:lang="zh">……尊當供</foreign>: <!--refers to -->the first surviving
+                  characters of scroll 4 of the <hi rend="italic">Lotus Sutra</hi>.</cell>
+              </row>
+              <row>
+                <cell>Register 5,<lb/>Column 281</cell>
+                <cell>
+                  <foreign xml:lang="zh">《妙法蓮華經》卷第四</foreign>: <!--refers to -->the end of scroll 4
+                  of the <hi rend="italic">Lotus Sutra</hi>.</cell>
+              </row>
+              <row>
+                <cell>Register 6,<lb/>Column 87</cell>
+                <cell>
+                  <foreign xml:lang="zh">……諸菩</foreign>: <!--refers to -->the first surviving
+                  characters of scroll 5 of the <hi rend="italic">Lotus Sutra</hi>.</cell>
+              </row>
+              <row>
+                <cell>Register 6,<lb/>Column 280</cell>
+                <cell>
+                  <foreign xml:lang="zh">《妙法蓮華經》卷第五</foreign>: <!--refers to -->the end of scroll 5
+                  of the <hi rend="italic">Lotus Sutra</hi>.</cell>
+              </row>
+              <row>
+                <cell>Register 7,<lb/>Column 245</cell>
+                <cell>
+                  <foreign xml:lang="zh">……槃</foreign>: <!--refers to -->the first surviving
+                  characters of scroll 6 of the <hi rend="italic">Lotus Sutra</hi>.</cell>
+              </row>
+              <row>
+                <cell>Register 6,<lb/>Column 297</cell>
+                <cell>
+                  <foreign xml:lang="zh">……宿王……</foreign>: <!--refers to -->the last surviving
+                  characters of scroll 6 of the <hi rend="italic">Lotus Sutra</hi>.</cell>
+              </row>
+            </table>
+          </div>
+        </div>
+        <div>
+          <head>The Colophon on the South Wall of Jinchuanwan Cave</head>
+          <p>On the south wall, on the lower part of the rim of the niche to the west of the large
+            Buddha statue, <!--located on the south wall,-->visitors carved another colophon during
+            the <hi rend="italic">daguan </hi>
+            <foreign xml:lang="zh">大觀</foreign> era (1107–1110) of the Song dynasty. This colophon
+            has a total of 26 characters, arranged in two columns (fig. <ptr target="Inschrift_Suedwand.jpg"/>). The average diameter of one character is 2 cm. The
+            colophon reads from left to right: </p>
+          <quote>Wang Zhiyao from Jinan, Liu Boyu from <hi rend="nh">Henan</hi>, and Zhao [. . .]dao from Daliang
+            together visited [this place] on the twenty-<hi rend="nh">seventh</hi> day of the third month of the <hi rend="italic">wuzi</hi> [second] year of the <hi rend="italic">daguan </hi> era [May
+            9, 1108]. <foreign xml:lang="zh">濟南王致堯、河南劉伯雨、大梁趙□道同游。大觀戊子三月廿七日。</foreign>
+          </quote>
+          <quote/>
+          <figure rend="center" n="figure" xml:id="JCW_west_ganz_stele_JAC0358_cut.jpg">
+            <head xml:lang="zh">西壁陰刻單綫碑（標以白色框），位於第5層和第6層經文結尾後的空白處。2017年拍攝</head>
+            <head xml:lang="en">Outlines of a stele (marked in white) at the height of the fifth and sixth text registers of the west wall; photograph taken in 2017</head>
+            <graphic url="JCW_west_ganz_stele_JAC0358_cut.jpg"/>
+          </figure>
+        </div>
+        <div>
+          <table rend="boxspanall">
+            <row n="1">
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">Register</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">1</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">2</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">3</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">4</hi>
+                  </hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="1">
+              <cell n="1">
+                <hi rend="bold">
+                  <hi rend="color-g">Field of Script</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="2">
+              <cell n="2">Height</cell>
+              <cell n="2">83.2 cm</cell>
+              <cell n="2">67.5 cm</cell>
+              <cell n="2">73.0 cm</cell>
+              <cell n="2">56.5 cm</cell>
+            </row>
+            <row n="3">
+              <cell n="3">Width (surviving portions)</cell>
+              <cell n="3">467.0 cm</cell>
+              <cell n="3">473.5 cm</cell>
+              <cell n="3">489.0 cm</cell>
+              <cell n="3">493.5 cm</cell>
+            </row>
+            <row n="4">
+              <cell n="4">Distance to register above</cell>
+              <cell n="4">2.3–2.6 cm</cell>
+              <cell n="4">2.0 cm</cell>
+              <cell n="4">3.0 cm</cell>
+              <cell n="4">－</cell>
+            </row>
+            <row n="5">
+              <cell n="5">
+                <hi rend="bold">
+                  <hi rend="color-g">Columns</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="6">
+              <cell n="6">Total no. of columns (reconstructed)</cell>
+              <cell n="6">277</cell>
+              <cell n="6">280</cell>
+              <cell n="6">278</cell>
+              <cell n="6">281</cell>
+            </row>
+            <row n="7">
+              <cell n="7">First remaining column</cell>
+              <cell n="7">61</cell>
+              <cell n="7">41</cell>
+              <cell n="7">37</cell>
+              <cell n="7">52</cell>
+            </row>
+            <row n="11">
+              <cell n="11">Characters per column</cell>
+              <cell n="11">40</cell>
+              <cell n="11">33</cell>
+              <cell n="11">36</cell>
+              <cell n="11">34</cell>
+            </row>
+            <row n="14">
+              <cell n="14">
+                <hi rend="bold">
+                  <hi rend="color-g">Character Sample 1</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="15">
+              <cell n="15">Character</cell>
+              <cell n="15">
+                <foreign xml:lang="zh">死</foreign>si </cell>
+              <cell n="15">
+                <foreign xml:lang="zh">殊</foreign>shu </cell>
+              <cell n="15">
+                <foreign xml:lang="zh">乘</foreign>sheng </cell>
+              <cell n="15">
+                <foreign xml:lang="zh">風</foreign>feng </cell>
+            </row>
+            <row n="16">
+              <cell n="16">Column/No.</cell>
+              <cell n="16">64/2</cell>
+              <cell n="16">63/31</cell>
+              <cell n="16">242/10</cell>
+              <cell n="16">253/33</cell>
+            </row>
+            <row n="17">
+              <cell n="17">Height x Width (cm)</cell>
+              <cell n="17">1.2 x 1.9</cell>
+              <cell n="17">1.6 x 1.8</cell>
+              <cell n="17">1.8 x 1.4</cell>
+              <cell n="17">1.5 x 1.8</cell>
+            </row>
+            <row n="18">
+              <cell n="18">
+                <hi rend="bold">
+                  <hi rend="color-g">Character Sample 2</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="19">
+              <cell n="19">Character</cell>
+              <cell n="19">
+                <foreign xml:lang="zh">虚</foreign>xu </cell>
+              <cell n="19">
+                <foreign xml:lang="zh">過</foreign>guo </cell>
+              <cell n="19">
+                <foreign xml:lang="zh">成</foreign>cheng </cell>
+              <cell n="19">
+                <foreign xml:lang="zh">息</foreign>xi </cell>
+            </row>
+            <row n="20">
+              <cell n="20">Column/No.</cell>
+              <cell n="20">82/8</cell>
+              <cell n="20">274/1</cell>
+              <cell n="20">277/9</cell>
+              <cell n="20">281/12</cell>
+            </row>
+            <row n="21">
+              <cell n="21">Height x Width (cm)</cell>
+              <cell n="21">1.6 x 1.6</cell>
+              <cell n="21">1.4 x 1.7</cell>
+              <cell n="21">1.7 x 1.8</cell>
+              <cell n="21">1.8 x 1.8</cell>
+            </row>
+          </table>
+          <table rend="boxspanall">
+            <row n="1">
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">Register</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">5</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">6</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">7</hi>
+                  </hi>
+                </hi>
+              </cell>
+              <cell n="1">
+                <hi rend="larger">
+                  <hi rend="bold">
+                    <hi rend="color-headings">8</hi>
+                  </hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="1">
+              <cell n="1">
+                <hi rend="bold">
+                  <hi rend="color-g">Field of Script</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="2">
+              <cell n="2">Height</cell>
+              <cell n="2">*85 cm</cell>
+              <cell n="2">80 cm</cell>
+              <cell n="2">*70 cm</cell>
+              <cell n="2">*65 cm</cell>
+            </row>
+            <row n="3">
+              <cell n="3">Width (surviving portions)</cell>
+              <cell n="3">485.5 cm</cell>
+              <cell n="3">430.5 cm</cell>
+              <cell n="3">360.5 cm</cell>
+              <cell n="3">－</cell>
+            </row>
+            <row n="4">
+              <cell n="4">Distance to register above</cell>
+              <cell n="4">1.7–3.2 cm</cell>
+              <cell n="4">3 cm</cell>
+              <cell n="4">－</cell>
+              <cell n="4">－</cell>
+            </row>
+            <row n="5">
+              <cell n="5">
+                <hi rend="bold">
+                  <hi rend="color-g">Columns</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="6">
+              <cell n="6">Total no. of columns (reconstructed)</cell>
+              <cell n="6">281</cell>
+              <cell n="6">280</cell>
+              <cell n="6">299</cell>
+              <cell n="6">*293</cell>
+            </row>
+            <row n="7">
+              <cell n="7">First remaining column</cell>
+              <cell n="7">77</cell>
+              <cell n="7">87</cell>
+              <cell n="7">245</cell>
+              <cell n="7">－</cell>
+            </row>
+            <row n="11">
+              <cell n="11">Characters per column</cell>
+              <cell n="11">41</cell>
+              <cell n="11">39</cell>
+              <cell n="11">35</cell>
+              <cell n="11">*31</cell>
+            </row>
+            <row n="14">
+              <cell n="14">
+                <hi rend="bold">
+                  <hi rend="color-g">Character Sample 1</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="15">
+              <cell n="15">Character</cell>
+              <cell n="15">
+                <foreign xml:lang="zh">殊</foreign>shu </cell>
+              <cell n="15">
+                <foreign xml:lang="zh">燒</foreign>shao </cell>
+              <cell n="15">
+                <foreign xml:lang="zh">便</foreign>bian </cell>
+            </row>
+            <row n="16">
+              <cell n="16">Column/No.</cell>
+              <cell n="16">230/12</cell>
+              <cell n="16">222/38</cell>
+              <cell n="16">252/35</cell>
+            </row>
+            <row n="17">
+              <cell n="17">Height x Width (cm)</cell>
+              <cell n="17">2.0 x 1.9</cell>
+              <cell n="17">1.7 x 1.8</cell>
+              <cell n="17">1.7 x 2.0</cell>
+            </row>
+            <row n="18">
+              <cell n="18">
+                <hi rend="bold">
+                  <hi rend="color-g">Character Sample 2</hi>
+                </hi>
+              </cell>
+            </row>
+            <row n="19">
+              <cell n="19">Character</cell>
+              <cell n="19">
+                <foreign xml:lang="zh">即</foreign>ji </cell>
+              <cell n="19">
+                <foreign xml:lang="zh">此</foreign>ci </cell>
+              <cell n="19">
+                <foreign xml:lang="zh">幡</foreign>fan </cell>
+            </row>
+            <row n="20">
+              <cell n="20">Column/No.</cell>
+              <cell n="20">270/3</cell>
+              <cell n="20">278/38</cell>
+              <cell n="20">278/34</cell>
+            </row>
+            <row n="21">
+              <cell n="21">Height x Width (cm)</cell>
+              <cell n="21">1.8 x 1.3</cell>
+              <cell n="21">1.4 x 1.8</cell>
+              <cell n="21">1.8 x 2.0</cell>
+            </row>
+            <row n="22">
+              <cell>
+                                <hi rend="italic">An asterisk (*) indicates reconstruction.</hi>
+                            </cell>
+            </row>
+          </table>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

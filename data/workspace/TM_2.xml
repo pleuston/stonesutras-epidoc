@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="TM_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">天明寺碑2號：雋修羅碑</title>
+                <title xml:lang="en">Stele of the Great Qi Dynasty about Juan Xiuluo Recommended as Filial and Righteous by the Community Elders</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>TM（摩崖原石）</repository>
+                        <idno type="inventory">TM_2</idno>
+                        <idno type="EDEp">TM_2</idno>
+                        <idno type="jinshi">sutra-000278</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Stele of the Great Qi Dynasty about Juan Xiuluo Recommended as Filial and Righteous by the Community Elders</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="51.6"/>
+                                        <height quantity="115.5"/>
+                                    </dimensions>
+                                </support>
+                                <condition>good (rubbing)</condition>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tianmingmonasterystele"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>拓本A：中國國家圖書館藏。高115.5厘米，寬51.6厘米。刊於《北京圖書館藏中國歷代石刻拓本匯編》第7册：第103頁；賴非《山東北朝佛教摩崖刻經調查與研究》第159頁。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14474</citedRange></bibl>
+                        <bibl><ref target="#Jinshixubian"/><citedRange unit="page">3045–3046</citedRange></bibl>
+                        <bibl><ref target="#YanKejun1985"/><citedRange unit="page">3880</citedRange></bibl>
+                        <bibl><ref target="#Fushimi1969"/><citedRange unit="page">3–4</citedRange></bibl>
+                        <bibl><ref target="#Nishibayashi1972"/><citedRange unit="page">86</citedRange></bibl>
+                        <bibl><ref target="#Urano1973"/><citedRange unit="page">41–42</citedRange></bibl>
+                        <bibl><ref target="#Luxun1987"/><citedRange unit="page">995–996</citedRange></bibl>
+                        <bibl><ref target="#LiuShufen1993"/><citedRange unit="page">541–543</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">158</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 68</citedRange></bibl>
+                        <bibl><ref target="#Weijiasun_qj"/><citedRange unit="page">1: 144–151</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Shoutangjinshiwenzixuba"/><citedRange unit="page">19179</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14474</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19870</citedRange></bibl>
+                        <bibl><ref target="#Zhapu1813"/><citedRange unit="page">juan 8,42b</citedRange></bibl>
+                        <bibl><ref target="#Pingjindubeiji"/><citedRange unit="page">19375</citedRange></bibl>
+                        <bibl><ref target="#YanKejun1985"/><citedRange unit="page">4: 3880</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21160–21161</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">juan6,29b</citedRange></bibl>
+                        <bibl><ref target="#Yilutangshoucangjinshiji"/><citedRange unit="page">3462–3463</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4326–4328</citedRange></bibl>
+                        <bibl><ref target="#Jinshixubian"/><citedRange unit="page">3045–3046</citedRange></bibl>
+                        <bibl><ref target="#Weijiasun_qj"/><citedRange unit="page">104,144–152</citedRange></bibl>
+                        <bibl><ref target="#Sishuixianzhi_Guangxu"/><citedRange unit="page">juan 13, 8b–9a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuonanbeichaoshikecunmu"/><citedRange unit="page">14886</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19549</citedRange></bibl>
+                        <bibl><ref target="#Yushi"/><citedRange unit="page">11902</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">9090</citedRange></bibl>
+                        <bibl><ref target="#Luxun1987"/><citedRange unit="page">6:995–1001</citedRange></bibl>
+                        <bibl><ref target="#Fujiwara1961"/><citedRange unit="page">489–490</citedRange></bibl>
+                        <bibl><ref target="#Fushimi1969"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#Nishibayashi1972"/><citedRange unit="page">81–83</citedRange></bibl>
+                        <bibl><ref target="#Urano1973"/><citedRange unit="page">40</citedRange></bibl>
+                        <bibl><ref target="#FangRuo2008"/><citedRange unit="page">257</citedRange></bibl>
+                        <bibl><ref target="#Fujiwara1982"/><citedRange unit="page">107–108</citedRange></bibl>
+                        <bibl><ref target="#ZhaoKong1986"/><citedRange unit="page">125–128</citedRange></bibl>
+                        <bibl><ref target="#ShiZhecun1989"/><citedRange unit="page">62–63</citedRange></bibl>
+                        <bibl><ref target="#LiuShufen1993"/><citedRange unit="page">254–255</citedRange></bibl>
+                        <bibl><ref target="#BJTSG1989"/><citedRange unit="page">7: 103–104</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">5</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2006"/><citedRange unit="page">11</citedRange></bibl>
+                        <bibl><ref target="#Lai_Hu2006b"/><citedRange unit="page">133</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">156–159</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 67–68</citedRange></bibl>
+                        <bibl><ref target="#ZhaoChao2015"/><citedRange unit="page">105</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="TM_2.jpg">Rubbing A of TM 2, The National Library of China</ref></bibl>
+                        <bibl><ref target="TM_2_Shoseki-meihin-sokan_scan.tif">Rubbing B of TM 2, Naritasan shodō bijutsukan</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:TM_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>大<g>齊</g><g>鄉</g>
+<lb n="2"/><g>老</g><g>舉</g>孝 
+<lb n="3"/>義<g></g><g>隽</g><g>脩</g>
+<lb n="4"/><g>羅</g><g>之碑</g>
+<lb n="1"/><g>唯</g>皇<g>肇祚</g>，大<g>齊</g><g>受</g>命，引軒<g>轅</g>之<g>髙宗</g>，紹<g>唐虞</g>之<g>遐統</g>，應 
+<lb n="2"/>孝<g>義</g>以<g>改物</g>，<g>揚</g>人風以布<g>則</g>。<g>扵</g>是<g>緝</g><g>熙</g>前緒，<g>照</g><g>顯</g>上世。 
+<lb n="3"/><g>隽敬</g>，字<g>脩</g>羅，<g>鑽</g><g>圡</g><g>萇</g><g>安</g>，食<g>菜勃</g>海，前<g>漢</g>帝臣隽不<g>疑</g>公 
+<lb n="4"/>之<g>遺孫</g>。九世<g>祖</g>朗，<g>遷</g>官<g>扵</g><g>魯</g>，<g>遂</g>住洙<g>源</g>。<g>幼傾乾蔭</g>，<g>唯母</g>徧
+<lb n="5"/><g>居</g>。<g>易</g><g>色</g><g>承</g><g>顏</g>，董生未必<g>過</g>其行；<g>守</g>信<g>志</g>忠，<g>投</g>杼豈<g>能着</g>
+<lb n="6"/>其心。<g>捨</g>田<g>立</g>寺，<g>願</g>在<g>菩提</g>；醊味養<g>僧</g>，<g>纓</g><g>絡</g>匪<g>惙</g>；救<g>濟</g><g>飢</g>
+<lb n="7"/><g>寒</g>，<g>傾</g><g>壺</g><g>等</g>意。少行忠孝，長在仁倫。<g>可欽</g>可<g>美</g>，<g>莫復</g>是<g>過</g>。 
+<lb n="8"/><g>盖</g>聞詮<g>賢</g>舉<g>徳</g>，古<g>今通</g>尚，<g>慝</g><g>秀蔽才</g>，錐囊自<g>現</g>。<g>余等</g><g>鄉</g>
+<lb n="9"/>老壹伯餘人，自<g>睹</g>其事，<g>寧</g>容嘿<g>焉</g>。敢刊石立<g>樓</g>，以<g>彰</g>孝<g>義</g>。 
+<lb n="10"/>非但樹名<g>今</g>世，<g>亦</g><g>勸</g><g>後</g>生<g>義</g>夫<g>節婦</g>，<g>詔</g>令<g>所</g>行。其<g>辞</g>曰： 
+<lb n="11"/><g>恭恭</g>易<g>色</g>，免<g>免</g>免免，同“勉勉”。承<g>顏</g>。<g>孝同</g>曾閔，侍比<g>丁蘭</g>。待如<g>握髪</g>，接 
+<lb n="12"/><g>若</g>吐湌。湌，同“餐”。《康熙字典》636。<g>醊</g>味<g>救</g><g>飢</g>，<g>解</g><g>褐</g><g>濟</g>寒。<g>披</g>幽釋古，奉<g>敬</g>如<g>来</g>。<g>割巳</g>
+<lb n="13"/>施造，<g>傾</g>力<g>捨財</g>。<g>修</g><g>修</g>之<g>念</g>，其性可<g>哀</g>。<g>鎸</g>石壹朝，千代<g>美</g>
+<lb n="14"/><g>哉</g>。<g>流芳</g><g>万</g>古，<g>迹</g><g>絕</g>當<g>今</g>。<g>庶</g><g>勸</g><g>將</g><g>来</g>，誰不肃心。忠孝之<g>外</g>，
+<lb n="15"/>任世浮<g>沉</g>。<g>絕</g>笔刊<g>功</g>，<g>志</g>畢松林。朱<g>陽再</g>現，相訖<g>南</g>金。訪 
+<lb n="16"/>石<g>鏤</g>文，永保<g>余</g>心。懸宗<g>殞</g><g>轉</g>，放筆<g>留音</g>。
+<lb n="17"/>皇<g>建</g>元<g>年</g><g>歲</g>次庚<g>辰</g>十二月<g>戊</g>寅<g>朔</g>廿日丁酉訖<g>功</g>
+<lb n="1"/><g>鄉</g>老孔□、孫<g>噉</g><g>鬼</g>、陳□顯、 
+<lb n="2"/><g>趙</g>国□、褚□□、□□達、 
+<lb n="3"/><g>褚</g><g>葙</g>明、陳太□、隽進可、劉<g>當</g>世、 
+<lb n="4"/>陳道朗、陳大□、隽熾龍、□□□、 
+<lb n="5"/>褚<g>榮</g>祖、沈旿郎、隽金保、 
+<lb n="6"/>周榮祖、隽文<g>度</g>、隽力仕、彭群□、 
+<lb n="7"/>沈伯周、隽竹<g>龍</g>、<g>隽</g>方<g>芪</g>、<g>苗</g>景<g>集</g>、 
+<lb n="8"/>沈<g>肫</g>生、隽文居、隽□歸、彭景□、 
+<lb n="9"/>華<g>安</g>達、隽<g>衆</g>□、陳□生、<g>隽</g>畢<g>乕</g>、 
+<lb n="10"/>趙安福、隽哉安、褚□龍、陳景<g>祚</g>、 
+<lb n="11"/>趙□生、隽<g>遊</g>之、褚□貴、隽<g>安</g>□、 
+<lb n="12"/><g>趙</g>伯玉、隽雙和、陳<g>度</g>世、<g>隽</g>□憐、 
+<lb n="13"/>陳景<g>通</g>、隽<g>象</g>奴、<g>魯</g>永通、陳<g>滕</g>之、 
+<lb n="14"/>褚□□、隽盖周、劉子<g>洪</g>、陳<g>幼</g>祖、 
+<lb n="15"/><g>陳</g>天<g>饒</g>、隽无□、王暉<g>宋</g>、隽道康、 
+<lb n="16"/>陳暉祖、隽<g>葙</g>陽、<g>公</g>甫<g>榮</g>、隽<g>遠</g>達、 
+<lb n="17"/>陳<g>義</g>和、隽方與、隽□□、隽□生寫。 
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem>揚</lem><rdg wit="Liu">楊</rdg></app>
+<app><lem>萇</lem><rdg wit="Liu">長</rdg></app>
+<app><lem wit="Shanzuo BQ">徧</lem><rdg wit="JSXB_1 Liu">偏</rdg></app>
+<app><lem wit="JSXB_1">盖</lem><rdg wit="Yan Liu">蓋</rdg></app>
+<app><lem>詮</lem><rdg wit="Liu">詅</rdg></app>
+<app><lem wit="Shanzuo Liu">敢</lem><rdg wit="BQ">□</rdg><rdg wit="Yan">敬</rdg></app>
+<app><lem>□</lem><rdg wit="Shanzuo JSXB_2">道</rdg></app>
+<app><lem wit="JSXB_2 BQ">褚</lem><rdg wit="Shanzuo">□</rdg></app>
+<app><lem>葙</lem><rdg wit="Shanzuo JSXB_2">道</rdg></app>
+<app><lem>□</lem><rdg wit="Shanzuo JSXB_2">模</rdg></app>
+<app><lem>□</lem><rdg wit="Shanzuo">曾</rdg></app>
+<app><lem>□□□</lem><rdg wit="Shanzuo">□</rdg><rdg wit="JSXB_2">斌哥</rdg></app>
+<app><lem>彭群□</lem><rdg wit="Shanzuo">彭群</rdg></app>
+<app><lem>居</lem><rdg wit="Shanzuo">君</rdg></app>
+<app><lem>隽</lem><rdg wit="BQ">□</rdg></app>
+<app><lem>□</lem><rdg wit="Shanzuo JSXB_2">延</rdg></app>
+<app><lem>□</lem><rdg wit="Shanzuo BQ">達</rdg></app>
+<app><lem>□</lem><rdg wit="BQ">桃</rdg></app>
+<app><lem>□</lem><rdg wit="Shanzuo JSXB_2">尊</rdg><rdg wit="BQ">難</rdg></app>
+<app><lem>□</lem><rdg wit="Shanzuo JSXB_2">顯</rdg></app>
+<app><lem>□</lem><rdg wit="JSXB_2">和</rdg></app>
+<app><lem>玉</lem><rdg wit="JSXB_2">生</rdg><rdg wit="BQ">王</rdg></app>
+<app><lem>□</lem><rdg wit="JSXB_2 BQ">副</rdg></app>
+<app><lem>永</lem><rdg wit="BQ">求</rdg></app>
+<app><lem>滕</lem><rdg wit="BQ">□</rdg></app>
+<app><lem>盖</lem><rdg wit="Shanzuo">葢</rdg></app>
+<app><lem>洪</lem><rdg wit="Shanzuo">供</rdg></app>
+<app><lem>葙</lem><rdg wit="Shanzuo">□</rdg></app>
+<app><lem>公</lem><rdg wit="Shanzuo">□</rdg></app>
+<app><lem>榮</lem><rdg wit="Shanzuo">□</rdg></app>
+<app><lem>□</lem><rdg wit="JSXB_2">美</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>When the emperor [Xiaozhao 孝昭帝, r. 560–561] commenced his reign, the Great Qi received the Mandate [of Heaven]. Following the high ancestor Xuanyuan, and continuing the ancient traditions of Tang and Yu, [the Qi dynasty] reformed according to filial piety and righteousness, and set up principles based on the promotion of kindness. Hence [it] continued the brightness of the previous dynasties, reflecting the ancient times.</p>
+                <p>Juan Jing, whose courtesy name was Xiuluo, was a distant descendant of Mr. Juan Buyi (first half of 1st century BCE), who once held a position in Chang’an as minister of emperors of the Former Han and had a fief in Bohai [Commandery].Juan Buyi was a native of 渤海郡 Bohai Commandery in present-day Cangzhou 滄州, Hebei Province. He was once a regional inspector 刺史 in Qingzhou 青州, Shandong, and in Chang’an he served as metropolitan Governor 京兆尹. Biography in 71: 3035–3038. https://ctext.org/han-shu/jun-shu-yu-xue-ping-peng-zhuan/zh. His ancestor in the ninth generation, [Juan] Lang, was transferred to a post in Lu [Shandong];If the time span of a generation is counted as 20 years, Juan Lang moved to Lu around 380 AD. henceforth, [the family] settled at the headwater of the Zhu River.</p>
+                <p>Since he lost his father when he was young, Juan lived only with his mother. He dismissed good looksReference to Lunyu 1.7: “Valuing virtue in the virtuous, dismissing good looks, devoting energy to serving father and mother, willing to give one’s life to serving the sovereign. 賢賢易色，事父母能竭其力, 事君能致其身.” and assumed an attentive manner [towards his seniors];“Assuming an attentive manner” (chengyan 承顏) is another expression of filial piety. The term occurs in Juan Buyi’s biography, 71: 3035. not [even] Dong Sheng could surpass his behavior. He kept his promises and remained loyal; how could “throwing away the weaving shuttle” (false accusations) ever reach his heart?</p>
+                <p>He gave away fields to establish a monastery, and vowed to attain enlightenment (bodhi). He tasted the food, before offering it to the monks,The purpose was to ensure that the monks got only the most delicious food. and [gave away] his precious jewelry without regrets. He relieved the hungry, helped the cold, and emptied out his jars to fulfill his intentions. While young, he practiced loyalty and filial piety, and kindness and morality when grown up. How admirable, how wonderful! Nothing could ever surpass these deeds.</p>
+                <p>Now, we have heard that explaining the [deeds of] worthies and recommending the virtuous is universally esteemed in ancient and modern times; [no matter how hard one tries] to hide one’s excellence and to cover up one’s talents, they will reveal themselves like an awl from a bag. We, the community elders, more than one hundred people, having witnessed ourselves Juan’s deeds, how could [we] remain silent?</p>
+                <p>[We] dared to reverently engrave this stone and erect the stele, in order to commend his filial piety and righteousness. Not only to establish his reputation in the present generation, but also to admonish later born righteous men and chaste women, we proclaim what he did.</p>
+                <p>The panegyric says:</p>
+                <p>Completed on the twentieth, a dingyou day, of the twelfth month, which begun on a wuyin day, in the first year of the huangjian era, a gengchen year [January 21, 561].</p>
+                <p>The community Elders Kong […], Sun Yangui, Chen […]xian, Zhao Guo[…], Chu […], […]da, Chu Xiang Ming, Chen Tai[…], Juan Jin Ke, Liu Dang Shi, Chen Daolang, Chen Da[…], Juan Chilong, […], Chu Rongzu, Shen Xinlang, Juan Jinbao, Zhou Rongzu, Juan Wen Du, Juan Li Shi, Peng Qun[…], Shen Bo Zhou, Juan Zhulong, Juan Fangqi, Miao Jingji, Shen Zhunsheng, Juan Wenju, Juan […]gui, Peng Jing[…], Hua Anda, Juan Zhong[…], Chen […]sheng, Juan Bihu, Zhao Anfu, Juan Zaian, Chu […]long, Chen Jing Zuo, Zhao […]sheng, Juan Youzhi, Chu […]gui, Juan An[…], Zhao Boyu, Juan Shuanghe, Chen Dushi, Juan […]lian, Chen Jingtong, Juan […]nu, Lu Yongtong, Chen Tengzhi, Chu […], Juan Gaizhou, Liu Zihong, Chen Youzu, Chen Tianrao, Juan Wu[…], Wang Huisong, Juan Daokang, Chen Huizu, Juan Xiangyang, Gong Furong, Juan Yuanda, Chen Yihe, Juan Fangyu, Juan […]. Written out by Juan […]sheng.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

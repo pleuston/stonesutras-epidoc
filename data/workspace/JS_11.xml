@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JS_11">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">大沙門僧安道壹、韋伏兒、韋欽之題記</title>
+                <title xml:lang="en">Colophon by the Great Renunciant ( śramaṇa ) Seng’an Daoyi, Wei Fu’er, and Wei Qinzhi</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JS（摩崖原石）</repository>
+                        <idno type="inventory">JS_11</idno>
+                        <idno type="EDEp">JS_11</idno>
+                        <idno type="jinshi">sutra-000134</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Colophon by the Great Renunciant ( śramaṇa ) Seng’an Daoyi, Wei Fu’er, and Wei Qinzhi</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="109"/>
+                                        <height quantity="947"/>
+                                    </dimensions>
+                                </support>
+                                <condition>佚失 / stone lost</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="2" writtenLines="34" style="writing-mode: vertical-rl">
+                                    <ab>“V”形刻法、“U”形刻法和“凵”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="2" max="50"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0575" n="武平六年紀年" when-custom="武平:6" period="sino:dynasty:beiqi" cert="high" datingMethod="#gregorian-converted">武平六年紀年</origDate>
+                            <origPlace corresp="place-jian"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>A: Rubbing of first column of JS 11 on two sheets (set C). Shandong Museum in Jinan; photograph taken in 2005. Published in 88. Characters are clear against a d</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">468</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14194</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">135–136</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9246</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">253</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">13–14</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">288</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">87</citedRange></bibl>
+                        <bibl><ref target="#SD_Shikeyishu_bwg2015"/><citedRange unit="page">1: 54</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14194a</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">469a</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 35</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21152b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">135b–136a</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9246a</citedRange></bibl>
+                        <bibl><ref target="#Yushiyitongping"/><citedRange unit="page">295</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">32</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">4</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">204</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">253－254</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">14, 16</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">87</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2015a"/><citedRange unit="page">54</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="JS_11.jpg">Rubbing A of JS 11 (left); rubbing B of JS 11 (right)</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JS_11"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/><persName>大都經佛主維那大沙門僧安道壹，空</persName> 佛主前大<g rend="variant">發</g>心，<g rend="variant">經</g>主<persName>漢大丞相</persName>十八<g rend="variant">世</g><supplied reason="lost">孫</supplied><persName>韋伏大兒、</persName><persName>韋欽之</persName> 。 
+<lb n="02"/><unclear>□□□□□□</unclear><unclear>父母一切衆生</unclear>
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem>十八</lem><rdg wit="Hu">廿</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>The Great Chief Donor of Sutras and the Buddha, the Great Renunciant (śramaṇa) Seng’an Daoyi; the Donors of Sutras, who, before the donor of the Buddha, greatly put forth the [bodhi] mind, descendants of the Great Minister of the Han in the eighteenth generation, Wei Fu’er and Wei Qinzhi. ... the parents, and all living beings.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

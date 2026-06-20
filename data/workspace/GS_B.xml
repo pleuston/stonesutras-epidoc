@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="GS_B">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">崗山B 號：《入楞伽經》經首序文大字本</title>
+                <title xml:lang="en">GS B: The Large Character Version B of the Opening Passage from the Sutra of Arrival in Laṅkā</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>GS（摩崖原石）</repository>
+                        <idno type="inventory">GS_B</idno>
+                        <idno type="EDEp">GS_B</idno>
+                        <idno type="jinshi">sutra-000442</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>GS B: The Large Character Version B of the Opening Passage from the Sutra of Arrival in Laṅkā</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0580" n="大象二年七月三日" when-custom="大象:2" period="sino:dynasty:beizhou" cert="high" datingMethod="#gregorian-converted">大象二年七月三日</origDate>
+                            <origPlace corresp="place-gang"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14195</citedRange></bibl>
+                        <bibl><ref target="#Shieryanzhaijinshiguoyanlu"/><citedRange unit="page">7856</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4364–4365</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">135–136</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9248–9251</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991b"/><citedRange unit="page">444–452</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">51</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">301303</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">124–130</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">127–144</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Penglaisuyue2010"/><citedRange unit="page">191</citedRange></bibl>
+                        <bibl><ref target="#Shanzuobeimu"/><citedRange unit="page">14844a</citedRange></bibl>
+                        <bibl><ref target="#Shanzuojinshizhi"/><citedRange unit="page">14486a</citedRange></bibl>
+                        <bibl><ref target="#Zouxianzhigao"/><citedRange unit="page">469b</citedRange></bibl>
+                        <bibl><ref target="#Huanyufangbeilu"/><citedRange unit="page">19873b</citedRange></bibl>
+                        <bibl><ref target="#SQSW"/><citedRange unit="page">14195b–14196a</citedRange></bibl>
+                        <bibl><ref target="#Jungulu"/><citedRange unit="page">6: 39</citedRange></bibl>
+                        <bibl><ref target="#Jinshihuimufenbian"/><citedRange unit="page">21153</citedRange></bibl>
+                        <bibl><ref target="#Shieryanzhaijinshiguoyanlu"/><citedRange unit="page">7856b</citedRange></bibl>
+                        <bibl><ref target="#Baqiongshijinshibuzheng"/><citedRange unit="page">4365</citedRange></bibl>
+                        <bibl><ref target="#Yifengtangjinshiwenzimu"/><citedRange unit="page">19552b</citedRange></bibl>
+                        <bibl><ref target="#Zouxianjinshixuzhi"/><citedRange unit="page">136b</citedRange></bibl>
+                        <bibl><ref target="#Shanzuofangbeilu"/><citedRange unit="page">9089a</citedRange></bibl>
+                        <bibl><ref target="#Shandongjinshizhi"/><citedRange unit="page">9248a–9251b</citedRange></bibl>
+                        <bibl><ref target="#Michihata1972"/><citedRange unit="page">19–28</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1989"/><citedRange unit="page">45–46</citedRange></bibl>
+                        <bibl><ref target="#WangJun1990"/><citedRange unit="page">2–4</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991a"/><citedRange unit="page">18</citedRange></bibl>
+                        <bibl><ref target="#Wang_Lai1991b"/><citedRange unit="page">445–454</citedRange></bibl>
+                        <bibl><ref target="#HuXinli1991"/><citedRange unit="page">250–251</citedRange></bibl>
+                        <bibl><ref target="#Kiyohara1991"/><citedRange unit="page">199–200</citedRange></bibl>
+                        <bibl><ref target="#SD_BCMykj1992"/><citedRange unit="page">3</citedRange></bibl>
+                        <bibl><ref target="#AnTingshan1997"/><citedRange unit="page">51</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2000a"/><citedRange unit="page">301–303</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">124–130</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">127–144</citedRange></bibl>
+                        <bibl><ref target="#MuseumKoeln_HAW2009"/><citedRange unit="page">70–73</citedRange></bibl>
+                        <bibl><ref target="#Ledderose2009"/><citedRange unit="page">12–23</citedRange></bibl>
+                        <bibl><ref target="#Ledderose2013b"/><citedRange unit="page">158–162</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:GS_B"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/>
+<lb n="T16n0671_0514c07"/>如<g rend="variant">是</g>
+<lb n="02"/><g rend="variant">我</g><g rend="variant">聞</g>：
+<lb n="03"/>一時
+<lb n="04"/>
+<lb n="T16n0671_0514c08"/><persName>婆伽婆</persName>住
+<lb n="05"/>大<g rend="variant">海</g>畔摩
+<lb n="06"/><g rend="variant">羅</g><g rend="variant">耶</g>山<g rend="variant">頂</g>
+<lb n="07"/>上
+<lb n="01"/><g rend="variant">楞</g>伽
+<lb n="01"/><g rend="variant">城</g>中，
+<lb n="02"/>
+<lb n="T16n0671_0514c09"/><g>佊</g>山
+<lb n="01"/><supplied reason="lost">種種寳</supplied><foreign xml:lang="zh">這些字已無存。錄文排列出於推測。刻經節文曾見諸多石。</foreign><foreign xml:lang="en">These characters have not been found. The layout has been arbitrarily recreated. The segment may have been carved on more than one stone.</foreign>
+<lb n="01"/><unclear>性</unclear>
+<lb n="02"/><unclear>所</unclear>
+<lb n="01"/><supplied reason="lost">成， 諸寳</supplied>
+<lb n="03"/><supplied reason="lost">閒</supplied>
+<lb n="04"/><supplied reason="lost">錯，</supplied>
+<lb n="05"/><supplied reason="lost">光</supplied><supplied reason="lost">明赫</supplied><foreign xml:lang="zh">刻字如上排列，出自孫葆田《山東金石志》第9250－9251頁。依其所述，“成”字、“閒”字分別刊刻於單獨的石面，“光明赫”三字呈一行刻於另石。“赫”，孫葆田誤作“共”字，並按不同順序排列諸字。見本卷第頁崗山B號“討論”部分。“諸寳”二字呈一行，係出臆測。</foreign><foreign xml:lang="en">This layout is based on Sun Baotian’ s record in 9250–9251. According to this account, the characters cheng 成 and jian 閒 were each carved on single stones. The three characters guang ming he 光明赫 were carved in one horizontal row on another rock. However, Sun Baotian misreads he 赫 for gong 共 and places the characters in a different order. See the Discussion of GS B, p. . The arrangement of the characters zhu bao 諸寳 in one horizontal row is arbitrary.</foreign>
+<lb n="01"/>炎，
+<lb n="T16n0671_0514c10"/>如百
+<lb n="02"/>千日，<g rend="variant">照</g>
+<lb n="03"/><g>矅</g><g rend="variant">金</g>山
+<lb n="01"/><g rend="variant">復</g>有<g>无</g><g rend="variant">量</g>［石<g rend="variant">經</g>］
+<lb n="02"/><g rend="variant">華</g><g rend="variant">薗</g>香樹，
+<lb n="03"/>
+<lb n="T16n0671_0514c11"/><unclear>皆</unclear><unclear>百</unclear><g rend="variant">寳</g>香林。
+<lb n="04"/><g rend="variant">微</g>風吹<g rend="variant">擊</g>，
+<lb n="05"/><g rend="variant">搖</g>枝動葉，
+<lb n="06"/>百千妙
+<lb n="01"/>香
+<lb n="01"/>一
+<lb n="02"/>
+<lb n="T16n0671_0514c12"/>時
+<lb n="01"/><g rend="variant">流</g>
+<lb n="01"/>布
+<lb n="01"/>百
+<lb n="01"/>千
+<lb n="01"/>妙
+<lb n="01"/>音
+<lb n="01"/><supplied reason="lost">一時</supplied>
+<lb n="02"/><supplied reason="lost">俱</supplied><supplied reason="lost">發</supplied><foreign xml:lang="zh">錄文排列出於推測。刻經石面已不得而知。</foreign><foreign xml:lang="en">This layout has been arbitrarily recreated. It is not known on how many stones the segment was carved.</foreign>
+<lb n="01"/>重
+<lb n="01"/><g>岩</g>
+<lb n="01"/><supplied reason="lost">屈曲，處</supplied><supplied reason="lost">處</supplied>
+<lb n="T16n0671_0514c13"/><supplied reason="lost">皆</supplied>
+<lb n="02"/><supplied reason="lost">有仙堂、靈室、</supplied>
+<lb n="03"/><supplied reason="lost">龕窟，无數衆</supplied>
+<lb n="04"/><supplied reason="lost">寳所成。内外</supplied><foreign xml:lang="zh">錄文排列出於推測。刻經石面已不得而知。</foreign><foreign xml:lang="en">This layout has been arbitrarily recreated. It is not known on how many stones the segment was carved.</foreign>
+<lb n="01"/>明
+<lb n="02"/>
+<lb n="T16n0671_0514c14"/><g rend="variant">徹</g>
+<lb n="01"/><supplied reason="lost">日月</supplied>
+<lb n="02"/><supplied reason="lost">光暉，</supplied>
+<lb n="03"/><supplied reason="lost">不</supplied><foreign xml:lang="zh">錄文排列出於推測。刻經石面已不得而知。</foreign><foreign xml:lang="en">This layout has been arbitrarily recreated. It is not known on how many stones the segment was carved.</foreign>
+<lb n="01"/><g rend="variant">復</g><g rend="variant">能</g>
+<lb n="01"/><g rend="variant">現</g>。<g rend="variant">皆</g><g rend="variant">是</g>
+<lb n="02"/>古<g rend="variant">昔</g>諸
+<lb n="03"/><g rend="variant">仙</g>、<g rend="variant">賢</g>、聖
+<lb n="01"/>
+<lb n="T16n0671_0514c15"/><supplied reason="lost">思</supplied>如
+<lb n="02"/><supplied reason="lost">實法</supplied>
+<lb n="03"/><supplied reason="lost">得道</supplied>
+<lb n="04"/>之<supplied reason="lost">處</supplied>。
+<lb n="05"/>與
+<lb n="06"/>大<g rend="variant">比</g>
+<lb n="07"/>丘<g>僧</g>
+<lb n="08"/>及大
+<lb n="09"/>菩
+<lb n="T16n0671_0514c16"/><g rend="variant">薩</g>
+<lb n="01"/><g rend="variant">衆</g>，<g rend="variant">皆</g>
+<lb n="02"/><g rend="variant">従</g>種
+<lb n="01"/><g rend="variant">種</g>
+<lb n="01"/><g>彵</g>方<g>彿</g>
+<lb n="02"/><g>圡</g><g rend="variant">俱</g><g rend="variant">來</g>
+<lb n="03"/><g rend="variant">集</g><g rend="variant">會</g>。是
+<lb n="04"/>諸
+<lb n="T16n0671_0514c17"/>菩<g rend="variant">薩</g>
+<lb n="05"/><g rend="variant">具</g><g rend="variant">足</g><g>无</g>
+<lb n="06"/><g rend="variant">量</g>自在
+<lb n="01"/>三
+<lb n="02"/><supplied reason="lost">昧</supplied>
+<lb n="01"/><g rend="variant">神</g>通之
+<lb n="02"/>力，<g rend="variant">奮</g><g rend="variant">迅</g>
+<lb n="03"/><g>逰</g>
+<lb n="T16n0671_0514c18"/>化。<g rend="variant">善</g>
+<lb n="04"/><g>扵</g>石刻本作“善扵”，《大正藏》本此處無此字，T#671, 16: 514c18。《大正藏》本腳註出“宋、“元”、“明”、“宮”本作“善知”，T#671, 16: 514， 註14。五法、
+<lb n="05"/>自性、<g rend="variant">識</g>、［種<g>无</g>］
+<lb n="01"/>二<g rend="variant">種</g>
+<lb n="02"/><g rend="variant">无</g><g rend="variant">我</g>，
+<lb n="03"/><g rend="variant">究</g>竟
+<lb n="04"/><g>通</g><g rend="variant">達</g>。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Thus have I heard: At one time the Bhagavat dwelt by the shore of the great ocean, on the peak of Mount Malaya in the City of Laṅkā , a mountain formed of all manner of things of gem-like nature. The gems are strewn together, sparkling and illuminated with a fiery brilliance, like hundreds and thousands of suns, shining and reflected off golden mountains. Further, there are countless [Stone Sutras] flower gardens and fragrant trees, veritable gems in fragrant groves, where light breezes blow, rustling the branches and moving the leaves. Hundreds and thousands of wondrous fragrances all at once spread afar, and hundreds and thousands of wondrous tones all at once sound together. Within the layered cliffs that twist and turn, there are everywhere halls of transcendents and numinous abodes, innumerable grottoes and caves formed of masses of gems. Inside and outside, they are so utterly luminous that the light of the sun and moon can no longer be seen. These are all sites, where transcendents, worthies, and saints of old pondered the True Law and attained the Way. [The Buddha was dwelling] along with a great bhikṣu-saṅgha [gathering of monks], and a great multitude of bodhisattvas, all of whom, from the various kinds of Buddha-lands of the other quarters [of the cosmos], had arrived together and gathered into an assembly. These bodhisattvas are completely endowed with incalculable samadhis of mastery, [giving] supernatural power with which they swiftly go around converting. They excel in the Five Dharmas, [Three Kinds of] Intrinsic Nature, [Eight Kinds of] Consciousness, [Kinds of No-] and the Two Kinds of No-self, and they have mastered them utterly.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

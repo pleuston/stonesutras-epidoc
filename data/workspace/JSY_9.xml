@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_9">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪9號：汪坦（？）《詩經·般》刻銘，明嘉靖四十一年</title>
+                <title xml:lang="en">JSY 9: Wang Tan (?), Pan from the Book of Odes, 1562</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_9</idno>
+                        <idno type="EDEp">JSY_9</idno>
+                        <idno type="jinshi">sutra-000151</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 9: Wang Tan (?), Pan from the Book of Odes, 1562</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="331"/>
+                                        <height quantity="270"/>
+                                    </dimensions>
+                                </support>
+                                <condition>很好 / fairly good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="13" writtenLines="6" style="writing-mode: vertical-rl">
+                                    <ab>凵形刻法和V形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="11" max="31"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1562" when-custom="嘉靖:41" period="sino:dynasty:ming" cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D04_DSC0282.jpg">Mount Tai, inscription JSY 9; photograph taken in 2008</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_9"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><g>扵</g>皇時周！陟其
+<lb n="2"/>高山，<g>墮</g>山喬<g>岳</g>，
+<lb n="3"/>允<g>猶</g>翕河。敷天
+<lb n="4"/>之下，裒時之<g>對</g>，
+<lb n="5"/>時周之命。
+<lb n="6"/>泰山之麓，平石縱橫數十丈，刻佛家語，呼
+<lb n="7"/>為經石。余乃書《詩·般》一章刻之。按《虞書·
+<lb n="8"/>舜典》：“歲二月，東巡守至<g>扵</g>岱宗，柴，<g>朢</g>。五月至
+<lb n="9"/><g>扵</g>南<g>岳</g>，八月至<g>扵</g>西<g>岳</g>，十有一月至<g>扵</g>北 
+<lb n="10"/><g>岳</g>。”《王制》：“天子五年一巡守，二月東巡守至
+<lb n="11"/><g>扵</g>岱宗，柴而<g>朢</g>，其至<g>扵</g>南，<g>扵</g>西，<g>扵</g>北，其時 
+<lb n="12"/>皆如《舜典》。”則謂是詩為登岱而頌無不可。
+<lb n="13"/>而刻之<g>扵</g>此，固無不宜。則夫經石之名，其 
+<lb n="14"/>有<g>稱</g>也夫。壬戌之秋，七月既望。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>At the foot of Mount Tai is a flat rock of several dozen rods in length and width. Engraved with words of the Buddhists, it is called “Scripture Stone.” I, however, wrote out the entire Pan section of the Book of Odes and had it carved.</p>
+                <p>The Canon of Shun in the Book of Yu says: “In the second month of the year, [the ruler] made an inspection tour eastwards, as far as Ancestor Dai, where he presented a burnt-offering to Heaven and made sacrifices. In the fifth month he made an inspection tour southwards, as far as the Southern Sacred Peak. In the eighth month he made an inspection tour westwards, as far as the Western Sacred Peak. In the eleventh month he made an inspection tour northwards, as far as the Northern Sacred Peak.”</p>
+                <p>The Royal Regulations says: “The Son of Heaven, every five years, made an inspection tour through the fiefs. In the second month of the year, he made an inspection tour eastward, as far as Ancestor Dai, where he presented burnt-offerings to Heaven and made sacrifices.” [The Royal Regulations further record that] the ruler went to the south, to the west, and to the north. The times [of the four inspection tours] all correspond to the Canon [of Shun].</p>
+                <p>Hence I say it is not impossible that this poem was chanted while [the Zhou kings] ascended Dai. Thus in carving it here, there is certainly nothing improper, and the name “Scripture Stone” now has a [true] referent!</p>
+                <p>This being the day after the full moon of the seventh month, in the autumn of the renxu year [August 15, 1562].</p>
+            </div>
+        </body>
+    </text>
+</TEI>

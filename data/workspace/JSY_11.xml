@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="JSY_11">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">經石峪11號：汪坦（？）《大學》刻銘，明嘉靖四十一年左右，已佚</title>
+                <title xml:lang="en">JSY 11: Wang Tan (?), Great Learning, ca. 1562, lost</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>JSY（摩崖原石）</repository>
+                        <idno type="inventory">JSY_11</idno>
+                        <idno type="EDEp">JSY_11</idno>
+                        <idno type="jinshi">sutra-000153</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>JSY 11: Wang Tan (?), Great Learning, ca. 1562, lost</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1" writtenLines="1" style="writing-mode: vertical-rl">
+                                    <ab/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="1562" n="明嘉靖四十一年左右" when-custom="嘉靖:41" period="sino:dynasty:ming" cert="low" datingMethod="#gregorian-converted">明嘉靖四十一年左右</origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images"/>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:JSY_11"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<supplied reason="lost">大學之道，在明明德，在親民，在止於至善。知止而後有定，定而後能靜，靜而後能安，安而後能慮，慮而後能</supplied><supplied reason="lost">得。物有本末，事有終始，知所先後，則近道矣。古之欲明明德於天下者，先治其國；欲治其國者，先齊其家；欲</supplied><supplied reason="lost">齊其家者，先脩其身；欲脩其身者，先正其心；欲正其心者，先誠其意；欲誠其意者，先致其知；致知在格物。物</supplied><supplied reason="lost">格而後知至，知至而後意誠，意誠而後心正，心正而後身脩，身脩而後家齊，家齊而後國治，國治而後天下</supplied><supplied reason="lost">平。自天子以至於庶人，壹是皆以脩身為本。其本亂而末治者否矣；其所厚者薄，而其所薄者厚，未之有也！</supplied>石刻已佚，版本及原狀不明。據本卷周郢《經石峪明人鎸刻〈大學〉考》一文，經石峪所鎸《大學》可能依據朱熹“今本”。本卷故本録文采用朱熹《四書章句》本《大學》，見《四書章句集注》第4頁。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>The Way of self-cultivation, at its highest level, is a three-fold path: it lies in causing the light of one’s inner moral force to shine forth, in bringing the people to a state of renewal, and in coming to rest in the fullest attainment of the good.</p>
+                <p>Only when one comes to understand this point of rest can one reach a state of unwavering stability. Having reached this unwavering state, one can then enjoy an unruffled quietude; having attained this state of quietude, one can then achieve an inner calm; once one has achieved this inner calm, one is then in a position to exercise one’s capacity to deliberate clearly. And it is the capacity of deliberation that provides the basis for all moral attainment.</p>
+                <p>Just as all existing things have, by definition, both a fundamental core and peripheral aspects—their ‘roots’ and ‘branches’—so too, all human affairs have their endings as well as their beginnings. To grasp fully the grounds for the proper sequential ordering of things, from first to last, is a precondition for coming closer to the Way.</p>
+                <p>Those men of old who wished to cause the light of their inner moral force to shine forth before the entire world had first to establish orderly rule in their kingdoms. Wishing to establish orderly rule in their kingdoms, they had first to put their royal houses into proper balance; wishing to put their families into proper balance, they had first to cultivate their own moral character as individuals; wishing to cultivate their own character as individuals, they had first to set straight the seat of their emotive and cognitive faculties; wishing to set these faculties straight, they had first to achieve a state of integral wholeness in the inner depths of their consciousness; wishing to achieve a state of wholeness in their innermost consciousness, they had first to expand to the utmost their range of comprehension. And the key to this desire to maximize their range of comprehension lay in extending to all things in the objective world the correct conceptual grid.</p>
+                <p>Only once all things in the objective world have been reached through the correct conceptual grid can one’s range of comprehension be expanded to the utmost; only once one’s range of comprehension has been maximized can one’s innermost consciousness be brought to a state of wholeness; only once one’s innermost consciousness has been made whole can one’s cognitive and emotive faculties be set straight; only once the seat of these faculties has been set straight can one’s character as an individual properly be cultivated; only once one’s moral character has been cultivated can one’s family be put into proper balance; only once one’s family has been put into proper balance can one’s kingdom be brought to a state of orderly rule; and only once one’s own kingdom is in a state of orderly rule is it possible for the entire world to enjoy enduring peace.</p>
+                <p>From the Son of Heaven down to the simplest commoner, all are guided by a single principle: that the cultivation of one’s individual character constitutes the core of all attainment. For one to put the peripheral ‘branches’ of one’s behaviour into order, while the ‘roots’ at its core are yet in a state of chaotic entanglement, would be a contradiction in terms, in the same way that treating as insubstantial that which is generally regarded to be of weighty significance, or according great significance to that which is generally taken lightly, is entirely unacceptable.Translation taken from 5–6. For other translations, see, for instance, 356–359; 125–177.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="NXTS_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">NXTS_2</title>
+                <title xml:lang="en">Passage from the Treatise on the Great Perfection of Wisdom (T#1509, 25: 744c17-26) or from the Great Perfection of Wisdom Sutra (T#223, 8: 421b27-c8) carved at Southern Xiangtangshan, cave 2, back wall, in the passageway at the back of the central pillar</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">NXTS_2</idno>
+                        <idno type="EDEp">NXTS_2</idno>
+                        <idno type="jinshi">sutra-000243</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Passage from the Treatise on the Great Perfection of Wisdom (T#1509, 25: 744c17-26) or from the Great Perfection of Wisdom Sutra (T#223, 8: 421b27-c8) carved at Southern Xiangtangshan, cave 2, back wall, in the passageway at the back of the central pillar</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="363"/>
+                                        <height quantity="118"/>
+                                    </dimensions>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-unsited"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#"/></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#MaZhongli2003"/><citedRange unit="page">257</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="">rubbing</ref></bibl>
+                        <bibl><ref target="">rubbing</ref></bibl>
+                        <bibl><ref target="">stone</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:NXTS_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="01"/><supplied reason="lost">善男子！諸佛</supplied>无所從
+<lb n="02"/><supplied reason="lost">來，去亦无所至</supplied>。何以
+<lb n="03"/>故？<supplied reason="lost">諸法如</supplied>不動相，諸
+<lb n="04"/>法如即是佛。 无生法
+<lb n="05"/>无來无去，<supplied reason="lost">无生法即</supplied>
+<lb n="06"/>是佛；无滅法无來
+<lb n="07"/>无<supplied reason="lost">去</supplied>，无滅法即是
+<lb n="08"/>佛；實<supplied reason="lost">際法无來无去</supplied>，
+<lb n="09"/>實際<supplied reason="lost">法即是佛；空无</supplied>
+<lb n="10"/>來<supplied reason="lost">无去，空即是佛。</supplied>善
+<lb n="11"/>男<supplied reason="lost">子！无染</supplied>无<supplied reason="lost">來</supplied>无去，
+<lb n="12"/>无<supplied reason="lost">染即</supplied>是佛；寂滅无
+<lb n="13"/>來<supplied reason="lost">无去，寂滅</supplied>即是佛；
+<lb n="14"/>虛<supplied reason="lost">空性无來</supplied>无去，虛
+<lb n="15"/>空<supplied reason="lost">性即是</supplied>佛。善男子！
+<lb n="16"/>離是<supplied reason="lost">諸法</supplied>更无佛；諸
+<lb n="17"/>佛如、諸法如，一如无分
+<lb n="18"/>別。善男子！是如常一，
+<lb n="19"/>无<supplied reason="lost">二、</supplied>无<supplied reason="lost">三，出諸數</supplied>法，
+<lb n="20"/>无所有故。 
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem wit="R1"/><rdg wit="T_223_1">善男子！</rdg></app>
+</ab>
+            </div>
+            <div type="translation" xml:lang="en">
+                <p>Good man, the Buddhas have no place where they come from, and have no place they will ever arrive at when they leave. Why is that? The suchness of all dharmas is endowed with the attribute of immutability; therefore, the suchness of all dharmas is the Buddha.</p>
+                <p>Dharmas devoid of birth have no coming from and no going to; therefore, dharmas devoid of birth are the Buddha. Dharmas devoid of extinction have no coming from and no going to; therefore, dharmas devoid of extinction are the Buddha. The dharma of Absolute Reality has no coming from and no going to; therefore, the dharmas of Absolute Reality is the Buddha. Emptiness has no coming from and no going to; therefore, emptiness is the Buddha.</p>
+                <p>Good man! Devoidness of defilements Reality has no coming from and no going to; therefore, devoidness of defilements is the Buddha. Perfect extinction has no coming from and no going to; therefore, perfect extinction is the Buddha. The nature of empty space has no coming from and no going to; therefore, the nature of empty space is the Buddha.</p>
+                <p>Good man! Transcending these dharmas further has no Buddha; the suchness of the Buddhas, and the suchness of the dharmas is one suchness, without differentiation.</p>
+                <p>Good man! This suchness is always one, neither two nor three; it emerges from all kinds of dharmas, without any conditions.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="YC_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《大空王佛》題記</title>
+                <title xml:lang="en">Colophon to “Buddha King of Great Emptiness</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>YC（摩崖原石）</repository>
+                        <idno type="inventory">YC_2</idno>
+                        <idno type="EDEp">YC_2</idno>
+                        <idno type="jinshi">sutra-000409</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Colophon to “Buddha King of Great Emptiness</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <material ref="sino:material:shihuiyan"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="37"/>
+                                        <height quantity="30"/>
+                                    </dimensions>
+                                </support>
+                                <condition>差 / poor</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="5" writtenLines="3" style="writing-mode: vertical-rl">
+                                    <ab>“U”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="2" max="4"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate when="0564" n="約564年" when-custom="保定:4" period="sino:dynasty:beizhou" cert="low" datingMethod="#gregorian-converted">約564年</origDate>
+                            <origPlace corresp="place-yuncui"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness type="rubbing">
+                        <msDesc>
+                            <msIdentifier><repository>山東省石刻藝術博物館</repository></msIdentifier>
+                            <physDesc><objectDesc><supportDesc>
+                                <support>紙本墨拓</support>
+                                <condition>雲翠山2號拓本，山東省石刻藝術博物館典藏，照片攝於2006年。</condition>
+                            </supportDesc></objectDesc></physDesc>
+                        </msDesc>
+                    </witness>
+                </listWit>
+                <listBibl>
+                    <listBibl type="transmission">
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">78</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">120, 126</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">186</citedRange></bibl>
+                        <bibl><ref target="#ZhangZong2003a"/><citedRange unit="page">33</citedRange></bibl>
+                        <bibl><ref target="#Yang_Hao2006b"/><citedRange unit="page">174</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">15-16</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Kiriya2003a"/><citedRange unit="page">51, 74</citedRange></bibl>
+                        <bibl><ref target="#Takuma2003"/><citedRange unit="page">188</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2003a"/><citedRange unit="page">104, 107, 120, 126</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2004"/><citedRange unit="page">104</citedRange></bibl>
+                        <bibl><ref target="#LaiFei2007"/><citedRange unit="page">15-16</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="YC_2.jpg">Rubbing of YC 2</ref></bibl>
+                        <bibl><ref target="YC_r_2_total_4108-1.JPG">Mount Yuncui, rock carving YC 2; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:YC_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/><persName>比丘僧令</persName>、
+<lb n="2"/><persName>比丘道□顒</persName>、
+<lb n="3"/><persName>比丘僧太</persName>、
+<lb n="4"/><persName>比丘智□云</persName>、
+<lb n="5"/><persName>比丘寳陵</persName>。
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Bhikṣu Sengling, bhikṣu Dao [...], bhikṣu Sengtai, bhikṣu Zhi [...], and bhikṣu Baoling.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

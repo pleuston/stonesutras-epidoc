@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="Tai_41">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">郭沫若《經字大於斗》刻銘，1961年夏</title>
+                <title xml:lang="en">Guo Moruo, Visiting Mount Tai’s Sutra Stone Valley, Summer 1961</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Tai（摩崖原石）</repository>
+                        <idno type="inventory">Tai_41</idno>
+                        <idno type="EDEp">Tai_41</idno>
+                        <idno type="jinshi">sutra-000325</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:kejing">
+                        <summary>Guo Moruo, Visiting Mount Tai’s Sutra Stone Valley, Summer 1961</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                    <dimensions unit="cm">
+                                        <width quantity="179"/>
+                                        <height quantity="266"/>
+                                    </dimensions>
+                                </support>
+                                <condition>良好 / good</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="5" writtenLines="15" style="writing-mode: vertical-rl">
+                                    <ab>“U”形刻法</ab>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote scope="letterHeight">
+                                <dimensions>
+                                    <height min="12" max="30"/>
+                                </dimensions>
+                            </handNote>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-tai"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography"/>
+                    <listBibl type="images">
+                        <bibl><ref target="Tai_D41_r_C28_G7SB3259.jpg">Mount Tai, rock carving Tai 41; photograph taken in 2006</ref></bibl>
+                        <bibl><ref target="GuoMoruo.jpg">Rubbing of Tai 41; photograph taken in 2016</ref></bibl>
+                        <bibl><ref target="Tai_D41_r_ov_1269.jpg">Location of Tai 41 on the south side of the southernmost boulder of the escarpment to the west of the sutra carving; photograph taken in 2006</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:Tai_41"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+<lb n="1"/>經字大於斗，北齊人所書。千 
+<lb n="2"/>年風韵在，一畝石坪鋪。閲
+<lb n="3"/>歷久愈久， 摧殘無代無。袛
+<lb n="4"/>今逢解放，應不再模糊。
+<lb n="5"/>訪泰山經石峪。一九六一年夏<persName>郭沫若</persName>郭沫若 
+</ab>
+            </div>
+            <div type="apparatus"/>
+            <div type="translation" xml:lang="en">
+                <p>Sutra characters each larger than a peck,For the word dou 斗 as a measure of character size see Tai 12. Written by a man of the Northern Qi.For a thousand years they have retained their appeal,Spread out over a rock face one mu in extent.Passing through age upon age,And suffering damage time after time.Now they have lived to see Liberation,And happily will not be eroded further.</p>
+                <p>Visiting Mount Tai’s Sutra Stone Valley. Summer of 1961, Guo Moruo.</p>
+                <p>(seal:) Guo Moruo</p>
+            </div>
+        </body>
+    </text>
+</TEI>

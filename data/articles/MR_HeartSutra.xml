@@ -1,0 +1,1078 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>N.N.</publisher>
+            </publicationStmt>
+            <seriesStmt>
+                <!-- Titel und Kürzel des Bandes in @n -->
+                <title n="shaanxi_volume3" xml:lang="en">Shaanxi Volume 3</title>
+                <title n="shaanxi_volume3" xml:lang="zh">陜西省第三卷</title>
+                <!-- Ordnungsnummer für Kapitelreihenfolge in @n -->
+                <biblScope unit="chapter" n="x"/>
+            </seriesStmt>
+
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change>
+                <date>17.09.2024</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>file created</item>
+            </change>
+            <change>
+                <date>11.02.2025</date>
+                <respStmt>
+                    <name>CW</name>
+                </respStmt>
+                <item>inserting the Chinese translation by Mengji</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:id="MR_HeartSutra">
+        <body>
+            <div xml:lang="zh">
+                <head type="subtitle">石刻本《心經》考辨</head>
+                <head type="author">何<!--<space n="2"/>-->書<!--<space n="2"/>-->群</head>
+                <p>石刻本《心經》頗爲常見，其數量异常可觀。本文簡要討論石刻本對於我們了解《心經》成書過程的意義。我針對《心經》的産生之争，探討此經爲印度真經，還是中國撰述，以及最初問世於何時——雖然明知石刻本難以解答上述疑問，但可爲相持不下的争議提供新細節。<note>艾悟（Jayarava
+                            Attwood）針對本文提出了啓發性見解，并提供相關學術資料；温狄婭（<foreign xml:lang="en">Claudia
+                            Wenzel</foreign>）和王平國（<foreign xml:lang="en">Ma­nu­el
+                        Sassmann</foreign>）襄助比對了所有石刻本《心經》；馬場紀寿和陳世峰襄助檢索了相關出版物，謹此致謝。</note>
+                </p>
+                <div>
+                    <head>那體慧假説</head>
+                    <p>三十多年前，那體慧<note>那體慧<ref type="biblio" target="Nattier1992"/>。</note>驚世駭俗地提出歸名爲玄奘（600/602－664）所譯的《般若波羅蜜多心經》（T#251。下文簡稱T#251）乃漢文撰述，而梵語簡本譯自此本。<note>《心經》版本有簡本（以T#251爲代表）和繁本之别。那體慧假説主要涉及簡本；繁本被認爲出自簡本。</note>如果這一假説成立，《心經》則爲漢譯梵（或其他印度語言）之罕例，與通常的譯本取向背道而馳。那麽，何人於何時何地將《心經》譯爲梵語？又以何路徑流傳至其他佛教體系（如藏傳佛教）？</p>
+                    <p>那體慧的論點稍顯複雜，主要爲以下幾點。（1）T#251的措辭及與早於它的漢語本之間的互文關係均表明，T#251具備中國撰述之特徵。（2）梵語本《心經》<note>梵語本《心經》，收録於孔澤<ref type="biblio" target="Conze1967a"/>。</note>被認爲源自梵語本《二萬五千頌般若經》（<hi rend="italic">
+                            <foreign xml:lang="sa">Pañca­viṃśati­sāhasrikā
+                                Prajñā­pāra­mitā</foreign>
+                        </hi>），二者有多個措辭迥异的平行段落。梵語本《心經》中這些段落的個别措辭頗爲怪异。（3）梵語文本演變的常見範式不足以解釋梵語本《心經》與梵語本《二萬五千頌般若經》的异文何以形成。（4）但是，若梵語本《心經》譯自T#251，其怪异之處恰好精准對應了T#251的措辭。<note>那體慧<ref type="biblio" target="Nattier1992">第171－173、177－179頁，以及第213頁注54a</ref>。1.色不异空，梵文本作<hi rend="italic">
+                                <foreign xml:lang="sa">rūpān na
+                                pr̥thakśūnyatā</foreign>
+                            </hi>（對比《二萬五千頌般若經》<hi rend="italic">
+                                <foreign xml:lang="sa">na anyad rūpam anyā śūnyatā</foreign>
+                            </hi>句）；
+                                2.（無明，老死）盡，梵文本作（<hi rend="italic">
+                                <foreign xml:lang="sa">avidyā-,
+                                    jarāmaraṇa-</foreign>
+                            </hi>）<hi rend="italic">
+                                <foreign xml:lang="sa">kṣayo</foreign>
+                            </hi>（對比<hi rend="italic">
+                                <foreign xml:lang="sa">-nirodhaḥ</foreign>
+                            </hi>，“十二因緣”之“滅”）； 3.
+                                將一系列否定表述譯爲複合名詞，與之對比的是譯爲受限動詞，即不生，梵文本作<hi rend="italic">
+                                <foreign xml:lang="sa">anutpannā</foreign>
+                            </hi> (對比<hi rend="italic">
+                                <foreign xml:lang="sa">na . . .
+                                utpadyate</foreign>
+                            </hi>)。不滅，梵文本作<hi rend="italic">
+                                <foreign xml:lang="sa">aniruddhā</foreign>
+                            </hi>（對比<hi rend="italic">
+                                <foreign xml:lang="sa">na nirudhyate</foreign>
+                            </hi>)。不垢，梵文本作
+                                <hi rend="italic">
+                                <foreign xml:lang="sa">amalā</foreign>
+                            </hi> (對比<hi rend="italic">
+                                <foreign xml:lang="sa">na
+                                saṃkliśyate</foreign>
+                            </hi>)。不净，梵文本作<hi rend="italic">
+                                <foreign xml:lang="sa">avimalā</foreign>
+                            </hi> (對比<hi rend="italic">
+                                <foreign xml:lang="sa">na vyavadāyate</foreign>
+                            </hi>)。不减，梵文本作
+                                <hi rend="italic">
+                                <foreign xml:lang="sa">anūnā</foreign>
+                            </hi> (對比<hi rend="italic">
+                                <foreign xml:lang="sa">na
+                                hīyate</foreign>
+                            </hi>)。不增，梵文本作<hi rend="italic">
+                                <foreign xml:lang="sa">aparipūrṇā</foreign>
+                            </hi> (對比<hi rend="italic">
+                                <foreign xml:lang="sa">na vardhate</foreign>
+                            </hi>)； 4.
+                            真實不虚，梵文本作 <hi rend="italic">
+                                <foreign xml:lang="sa">satyam
+                                    amithyatvāt</foreign>
+                            </hi>； 5.“大神咒”之“神”没有對應詞； 6.用 <hi rend="italic">
+                                <foreign xml:lang="sa">na
+                                    cakṣuḥ-śrotra-ghrāṇa-jihvā-kāya-manāṃsi</foreign>
+                            </hi>（無眼耳鼻舌身意）表達無六識（爲<hi rend="italic">
+                                <foreign xml:lang="sa">śūnyatā</foreign>
+                            </hi>）； 7.
+                                咒，梵文本作<hi rend="italic">
+                                <foreign xml:lang="sa">mantra</foreign>
+                            </hi>（對比艾悟<ref type="biblio" target="Attwood2017"/>）。那體慧爲鞏固其論點，自然强調了其他間接因素。但是，爲重點探討我認爲的有力論據，此處暫不討論。
+                        </note>
+                    </p>
+                    <p>那體慧提出此説後，已有多項研究爲之佐證。<note>本文主要討論與上述四項要點相關涉的語文學考證。我將撰文梳理《心經》，并評述其研究現狀。</note>歐慧峰（<foreign xml:lang="en">Matthew
+                                Orsborn</foreign>）認爲，那體慧假説還可以解釋梵語本《心經》中其他三個特殊之處。<note>（1）無得（梵文作<hi rend="italic">
+                                <foreign xml:lang="sa">aprāpti</foreign>
+                            </hi>）。（2）以無所得故（梵文作<hi rend="italic">
+                                <foreign xml:lang="sa">aprāptitvāt</foreign>
+                            </hi>）。（3）（心）無罣礙［梵文作<hi rend="italic">
+                                <foreign xml:lang="sa">(citta-)anāvaraṇa/anālambana(-astitvāt)</foreign>
+                            </hi>］。</note>艾悟首肯那體慧的建議，即梵語本《心經》“咒語别稱”一段<note>“咒語别稱”指文中陀羅尼咒的四大資質：是大神咒，是大明咒，是無上咒，是無等等咒。見《心經》T#251，8：848c18－19。那體慧
+                                <ref type="biblio" target="Nattier1992">第211－213頁，注54a</ref>指出，類似表述在《心經》之前的漢文書籍中已經出現，諸如鳩摩羅什譯《摩訶般若波羅蜜經》T#223，8：286b28－c3（參照283b9－10）、《小品般若波羅蜜經》T#227，8：543b25－29（參照542b5－6）、《觀佛三昧海經》T#643，15：647b4－5。此類“咒語别稱”，見劉淑芬<ref type="biblio" target="LiuShufen2025">第69－70頁</ref>。</note>稱其核心咒語爲“咒”（<hi rend="italic">
+                            <foreign xml:lang="sa">mantra</foreign>
+                        </hi>），<note>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">mahāmantro mahāvidyāmantro
+                                    'nuttaramantro 'samasamamantraḥ</foreign>
+                            </hi>，見孔澤<ref type="biblio" target="Conze1967a">第152－153頁</ref>。對照艾悟 <ref type="biblio" target="Attwood2017">第35－36頁</ref>。</note>梵語本《二萬五千頌般若經》與之平行的段落則作“明咒”（<hi rend="italic">
+                            <foreign xml:lang="sa">vidyā</foreign>
+                        </hi>）。<note>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">mahāvidyeyaṃ kauśika yad uta
+                                    prajñāpāramitā, anuttareyaṃ kauśika vidyā yad uta
+                                    prajñāpāramitā, asamasameyaṃ kauśika vidyā yad uta
+                                    prajñāpāramitā</foreign>
+                            </hi>，見木村高尉<ref type="biblio" target="Kimura1986">第2册，第70頁17－19行</ref>。</note>艾悟認爲，“明咒”變“咒”可能是梵語本《心經》譯自漢文本的另一痕迹。<note>艾悟<ref type="biblio" target="Attwood2017"/>。</note>的確，若不考慮《心經》，《般若波羅蜜多》經典一貫稱其爲“明咒”，從未稱之爲“咒”。<note>艾悟<ref type="biblio" target="Attwood2017"/>。</note>同理，艾悟認爲短語<hi rend="italic">
+                            <foreign xml:lang="sa">try­adhva­vyava­sthitāḥ
+                                sarva­buddhāḥ</foreign>
+                        </hi>乃漢語“三世諸佛”的譯名，<note>艾悟<ref type="biblio" target="Attwood2018a"/>。關於該短語，見《心經》T#251，8：848c17和孔澤<ref type="biblio" target="Conze1967a">第152頁</ref>。艾悟指出，“三世諸佛”也見於其他漢文般若波羅蜜多經典，與之對應的是其他梵語短語，如<hi rend="italic">
+                                <foreign xml:lang="sa">atī­tān­āgata­praty­ut­pannā
+                                    bud­dhā(ḥ)</foreign>
+                            </hi>，第19－23頁。他還認爲，梵文中，<hi rend="italic">
+                                <foreign xml:lang="sa">try­adhvan</foreign>
+                            </hi>（三世）從未修飾<hi rend="italic">
+                                <foreign xml:lang="sa">buddhas</foreign>
+                            </hi>（諸佛）。我認爲，此説頗具説服力。</note>複合詞“<hi rend="italic">
+                            <foreign xml:lang="sa">cittāva­raṇa­nāsti­tvād</foreign>
+                        </hi>”譯自漢語“（心）無罣礙故”，<note>艾悟<ref type="biblio" target="Attwood2020">第26－28頁</ref>；《心經》T#251，8：848c16；孔澤<ref type="biblio" target="Conze1967a">第152頁</ref>。</note>“<hi rend="italic">
+                            <foreign xml:lang="sa">niṣṭā­nir­vāṇaḥ</foreign>
+                        </hi>”譯自“究竟涅槃”。<note>艾悟<ref type="biblio" target="Attwood2018"/>；艾悟<ref type="biblio" target="Attwood2020">第30－33頁</ref>；《心經》T#251，8：848c16－17；孔澤<ref type="biblio" target="Conze1967a">第152頁</ref>；對照那體慧<ref type="biblio" target="Nattier1992">第178頁，第213頁注56</ref>。</note>艾悟在另一文章指出，梵語本《心經》<hi rend="italic">
+                            <foreign xml:lang="sa">pr̥thak</foreign>
+                        </hi>（异）一詞在梵語本《般若波羅蜜多》中“完全未予采”，<note>艾悟<ref type="biblio" target="Attwood2021">第26頁</ref>。其實，<hi rend="italic">
+                                <foreign xml:lang="sa">pr̥thak</foreign>
+                            </hi>（异）一詞多次見於梵語本《二萬五千頌般若經》中的套語<hi rend="italic">
+                                <foreign xml:lang="sa">tathā hi vyayo naiko na dvau na bahavo
+                                    na pr̥thak</foreign>
+                            </hi>，詳見木村高尉<ref type="biblio" target="Kimura2009">第155頁24行－第156頁29行</ref>。而此詞在他處實屬罕見。</note>而梵語本《心經》中<hi rend="italic">
+                            <foreign xml:lang="sa">sarva­dharmāḥ
+                            śūnya­tā­lakṣaṇā</foreign>
+                        </hi>（諸法空相）是其譯自漢文本的又一例証。<note>艾悟<ref type="biblio" target="Attwood2021">第27頁</ref>。原田和宗<ref type="biblio" target="Harada2010">第172－175頁</ref>指出，梵語本《二萬五千頌般若經》中<hi rend="italic">
+                                <foreign xml:lang="sa">śūnyatālakṣaṇa</foreign>
+                            </hi>（空相）一詞并非毫不相干，但在原田氏所舉段落中，該詞形容的是<hi rend="italic">
+                                <foreign xml:lang="sa">prajñā­pāra­mitā</foreign>
+                            </hi>（般若波羅蜜多），而非<hi rend="italic">
+                                <foreign xml:lang="sa">sarva­dharmāḥ</foreign>
+                            </hi>（諸法）。</note>“<hi rend="italic">
+                            <foreign xml:lang="sa">sarva­duḥkha­pra­śamanaḥ</foreign>
+                        </hi>”則爲漢語“能除一切苦”的轉譯。<note>艾悟<ref type="biblio" target="Attwood2021">第42－43頁</ref>，指《心經》T#251，8：848c19－20；孔澤<ref type="biblio" target="Conze1967a">第152頁</ref>。艾悟認爲，<hi rend="italic">
+                                <foreign xml:lang="sa">pra­śamana</foreign>
+                            </hi>（平息）從未出現在《二萬五千頌般若經》中，且<hi rend="italic">
+                                <foreign xml:lang="sa">sarva­duḥkha</foreign>
+                            </hi>（一切苦）極少出現於般若波羅蜜多經典［<hi rend="italic">
+                                <foreign xml:lang="sa">sarvaṃ duḥ­kham</foreign>
+                            </hi>
+                            （一切苦）等在梵語和巴利語佛教文本中一般很少見］，而“除一切苦”較常見於漢語佛教文本。</note>
+                    </p>
+                </div>
+                <div>
+                    <head>關於那體慧假説的商榷意見</head>
+                    <p>那體慧的論點遭到多位學者的反駁，歐慧峰和艾悟的論點至今無人回應。上文已列出支持那氏論點的有力論據，此處僅討論真正可以挑戰這些論據的批評意見。<note>一些針對那體慧的批評出於誤解，有的未觸及核心論點。我將另撰文討論這些意見。</note>福井文雅指出，没有任何漢語文獻提到玄奘本《心經》可能是僞經。而早在唐咸亨三年（672），該經已被視爲玄奘譯作。<note>福井文雅<ref type="biblio" target="Fukui2000">第547－568頁</ref>，尤其是第554－565頁，此文收入福井文雅<ref type="biblio" target="Fukui1994"/>。那體慧已撰文回應福井氏的駁斥，此文待刊，那體慧<ref type="biblio" target="Nattier1995"/>。</note>若那體慧假説成立，此經譯者歸爲玄奘確實非同尋常。其實，這一時間還要往前推，詳見下文。福井氏質疑梵語本《心經》譯自漢文本，僅僅回應了那體慧所提論據中最弱的一項。<note>那體慧認爲梵語本没有與“大神咒”之“神”對應的詞，受到福井文雅批評；那體慧<ref type="biblio" target="Nattier1995"/>，第10頁承認該例説服力不足。</note>
+                    </p>
+                    <p>原田和宗提出，梵語本《心經》的措辭并不像那體慧所言那般怪异。<note>原田和宗<ref type="biblio" target="Harada2010"/>，參見原田和宗<ref type="biblio" target="Harada2010"/>。原田氏擇取般若波羅蜜多經典和大範圍大乘佛經中與梵語本《心經》共享的句子并互相比較，以他稱作“定型句”的句子爲主。然而，就本文未提及的一些論據而言，他所選句子的相關性和規律性頗爲不足。</note>那體慧稱
+                            <hi rend="italic">
+                            <foreign xml:lang="sa">na
+                                cakṣuḥ­śrotra­ghrāṇa­jihvā­kāya­manāṃsi</foreign>
+                        </hi>聽上去古怪，但這一複合詞見於般若波羅蜜多經典。<note>原田和宗<ref type="biblio" target="Harada2010">第190－191頁</ref>；木村高尉<ref type="biblio" target="Kimura2009">第61頁6－7行。</ref>
+                        </note>那體慧稱，用<hi rend="italic">
+                            <foreign xml:lang="sa">kṣaya</foreign>
+                        </hi>表達“十二因緣”中的一環“滅”，而非慣用的<hi rend="italic">
+                            <foreign xml:lang="sa">nirodha</foreign>
+                        </hi>，但其實《八千頌般若》中的<hi rend="italic">
+                            <foreign xml:lang="sa">kṣaya</foreign>
+                        </hi>有相同語意。<note>原田和宗<ref type="biblio" target="Harada2002">第45－46頁，注47</ref>，原田和宗<ref type="biblio" target="Harada2010">第192－195頁</ref>，所指段落是<hi rend="italic">
+                                <foreign xml:lang="sa">a­vidyā­kṣa­ya­tvena subhūte
+                                    bodhi­sat­tvena mahā­sat­tvena prajñā­pāra­mitā
+                                    abhi­nir­har­tavyā | evaṃ saṃs­kārā­kṣaya­tvena . . .
+                                    jarā­maraṇā­kṣaya­tvena
+                                    śoka­pari­deva­duḥkha­daur­manasyopāyā­sākṣa­ya­tvena</foreign>
+                            </hi>,
+                                見瓦伊達<ref type="biblio" target="Vaidya1960b">第231－232頁</ref>。原田氏還指出《維摩詰經》（<hi rend="italic">
+                                <foreign xml:lang="sa">Vimalakīrti-nirdeśa</foreign>
+                            </hi>）也有一例類似用法。但是，這一段落所言實乃<hi rend="italic">
+                                <foreign xml:lang="sa">akṣaya</foreign>
+                            </hi>（無滅），完全是另一個概念；感謝艾悟與我交流時指出這一點。</note>那體慧提出，<hi rend="italic">
+                            <foreign xml:lang="sa">anut­pannā
+                            anir­uddhā</foreign>
+                        </hi>（不生不滅）是回譯痕迹，但原田氏在《八千頌般若》和其他經本中找到了若干用例；近似<hi rend="italic">
+                            <foreign xml:lang="sa">anūnā apari­pūrṇā/nonā na
+                                pari­pūrṇāḥ</foreign>
+                        </hi> （不增不减）的用法也見於《二萬五千頌般若經》和其他經本。<note>原田和宗
+                                <ref type="biblio" target="Harada2010">第160－172、177－188頁</ref>。原田氏却不得不承認<hi rend="italic">
+                                <foreign xml:lang="sa">a­malā
+                                avi­malā</foreign>
+                            </hi>（不垢不净）不見於其他般若波羅蜜多經典；原田和宗<ref type="biblio" target="Harada2010">第175頁</ref>。</note>
+                    </p>
+                    <p>石井公成<!--<note>石井公成<ref type="biblio"
+                        target="Ishii2015"/>。</note>-->指出，那體慧假説無法解釋梵語本和T#251兩者之間的不符。首先，梵語本<hi rend="italic">
+                            <foreign xml:lang="sa">sva­bhāva­śūnyān</foreign>
+                        </hi>（自性空）的<hi rend="italic">
+                            <foreign xml:lang="sa">sva­bhāva</foreign>
+                        </hi>-（自性）在T#251及鳩摩羅什本（T#250）中無對應詞，晚於T#251的漢文本中却有與之匹配的詞。<note>《普遍智藏般若波羅蜜多心經》T#252，8：849a21；《般若波羅蜜多心經》T#254，8：850a14；《般若波羅蜜多心經》T#255，8：850b26－27；《唐梵飜對字音般若波羅蜜多心經》T#256，8：851b26；石井公成<ref type="biblio" target="Ishii2015">第497頁</ref>。渡辺章悟<ref type="biblio" target="WatanabeShogo2009">第78－79頁</ref>已注意到這一差异；對照艾悟<ref type="biblio" target="Attwood2021a">第73頁和第77頁</ref>，以及馬場紀壽<ref type="biblio" target="Baba2004"/>。</note>此外，梵語本有兩個表達“見”（<hi rend="italic">
+                            <foreign xml:lang="sa">vy­ava­loka­yati. . .
+                                paś­yati</foreign>
+                        </hi>）的動詞，與漢語“照見”并不完全吻合。<note>石井公成<ref type="biblio" target="Ishii2015">第496頁</ref>，石井氏贊同原田和宗<ref type="biblio" target="Harada2010">第98－103頁</ref>。</note>石井還指出，漢語“般若波羅蜜多”無法解釋梵語<hi rend="italic">
+                            <foreign xml:lang="sa">prajñā­pāra­mi­tāyām</foreign>
+                        </hi>的位格。<note>石井公成<ref type="biblio" target="Ishii2015">第494－492頁</ref>。</note>
+                    </p>
+                    <p>張本研吾試圖論證梵語本《二萬五千頌般若經》到梵語本《心經》的形成過程可以用梵語的内部動力來解釋。<note>張本研吾<ref type="biblio" target="Harimoto2021">第60－61頁</ref>。</note>那體慧認爲，較之梵語本《二萬五千頌般若經》，《摩訶般若波羅蜜經》（T#223）簡潔凝練，是鳩摩羅什的翻譯風格使然。張本氏回應的主要是這個觀點，<note>那體慧<ref type="biblio" target="Nattier1992">第168－169頁</ref>。</note>認爲與此相反，現存梵語本《二萬五千頌般若經》應爲《心經》的一個增訂本，與鳩摩羅什所見本子不同。<note>張本研吾的提醒合乎情理，認爲鳩摩羅什本《摩訶般若波羅蜜多經》的底本與吉爾吉特本《般若波羅蜜多經》應該有不同之處。</note>張本氏這一論點看似合理，實則衹涉及那體慧的多個准確論據之一，因此，對那體慧假設的反駁無效。<note>張本研吾所舉例子是“不垢不净”（《心經》T#251，8：848c10），即梵語<hi rend="italic">
+                                <foreign xml:lang="sa">a­malā
+                                vi­malā</foreign>
+                            </hi>，孔澤<ref type="biblio" target="Conze1967a">第151頁</ref>，而不是“亦不見著亦不見斷”，（《放光般若經》T#221，8：6a8－9），或“無所依著無所諍訟”（《光贊經》T#222，8：153c13）。</note>此外，他也未論及那體慧假説的關鍵之處，即梵語本《二萬五千頌般若經》到梵語本《心經》的細節變化“遵循校訂慣例”。<note>那體慧<ref type="biblio" target="Nattier1992">第167頁</ref>。</note>
+                    </p>
+                </div>
+                <div>
+                    <head>研究現狀</head>
+                    <p>上述種種批評<note>其他具體而微的批評如下：詹姆斯·愛普（<foreign xml:lang="en">James
+                                Apple</foreign>）批評那體慧假設出於預設存在穩定的般若波羅蜜多語料庫、單一的祖本和衹有一個版本源流；詹姆斯·愛普<ref type="biblio" target="Apple2024">第9－10頁，注8</ref>。紀贇總體上贊成那體慧假設（紀贇<ref type="biblio" target="JiYun2012">第116－135、175－176頁</ref>；紀贇<ref type="biblio" target="JiYun2017">第12－36、101－102頁</ref>），但其某些觀點與那體慧相左，他傾向於認爲玄奘將《心經》從漢文本回譯至梵語本（紀贇<ref type="biblio" target="JiYun2012">第149－150、168頁</ref>；紀贇<ref type="biblio" target="JiYun2017">第58－59、89頁</ref>），他還批判那體慧認爲簡本《心經》忠實於唐代本子的原貌（紀贇<ref type="biblio" target="JiYun2012">第147－149頁</ref>；紀贇<ref type="biblio" target="JiYun2017">第55－57頁</ref>）。</note>指出那體慧所引各條證據存在的問題和不足（特别是原田氏），或確認其假説難以解釋梵語本《心經》某些方面的問題（尤其是石井氏）。然而，那體慧、歐慧峰和艾悟所持觀點論據有力，批評意見未能取而代之，因此那體慧假説仍成立。那體慧所持論據經歐慧峰和艾悟拓展，最實際性的核心在於語文學證據，即各漢文本之間的關係、各梵語本之間的關係，以及梵、漢文本之間的關係。綜上所述，這些證據表明：（1）T#251采用中國撰寫方式，集結漢文文獻而成；（2）梵語本《心經》的怪异之處可以看作譯自漢文本的痕迹；（3）而梵語本《心經》與《二萬五千頌般若經》中的平行文本間有差异，這無法以梵語文本生成的慣例來解釋。批評者幾乎未涉及中國寫作理論的細節，未有效反駁那體慧所有支持漢文本《心經》轉爲梵語本的版本依據，以及歐慧峰和艾悟所舉證據。批評者也没有提供梵語本《心經》可能是梵語本般若波羅蜜多經典經過嚴謹校訂而成的相關細節。因此，就《心經》的起源而言，那體慧的假説迄今仍然極具説服力且縝密可信。<note>本文認爲，我們假設《摩訶般若波羅蜜大明咒經》T#250早於《心經》（學界目前的共識却恰恰相反，贊同渡辺章悟<ref type="biblio" target="WatanabeShogo1990"/>，渡辺章悟<ref type="biblio" target="WatanabeShogo1991"/>），由此可以支持那體慧假説，梵語譯本可能完成於玄奘圓寂之後，即譯者并非玄奘。我將另文討論這些看法。</note>
+                    </p>
+                    <p>如上所述，那體慧假説帶來許多棘手的困惑。何人於何地何時將《心經》譯爲梵文？此經如何進入以藏語經本爲主的佛教世界？<note>渡辺章悟<ref type="biblio" target="WatanabeShogo2021">第23頁，注2</ref>。蓮花戒於8世紀末作《心經》注疏，學界由此推測，印度此時已出現此經。</note>然而，與石刻本尤爲相關的難題是：如果此經非玄奘所“譯”，爲何在與他生活時代如此相近的時期，關於他翻譯此經的説法變得如此根深蒂固，且廣爲流傳？</p>
+                </div>
+                <div>
+                    <head>石刻本</head>
+                    <p>即便不考慮石刻本，將玄奘歸爲T#251的譯者這個觀點早已有之，且堅不可摧，他與該經的廣泛聯繫也异常牢固。據帶有誇飾的玄奘傳記，《心經》之於青年玄奘意義重大，<note>《大唐大慈恩寺三藏法師傳》T#2053，50：224b8－13；《唐梵飜對字音般若波羅蜜多心經》T#256，8：851a10－20，a24－28；郝理庵<ref type="biblio" target="Hurvitz1977">第109－110頁</ref>；那體慧<ref type="biblio" target="Nattier1992">第179－180、189－191頁</ref>；紀贇<ref type="biblio" target="JiYun2012">第168頁</ref>，紀贇<ref type="biblio" target="JiYun2017">第89－90頁</ref>。</note>甚至在瀕死之際仍念誦《心經》之類經文。<note>悦家丹<ref type="biblio" target="Lusthaus2003">第65頁</ref>，指《大唐大慈恩寺三藏法師傳》T#2053，50：277a16－21。但是，如悦家丹所説，此書所引措辭大多不同於《心經》。因此，不確定該傳所引是否真是《心經》。</note>據説，唐顯慶元年（656），玄奘向唐高宗進獻《心經》一部。<note>《大唐大慈恩寺三藏法師傳》T#2053，50：272b12；艾悟
+                                <ref type="biblio" target="Attwood2019">第18頁</ref>。</note>玄奘圓寂當年（唐麟德元年[664]），《大唐内典録》編撰完畢，此書撰者道宣（596－667）與玄奘相識，著録T#251爲玄奘譯本。<note>《般若多心經》，《大唐内典録》T#2149，55：282c6。第二個著録於第294頁a欄6－7行，歸入“大乘經單重翻本并譯有無録”一組（第285頁a欄27行），此組末尾所列多部經典無譯署；紀贇<ref type="biblio" target="JiYun2012">第162頁</ref>，紀贇 <ref type="biblio" target="JiYun2017">第79頁</ref>；艾悟<ref type="biblio" target="Attwood2019">第4頁</ref>。</note>此後不久，静泰（活動於660－666年）<note>《大唐東京大敬愛寺一切經論目》T#2148，55：185a2。</note>和靖邁（生卒年不詳）<note>《古今譯經圖紀》T#2151，55：367b24。靖邁也爲《心經》作過一部注疏，見下文。</note>所編經録均將《心經》譯者著録爲玄奘。玄奘的三個弟子圓測、窺基和上述經録編纂者靖邁爲《心經》作注。簡而言之，外部證據强有力地證明，《心經》確實爲中國歷史上最具權威性的翻譯家玄奘所譯，隨即被視爲真經，受到重視。面對這種情况，那體慧假説讓我們陷入兩難的窘境。</p>
+                    <p>石刻本無助於解决這一困境。據稱，玄奘於唐貞觀二十三年（649）譯出T#251，若有早於此本的石刻本<note>《開元録》稱玄奘於649年譯出該經；《開元釋教録》T#2154，55：555c3－5；艾悟<ref type="biblio" target="Attwood2019">第17頁</ref>。而《開元録》編撰於玄奘圓寂66年後，因此不應作爲有力證據。</note>或656年進獻給唐高宗的禮物，則可證習以爲常的譯者歸屬有誤，同時爲其是中國撰述假説的可信度加碼。然而事與願違。石刻本非但没有解决這個争論，反而加劇了那體慧的語文學論據與外部證據所示局面的矛盾。</p>
+                    <p>7世紀下半葉，刊刻玄奘本《心經》風靡一時。若無這些石刻本，現存最早的玄奘本《心經》本子就會是唐景云二年（711）寫本（P.2884）。<note>
+                            <p>紀年爲唐景雲二年四月八日（711年4月30日）。受孔道生（生卒年不詳）夫人之托，爲其子思忠而寫。畢羅<ref type="biblio" target="deLaurentis2021">第111頁</ref>。</p>
+                            <p>法隆寺藏貝葉寫本斷代爲隋大業五年（609），此乃老生常談，不足爲信。司空竺<ref type="biblio" target="Silk2021">第102－104頁</ref>，引松田和信的觀點，松田氏基於古文字學特徵將該寫本斷在9或10世紀；渡辺章悟<ref type="biblio" target="WatanabeShogo2009">第46、68－69頁</ref>傾向於斷在8世紀初。那體慧<ref type="biblio" target="Nattier1992">第209頁，注40</ref>提及一部敦煌《心經》注疏，“似乎斷於唐貞觀十九年（645）前”，引自馬可瑞<ref type="biblio" target="McRae1988">第109頁，注23以及第93－94頁</ref>。而這個斷代應該依據注經者之一爲圓寂於唐貞觀十九年（645）的慧净。慧净卒年早於歸爲《心經》祖本的作者玄奘，因此，馬可瑞認爲這一斷代“明顯不實或難以論證”（<ref type="biblio" target="McRae1988">第91頁</ref>）。如果這部注疏作於唐貞觀十九年，《心經》則應成書於玄奘回國之前，那麼此經便不可能和玄奘有關。</p>
+                        </note>事實上，早於711年的石刻有以下14個：<note>此處羅列石刻本的基本信息，其相關討論見本卷<ptr type="infra" target="HeartSutra_start_zh HeartSutra_end_zh"/>。</note>
+                    </p>
+                    <p>
+                        <list type="bullet">
+                            <item>唐顯慶六年（661）：《房山石經》目録序號28（八洞七七〇）題署“三藏法師玄奘奉詔譯”；<note>拓本發表於《房山石經》<ref type="biblio" target="FS_SJ2000">第二册，第1頁</ref>。賀銘和續小玉<ref type="biblio" target="He_Xu2017">第13－14頁，有照片</ref>；艾悟<ref type="biblio" target="Attwood2019">第4－12頁</ref>；王其禕<ref type="biblio" target="WangQiyi2019">第41－43頁，録文見第42－43頁</ref>；畢羅<ref type="biblio" target="deLaurentis2021">第110頁</ref>。艾悟<ref type="biblio" target="Attwood2019"/>描述此碑并過録所刻經文及題記。</note>
+                            </item>
+                            <item>唐麟德元年（664）：《純陽宫虛無洞西側存造像碑》；<note>李莉<ref type="biblio" target="LiLi2020"/>描述此碑。如温狄婭所論（見本卷<ptr type="infra" target="Chunyang_zh"/>），紀年和刻經不在同一處，可姑且假設包括刻經在内的整塊碑是同時所製。</note>
+                            </item>
+                            <item>唐乾封四年（669）：《房山石經》目録序號3（三洞二三八），<note>拓本發表於《房山石經》<ref type="biblio" target="FS_SJ2000">第二册，第373頁</ref>。畢羅<ref type="biblio" target="deLaurentis2021">第110頁</ref>稱，房山總共有21件唐代刊刻的《心經》。</note>題署“三藏法師玄奘奉詔譯”；<note>賀銘和續小玉<ref type="biblio" target="He_Xu2017">第13－14頁</ref>，有照片；王其禕<ref type="biblio" target="WangQiyi2019">第43頁</ref>；畢羅<ref type="biblio" target="deLaurentis2021">第111頁</ref>。</note>
+                            </item>
+                            <item>唐咸亨二年（671）：陜西省彬州（原彬縣）大佛寺千佛洞中心柱；<note>本卷<ptr type="infra" target="HeartSutra_start_zh HeartSutra_end_zh"/>。</note>
+                            </item>
+                            <item>唐咸亨四年（673）：西安碑林《集王聖教序碑》，題署“玄奘沙門奉詔譯”；<note xml:id="note53_zh">畢羅《以書護法》<ref type="biblio" target="deLaurentis2021"/>是研究此碑的專著。此碑刊刻的《心經》，見畢羅<ref type="biblio" target="deLaurentis2021">第106－115頁（尤其是第110頁）、第247頁（録文）</ref>。王其禕<ref type="biblio" target="WangQiyi2019">第43－45頁</ref>。王其禕誤將此碑紀年斷爲唐咸亨三年（672）。根據他的研究，該碑最初立於弘福寺，玄奘曾駐錫於此，序文撰者是玄奘弟子與助譯僧懷仁（生卒年不詳）。</note>
+                            </item>
+                            <item>唐儀鳳三年（678）：高陽出土《佛説彌勒菩薩兜率天下生成佛經碑》；<note>http://read.nlc.cn（2024年8月20日訪問）。《心經》刊刻在此碑左側面《佛説彌勒菩薩兜率天下生成佛經》下方。參見賀銘和續小玉<ref type="biblio" target="He_Xu2017">第16－17頁</ref>。</note>
+                            </item>
+                            <item>唐永隆二年（681）：陜西省好畤縣《强三娘造般若波羅蜜多心經》；<note>拓本見
+                                    https://catalog.digitalarchives.tw/item/00/14/f6/30.html（2024年8月20日訪問）。</note>
+                            </item>
+                            <item>唐垂拱元年（685）：《王任表碑》（臺灣中臺山博物館藏）；<note>王其禕<ref type="biblio" target="WangQiyi2019">第45－46頁</ref>。</note>
+                            </item>
+                            <item>唐垂拱四年（688）：河北省廊坊市隆福寺長明燈樓；<note>王其禕<ref type="biblio" target="WangQiyi2019">第47頁</ref>。參見本卷<ptr type="infra" target="Langfangp_start_zh"/>。</note>
+                            </item>
+                            <item>武周天授二年（691）：《房山石經》目録序號44（七洞七七）；<note>拓本發表於《房山石經》<ref type="biblio" target="FS_SJ2000">第二册，第402頁</ref>，王其禕<ref type="biblio" target="WangQiyi2019">第47頁</ref>。</note>
+                            </item>
+                            <item>武周長壽二年（693）或三年（694）：宋小兒代武則天捐造碑，房山雷音洞外，第七十三號碑；<note>賀銘和續小玉<ref type="biblio" target="He_Xu2017">第16－17頁</ref>提及到一塊694年碑，無細節描述。該碑可能是雷音洞外第七十三號碑，刻文有武則天尊號“金輪聖神皇帝”，該號僅於693－694年使用過，因此該碑年代可斷在這兩年。見沃德科<ref type="biblio" target="Vaudescal1914">第414－415頁</ref>。該碑照片以及題記的細節和録文，見陳婷婷<ref type="biblio" target="Chentingting2022">第158－160頁，圖片20和22</ref>。</note>
+                            </item>
+                            <item>武周聖曆三年（700）：龍門石窟蓮花洞<note>賀銘和續小玉<ref type="biblio" target="He_Xu2017">第15－16頁，圖四</ref>；王其禕<ref type="biblio" target="WangQiyi2019">第47－48頁</ref>。</note>
+                            </item>
+                            <item>約武周聖曆三年（700？）：龍門石窟蓮花洞另一無紀年範例；<note>賀銘和續小玉<ref type="biblio" target="He_Xu2017">第15、17頁，圖五</ref>。</note>
+                            </item>
+                            <item>武周天授元年（690）和武周久視五年（704）：龍門石窟擂鼓臺中洞。<note>賀銘和續小玉<ref type="biblio" target="He_Xu2017">第15頁</ref>。參見本卷<ptr type="infra" target="Leigu_zh"/>。</note>
+                            </item>
+                        </list>
+                    </p>
+                    <p>可見短短四十多年間所出石刻本就有十三四個，平均三年一刻。石刻本如此豐富，有助於瞭解所謂玄奘本《心經》的流傳和接受情况。《心經》進入中國佛教世界時并非悄無聲息，無人問津，而是大張旗鼓，人盡皆知。此外，并非衹有像圓測和窺基這樣的經師或經録編撰者之類的小圈子會存有此經，還會用於某些儀式或紀念活動，可能是爲了積德或避邪。<note>此説見畢羅<ref type="biblio" target="deLaurentis2021">第113頁</ref>，主要參考P.2884唐景雲二年（711）題記，以及S.4406和
+                        S.3252。</note>供養人對《心經》的刊刻遍布方圓一千公里，此舉流行於河北、河南、山西和陜西。</p>
+                    <p>石刻本還表明，不僅經録認爲《心經》由玄奘在皇室資助之下譯自真經，至少661年、669年和673年三個石刻本也指向這一特點。673年的《集王聖教序碑》更加强化了玄奘與《心經》的關聯，同碑刊刻的《心經》有玄奘弟子懷仁所撰序文。<note>見注<ptr type="footnote" target="note53_zh"/>。</note>
+                    </p>
+                    <p>如此豐富的證據不僅更難解開那體慧假説和外部記載一同導致的困局，還可從兩個方面爲《心經》研究增磚添瓦。</p>
+                    <p>首先，所有證據中無一指向《心經》早於650年便存在。就此而言，玄奘從印度回國之前，即便在中國，假如《心經》已存在，也很可能不受重視。相較之下，玄奘晚年發生的一系列相關事件使《心經》聲名鵲起，T#251或許可以稱作“新”版本，與玄奘及皇室相關聯。</p>
+                    <p>其次可設想，本文稍微鞏固了那體慧激進的假説，即《心經》乃漢文撰述，并由漢文譯爲梵文，但前提是任何經本如有如此罕見的版本流變，理應如《心經》一般，享有非凡的地位和聲譽。</p>
+                    <p>就我查看的這些石刻本而言，刻文無比一致，<note>王其禕<ref type="biblio" target="WangQiyi2019"/>討論了他注意到的石刻本异文。</note>對上文討論的問題無甚助益。</p>
+                </div>
+            </div>
+            <div xml:lang="en">
+                <head type="subtitle">The Possible Historical Significance of Stone-Carved Witnesses
+                    of the <hi rend="italic">Heart Sutra</hi>
+                </head>
+                <head rend="rh">Historical Significance of <hi rend="italic">Heart Sutra</hi>s in
+                    Stone</head>
+                <head type="author">Michael Radich</head>
+                <p>The <hi rend="italic">Heart Sutra</hi> was a popular text for carving in stone,
+                    and we have an unusually large number of stone witnesses to the text. In this
+                    brief note, I will briefly attempt to consider the significance of these
+                    witnesses for our understanding of the history of the text. I consider this
+                    question against the background of larger controversies about the origins of the
+                        <hi rend="italic">Heart Sutra</hi> itself: Is it a genuine Indic Buddhist
+                    text? Or was it composed in China? When did it first appear in history? To
+                    anticipate, the stone witnesses do not allow us to clinch these questions one
+                    way or the other, but they add new detail to an already puzzling picture.<note>I
+                        am grateful to Jayarava Attwood for illuminating private correspondence on
+                        questions treated here, and helpful guidance to the relevant scholarly
+                        literature; to Claudia Wenzel and Manuel Sassmann, for help in identifying
+                        all the stone-carved witnesses; and to Baba Norihisa and Chin Shih-Foong for
+                        help in obtaining relevant publications.</note>
+                </p>
+                <div>
+                    <head>The Nattier Hypothesis</head>
+                    <p>Over thirty years ago, Jan Nattier<note>
+                            <ref type="biblio" target="Nattier1992"/>.</note> provocatively proposed that the <hi rend="italic">Heart Sutra</hi> ascribed to Xuanzang <foreign xml:lang="zh">玄奘</foreign> (600/602–664), the <hi rend="italic">Bore
+                            boluomiduo xin jing </hi>
+                        <foreign xml:lang="zh">般若波羅蜜多心經</foreign>
+                        T#251, was composed in Chinese, and that the shorter Sanskrit recension was
+                        translated from this Chinese text.<note>The <hi rend="italic">Heart
+                                Sutra</hi> in fact exists in two recensions, a shorter (represented
+                            by T#251, among other versions) and a longer. Nattier’s hypothesis
+                            concerns principally the shorter recension; the longer is understood to
+                            derive from the shorter. </note> If correct, this hypothesis would make
+                        the sutra an extremely unusual case of translation from Chinese to Sanskrit
+                        (or any other Indic language), against the overwhelming norm of translation
+                        in the reverse direction. This raises several difficult problems: Who would
+                        have translated the text into Sanskrit, and when, and where? By what
+                        route(s) could it have been transmitted to parts of the Buddhist world
+                        evidenced by the Tibetan tradition?</p>
+                    <p>Nattier’s argument is somewhat complex, but in essence, the strongest parts
+                        of the argument boil down to the following subordinate theses. (1) Based on
+                        details in its wording, and intertextual relations between it and other,
+                        earlier Chinese texts, T#251 displays the features of a Chinese composition.
+                        (2) The wording of the Sanskrit <hi rend="italic">Heart Sutra</hi>
+                        <note>The
+                            Sanskrit text can be found in <ref type="biblio" target="Conze1967a"/>.</note> differs significantly from the wording of parallel passages
+                        in the presumptive ultimate source where such parallels exist, namely, the
+                        Sanskrit <hi rend="italic">
+                            <foreign xml:lang="sa">Pañca­viṃśati­sāhasrikā
+                                Prajñā­pāra­mitā</foreign>
+                        </hi> (the <hi rend="italic">Perfection of
+                            Wisdom in Twenty-Five Thousand Lines</hi>). The wording of these
+                        passages in the <hi rend="italic">Heart</hi> is also sometimes peculiar. (3)
+                        The differences in wording between the Sanskrit <hi rend="italic">Heart</hi>
+                        and the <hi rend="italic">
+                            <foreign xml:lang="sa">Pañca­viṃśati­sāhasrikā</foreign>
+                        </hi> cannot be explained by the
+                        usual processes of textual development in a Sanskrit context. (4) However,
+                        peculiarities in the Sanskrit wording of the <hi rend="italic">Heart</hi>
+                        can be explained as reflecting the precise Chinese wording of T#251, as
+                        would be the case if the Sanskrit was produced by translation from the
+                                    Chinese.<note>
+                            <p>
+                                <ref type="biblio" target="Nattier1992">171–173, 177–179, 213n54a</ref>. As reference points for the
+                                summary below of criticisms against her thesis, Nattier’s main
+                                examples of such possibly peculiar Sanskrit are: 1. <hi rend="italic">se bu yi kong </hi>
+                                <foreign xml:lang="zh">色不异空</foreign> → <hi rend="italic">
+                                    <foreign xml:lang="sa">rūpān na pr̥thak śūnya­tā</foreign>
+                                </hi> (vs.
+                                    <hi rend="italic">
+                                    <foreign xml:lang="sa">na anyad rūpam anyā
+                                        śūnya­tā</foreign>
+                                </hi> in <hi rend="italic">
+                                    <foreign xml:lang="sa">Pañca</foreign>
+                                </hi>); 2. (<hi rend="italic">wuming</hi>, <hi rend="italic">laosi</hi>) <hi rend="italic">jin </hi>
+                                <foreign xml:lang="zh">（無明, 老死）盡</foreign> → (<hi rend="italic">
+                                    <foreign xml:lang="sa">avidyā</foreign>
+                                </hi>-, <hi rend="italic">
+                                    <foreign xml:lang="sa">jarā­maraṇa</foreign>
+                                </hi>-)<hi rend="italic">
+                                    <foreign xml:lang="sa">kṣayo</foreign>
+                                </hi> (vs. -<hi rend="italic">
+                                    <foreign xml:lang="sa">nirodhaḥ</foreign>
+                                </hi>, of the
+                                “cessation” of the members of the twelvefold chain of <hi rend="italic">
+                                    <foreign xml:lang="sa">pra­tītya­samut­pāda</foreign>
+                                </hi>); 3. rendering of a
+                                series of negatives into nominal compounds vs. finite verb forms,
+                                viz. <hi rend="italic">bu sheng </hi>
+                                <foreign xml:lang="zh">不生</foreign> → <hi rend="italic">
+                                    <foreign xml:lang="sa">anut­pannā</foreign>
+                                </hi> (vs. <hi rend="italic">
+                                    <foreign xml:lang="sa">na . . .
+                                        ut­pa­dyate</foreign>
+                                </hi>), <hi rend="italic">bu mie </hi>
+                                <foreign xml:lang="zh">不滅</foreign> → <hi rend="italic">
+                                    <foreign xml:lang="sa">ani­rud­dhā</foreign>
+                                </hi> (vs. <hi rend="italic">
+                                    <foreign xml:lang="sa">na
+                                    nir­udhyate</foreign>
+                                </hi>), <hi rend="italic">bu gou </hi>
+                                <foreign xml:lang="zh">不垢</foreign> → <hi rend="italic">
+                                    <foreign xml:lang="sa">amalā</foreign>
+                                </hi> (vs. <hi rend="italic">
+                                    <foreign xml:lang="sa">na saṃ­kliś­yate</foreign>
+                                </hi>), <hi rend="italic">bu jing </hi>
+                                <foreign xml:lang="zh">不净</foreign> → <hi rend="italic">
+                                    <foreign xml:lang="sa">avimalā</foreign>
+                                </hi> (vs. <hi rend="italic">
+                                    <foreign xml:lang="sa">na vy­ava­dā­yate</foreign>
+                                </hi>),
+                                    <hi rend="italic">bu jian </hi>
+                                <foreign xml:lang="zh">不减</foreign> → <hi rend="italic">
+                                    <foreign xml:lang="sa">anūnā</foreign>
+                                </hi> (vs. <hi rend="italic">
+                                    <foreign xml:lang="sa">na hī­yate</foreign>
+                                </hi>), <hi rend="italic">bu zeng </hi>
+                                <foreign xml:lang="zh">不增</foreign> → <hi rend="italic">
+                                    <foreign xml:lang="sa">apari­pūrṇā</foreign>
+                                </hi> (vs. <hi rend="italic">
+                                    <foreign xml:lang="sa">na
+                                vardha­te</foreign>
+                                </hi>); 4. <hi rend="italic">zhen shi bu xu </hi>
+                                <foreign xml:lang="zh">真實不虚</foreign> → <hi rend="italic">
+                                    <foreign xml:lang="sa">satyam a­mithya­tvāt</foreign>
+                                </hi>; 5. no
+                                counterpart whatsoever for <hi rend="italic">shen </hi>
+                                <foreign xml:lang="zh">神</foreign> in <hi rend="italic">da shen zhou
+                                    </hi>
+                                <foreign xml:lang="zh">大神咒</foreign>; 6. <hi rend="italic">
+                                    <foreign xml:lang="sa">na
+                                        cakṣuḥ-śrotra-ghrāṇa-jihvā-kāya-manāṃsi</foreign>
+                                </hi> for
+                                the negation of the six sense organs (in <hi rend="italic">
+                                    <foreign xml:lang="sa">śūnyatā</foreign>
+                                </hi>); 7. <hi rend="italic">zhou </hi>
+                                <foreign xml:lang="zh">咒</foreign> → <hi rend="italic">
+                                    <foreign xml:lang="sa">mantra</foreign>
+                                </hi> (cf.
+                                also <ref type="biblio" target="Attwood2017"/>).</p>
+                            <p>Nattier necessarily addresses several other circumstantial factors in
+                                mounting her argument. However, I here bracket out such
+                                considerations, in order to concentrate on the evidence that I
+                                regard as strongest.</p>
+                        </note>
+                    </p>
+                    <p>Since Nattier initially proposed her theory, other studies have adduced
+                        additional evidence to support it.<note>Once again, my treatment is
+                            selective. I focus on philological arguments, relating to the four core
+                            subordinate theses identified above. I aim to summarise this literature
+                            more adequately, and evaluate the present state of the debate, in a
+                            future review article. </note> Huifeng (Matthew Orsborn) argues that
+                        Nattier’s hypothesis also allows us to explain three additional
+                        peculiarities in the Sanskrit <hi rend="italic">Heart</hi>.<note>(1) <hi rend="italic">wude </hi>
+                            <foreign xml:lang="zh">無得</foreign> = Skt <hi rend="italic">
+                                <foreign xml:lang="sa">a­prāp­ti</foreign>
+                            </hi>. (2) <hi rend="italic">yi
+                                wu­suo­de gu </hi>
+                            <foreign xml:lang="zh">以無所得故</foreign> = Skt <hi rend="italic">
+                                <foreign xml:lang="sa">a­prāpti­tvāt</foreign>
+                            </hi>. (3) (<hi rend="italic">xin</hi>) <hi rend="italic">wu gua’ai </hi>
+                            <foreign xml:lang="zh">（心）無罣礙</foreign> = Skt (<hi rend="italic">
+                                <foreign xml:lang="sa">citta</foreign>
+                            </hi>-)<hi rend="italic">
+                                <foreign xml:lang="sa">an­ā­varaṇa</foreign>
+                            </hi>/<hi rend="italic">
+                                <foreign xml:lang="sa">an­ālamb­ana</foreign>
+                            </hi>(-<hi rend="italic">
+                                <foreign xml:lang="sa">asti­tvāt</foreign>
+                            </hi>).</note> Jayarava Attwood follows up a hint
+                        from Nattier herself: while the “epithets of the <hi rend="italic">mantra</hi>” passage<note>The “epithets” are the four qualifications of
+                            the <hi rend="italic">
+                                <foreign xml:lang="sa">dhā­raṇī</foreign>
+                            </hi>/<hi rend="italic">man­tra</hi> which read <foreign xml:lang="zh">是大神咒，是大明咒，是無上咒，是無等等咒</foreign>, T#251 8: 848c18-19. <ref type="biblio" target="Nattier1992">211–213n54a</ref> had already
+                            pointed out that this passage has close precedents in several earlier
+                            Chinese texts: <foreign xml:lang="sa">Kumārajīva</foreign>’s “Larger”
+                                <hi rend="italic">
+                                <foreign xml:lang="sa">Prajñā­pāra­mitā</foreign>
+                            </hi> T#223 8: 286b28–c3, cf. 283b9-10;
+                            his <hi rend="italic">
+                                <foreign xml:lang="sa">Aṣṭa­sāhasrikā
+                                </foreign>
+                            </hi>
+                            <foreign xml:lang="zh">小品般若波羅蜜經</foreign> T#227 8: 543b25–29, cf.
+                            542b5–6; and the <hi rend="italic">Guan Fo sanmei hai jing </hi>
+                            <foreign xml:lang="zh">觀佛三昧海經</foreign> T#643 15: 647b4–5. On these
+                            “epithets,” see <ref type="biblio" target="LiuShufen2025">81–82</ref>.
+                        </note> in the Sanskrit <hi rend="italic">Heart</hi> calls the central spell
+                        of the text a “<hi rend="italic">mantra</hi>,”<note>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">mahā­man­tro mahā­vidyā­mantro
+                                    'nut­tara­mantro 'sama­sama­man­traḥ</foreign>
+                            </hi>; <ref type="biblio" target="Conze1967a">152–153</ref>. Cf. <ref type="biblio" target="Attwood2017">35–36</ref>.</note> the Sanskrit
+                        parallel in the <hi rend="italic">
+                            <foreign xml:lang="sa">Pañca­viṃśati­sāhasrikā</foreign>
+                        </hi> calls it a <hi rend="italic">
+                            <foreign xml:lang="sa">vidyā</foreign>
+                        </hi>.<note>
+                            <hi rend="italic">
+                                <foreign xml:lang="sa">mahā­vidye­yaṃ kauśika yad uta
+                                    prajñā­pāra­mitā</foreign>
+                            </hi>, <hi rend="italic">
+                                <foreign xml:lang="sa">anut­tare­yaṃ kauśika vidyā yad uta
+                                    prajñā­pāra­mitā</foreign>
+                            </hi>, <hi rend="italic">
+                                <foreign xml:lang="sa">a­sama­same­yaṃ kauśika vidyā yad uta
+                                    prajñā­pāra­mitā</foreign>
+                            </hi>; <ref type="biblio" target="Kimura1986"> 2: 70.17–19</ref>.</note> Attwood contends that
+                        the change from <hi rend="italic">
+                            <foreign xml:lang="sa">vidyā</foreign>
+                        </hi> to <hi rend="italic">mantra</hi> is likely to be
+                        another artifact of translation from Chinese;<note>
+                            <ref type="biblio" target="Attwood2017"/>.</note> indeed, if we set aside the <hi rend="italic">Heart</hi>, the <hi rend="italic">
+                            <foreign xml:lang="sa">Prajñā­pāra­mitā</foreign>
+                        </hi> is always referred to as a <hi rend="italic">
+                            <foreign xml:lang="sa">vidyā</foreign>
+                        </hi>, and never as
+                        a <hi rend="italic">mantra</hi>.<note>
+                            <ref type="biblio" target="Attwood2017"/>.</note> In a similar vein, Attwood argued
+                        that the phrase <hi rend="italic">
+                            <foreign xml:lang="sa">try­adhva­vyava­sthitāḥ sarva­buddhāḥ</foreign>
+                        </hi> is an artifact
+                        of translation from Chinese <hi rend="italic">sanshi zhu Fo </hi>
+                        <foreign xml:lang="zh">三世諸佛</foreign>;<note>
+                            <ref type="biblio" target="Attwood2018a"/>. For the phrase in question, see T#251 8:
+                            848c17 and <ref type="biblio" target="Conze1967a">152</ref>. Attwood
+                            shows that when the phrase <hi rend="italic">sanshi zhu Fo </hi>
+                            <foreign xml:lang="zh">三世諸佛</foreign> occurs in (other) Chinese <hi rend="italic">
+                                <foreign xml:lang="sa">Prajñā­pāra­mitā</foreign>
+                            </hi>
+                            texts, it is equivalent to other Skt locutions, such as <hi rend="italic">
+                                <foreign xml:lang="sa">atī­tān­āgata­praty­ut­pannā
+                                    bud­dhā</foreign>
+                            </hi>(<hi rend="italic">
+                                <foreign xml:lang="sa">ḥ</foreign>
+                            </hi>); 19–23. He also argues, to my knowledge
+                            correctly, that it is even the case that <hi rend="italic">try­adhvan</hi> is never predicated of <hi rend="italic">buddha</hi>s in Sanskrit texts. In my view, this is a strong
+                            argument.</note> as are the compounds <hi rend="italic">
+                            <foreign xml:lang="sa">cittāva­raṇa­nāsti­tvād</foreign>
+                        </hi>, from Chinese
+                            (<hi rend="italic">xin</hi>) <hi rend="italic">wu gua’ai gu
+                            </hi>
+                        <foreign xml:lang="zh">（心……）無罣礙故</foreign>;<note>
+                            <ref type="biblio" target="Attwood2020">26–28</ref>; T#251, 8: 848c16; <ref type="biblio" target="Conze1967a">152</ref>.</note> and <hi rend="italic">
+                            <foreign xml:lang="sa">niṣṭā­nir­vāṇaḥ</foreign>
+                        </hi>,
+                        from <hi rend="italic">jiujing niepan </hi>
+                        <foreign xml:lang="zh">究竟涅槃</foreign>.<note>
+                            <ref type="biblio" target="Attwood2018"/>; <ref type="biblio" target="Attwood2020">30–33</ref>; T#251, 8: 848c16–17;
+                                <ref type="biblio" target="Conze1967a">152</ref>; cf. <ref type="biblio" target="Nattier1992"> 178, 213n56</ref>.</note>
+                        Elsewhere, Attwood argues that the word <hi rend="italic">
+                            <foreign xml:lang="sa">pr̥thak</foreign>
+                        </hi>, used in the Sanskrit <hi rend="italic">Heart</hi>, “is not used ... at all” in Sanskrit <hi rend="italic">
+                            <foreign xml:lang="sa">Prajñā­pāra­mitā</foreign>
+                        </hi>
+                                texts;<note>
+                            <ref type="biblio" target="Attwood2021">26</ref>. In
+                            fact, the Skt <hi rend="italic">
+                                <foreign xml:lang="sa">Pañca­viṃśati­sāhasrikā</foreign>
+                            </hi> uses <hi rend="italic">
+                                <foreign xml:lang="sa">pr̥thak</foreign>
+                            </hi> a number of times
+                            in the recurring formula <hi rend="italic">
+                                <foreign xml:lang="sa">tathā
+                                    hi vy­ayo naiko na dvau na baha­vo na pr̥thak</foreign>
+                            </hi>,
+                                <ref type="biblio" target="Kimura2009">155.24–156.29</ref>. It
+                            nonetheless remains true that use of the word is rare.</note> he
+                        proposes, plausibly, that an instance of <hi rend="italic">
+                            <foreign xml:lang="sa">sarva­dharmāḥ śūnya­tā­lakṣaṇā</foreign>
+                        </hi> in the
+                        Sanskrit <hi rend="italic">Heart</hi> is another artifact of translation
+                        from Chinese;<note>
+                            <ref type="biblio" target="Attwood2021">27</ref>. <ref type="biblio" target="Harada2010">172–175</ref>, shows that the word
+                                <hi rend="italic">
+                                <foreign xml:lang="sa">śūnya­tā­lakṣaṇa</foreign>
+                            </hi> is not entirely alien to <hi rend="italic">
+                                <foreign xml:lang="sa">Pañca</foreign>
+                            </hi>—though in
+                            his passage, it is predicated of <hi rend="italic">
+                                <foreign xml:lang="sa">prajñā­pāra­mitā</foreign>
+                            </hi>, rather than <hi rend="italic">
+                                <foreign xml:lang="sa">sarva­dharmāḥ</foreign>
+                            </hi>.
+                        </note> and he argues that <hi rend="italic">
+                            <foreign xml:lang="sa">sarva­duḥkha­pra­śamanaḥ</foreign>
+                        </hi> is a translation calque for
+                            <hi rend="italic">neng chu yiqie ku </hi>
+                        <foreign xml:lang="zh">能除一切苦</foreign>.<note>
+                            <ref type="biblio" target="Attwood2021">42–43</ref>, referring to T#251, 8: 848c19-20; <ref type="biblio" target="Conze1967a">152</ref>. Attwood argues that <hi rend="italic">
+                                <foreign xml:lang="sa">pra­śamana</foreign>
+                            </hi> never occurs
+                            in <hi rend="italic">
+                                <foreign xml:lang="sa">Pañca</foreign>
+                            </hi>, and
+                                <hi rend="italic">
+                                <foreign xml:lang="sa">sarva­duḥkha</foreign>
+                            </hi>
+                            is also extremely rare in <hi rend="italic">
+                                <foreign xml:lang="sa">Prajñā­pāra­mitā</foreign>
+                            </hi> literature (and <hi rend="italic">
+                                <foreign xml:lang="sa">sarvaṃ duḥ­kham</foreign>
+                            </hi>,
+                            etc. rare in Skt and <foreign xml:lang="sa">Pāli</foreign> Buddhist
+                            texts more generally); by contrast, <hi rend="italic">chu yiqie ku
+                                </hi>
+                            <foreign xml:lang="zh">除一切苦</foreign> is more common in Chinese
+                            Buddhist texts.</note>
+                    </p>
+                </div>
+                <div>
+                    <head>Critiques of Nattier</head>
+                    <p>Nattier’s arguments have also been criticised by several scholars. (The
+                        arguments of Huifeng and Attwood have thus far gone almost completely
+                        unanswered.) I will here concentrate only on those criticisms with genuine
+                        potential to problematise her own strongest evidence, as I have
+                        characterised it above.<note>Some of the criticisms levelled against Nattier
+                            are based on misunderstandings of her theory, or fail to touch the most
+                            substantive core of her argument<!-- and evidence-->. Again, I will aim
+                            to address these aspects of the debate in a separate publication.</note>
+                        Fukui Fumimasa<note>
+                            <ref type="biblio" target="Fukui2000">547–568</ref>,
+                            esp. 554–565; republished from <ref type="biblio" target="Fukui1994"/>.
+                            Nattier has circulated a (still unpublished) response to Fukui’s
+                            criticisms; <ref type="biblio" target="Nattier1995"/>.</note> pointed
+                        out that no Chinese sources suggest that Xuanzang’s text could be
+                        “apocryphal” (<hi rend="italic">weijing</hi>/<hi rend="italic">
+                            <foreign xml:lang="ja">gikyō </foreign>
+                        </hi>
+                        <foreign xml:lang="zh">僞經</foreign>); <!--but -->by contrast, as early as
+                        672 CE, the text is already presented as a translation by Xuanzang. If
+                        Nattier’s hypothesis is correct, it is indeed peculiar that the text is
+                        accepted as a genuine Xuanzang translation so early (in fact, this occurs
+                        even earlier—see below). Fukui is also unconvinced that the Sanskrit could
+                        have been produced from the Chinese, but he engages with only one of
+                        Nattier’s points of evidence, which she herself <!--subsequently -->admitted
+                        is weak.<note>Fukui criticises Nattier’s argument about the absence of a
+                            counterpart for <hi rend="italic">shen </hi>
+                            <foreign xml:lang="zh">神</foreign> in <hi rend="italic">da shen zhou
+                                </hi>
+                            <foreign xml:lang="zh">大神咒</foreign>; <ref type="biblio" target="Nattier1995">10</ref>, acknowledges that this example is
+                            weak.</note>
+                    </p>
+                    <p>Harada <foreign xml:lang="ja">Wasō</foreign> proposes that the wording of the
+                        Sanskrit <hi rend="italic">Heart</hi> is not as strange as Nattier
+                                claims.<note>
+                            <ref type="biblio" target="Harada2010"/>; see also <ref type="biblio" target="Harada2002"/>. Harada works by comparison not
+                            only with other <hi rend="italic">
+                                <foreign xml:lang="sa">Prajñā­pāra­mitā</foreign>
+                            </hi> texts, but also with a wider
+                            selection of Maha­yana sutras, focusing upon what he calls formulaic
+                            utterances (<hi rend="italic">teikeiku</hi>
+                            <foreign xml:lang="ja">定型句</foreign>, “set phrases”) shared with the Sanskrit <hi rend="italic">Heart</hi>. However, in some of his arguments (other
+                            than those mentioned here), his criteria for relevance and regularity
+                            are too loose.</note> Nattier claims that <hi rend="italic">
+                            <foreign xml:lang="sa">na cakṣuḥ­śrotra­ghrāṇa­jihvā­kāya­manāṃsi
+                            </foreign>
+                        </hi> sounds odd, but this long compound is attested in <hi rend="italic">
+                            <foreign xml:lang="sa">Prajñā­pāra­mitā</foreign>
+                        </hi>
+                                texts.<note>
+                            <ref type="biblio" target="Harada2010">190–191</ref>;
+                                <ref type="biblio" target="Kimura2009">61.6–7</ref>.</note> Nattier
+                        claims that it is unidiomatic to use <hi rend="italic">
+                            <foreign xml:lang="sa">kṣaya</foreign>
+                        </hi> rather than <hi rend="italic">nir­odha</hi> for the “extinction” of members of the twelvefold path of
+                        dependent origination (<hi rend="italic">
+                            <foreign xml:lang="sa">pra­tītya­samut­pāda</foreign>
+                        </hi>), but <hi rend="italic">
+                            <foreign xml:lang="sa">kṣaya</foreign>
+                        </hi> is attested in this
+                        usage in the <hi rend="italic">
+                            <foreign xml:lang="sa">Aṣṭa­sāhasrikā
+                                Prajñā­pāra­mitā</foreign>
+                        </hi>.<note>
+                            <ref type="biblio" target="Harada2002">45–46n47</ref>, <ref type="biblio" target="Harada2010">192–195</ref>, referring to <hi rend="italic">
+                                <foreign xml:lang="sa">a­vidyā­kṣaya­tvena subhūte
+                                    bodhi­sat­tvena mahā­sat­tvena prajñā­pāra­mitā
+                                    abhi­nir­har­tavyā</foreign>
+                            </hi> | <hi rend="italic">
+                                <foreign xml:lang="sa">evaṃ saṃs­kārā­kṣaya­tvena</foreign>
+                            </hi> . . .
+                                <hi rend="italic">
+                                <foreign xml:lang="sa">jarā­maraṇā­kṣaya­tvena
+                                    śoka­pari­deva­duḥkha­daur­manasyopāyā­sākṣaya­tvena</foreign>
+                            </hi>,
+                                <ref type="biblio" target="Vaidya1960b">231–232</ref>. Harada also
+                            shows a similar usage in the<hi rend="italic">
+                                <foreign xml:lang="sa">
+                                    Vimalakīrti-nirdeśa</foreign>
+                            </hi>. However, this passage is
+                            actually talking about <hi rend="italic">
+                                <foreign xml:lang="sa">akṣaya</foreign>
+                            </hi> (non-destruction), which is a
+                            fundamentally different idea; I am grateful to Jayarava Attwood for
+                            pointing this out (personal communication).</note> Nattier suggests that
+                            <hi rend="italic">
+                            <foreign xml:lang="sa">anut­pannā
+                            anir­uddhā</foreign>
+                        </hi> (in a longer series of negations) is an
+                        artifact of back translation, but Harada shows that instances are attested
+                        in the <hi rend="italic">
+                            <foreign xml:lang="sa">Aṣṭa­sāhasri­kā</foreign>
+                        </hi> and other texts; something close to <hi rend="italic">
+                            <foreign xml:lang="sa">anūnā
+                            apari­pūrṇā</foreign>
+                        </hi>/<hi rend="italic">
+                            <foreign xml:lang="sa">nonā
+                                na pari­pūrṇāḥ</foreign>
+                        </hi> is also attested in the <hi rend="italic">
+                            <foreign xml:lang="sa">Pañca­viṃśati­sāhasrikā</foreign>
+                        </hi> and other texts.<note>
+                            <ref type="biblio" target="Harada2010">160–172; 177–188</ref>. However,
+                            Harada is forced to acknowledge that <hi rend="italic">
+                                <foreign xml:lang="sa">a­malā avi­malā</foreign>
+                            </hi> is not paralleled
+                            anywhere else in <hi rend="italic">
+                                <foreign xml:lang="sa">Prajñā­pāra­mitā texts</foreign>
+                            </hi>; <ref type="biblio" target="Harada2010">175</ref>. </note>
+                    </p>
+                    <p>
+                        <foreign xml:lang="ja">Ishii Kōsei</foreign>
+                        <note>
+                            <ref type="biblio" target="Ishii2015"/>.</note> points out discrepancies between the
+                        Sanskrit <hi rend="italic">Heart</hi> and T#251 that cannot be explained by
+                        Nattier’s theory. First, there is no counterpart in
+                        <!--the Chinese of -->T#251 for Sanskrit <hi rend="italic">
+                            <foreign xml:lang="sa">sva­bhāva</foreign>
+                        </hi>- in <hi rend="italic">
+                            <foreign xml:lang="sa">sva­bhāva­śūnyān</foreign>
+                        </hi> (there is
+                        also no counterpart in “<foreign xml:lang="sa">Kumāra­jīva</foreign>’s”
+                        T#250); however, this word is matched in later Chinese versions of the
+                            text.<note>T#252, 8: 849a21; T#254, 8: 850a14; T#255, 8: 850b26–27;
+                            T#256 8: 851b26; <ref type="biblio" target="Ishii2015">497</ref>. This
+                            discrepancy is already observed by <ref type="biblio" target="WatanabeShogo2009">78–79</ref>; cf. <ref type="biblio" target="Attwood2021a">73, 77</ref>; cf. also <ref type="biblio" target="Baba2004"/>.</note> In addition, Sanskrit has two verbs of
+                        seeing (<hi rend="italic">
+                            <foreign xml:lang="sa">vy­ava­loka­yati</foreign>
+                        </hi> . . . <hi rend="italic">
+                            <foreign xml:lang="sa">paś­yati</foreign>
+                        </hi>), which do not correspond very
+                        exactly to Chinese <hi rend="italic">zhao­jian </hi>
+                        <foreign xml:lang="zh">照見</foreign>.<note>
+                            <ref type="biblio" target="Ishii2015">496</ref>;
+                            following <ref type="biblio" target="Harada2010">98–103</ref>. </note>
+                        Ishii also points out that there is nothing in the Chinese phrase <hi rend="italic">bore­boluo­miduo </hi>
+                        <foreign xml:lang="zh">般若波羅蜜多</foreign> that can account for the locative in Sanskrit <hi rend="italic">
+                            <foreign xml:lang="sa">prajñā­pāra­mi­tāyām</foreign>
+                        </hi>.<note>
+                            <ref type="biblio" target="Ishii2015">494–492</ref>.</note>
+                    </p>
+                    <p>Harimoto Kengo attempts to argue that the development from the Sanskrit <hi rend="italic">
+                            <foreign xml:lang="sa">Pañca­viṃśati­sāhasrikā</foreign>
+                        </hi> to the Sanskrit <hi rend="italic">Heart</hi> can plausibly be explained by dynamics internal
+                        to Sanskrit.<note>
+                            <ref type="biblio" target="Harimoto2021">60–61</ref>.
+                        </note> Harimoto’s main target here is Nattier’s suggestion that the greater
+                        brevity of T#223, compared to the Sanskrit <hi rend="italic">
+                            <foreign xml:lang="sa">Pañca­viṃśati­sāhasrikā</foreign>
+                        </hi>, is
+                        attributable to <foreign xml:lang="sa">Kumāra­jīva</foreign>’s translation
+                                style.<note>
+                            <ref type="biblio" target="Nattier1992">168–169</ref>.</note> Harimoto argues, conversely, that the extant
+                        Sanskrit <hi rend="italic">
+                            <foreign xml:lang="sa">Pañca­viṃśati­sāhasrikā</foreign>
+                        </hi> could represent an expansion
+                        of the text, against the stage of development witnessed by <foreign xml:lang="sa">Kumāra­jīva</foreign>.<note>Harimoto legitimately cautions
+                            that <foreign xml:lang="sa">Kumāra­jīva</foreign>’s “Larger” <hi rend="italic">
+                                <foreign xml:lang="sa">Prajñā­pāra­mitā</foreign>
+                            </hi>
+                            was probably made from a <hi rend="italic">Vorlage</hi> that differed
+                            from the Gilgit <hi rend="italic">
+                                <foreign xml:lang="sa">Prajñā­pāra­mitā</foreign>
+                            </hi>. </note> This is a valid point
+                        in principle, but in practice, Harimoto’s critique only engages with one of
+                        Nattier’s more precise items of evidence, and on that point, is not
+                            effective.<note>Harimoto’s example is <hi rend="italic">bu gou bu jing
+                                </hi>
+                            <foreign xml:lang="zh">不垢不净</foreign>, T#251, 8: 848c10 = Skt
+                                <hi rend="italic">
+                                <foreign xml:lang="sa">a­malā
+                                vi­malā</foreign>
+                            </hi>, <ref type="biblio" target="Conze1967a">151</ref> ≠ <foreign xml:lang="zh">亦不見著亦不見斷</foreign>, T#221, 8:
+                            6a8–9 = <foreign xml:lang="zh">無所依著無所諍訟</foreign>, T#222, 8:
+                            153c13.</note> He also does not succeed in demonstrating, in Nattier’s
+                        key phrase, that the detailed changes from the Sanskrit <hi rend="italic">
+                            <foreign xml:lang="sa">Pañca­viṃśati­sāhasrikā</foreign>
+                        </hi> to
+                        the Sanskrit <hi rend="italic">Heart</hi> “follow the normal rules of
+                        textual emendation.”<note>
+                            <ref type="biblio" target="Nattier1992">167</ref>.</note>
+                    </p>
+                </div>
+                <div>
+                    <head>The Present State of the Problem</head>
+                    <p>These various criticisms<note>Additional minor critiques: James Apple has
+                            criticised Nattier’s theory for presupposing a stable <hi rend="italic">
+                                <foreign xml:lang="sa">Prajñā­pāra­mitā</foreign>
+                            </hi> corpus,
+                            and the notion of a single Urtext and unilinear development of texts
+                            over time; <ref type="biblio" target="Apple2024">9–10n8</ref>; Ji Yun,
+                            who is otherwise generally supportive of Nattier’s hypothesis (<ref type="biblio" target="JiYun2012">116–135, 175–176</ref>; <ref type="biblio" target="JiYun2017">12–36, 101–102</ref>), is
+                            disinclined to believe that the translator from Chinese to Sanskrit was
+                            actually Xuanzang (<ref type="biblio" target="JiYun2012">149–150,
+                                168</ref>; <ref type="biblio" target="JiYun2017">58–59, 89</ref>);
+                            and he criticises Nattier for treating the received Sanskrit of the
+                            short recension as a faithful representation of the state of the text
+                            under the Tang (<ref type="biblio" target="JiYun2012">147–149</ref>;
+                                <ref type="biblio" target="JiYun2017">55–57</ref>). </note> have
+                        succeeded in showing some problems and weaknesses in individual points of
+                        evidence originally adduced by Nattier (especially Harada), or identifying
+                        aspects of the Sanskrit that her theory might have difficulty accounting for
+                        (especially Ishii). However, critics have not succeeded in providing a
+                        better alternate explanation for all of the evidence presented by Nattier,
+                        Huifeng, and Attwood, and therefore, have not convincingly falsified the
+                        Nattier hypothesis. The most substantive core of Nattier’s case (as extended
+                        by Huifeng and Attwood) rests on philological evidence: relations between
+                        various Chinese texts, relations between various Sanskrit texts, and
+                        relations between Chinese and Sanskrit texts. In combination, this evidence
+                        indeed <!--strongly--> suggests that (a) T#251 is a patchwork of material
+                        from Chinese sources, in exactly the manner of a Chinese composition; and
+                        (b) peculiarities in the Sanskrit can be explained as artifacts of
+                        translation from Chinese; but conversely, (c) differences between the
+                        Sanskrit of the <hi rend="italic">Heart</hi> and its parallel in the
+                        Sanskrit <hi rend="italic">
+                            <foreign xml:lang="sa">Pañca­viṃśati­sāhasrikā</foreign>
+                        </hi> cannot be explained as
+                        products of usual processes of textual development in a Sanskrit context.
+                        Critics have done little to address the details of the theory of composition
+                        in Chinese; they have still not effectively addressed all of Nattier’s own
+                        textual evidence in sup­port of translation T#251 → Sanskrit, nor ad­dressed
+                        additional evidence adduced by Huifeng and Attwood; and they have not yet
+                        shown in any detail that the Sanskrit of the <hi rend="italic">Heart</hi>
+                        can be accounted for by regular, documented redactional processes in the
+                        development of Sanskrit <hi rend="italic">
+                            <foreign xml:lang="sa">Prajñā­pāra­mitā</foreign>
+                        </hi> materials. Consequently, Nattier’s
+                        theory remains our strongest, most carefully and plausibly documented
+                        hypothesis about the origins of the <hi rend="italic">Heart
+                            Sutra</hi>.<note>I myself believe that Nattier’s hypothesis can be
+                            strengthened if we suppose that T#250 precedes T#251 (while the serious
+                            scholarly consensus, at present, is the converse, following <ref type="biblio" target="WatanabeShogo1990"/>, <ref type="biblio" target="WatanabeShogo1991"/>); and that translation into Sanskrit is
+                            more likely to have been achieved later than Xuanzang’s death (and
+                            therefore not by Xuanzang himself). I aim to argue these minor theses in
+                            a separate publication.</note>
+                    </p>
+                    <p>At the same time, as already mentioned, this theory confronts us with some
+                        tough puzzles. Who would have translated the text into Sanskrit, and where,
+                        and when? How would the text have reached the Buddhist world as represented
+                        by texts in Tibetan?<note>
+                            <ref type="biblio" target="WatanabeShogo2021">23n2</ref>. It is usually supposed that the text must have existed
+                            in India by the time that <foreign xml:lang="sa">Kamala­śīla</foreign>
+                            commented upon it in the late eighth century.</note> The conundrum most
+                        pertinent for consideration of the stone-carved witnesses, however, is this:
+                        If the text was not really “translated” by Xuanzang, how did the tradition
+                        that he translated it become so well established and widespread, so close to
+                        his own time?</p>
+                </div>
+
+
+                <div>
+                    <head>The Stone-Carved Witnesses</head>
+                    <p>Even before we turn to the stone witnesses, ascription of translation of
+                        T#251 to Xuanzang is remarkably secure, and early, and the broader
+                        association between him and the text quite firm. His hagiography reports
+                        (with questionable veracity) that the text was already important to him from
+                        his youth,<note>T#2053, 50: 224b8–13; T#256, 8: 851a10–20, a24–28; <ref type="biblio" target="Hurvitz1977">109–110</ref>; <ref type="biblio" target="Nattier1992">179–180, 189–191</ref>; <ref type="biblio" target="JiYun2012">168</ref>, <ref type="biblio" target="JiYun2017">89–90</ref>.</note> and he may even have recited something like it
+                        when close to death.<note>
+                            <ref type="biblio" target="Lusthaus2003">65</ref>,
+                            referring to T#2053, 50: 277a16–21. However, as Lusthaus observes, the
+                            wording quoted differs in a number of respects from T#251. It is
+                            therefore uncertain that the text at issue really was precisely the <hi rend="italic">Heart</hi>.</note> In 656, he is supposed to have
+                        given a copy of the <hi rend="italic">Heart</hi> to the
+                            emperor.<note>T#2053, 50: 272b12; <ref type="biblio" target="Attwood2019">18</ref>.</note> The <hi rend="italic">Da Tang
+                            neidian lu </hi>
+                        <foreign xml:lang="zh">大唐内典録</foreign>, which was
+                        compiled in the year Xuanzang died (664), already includes an entry
+                        characterising T#251 as Xuanzang’s translation—and this catalogue was
+                        compiled by Daoxuan <foreign xml:lang="zh">道宣</foreign> (596–667), an
+                        associate of Xuanzang.<note>
+                            <hi rend="italic">Boreduo xin jing </hi>
+                            <foreign xml:lang="zh">般若多心經</foreign>, T#2149, 55: 282c6. A second
+                            entry for this title at 294a6–7 appears under the heading “Maha­yana
+                            sutras . . . with known and unknown translators”— <foreign xml:lang="zh">大乘經單重翻本并譯有無録</foreign>, 285a27, among numerous titles at the end of
+                            the section, none of which bear translators’ names; <ref type="biblio" target="JiYun2012">162</ref>, <ref type="biblio" target="JiYun2017">79</ref>; <ref type="biblio" target="Attwood2019">4</ref>.</note>
+                        The same ascription appears in the catalogues of Jingtai <foreign xml:lang="zh">静泰</foreign> (fl. 660–666)<note>T#2148, 55: 185a2. </note>
+                        and Jingmai <foreign xml:lang="zh">靖邁</foreign> (d.u)<note>
+                            <hi rend="italic">Gu jin yijing tu ji </hi>
+                            <foreign xml:lang="zh">古今譯經圖紀</foreign>
+                            T#2151, 55: 367b24. As we see immediately below, the same Jingmai also
+                            authored a commentary on the text.</note>—both completed only a couple
+                        of years later. Three disciples of Xuanzang authored commentaries on the
+                        text, namely <foreign xml:lang="sa">Wŏnch’ŭk</foreign>, (Kui-)Ji, and
+                        Jingmai—the last being the self-same author of one of the catalogues just
+                        mentioned. In short, external evidence already very strongly supports the
+                        understanding that Xuanzang—virtually the single-most authoritative
+                        translator in all of Chinese history—genuinely translated this text, and it
+                        was rapidly accepted as an authentic sutra, and treated as important. This
+                        picture already means that Nattier’s hypothesis confronts us with a sharp
+                        dilemma.</p>
+                    <p>The stone-carved witnesses do not help us resolve this dilemma. If we had any
+                        witness to the existence of T#251 that predated Xuanzang’s alleged
+                        translation of the text in 649,<note>The <hi rend="italic">Kaiyuan lu</hi>
+                            reports that Xuanzang translated the text in 649; T#2154, 55: 555c3–5;
+                                <ref type="biblio" target="Attwood2019">17</ref>. However, this
+                            catalogue was compiled 66 years after Xuanzang’s death, and therefore
+                            should not be counted among our firmest evidence.</note> or his gift to
+                        the emperor in 656, for instance, that could falsify the traditional
+                        ascription, and fortify the hypothesis of composition in China. But we do
+                        not.
+                        <!-- The famous rubbing <hi rend="italic">Heart Sutra</hi> calligraphy in regular script by Ouyang Xun, dated 625, that widely circulated in copies as a model calligraphy, is generally regarded as a forgery based on the argument that its date predates the earliest possible date by Xuanzang’s translation more than two decades.<note>For a summary of the discussion, see <ref type="biblio" target="YangLinshun2024"/>.  A Song dynasty rubbing is preserved at the Taiwan National Palace Museum, see https://painting.npm.gov.tw/Painting_Page.aspx?PaintingId=21579.</note> -->
+                        Rather than fixing our problem, the stone-carved witnesses, if anything,
+                        further intensify the tension between Nattier’s philological arguments and
+                        the picture we derive from external evidence. </p>
+                    <p> The second half of the seventh century saw a remarkable flurry of carvings
+                        of Xuanzang’s text in stone. Were it not for these stone-carved versions,
+                        our earliest material witness for the existence of Xuanzang’s text would be
+                        the manuscript Pelliot 2884, which dates to 711.<note>
+                            <p>Dated to April 30,
+                                711 <foreign xml:lang="zh">景雲二年四月八日</foreign>. Commissioned by the
+                                wife of Kong Daosheng <foreign xml:lang="zh">孔道生</foreign> (d.u.)
+                                for her son Sizhong <foreign xml:lang="zh">思忠</foreign>. <ref type="biblio" target="deLaurentis2021">111</ref>. </p>
+                            <p>We can set aside an old chestnut that would date the <foreign xml:lang="ja">Hōryūji</foreign> “palm leaf” manuscript to 609
+                                    CE—<ref type="biblio" target="Silk2021">102–104</ref>, cites
+                                Matsuda Kazunobu, who dates the manuscript to the ninth or tenth
+                                century on paleographic grounds; <ref type="biblio" target="WatanabeShogo2009">46, 68–69</ref>, prefers a date in
+                                the early eighth century. <ref type="biblio" target="Nattier1992">209n40</ref>, refers to a Dunhuang commentary on the <hi rend="italic">Heart</hi> that “appears to date before 645,”
+                                referring to <ref type="biblio" target="McRae1988">109n23 and
+                                    93–94</ref>. However, this date seems to be based upon the
+                                ascription of one of the commentaries to one Huijing <foreign xml:lang="zh">慧净</foreign>, usually identified with a figure who
+                                died in 645. McRae himself calls this ascription “obviously
+                                fictitious or untraceable” (<ref type="biblio" target="McRae1988">91</ref>), precisely on the basis of the fact that Huiguo died
+                                before Xuanzang is supposed to have produced the root text. For the
+                                date of 645 to hold for this commentary, the text would have to have
+                                been produced before Xuanzang’s return to China, which would
+                                problematize the ascription of the text to him.</p>
+                        </note> However,
+                        before that date, we know of the following witnesses in stone:<note>The
+                            above list of early stone witnesses is preliminary. For discussion of
+                            many of these same witnesses, see pp. <ptr type="infra" target="HeartSutra_start HeartSutra_end"/> in the present
+                            volume.<!-- GENERAL XREF TO CLAUDIA'S UNPUBLISHED PIECE SHAANXI 3 | ADD XREFS WHERE APPROPRIATE TO INDIVIDUAL FOOTNOTES-->
+                        </note>
+                    </p>
+                    <list type="bullet">
+                        <item>661 CE: Fangshan no. 28 (cave 8, slab 770); text already characterized
+                            as Xuanzang’s translation produced at imperial behest <foreign xml:lang="zh">三藏法師玄奘奉詔譯</foreign>
+                            <note>Rubbing published in <ref type="biblio" target="FS_SJ2000">2: 1</ref>. <ref type="biblio" target="He_Xu2017">13–14</ref> (with photograph); <ref type="biblio" target="Attwood2019">esp. 4–12</ref>; <ref type="biblio" target="WangQiyi2019">41–43</ref> (transcription
+                                42–43); <ref type="biblio" target="deLaurentis2021">110</ref>. <ref type="biblio" target="Attwood2019"/> describes the stone and
+                                transcribes the carved text (sutra and colophon).</note>
+                        </item>
+                        <item>664 CE: A stele on the west side of the Xuwu Cave (Xuwu Dong
+                            <foreign xml:lang="zh">虛無洞</foreign>)in the Chunyang Palace (Chunyang Gong <foreign xml:lang="zh">純陽宫</foreign>)<note>Described in <ref type="biblio" target="LiLi2020"/>. As discussed by Wenzel (p. <ptr type="infra" target="Chunyang"/> in the present volume), the
+                                date is on a different part of the stone to the sutra, but we should
+                                provisionally assume that the date applies to the whole object,
+                                including the sutra.</note>
+                        </item>
+                        <item>669 CE: Fangshan no. 3 (cave 3, slab 238);<note>Rubbing published in
+                                    <ref type="biblio" target="FS_SJ2000">2: 373</ref>. <ref type="biblio" target="deLaurentis2021">110</ref>, states that in
+                                total, twenty-one versions of T#251 were carved at Fangshan under
+                                the Tang.</note> byline reads <foreign xml:lang="zh">三藏法師玄奘奉詔譯</foreign>
+                            <note>
+                                <ref type="biblio" target="He_Xu2017">13–14</ref> (with photograph); <ref type="biblio" target="WangQiyi2019">43</ref>; <ref type="biblio" target="deLaurentis2021">111</ref>. </note>
+                        </item>
+                        <item>671 CE: Central pillar wall, Thousand Buddha Cave (Qian Fo Dong
+                                <foreign xml:lang="zh">千佛洞</foreign>), Great Buddha Monastery (Da Fo
+                            Si <foreign xml:lang="zh">大佛寺</foreign>), Binzhou <foreign xml:lang="zh">彬州</foreign> City (former Bin County
+                            <foreign xml:lang="zh">彬縣</foreign>), Shaanxi<note>See
+                                pp. <ptr type="infra" target="HeartSutra_start HeartSutra_end"/> in
+                                the present volume.</note>
+                        </item>
+                        <item>673 CE: Forest of Steles (Beilin <foreign xml:lang="zh">碑林</foreign>),
+                            Xi’an: stele inscription in the calligraphy of Wang Xizhi <foreign xml:lang="zh">王羲之</foreign> (303–361) = <hi rend="italic">Stele with
+                                Preface to the Sacred Teachings in Wang</hi> [<hi rend="italic">Xizhi’s</hi>] <hi rend="italic">Collated</hi> [<hi rend="italic">Characters</hi>] (<hi rend="italic">Ji Wang shengjiao xu bei
+                                </hi>
+                            <foreign xml:lang="zh">集王聖教序碑</foreign>); byline reads <foreign xml:lang="zh">玄奘沙門奉詔譯</foreign>
+                            <note xml:id="note53">
+                                <ref type="biblio" target="deLaurentis2021"/> is a monographic study
+                                of this monument. On the <hi rend="italic">Heart</hi> as it features
+                                on the stele, see <ref type="biblio" target="deLaurentis2021">106–115, esp. 110; 247 (transcription)</ref>. See also <ref type="biblio" target="WangQiyi2019">43–45</ref>, who dates the
+                                object incorrectly to 672. According to Wang Qiyi, this stele was
+                                originally erected for Hongfu Si <foreign xml:lang="zh">弘福寺</foreign>, a monastery at which Xuanzang himself had
+                                resided, and the text of the “preface” is ascribed to Huairen
+                                    <foreign xml:lang="zh">懷仁</foreign> (d.u.), who was a disciple
+                                of Xuanzang, and participated in his translation
+                            workshop.</note>
+                        </item>
+                        <item>678 CE: Hebei: Gaoyang <foreign xml:lang="zh">高陽</foreign> stele = <hi rend="italic">Fo shuo Mile pusa Doushuai tian xiasheng chengFo jing
+                                bei </hi>
+                            <foreign xml:lang="zh">佛説彌勒菩薩兜率天下生成佛經碑</foreign>
+                            <note>http://read.nlc.cn<!--/allSearch/searchDetail?searchType=34&showType=1&indexName=data_418&fid=%E7%AB%A0%E5%B0%88159-->
+                                (accessed 20 August 2024). The <hi rend="italic">Heart Sutra</hi>
+                                follows after the *<hi rend="italic">
+                                    <foreign xml:lang="sa">Mai­treya­vyā­karaṇa</foreign>
+                                </hi> on the left-hand narrow
+                                side of this former stele. See also <ref type="biblio" target="He_Xu2017">16–17</ref>.</note>
+                        </item>
+                        <item>681 CE: Haozhi County (Haozhi Xian <foreign xml:lang="zh">好畤縣</foreign>), Shaanxi: stele of Qiang Sanniang <foreign xml:lang="zh">强三娘</foreign>
+                            <note>Rubbing at
+                                https://catalog.digitalarchives.tw/item/00/14/f6/30.html (accessed
+                                20 August 2024).</note>
+                        </item>
+                        <item>685 CE: stele of Wang Renbiao <foreign xml:lang="zh">王仁表</foreign>
+                            (held at the Zhongtaishan Museum <foreign xml:lang="zh">中臺山博物館</foreign>
+                            in Taiwan)<note>
+                                <ref type="biblio" target="WangQiyi2019">45–46</ref>.</note>
+                        </item>
+                        <item>688 CE: Langfang <foreign xml:lang="zh">廊坊</foreign>, Hebei: shaft of
+                            an “eternal light” lamp<note>
+                                <ref type="biblio" target="WangQiyi2019">47</ref>. See also p. <ptr type="infra" target="Langfangp_start"/> in the present volume.</note>
+                        </item>
+                        <item>691 CE: Fangshan no. 44 (cave 7, slab 77)<note>Rubbing published in
+                                    <ref type="biblio" target="FS_SJ2000">2: 402</ref>, <ref type="biblio" target="WangQiyi2019">47</ref>.</note>
+                        </item>
+                        <item>693 or 694: stele donated by Song Xiaoʼer <foreign xml:lang="zh">宋小兒</foreign> on behalf of Wu Zetian, Fangshan, outside Leiyin Dong
+                                <foreign xml:lang="zh">雷音洞</foreign>, stele no. 73<note>A stele of
+                                694 is mentioned by <ref type="biblio" target="He_Xu2017">16–17</ref>, without further details. It is probably stele no.
+                                73 outside the caves, which can be dated to 693–694, because the
+                                stele uses an epithet for Wu Zetian, “Divine Golden Wheel[-Turning]
+                                Emperor” (<hi rend="italic">jinlun shengshen huangdi </hi>
+                                <foreign xml:lang="zh">金輪聖神皇帝</foreign>), which was only used during
+                                these two years. See <ref type="biblio" target="Vaudescal1914">414–415</ref>. For a photo of the stele and a detail of the
+                                colophon, including a transcription, see <ref type="biblio" target="Chentingting2022">158–160</ref>, and fig. 20 and 22,
+                                respectively. </note>
+                        </item>
+                        <item>700 CE: Lianhua Cave (Lianhua Dong <foreign xml:lang="zh">蓮花洞</foreign>), Longmen<note>
+                                <ref type="biblio" target="He_Xu2017">15–16; fig. 4</ref>; <ref type="biblio" target="WangQiyi2019">47–48</ref>.</note>
+                        </item>
+                        <item>ca. 700 CE (?): another undated exemplar inside Lianhua Cave at
+                                Longmen<note>Reported by <ref type="biblio" target="He_Xu2017">15
+                                    and 17; fig. 5</ref>.</note>
+                        </item>
+                        <item>between 690 and 704 (?): Leigu Terrace Central Cave <foreign xml:lang="zh">擂鼓臺中洞</foreign>, Longmen<note>Reported by <ref type="biblio" target="He_Xu2017">15</ref>. See also p. <ptr type="infra" target="Leigu"/> in the present
+                            volume.</note>
+                        </item>
+
+                    </list>
+                    <p>Thus, in the short space of forty-odd years, we have thirteen or fourteen
+                        stone-carved witnesses—roughly one carving every three years. The sheer
+                        abundance of these witnesses already substantially adds to our picture of
+                        the circulation and reception of “Xuanzang’s” text. Clearly, the text did
+                        not enter the Chinese Buddhist world of its age modestly or discreetly—it
+                        made a splash. Moreover, it was far from the narrow preserve of schoolmen
+                        like <foreign xml:lang="sa">Wŏnch’ŭk</foreign> and (Kui-)Ji, or the
+                        bibliographers. It was also enthusiastically taken up into some sorts of
+                        ritual and commemorative practice, possibly with the intent of generating
+                        merit or achieving apotropaic benefits.<note>As discussed by <ref type="biblio" target="deLaurentis2021">113</ref>, referring
+                            especially to the colophon of Pelliot 2884 (711 CE); also the
+                            manuscripts Stein 4406 and Stein 3252.</note> It was popular enough that
+                        patrons had it carved across a region spanning thousands of <hi rend="nb">kilo</hi>­metres (Hebei, Henan, Shanxi, Shaanxi).</p>
+                    <p>The stone-carved witnesses also show that the ascription to Xuanzang, and the
+                        treatment of the text as a genuine, imperially-sponsored translation, was
+                        not confined to the catalogs. The same characterisation is presented in at
+                        least the stone-carved witnesses of 661, 669, and 673. The <hi rend="italic">Ji Wang shengjiao xu bei</hi> of 673 also strengthens the association
+                        of the text with Xuanzang still further, since the text there accompanies a
+                        text composed by Xuanzang’s disciple Huairen.<note>See note <ptr type="footnote" target="note53"/> above.</note>
+                    </p>
+                    <p>Not only does this rich evidence intensify the dilemma engendered by the
+                        juxtaposition of Nattier’s hypothesis with the external evidential record.
+                        It may also add to our overall picture of the history of the <hi rend="italic">Heart Sutra</hi> in two respects, both quite
+                        circumstantial. </p>
+                    <p>First, with this evidence in hand, the absence of firm evidence for the
+                        existence of the text before the 650s is all the more remarkable. In this
+                        light—and with all due deference to the dangers of arguments from silence—it
+                        is all the more likely that even in China, before Xuanzang’s return from
+                        India, the <hi rend="italic">Heart Sutra</hi> was unimportant, if it existed
+                        at all. By contrast, some nexus of events late in Xuanzang’s life clearly
+                        catapulted the text to sudden fame, associating it—in the (perhaps “new”)
+                        version represented by T#251—with both Xuanzang, and imperial patronage. </p>
+                    <p>Second, we might speculate that if anything, this text makes Nattier’s
+                        left-field hypothesis of Chinese composition and translation into Sanskrit
+                        slightly more plausible, if only in one sense: If any text was going to
+                        trace such a rare text-historical trajectory, it might conceivably be just
+                        such a text, with this extraordinary profile and prestige.</p>
+                    <p>The precise readings of the text in these stone-carved witnesses (those that
+                        I have been able to examine) are remarkably stable,<note>
+                            <ref type="biblio" target="WangQiyi2019"/> discusses variant readings when he notices
+                            them.</note> and I have not noticed any point at which they might cast
+                        further light on the questions discussed above.</p>
+                </div>
+
+            </div>
+
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="BSY_2">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="zh">《佛頂尊勝陀羅尼》</title>
+                <title xml:lang="en">Victorious Uṣṇīṣa Dhāraṇī</title>
+                <editor/>
+                <respStmt>
+                    <resp key="sino:role:ke">刻</resp>
+                    <persName key="">未詳</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>EpiWen</authority>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>（摩崖原石）</repository>
+                        <idno type="inventory">BSY_2</idno>
+                        <idno type="EDEp">BSY_2</idno>
+                        <idno type="jinshi">sutra-000018</idno>
+                        <idno type="TM"/>
+                    </msIdentifier>
+                    <msContents class="sino:typeins:tiji">
+                        <summary>Victorious Uṣṇīṣa Dhāraṇī</summary>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="sino:medium:keshi">
+                            <supportDesc>
+                                <support>
+                                    <objectType ref="sino:objtyp:moya"/>
+                                </support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate cert="high" datingMethod="#gregorian-converted"></origDate>
+                            <origPlace corresp="place-beishanmonastery"/>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listBibl>
+                    <listBibl type="transmission"/>
+                    <listBibl type="previousEditions"/>
+                    <listBibl type="bibliography">
+                        <bibl><ref target="#Yu_Wang2010"/><citedRange unit="page">112</citedRange></bibl>
+                    </listBibl>
+                    <listBibl type="images">
+                        <bibl><ref target="BSY_2.tif">Victorious Uṣṇīṣa Dhāraṇī (BSY 2) at Beishan Cloister, Mianyang; scan taken in 2009</ref></bibl>
+                    </listBibl>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded following EpiDoc guidelines and the EpiWen encoding conventions. Imported from stonesutras.org.</p>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="https://edh.ub.uni-heidelberg.de/edep/religion">
+                    <term ref="sino:religion:fojiao"/>
+                </keywords>
+            </textClass>
+            <langUsage>
+                <language ident="lzh" ana="main"/>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc status="draft">
+            <change type="created" status="draft" when="2026-06-12T00:00:00Z" who="import-sutras-data" source="stonesutras:BSY_2"/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="lzh" xml:space="preserve">
+<ab>
+《佛頂尊勝陀羅尼》
+<lb n="1"/>佛<supplied reason="lost">頂</supplied>尊勝陀<supplied reason="lost">羅尼</supplied>囗囗囗發本
+<lb n="2"/>■■■■■■■■■三藏大師譯■■文炅書
+<lb n="3"/><supplied reason="lost">曩謨(引)婆誐嚩(無可反下同)帝(引)(一句)</supplied> 怛𡃤（二合引轉古）路（引）囗（二合引二句）鉢羅(二合) 底<supplied reason="lost">尾始瑟吒(二合、引)</supplied>
+<lb n="4"/>野（三 ）<supplied reason="lost">沒</supplied>馱（引）<supplied reason="lost">野婆(去)誐嚩帝(引)(四)</supplied>怛儞也（二合）他(去引)<supplied reason="lost">(五) 唵</supplied>(引) 尾戍(引)馱野<supplied reason="lost">尾戍馱野(六) 娑</supplied>
+<lb n="5"/><supplied reason="lost">麼娑</supplied>麼三（去）　滿多<supplied reason="lost">(去)嚩婆(去引)娑(七)</supplied>婆頗（二合） 囉拏（鼻音）誐底賀曩（八）沙<supplied reason="lost">嚩(二合)婆(去引)嚩尾秫(請律反)第(九)</supplied>
+<lb n="6"/><supplied reason="lost">阿(上)</supplied>鼻詵(正謹反)左<supplied reason="lost">(一本六者)覩𤚥(莫敢反引)</supplied>素誐多（十）嚩囉嚩左（准上）曩（引十一）阿<supplied reason="lost">蜜㗚(二合轉舌)多(去引)鼻曬(所戒反引)</supplied>
+<lb n="7"/><supplied reason="lost">罽(居又反引)(十二)</supplied> 阿(去引)賀囉（十三）阿（去引）庾（羊主反）散馱（引）囉抳 <supplied reason="lost">(尼勅止反)(十四) 戍(引)馱野戍(引)馱野(十五)</supplied>
+<lb n="8"/><supplied reason="lost">誐</supplied>誐曩<supplied reason="lost">尾秫弟(十六)</supplied>鄔瑟抳（二合引）灑尾惹（自攞反）野尾秫第<supplied reason="lost">(十七) 娑賀娑羅(二合)羅(羅字聲轉舌)濕茗(二合)</supplied>
+<lb n="9"/>散祖<supplied reason="lost">(一本云注)儞(左以反下同)</supplied>帝（十八）薩嚩怛他（去引）誐多（十九）嚩盧羯<supplied reason="lost">儞(寧碩反)(二十) 娑吒波(二合)囉蜜多(引)(二十一)</supplied>
+<lb n="10"/><supplied reason="lost">波唎布(引)囉抳</supplied> （廿二）薩婆怛他[薩+女below]多纈哩（二合）馱野（引廿三）<supplied reason="lost">地瑟吒(二合、引)曩(二十四) 地瑟恥(二合)多(二十五)</supplied>
+<lb n="11"/><supplied reason="lost">摩賀(引)母𭝎</supplied> 𭋸（二合引轉舌廿六）嚩日羅（二合）迦（引）野（廿七）僧賀<supplied reason="lost">多曩尾秫第(二十八) 薩嚩(引)嚩囉拏</supplied>
+<lb n="12"/><supplied reason="lost">(鼻引)(二十九) 波耶突</supplied> 㗚（二合）揭底跛唎秫弟（三十）鉢囉（二合）<supplied reason="lost">底𩕳𮧬(脫發反轉舌)阿多野(去引)欲秫弟(三十一)</supplied>
+<lb n="13"/><supplied reason="lost">三(去)麼野(引)地</supplied> 瑟耻（二合）帝（丗二）摩𩕳摩𩕳摩賀摩 <supplied reason="lost">𩕳(三十三) 怛闥多(去引)部(引)多(三十四)</supplied>
+<lb n="14"/><supplied reason="lost">句(引)知跛哩秫弟(三十五) 尾</supplied>娑普（二合）吒<supplied reason="lost">沒</supplied>地秫第（丗六）惹<supplied reason="lost">野尾惹野尾惹野(二合) (三十)</supplied>
+<lb n="15"/><supplied reason="lost">娑麼(二合)囉娑麼(二合)囉(三十九) 薩</supplied> 嚩沒<supplied reason="lost">馱(引)地</supplied>瑟   <supplied reason="lost">恥(二合)多秫弟(四十) 嚩曰𭋸(二合)嚩日囉(二合)𮓌陛(引)(四十一)</supplied>
+<lb n="16"/><supplied reason="lost">嚩曰覽(二合、引)婆(去引)嚩覩麼麼(自稱名姓姓名，若緣諸事誦亦稱亦稱之事)舍唎嚂𡄳嚩薩埵南(四十三)</supplied>
+<lb n="17"/><supplied reason="lost">者迦耶跛唎秫第(四十四) 薩嚩誐底跛哩秫第(四十五) 薩嚩怛他(去引)𮓌 多(去引)室者銘(四十六)</supplied>
+<lb n="18"/><supplied reason="lost">三(去)麼(引)濕嚩(二合)娑演覩(四十七) 薩嚩怛他(去引)𮓌多(四十八)</supplied>
+<lb n="19"/><supplied reason="lost">三(去)麼(鼻引)濕嚩(二合、引)娑(引)地瑟恥(二合)帝(四十九) 沒地野(二合)(五十)</supplied>
+<lb n="20"/><supplied reason="lost">尾冐(引)馱野尾冐(引)馱野(五十一) 三滿多跛哩秫弟(五十二) 薩嚩怛他(去引)𮓌多纈哩(二合)馱野(引)(五十三)</supplied>
+<lb n="21"/><supplied reason="lost">地瑟姹(二合、引)曩(引)地瑟恥(二合)多摩賀(引)母捺𭋸(二合轉舌引)薩嚩(二)賀(引)</supplied>
+</ab>
+            </div>
+            <div type="apparatus">
+<ab>
+<app><lem>囗</lem><rdg wit="T_974C_12">枳也</rdg></app>
+<app><lem/><rdg wit="T_974C_17">誐</rdg></app>
+<app><lem>耻</lem><rdg wit="T_974C_122">恥</rdg></app>
+<app><lem>摩</lem><rdg wit="T_974C_122">麼</rdg></app>
+<app><lem>𩕳摩</lem><rdg wit="T_974C_122"/></app>
+<app><lem>地</lem><rdg wit="T_974C_125">池</rdg></app>
+</ab>
+            </div>
+        </body>
+    </text>
+</TEI>
