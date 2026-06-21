@@ -79,54 +79,44 @@ function numberPass(node, ctx) {
 function kids(node, ctx) { let s = ''; for (let c = node.firstChild; c; c = c.nextSibling) s += render(c, ctx); return s; }
 
 const IMG_RE = /\.(jpe?g|png|gif|tiff?|svg)$/i;
-// Build ONE figure pool per document (walking BOTH language divs), numbered in document
-// order and keyed by every alias (xml:id + each <graphic url> + bare image filenames used
-// in <ptr>). Both language fragments share these numbers + captions, so the figures show in
-// EITHER language even though the <figure> elements physically live in only one <div>.
-function buildFigPool(doc) {
-  const pool = {}; let n = 0;
-  const ensure = (key) => { if (key && !pool[key]) pool[key] = { num: ++n, urls: [], capZhNode: null, capEnNode: null }; return key ? pool[key] : null; };
-  const walk = (node) => {
-    if (node.nodeType === 1) {
-      const t = lname(node);
-      if (t === 'figure') {
-        const urls = []; let zhNode = null, enNode = null;
-        for (let c = node.firstChild; c; c = c.nextSibling) {
-          if (c.nodeType !== 1) continue; const ct = lname(c);
-          if (ct === 'graphic') { const u = c.getAttribute('url'); if (u) urls.push(u); }
-          else if (ct === 'head' || ct === 'figDesc' || ct === 'caption') {
-            const lng = c.getAttribute('xml:lang') || '';
-            if (lng.startsWith('zh') || lng === 'lzh') zhNode = zhNode || c; else enNode = enNode || c;
-          }
-        }
-        const key = node.getAttribute('xml:id') || urls[0] || '';
-        const e = ensure(key);
-        if (e) {
-          if (!e.urls.length) e.urls = urls.length ? urls.slice() : (IMG_RE.test(key) ? [key] : []);
-          e.capZhNode = e.capZhNode || zhNode; e.capEnNode = e.capEnNode || enNode;
-          for (const u of urls) if (!pool[u]) pool[u] = e;
-        }
-      } else if (t === 'ref' || t === 'ptr') {
-        const tg = (node.getAttribute('target') || '').replace(/^#/, '');
-        if (IMG_RE.test(tg)) { const e = ensure(tg); if (e && !e.urls.length) e.urls = [tg]; }
-      }
+// Global figure registry. Each <figure> across ALL essays is numbered the way the eXist edition
+// does — count(preceding::figure)+1 within its OWN document — and keyed by xml:id + every
+// <graphic url>. A <ptr> to a figure (same- OR cross-document) resolves to that number + the
+// figure's own caption, so numbering matches the original and captions are never mismatched.
+const FIGREG = {};         // key (xml:id|url) -> { num, home, capZh, capEn, url }
+const FIGS_BY_ESSAY = {};  // essayId -> [entry, ...] in document order
+const stripTags = (s) => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+function registerFigures(xml, essayId) {
+  const list = FIGS_BY_ESSAY[essayId] = [];
+  let num = 0;
+  for (const m of xml.matchAll(/<figure\b([^>]*)>([\s\S]*?)<\/figure>/g)) {
+    num++;
+    const attrs = m[1], inner = m[2];
+    const xmlid = (attrs.match(/xml:id="([^"]+)"/) || [, ''])[1];
+    const urls = [...inner.matchAll(/<graphic\b[^>]*\burl="([^"]+)"/g)].map((g) => g[1]);
+    let capZh = '', capEn = '';
+    for (const h of inner.matchAll(/<(?:head|figDesc|caption)\b([^>]*)>([\s\S]*?)<\/(?:head|figDesc|caption)>/g)) {
+      const lng = (h[1].match(/xml:lang="([^"]+)"/) || [, ''])[1];
+      const tx = stripTags(h[2]);
+      if (lng.startsWith('zh') || lng === 'lzh') capZh = capZh || tx; else capEn = capEn || tx;
     }
-    for (let c = node.firstChild; c; c = c.nextSibling) walk(c);
-  };
-  walk(doc.documentElement);
-  return pool;
+    const entry = { num, home: essayId, capZh, capEn, url: urls[0] || (IMG_RE.test(xmlid) ? xmlid : '') };
+    list.push(entry);
+    for (const k of [xmlid, ...urls]) if (k && !FIGREG[k]) FIGREG[k] = entry;
+  }
 }
 
-// Render one pooled figure as a floated, click-to-zoom block (caption in the active language).
+// Render a registered figure as a floated, click-to-zoom block (caption in the active language).
 function figureBlock(e, ctx, rend) {
-  if (!e || ctx.figRendered.has(e.num)) return '';
-  ctx.figRendered.add(e.num);
-  const capNode = ctx.lang === 'zh' ? (e.capZhNode || e.capEnNode) : (e.capEnNode || e.capZhNode);
-  const cap = capNode ? kids(capNode, ctx).trim() : '';
-  const imgs = (e.urls || []).map((u) => { const full = IMAGE_BASE + u.replace(/^\/+/, ''); return `<a class="fig-zoom" href="${H(full)}" data-full="${H(full)}"><img src="${H(full)}" alt="" loading="lazy"></a>`; }).join('');
-  if (!imgs) return '';
+  if (!e || !e.url) return '';
+  const seen = e.num + '@' + e.home;
+  if (ctx.figRendered.has(seen)) return '';
+  ctx.figRendered.add(seen);
+  const cap = (ctx.lang === 'zh' ? (e.capZh || e.capEn) : (e.capEn || e.capZh)) || '';
+  const full = IMAGE_BASE + e.url.replace(/^\/+/, '');
+  const img = `<a class="fig-zoom" href="${H(full)}" data-full="${H(full)}"><img src="${H(full)}" alt="" loading="lazy"></a>`;
   const cls = 'tei-figure' + (/(left|right|center|float|page|full)/i.test(rend || '') ? ' fig-' + rend.match(/(left|right|center|float|page|full)/i)[1].toLowerCase() : '');
-  return `<figure id="fig-${e.num}" class="${cls}">${imgs}<figcaption>${ctx.figLabel} ${e.num}.${cap ? ' ' + cap : ''}</figcaption></figure>`;
+  return `<figure id="fig-${e.num}" class="${cls}">${img}<figcaption>${ctx.figLabel} ${e.num}.${cap ? ' ' + cap : ''}</figcaption></figure>`;
 }
 
 function render(n, ctx) {
@@ -176,12 +166,18 @@ function render(n, ctx) {
       }
       if (/^https?:/.test(target)) return `<a href="${H(target)}" target="_blank" rel="noopener">${label || H(target)}</a>`;
       const r = target.replace(/^#/, '');
-      // figure reference (bare image filename) → show the image inline at first mention, link after
-      if (IMG_RE.test(r)) {
-        const e = ctx.figpool[r];
-        if (e) { if (!ctx.figRendered.has(e.num)) ctx.pendingFigs.push(e); return `<a class="figref" href="#fig-${e.num}">${label || e.num}</a>`; }
-        return `<a class="figref" href="${H(IMAGE_BASE + r)}" target="_blank" rel="noopener">${label || '↗'}</a>`;
+      // figure reference (same- OR cross-document). Same-doc figures are shown inline (so they
+      // appear in BOTH languages) and get a "fig. N" link; cross-doc figures link to their home
+      // essay. N is the figure's number in its OWN document, matching the original edition.
+      const fe = FIGREG[r];
+      if (fe) {
+        if (fe.home === ctx.essayId) {
+          if (!ctx.figRendered.has(fe.num + '@' + fe.home)) ctx.pendingFigs.push(fe);
+          return `<a class="figref" href="#fig-${fe.num}">${label || fe.num}</a>`;
+        }
+        return `<a class="xref figref" data-essay="${H(fe.home)}" data-anchor="fig-${fe.num}" href="#">${label || (ctx.figLabel + ' ' + fe.num)}</a>`;
       }
+      if (IMG_RE.test(r)) return `<a class="figref" href="${H(IMAGE_BASE + r)}" target="_blank" rel="noopener">${label || '↗'}</a>`;
       if (ctx.noteIds[r]) return `<a class="xref" href="#fn-${ctx.noteIds[r]}">[${ctx.noteIds[r]}]</a>`;
       // cross-reference to an anchor in THIS essay, or to ANOTHER article (data-essay rewritten
       // to a base-aware href client-side; same-essay anchors are plain in-page #links)
@@ -192,10 +188,10 @@ function render(n, ctx) {
     }
     case 'figure': {
       let key = A('xml:id');
-      if (!key || !ctx.figpool[key]) { for (let c = n.firstChild; c; c = c.nextSibling) { if (c.nodeType === 1 && lname(c) === 'graphic') { const u = c.getAttribute('url'); if (u && ctx.figpool[u]) { key = u; break; } } } }
-      return figureBlock(ctx.figpool[key], ctx, A('rend'));
+      if (!key || !FIGREG[key]) { for (let c = n.firstChild; c; c = c.nextSibling) { if (c.nodeType === 1 && lname(c) === 'graphic') { const u = c.getAttribute('url'); if (u && FIGREG[u]) { key = u; break; } } } }
+      return figureBlock(FIGREG[key], ctx, A('rend'));
     }
-    case 'graphic': { const u = A('url'); if (!u) return ''; const e = ctx.figpool[u]; if (e) return figureBlock(e, ctx, A('rend')); const full = IMAGE_BASE + u.replace(/^\/+/, ''); return `<a class="fig-zoom" href="${H(full)}" data-full="${H(full)}"><img src="${H(full)}" alt="" loading="lazy"></a>`; }
+    case 'graphic': { const u = A('url'); if (!u) return ''; const e = FIGREG[u]; if (e) return figureBlock(e, ctx, A('rend')); const full = IMAGE_BASE + u.replace(/^\/+/, ''); return `<a class="fig-zoom" href="${H(full)}" data-full="${H(full)}"><img src="${H(full)}" alt="" loading="lazy"></a>`; }
     case 'bibl': return `<span class="bibl">${kids(n, ctx)}</span>`;
     case 'div': return anchor ? `<div${anchor}>${kids(n, ctx)}</div>` : kids(n, ctx);
     case 'body': default: return anchor ? `<span${anchor}></span>${kids(n, ctx)}` : kids(n, ctx);
@@ -204,17 +200,16 @@ function render(n, ctx) {
 
 function renderLangDiv(divNode, lang, opts) {
   const ctx = { notes: [], noteIds: {}, noteTotal: 0, noteN: 0, lang, figLabel: lang === 'zh' ? '圖' : 'Fig.',
-    figpool: opts.figpool, figRendered: new Set(), pendingFigs: [], ownIds: opts.ownIds, essayId: opts.essayId };
+    figRendered: new Set(), pendingFigs: [], ownIds: opts.ownIds, essayId: opts.essayId };
   numberPass(divNode, ctx);
   let html = kids(divNode, ctx).replace(/\n{3,}/g, '\n\n').trim();
-  // emit any figures referenced but not yet shown, then (for completeness) any pooled figure
-  // that never appeared in THIS language fragment — so every image is visible in both languages
+  // emit any referenced same-doc figures not yet shown, then (for completeness) every figure
+  // defined IN this essay that never appeared in THIS language fragment — so the figures show
+  // in BOTH languages even though the <figure> elements physically live in only one <div>
   let tail = '';
   for (const e of ctx.pendingFigs) tail += figureBlock(e, ctx, '');
   ctx.pendingFigs = [];
-  const leftovers = Object.values(ctx.figpool).filter((e) => !ctx.figRendered.has(e.num));
-  const uniq = [...new Map(leftovers.map((e) => [e.num, e])).values()].sort((a, b) => a.num - b.num);
-  for (const e of uniq) tail += figureBlock(e, ctx, '');
+  for (const e of (FIGS_BY_ESSAY[ctx.essayId] || [])) if (!ctx.figRendered.has(e.num + '@' + e.home)) tail += figureBlock(e, ctx, '');
   if (tail) html += `\n<aside class="figure-pool">${tail}</aside>`;
   if (ctx.notes.length) {
     const heading = lang === 'zh' ? '註釋' : 'Notes';
@@ -252,6 +247,7 @@ for (const f of xmlFiles(PUB)) {
   ARTICLES[id] = txt((x.match(/<titleStmt>([\s\S]*?)<\/titleStmt>/) || [, ''])[1], 'title') || id;
   for (const m of x.matchAll(/\bxml:id="([^"]+)"/g)) if (!ANCHORMAP[m[1]]) ANCHORMAP[m[1]] = id;
   for (const m of x.matchAll(/<(?:ref|ptr)\b[^>]*\btarget="([^"]+)"/g)) REFERENCED.add(m[1].replace(/^#/, ''));
+  registerFigures(x, id);
 }
 
 const index = [];
@@ -276,10 +272,9 @@ for (const f of xmlFiles(PUB)) {
     const divs = langDivs(doc);
     langs = [...new Set(divs.map(d => d[0]))];
     if (langs.includes('zh') && langs.includes('en')) bilingual++;
-    const figpool = buildFigPool(doc);
     const ownIds = new Set([...xml.matchAll(/\bxml:id="([^"]+)"/g)].map(m => m[1]));
     for (const [lang, div] of divs) {
-      const html = renderLangDiv(div, lang, { figpool, ownIds, essayId: id });
+      const html = renderLangDiv(div, lang, { ownIds, essayId: id });
       if (html.replace(/<[^>]+>/g, '').trim()) {
         writeFileSync(join(FRAG, `${id}.${lang}.html`), `<article class="essay" lang="${lang}" data-id="${id}">\n${html}\n</article>\n`);
         hasText = true;
